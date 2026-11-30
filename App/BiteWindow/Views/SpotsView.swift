@@ -176,8 +176,9 @@ private struct SpotCard: View {
                                 .accessibilityHidden(true)
                         }
                         Text(verbatim: "\(spot.species.localizedName) · \(spot.water.localizedName)")
-                            // One line normally; at accessibility text sizes it wraps rather than cuts off.
-                            .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 1)
+                            // Up to two lines (long languages on a small iPhone); at accessibility
+                            // text sizes it wraps rather than cuts off.
+                            .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2)
                             .minimumScaleFactor(0.8)
                     }
                     .font(.subheadline)

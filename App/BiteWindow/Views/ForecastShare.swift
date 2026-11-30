@@ -3,6 +3,15 @@ import CoreTransferable
 import SwiftUI
 import UIKit
 
+/// The app's reading direction for the shared pictures: ImageRenderer does not take it from the
+/// app, so in Arabic, Hebrew and Urdu the pictures were laid out left to right.
+enum ShareLayout {
+    static var direction: LayoutDirection {
+        let language = Bundle.main.preferredLocalizations.first ?? "en"
+        return Locale.Language(identifier: language).characterDirection == .rightToLeft ? .rightToLeft : .leftToRight
+    }
+}
+
 /// A day's forecast at a spot as a picture to send to a fishing partner: the index, the best
 /// window and the date on a card, drawn only when the share sheet asks for it.
 struct ForecastShare: Transferable {
@@ -28,7 +37,8 @@ struct ForecastShare: Transferable {
 
     @MainActor
     func uiImage(scale: CGFloat) -> UIImage? {
-        let renderer = ImageRenderer(content: ForecastShareCard(share: self).environment(\.colorScheme, .dark))
+        let renderer = ImageRenderer(content: ForecastShareCard(share: self).environment(\.colorScheme, .dark)
+            .environment(\.layoutDirection, ShareLayout.direction))
         renderer.scale = scale
         return renderer.uiImage
     }
@@ -106,7 +116,8 @@ struct TripShare: Transferable {
 
     @MainActor
     private func png() throws -> Data {
-        let renderer = ImageRenderer(content: TripShareCard(share: self).environment(\.colorScheme, .dark))
+        let renderer = ImageRenderer(content: TripShareCard(share: self).environment(\.colorScheme, .dark)
+            .environment(\.layoutDirection, ShareLayout.direction))
         renderer.scale = 3
         guard let data = renderer.uiImage?.pngData() else { throw ForecastShare.RenderError.failed }
         return data

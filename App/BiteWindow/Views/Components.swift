@@ -89,6 +89,9 @@ struct IndexGauge: View {
                 .monospacedDigit()
                 .offset(y: size * 0.03)
         }
+        // A dial reads the same in every language. In a right-to-left layout the rotation turns
+        // the other way while the trim does not, which opened the dial on the left.
+        .environment(\.layoutDirection, .leftToRight)
         .frame(width: size, height: size)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("Bite index")

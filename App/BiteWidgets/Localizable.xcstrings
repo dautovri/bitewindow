@@ -3,6 +3,30 @@
   "strings": {
     "Add a spot in BiteCurve to see its bite forecast here.": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف موقعًا في BiteCurve لترى توقعات نشاطه هنا."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "এখানে বাইট পূর্বাভাস দেখতে BiteCurve-এ একটি স্পট যোগ করুন।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afegeix un lloc a BiteCurve per veure’n aquí la previsió de picada."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Přidejte místo v aplikaci BiteCurve a uvidíte tu jeho předpověď záběrů."
+          }
+        },
         "da": {
           "stringUnit": {
             "state": "translated",
@@ -15,10 +39,22 @@
             "value": "Füge in BiteCurve einen Spot hinzu, um hier die Beißprognose zu sehen."
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Προσθέστε ένα σημείο στο BiteCurve για να βλέπετε εδώ την πρόγνωση τσιμπιάς."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Añade un puesto en BiteCurve para ver aquí su previsión de picada."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agrega un lugar en BiteCurve para ver aquí su pronóstico de picada."
           }
         },
         "fi": {
@@ -33,6 +69,48 @@
             "value": "Ajoutez un coin dans BiteCurve pour voir ses prévisions ici."
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajoutez un coin dans BiteCurve pour voir ses prévisions ici."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "અહીં બાઇટ આગાહી જોવા BiteCurve માં સ્થળ ઉમેરો."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הוסיפו נקודה ב-BiteCurve כדי לראות כאן את תחזית האכילה שלה."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "यहाँ बाइट पूर्वानुमान देखने के लिए BiteCurve में कोई जगह जोड़ें।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dodajte mjesto u aplikaciji BiteCurve da biste ovdje vidjeli prognozu griza."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adj hozzá egy horgászhelyet a BiteCurve appban, hogy itt lásd a kapás-előrejelzést."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tambahkan spot di BiteCurve untuk melihat prakiraan makannya di sini."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -45,10 +123,34 @@
             "value": "BiteCurveでポイントを追加すると、ここに時合い予報が表示されます。"
           }
         },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಇಲ್ಲಿ ಬೈಟ್ ಮುನ್ಸೂಚನೆ ನೋಡಲು BiteCurve ನಲ್ಲಿ ಸ್ಥಳ ಸೇರಿಸಿ."
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
             "value": "BiteCurve에서 포인트를 추가하면 여기에 입질 예보가 표시됩니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ബൈറ്റ് പ്രവചനം ഇവിടെ കാണാൻ BiteCurve-ൽ ഒരു സ്പോട്ട് ചേർക്കൂ."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "येथे बाईट अंदाज पाहण्यासाठी BiteCurve मध्ये स्पॉट जोडा."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tambah lubuk dalam BiteCurve untuk melihat ramalan ragutannya di sini."
           }
         },
         "nb": {
@@ -63,6 +165,18 @@
             "value": "Voeg een stek toe in BiteCurve om hier de bijtverwachting te zien."
           }
         },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଏଠାରେ ବାଇଟ୍ ପୂର୍ବାନୁମାନ ଦେଖିବାକୁ BiteCurve ରେ ଏକ ସ୍ଥାନ ଯୋଗ କରନ୍ତୁ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਇੱਥੇ ਬਾਈਟ ਅਨੁਮਾਨ ਦੇਖਣ ਲਈ BiteCurve ਵਿੱਚ ਥਾਂ ਸ਼ਾਮਲ ਕਰੋ।"
+          }
+        },
         "pl": {
           "stringUnit": {
             "state": "translated",
@@ -75,16 +189,58 @@
             "value": "Adicione um ponto no BiteCurve para ver a previsão aqui."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adiciona um pesqueiro no BiteCurve para veres aqui a previsão."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adaugă un loc în BiteCurve ca să-i vezi aici prognoza de trăsătură."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Добавьте точку в BiteCurve, чтобы видеть здесь прогноз клёва."
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pridajte miesto v aplikácii BiteCurve a uvidíte tu jeho predpoveď záberov."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dodajte točko v aplikaciji BiteCurve, da tu vidite napoved prijema."
+          }
+        },
         "sv": {
           "stringUnit": {
             "state": "translated",
             "value": "Lägg till en fiskeplats i BiteCurve för att se huggprognosen här."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கடி கணிப்பை இங்கே காண, BiteCurve-இல் ஓர் இடத்தைச் சேர்க்கவும்."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ఇక్కడ బైట్ అంచనా చూడటానికి BiteCurveలో ప్రదేశాన్ని జోడించండి."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เพิ่มหมายใน BiteCurve เพื่อดูพยากรณ์การกินเหยื่อที่นี่"
           }
         },
         "tr": {
@@ -99,16 +255,58 @@
             "value": "Додайте точку в BiteCurve, щоб бачити тут прогноз клювання."
           }
         },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یہاں بائٹ کی پیشگوئی دیکھنے کے لیے BiteCurve میں مقام شامل کریں۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thêm điểm câu trong BiteCurve để xem dự báo cá ăn tại đây."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "在 BiteCurve 中添加钓点即可在此查看鱼口预报。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 BiteCurve 新增釣點，即可在這裡查看咬況預報。"
           }
         }
       }
     },
     "Bite forecast": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "توقعات النشاط"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "বাইট পূর্বাভাস"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previsió de picada"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Předpověď záběrů"
+          }
+        },
         "da": {
           "stringUnit": {
             "state": "translated",
@@ -121,10 +319,22 @@
             "value": "Beißprognose"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Πρόγνωση τσιμπιάς"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Previsión de picada"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pronóstico de picada"
           }
         },
         "fi": {
@@ -139,6 +349,48 @@
             "value": "Prévision de pêche"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prévision de pêche"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "બાઇટ આગાહી"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "תחזית אכילה"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "बाइट पूर्वानुमान"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prognoza griza"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapás-előrejelzés"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prakiraan makan"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -151,10 +403,34 @@
             "value": "時合い予報"
           }
         },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಬೈಟ್ ಮುನ್ಸೂಚನೆ"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
             "value": "입질 예보"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ബൈറ്റ് പ്രവചനം"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "बाईट अंदाज"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ramalan ragutan"
           }
         },
         "nb": {
@@ -169,6 +445,18 @@
             "value": "Bijtverwachting"
           }
         },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ବାଇଟ୍ ପୂର୍ବାନୁମାନ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਬਾਈਟ ਅਨੁਮਾਨ"
+          }
+        },
         "pl": {
           "stringUnit": {
             "state": "translated",
@@ -181,16 +469,58 @@
             "value": "Previsão de pesca"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previsão de pesca"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prognoză de trăsătură"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Прогноз клёва"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Predpoveď záberov"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Napoved prijema"
+          }
+        },
         "sv": {
           "stringUnit": {
             "state": "translated",
             "value": "Huggprognos"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கடி கணிப்பு"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "బైట్ అంచనా"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "พยากรณ์การกินเหยื่อ"
           }
         },
         "tr": {
@@ -205,16 +535,58 @@
             "value": "Прогноз клювання"
           }
         },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بائٹ پیشگوئی"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dự báo cá ăn"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "鱼口预报"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "咬況預報"
           }
         }
       }
     },
     "Bite index %lld": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مؤشر النشاط %lld"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "বাইট ইনডেক্স %lld"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Índex de picada %lld"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Index záběrů %lld"
+          }
+        },
         "da": {
           "stringUnit": {
             "state": "translated",
@@ -227,7 +599,19 @@
             "value": "Beißindex %lld"
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δείκτης τσιμπιάς %lld"
+          }
+        },
         "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Índice de picada %lld"
+          }
+        },
+        "es-419": {
           "stringUnit": {
             "state": "translated",
             "value": "Índice de picada %lld"
@@ -245,6 +629,48 @@
             "value": "Indice d’activité %lld"
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indice d’activité %lld"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "બાઇટ ઇન્ડેક્સ %lld"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מדד אכילה %lld"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "बाइट इंडेक्स %lld"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indeks griza %lld"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kapásindex %lld"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indeks makan %lld"
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -257,10 +683,34 @@
             "value": "食い指数 %lld"
           }
         },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಬೈಟ್ ಸೂಚ್ಯಂಕ %lld"
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
             "value": "입질 지수 %lld"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ബൈറ്റ് സൂചിക %lld"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "बाईट निर्देशांक %lld"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indeks ragutan %lld"
           }
         },
         "nb": {
@@ -275,6 +725,18 @@
             "value": "Bijtindex %lld"
           }
         },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ବାଇଟ୍ ଇଣ୍ଡେକ୍ସ %lld"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਬਾਈਟ ਇੰਡੈਕਸ %lld"
+          }
+        },
         "pl": {
           "stringUnit": {
             "state": "translated",
@@ -287,16 +749,58 @@
             "value": "Índice de atividade %lld"
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Índice de atividade %lld"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indice de trăsătură %lld"
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Индекс клёва %lld"
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Index záberov %lld"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indeks prijema %lld"
+          }
+        },
         "sv": {
           "stringUnit": {
             "state": "translated",
             "value": "Huggindex %lld"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கடி குறியீடு %lld"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "బైట్ సూచిక %lld"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ดัชนีการกินเหยื่อ %lld"
           }
         },
         "tr": {
@@ -311,16 +815,58 @@
             "value": "Індекс клювання %lld"
           }
         },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بائٹ انڈیکس %lld"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chỉ số cá ăn %lld"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "咬钩指数 %lld"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "咬況指數 %lld"
           }
         }
       }
     },
     "Open BiteCurve to update the forecast.": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح BiteCurve لتحديث التوقعات."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "পূর্বাভাস আপডেট করতে BiteCurve খুলুন।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obre BiteCurve per actualitzar la previsió."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otevřete BiteCurve a předpověď se aktualizuje."
+          }
+        },
         "da": {
           "stringUnit": {
             "state": "translated",
@@ -333,10 +879,22 @@
             "value": "Öffne BiteCurve, um die Prognose zu aktualisieren."
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ανοίξτε το BiteCurve για να ενημερωθεί η πρόγνωση."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Abre BiteCurve para actualizar la previsión."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre BiteCurve para actualizar el pronóstico."
           }
         },
         "fi": {
@@ -351,6 +909,48 @@
             "value": "Ouvrez BiteCurve pour actualiser les prévisions."
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrez BiteCurve pour actualiser les prévisions."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "આગાહી અપડેટ કરવા BiteCurve ખોલો."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "פתחו את BiteCurve כדי לעדכן את התחזית."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पूर्वानुमान अपडेट करने के लिए BiteCurve खोलें।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otvorite BiteCurve da biste ažurirali prognozu."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nyisd meg a BiteCurve appot az előrejelzés frissítéséhez."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka BiteCurve untuk memperbarui prakiraan."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -363,10 +963,34 @@
             "value": "BiteCurveを開いて予報を更新してください。"
           }
         },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಮುನ್ಸೂಚನೆ ಅಪ್‌ಡೇಟ್ ಮಾಡಲು BiteCurve ತೆರೆಯಿರಿ."
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
             "value": "예보를 업데이트하려면 BiteCurve를 여세요."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "പ്രവചനം പുതുക്കാൻ BiteCurve തുറക്കൂ."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अंदाज अपडेट करण्यासाठी BiteCurve उघडा."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka BiteCurve untuk mengemas kini ramalan."
           }
         },
         "nb": {
@@ -381,6 +1005,18 @@
             "value": "Open BiteCurve om de verwachting bij te werken."
           }
         },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ପୂର୍ବାନୁମାନ ଅପଡେଟ୍ କରିବାକୁ BiteCurve ଖୋଲନ୍ତୁ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਅਨੁਮਾਨ ਅੱਪਡੇਟ ਕਰਨ ਲਈ BiteCurve ਖੋਲ੍ਹੋ।"
+          }
+        },
         "pl": {
           "stringUnit": {
             "state": "translated",
@@ -393,16 +1029,58 @@
             "value": "Abra o BiteCurve para atualizar a previsão."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre o BiteCurve para atualizar a previsão."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deschide BiteCurve ca să actualizezi prognoza."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Откройте BiteCurve, чтобы обновить прогноз."
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otvorte BiteCurve a predpoveď sa aktualizuje."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odprite BiteCurve, da posodobite napoved."
+          }
+        },
         "sv": {
           "stringUnit": {
             "state": "translated",
             "value": "Öppna BiteCurve för att uppdatera prognosen."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "கணிப்பைப் புதுப்பிக்க BiteCurve-ஐத் திறக்கவும்."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "అంచనాను అప్‌డేట్ చేయడానికి BiteCurve తెరవండి."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "เปิด BiteCurve เพื่ออัปเดตพยากรณ์"
           }
         },
         "tr": {
@@ -417,16 +1095,58 @@
             "value": "Відкрийте BiteCurve, щоб оновити прогноз."
           }
         },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پیشگوئی اپ ڈیٹ کرنے کے لیے BiteCurve کھولیں۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở BiteCurve để cập nhật dự báo."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "打开 BiteCurve 以更新预报。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開 BiteCurve 以更新預報。"
           }
         }
       }
     },
     "Your best spot and its best window, today or the next good day.": {
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أفضل مواقعك وأفضل فترة فيه، اليوم أو في اليوم الجيد التالي."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনার সেরা স্পট ও তার সেরা সময়, আজ বা পরের ভালো দিনে।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El teu millor lloc i la seva millor franja, avui o el pròxim dia bo."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaše nejlepší místo a jeho nejlepší okno, dnes nebo v příští dobrý den."
+          }
+        },
         "da": {
           "stringUnit": {
             "state": "translated",
@@ -439,10 +1159,22 @@
             "value": "Dein bester Spot und das beste Zeitfenster – heute oder am nächsten guten Tag."
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το καλύτερο σημείο σας και το καλύτερο παράθυρό του, σήμερα ή την επόμενη καλή ημέρα."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
             "value": "Tu mejor puesto y su mejor franja, hoy o el próximo día bueno."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu mejor lugar y su mejor ventana, hoy o el próximo día bueno."
           }
         },
         "fi": {
@@ -457,6 +1189,48 @@
             "value": "Votre meilleur coin et son meilleur créneau, aujourd’hui ou le prochain bon jour."
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre meilleur coin et son meilleur créneau, aujourd’hui ou le prochain bon jour."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "તમારું શ્રેષ્ઠ સ્થળ અને તેની શ્રેષ્ઠ વિન્ડો, આજે અથવા આગામી સારા દિવસે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הנקודה הטובה ביותר שלכם והחלון הטוב ביותר שלה, היום או ביום הטוב הבא."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपकी सबसे अच्छी जगह और उसकी सबसे अच्छी विंडो, आज या अगले अच्छे दिन।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaše najbolje mjesto i njegov najbolji termin, danas ili sljedećeg dobrog dana."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A legjobb horgászhelyed és annak legjobb idősávja, ma vagy a következő jó napon."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spot terbaik Anda dan jendela terbaiknya, hari ini atau hari bagus berikutnya."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -469,10 +1243,34 @@
             "value": "今日または次の好条件の日のベストポイントとベストな時合い。"
           }
         },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಇಂದು ಅಥವಾ ಮುಂದಿನ ಒಳ್ಳೆಯ ದಿನದ ನಿಮ್ಮ ಉತ್ತಮ ಸ್ಥಳ ಮತ್ತು ಅದರ ಉತ್ತಮ ಸಮಯ."
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
             "value": "오늘 또는 다음 좋은 날의 최고 포인트와 피크 타임."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "നിങ്ങളുടെ മികച്ച സ്പോട്ടും അതിന്റെ മികച്ച സമയവും, ഇന്നോ അടുത്ത നല്ല ദിവസമോ."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तुमचा सर्वोत्तम स्पॉट आणि त्याची सर्वोत्तम वेळ, आज किंवा पुढच्या चांगल्या दिवशी."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lubuk terbaik anda dan waktu terbaiknya, hari ini atau hari baik seterusnya."
           }
         },
         "nb": {
@@ -487,6 +1285,18 @@
             "value": "Je beste stek en het beste tijdvak, vandaag of op de eerstvolgende goede dag."
           }
         },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଆପଣଙ୍କ ସର୍ବୋତ୍ତମ ସ୍ଥାନ ଓ ତାହାର ସର୍ବୋତ୍ତମ ସମୟ, ଆଜି କିମ୍ବା ପରବର୍ତ୍ତୀ ଭଲ ଦିନରେ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਤੁਹਾਡੀ ਸਭ ਤੋਂ ਵਧੀਆ ਥਾਂ ਅਤੇ ਉਸ ਦੀ ਸਭ ਤੋਂ ਵਧੀਆ ਵਿੰਡੋ, ਅੱਜ ਜਾਂ ਅਗਲੇ ਚੰਗੇ ਦਿਨ।"
+          }
+        },
         "pl": {
           "stringUnit": {
             "state": "translated",
@@ -499,16 +1309,58 @@
             "value": "Seu melhor ponto e o melhor horário, hoje ou no próximo dia bom."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O teu melhor pesqueiro e a melhor janela, hoje ou no próximo dia bom."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cel mai bun loc al tău și cea mai bună fereastră a lui, azi sau în următoarea zi bună."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Ваша лучшая точка и время выхода рыбы — сегодня или в ближайший клёвый день."
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaše najlepšie miesto a jeho najlepšie okno, dnes alebo v najbližší dobrý deň."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vaša najboljša točka in njeno najboljše okno, danes ali naslednji dober dan."
+          }
+        },
         "sv": {
           "stringUnit": {
             "state": "translated",
             "value": "Din bästa fiskeplats och dess bästa huggperiod, idag eller nästa bra dag."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "இன்று அல்லது அடுத்த நல்ல நாளில், உங்கள் சிறந்த இடமும் அதன் சிறந்த நேரமும்."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ఈరోజు లేదా తదుపరి మంచి రోజున మీ ఉత్తమ ప్రదేశం, దాని ఉత్తమ సమయం."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "หมายที่ดีที่สุดของคุณและช่วงที่ดีที่สุด วันนี้หรือวันดีวันถัดไป"
           }
         },
         "tr": {
@@ -523,10 +1375,28 @@
             "value": "Ваша найкраща точка та час виходу риби — сьогодні або в найближчий вдалий день."
           }
         },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آپ کا بہترین مقام اور اس کی بہترین ونڈو، آج یا اگلے اچھے دن۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Điểm câu tốt nhất và khung giờ đẹp nhất của nó, hôm nay hoặc ngày đẹp kế tiếp."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "今天或下一个好钓日的最佳钓点与黄金窗口期。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "您的最佳釣點與最佳時段，今天或下一個好日子。"
           }
         }
       }

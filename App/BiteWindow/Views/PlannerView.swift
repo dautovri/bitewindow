@@ -156,6 +156,9 @@ struct PlannerView: View {
                                 Text(verbatim: date.formatted(.dateTime.weekday(.abbreviated)))
                                     .font(.caption2.weight(.semibold))
                                     .textCase(.uppercase)
+                                    // Portuguese abbreviations are whole words ("SEGUNDA") and overflow the cell.
+                                    .lineLimit(1)
+                                    .minimumScaleFactor(0.75)
                                     .foregroundStyle(offset == 0 ? Theme.accent : .secondary)
                                 Text(verbatim: date.formatted(.dateTime.day()))
                                     .font(.footnote.weight(.bold))
@@ -280,6 +283,14 @@ private struct BestDayCard: View {
     let window: BiteWindow
     let timeZone: TimeZone
 
+    /// "6:15 PM – 8:45 PM" that never wraps inside: no-break spaces, and a word joiner after the
+    /// dash, because line breaking allows a break after an en dash even before a no-break space.
+    private var timeRange: String {
+        let start = window.start.clock(in: timeZone).replacingOccurrences(of: " ", with: "\u{00A0}")
+        let end = window.end.clock(in: timeZone).replacingOccurrences(of: " ", with: "\u{00A0}")
+        return start + "\u{00A0}–\u{2060}\u{00A0}" + end
+    }
+
     var body: some View {
         HStack(spacing: 14) {
             IndexGauge(index: window.meanIndex, size: 60)
@@ -291,15 +302,17 @@ private struct BestDayCard: View {
                 Text(verbatim: spotName)
                     .font(.headline)
                     .lineLimit(1)
-                Text(verbatim: "\(day.formatted(.dateTime.weekday(.wide).month().day(), in: timeZone)) · \(window.start.clock(in: timeZone)) – \(window.end.clock(in: timeZone))")
+                Text(verbatim: "\(day.formatted(.dateTime.weekday(.wide).month().day(), in: timeZone)) · \(timeRange)")
                     .font(.subheadline)
                     .foregroundStyle(BiteScale.color(window.meanIndex))
                     .monospacedDigit()
-                    .lineLimit(1)
+                    // Two lines: long weekday names (Tamil, Malayalam) cut the end time off on a small iPhone.
+                    // The time range is kept whole, so the line breaks after the "·".
+                    .lineLimit(2)
                     .minimumScaleFactor(0.75)
             }
             Spacer(minLength: 0)
-            Image(systemName: "chevron.right")
+            Image(systemName: "chevron.forward")
                 .font(.footnote.weight(.semibold))
                 .foregroundStyle(.tertiary)
         }

@@ -127,7 +127,8 @@ struct Conditions {
 
     /// Rising, falling or steady over three hours (a change under 0.5 hPa counts as steady).
     var pressureTrendSymbol: String? {
-        pressureDelta.map { $0 > 0.5 ? "arrow.up.right" : $0 < -0.5 ? "arrow.down.right" : "arrow.right" }
+        // The "forward" arrows mirror in right-to-left languages, as the charts' time axis does.
+        pressureDelta.map { $0 > 0.5 ? "arrow.up.forward" : $0 < -0.5 ? "arrow.down.forward" : "arrow.forward" }
     }
 
     var temperature: String? {
@@ -163,6 +164,19 @@ struct Conditions {
     }
 }
 
+private extension View {
+    /// Turns a compass arrow that points up at 0. A bearing is the same in every language, so the
+    /// turn is made left to right: in a mirrored interface (Arabic, Hebrew, Urdu) a plain
+    /// `rotationEffect` turns the other way and a north-west wind showed as north-east.
+    @ViewBuilder func bearing(_ degrees: Double?) -> some View {
+        if let degrees {
+            rotationEffect(.degrees(degrees)).environment(\.layoutDirection, .leftToRight)
+        } else {
+            self
+        }
+    }
+}
+
 /// One reading with its symbol, used in the weather strips.
 struct Reading: View {
     let symbol: String
@@ -174,7 +188,7 @@ struct Reading: View {
         HStack(spacing: 4) {
             Image(systemName: symbol)
                 .symbolRenderingMode(.hierarchical)
-                .rotationEffect(.degrees(rotation ?? 0))
+                .bearing(rotation)
                 .foregroundStyle(Theme.ink2)
                 .accessibilityHidden(true)
             Text(verbatim: text).monospacedDigit()
@@ -296,7 +310,7 @@ struct ConditionsGrid: View {
                 Image(systemName: symbol)
                     .font(.body)
                     .symbolRenderingMode(.hierarchical)
-                    .rotationEffect(.degrees(rotation ?? 0))
+                    .bearing(rotation)
                     .foregroundStyle(Theme.ink2)
                     .frame(height: 20)
                     .accessibilityHidden(true)

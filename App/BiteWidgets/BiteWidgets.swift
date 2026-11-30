@@ -130,6 +130,8 @@ private struct Ring: View {
                 .monospacedDigit()
                 .offset(y: size * 0.03)
         }
+        // Same dial in every language: in right-to-left the rotation would turn the other way.
+        .environment(\.layoutDirection, .leftToRight)
         .frame(width: size, height: size)
     }
 }

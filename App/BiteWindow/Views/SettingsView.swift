@@ -407,6 +407,9 @@ struct HowItWorksView: View {
         .frame(maxWidth: .infinity)
         .screenBackground()
         .navigationTitle("How the score works")
+        // Inline like the other pushed screens: as a large title it was cut off in about
+        // twenty languages on a small iPhone.
+        .navigationBarTitleDisplayMode(.inline)
         .toolbar(.hidden, for: .tabBar)
     }
 }

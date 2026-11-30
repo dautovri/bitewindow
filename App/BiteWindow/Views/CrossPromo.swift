@@ -69,7 +69,7 @@ struct HoubyPromoCard: View {
                     }
                     Spacer(minLength: 4)
                     if onDismiss == nil {
-                        Image(systemName: "chevron.right")
+                        Image(systemName: "chevron.forward")
                             .font(.footnote.weight(.semibold))
                             .foregroundStyle(.tertiary)
                             .accessibilityHidden(true)
