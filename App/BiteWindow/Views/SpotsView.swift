@@ -15,16 +15,123 @@ extension WaterType {
 }
 
 /// The Forecast tab: one card per saved spot with today's index, best window and the weather now.
+/// In a wide window (an unfolded iPhone Duo) the cards stand in a column beside the forecast of
+/// the spot they open; on a phone, and on the Duo's outer screen, a spot opens over the list.
 struct SpotsView: View {
     var onAddSpot: () -> Void = {}
     @Query(sort: \Spot.createdAt) private var spots: [Spot]
     @Environment(\.modelContext) private var modelContext
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
     @State private var opened: Spot?
     @Environment(EntitlementManager.self) private var entitlements
     @State private var showPlanner = false
-    @State private var showTrialOffer = false
+    /// The Pro plans, from the trial offer, the spot screen or the planner.
+    @State private var showPaywall = false
+    /// The open spot's forecast, day and scroll position, and the card at the top of the list.
+    /// Kept here rather than in the screens, which are rebuilt when folding or unfolding the phone
+    /// switches between one column and two.
+    @State private var detail = SpotDetailState()
+    @State private var listTop: UUID?
+    /// How far from the leading edge an unfolded iPhone Duo folds; nil without a fold.
+    @State private var foldX: CGFloat?
+    /// Pushes the open spot again after folding (see `pushAgain`); a newer tap cancels it.
+    @State private var pushTask: Task<Void, Never>?
+    /// What `pushTask` will push, so unfolding again before it ran puts it back at once.
+    @State private var pendingPush: PendingPush?
+
+    private struct PendingPush {
+        let spot: Spot?
+        let planner: Bool
+    }
+
+    /// Two columns: a regular-width window with spots to show.
+    private var isWide: Bool { horizontalSizeClass == .regular && !spots.isEmpty }
+
+    /// The spot in the forecast column: the one tapped, else the first. One column shows a spot
+    /// only when it was tapped.
+    private var shownSpot: Spot? {
+        let tapped = opened.flatMap { opened in opened.isDeleted ? nil : spots.first { $0.id == opened.id } }
+        return isWide ? tapped ?? spots.first { !$0.isDeleted } : tapped
+    }
 
     var body: some View {
+        // A ZStack, not a Group: a Group would hand the sheet to each layout, and switching
+        // layouts would close it. Here it stays open when the phone is folded or unfolded.
+        ZStack {
+            if isWide { columns } else { stack }
+        }
+        .sheet(isPresented: $showPaywall) { PaywallView() }
+        .onGeometryChange(for: CGFloat?.self) { Fold.position(in: $0) } action: { foldX = $0 }
+        // Folded back to one column: what the forecast column showed is pushed over the list.
+        .onChange(of: isWide) { _, wide in
+            pushTask?.cancel()
+            if wide {
+                // Unfolded again before the push ran: back as it was.
+                if let pending = pendingPush {
+                    opened = pending.spot.flatMap { spot in spot.isDeleted ? nil : spots.first { $0.id == spot.id } }
+                    showPlanner = pending.planner
+                }
+                pendingPush = nil
+            } else {
+                pushAgain()
+            }
+        }
+        // The kept state follows the spot on screen: another spot gets a fresh one. Folding to
+        // the list (no spot on screen) keeps it, so unfolding shows the same day and place.
+        .onChange(of: shownSpot?.id, initial: true) { _, id in
+            if let id, detail.spotID != id { detail = SpotDetailState(spotID: id) }
+        }
+    }
+
+    /// A new navigation stack does not push a spot or the planner that was already open before
+    /// it existed; clearing them and setting them again a moment later does.
+    private func pushAgain() {
+        let spot = opened, planner = showPlanner
+        guard spot != nil || planner else { return }
+        var instant = Transaction()
+        instant.disablesAnimations = true
+        withTransaction(instant) {
+            opened = nil
+            showPlanner = false
+        }
+        pendingPush = PendingPush(spot: spot, planner: planner)
+        pushTask = Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(100))
+            // Not if the user tapped something meanwhile, or the spot was deleted.
+            guard !Task.isCancelled, opened == nil, !showPlanner else { return }
+            pendingPush = nil
+            let alive = spot.flatMap { spot in spot.isDeleted ? nil : spots.first { $0.id == spot.id } }
+            withTransaction(instant) {
+                opened = alive
+                showPlanner = planner
+            }
+        }
+    }
+
+    /// Opens a spot. Another spot than the one shown starts on today, at the top; folding or
+    /// unfolding the phone opens nothing, so it keeps the day and the scroll position.
+    private func open(_ spot: Spot) {
+        pushTask?.cancel()
+        pendingPush = nil
+        // From the list in one column always fresh, as before; in two columns fresh unless it
+        // is the spot already shown with its own state.
+        if spot.id != shownSpot?.id || detail.spotID != spot.id { detail = SpotDetailState(spotID: spot.id) }
+        opened = spot
+        showPlanner = false
+    }
+
+    /// In one column the planner is pushed over the list; in two it takes the forecast column.
+    /// Either way no spot stays open under it, so folding shows the planner, not a spot.
+    private func openPlanner() {
+        pushTask?.cancel()
+        pendingPush = nil
+        detail = SpotDetailState()
+        opened = nil
+        showPlanner = true
+    }
+
+    /// One column: the cards, and a spot or the planner pushed over them.
+    private var stack: some View {
         NavigationStack {
             Group {
                 if spots.isEmpty {
@@ -38,68 +145,16 @@ struct SpotsView: View {
                     }
                     .background(Theme.background.ignoresSafeArea())
                 } else {
-                    ScrollView {
-                        LazyVGrid(columns: [GridItem(.adaptive(minimum: 320, maximum: Theme.readableWidth), spacing: Theme.gap)],
-                                  spacing: Theme.gap) {
-                            ForEach(spots) { spot in
-                                Button {
-                                    opened = spot
-                                } label: {
-                                    SpotCard(spot: spot)
-                                }
-                                .buttonStyle(.plain)
-                                .contextMenu {
-                                    Button(role: .destructive) {
-                                        modelContext.delete(spot)
-                                    } label: {
-                                        Label("Delete", systemImage: "trash")
-                                    }
-                                }
-                                .accessibilityAction(named: Text("Delete")) { modelContext.delete(spot) }
-                            }
-                        }
-                        .padding(.horizontal, 16)
-                        .padding(.top, 8)
-                        // The cards show WeatherKit readings (5.2.5). Outside the cards: each card is
-                        // one button, and a link inside it could not be tapped on its own.
-                        AppleWeatherAttribution()
-                            .frame(maxWidth: Theme.readableWidth, alignment: .leading)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                            .padding(.horizontal, 20)
-                            .padding(.vertical, 8)
-                    }
-                    .screenBackground()
+                    cardList(marking: nil)
                 }
             }
             .navigationTitle("Forecast")
             .navigationDestination(item: $opened) { spot in
-                SpotDetailView(spot: spot)
+                SpotDetailView(spot: spot, keeper: detail, paywall: $showPaywall)
             }
-            .navigationDestination(isPresented: $showPlanner) { PlannerView() }
-            .toolbar {
-                if !spots.isEmpty {
-                    ToolbarItem(placement: .topBarLeading) {
-                        Button {
-                            showPlanner = true
-                        } label: {
-                            Label("Planner", systemImage: "calendar")
-                        }
-                    }
-                }
-                ToolbarItem(placement: .primaryAction) {
-                    Button(action: onAddSpot) {
-                        Label("Add spot", systemImage: "plus")
-                    }
-                }
-            }
-            .sheet(isPresented: $showTrialOffer) { PaywallView() }
-            // A spot added, removed or changed: the widgets and alerts follow.
-            .task(id: spots.map { "\($0.id)\($0.name)\($0.waterRaw)\($0.speciesRaw)\($0.waterTempC ?? -999)" }.joined()) {
-                try? await Task.sleep(for: .seconds(4))
-                guard !Task.isCancelled else { return }
-                await WidgetSnapshotWriter.update()
-                await BiteAlerts.reschedule()
-            }
+            .navigationDestination(isPresented: $showPlanner) { PlannerView(paywall: $showPaywall) }
+            .toolbar { toolbarItems }
+            .modifier(SpotUpdates(spots: spots))
             // Once, for someone who came through the welcome screen: after their first spot
             // has had time to show its forecast, offer the Pro trial.
             .task(id: spots.count) {
@@ -112,9 +167,141 @@ struct SpotsView: View {
                 }
                 guard !Task.isCancelled, !entitlements.isPro else { return }
                 UserDefaults.standard.set(false, forKey: WelcomeView.offerTrialKey)
-                showTrialOffer = true
+                showPaywall = true
             }
         }
+    }
+
+    /// Two columns: the cards beside the forecast of the spot they open, or the planner.
+    private var columns: some View {
+        NavigationSplitView {
+            cardList(marking: showPlanner ? nil : shownSpot)
+                .navigationTitle("Forecast")
+                .toolbar { toolbarItems }
+                // The list on one half of an unfolded Duo, the forecast on the other.
+                .navigationSplitViewColumnWidth(min: 320, ideal: max(foldX ?? 380, 320), max: max(foldX ?? 0, 440))
+        } detail: {
+            NavigationStack {
+                if showPlanner {
+                    PlannerView(paywall: $showPaywall)
+                } else if let spot = shownSpot {
+                    SpotDetailView(spot: spot, keeper: detail, paywall: $showPaywall)
+                }
+            }
+            // A spot or the planner starts with nothing pushed over it.
+            .id(showPlanner ? "planner" : shownSpot?.id.uuidString ?? "")
+            .environment(\.showsBesideList, true)
+        }
+        .navigationSplitViewStyle(.balanced)
+        .modifier(SpotUpdates(spots: spots))
+        // As in one column, but the list is always in view beside the forecast: wait only while
+        // the plans are already open or the planner is.
+        .task(id: spots.count) {
+            guard spots.count == 1, !entitlements.isPro,
+                  UserDefaults.standard.bool(forKey: WelcomeView.offerTrialKey) else { return }
+            try? await Task.sleep(for: .seconds(8))
+            while !Task.isCancelled, showPaywall || showPlanner {
+                try? await Task.sleep(for: .seconds(2))
+            }
+            guard !Task.isCancelled, !entitlements.isPro else { return }
+            UserDefaults.standard.set(false, forKey: WelcomeView.offerTrialKey)
+            showPaywall = true
+        }
+    }
+
+    /// The cards: a grid in one column, a single column beside the forecast in two, where the
+    /// spot shown beside them is marked.
+    private func cardList(marking shown: Spot?) -> some View {
+        ScrollView {
+            LazyVGrid(columns: [GridItem(.adaptive(minimum: 320, maximum: Theme.readableWidth), spacing: Theme.gap)],
+                      spacing: Theme.gap) {
+                ForEach(spots) { spot in
+                    Button {
+                        open(spot)
+                    } label: {
+                        SpotCard(spot: spot, isShown: spot.id == shown?.id)
+                    }
+                    .buttonStyle(.plain)
+                    .contextMenu {
+                        Button(role: .destructive) {
+                            delete(spot)
+                        } label: {
+                            Label("Delete", systemImage: "trash")
+                        }
+                    }
+                    .accessibilityAction(named: Text("Delete")) { delete(spot) }
+                }
+            }
+            .scrollTargetLayout()
+            .padding(.horizontal, 16)
+            .padding(.top, 8)
+            // The cards show WeatherKit readings (5.2.5). Outside the cards: each card is
+            // one button, and a link inside it could not be tapped on its own.
+            AppleWeatherAttribution()
+                .frame(maxWidth: Theme.readableWidth, alignment: .leading)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.horizontal, 20)
+                .padding(.vertical, 8)
+        }
+        .scrollPosition(id: $listTop)
+        .screenBackground()
+    }
+
+    @ToolbarContentBuilder private var toolbarItems: some ToolbarContent {
+        if !spots.isEmpty {
+            ToolbarItem(placement: .topBarLeading) {
+                Button(action: openPlanner) {
+                    Label("Planner", systemImage: "calendar")
+                }
+            }
+        }
+        ToolbarItem(placement: .primaryAction) {
+            Button(action: onAddSpot) {
+                Label("Add spot", systemImage: "plus")
+            }
+        }
+    }
+
+    /// The spot shown beside the list can be deleted from it: the forecast column moves on first,
+    /// and with the last spot gone the planner closes too.
+    private func delete(_ spot: Spot) {
+        pushTask?.cancel()
+        pendingPush = nil
+        if spot.id == shownSpot?.id { detail = SpotDetailState() }
+        if opened?.id == spot.id { opened = nil }
+        if spots.count <= 1 { showPlanner = false }
+        modelContext.delete(spot)
+    }
+}
+
+extension EnvironmentValues {
+    /// True in the forecast column beside the spot list, where the tab bar stays in view.
+    @Entry var showsBesideList = false
+}
+
+/// The fold of an unfolded iPhone Duo, which content should keep off when the phone is half open.
+enum Fold {
+    /// The middle of a fold running top to bottom, in the proxy's space; nil without one.
+    static func position(in proxy: GeometryProxy) -> CGFloat? {
+        guard #available(iOS 27.1, *),
+              let fold = proxy.reservedRegions(kind: .division, options: .includeInactive).first,
+              fold.frame.height > fold.frame.width else { return nil }
+        return fold.frame.midX
+    }
+}
+
+/// A spot added, removed or changed: the widgets and alerts follow.
+private struct SpotUpdates: ViewModifier {
+    let spots: [Spot]
+
+    func body(content: Content) -> some View {
+        content
+            .task(id: spots.map { "\($0.id)\($0.name)\($0.waterRaw)\($0.speciesRaw)\($0.waterTempC ?? -999)" }.joined()) {
+                try? await Task.sleep(for: .seconds(4))
+                guard !Task.isCancelled else { return }
+                await WidgetSnapshotWriter.update()
+                await BiteAlerts.reschedule()
+            }
     }
 }
 
@@ -148,6 +335,8 @@ private struct SpotSnapshot {
 /// One spot on the Forecast tab.
 private struct SpotCard: View {
     let spot: Spot
+    /// Its forecast is the one in the column beside the list.
+    var isShown = false
     @Environment(EntitlementManager.self) private var entitlements
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var snapshot = SpotSnapshot()
@@ -237,8 +426,14 @@ private struct SpotCard: View {
             }
         }
         .card()
+        .overlay {
+            if isShown {
+                RoundedRectangle(cornerRadius: Theme.cardRadius, style: .continuous).strokeBorder(Theme.accent, lineWidth: 2)
+            }
+        }
         .contentShape(.rect(cornerRadius: Theme.cardRadius))
         .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(isShown ? .isSelected : [])
         .task(id: "\(spot.waterRaw)|\(spot.speciesRaw)|\(spot.waterTempC ?? -999)|\(spot.timeZoneID ?? "")|\(lastPrefetch)") { await load() }
     }
 

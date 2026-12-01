@@ -25,7 +25,7 @@ targets:
       properties:
         keychain-access-groups: ["$(AppIdentifierPrefix)com.dautovri.bitecurve.shared"]
     scheme:
-      testTargets: [BiteWindowTests]
+      testTargets: [BiteWindowTests, BiteWindowUITests]
       storeKitConfiguration: BiteWindow.storekit
     preBuildScripts:
       - name: Block release builds on sample weather
@@ -47,8 +47,13 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         ITSAppUsesNonExemptEncryption: false
         UILaunchScreen: {}
+        # Portrait on phone-sized screens; the open iPhone Duo's inner screen turns every way.
+        # The app delegate narrows this per screen (ScreenRotation in BiteWindowApp.swift).
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+          - UIInterfaceOrientationPortraitUpsideDown
         UIBackgroundModes:
           - fetch
         BGTaskSchedulerPermittedIdentifiers:
@@ -111,3 +116,17 @@ targets:
         SWIFT_VERSION: "5.0"
         TEST_HOST: "$(BUILT_PRODUCTS_DIR)/BiteWindow.app/BiteWindow"
         BUNDLE_LOADER: "$(TEST_HOST)"
+  # The Forecast layout in the window the app gets (iPhone, and the iPhone Duo closed and open).
+  BiteWindowUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: BiteWindowUITests
+    dependencies:
+      - target: BiteWindow
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.dautovri.bitecurve.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "5.0"
+        TEST_TARGET_NAME: BiteWindow

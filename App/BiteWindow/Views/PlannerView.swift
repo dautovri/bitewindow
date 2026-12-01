@@ -12,6 +12,9 @@ struct PlannerView: View {
     @State private var loaded = false
     @State private var target: Target?
     @State private var showPaywall = false
+    /// Opens the Pro plans: the Forecast tab's sheet, which survives folding, when it passes one.
+    var paywall: Binding<Bool>? = nil
+    @Environment(\.showsBesideList) private var besideList
 
     static let horizonDays = 10
     static let freeDays = EntitlementManager.freeDays
@@ -27,6 +30,10 @@ struct PlannerView: View {
     private let gap: CGFloat = 6
 
     private var visibleDays: Int { entitlements.isPro ? Self.horizonDays : Self.freeDays }
+
+    private func presentPaywall() {
+        if let paywall { paywall.wrappedValue = true } else { showPaywall = true }
+    }
 
     /// The days in the header: calendar dates, starting with the phone's today. A spot in
     /// another time zone puts each of its days under the same calendar date (see `day(for:)`),
@@ -95,7 +102,7 @@ struct PlannerView: View {
                                 .frame(maxWidth: .infinity)
                         }
                         Button {
-                            showPaywall = true
+                            presentPaywall()
                         } label: {
                             Group {
                                 if lockedWeekend.isEmpty {
@@ -121,7 +128,8 @@ struct PlannerView: View {
         .screenBackground()
         .navigationTitle("Planner")
         .navigationBarTitleDisplayMode(.inline)
-        .toolbar(.hidden, for: .tabBar)
+        // Pushed over the list: full height. Beside the list (an unfolded iPhone Duo) the tab bar stays.
+        .toolbar(besideList ? .automatic : .hidden, for: .tabBar)
         .task(id: "\(lastPrefetch)|\(entitlements.isPro)|\(spots.map { "\($0.id)\($0.waterRaw)\($0.speciesRaw)\($0.waterTempC ?? -999)" }.joined())") {
             let inputs = await DayOutlooks.inputs(for: spots)
             rows = await DayOutlooks.compute(inputs, days: Self.horizonDays + 1)
@@ -129,9 +137,14 @@ struct PlannerView: View {
         }
         .navigationDestination(item: $target) { target in
             if let spot = spots.first(where: { $0.id == target.spotID }) {
-                SpotDetailView(spot: spot, initialDay: target.day)
+                SpotDetailView(spot: spot, initialDay: target.day, paywall: paywall)
             }
         }
+        // A spot deleted beside the list (an unfolded iPhone Duo) closes its pushed forecast.
+        .onChange(of: spots.map(\.id)) { _, ids in
+            if let target, !ids.contains(target.spotID) { self.target = nil }
+        }
+        // Only when the Forecast tab passes no sheet of its own.
         .sheet(isPresented: $showPaywall) { PaywallView() }
     }
 
@@ -193,7 +206,7 @@ struct PlannerView: View {
         let day = day(for: spot, column: offset)
         if isLocked(spot, column: offset) {
             Button {
-                showPaywall = true
+                presentPaywall()
             } label: {
                 let weekend = lockedWeekend.contains(offset)
                 Image(systemName: "lock.fill")

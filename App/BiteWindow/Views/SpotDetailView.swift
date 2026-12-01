@@ -14,17 +14,46 @@ private struct DaySummary: Identifiable {
     var weatherless: Bool { !points.contains { $0.hasWeather } }
 }
 
+/// What the spot screen shows besides the spot itself. The Forecast tab keeps one for the spot it
+/// opens, so the forecast, the chosen day and the scroll position survive folding or unfolding an
+/// iPhone Duo, which rebuilds the screen in one column or two.
+@MainActor
+@Observable
+final class SpotDetailState {
+    /// The spot it belongs to; a screen for another spot keeps its own state instead.
+    let spotID: UUID?
+    /// On screen at once when the screen is rebuilt, so the scroll position finds its card.
+    var forecast: Forecast?
+    var tide: TideStation?
+    /// The day the screen explains; nil means today.
+    var selectedDay: Date?
+    /// The card at the top of the screen.
+    var scrollAnchor: String?
+
+    init(spotID: UUID? = nil) {
+        self.spotID = spotID
+    }
+}
+
 struct SpotDetailView: View {
     @Bindable var spot: Spot
     /// The day to open on (from the planner); nil opens on today.
     var initialDay: Date? = nil
+    /// Holds the forecast, day and scroll position when the Forecast tab keeps them; nil keeps them here.
+    var keeper: SpotDetailState? = nil
+    /// Opens the Pro plans: the Forecast tab's sheet, which survives folding, when it passes one.
+    var paywall: Binding<Bool>? = nil
     @Environment(EntitlementManager.self) private var entitlements
+    @Environment(\.showsBesideList) private var besideList
     @Query(sort: \PressureSample.time) private var samples: [PressureSample]
-    @State private var forecast: Forecast?
-    @State private var tide: TideStation?
-    @State private var showPaywall = false
-    /// The day the screen explains; nil means today.
-    @State private var selectedDay: Date?
+    @State private var ownState = SpotDetailState()
+    @State private var ownPaywall = false
+    /// The kept state when it is this spot's, never another spot's forecast or tide.
+    private var state: SpotDetailState {
+        if let keeper, keeper.spotID == spot.id { keeper } else { ownState }
+    }
+    private var forecast: Forecast? { state.forecast }
+    private var tide: TideStation? { state.tide }
     /// Where the water temperature in the score comes from; set again when an estimate arrives,
     /// which also redraws the screen with it.
     @State private var waterReading: Spot.WaterReading?
@@ -132,6 +161,10 @@ struct SpotDetailView: View {
         }
     }
 
+    private func presentPaywall() {
+        if let paywall { paywall.wrappedValue = true } else { ownPaywall = true }
+    }
+
     private func timeRange(_ window: BiteWindow) -> String {
         "\(window.start.clock(in: spot.timeZone)) – \(window.end.clock(in: spot.timeZone))"
     }
@@ -191,34 +224,41 @@ struct SpotDetailView: View {
         let pressure = livePressure
         let days = computeDays(pressure: pressure)
         let today = days.first
-        let day = days.first { !$0.isLocked && $0.id == selectedDay } ?? today
+        let day = days.first { !$0.isLocked && $0.id == state.selectedDay } ?? today
         ScrollView {
             VStack(alignment: .leading, spacing: Theme.gap) {
                 statusBanner(livePressure: pressure != nil)
+                    .id("status")
 
                 if !days.isEmpty {
                     DayStrip(days: days.map { .init(date: $0.id, index: $0.window?.meanIndex, isLocked: $0.isLocked) },
                              selected: day?.id, timeZone: spot.timeZone) { tapped in
                         if tapped.isLocked {
-                            showPaywall = true
+                            presentPaywall()
                         } else {
-                            withAnimation(.snappy) { selectedDay = tapped.date }
+                            withAnimation(.snappy) { state.selectedDay = tapped.date }
                         }
                     }
                     .padding(.horizontal, -16)
+                    .id("days")
                 }
 
                 if let day {
                     let conditions = conditions(day)
                     heroCard(day, conditions)
+                        .id("hero")
                     conditionsCard(day, conditions)
+                        .id("conditions")
                     AppleWeatherAttribution()
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .padding(.horizontal, 4)
+                        .id("attribution")
                     if entitlements.isPro, let window = day.window {
                         FactorBreakdown(factors: factors(day, window, conditions)).card()
+                            .id("factors")
                     }
                     tideCard(day)
+                        .id("tide")
                     if CrossPromo.offersOnSpot(windowIndex: day.window?.meanIndex, launches: launchCount,
                                                didOnboard: didOnboard, done: houbyPromoDone) {
                         HoubySpotPromo {
@@ -227,47 +267,61 @@ struct SpotDetailView: View {
                         } onDismiss: {
                             withAnimation { houbyPromoDone = true }
                         }
+                        .id("promo")
                     }
                 }
 
                 recordCard
+                    .id("record")
                 spotCard
+                    .id("spot")
                 footer
+                    .id("footer")
             }
+            .scrollTargetLayout()
             .frame(maxWidth: Theme.readableWidth)
             .frame(maxWidth: .infinity)
             .padding(.horizontal, 16)
             .padding(.top, 8)
         }
+        .scrollPosition(id: Binding(get: { state.scrollAnchor }, set: { state.scrollAnchor = $0 }), anchor: .top)
         .screenBackground()
         .navigationTitle(spot.name)
         .navigationBarTitleDisplayMode(.inline)
-        // A pushed screen gets the full height; the tab bar comes back with the list.
-        .toolbar(.hidden, for: .tabBar)
+        // A pushed screen gets the full height; the tab bar comes back with the list. Beside the
+        // list (an unfolded iPhone Duo) nothing is pushed, so the tab bar stays.
+        .toolbar(besideList ? .automatic : .hidden, for: .tabBar)
         // Also when forecasts are downloaded again while this screen is open.
-        .task(id: lastPrefetch) {
+        // Also when the state is handed over (the Forecast tab starts keeping it).
+        .task(id: "\(lastPrefetch)|\(ObjectIdentifier(state).hashValue)") {
             // Saved forecast first, so the screen fills at once with weak or no signal.
-            if forecast == nil {
-                forecast = ForecastService.shared.cached(latitude: spot.latitude, longitude: spot.longitude)
+            if state.forecast == nil {
+                state.forecast = ForecastService.shared.cached(latitude: spot.latitude, longitude: spot.longitude)
             }
-            forecast = await ForecastService.shared.forecast(latitude: spot.latitude, longitude: spot.longitude)
+            let fresh = await ForecastService.shared.forecast(latitude: spot.latitude, longitude: spot.longitude)
+            // Closed meanwhile, perhaps because the spot was deleted beside the list: leave it alone.
+            guard !Task.isCancelled else { return }
+            state.forecast = fresh
             // In case this screen opened before the card on the Forecast tab had asked.
             await SpotTimeZone.resolveIfNeeded(spot)
         }
-        .task(id: spot.waterRaw) {
+        .task(id: "\(spot.waterRaw)|\(ObjectIdentifier(state).hashValue)") {
             // A water changed to another habitat cannot keep its fish.
             spot.alignSpeciesWithWater()
             waterReading = spot.waterReading
             await ForecastService.shared.waterEstimate(latitude: spot.latitude, longitude: spot.longitude, isSalt: isSalt)
+            guard !Task.isCancelled else { return }
             waterReading = spot.waterReading
-            guard isSalt, tide == nil else { return }
-            tide = await ForecastService.shared.tideStation(latitude: spot.latitude, longitude: spot.longitude)
+            guard isSalt, state.tide == nil else { return }
+            let station = await ForecastService.shared.tideStation(latitude: spot.latitude, longitude: spot.longitude)
+            guard !Task.isCancelled else { return }
+            state.tide = station
         }
         .onChange(of: spot.waterTempC) { waterReading = spot.waterReading }
         .onChange(of: waterText) { storeWaterTemperature(waterText) }
         .onAppear {
             waterText = waterTemperatureString()
-            if selectedDay == nil { selectedDay = initialDay }
+            if state.selectedDay == nil { state.selectedDay = initialDay }
         }
         .toolbar {
             if let day, let window = day.window {
@@ -291,7 +345,8 @@ struct SpotDetailView: View {
                 }
             }
         }
-        .sheet(isPresented: $showPaywall) { PaywallView() }
+        // Only when the Forecast tab passes no sheet of its own.
+        .sheet(isPresented: $ownPaywall) { PaywallView() }
         .appStoreOverlay(isPresented: $showHouby) { CrossPromo.overlayConfiguration }
     }
 
@@ -429,7 +484,7 @@ struct SpotDetailView: View {
                     .contentTransition(.numericText())
             } else {
                 Button {
-                    showPaywall = true
+                    presentPaywall()
                 } label: {
                     Image(systemName: "lock.fill")
                         .font(.footnote.weight(.semibold))
@@ -458,7 +513,7 @@ struct SpotDetailView: View {
             }
         } else {
             Button {
-                showPaywall = true
+                presentPaywall()
             } label: {
                 BiteCurveChart(points: [], window: day.window, sunrise: conditions.sunrise, sunset: conditions.sunset,
                                domain: day.id...dayEnd, timeZone: spot.timeZone)

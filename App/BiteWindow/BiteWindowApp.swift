@@ -38,6 +38,41 @@ final class AppDelegate: NSObject, UIApplicationDelegate {
         MainActor.assumeIsolated { NotificationHandler.install() }
         return true
     }
+
+    func application(_ application: UIApplication, supportedInterfaceOrientationsFor window: UIWindow?) -> UIInterfaceOrientationMask {
+        MainActor.assumeIsolated {
+            // Asked without a window (early at launch): the screen the app's scene is on.
+            let scene = window?.windowScene ?? application.connectedScenes.lazy.compactMap { $0 as? UIWindowScene }.first
+            guard let screen = scene?.screen else { return .portrait }
+            return ScreenRotation.orientations(forScreen: screen.bounds.size)
+        }
+    }
+}
+
+/// Portrait on a phone-sized screen, as the app always was. A screen as big as a small tablet
+/// (the inner screen of an unfolded iPhone Duo) turns with the device, so the app fills it.
+enum ScreenRotation {
+    /// The short side, in points, from which a screen turns: the Duo's outer screen is 466,
+    /// its inner screen 669, the largest iPhone 440.
+    static let minimumShortSide: CGFloat = 600
+
+    static func orientations(forScreen size: CGSize) -> UIInterfaceOrientationMask {
+        #if DEBUG
+        // `-BCTurnAnyScreen YES` turns on a phone too: an iPhone Pro Max on its side is a
+        // regular-width window, so UI tests can switch between one column and two, as folding does.
+        if UserDefaults.standard.bool(forKey: "BCTurnAnyScreen") { return .allButUpsideDown }
+        #endif
+        return min(size.width, size.height) >= minimumShortSide ? .all : .portrait
+    }
+
+    /// Has UIKit read the orientations again, after the app moved to the other screen.
+    @MainActor static func refresh() {
+        for case let scene as UIWindowScene in UIApplication.shared.connectedScenes {
+            for window in scene.windows {
+                window.rootViewController?.setNeedsUpdateOfSupportedInterfaceOrientations()
+            }
+        }
+    }
 }
 
 /// Keeps every spot's forecast saved on the device for use without signal.
@@ -201,6 +236,8 @@ struct RootView: View {
                 OfflineStore.scheduleBackgroundRefresh()
             }
         }
+        // Folding or unfolding an iPhone Duo moves the app to the other screen, which may turn.
+        .onGeometryChange(for: CGSize.self) { $0.size } action: { _ in ScreenRotation.refresh() }
         // Buying or losing Pro changes how many days alerts and widgets cover.
         .onChange(of: entitlements.isPro) {
             Task {
@@ -241,6 +278,12 @@ extension RootView {
     /// `-BCSeedSpots YES` fills an empty install with three sample spots and a
     /// short trip log, for screenshots and UI checks. Debug builds only.
     func seedSampleSpotsIfAsked() {
+        // `-BCFreshStore YES` empties the store first, so UI tests always start from the samples.
+        if UserDefaults.standard.bool(forKey: "BCFreshStore") {
+            try? modelContext.delete(model: Trip.self)
+            try? modelContext.delete(model: Spot.self)
+            try? modelContext.save()
+        }
         guard UserDefaults.standard.bool(forKey: "BCSeedSpots"),
               ((try? modelContext.fetchCount(FetchDescriptor<Spot>())) ?? 0) == 0 else { return }
         let minnetonka = Spot(name: "Lake Minnetonka", latitude: 44.933, longitude: -93.563)
