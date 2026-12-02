@@ -480,6 +480,7 @@ private struct TripHistoryCard: View {
                     Text("Forecast \(Int(index.rounded())) · \(BiteScale.label(index))")
                     ShareLink(item: TripShare(day: trip.startedAt, timeZone: trip.spot?.timeZone ?? .current, index: index,
                                               catches: trip.catchCount, hours: trip.hours),
+                              message: Text(verbatim: Legal.shareURL.absoluteString),
                               preview: SharePreview(Text(verbatim: "BiteCurve"))) {
                         Image(systemName: "square.and.arrow.up")
                             .frame(minWidth: 44, minHeight: 32)

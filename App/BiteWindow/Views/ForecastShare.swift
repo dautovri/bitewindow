@@ -90,6 +90,7 @@ struct ForecastShareCard: View {
                     .font(.caption.weight(.medium))
                     .foregroundStyle(.secondary)
             }
+            ShareBrandLine()
         }
         .padding(24)
         .frame(width: 380, alignment: .leading)
@@ -169,10 +170,21 @@ struct TripShareCard: View {
                     .font(.caption.weight(.medium))
                     .foregroundStyle(.secondary)
             }
+            ShareBrandLine()
         }
         .padding(24)
         .frame(width: 380, alignment: .leading)
         .foregroundStyle(.white)
         .background(Color(red: 0.027, green: 0.067, blue: 0.102))
+    }
+}
+
+/// The quiet last line of both pictures: where the app is, for whoever receives one.
+private struct ShareBrandLine: View {
+    var body: some View {
+        Text(verbatim: "BiteCurve · \(Legal.shortStoreLink)")
+            .font(.caption2)
+            .foregroundStyle(.tertiary)
+            .environment(\.layoutDirection, .leftToRight)
     }
 }

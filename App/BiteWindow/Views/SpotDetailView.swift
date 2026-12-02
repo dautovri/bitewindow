@@ -327,7 +327,7 @@ struct SpotDetailView: View {
             if let day, let window = day.window {
                 ToolbarItem(placement: .primaryAction) {
                     let share = ForecastShare(spotName: spot.name, day: day.id, window: window, timeZone: spot.timeZone)
-                    ShareLink(item: share, preview: SharePreview(Text(verbatim: spot.name), image: shareThumbnail ?? Image(systemName: "fish.fill"))) {
+                    ShareLink(item: share, message: Text(verbatim: Legal.shareURL.absoluteString), preview: SharePreview(Text(verbatim: spot.name), image: shareThumbnail ?? Image(systemName: "fish.fill"))) {
                         Label("Share", systemImage: "square.and.arrow.up")
                     }
                     // Drawn once per day shown, not on every redraw of the screen.

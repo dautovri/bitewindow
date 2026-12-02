@@ -6,6 +6,7 @@ struct SettingsView: View {
     @Environment(EntitlementManager.self) private var entitlements
     @Environment(PressureSampler.self) private var sampler
     @State private var showPaywall = false
+    @State private var showOfferCode = false
     /// Sampling itself is started and stopped by `RootView`, which observes the same key.
     @AppStorage(PressureSampler.enabledKey) private var livePressure = false
     @AppStorage(ForecastService.lastPrefetchKey) private var lastPrefetch = 0.0
@@ -168,6 +169,14 @@ struct SettingsView: View {
                 .listRowBackground(Theme.card)
 
                 Section {
+                    Link("Rate BiteCurve", destination: Legal.writeReview)
+                    Link("Send Feedback", destination: Legal.feedbackMail)
+                    // An App Store offer code unlocks Pro like a purchase; EntitlementManager refreshes after.
+                    Button("Redeem Offer Code") { showOfferCode = true }
+                }
+                .listRowBackground(Theme.card)
+
+                Section {
                     Link("Support", destination: Legal.support)
                     Link("Privacy Policy", destination: Legal.privacy)
                     Link("Terms of Use", destination: Legal.terms)
@@ -180,6 +189,9 @@ struct SettingsView: View {
             .tint(Theme.accent)
             .navigationTitle("Settings")
             .sheet(isPresented: $showPaywall) { PaywallView() }
+            .offerCodeRedemption(isPresented: $showOfferCode) { _ in
+                Task { await entitlements.refresh() }
+            }
             .appStoreOverlay(isPresented: $showHouby) { CrossPromo.overlayConfiguration }
         }
     }
@@ -417,6 +429,31 @@ struct HowItWorksView: View {
 /// Legal pages linked from Settings and the paywall. The same privacy URL goes
 /// in App Store Connect; terms are Apple's standard EULA.
 enum Legal {
+    static let appStoreID = "6834430484"
+    /// The App Store page with a campaign token, sent along with shared pictures.
+    static let shareURL = URL(string: "https://apps.apple.com/app/id\(appStoreID)?pt=127464313&ct=share")!
+    /// The short form printed on the shared pictures.
+    static let shortStoreLink = "apps.apple.com/app/id\(appStoreID)"
+    static let writeReview = URL(string: "https://apps.apple.com/app/id\(appStoreID)?action=write-review")!
+    static let feedbackAddress = "dautovri@outlook.com"
+
+    /// A mail the user sends from Mail: the app and OS versions and nothing else.
+    @MainActor
+    static var feedbackMail: URL {
+        let info = Bundle.main.infoDictionary
+        let version = "\(info?["CFBundleShortVersionString"] as? String ?? "–") (\(info?["CFBundleVersion"] as? String ?? "–"))"
+        var components = URLComponents()
+        components.scheme = "mailto"
+        components.path = feedbackAddress
+        components.queryItems = [
+            URLQueryItem(name: "subject", value: "BiteCurve feedback"),
+            URLQueryItem(name: "body", value: "\n\n—\nBiteCurve \(version)\n\(UIDevice.current.systemName) \(UIDevice.current.systemVersion)"),
+        ]
+        // URLComponents leaves "+" alone, which Mail reads as a space.
+        components.percentEncodedQuery = components.percentEncodedQuery?.replacingOccurrences(of: "+", with: "%2B")
+        return components.url!
+    }
+
     static let support = URL(string: "https://apps.dautov.dev/bitecurve/")!
     static let privacy = URL(string: "https://apps.dautov.dev/bitecurve/privacy/")!
     static let terms = URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!
