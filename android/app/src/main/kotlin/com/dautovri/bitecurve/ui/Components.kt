@@ -545,10 +545,10 @@ fun DayStrip(days: List<StripDay>, selected: Double?, zone: ZoneId, onTap: (Stri
     // Where each day sits, and one highlight under them that glides to the selected one.
     val places = remember { mutableStateMapOf<Double, Rect>() }
     val highlight = remember { Highlight() }
-    val glide = remember(selected) {
+    val (from, glide) = remember(selected) {
         // Taken up from wherever the highlight is, also in the middle of a glide.
-        highlight.from = highlight.shown
-        Animatable(if (highlight.from != null && Motion.enabled) 0f else 1f)
+        val from = highlight.shown
+        from to Animatable(if (from != null && Motion.enabled) 0f else 1f)
     }
     LaunchedEffect(glide) { if (glide.value < 1f) glide.animateTo(1f, Motion.spec(Motion.SELECT)) }
     Row(
@@ -558,7 +558,7 @@ fun DayStrip(days: List<StripDay>, selected: Double?, zone: ZoneId, onTap: (Stri
                 highlight.shown = null
                 return@drawBehind
             }
-            val at = highlight.from?.takeIf { glide.value < 1f }?.let { lerp(it, target, glide.value) } ?: target
+            val at = from?.takeIf { glide.value < 1f }?.let { lerp(it, target, glide.value) } ?: target
             highlight.shown = at
             val radius = 16.dp.toPx()
             val line = 1.5.dp.toPx()
@@ -611,10 +611,9 @@ fun DayStrip(days: List<StripDay>, selected: Double?, zone: ZoneId, onTap: (Stri
     }
 }
 
-/** The day strip's highlight as last drawn, and where its current glide started. */
+/** The day strip's highlight as last drawn. */
 private class Highlight {
     var shown: Rect? = null
-    var from: Rect? = null
 }
 
 /** Today's best window as a coloured pill. */
