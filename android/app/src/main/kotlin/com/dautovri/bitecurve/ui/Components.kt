@@ -1,9 +1,9 @@
 package com.dautovri.bitecurve.ui
 
 import android.content.Context
+import androidx.compose.animation.core.Animatable
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -48,6 +48,9 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.mutableStateMapOf
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -57,6 +60,7 @@ import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.geometry.lerp
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
@@ -68,6 +72,8 @@ import androidx.compose.ui.graphics.drawscope.clipRect
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.addPathNodes
+import androidx.compose.ui.layout.onPlaced
+import androidx.compose.ui.layout.positionInParent
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
@@ -84,6 +90,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.unit.toSize
 import com.dautovri.bitecurve.R
 import com.dautovri.bitecurve.core.BiteWindow
 import com.dautovri.bitecurve.core.ScorePoint
@@ -103,11 +110,13 @@ private const val dialSweep = 270f
 /**
  * An open 270° dial filled to the index, like a marine gauge, with a tick at 12 o'clock for the
  * neutral 50: an arc that passes the tick is above average without reading the number. `null`
- * draws the empty dial. Drawn the same way in every language.
+ * draws the empty dial. Drawn the same way in every language. With an `entranceKey` the arc fills
+ * once, the first time there is a value; the number is there from the start.
  */
 @Composable
-fun IndexGauge(index: Double?, size: Dp = 44.dp) {
+fun IndexGauge(index: Double?, size: Dp = 44.dp, entranceKey: String? = null) {
     val colors = Theme.colors
+    val fill = rememberEntrance(entranceKey, Motion.SWEEP, ready = index != null)
     val color = colors.bite(index)
     val label = stringResource(R.string.bite_index)
     val value = index?.let { stringResource(R.string.x_of_100, it.roundToInt()) } ?: stringResource(R.string.not_available)
@@ -122,7 +131,7 @@ fun IndexGauge(index: Double?, size: Dp = 44.dp) {
             val corner = Offset(line / 2, line / 2)
             val stroke = Stroke(line, cap = StrokeCap.Round)
             drawArc(colors.secondaryText.copy(alpha = 0.18f), 135f, dialSweep, false, corner, arc, style = stroke)
-            val sweep = (max(0.0, min(100.0, index ?: 0.0)) / 100 * dialSweep).toFloat()
+            val sweep = (max(0.0, min(100.0, index ?: 0.0)) / 100 * dialSweep).toFloat() * fill.value
             if (sweep > 0) drawArc(color, 135f, sweep, false, corner, arc, style = stroke)
             // The neutral 50, at the top of the dial, cut out of the arc so an arc that ends
             // right at 50 does not hide it.
@@ -250,14 +259,16 @@ private fun pathThrough(points: List<Offset>): Path = Path().apply {
 /**
  * One day's bite curve with night shaded, the best window marked and a line at the current
  * time. With no points it draws the day's frame only (the free tier shows that, never a
- * made-up curve); `domain` then gives the day.
+ * made-up curve); `domain` then gives the day. With an `entranceKey` the curve draws itself
+ * once, along the time axis (left to right in every language, as the axis runs).
  */
 @Composable
 fun BiteCurveChart(
     points: List<ScorePoint>, window: BiteWindow?, sunrise: Double?, sunset: Double?,
-    zone: ZoneId, modifier: Modifier = Modifier, domain: ClosedFloatingPointRange<Double>? = null,
+    zone: ZoneId, modifier: Modifier = Modifier, domain: ClosedFloatingPointRange<Double>? = null, entranceKey: String? = null,
 ) {
     val colors = Theme.colors
+    val drawn = rememberEntrance(entranceKey, Motion.SWEEP, ready = points.size >= 2)
     val color = colors.bite(window?.meanIndex)
     val context = LocalContext.current
     val measurer = rememberTextMeasurer()
@@ -291,8 +302,11 @@ fun BiteCurveChart(
                     lineTo(line.first().x, plot.bottom)
                     close()
                 }
-                drawPath(area, Brush.verticalGradient(listOf(color.copy(alpha = 0.32f), color.copy(alpha = 0.02f)), plot.top, plot.bottom))
-                drawPath(pathThrough(line), color, style = Stroke(2.5.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
+                val p = drawn.value
+                clipRect(plot.left, plot.top, plot.left + plot.width * p, plot.bottom) {
+                    drawPath(area, Brush.verticalGradient(listOf(color.copy(alpha = 0.32f), color.copy(alpha = 0.02f)), plot.top, plot.bottom), alpha = p)
+                    drawPath(pathThrough(line), color, style = Stroke(2.5.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
+                }
             }
             drawLine(
                 colors.secondaryText.copy(alpha = 0.5f), Offset(plot.left, y(50.0)), Offset(plot.right, y(50.0)),
@@ -528,7 +542,30 @@ fun DayStrip(days: List<StripDay>, selected: Double?, zone: ZoneId, onTap: (Stri
     val colors = Theme.colors
     val best = days.mapNotNull { it.index }.maxOrNull()
     val pro = stringResource(R.string.bitecurve_pro)
-    Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+    // Where each day sits, and one highlight under them that glides to the selected one.
+    val places = remember { mutableStateMapOf<Double, Rect>() }
+    val highlight = remember { Highlight() }
+    val glide = remember(selected) {
+        // Taken up from wherever the highlight is, also in the middle of a glide.
+        highlight.from = highlight.shown
+        Animatable(if (highlight.from != null && Motion.enabled) 0f else 1f)
+    }
+    LaunchedEffect(glide) { if (glide.value < 1f) glide.animateTo(1f, Motion.spec(Motion.SELECT)) }
+    Row(
+        Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp).drawBehind {
+            val target = places[selected] ?: return@drawBehind
+            val at = highlight.from?.takeIf { glide.value < 1f }?.let { lerp(it, target, glide.value) } ?: target
+            highlight.shown = at
+            val radius = 16.dp.toPx()
+            val line = 1.5.dp.toPx()
+            drawRoundRect(colors.accent.copy(alpha = 0.14f), at.topLeft, at.size, CornerRadius(radius))
+            drawRoundRect(
+                colors.accent, at.topLeft + Offset(line / 2, line / 2), Size(at.width - line, at.height - line),
+                CornerRadius(radius - line / 2), style = Stroke(line),
+            )
+        },
+        horizontalArrangement = Arrangement.spacedBy(4.dp),
+    ) {
         for (day in days) {
             val isSelected = day.date == selected
             val shape = RoundedCornerShape(16.dp)
@@ -536,9 +573,8 @@ fun DayStrip(days: List<StripDay>, selected: Double?, zone: ZoneId, onTap: (Stri
             val state = if (day.isLocked) pro else day.index?.let { "${it.roundToInt()}" } ?: "–"
             Column(
                 Modifier
+                    .onPlaced { places[day.date] = Rect(it.positionInParent(), it.size.toSize()) }
                     .clip(shape)
-                    .background(if (isSelected) colors.accent.copy(alpha = 0.14f) else Color.Transparent)
-                    .then(if (isSelected) Modifier.border(1.5.dp, colors.accent, shape) else Modifier)
                     .clickable { onTap(day) }
                     .widthIn(min = 56.dp)
                     .padding(horizontal = 4.dp, vertical = 8.dp)
@@ -569,6 +605,12 @@ fun DayStrip(days: List<StripDay>, selected: Double?, zone: ZoneId, onTap: (Stri
             }
         }
     }
+}
+
+/** The day strip's highlight as last drawn, and where its current glide started. */
+private class Highlight {
+    var shown: Rect? = null
+    var from: Rect? = null
 }
 
 /** Today's best window as a coloured pill. */

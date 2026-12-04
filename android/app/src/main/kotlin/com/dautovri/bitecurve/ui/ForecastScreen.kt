@@ -47,6 +47,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.CustomAccessibilityAction
@@ -115,6 +116,9 @@ fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onSettings: ()
     val alertsOn by app.prefs.alertsEnabled.collectAsStateWithLifecycle()
     var alertsPromptAnswered by remember { mutableStateOf(app.prefs.alertsPromptAnswered) }
     val spots = data.spots
+    // The cards fade and rise once, when the list first shows. One clock for all of them, so a
+    // card scrolled to later is simply there.
+    val entrance = rememberEntrance("home", Motion.ENTER, ready = spots.isNotEmpty())
 
     // A spot added, removed or changed: the alerts follow.
     LaunchedEffect(spots.joinToString { "${it.id}${it.name}${it.waterRaw}${it.speciesRaw}${it.waterTempC}" }) {
@@ -163,7 +167,11 @@ fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onSettings: ()
                     }
                 }
                 items(spots, key = { it.id }) { spot ->
-                    SpotCard(spot, isPro, onOpen = { onOpen(spot) }, onDelete = { app.store.deleteSpot(spot.id) })
+                    val rising = Modifier.graphicsLayer {
+                        alpha = entrance.value
+                        translationY = (1 - entrance.value) * Motion.RISE_DP.dp.toPx()
+                    }
+                    SpotCard(spot, isPro, onOpen = { onOpen(spot) }, onDelete = { app.store.deleteSpot(spot.id) }, modifier = rising)
                 }
                 // The cards show Apple Weather data: its mark and legal link.
                 item(key = "attribution") {
@@ -177,7 +185,7 @@ fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onSettings: ()
 /** One spot on the Forecast tab. */
 @OptIn(ExperimentalFoundationApi::class, ExperimentalLayoutApi::class)
 @Composable
-private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onDelete: () -> Unit) {
+private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onDelete: () -> Unit, modifier: Modifier = Modifier) {
     val app = app()
     val context = LocalContext.current
     val colors = Theme.colors
@@ -213,7 +221,7 @@ private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onDelete: (
     }
 
     val delete = stringResource(R.string.delete)
-    Box(Modifier.widthIn(max = Theme.readableWidth)) {
+    Box(modifier.widthIn(max = Theme.readableWidth)) {
         BiteCard(
             Modifier
                 .clip(RoundedCornerShape(Theme.cardRadius))
@@ -229,7 +237,7 @@ private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onDelete: (
                             Text("${spot.species.label(context)} · ${spot.water.label(context)}", style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)
                         }
                     }
-                    IndexGauge(snapshot.today?.meanIndex, 60.dp)
+                    IndexGauge(snapshot.today?.meanIndex, 60.dp, entranceKey = "home:${spot.id}")
                 }
 
                 // The verdict first: today's window, with the day's shape (Pro) or tomorrow (free) beside it.

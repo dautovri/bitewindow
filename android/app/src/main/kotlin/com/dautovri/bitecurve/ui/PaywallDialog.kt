@@ -8,9 +8,11 @@ import android.icu.text.MeasureFormat
 import android.icu.util.Measure
 import android.icu.util.MeasureUnit
 import android.net.Uri
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
@@ -53,6 +55,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
@@ -60,6 +64,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.lerp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -298,17 +303,19 @@ fun PaywallDialog(context: PaywallContext, onDismiss: () -> Unit) {
 private fun OfferCard(offer: OfferView, isSelected: Boolean, onSelect: () -> Unit) {
     val colors = Theme.colors
     val shape = RoundedCornerShape(Theme.cardRadius)
+    // 0 not chosen, 1 chosen; the border and the check ease between the two.
+    val chosen by animateFloatAsState(if (isSelected) 1f else 0f, Motion.spec(Motion.SELECT), label = "plan")
     Row(
         Modifier.fillMaxWidth().clip(shape).background(colors.card)
-            .border(if (isSelected) 2.dp else 1.dp, if (isSelected) colors.accent else colors.stroke, shape)
+            .border(lerp(1.dp, 2.dp, chosen), lerp(colors.stroke, colors.accent, chosen), shape)
             .selectable(isSelected, role = Role.RadioButton, onClick = onSelect)
             .padding(horizontal = 14.dp, vertical = 14.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        Icon(
-            if (isSelected) Icons.Filled.RadioButtonChecked else Icons.Filled.RadioButtonUnchecked, null,
-            tint = if (isSelected) colors.accent else colors.secondaryText,
-        )
+        Box {
+            Icon(Icons.Filled.RadioButtonUnchecked, null, Modifier.graphicsLayer { alpha = 1 - chosen }, tint = colors.secondaryText)
+            Icon(Icons.Filled.RadioButtonChecked, null, Modifier.graphicsLayer { alpha = chosen }, tint = colors.accent)
+        }
         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(offer.title, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold, color = colors.primaryText)

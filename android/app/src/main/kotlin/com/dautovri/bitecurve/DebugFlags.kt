@@ -29,6 +29,7 @@ import com.dautovri.bitecurve.data.nowSeconds
  * - `BCHoubyAnyWindow`: any window counts as good for the one-time Houby card.
  * - `BCNight` (`yes`, `no`, `system`): the app's own light or dark mode, Android 12 and later. Android
  *   remembers it: send `system` when done.
+ * - `BCReduceMotion`: the app's animations off, as with the system's "remove animations".
  * - `BCFontScale` (float): the text size inside the app, for this process only.
  */
 object DebugFlags {
@@ -37,6 +38,8 @@ object DebugFlags {
     var samplePlans = false
         private set
     var fontScale: Float? = null
+        private set
+    var reduceMotion = false
         private set
 
     fun apply(app: BiteCurveApp, intent: Intent?) {
@@ -47,6 +50,7 @@ object DebugFlags {
         if (extras.containsKey("BCSisterApp")) com.dautovri.bitecurve.ui.SisterApp.debugForceLive = extras.getBoolean("BCSisterApp")
         if (extras.containsKey("BCHoubyAnyWindow")) com.dautovri.bitecurve.ui.SisterApp.debugAnyWindow = extras.getBoolean("BCHoubyAnyWindow")
         if (extras.containsKey("BCSamplePlans")) samplePlans = extras.getBoolean("BCSamplePlans")
+        if (extras.containsKey("BCReduceMotion")) reduceMotion = extras.getBoolean("BCReduceMotion")
         if (extras.containsKey("BCFontScale")) fontScale = extras.getFloat("BCFontScale").takeIf { it > 0 }
         if (Build.VERSION.SDK_INT >= 31) extras.getString("BCNight")?.let {
             val mode = when (it) {

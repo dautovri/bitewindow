@@ -246,7 +246,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                                 val window = day.window
                                 if (window != null) {
                                     Row(Modifier.semantics(mergeDescendants = true) {}, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-                                        IndexGauge(window.meanIndex, 76.dp)
+                                        IndexGauge(window.meanIndex, 76.dp, entranceKey = "dial:${spot.id}")
                                         Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                                             Text(stringResource(R.string.best_window), style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)
                                             Text(
@@ -268,7 +268,10 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                                 val dayEnd = startOfDay(day.date + 3600, zone, 1)
                                 // Today's curve is free: it shows what the index is made of. Other days' curves and the tide curve are Pro.
                                 if (isPro || isToday) {
-                                    BiteCurveChart(day.points, day.window, conditions.sunrise, conditions.sunset, zone, Modifier.height(190.dp))
+                                    BiteCurveChart(
+                                        day.points, day.window, conditions.sunrise, conditions.sunset, zone, Modifier.height(190.dp),
+                                        entranceKey = "curve:${spot.id}",
+                                    )
                                     val station = tide
                                     if (isPro && spot.isSalt && station != null) {
                                         val samples = remember(station, day.date) { station.curve(day.date, dayEnd) }

@@ -2,10 +2,12 @@ package com.dautovri.bitecurve.ui
 
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.LocalIndication
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -270,14 +272,16 @@ private fun CatchButtons(count: Int, onCatch: () -> Unit, onTakeBack: () -> Unit
     val colors = Theme.colors
     val haptics = LocalHapticFeedback.current
     val shape = RoundedCornerShape(Theme.wellRadius)
+    val pressed = remember { MutableInteractionSource() }
+    val roll = remember { RollMemory() }
     fun buzzing(action: () -> Unit) {
         haptics.performHapticFeedback(HapticFeedbackType.LongPress)
         action()
     }
     val catchButton: @Composable (Modifier) -> Unit = { modifier ->
         Row(
-            modifier.heightIn(min = 64.dp).clip(shape).background(colors.accent)
-                .clickable(enabled = count < 500, role = Role.Button) { buzzing(onCatch) }
+            modifier.heightIn(min = 64.dp).pressScale(pressed).clip(shape).background(colors.accent)
+                .clickable(pressed, LocalIndication.current, enabled = count < 500, role = Role.Button) { buzzing(onCatch) }
                 .padding(horizontal = 16.dp, vertical = 8.dp),
             verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
         ) {
@@ -287,7 +291,8 @@ private fun CatchButtons(count: Int, onCatch: () -> Unit, onTakeBack: () -> Unit
             val large = LocalDensity.current.fontScale >= 1.5f
             val style = MaterialTheme.typography.titleLarge
             Text(
-                stringResource(R.string.fish_caught_x, count), Modifier.weight(1f, fill = false), style = style, fontWeight = FontWeight.Bold, color = colors.onSolid,
+                stringResource(R.string.fish_caught_x, count), Modifier.weight(1f, fill = false).rollingDigits(count, roll, colors.onSolid),
+                style = style, fontWeight = FontWeight.Bold, color = colors.onSolid, onTextLayout = { roll.layout = it },
                 maxLines = if (large) Int.MAX_VALUE else 1,
                 autoSize = if (large) null else TextAutoSize.StepBased(minFontSize = style.fontSize * 0.7f, maxFontSize = style.fontSize),
             )
