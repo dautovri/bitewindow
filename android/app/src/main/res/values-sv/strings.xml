@@ -259,4 +259,9 @@
     <string name="weather_service_unavailable_saved_x">Vädertjänsten är inte tillgänglig — prognos sparad %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Inga tidvattendata här. Tidvattenfaktorn är en uppskattning utifrån månfasen.</string>
     <string name="moon_phase_estimate">Uppskattning utifrån månfasen</string>
+    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
+    <string name="more_from_the_developer">Mer från utvecklaren</string>
+    <string name="sister_app_tagline">Svampprognos för skogarna nära dig</string>
+    <string name="sister_app_open_hint">Öppnar Houby på Google Play</string>
+    <string name="sister_app_hide">Dölj</string>
 </resources>

@@ -259,4 +259,9 @@
     <string name="weather_service_unavailable_saved_x">Сервис погоды недоступен — прогноз сохранён %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Здесь нет данных о приливах. Фактор прилива оценивается по фазе луны.</string>
     <string name="moon_phase_estimate">Оценка по фазе луны</string>
+    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
+    <string name="more_from_the_developer">Другие приложения разработчика</string>
+    <string name="sister_app_tagline">Грибной прогноз для лесов рядом с вами</string>
+    <string name="sister_app_open_hint">Открывает Houby в Google Play</string>
+    <string name="sister_app_hide">Скрыть</string>
 </resources>

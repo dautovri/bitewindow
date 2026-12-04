@@ -259,4 +259,9 @@
     <string name="weather_service_unavailable_saved_x">天气服务不可用 — 已保存的预报（%1$s）</string>
     <string name="no_tide_data_here_moon_estimate">此处没有潮汐数据。潮汐因素是根据月相估算的。</string>
     <string name="moon_phase_estimate">根据月相估算</string>
+    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
+    <string name="more_from_the_developer">同一开发者的更多应用</string>
+    <string name="sister_app_tagline">你附近森林的蘑菇预报</string>
+    <string name="sister_app_open_hint">在 Google Play 中打开 Houby</string>
+    <string name="sister_app_hide">隐藏</string>
 </resources>

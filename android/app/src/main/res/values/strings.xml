@@ -261,4 +261,9 @@
     <string name="weather_service_unavailable_saved_x">Weather service unavailable — forecast saved %1$s</string>
     <string name="no_tide_data_here_moon_estimate">No tide data here. The tide factor is a moon-phase estimate.</string>
     <string name="moon_phase_estimate">Moon-phase estimate</string>
+    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
+    <string name="more_from_the_developer">More from the developer</string>
+    <string name="sister_app_tagline">Mushroom forecast for forests near you</string>
+    <string name="sister_app_open_hint">Opens Houby on Google Play</string>
+    <string name="sister_app_hide">Hide</string>
 </resources>

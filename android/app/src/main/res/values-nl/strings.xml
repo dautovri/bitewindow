@@ -259,4 +259,9 @@
     <string name="weather_service_unavailable_saved_x">Weerdienst niet beschikbaar — voorspelling opgeslagen %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Hier zijn geen getijdengegevens. De getijdenfactor is een schatting op basis van de maanfase.</string>
     <string name="moon_phase_estimate">Schatting op basis van de maanfase</string>
+    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
+    <string name="more_from_the_developer">Meer van de ontwikkelaar</string>
+    <string name="sister_app_tagline">Paddenstoelenverwachting voor bossen bij jou in de buurt</string>
+    <string name="sister_app_open_hint">Opent Houby in Google Play</string>
+    <string name="sister_app_hide">Verberg</string>
 </resources>

@@ -259,4 +259,9 @@
     <string name="weather_service_unavailable_saved_x">날씨 서비스를 사용할 수 없음 — 저장된 예보 (%1$s)</string>
     <string name="no_tide_data_here_moon_estimate">이곳에는 조석 데이터가 없습니다. 조석 요인은 달의 위상으로 추정한 값입니다.</string>
     <string name="moon_phase_estimate">달의 위상으로 추정</string>
+    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
+    <string name="more_from_the_developer">같은 개발자의 앱</string>
+    <string name="sister_app_tagline">가까운 숲의 버섯 예보</string>
+    <string name="sister_app_open_hint">Google Play에서 Houby를 엽니다</string>
+    <string name="sister_app_hide">숨기기</string>
 </resources>

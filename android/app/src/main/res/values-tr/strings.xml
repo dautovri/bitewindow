@@ -259,4 +259,9 @@
     <string name="weather_service_unavailable_saved_x">Hava durumu hizmeti kullanılamıyor — tahmin kaydedildi: %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Burada gelgit verisi yok. Gelgit etkeni ay evresinden yapılan bir tahmindir.</string>
     <string name="moon_phase_estimate">Ay evresinden tahmin</string>
+    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
+    <string name="more_from_the_developer">Geliştiricinin diğer uygulamaları</string>
+    <string name="sister_app_tagline">Yakınınızdaki ormanlar için mantar tahmini</string>
+    <string name="sister_app_open_hint">Houby\'yi Google Play\'de açar</string>
+    <string name="sister_app_hide">Gizle</string>
 </resources>

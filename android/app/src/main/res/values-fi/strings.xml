@@ -259,4 +259,9 @@
     <string name="weather_service_unavailable_saved_x">Sääpalvelu ei ole käytettävissä — ennuste tallennettu %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Täällä ei ole vuorovesitietoja. Vuorovesitekijä on kuun vaiheeseen perustuva arvio.</string>
     <string name="moon_phase_estimate">Arvio kuun vaiheesta</string>
+    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
+    <string name="more_from_the_developer">Lisää samalta kehittäjältä</string>
+    <string name="sister_app_tagline">Sieniennuste lähimetsiisi</string>
+    <string name="sister_app_open_hint">Avaa Houbyn Google Playssa</string>
+    <string name="sister_app_hide">Piilota</string>
 </resources>

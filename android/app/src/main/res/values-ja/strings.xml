@@ -259,4 +259,9 @@
     <string name="weather_service_unavailable_saved_x">天気サービスを利用できません — 保存済みの予報（%1$s）</string>
     <string name="no_tide_data_here_moon_estimate">この場所には潮汐データがありません。潮の要素は月相からの推定です。</string>
     <string name="moon_phase_estimate">月相からの推定</string>
+    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
+    <string name="more_from_the_developer">同じデベロッパのアプリ</string>
+    <string name="sister_app_tagline">近くの森のキノコ予報</string>
+    <string name="sister_app_open_hint">Google Play で Houby を開きます</string>
+    <string name="sister_app_hide">非表示</string>
 </resources>

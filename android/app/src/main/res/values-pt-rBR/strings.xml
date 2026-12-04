@@ -259,4 +259,9 @@
     <string name="weather_service_unavailable_saved_x">Serviço de meteorologia indisponível — previsão salva %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Não há dados de maré aqui. O fator maré é uma estimativa pela fase da lua.</string>
     <string name="moon_phase_estimate">Estimativa pela fase da lua</string>
+    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
+    <string name="more_from_the_developer">Mais do desenvolvedor</string>
+    <string name="sister_app_tagline">Previsão de cogumelos para as florestas perto de você</string>
+    <string name="sister_app_open_hint">Abre o Houby no Google Play</string>
+    <string name="sister_app_hide">Ocultar</string>
 </resources>

@@ -259,4 +259,9 @@
     <string name="weather_service_unavailable_saved_x">Service météo indisponible — prévision enregistrée %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Pas de données de marée ici. Le facteur marée est une estimation d’après la phase de la lune.</string>
     <string name="moon_phase_estimate">Estimation d’après la lune</string>
+    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
+    <string name="more_from_the_developer">Du même développeur</string>
+    <string name="sister_app_tagline">Prévisions champignons pour les forêts près de chez vous</string>
+    <string name="sister_app_open_hint">Ouvre Houby sur Google Play</string>
+    <string name="sister_app_hide">Masquer</string>
 </resources>

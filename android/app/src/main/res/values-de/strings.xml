@@ -259,4 +259,9 @@
     <string name="weather_service_unavailable_saved_x">Wetterdienst nicht erreichbar — Vorhersage gespeichert %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Hier gibt es keine Gezeitendaten. Der Gezeitenfaktor ist eine Schätzung aus der Mondphase.</string>
     <string name="moon_phase_estimate">Schätzung aus der Mondphase</string>
+    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
+    <string name="more_from_the_developer">Mehr vom Entwickler</string>
+    <string name="sister_app_tagline">Pilzprognose für Wälder in deiner Nähe</string>
+    <string name="sister_app_open_hint">Öffnet Houby bei Google Play</string>
+    <string name="sister_app_hide">Ausblenden</string>
 </resources>

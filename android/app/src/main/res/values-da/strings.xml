@@ -259,4 +259,9 @@
     <string name="weather_service_unavailable_saved_x">Vejrtjenesten er utilgængelig — prognose gemt %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Ingen tidevandsdata her. Tidevandsfaktoren er et skøn ud fra månefasen.</string>
     <string name="moon_phase_estimate">Skøn ud fra månefasen</string>
+    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
+    <string name="more_from_the_developer">Mere fra udvikleren</string>
+    <string name="sister_app_tagline">Svampeprognose for skovene nær dig</string>
+    <string name="sister_app_open_hint">Åbner Houby i Google Play</string>
+    <string name="sister_app_hide">Skjul</string>
 </resources>

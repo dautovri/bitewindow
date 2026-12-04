@@ -259,4 +259,9 @@
     <string name="weather_service_unavailable_saved_x">Serwis pogodowy niedostępny — prognoza zapisana %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Brak danych o pływach w tym miejscu. Czynnik pływów to szacunek na podstawie fazy księżyca.</string>
     <string name="moon_phase_estimate">Szacunek z fazy księżyca</string>
+    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
+    <string name="more_from_the_developer">Więcej od twórcy</string>
+    <string name="sister_app_tagline">Prognoza grzybowa dla lasów w Twojej okolicy</string>
+    <string name="sister_app_open_hint">Otwiera Houby w Google Play</string>
+    <string name="sister_app_hide">Ukryj</string>
 </resources>
