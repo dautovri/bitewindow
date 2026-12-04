@@ -46,6 +46,11 @@ class Prefs(context: Context) {
     fun recordReviewPrompt(version: String, at: Double) =
         store.edit().putString("reviewLastVersion", version).putLong("reviewLastPromptAt", at.toLong()).apply()
 
+    /** Set by the welcome screen: offer the Pro trial once, after the first spot has a forecast. */
+    var offerTrialAfterFirstSpot: Boolean
+        get() = store.getBoolean("offerTrialAfterFirstSpot", false)
+        set(value) = store.edit().putBoolean("offerTrialAfterFirstSpot", value).apply()
+
     /** The card on the Forecast tab that offers bite alerts was answered, either way. */
     var alertsPromptAnswered: Boolean
         get() = store.getBoolean("alertsPromptAnswered", false)

@@ -50,6 +50,7 @@ import com.dautovri.bitecurve.ui.PlannerScreen
 import com.dautovri.bitecurve.ui.SettingsScreen
 import com.dautovri.bitecurve.ui.SpotDetailScreen
 import com.dautovri.bitecurve.ui.Theme
+import com.dautovri.bitecurve.ui.TrialOfferEffect
 import com.dautovri.bitecurve.ui.WelcomeChoice
 import com.dautovri.bitecurve.ui.WelcomeScreen
 import kotlinx.coroutines.launch
@@ -113,8 +114,15 @@ private fun Root() {
 
     BackHandler(stack.isNotEmpty()) { stack.removeAt(stack.lastIndex) }
 
+    val data by app.store.data.collectAsStateWithLifecycle()
+    TrialOfferEffect(data.spots.size, listInFront = !(showWelcome && !didOnboard) && tab == 0 && stack.isEmpty() && paywall == null) {
+        paywall = PaywallContext.GENERAL
+    }
+
     if (showWelcome && !didOnboard) {
         WelcomeScreen { choice ->
+            // The trial is offered once, after the first forecast has been seen.
+            app.prefs.offerTrialAfterFirstSpot = true
             app.prefs.setDidOnboard(true)
             showWelcome = false
             when (choice) {
