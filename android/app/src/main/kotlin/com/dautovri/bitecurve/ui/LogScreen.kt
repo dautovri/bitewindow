@@ -386,7 +386,7 @@ private fun ForecastCheckCard(summary: Scorecard.Summary) {
                     Row(Modifier.clearAndSetSemantics { contentDescription = label; stateDescription = state }, verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                                Box(Modifier.size(8.dp).background(color, CircleShape))
+                                BiteShape(sample)
                                 Text(label, style = MaterialTheme.typography.bodyMedium, color = colors.primaryText, maxLines = 2)
                             }
                             // The bar is the catch rate, so a forecast that holds reads as a staircase.
@@ -448,7 +448,7 @@ private fun TripHistoryCard(trip: Trip, spot: Spot?, onDelete: () -> Unit) {
                     Text("${dateAndTime(context, trip.startedAt, zone)} · ${durationHours(trip.hours)}", style = MaterialTheme.typography.bodySmall, color = colors.secondaryText)
                     trip.forecastIndex?.let { index ->
                         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                            Box(Modifier.size(8.dp).background(colors.bite(index), CircleShape))
+                            BiteShape(index)
                             Text(stringResource(R.string.forecast_x_x, index.roundToInt(), biteLabel(context, index)), style = MaterialTheme.typography.bodySmall, color = colors.secondaryText)
                         }
                     }

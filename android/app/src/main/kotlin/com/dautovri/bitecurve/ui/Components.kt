@@ -16,6 +16,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -23,6 +24,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Air
 import androidx.compose.material.icons.filled.ArrowDownward
@@ -49,7 +51,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
@@ -92,7 +96,14 @@ import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
 
-/** Ring filled to the index, with the number in the middle. `null` draws an empty ring. */
+/** The dial covers three quarters of the circle, open at the bottom. */
+private const val dialSweep = 270f
+
+/**
+ * An open 270° dial filled to the index, like a marine gauge, with a tick at 12 o'clock for the
+ * neutral 50: an arc that passes the tick is above average without reading the number. `null`
+ * draws the empty dial. Drawn the same way in every language.
+ */
 @Composable
 fun IndexGauge(index: Double?, size: Dp = 44.dp) {
     val colors = Theme.colors
@@ -104,17 +115,101 @@ fun IndexGauge(index: Double?, size: Dp = 44.dp) {
         contentAlignment = Alignment.Center,
     ) {
         Canvas(Modifier.fillMaxSize()) {
-            val line = max(3.dp.toPx(), this.size.minDimension * 0.11f)
-            val inset = line / 2
+            val diameter = this.size.minDimension
+            val line = max(3.dp.toPx(), diameter * 0.1f)
             val arc = Size(this.size.width - line, this.size.height - line)
-            drawArc(colors.secondaryText.copy(alpha = 0.18f), 0f, 360f, false, Offset(inset, inset), arc, style = Stroke(line))
-            val sweep = (max(0.0, min(100.0, index ?: 0.0)) / 100 * 360).toFloat()
-            if (sweep > 0) drawArc(color, -90f, sweep, false, Offset(inset, inset), arc, style = Stroke(line, cap = StrokeCap.Round))
+            val corner = Offset(line / 2, line / 2)
+            val stroke = Stroke(line, cap = StrokeCap.Round)
+            drawArc(colors.secondaryText.copy(alpha = 0.18f), 135f, dialSweep, false, corner, arc, style = stroke)
+            val sweep = (max(0.0, min(100.0, index ?: 0.0)) / 100 * dialSweep).toFloat()
+            if (sweep > 0) drawArc(color, 135f, sweep, false, corner, arc, style = stroke)
+            // The neutral 50, at the top of the dial, cut out of the arc so an arc that ends
+            // right at 50 does not hide it.
+            val width = max(1.5.dp.toPx(), diameter * 0.035f)
+            val gap = max(1.5.dp.toPx(), diameter * 0.03f)
+            val height = line + max(3.dp.toPx(), diameter * 0.06f)
+            val top = line / 2 - height / 2
+            fun capsule(tint: Color, w: Float) = drawRoundRect(tint, Offset(center.x - w / 2, top), Size(w, height), CornerRadius(w / 2))
+            capsule(colors.card, width + 2 * gap)
+            capsule(colors.primaryText.copy(alpha = 0.7f), width)
         }
         Text(
-            index?.let { "${it.roundToInt()}" } ?: "–",
-            fontSize = (size.value * 0.36f).sp, fontWeight = FontWeight.Bold, color = colors.primaryText, maxLines = 1,
+            index?.let { "${it.roundToInt()}" } ?: "–", Modifier.offset(y = size * 0.03f),
+            fontSize = (size.value * 0.34f).sp, fontWeight = FontWeight.Bold, color = colors.primaryText, maxLines = 1,
         )
+    }
+}
+
+/** A shape per step, so the scale reads without colour: diamond, circle, triangle, ring. */
+@Composable
+fun BiteShape(index: Double, size: Dp = 8.dp, tint: Color = Theme.colors.bite(index)) {
+    val band = BiteBand.of(index)
+    Canvas(Modifier.size(size)) {
+        val s = this.size.minDimension
+        when (band) {
+            BiteBand.STRONG -> drawPath(pathThrough(listOf(Offset(s / 2, 0f), Offset(s, s / 2), Offset(s / 2, s), Offset(0f, s / 2))).apply { close() }, tint)
+            BiteBand.ABOVE -> drawCircle(tint, s / 2)
+            BiteBand.BELOW -> drawPath(pathThrough(listOf(Offset(s / 2, s * 0.05f), Offset(s, s * 0.93f), Offset(0f, s * 0.93f))).apply { close() }, tint)
+            BiteBand.SLOW -> drawCircle(tint, s * 0.39f, style = Stroke(s * 0.2f))
+        }
+    }
+}
+
+/** How a score tile is drawn for a step. */
+enum class TileStyle { SOLID, OUTLINED, DASHED, FLAT }
+
+fun tileStyle(index: Double): TileStyle = when (BiteBand.of(index)) {
+    BiteBand.STRONG -> TileStyle.SOLID
+    BiteBand.ABOVE -> TileStyle.OUTLINED
+    BiteBand.BELOW -> TileStyle.DASHED
+    BiteBand.SLOW -> TileStyle.FLAT
+}
+
+/**
+ * A score as a tile: solid for a strong bite, outlined for above average, dashed for below,
+ * flat for slow, with the step's shape beside the number. Used where many scores sit side by
+ * side (day strip, planner), so they read without colour and without rings.
+ */
+@Composable
+fun ScoreTile(index: Double, width: Dp = 46.dp, height: Dp = 40.dp, showsShape: Boolean = true) {
+    val colors = Theme.colors
+    val color = colors.bite(index)
+    val style = tileStyle(index)
+    val content = when (style) {
+        TileStyle.SOLID -> colors.onSolid
+        TileStyle.FLAT -> colors.secondaryText
+        else -> color
+    }
+    val fill = when (style) {
+        TileStyle.SOLID -> color
+        TileStyle.OUTLINED -> color.copy(alpha = 0.14f)
+        TileStyle.DASHED -> color.copy(alpha = 0.12f)
+        TileStyle.FLAT -> colors.well
+    }
+    val radius = 10.dp
+    Box(
+        Modifier.size(width, height).background(fill, RoundedCornerShape(radius)).drawBehind {
+            val line = when (style) {
+                TileStyle.OUTLINED -> 1.5.dp.toPx()
+                TileStyle.DASHED -> 1.25.dp.toPx()
+                else -> return@drawBehind
+            }
+            val dash = if (style == TileStyle.DASHED) PathEffect.dashPathEffect(floatArrayOf(4.dp.toPx(), 3.dp.toPx())) else null
+            drawRoundRect(
+                color, Offset(line / 2, line / 2), Size(size.width - line, size.height - line),
+                CornerRadius(radius.toPx() - line / 2), style = Stroke(line, pathEffect = dash),
+            )
+        },
+        contentAlignment = Alignment.Center,
+    ) {
+        Row(Modifier.padding(horizontal = 2.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(3.dp)) {
+            if (showsShape) BiteShape(index, 7.dp, content)
+            // Shrinks rather than being cut off at large text sizes.
+            Text(
+                "${index.roundToInt()}", Modifier.weight(1f, fill = false), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Bold, color = content,
+                maxLines = 1, softWrap = false, autoSize = TextAutoSize.StepBased(minFontSize = 9.sp, maxFontSize = 16.sp),
+            )
+        }
     }
 }
 
@@ -440,14 +535,21 @@ fun DayStrip(days: List<StripDay>, selected: Double?, zone: ZoneId, onTap: (Stri
                 Text(weekdayShort(day.date, zone), style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.SemiBold, color = if (isSelected) colors.accent else colors.secondaryText, maxLines = 1)
                 Text(dayOfMonth(day.date, zone), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Bold, color = colors.primaryText)
                 if (day.isLocked) {
-                    Box(Modifier.size(36.dp), contentAlignment = Alignment.Center) {
+                    Box(Modifier.size(42.dp, 34.dp), contentAlignment = Alignment.Center) {
                         Canvas(Modifier.fillMaxSize()) {
-                            drawCircle(colors.secondaryText.copy(alpha = 0.3f), style = Stroke(1.5.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(3.dp.toPx(), 3.dp.toPx()))))
+                            drawRoundRect(
+                                colors.secondaryText.copy(alpha = 0.3f), cornerRadius = CornerRadius(10.dp.toPx()),
+                                style = Stroke(1.5.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(3.dp.toPx(), 3.dp.toPx()))),
+                            )
                         }
                         Icon(Icons.Filled.Lock, null, Modifier.size(14.dp), tint = colors.secondaryText)
                     }
+                } else if (day.index != null) {
+                    ScoreTile(day.index, 42.dp, 34.dp, showsShape = false)
                 } else {
-                    IndexGauge(day.index, 36.dp)
+                    Box(Modifier.size(42.dp, 34.dp).background(colors.well, RoundedCornerShape(10.dp)), contentAlignment = Alignment.Center) {
+                        Text("–", color = colors.secondaryText)
+                    }
                 }
                 // The best day in view.
                 Box(Modifier.size(5.dp).background(if (day.index != null && day.index == best) colors.bite(day.index) else Color.Transparent, CircleShape))

@@ -570,7 +570,7 @@ private fun SpotPill(name: String, index: Double?, onClick: () -> Unit) {
         Modifier.clip(CircleShape).background(colors.card.copy(alpha = 0.94f)).border(1.dp, colors.stroke, CircleShape).clickable(onClick = onClick).padding(horizontal = 12.dp, vertical = 7.dp),
         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp),
     ) {
-        if (index != null) Box(Modifier.size(8.dp).background(colors.bite(index), CircleShape))
+        if (index != null) BiteShape(index)
         Text(name, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Medium, color = colors.primaryText, maxLines = 1)
         if (index != null) Text("${index.roundToInt()}", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Bold, color = colors.bite(index))
     }

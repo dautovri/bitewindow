@@ -209,20 +209,21 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
                                                 }
 
                                                 d != null && index != null -> {
-                                                    val color = colors.bite(index)
                                                     val isBest = best?.let { it.first.id == spot.id && it.second.date == d.date } ?: false
                                                     val description = "${spot.name}, ${fullDay(d.date, spot.zone)}"
                                                     val state = "${index.roundToInt()}, ${biteLabel(context, index)}"
                                                     Box(
-                                                        Modifier.size(cell).clip(shape)
-                                                            // Strong days are solid; the rest are tinted, so the eye lands on the best ones.
-                                                            .background(if (BiteBand.of(index) == BiteBand.STRONG) color else color.copy(alpha = 0.16f))
+                                                        Modifier.size(cell)
                                                             .then(if (isBest) Modifier.border(2.dp, colors.primaryText, shape) else Modifier)
+                                                            .clip(shape)
                                                             .clickable { onOpen(spot, d.date) }
                                                             .clearAndSetSemantics { contentDescription = description; stateDescription = state },
                                                         contentAlignment = Alignment.Center,
                                                     ) {
-                                                        Text("${index.roundToInt()}", style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Bold, color = if (BiteBand.of(index) == BiteBand.STRONG) Color.White else color)
+                                                        // Solid, outlined, dashed or flat by step, with its shape: readable without colour.
+                                                        // Inside the best day's outline, a little smaller.
+                                                        val inset = if (isBest) 8.dp else 0.dp
+                                                        ScoreTile(index, cell - inset, cell - inset)
                                                     }
                                                 }
 
@@ -239,7 +240,7 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
                     Row(Modifier.padding(horizontal = 4.dp).horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         for (sample in listOf(70.0, 57.0, 42.0, 20.0)) {
                             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
-                                Box(Modifier.size(8.dp).background(colors.bite(sample), CircleShape))
+                                BiteShape(sample)
                                 Text(biteLabel(context, sample), style = MaterialTheme.typography.labelSmall, color = colors.secondaryText, maxLines = 1)
                             }
                         }
@@ -258,7 +259,7 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
                     if (!isPro) {
                         if (weekendLooksStrong) {
                             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
-                                Box(Modifier.size(9.dp).background(colors.bite(65.0), CircleShape))
+                                BiteShape(65.0, 9.dp)
                                 Spacer(Modifier.width(8.dp))
                                 Text(stringResource(R.string.a_strong_bite_is_forecast_this_weekend), style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, color = colors.bite(65.0))
                             }
