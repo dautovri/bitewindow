@@ -33,6 +33,7 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
@@ -107,6 +108,7 @@ import com.dautovri.bitecurve.core.TideStation
 import com.dautovri.bitecurve.core.WaterType
 import com.dautovri.bitecurve.data.ForecastService
 import com.dautovri.bitecurve.data.Spot
+import com.dautovri.bitecurve.data.SpotWater
 import com.dautovri.bitecurve.data.WaterReading
 import com.dautovri.bitecurve.data.nowSeconds
 import com.dautovri.bitecurve.data.startOfDay
@@ -147,8 +149,8 @@ private suspend fun search(context: Context, query: String): List<Place> = withC
     runCatching { places(Geocoder(context, Locale.getDefault()).getFromLocationName(query, 5)) }.getOrDefault(emptyList())
 }
 
-/** What the geocoder knows about the crosshair: a name to suggest and the country. */
-private class Suggestion(val name: String? = null, val regionCode: String? = null)
+/** What is known about the crosshair: a name to suggest, the country, and the water the map shows. */
+private data class Suggestion(val name: String? = null, val regionCode: String? = null, val water: SpotWater = SpotWater())
 
 @Suppress("DEPRECATION")
 private suspend fun lookup(context: Context, latitude: Double, longitude: Double): Suggestion =
@@ -423,11 +425,13 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (
                             onPaywall(PaywallContext.SPOTS)
                         } else if (at != null && !lookingUp) {
                             focus.clearFocus()
-                            // The place's name and country; the sheet opens after three seconds
-                            // at most, with or without an answer.
+                            // The water there, read from the map as it is now; then the place's
+                            // name and country. The sheet opens after three seconds at most,
+                            // with or without an answer.
+                            val water = map?.let { waterAt(it, context.resources.displayMetrics.density, at) } ?: SpotWater()
                             lookingUp = true
                             scope.launch {
-                                suggestion = lookup(context, at.latitude, at.longitude)
+                                suggestion = lookup(context, at.latitude, at.longitude).copy(water = water)
                                 lookingUp = false
                                 pending = at
                             }
@@ -498,19 +502,23 @@ private fun outlook(spot: Spot, tide: TideStation?, service: ForecastService): S
     return SpotOutlook(reading, ranked)
 }
 
-/** Name, water and fish for a new spot. Android's geocoder cannot tell a lake from the sea, so the water is asked. */
+/** Name, water and fish for a new spot, filled in from what the map shows at the point. */
 @Composable
 private fun AddSpotDialog(suggestion: Suggestion, onDismiss: () -> Unit, onSave: (String, WaterType, Species) -> Unit) {
     val context = LocalContext.current
     val region = suggestion.regionCode ?: Locale.getDefault().country
-    var name by remember { mutableStateOf(suggestion.name ?: "") }
-    var water by remember { mutableStateOf(WaterType.WARM_FRESHWATER) }
-    var species by remember { mutableStateOf(Species.defaultSpecies(region, WaterType.WARM_FRESHWATER)) }
+    var name by remember { mutableStateOf((suggestion.water.name ?: suggestion.name ?: "").take(60)) }
+    val found = suggestion.water.water ?: WaterType.WARM_FRESHWATER
+    var water by remember { mutableStateOf(found) }
+    var species by remember { mutableStateOf(Species.defaultSpecies(region, found)) }
     AlertDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.name_this_spot)) },
         text = {
-            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                if (suggestion.water.looksLikeLand) {
+                    Text(stringResource(R.string.no_lake_river_or_sea_was_found_at_this_point_mov))
+                }
                 OutlinedTextField(
                     name, { name = it.take(60) }, label = { Text(stringResource(R.string.name)) }, singleLine = true,
                     keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Words),
