@@ -237,7 +237,16 @@ private fun ActiveTripCard(trip: Trip, data: StoreData) {
             PlannedQuestion(trip.planned) { answer -> app.store.updateTrip(trip.id) { it.copy(planned = answer) } }
             // Secondary and set apart, so a bumped thumb never ends the trip.
             OutlinedButton(
-                { TripRecorder.end(app, trip.id) },
+                {
+                    TripRecorder.end(app, trip.id)
+                    val activity = context.activity()
+                    // After the card has moved to the history, never over a running trip;
+                    // checked right before asking.
+                    if (activity != null) app.scope.launch {
+                        delay(800)
+                        ReviewPrompt.askIfDue(app, activity, trip.id)
+                    }
+                },
                 Modifier.fillMaxWidth().padding(top = 4.dp).heightIn(min = 52.dp),
                 colors = ButtonDefaults.outlinedButtonColors(contentColor = colors.secondaryText),
             ) {

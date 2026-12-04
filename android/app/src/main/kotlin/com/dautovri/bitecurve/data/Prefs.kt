@@ -39,6 +39,13 @@ class Prefs(context: Context) {
         get() = store.getString("scheduledAlerts", null) ?: "[]"
         set(value) = store.edit().putString("scheduledAlerts", value).apply()
 
+    /** The version and time of the last rating request (see `ReviewPrompt`). */
+    val reviewLastVersion: String? get() = store.getString("reviewLastVersion", null)
+    val reviewLastPromptAt: Double get() = store.getLong("reviewLastPromptAt", 0).toDouble()
+
+    fun recordReviewPrompt(version: String, at: Double) =
+        store.edit().putString("reviewLastVersion", version).putLong("reviewLastPromptAt", at.toLong()).apply()
+
     /** The card on the Forecast tab that offers bite alerts was answered, either way. */
     var alertsPromptAnswered: Boolean
         get() = store.getBoolean("alertsPromptAnswered", false)

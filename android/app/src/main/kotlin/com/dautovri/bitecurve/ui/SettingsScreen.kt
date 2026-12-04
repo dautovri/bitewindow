@@ -218,6 +218,15 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
                 }
 
                 Section {
+                    LinkRow(stringResource(R.string.rate_bitecurve)) { StoreLinks.rate(context) }
+                    Hairline()
+                    LinkRow(stringResource(R.string.send_feedback)) { StoreLinks.sendFeedback(context) }
+                    Hairline()
+                    // A Play promo code unlocks Pro like a purchase; it is picked up when the app comes forward again.
+                    LinkRow(stringResource(R.string.redeem_offer_code)) { open(context, StoreLinks.redeem) }
+                }
+
+                Section {
                     LinkRow(stringResource(R.string.support)) { open(context, Legal.support) }
                     Hairline()
                     LinkRow(stringResource(R.string.privacy_policy)) { open(context, Legal.privacy) }

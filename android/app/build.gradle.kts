@@ -83,6 +83,7 @@ dependencies {
     implementation(libs.maplibre)
     implementation(libs.work.runtime)
     implementation(libs.billing)
+    implementation(libs.play.review)
 
     testImplementation(libs.junit)
     testImplementation(libs.coroutines.test)
