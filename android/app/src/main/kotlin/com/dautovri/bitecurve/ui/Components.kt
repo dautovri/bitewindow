@@ -553,7 +553,11 @@ fun DayStrip(days: List<StripDay>, selected: Double?, zone: ZoneId, onTap: (Stri
     LaunchedEffect(glide) { if (glide.value < 1f) glide.animateTo(1f, Motion.spec(Motion.SELECT)) }
     Row(
         Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp).drawBehind {
-            val target = places[selected] ?: return@drawBehind
+            val target = places[selected]
+            if (target == null) {
+                highlight.shown = null
+                return@drawBehind
+            }
             val at = highlight.from?.takeIf { glide.value < 1f }?.let { lerp(it, target, glide.value) } ?: target
             highlight.shown = at
             val radius = 16.dp.toPx()

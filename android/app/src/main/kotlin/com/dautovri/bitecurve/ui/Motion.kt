@@ -10,6 +10,7 @@ import androidx.compose.foundation.interaction.InteractionSource
 import androidx.compose.foundation.interaction.PressInteraction
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.State
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
@@ -148,9 +149,10 @@ fun Modifier.rollingDigits(count: Int, memory: RollMemory, color: Color): Modifi
     val change = remember(count) {
         val before = memory.count
         val from = memory.layout?.takeIf { before != null && before != count && Motion.enabled }
-        memory.count = count
         from to (before != null && count > before)
     }
+    // Only once the new count is really on screen, also if a composition is thrown away.
+    SideEffect { memory.count = count }
     val (from, up) = change
     val progress = remember(count) { Animatable(if (from == null) 1f else 0f) }
     LaunchedEffect(progress) { if (progress.value < 1f) progress.animateTo(1f, Motion.spec(Motion.ROLL)) }
@@ -172,12 +174,16 @@ fun Modifier.rollingDigits(count: Int, memory: RollMemory, color: Color): Modifi
         val height = newBox.height
         clipRect(newBox.left, newBox.top, newBox.right, newBox.bottom, ClipOp.Difference) { this@drawWithContent.drawContent() }
         clipRect(newBox.left, newBox.top, newBox.right, newBox.bottom) {
-            translate(top = way * (1 - p) * height) { this@drawWithContent.drawContent() }
-        }
-        val dx = newBox.center.x - oldBox.center.x
-        clipRect(minOf(newBox.left, oldBox.left + dx), newBox.top, maxOf(newBox.right, oldBox.right + dx), newBox.bottom) {
-            translate(dx, newBox.top - oldBox.top - way * p * height) {
-                clipRect(oldBox.left, oldBox.top, oldBox.right, oldBox.bottom) { drawText(from, color = color, alpha = 1 - p) }
+            // Clipped again once moved: on a wrapped label the line above or below must not slide in.
+            translate(top = way * (1 - p) * height) {
+                clipRect(newBox.left, newBox.top, newBox.right, newBox.bottom) { this@drawWithContent.drawContent() }
+            }
+            // The old digits leave through the same slot. Wider ones (10 back to 9) would not fit
+            // it and would run over the words beside it, so then only the new ones roll in.
+            if (oldBox.width <= newBox.width + 1f) {
+                translate(newBox.center.x - oldBox.center.x, newBox.top - oldBox.top - way * p * height) {
+                    clipRect(oldBox.left, oldBox.top, oldBox.right, oldBox.bottom) { drawText(from, color = color, alpha = 1 - p) }
+                }
             }
         }
     }
