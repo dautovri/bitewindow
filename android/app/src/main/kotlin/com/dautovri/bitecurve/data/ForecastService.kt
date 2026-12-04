@@ -18,8 +18,10 @@ import kotlinx.coroutines.withContext
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
 import okhttp3.Request
+import okhttp3.RequestBody.Companion.toRequestBody
 import java.io.File
 import java.time.Instant
 import java.util.concurrent.ConcurrentHashMap
@@ -146,6 +148,19 @@ class ForecastService(
             client.newCall(request).execute().use { Answer(it.code, it.body.string(), it.header("x-cache") == "stale") }
         } catch (e: Exception) {
             Log.i("BiteCurve", "GET /$path failed: ${e.message}")
+            null
+        }
+    }
+
+    /** One POST of a JSON body; the worker's status, or null when it could not be reached. */
+    suspend fun post(path: String, body: String): Int? = withContext(Dispatchers.IO) {
+        val url = "${baseUrl().trimEnd('/')}/$path".toHttpUrlOrNull() ?: return@withContext null
+        try {
+            // As bytes, so the header is exactly `application/json`.
+            val request = Request.Builder().url(url).post(body.toByteArray().toRequestBody("application/json".toMediaType())).build()
+            client.newCall(request).execute().use { it.code }
+        } catch (e: Exception) {
+            Log.i("BiteCurve", "POST /$path failed: ${e.message}")
             null
         }
     }

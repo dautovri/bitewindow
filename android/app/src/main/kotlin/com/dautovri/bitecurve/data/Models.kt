@@ -86,9 +86,9 @@ data class Trip(
     val bandHours: List<Double>? = null,
     val bandCatches: List<Int>? = null,
     val forecastIndex: Double? = null,
-    /** What a later refit of the factor weights needs from this trip. Stays on the device. */
+    /** What a later refit of the factor weights needs from this trip. Leaves the phone only under opt-in sharing. */
     val fitRecord: TripFitRecord? = null,
-    /** When this trip was sent under opt-in sharing (not built on Android yet). */
+    /** When this trip was sent under opt-in sharing (see `TripSharing`); null while it was not. */
     val sharedAt: Double? = null,
     /**
      * Whether the angler chose this time because of the forecast, as they answered on the

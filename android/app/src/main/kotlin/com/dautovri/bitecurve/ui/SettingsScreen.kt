@@ -77,6 +77,9 @@ import com.dautovri.bitecurve.R
 import com.dautovri.bitecurve.alerts.BiteAlerts
 import com.dautovri.bitecurve.billing.Entitlements
 import com.android.billingclient.api.ProductDetails
+import androidx.compose.material3.AlertDialog
+import androidx.compose.foundation.layout.heightIn
+import com.dautovri.bitecurve.data.TripSharing
 import kotlinx.coroutines.launch
 import java.time.Period
 import java.util.Locale
@@ -97,6 +100,10 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
     var alertsDenied by remember { mutableStateOf(false) }
     var downloading by remember { mutableStateOf(false) }
     var downloadResult by remember { mutableStateOf<String?>(null) }
+    val data by app.store.data.collectAsStateWithLifecycle()
+    val sharingOn by app.prefs.sharingEnabled.collectAsStateWithLifecycle()
+    val deletingShared by app.sharing.deleting.collectAsStateWithLifecycle()
+    val deleteFailed by app.sharing.deleteFailed.collectAsStateWithLifecycle()
 
     val turnOnAlerts = rememberTurnOnAlerts { on -> alertsDenied = !on }
 
@@ -173,6 +180,44 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
                             }
                         }
                     }
+                }
+
+                val shared = TripSharing.sharedCount(data.trips)
+                Section(
+                    footer = stringResource(R.string.off_unless_you_switch_it_on_helps_tune_the_forec) + " " + stringResource(R.string.trips_already_in_your_log_are_sent_too),
+                ) {
+                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                        Text(stringResource(R.string.share_my_catches), Modifier.weight(1f), color = colors.primaryText)
+                        Switch(sharingOn, { on ->
+                            app.prefs.setSharingEnabled(on)
+                            if (on) app.scope.launch { app.sharing.sendPending() }
+                        }, enabled = !deletingShared)
+                    }
+                    if (sharingOn || deletingShared || shared > 0) {
+                        Hairline()
+                        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                            Text(stringResource(R.string.trips_shared), Modifier.weight(1f), color = colors.primaryText)
+                            Text("$shared", color = colors.secondaryText)
+                        }
+                        Hairline()
+                        Row(
+                            Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).clickable(enabled = !deletingShared) {
+                                // In the app's scope: leaving Settings must not stop the deletion.
+                                app.scope.launch { app.sharing.deleteShared() }
+                            }.heightIn(min = 40.dp),
+                            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        ) {
+                            if (deletingShared) CircularProgressIndicator(Modifier.size(20.dp), strokeWidth = 2.dp)
+                            Text(stringResource(R.string.delete_what_i_shared), color = if (deletingShared) colors.secondaryText else MaterialTheme.colorScheme.error)
+                        }
+                    }
+                }
+                if (deleteFailed) {
+                    AlertDialog(
+                        onDismissRequest = { app.sharing.dismissFailure() },
+                        text = { Text(stringResource(R.string.could_not_reach_the_server_nothing_was_deleted)) },
+                        confirmButton = { TextButton({ app.sharing.dismissFailure() }) { Text(stringResource(R.string.ok)) } },
+                    )
                 }
 
                 Section(

@@ -31,7 +31,7 @@ object TripRecorder {
     /**
      * Ends the trip at `finish` and stores what the model expected for it, so the trip can train
      * the personal catch rate later; with timed fish, also the forecast-check record and the
-     * on-device fit record. Runs in the app's own scope: leaving the screen must not lose it.
+     * fit record (sent only under opt-in sharing, see `TripSharing`). Runs in the app's own scope: leaving the screen must not lose it.
      * `keepsForecastRecords = false` stores only the expected catch: for trips whose hours are
      * assumed (logged from a notification), which must not feed the forecast check or a refit.
      * The returned job is done when everything is stored.
@@ -52,6 +52,8 @@ object TripRecorder {
             if (base != null && base.water.isSalt) context = base.copy(tide = service.tideStation(base.latitude, base.longitude))
             val points = service.tripPoints(context, start, finish)
             app.store.updateTrip(tripId) { scored(it, context, water, points, start, finish, keepsForecastRecords) }
+            // Shared trips go out afterwards when sharing is on.
+            app.sharing.sendPending()
             if (keepsForecastRecords) BiteAlerts.reschedule(app)
         }
     }

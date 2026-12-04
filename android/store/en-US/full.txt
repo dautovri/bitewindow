@@ -1,6 +1,6 @@
 Plan your time on the water around the conditions at your own spots.
 BiteCurve calculates a 0 to 100 bite index and the best two hours of each day for the places you fish.
-No account, no ads, no tracking. Your spots and trip log stay on your phone.
+No account, no ads, no tracking. Your spots and trip log stay on your phone; sharing catches is optional and off unless you switch it on.
 
 Whether you fish lakes, rivers or the coast, BiteCurve turns weather, water, moon and tide into one clear outlook. It is an estimate to help you decide when to go, not a promise of a catch.
 
@@ -31,6 +31,8 @@ TRIP LOG
 
 PRIVACY
 For weather, water and tide data our server receives only a coarse map cell about 5 km across. To suggest a name when you add a spot, the pin's exact position goes to your phone's geocoding service (usually Google's), as does the text of a place search. The map itself is loaded from OpenFreeMap for the area you view. If Android backup is on, your saved spots and trips can be part of your phone's backup.
+
+Sharing your catches is off unless you switch it on in Settings, to help tune the forecast to real catches. For each finished trip with a saved forecast, trips already in your log included, our server then receives a random ID made on your phone, the area as a square about 5 km across, the month, the water type and fish, the water temperature used and where it came from, whether a bank side was set and a tide station used, and for each hour the number of fish and the forecast factors, with the scoring model, whether the fish were logged all at once, and your answer to "Planned from forecast?". Never the spot or its name, the date or time, your notes or your name. "Delete what I shared" removes it from the server and switches sharing off.
 
 BITECURVE PRO
 BiteCurve Pro is optional. It unlocks unlimited saved spots, the 10-day outlook and full planner, the hourly bite curve for the days after today (today's is free) and the tide curve.

@@ -11,6 +11,7 @@ import com.dautovri.bitecurve.billing.Entitlements
 import com.dautovri.bitecurve.data.ForecastService
 import com.dautovri.bitecurve.data.Prefs
 import com.dautovri.bitecurve.data.Store
+import com.dautovri.bitecurve.data.TripSharing
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -24,6 +25,7 @@ class BiteCurveApp : Application() {
     lateinit var forecasts: ForecastService
     lateinit var prefs: Prefs
     lateinit var entitlements: Entitlements
+    lateinit var sharing: TripSharing
 
     /** Work that must outlive the screen that started it (downloads, ending a trip). */
     val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
@@ -40,6 +42,7 @@ class BiteCurveApp : Application() {
         prefs = Prefs(this)
         forecasts = ForecastService(File(filesDir, "forecasts"), baseUrl = { apiBaseOverride ?: BuildConfig.API_BASE })
         entitlements = Entitlements(this, scope)
+        sharing = TripSharing(store, prefs) { path, body -> forecasts.post(path, body) }
         BiteAlerts.createChannel(this)
         // Pro bought, restored or lapsed: the alerts cover a week or two days accordingly.
         scope.launch { entitlements.isPro.drop(1).collect { BiteAlerts.reschedule(this@BiteCurveApp) } }

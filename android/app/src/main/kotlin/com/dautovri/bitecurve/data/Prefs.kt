@@ -6,7 +6,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 
 /** The app's few switches, kept in SharedPreferences and observable from Compose. */
-class Prefs(context: Context) {
+class Prefs(context: Context) : SharingSettings {
     private val store: SharedPreferences = context.getSharedPreferences("bitecurve", Context.MODE_PRIVATE)
 
     private val onboarded = MutableStateFlow(store.getBoolean("didOnboard", false))
@@ -33,6 +33,20 @@ class Prefs(context: Context) {
         store.edit().putFloat("biteAlertThreshold", value.toFloat()).apply()
         threshold.value = value
     }
+
+    private val sharing = MutableStateFlow(store.getBoolean("tripSharingEnabled", false))
+
+    /** "Share my catches": off until the angler switches it on. */
+    override val sharingEnabled: StateFlow<Boolean> = sharing
+
+    override fun setSharingEnabled(value: Boolean) {
+        store.edit().putBoolean("tripSharingEnabled", value).apply()
+        sharing.value = value
+    }
+
+    override var sharingAngler: String?
+        get() = store.getString("tripSharingAngler", null)
+        set(value) = store.edit().putString("tripSharingAngler", value).apply()
 
     /** The alarms laid out for bite alerts, as JSON (see `BiteAlerts`). */
     var scheduledAlerts: String

@@ -109,6 +109,8 @@ private fun Root() {
             else BiteAlerts.reschedule(app)
         }
         app.scope.launch { app.entitlements.refresh() }
+        // Trips that could not be sent earlier (no signal at the water) go now.
+        app.scope.launch { app.sharing.sendPending() }
         onPauseOrDispose { }
     }
 
