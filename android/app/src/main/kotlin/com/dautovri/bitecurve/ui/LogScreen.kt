@@ -3,6 +3,8 @@ package com.dautovri.bitecurve.ui
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -38,9 +40,10 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.FilledTonalIconButton
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -56,10 +59,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.PathEffect
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.CustomAccessibilityAction
@@ -214,24 +220,70 @@ private fun ActiveTripCard(trip: Trip, data: StoreData) {
             }
             Well(Modifier.fillMaxWidth()) {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    // Each tap on plus stamps the fish with the time, for the forecast check.
-                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        FishIcon(Modifier.size(22.dp))
-                        Text(stringResource(R.string.fish_caught_x, trip.catchCount), Modifier.weight(1f), style = MaterialTheme.typography.titleMedium, color = colors.primaryText)
-                        FilledTonalIconButton({ app.store.updateTrip(trip.id) { it.withoutLastCatch() } }, enabled = trip.catchCount > 0) {
-                            Icon(Icons.Filled.Remove, "−1")
-                        }
-                        FilledTonalIconButton({ if (trip.catchCount < 500) app.store.updateTrip(trip.id) { it.withCatch() } }) {
-                            Icon(Icons.Filled.Add, "+1")
-                        }
-                    }
+                    CatchButtons(
+                        trip.catchCount,
+                        onCatch = { app.store.updateTrip(trip.id) { if (it.catchCount < 500) it.withCatch() else it } },
+                        onTakeBack = { app.store.updateTrip(trip.id) { it.withoutLastCatch() } },
+                    )
                     trip.completeCatchTimes?.takeIf { it.isNotEmpty() }?.let { CatchTimesLine(it, zone) }
                 }
             }
             PlannedQuestion(trip.planned) { answer -> app.store.updateTrip(trip.id) { it.copy(planned = answer) } }
-            Button({ TripRecorder.end(app, trip.id) }, Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
+            // Secondary and set apart, so a bumped thumb never ends the trip.
+            OutlinedButton(
+                { TripRecorder.end(app, trip.id) },
+                Modifier.fillMaxWidth().padding(top = 4.dp).heightIn(min = 52.dp),
+                colors = ButtonDefaults.outlinedButtonColors(contentColor = colors.secondaryText),
+            ) {
                 Text(stringResource(if (trip.catchCount == 0) R.string.end_trip_no_fish else R.string.end_trip), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
             }
+        }
+    }
+}
+
+/**
+ * Each tap stamps the fish with the time, for the forecast check. One big target for wet hands
+ * on a moving boat, and a separate small one to take a fish back; a buzz confirms each change.
+ * Side by side normally; stacked at very large text sizes so the count stays whole.
+ */
+@Composable
+private fun CatchButtons(count: Int, onCatch: () -> Unit, onTakeBack: () -> Unit) {
+    val colors = Theme.colors
+    val haptics = LocalHapticFeedback.current
+    val shape = RoundedCornerShape(Theme.wellRadius)
+    fun buzzing(action: () -> Unit) {
+        haptics.performHapticFeedback(HapticFeedbackType.LongPress)
+        action()
+    }
+    val catchButton: @Composable (Modifier) -> Unit = { modifier ->
+        Row(
+            modifier.heightIn(min = 64.dp).clip(shape).background(colors.accent)
+                .clickable(enabled = count < 500, role = Role.Button) { buzzing(onCatch) }
+                .padding(horizontal = 16.dp, vertical = 8.dp),
+            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
+        ) {
+            Icon(Icons.Filled.Add, null, tint = colors.onSolid)
+            FishIcon(Modifier.size(22.dp), colors.onSolid)
+            Text(stringResource(R.string.fish_caught_x, count), Modifier.weight(1f, fill = false), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = colors.onSolid)
+        }
+    }
+    val takeBack: @Composable (Modifier) -> Unit = { modifier ->
+        Box(
+            modifier.clip(shape).background(colors.card).border(1.dp, colors.stroke, shape)
+                .clickable(enabled = count > 0, role = Role.Button) { buzzing(onTakeBack) }
+                .semantics { contentDescription = "\u22121" },
+            contentAlignment = Alignment.Center,
+        ) { Icon(Icons.Filled.Remove, null, tint = if (count > 0) colors.accent else colors.secondaryText.copy(alpha = 0.4f)) }
+    }
+    if (LocalDensity.current.fontScale >= 1.5f) {
+        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            catchButton(Modifier.fillMaxWidth())
+            takeBack(Modifier.fillMaxWidth().height(52.dp))
+        }
+    } else {
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+            catchButton(Modifier.weight(1f))
+            takeBack(Modifier.size(52.dp, 64.dp))
         }
     }
 }
