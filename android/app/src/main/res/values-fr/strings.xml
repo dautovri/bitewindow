@@ -267,7 +267,6 @@
     <string name="alerts_up_to_7_days_ahead">Alertes jusqu\'à 7 jours à l\'avance</string>
     <string name="log_pro_card">%1$d sorties enregistrées. Avec BiteCurve Pro, les prises attendues s\'ajustent à votre carnet et le planificateur affiche 10 jours.</string>
     <string name="forecast_saved_x">Prévision enregistrée %1$s</string>
-    <string name="weather_service_unavailable_saved_x">Service météo indisponible — prévision enregistrée %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Pas de données de marée ici. Le facteur marée est une estimation d’après la phase de la lune.</string>
     <string name="moon_phase_estimate">Estimation d’après la lune</string>
     <string name="sister_app_open_hint">Ouvre Houby sur Google Play</string>

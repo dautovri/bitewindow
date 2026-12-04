@@ -123,23 +123,32 @@ fun AppleWeatherAttribution(modifier: Modifier = Modifier) {
 }
 
 /**
+ * Which sentence says where the forecast on screen comes from; null for a live forecast.
+ * Those about a saved copy take its time. UNAVAILABLE (the worker answered, 429/503 included,
+ * with nothing fresh) is the "weather service busy" wording of the iOS app.
+ */
+internal fun weatherStatusRes(forecast: Forecast, short: Boolean = false): Int? {
+    val busy = forecast.failure == Forecast.Failure.UNAVAILABLE && !short
+    return when {
+        forecast.source == Forecast.Source.LIVE -> null
+        forecast.source == Forecast.Source.NONE || forecast.hours.isEmpty() || forecast.fetchedAt == null ->
+            if (busy) R.string.weather_service_busy_no_saved_forecast_sun_moon else R.string.no_weather_data_sun_moon_and_tide_only
+        forecast.failure == Forecast.Failure.UNREACHABLE -> if (short) R.string.offline else R.string.offline_forecast_saved_x
+        busy -> R.string.weather_service_busy_forecast_saved_x
+        // The saved copy shown while the network is still being asked, or the short form.
+        else -> R.string.forecast_saved_x
+    }
+}
+
+/**
  * Where the forecast on screen comes from, when it is not just downloaded: the saved copy and
  * its time (and why the live one is missing), or no weather at all. Null for a live forecast.
  */
 @Composable
 fun weatherStatusText(forecast: Forecast, short: Boolean = false): String? {
-    val saved = forecast.fetchedAt
-    return when {
-        forecast.source == Forecast.Source.LIVE -> null
-        forecast.source == Forecast.Source.NONE || forecast.hours.isEmpty() || saved == null ->
-            stringResource(R.string.no_weather_data_sun_moon_and_tide_only)
-        forecast.failure == Forecast.Failure.UNREACHABLE ->
-            if (short) stringResource(R.string.offline) else stringResource(R.string.offline_forecast_saved_x, relative(saved))
-        forecast.failure == Forecast.Failure.UNAVAILABLE && !short ->
-            stringResource(R.string.weather_service_unavailable_saved_x, relative(saved))
-        // The saved copy shown while the network is still being asked, or the short form.
-        else -> stringResource(R.string.forecast_saved_x, relative(saved))
-    }
+    val id = weatherStatusRes(forecast, short) ?: return null
+    val saved = forecast.fetchedAt ?: return stringResource(id)
+    return stringResource(id, relative(saved))
 }
 
 /** `weatherStatusText` with an icon that says why: no signal, no service, or no weather. */

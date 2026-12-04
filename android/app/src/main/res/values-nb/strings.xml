@@ -267,7 +267,6 @@
     <string name="alerts_up_to_7_days_ahead">Varsler opptil 7 dager i forveien</string>
     <string name="log_pro_card">%1$d turer logget. Med BiteCurve Pro tilpasses forventet fangst til din egen logg, og planleggeren viser 10 dager.</string>
     <string name="forecast_saved_x">Prognose lagret %1$s</string>
-    <string name="weather_service_unavailable_saved_x">Værtjenesten er utilgjengelig — prognose lagret %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Ingen tidevannsdata her. Tidevannsfaktoren er et anslag ut fra månefasen.</string>
     <string name="moon_phase_estimate">Anslag ut fra månefasen</string>
     <string name="sister_app_open_hint">Åpner Houby i Google Play</string>

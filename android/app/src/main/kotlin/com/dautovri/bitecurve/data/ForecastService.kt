@@ -7,7 +7,11 @@ import com.dautovri.bitecurve.core.HourConditions
 import com.dautovri.bitecurve.core.ScorePoint
 import com.dautovri.bitecurve.core.SpotContext
 import com.dautovri.bitecurve.core.TideStation
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.async
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.withContext
@@ -18,17 +22,18 @@ import okhttp3.OkHttpClient
 import okhttp3.Request
 import java.io.File
 import java.time.Instant
+import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.TimeUnit
 
 class Forecast(
     val hours: List<HourConditions>,
     val source: Source,
-    /** When the data was downloaded, seconds since 1970. Null when nothing is saved. */
+    /** When the worker got the data from the weather service, seconds since 1970. Null when nothing is saved. */
     val fetchedAt: Double? = null,
     /** Why the live forecast is not shown; null when it is, or when nothing was asked yet. */
     val failure: Failure? = null,
 ) {
-    /** LIVE: just downloaded. CACHED: the copy saved on disk. NONE: no weather at all. */
+    /** LIVE: just downloaded. CACHED: a saved copy, on disk or the worker's. NONE: no weather at all. */
     enum class Source { LIVE, CACHED, NONE }
 
     /** UNREACHABLE: no answer (no signal, timeout). UNAVAILABLE: the worker answered with an error (429/503 budget, bad data). */
@@ -40,23 +45,61 @@ class Forecast(
 data class WaterEstimate(val tempC: Double, val source: String)
 
 /**
+ * Requests already on their way, by key. The refresh, a spot card and the detail screen often
+ * ask for the same place at the same moment; they all wait for one request. The work runs in
+ * its own scope: it finishes, and saves its answer, even when every screen that asked is gone,
+ * and a cancelled first caller does not take the others down with it.
+ */
+private class Flights<T>(private val scope: CoroutineScope) {
+    private val running = HashMap<String, Deferred<T>>()
+
+    suspend fun run(key: String, work: suspend () -> T): T {
+        var started: Deferred<T>? = null
+        val task = synchronized(running) { running[key] ?: scope.async { work() }.also { running[key] = it; started = it } }
+        // Outside the lock: called at once when the work has already finished.
+        started?.let { new -> new.invokeOnCompletion { synchronized(running) { if (running[key] === new) running.remove(key) } } }
+        return task.await()
+    }
+}
+
+/**
  * Port of App/BiteWindow/Services/ForecastService.swift: hourly weather from the cache worker
  * (backend/), keyed by geohash-5, with the last answer kept on disk for use without signal.
  * With no network and nothing saved the forecast is empty and the score rests on sun, moon
  * and tide alone; nothing here ever invents weather.
  */
-class ForecastService(private val dir: File, private val baseUrl: () -> String) {
-    private val json = Json { ignoreUnknownKeys = true }
-
+class ForecastService(
+    private val dir: File,
+    private val baseUrl: () -> String,
     /** Short timeouts: with one bar of signal the saved forecast should show within seconds. */
-    private val client = OkHttpClient.Builder()
+    private val client: OkHttpClient = OkHttpClient.Builder()
         .connectTimeout(10, TimeUnit.SECONDS)
         .readTimeout(10, TimeUnit.SECONDS)
         .callTimeout(20, TimeUnit.SECONDS)
-        .build()
+        .build(),
+    /** Milliseconds since 1970; tests move it. */
+    private val clock: () -> Long = System::currentTimeMillis,
+) {
+    private val json = Json { ignoreUnknownKeys = true }
+
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+    private val forecastFlights = Flights<Forecast>(scope)
+    private val tideFlights = Flights<TideStation?>(scope)
+    private val waterFlights = Flights<WaterEstimate?>(scope)
+
+    /**
+     * When each place's forecast last came in live, so a second ask within two minutes is
+     * answered from disk instead of the network.
+     */
+    private val lastLive = ConcurrentHashMap<String, Long>()
 
     @Serializable
-    private class Payload(val gh: String = "", val hours: List<Hour> = emptyList()) {
+    private class Payload(
+        val gh: String = "",
+        /** When the worker got this forecast from WeatherKit (missing in very old saved files). */
+        val fetchedAt: String? = null,
+        val hours: List<Hour> = emptyList(),
+    ) {
         @Serializable
         class Hour(val t: String, val p: Double, val c: Double, val ws: Double, val wd: Double? = null, val ta: Double)
     }
@@ -80,47 +123,82 @@ class ForecastService(private val dir: File, private val baseUrl: () -> String) 
     private fun tideFile(gh: String) = File(dir, "tide-$gh.json")
     private fun waterFile(gh: String, isSalt: Boolean) = File(dir, "water-${if (isSalt) "salt" else "fresh"}-$gh.json")
 
+    /** Best effort: a full disk costs the saved copy, not the answer. */
     private fun write(file: File, text: String) {
-        val temp = File(dir, file.name + ".tmp")
-        temp.writeText(text)
-        if (!temp.renameTo(file)) { file.delete(); temp.renameTo(file) }
+        runCatching {
+            val temp = File(dir, file.name + ".tmp")
+            temp.writeText(text)
+            if (!temp.renameTo(file)) { file.delete(); temp.renameTo(file) }
+        }.onFailure { Log.i("BiteCurve", "Saving ${file.name} failed: ${it.message}") }
     }
 
-    /** One GET; the status and body, or null when the worker could not be reached. */
-    private suspend fun get(path: String, query: Map<String, String>): Pair<Int, String>? = withContext(Dispatchers.IO) {
+    /** `isStale`: the worker's last good copy, sent while its weather budget is spent. */
+    private class Answer(val code: Int, val body: String, val isStale: Boolean)
+
+    /** One GET; the worker's answer, or null when it could not be reached. */
+    private suspend fun get(path: String, query: Map<String, String>): Answer? = withContext(Dispatchers.IO) {
         val url = "${baseUrl().trimEnd('/')}/$path".toHttpUrlOrNull()?.newBuilder()
             ?.apply { query.forEach { (k, v) -> addQueryParameter(k, v) } }?.build() ?: return@withContext null
         try {
-            client.newCall(Request.Builder().url(url).build()).execute().use { it.code to it.body.string() }
+            // `x-accept-stale` lets the worker answer with its last good copy (`x-cache: stale`)
+            // when its daily WeatherKit budget is spent, instead of a 503.
+            val request = Request.Builder().url(url).header("x-accept-stale", "1").build()
+            client.newCall(request).execute().use { Answer(it.code, it.body.string(), it.header("x-cache") == "stale") }
         } catch (e: Exception) {
             Log.i("BiteCurve", "GET /$path failed: ${e.message}")
             null
         }
     }
 
-    private fun decode(text: String): List<HourConditions>? {
+    /** The hours of a worker answer, and when the worker fetched them (seconds since 1970). */
+    private fun decode(text: String): Pair<List<HourConditions>, Double?>? {
         val payload = runCatching { json.decodeFromString<Payload>(text) }.getOrNull() ?: return null
-        return payload.hours.mapNotNull { h ->
-            val time = runCatching { Instant.parse(h.t) }.getOrNull() ?: return@mapNotNull null
-            HourConditions(time.toEpochMilli() / 1000.0, h.p, h.c, h.ws, h.wd, h.ta)
+        val hours = payload.hours.mapNotNull { h ->
+            val time = seconds(h.t) ?: return@mapNotNull null
+            HourConditions(time, h.p, h.c, h.ws, h.wd, h.ta)
         }
+        // A time in the future would make a saved copy look fresher than it is.
+        return hours to payload.fetchedAt?.let(::seconds)?.let { minOf(it, clock() / 1000.0) }
     }
+
+    private fun seconds(iso: String): Double? = runCatching { Instant.parse(iso).toEpochMilli() / 1000.0 }.getOrNull()
 
     suspend fun forecast(latitude: Double, longitude: Double): Forecast {
         val gh = Geohash.encode(latitude, longitude, 5)
+        val recent = lastLive[gh]?.let { clock() - it < LIVE_REUSE_MS } ?: false
+        if (recent) {
+            saved(latitude, longitude)?.let { return Forecast(it.hours, Forecast.Source.LIVE, it.fetchedAt) }
+        }
+        return forecastFlights.run(gh) {
+            downloadForecast(gh, latitude, longitude).also { if (it.source == Forecast.Source.LIVE) lastLive[gh] = clock() }
+        }
+    }
+
+    /** Runs in the flights' scope (on the IO dispatcher). */
+    private suspend fun downloadForecast(gh: String, latitude: Double, longitude: Double): Forecast {
         val answer = get("wx", mapOf("gh" to gh))
-        if (answer != null && answer.first == 200) {
-            val hours = decode(answer.second)
-            if (!hours.isNullOrEmpty()) {
-                withContext(Dispatchers.IO) { write(forecastFile(gh), answer.second) }
-                return Forecast(hours, Forecast.Source.LIVE, nowSeconds())
+        if (answer != null && answer.code == 200) {
+            val decoded = decode(answer.body)
+            if (decoded != null && decoded.first.isNotEmpty()) {
+                val (hours, fetchedAt) = decoded
+                if (answer.isStale) {
+                    // The worker's last good copy while its budget is spent: shown as saved data
+                    // with its own time, and kept only when it is newer than the copy on disk.
+                    val copy = cached(latitude, longitude)
+                    if (copy != null && (copy.fetchedAt ?: 0.0) >= (fetchedAt ?: 0.0)) {
+                        return Forecast(copy.hours, Forecast.Source.CACHED, copy.fetchedAt, Forecast.Failure.UNAVAILABLE)
+                    }
+                    write(forecastFile(gh), answer.body)
+                    return Forecast(hours, Forecast.Source.CACHED, fetchedAt, Forecast.Failure.UNAVAILABLE)
+                }
+                write(forecastFile(gh), answer.body)
+                return Forecast(hours, Forecast.Source.LIVE, fetchedAt ?: (clock() / 1000.0))
             }
         }
-        if (answer != null) Log.i("BiteCurve", "GET /wx answered ${answer.first}; using the saved forecast")
+        if (answer != null) Log.i("BiteCurve", "GET /wx answered ${answer.code}; using the saved forecast")
         // 429/503 (`{error:"budget"}`) and any other error answer: the worker is up but has no weather for us.
         val failure = if (answer == null) Forecast.Failure.UNREACHABLE else Forecast.Failure.UNAVAILABLE
-        val saved = withContext(Dispatchers.IO) { cached(latitude, longitude) }
-        return saved?.let { Forecast(it.hours, it.source, it.fetchedAt, failure) }
+        return cached(latitude, longitude)?.let { Forecast(it.hours, it.source, it.fetchedAt, failure) }
             ?: Forecast(emptyList(), Forecast.Source.NONE, failure = failure)
     }
 
@@ -130,9 +208,11 @@ class ForecastService(private val dir: File, private val baseUrl: () -> String) 
     /** The forecast saved on disk for this location, without touching the network. */
     fun cached(latitude: Double, longitude: Double): Forecast? {
         val file = forecastFile(Geohash.encode(latitude, longitude, 5))
-        val hours = runCatching { decode(file.readText()) }.getOrNull()
-        if (hours.isNullOrEmpty()) return null
-        return Forecast(hours, Forecast.Source.CACHED, file.lastModified() / 1000.0)
+        val (hours, fetchedAt) = runCatching { decode(file.readText()) }.getOrNull() ?: return null
+        if (hours.isEmpty()) return null
+        // The worker's own time when the file has it: a copy saved from the worker's cache can
+        // be up to an hour older than the moment it was saved here.
+        return Forecast(hours, Forecast.Source.CACHED, fetchedAt ?: (file.lastModified() / 1000.0))
     }
 
     class Place(val latitude: Double, val longitude: Double, val isSalt: Boolean)
@@ -149,7 +229,7 @@ class ForecastService(private val dir: File, private val baseUrl: () -> String) 
             waterEstimate(place.latitude, place.longitude, place.isSalt)
         }
         if (saved > 0) {
-            val now = nowSeconds()
+            val now = clock() / 1000.0
             withContext(Dispatchers.IO) { write(File(dir, "last-prefetch"), now.toString()) }
             prefetched.value = now
         }
@@ -195,14 +275,21 @@ class ForecastService(private val dir: File, private val baseUrl: () -> String) 
         val file = waterFile(gh, isSalt)
         val cached = cachedWaterEstimate(latitude, longitude, isSalt)
         if (cached != null && System.currentTimeMillis() - file.lastModified() < 12 * 3_600_000L) return cached
+        return waterFlights.run(file.name) { downloadWaterEstimate(gh, isSalt, file, cached) }
+    }
+
+    private suspend fun downloadWaterEstimate(gh: String, isSalt: Boolean, file: File, cached: WaterEstimate?): WaterEstimate? {
         val answer = get("water", mapOf("gh" to gh, "kind" to if (isSalt) "salt" else "fresh")) ?: return cached
-        if (answer.first != 200) return cached
-        val payload = runCatching { json.decodeFromString<WaterPayload>(answer.second) }.getOrNull() ?: return cached
+        if (answer.code != 200) return cached
+        val payload = runCatching { json.decodeFromString<WaterPayload>(answer.body) }.getOrNull() ?: return cached
         val temp = payload.tempC ?: return cached
         val source = payload.source?.takeIf { it == "sst" || it == "air" } ?: return cached
         if (temp < -3 || temp > 40) return cached
         val estimate = WaterEstimate(temp, source)
-        withContext(Dispatchers.IO) { write(file, json.encodeToString(WaterEstimate.serializer(), estimate)) }
+        // The worker's last good copy while its budget is spent: kept in memory only (the 60 s
+        // memo that `cachedWaterEstimate` reads), never on disk, so it cannot restart the saved
+        // estimate's age and stay on as if it were new.
+        if (!answer.isStale) write(file, json.encodeToString(WaterEstimate.serializer(), estimate))
         synchronized(waterMemo) { waterMemo[file.name] = estimate to System.currentTimeMillis() }
         return estimate
     }
@@ -228,10 +315,18 @@ class ForecastService(private val dir: File, private val baseUrl: () -> String) 
             val maxAge = if (cached.station == null) 86_400_000L else 30 * 86_400_000L
             if (System.currentTimeMillis() - file.lastModified() < maxAge) return cached.station
         }
-        val answer = get("tide", mapOf("gh" to gh)) ?: return cached?.station
-        if (answer.first != 200) return cached?.station
-        val payload = runCatching { json.decodeFromString<TidePayload>(answer.second) }.getOrNull() ?: return cached?.station
-        withContext(Dispatchers.IO) { write(file, answer.second) }
+        return tideFlights.run(gh) { downloadTide(gh, file, cached?.station) }
+    }
+
+    private suspend fun downloadTide(gh: String, file: File, cached: TideStation?): TideStation? {
+        val answer = get("tide", mapOf("gh" to gh)) ?: return cached
+        if (answer.code != 200) return cached
+        val payload = runCatching { json.decodeFromString<TidePayload>(answer.body) }.getOrNull() ?: return cached
+        write(file, answer.body)
         return payload.station
+    }
+
+    private companion object {
+        const val LIVE_REUSE_MS = 120_000L
     }
 }

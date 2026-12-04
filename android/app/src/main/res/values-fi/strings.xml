@@ -267,7 +267,6 @@
     <string name="alerts_up_to_7_days_ahead">Ilmoitukset jopa 7 päivää etukäteen</string>
     <string name="log_pro_card">Tallennettuja reissuja: %1$d. BiteCurve Pro säätää saalisodotuksen oman lokisi mukaan ja näyttää 10 päivän suunnittelijan.</string>
     <string name="forecast_saved_x">Ennuste tallennettu %1$s</string>
-    <string name="weather_service_unavailable_saved_x">Sääpalvelu ei ole käytettävissä — ennuste tallennettu %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Täällä ei ole vuorovesitietoja. Vuorovesitekijä on kuun vaiheeseen perustuva arvio.</string>
     <string name="moon_phase_estimate">Arvio kuun vaiheesta</string>
     <string name="sister_app_open_hint">Avaa Houbyn Google Playssa</string>

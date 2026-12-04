@@ -31,6 +31,17 @@ class SpotSummaryInput(
 fun startOfDay(time: Double, zone: ZoneId, days: Long = 0): Double =
     Instant.ofEpochMilli((time * 1000).toLong()).atZone(zone).toLocalDate().plusDays(days).atStartOfDay(zone).toEpochSecond().toDouble()
 
+/**
+ * Whether a planner cell is Pro. Free users see the first `freeDays` columns, and in them only
+ * the spot's own today and tomorrow, as on its detail screen: a spot whose clock is behind the
+ * phone's can put its day after tomorrow under the phone's tomorrow.
+ */
+fun isPlannerCellLocked(column: Int, date: Double?, zone: ZoneId, isPro: Boolean, freeDays: Int, now: Double = nowSeconds()): Boolean {
+    if (isPro) return false
+    if (column >= freeDays) return true
+    return date != null && date >= startOfDay(now, zone, freeDays.toLong())
+}
+
 /** Port of App/BiteWindow/Services/DayOutlooks.swift. */
 object DayOutlooks {
     /**

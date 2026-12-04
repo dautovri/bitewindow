@@ -739,26 +739,6 @@
   "uk": "Прогноз збережено %@",
   "zh-Hans": "已保存的预报（%@）"
  },
- "weather_service_unavailable_saved_x": {
-  "en": "Weather service unavailable — forecast saved %@",
-  "da": "Vejrtjenesten er utilgængelig — prognose gemt %@",
-  "de": "Wetterdienst nicht erreichbar — Vorhersage gespeichert %@",
-  "es": "Servicio meteorológico no disponible — previsión guardada %@",
-  "fi": "Sääpalvelu ei ole käytettävissä — ennuste tallennettu %@",
-  "fr": "Service météo indisponible — prévision enregistrée %@",
-  "it": "Servizio meteo non disponibile — previsione salvata %@",
-  "ja": "天気サービスを利用できません — 保存済みの予報（%@）",
-  "ko": "날씨 서비스를 사용할 수 없음 — 저장된 예보 (%@)",
-  "nb": "Værtjenesten er utilgjengelig — prognose lagret %@",
-  "nl": "Weerdienst niet beschikbaar — voorspelling opgeslagen %@",
-  "pl": "Serwis pogodowy niedostępny — prognoza zapisana %@",
-  "pt-BR": "Serviço de meteorologia indisponível — previsão salva %@",
-  "ru": "Сервис погоды недоступен — прогноз сохранён %@",
-  "sv": "Vädertjänsten är inte tillgänglig — prognos sparad %@",
-  "tr": "Hava durumu hizmeti kullanılamıyor — tahmin kaydedildi: %@",
-  "uk": "Сервіс погоди недоступний — прогноз збережено %@",
-  "zh-Hans": "天气服务不可用 — 已保存的预报（%@）"
- },
  "no_tide_data_here_moon_estimate": {
   "en": "No tide data here. The tide factor is a moon-phase estimate.",
   "da": "Ingen tidevandsdata her. Tidevandsfaktoren er et skøn ud fra månefasen.",

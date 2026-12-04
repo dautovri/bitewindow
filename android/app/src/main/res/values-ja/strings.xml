@@ -267,7 +267,6 @@
     <string name="alerts_up_to_7_days_ahead">最大7日先までの通知</string>
     <string name="log_pro_card">%1$d件の釣行を記録済み。BiteCurve Proなら、自分のログに合わせて予想釣果が調整され、プランナーで10日先まで表示できます。</string>
     <string name="forecast_saved_x">保存済みの予報（%1$s）</string>
-    <string name="weather_service_unavailable_saved_x">天気サービスを利用できません — 保存済みの予報（%1$s）</string>
     <string name="no_tide_data_here_moon_estimate">この場所には潮汐データがありません。潮の要素は月相からの推定です。</string>
     <string name="moon_phase_estimate">月相からの推定</string>
     <string name="sister_app_open_hint">Google Play で Houby を開きます</string>

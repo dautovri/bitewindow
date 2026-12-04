@@ -51,12 +51,12 @@ class BiteColors(
     val deepWater = Color(0xFF0F293A)
 
     /** Colour for a bite index: four clearly different steps, a slow day is quiet slate. */
-    fun bite(index: Double?): Color = when {
-        index == null -> secondaryText
-        index >= 65 -> if (isDark) Color(0xFF34D399) else Color(0xFF059669)
-        index >= 50 -> if (isDark) Color(0xFF22D3EE) else Color(0xFF0891B2)
-        index >= 35 -> if (isDark) Color(0xFFFBBF24) else Color(0xFFD97706)
-        else -> if (isDark) Color(0xFF94A3B8) else Color(0xFF64748B)
+    fun bite(index: Double?): Color = when (index?.let(BiteBand::of)) {
+        null -> secondaryText
+        BiteBand.STRONG -> if (isDark) Color(0xFF34D399) else Color(0xFF059669)
+        BiteBand.ABOVE -> if (isDark) Color(0xFF22D3EE) else Color(0xFF0891B2)
+        BiteBand.BELOW -> if (isDark) Color(0xFFFBBF24) else Color(0xFFD97706)
+        BiteBand.SLOW -> if (isDark) Color(0xFF94A3B8) else Color(0xFF64748B)
     }
 
     val positive: Color get() = if (isDark) Color(0xFF34D399) else Color(0xFF059669)

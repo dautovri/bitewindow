@@ -267,7 +267,6 @@
     <string name="alerts_up_to_7_days_ahead">Meldingen tot 7 dagen vooruit</string>
     <string name="log_pro_card">%1$d vistrips gelogd. Met BiteCurve Pro wordt de verwachte vangst afgestemd op je eigen logboek en toont de planner 10 dagen.</string>
     <string name="forecast_saved_x">Voorspelling opgeslagen %1$s</string>
-    <string name="weather_service_unavailable_saved_x">Weerdienst niet beschikbaar — voorspelling opgeslagen %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Hier zijn geen getijdengegevens. De getijdenfactor is een schatting op basis van de maanfase.</string>
     <string name="moon_phase_estimate">Schatting op basis van de maanfase</string>
     <string name="sister_app_open_hint">Opent Houby in Google Play</string>

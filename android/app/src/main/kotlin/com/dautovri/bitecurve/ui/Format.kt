@@ -146,12 +146,31 @@ fun WaterType.label(context: Context): String = context.getString(
     },
 )
 
+/** The four steps of the bite index. */
+enum class BiteBand {
+    STRONG, ABOVE, BELOW, SLOW;
+
+    companion object {
+        /** Steps go by the number shown, so a 49.6 that reads "50" is above average like any 50. */
+        fun of(index: Double): BiteBand {
+            if (index.isNaN()) return SLOW
+            val shown = index.roundToInt()
+            return when {
+                shown >= 65 -> STRONG
+                shown >= 50 -> ABOVE
+                shown >= 35 -> BELOW
+                else -> SLOW
+            }
+        }
+    }
+}
+
 /** Wording for a bite index. 50 is neutral. */
 fun biteLabel(context: Context, index: Double): String = context.getString(
-    when {
-        index >= 65 -> R.string.strong_bite
-        index >= 50 -> R.string.above_average
-        index >= 35 -> R.string.below_average
-        else -> R.string.slow
+    when (BiteBand.of(index)) {
+        BiteBand.STRONG -> R.string.strong_bite
+        BiteBand.ABOVE -> R.string.above_average
+        BiteBand.BELOW -> R.string.below_average
+        BiteBand.SLOW -> R.string.slow
     },
 )

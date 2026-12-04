@@ -267,7 +267,6 @@
     <string name="alerts_up_to_7_days_ahead">Alertas com até 7 dias de antecedência</string>
     <string name="log_pro_card">%1$d pescarias registradas. Com o BiteCurve Pro, a captura esperada se ajusta ao seu registro e o planejador mostra 10 dias.</string>
     <string name="forecast_saved_x">Previsão salva %1$s</string>
-    <string name="weather_service_unavailable_saved_x">Serviço de meteorologia indisponível — previsão salva %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Não há dados de maré aqui. O fator maré é uma estimativa pela fase da lua.</string>
     <string name="moon_phase_estimate">Estimativa pela fase da lua</string>
     <string name="sister_app_open_hint">Abre o Houby no Google Play</string>

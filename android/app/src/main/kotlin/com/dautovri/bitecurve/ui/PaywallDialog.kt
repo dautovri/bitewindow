@@ -77,6 +77,8 @@ import kotlin.math.roundToInt
 object Legal {
     const val support = "https://apps.dautov.dev/bitecurve/"
     const val privacy = "https://apps.dautov.dev/bitecurve/privacy/"
+    /** Purchases on Android are Google Play's: its terms, where iOS links Apple's. */
+    const val terms = "https://play.google.com/about/play-terms/"
     /** Where Google Play lets a subscriber change or cancel this subscription. */
     const val manageSubscription = "https://play.google.com/store/account/subscriptions?sku=${Entitlements.productId}&package=com.dautovri.bitecurve"
 }
@@ -283,6 +285,7 @@ fun PaywallDialog(context: PaywallContext, onDismiss: () -> Unit) {
                 // Side by side where they fit; one under the other in longer languages.
                 FlowRow(horizontalArrangement = Arrangement.Center, itemVerticalAlignment = Alignment.CenterVertically) {
                     TextButton({ app.entitlements.requestRefresh() }) { Text(stringResource(R.string.restore_purchases), style = MaterialTheme.typography.bodySmall) }
+                    TextButton({ open(android, Legal.terms) }) { Text(stringResource(R.string.terms_of_use), style = MaterialTheme.typography.bodySmall) }
                     TextButton({ open(android, Legal.privacy) }) { Text(stringResource(R.string.privacy_policy), style = MaterialTheme.typography.bodySmall) }
                 }
             }

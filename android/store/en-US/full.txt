@@ -30,10 +30,10 @@ TRIP LOG
 • "Was the forecast right?" compares your catches with what the forecast said, in plain numbers
 
 PRIVACY
-Your exact pin never leaves your phone: only a coarse 5 km map cell is sent to fetch weather data.
+For weather, water and tide data our server receives only a coarse map cell about 5 km across. To suggest a name when you add a spot, the pin's exact position goes to your phone's geocoding service (usually Google's), as does the text of a place search. The map itself is loaded from OpenFreeMap for the area you view. If Android backup is on, your saved spots and trips can be part of your phone's backup.
 
 BITECURVE PRO
-BiteCurve Pro is optional. It unlocks unlimited saved spots, the 10-day outlook and full planner, and the hourly bite curve and tide curve.
+BiteCurve Pro is optional. It unlocks unlimited saved spots, the 10-day outlook and full planner, the hourly bite curve for the days after today (today's is free) and the tide curve.
 
 Weather data: Apple Weather. Other data sources are listed in the app.
 Privacy Policy: https://apps.dautov.dev/bitecurve/privacy/

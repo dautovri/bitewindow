@@ -267,7 +267,6 @@
     <string name="alerts_up_to_7_days_ahead">Beißalarme bis zu 7 Tage im Voraus</string>
     <string name="log_pro_card">%1$d Touren erfasst. Mit BiteCurve Pro wird der erwartete Fang an dein eigenes Fangbuch angepasst, und der Planer zeigt 10 Tage.</string>
     <string name="forecast_saved_x">Vorhersage gespeichert %1$s</string>
-    <string name="weather_service_unavailable_saved_x">Wetterdienst nicht erreichbar — Vorhersage gespeichert %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Hier gibt es keine Gezeitendaten. Der Gezeitenfaktor ist eine Schätzung aus der Mondphase.</string>
     <string name="moon_phase_estimate">Schätzung aus der Mondphase</string>
     <string name="sister_app_open_hint">Öffnet Houby bei Google Play</string>

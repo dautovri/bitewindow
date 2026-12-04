@@ -145,6 +145,8 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
     // Again after a prefetch: the screen may have opened before the signal came back.
     LaunchedEffect(spot.waterRaw, spot.waterTempC, lastPrefetch) {
         waterReading = spot.waterReading(service)
+        // A water just changed to salt has not been asked about yet.
+        if (spot.isSalt && tide == null && !tideAnswered) tideLoaded = false
         // Tide first: a saved answer comes from disk at once, before the water request can time out.
         tide = if (spot.isSalt) service.tideStation(spot.latitude, spot.longitude) else null
         tideAnswered = spot.isSalt && service.tideAnswerSaved(spot.latitude, spot.longitude)
@@ -395,14 +397,9 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                                         LabeledRow(stringResource(R.string.tide_station)) {
                                             Text(station.name, style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText, textAlign = TextAlign.End)
                                         }
-                                    } else if (!tideLoaded) {
-                                        Text(stringResource(R.string.loading), style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)
-                                    } else {
-                                        // "No station" only when the worker said so; otherwise it could not be asked.
-                                        val note = if (tideAnswered) R.string.no_tide_station_found_near_this_spot_the_score_e else R.string.no_tide_data_here_moon_estimate
-                                        Text(stringResource(note), style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)
                                     }
-                                    Text(stringResource(R.string.tide_predictions_from_noaa_harmonic_constants_no), style = MaterialTheme.typography.bodySmall, color = colors.secondaryText)
+                                    val style = if (station != null) MaterialTheme.typography.bodySmall else MaterialTheme.typography.bodyMedium
+                                    Text(stringResource(tideNoteRes(station != null, tideLoaded, tideAnswered)), style = style, color = colors.secondaryText)
                                 }
                             }
                         }
@@ -450,6 +447,17 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
             }
         }
     }
+}
+
+/**
+ * The line under the tide card. NOAA is named only when there is a station's data to credit;
+ * "no station" only when the worker said so, otherwise it could not be asked.
+ */
+internal fun tideNoteRes(hasStation: Boolean, loaded: Boolean, answered: Boolean): Int = when {
+    hasStation -> R.string.tide_predictions_from_noaa_harmonic_constants_no
+    !loaded -> R.string.loading
+    answered -> R.string.no_tide_station_found_near_this_spot_the_score_e
+    else -> R.string.no_tide_data_here_moon_estimate
 }
 
 @Composable

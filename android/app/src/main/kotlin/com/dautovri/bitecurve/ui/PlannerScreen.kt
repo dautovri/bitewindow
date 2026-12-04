@@ -57,6 +57,7 @@ import com.dautovri.bitecurve.billing.Entitlements
 import com.dautovri.bitecurve.data.DayOutlook
 import com.dautovri.bitecurve.data.DayOutlooks
 import com.dautovri.bitecurve.data.Spot
+import com.dautovri.bitecurve.data.isPlannerCellLocked
 import com.dautovri.bitecurve.data.nowSeconds
 import com.dautovri.bitecurve.data.startOfDay
 import java.time.DayOfWeek
@@ -84,7 +85,6 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
     var weatherless by remember { mutableStateOf<Set<String>>(emptySet()) }
 
     val horizon = Entitlements.horizonDays
-    val visibleDays = if (isPro) horizon else Entitlements.freeDays
     val phone = ZoneId.systemDefault()
     // The days in the header: calendar dates, starting with the phone's today.
     val dayLabels = (0 until horizon).map { startOfDay(nowSeconds(), phone, it.toLong()) }
@@ -104,6 +104,9 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
         return rows[spot.id]?.firstOrNull { Instant.ofEpochSecond(it.date.toLong()).atZone(spot.zone).toLocalDate() == wanted }
     }
 
+    fun isLocked(spot: Spot, column: Int): Boolean =
+        isPlannerCellLocked(column, day(spot, column)?.date, spot.zone, isPro, Entitlements.freeDays)
+
     // Locked columns of the coming weekend: someone planning Saturday on a Wednesday looks
     // exactly here. Only the weekend that starts within the week, as one run of days; on a
     // Sunday the Saturday six days off is next weekend, not "this weekend".
@@ -120,7 +123,8 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
 
     // The single best spot-and-day in view.
     var best: Pair<Spot, DayOutlook>? = null
-    for (spot in spots) for (column in 0 until visibleDays) {
+    for (spot in spots) for (column in 0 until horizon) {
+        if (isLocked(spot, column)) continue
         val d = day(spot, column) ?: continue
         val index = d.index ?: continue
         if (best == null || index > (best.second.index ?: 0.0)) best = spot to d
@@ -193,7 +197,7 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
                                             val shape = RoundedCornerShape(12.dp)
                                             val pro = stringResource(R.string.bitecurve_pro)
                                             when {
-                                                offset >= visibleDays -> {
+                                                isLocked(spot, offset) -> {
                                                     val weekend = offset in lockedWeekend
                                                     Box(
                                                         Modifier.size(cell).clip(shape).background(colors.well.copy(alpha = 0.6f))
@@ -212,13 +216,13 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
                                                     Box(
                                                         Modifier.size(cell).clip(shape)
                                                             // Strong days are solid; the rest are tinted, so the eye lands on the best ones.
-                                                            .background(if (index >= 65) color else color.copy(alpha = 0.16f))
+                                                            .background(if (BiteBand.of(index) == BiteBand.STRONG) color else color.copy(alpha = 0.16f))
                                                             .then(if (isBest) Modifier.border(2.dp, colors.primaryText, shape) else Modifier)
                                                             .clickable { onOpen(spot, d.date) }
                                                             .clearAndSetSemantics { contentDescription = description; stateDescription = state },
                                                         contentAlignment = Alignment.Center,
                                                     ) {
-                                                        Text("${index.roundToInt()}", style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Bold, color = if (index >= 65) Color.White else color)
+                                                        Text("${index.roundToInt()}", style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Bold, color = if (BiteBand.of(index) == BiteBand.STRONG) Color.White else color)
                                                     }
                                                 }
 

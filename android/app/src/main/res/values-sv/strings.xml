@@ -267,7 +267,6 @@
     <string name="alerts_up_to_7_days_ahead">Notiser upp till 7 dagar i förväg</string>
     <string name="log_pro_card">%1$d turer loggade. Med BiteCurve Pro anpassas förväntad fångst efter din egen logg och planeraren visar 10 dagar.</string>
     <string name="forecast_saved_x">Prognos sparad %1$s</string>
-    <string name="weather_service_unavailable_saved_x">Vädertjänsten är inte tillgänglig — prognos sparad %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Inga tidvattendata här. Tidvattenfaktorn är en uppskattning utifrån månfasen.</string>
     <string name="moon_phase_estimate">Uppskattning utifrån månfasen</string>
     <string name="sister_app_open_hint">Öppnar Houby på Google Play</string>

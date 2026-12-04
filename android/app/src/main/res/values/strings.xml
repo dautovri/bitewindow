@@ -269,7 +269,6 @@
     <string name="alerts_up_to_7_days_ahead">Alerts up to 7 days ahead</string>
     <string name="log_pro_card">%1$d trips logged. With BiteCurve Pro the expected catch is tuned to your own log, and the planner shows 10 days.</string>
     <string name="forecast_saved_x">Forecast saved %1$s</string>
-    <string name="weather_service_unavailable_saved_x">Weather service unavailable — forecast saved %1$s</string>
     <string name="no_tide_data_here_moon_estimate">No tide data here. The tide factor is a moon-phase estimate.</string>
     <string name="moon_phase_estimate">Moon-phase estimate</string>
     <string name="sister_app_open_hint">Opens Houby on Google Play</string>

@@ -38,7 +38,7 @@ class BiteCurveApp : Application() {
         super.onCreate()
         store = Store.open(this)
         prefs = Prefs(this)
-        forecasts = ForecastService(File(filesDir, "forecasts")) { apiBaseOverride ?: BuildConfig.API_BASE }
+        forecasts = ForecastService(File(filesDir, "forecasts"), baseUrl = { apiBaseOverride ?: BuildConfig.API_BASE })
         entitlements = Entitlements(this, scope)
         BiteAlerts.createChannel(this)
         // Pro bought, restored or lapsed: the alerts cover a week or two days accordingly.

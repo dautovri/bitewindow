@@ -267,7 +267,6 @@
     <string name="alerts_up_to_7_days_ahead">Уведомления до 7 дней вперёд</string>
     <string name="log_pro_card">Записано рыбалок: %1$d. С BiteCurve Pro прогноз улова настраивается по вашему журналу, а планировщик показывает 10 дней.</string>
     <string name="forecast_saved_x">Прогноз сохранён %1$s</string>
-    <string name="weather_service_unavailable_saved_x">Сервис погоды недоступен — прогноз сохранён %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Здесь нет данных о приливах. Фактор прилива оценивается по фазе луны.</string>
     <string name="moon_phase_estimate">Оценка по фазе луны</string>
     <string name="sister_app_open_hint">Открывает Houby в Google Play</string>

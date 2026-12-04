@@ -267,7 +267,6 @@
     <string name="alerts_up_to_7_days_ahead">最多提前 7 天提醒</string>
     <string name="log_pro_card">已记录 %1$d 次作钓。升级 BiteCurve Pro 后，可根据你的记录校准预期渔获，规划视图支持查看 10 天。</string>
     <string name="forecast_saved_x">已保存的预报（%1$s）</string>
-    <string name="weather_service_unavailable_saved_x">天气服务不可用 — 已保存的预报（%1$s）</string>
     <string name="no_tide_data_here_moon_estimate">此处没有潮汐数据。潮汐因素是根据月相估算的。</string>
     <string name="moon_phase_estimate">根据月相估算</string>
     <string name="sister_app_open_hint">在 Google Play 中打开 Houby</string>

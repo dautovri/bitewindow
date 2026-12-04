@@ -222,6 +222,8 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
                     Hairline()
                     LinkRow(stringResource(R.string.privacy_policy)) { open(context, Legal.privacy) }
                     Hairline()
+                    LinkRow(stringResource(R.string.terms_of_use)) { open(context, Legal.terms) }
+                    Hairline()
                     // A purchase made on another phone, or before a reinstall.
                     LinkRow(stringResource(R.string.restore_purchases)) { app.entitlements.requestRefresh() }
                 }

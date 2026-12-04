@@ -267,7 +267,6 @@
     <string name="alerts_up_to_7_days_ahead">Alerty do 7 dni naprzód</string>
     <string name="log_pro_card">Zapisane wyprawy: %1$d. Z BiteCurve Pro prognoza połowu dopasowuje się do Twojego dziennika, a planer pokazuje 10 dni.</string>
     <string name="forecast_saved_x">Prognoza zapisana %1$s</string>
-    <string name="weather_service_unavailable_saved_x">Serwis pogodowy niedostępny — prognoza zapisana %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Brak danych o pływach w tym miejscu. Czynnik pływów to szacunek na podstawie fazy księżyca.</string>
     <string name="moon_phase_estimate">Szacunek z fazy księżyca</string>
     <string name="sister_app_open_hint">Otwiera Houby w Google Play</string>
