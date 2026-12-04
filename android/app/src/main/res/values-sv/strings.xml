@@ -230,6 +230,11 @@
     <string name="rate_bitecurve">Betygsätt BiteCurve</string>
     <string name="send_feedback">Skicka feedback</string>
     <string name="redeem_offer_code">Lös in erbjudandekod</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Lägg till en fiskeplats i BiteCurve för att se huggprognosen här.</string>
+    <string name="bite_forecast">Huggprognos</string>
+    <string name="bite_index_x">Huggindex %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Öppna BiteCurve för att uppdatera prognosen.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Din bästa fiskeplats och dess bästa huggperiod, idag eller nästa bra dag.</string>
     <string name="paywall_headline_days">Planera de kommande 10 dagarna för alla dina platser</string>
     <string name="paywall_sub_days">Varje dags poäng och bästa fönster för varje plats, innan du åker iväg.</string>
     <string name="paywall_headline_curve">Se hela kurvan för varje dag</string>

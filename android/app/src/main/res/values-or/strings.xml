@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">BiteCurve କୁ ରେଟ୍ କରନ୍ତୁ</string>
     <string name="send_feedback">ମତାମତ ପଠାନ୍ତୁ</string>
     <string name="redeem_offer_code">ଅଫର୍ କୋଡ୍ ରିଡିମ୍ କରନ୍ତୁ</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">ଏଠାରେ ବାଇଟ୍ ପୂର୍ବାନୁମାନ ଦେଖିବାକୁ BiteCurve ରେ ଏକ ସ୍ଥାନ ଯୋଗ କରନ୍ତୁ।</string>
+    <string name="bite_forecast">ବାଇଟ୍ ପୂର୍ବାନୁମାନ</string>
+    <string name="bite_index_x">ବାଇଟ୍ ଇଣ୍ଡେକ୍ସ %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">ପୂର୍ବାନୁମାନ ଅପଡେଟ୍ କରିବାକୁ BiteCurve ଖୋଲନ୍ତୁ।</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">ଆପଣଙ୍କ ସର୍ବୋତ୍ତମ ସ୍ଥାନ ଓ ତାହାର ସର୍ବୋତ୍ତମ ସମୟ, ଆଜି କିମ୍ବା ପରବର୍ତ୍ତୀ ଭଲ ଦିନରେ।</string>
 </resources>

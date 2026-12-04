@@ -29,6 +29,18 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <!-- The home-screen widget (see `BiteForecastWidget`). -->
+        <receiver
+            android:name=".widget.BiteForecastWidgetReceiver"
+            android:exported="true"
+            android:label="@string/bite_forecast">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/bite_forecast_widget" />
+        </receiver>
         <!-- Hands the share pictures (see `ShareCards`) to the app the user picks. -->
         <provider
             android:name="androidx.core.content.FileProvider"

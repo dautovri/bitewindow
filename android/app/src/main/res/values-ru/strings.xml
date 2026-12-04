@@ -230,6 +230,11 @@
     <string name="rate_bitecurve">Оценить BiteCurve</string>
     <string name="send_feedback">Отправить отзыв</string>
     <string name="redeem_offer_code">Активировать код предложения</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Добавьте точку в BiteCurve, чтобы видеть здесь прогноз клёва.</string>
+    <string name="bite_forecast">Прогноз клёва</string>
+    <string name="bite_index_x">Индекс клёва %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Откройте BiteCurve, чтобы обновить прогноз.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Ваша лучшая точка и время выхода рыбы — сегодня или в ближайший клёвый день.</string>
     <string name="paywall_headline_days">Планируйте ближайшие 10 дней по всем вашим местам</string>
     <string name="paywall_sub_days">Оценка каждого дня и лучшее окно клёва для каждого места ещё до выезда.</string>
     <string name="paywall_headline_curve">Смотрите полную кривую на каждый день</string>

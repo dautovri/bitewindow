@@ -230,6 +230,11 @@
     <string name="rate_bitecurve">Оцінити BiteCurve</string>
     <string name="send_feedback">Надіслати відгук</string>
     <string name="redeem_offer_code">Активувати код пропозиції</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Додайте точку в BiteCurve, щоб бачити тут прогноз клювання.</string>
+    <string name="bite_forecast">Прогноз клювання</string>
+    <string name="bite_index_x">Індекс клювання %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Відкрийте BiteCurve, щоб оновити прогноз.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Ваша найкраща точка та час виходу риби — сьогодні або в найближчий вдалий день.</string>
     <string name="paywall_headline_days">Плануйте наступні 10 днів для всіх ваших місць</string>
     <string name="paywall_sub_days">Оцінка кожного дня та найкраще вікно для кожного місця ще до того, як вирушите в дорогу.</string>
     <string name="paywall_headline_curve">Дивіться повну криву на кожен день</string>

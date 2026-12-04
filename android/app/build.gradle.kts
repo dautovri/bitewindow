@@ -84,6 +84,7 @@ dependencies {
     implementation(libs.work.runtime)
     implementation(libs.billing)
     implementation(libs.play.review)
+    implementation(libs.glance.appwidget)
 
     testImplementation(libs.junit)
     testImplementation(libs.coroutines.test)

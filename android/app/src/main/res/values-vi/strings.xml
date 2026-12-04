@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">Đánh giá BiteCurve</string>
     <string name="send_feedback">Gửi phản hồi</string>
     <string name="redeem_offer_code">Đổi mã ưu đãi</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Thêm điểm câu trong BiteCurve để xem dự báo cá ăn tại đây.</string>
+    <string name="bite_forecast">Dự báo cá ăn</string>
+    <string name="bite_index_x">Chỉ số cá ăn %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Mở BiteCurve để cập nhật dự báo.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Điểm câu tốt nhất và khung giờ đẹp nhất của nó, hôm nay hoặc ngày đẹp kế tiếp.</string>
 </resources>

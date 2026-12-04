@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">Evaluați BiteCurve</string>
     <string name="send_feedback">Trimiteți feedback</string>
     <string name="redeem_offer_code">Valorificați un cod de ofertă</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Adaugă un loc în BiteCurve ca să-i vezi aici prognoza de trăsătură.</string>
+    <string name="bite_forecast">Prognoză de trăsătură</string>
+    <string name="bite_index_x">Indice de trăsătură %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Deschide BiteCurve ca să actualizezi prognoza.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Cel mai bun loc al tău și cea mai bună fereastră a lui, azi sau în următoarea zi bună.</string>
 </resources>

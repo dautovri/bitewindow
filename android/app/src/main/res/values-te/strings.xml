@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">BiteCurve ను రేట్ చేయండి</string>
     <string name="send_feedback">అభిప్రాయాన్ని పంపండి</string>
     <string name="redeem_offer_code">ఆఫర్ కోడ్‌ను రిడీమ్ చేయండి</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">ఇక్కడ బైట్ అంచనా చూడటానికి BiteCurveలో ప్రదేశాన్ని జోడించండి.</string>
+    <string name="bite_forecast">బైట్ అంచనా</string>
+    <string name="bite_index_x">బైట్ సూచిక %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">అంచనాను అప్‌డేట్ చేయడానికి BiteCurve తెరవండి.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">ఈరోజు లేదా తదుపరి మంచి రోజున మీ ఉత్తమ ప్రదేశం, దాని ఉత్తమ సమయం.</string>
 </resources>

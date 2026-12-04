@@ -230,6 +230,11 @@
     <string name="rate_bitecurve">BiteCurve Uygulamasını Oyla</string>
     <string name="send_feedback">Geri Bildirim Gönder</string>
     <string name="redeem_offer_code">Teklif Kodunu Kullan</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Av tahminini burada görmek için BiteCurve’de bir mera ekleyin.</string>
+    <string name="bite_forecast">Av Tahmini</string>
+    <string name="bite_index_x">Vuruş endeksi %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Tahmini güncellemek için BiteCurve’ü açın.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Bugün veya bir sonraki verimli günde en iyi meranız ve en iyi av saati.</string>
     <string name="paywall_headline_days">Tüm noktaların için önümüzdeki 10 günü planla</string>
     <string name="paywall_sub_days">Yola çıkmadan önce her nokta için günlük puanı ve en iyi zaman aralığını gör.</string>
     <string name="paywall_headline_curve">Her gün için tam eğriyi gör</string>

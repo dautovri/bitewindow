@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">BiteCurve értékelése</string>
     <string name="send_feedback">Visszajelzés küldése</string>
     <string name="redeem_offer_code">Ajánlati kód beváltása</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Adj hozzá egy horgászhelyet a BiteCurve appban, hogy itt lásd a kapás-előrejelzést.</string>
+    <string name="bite_forecast">Kapás-előrejelzés</string>
+    <string name="bite_index_x">Kapásindex %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Nyisd meg a BiteCurve appot az előrejelzés frissítéséhez.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">A legjobb horgászhelyed és annak legjobb idősávja, ma vagy a következő jó napon.</string>
 </resources>

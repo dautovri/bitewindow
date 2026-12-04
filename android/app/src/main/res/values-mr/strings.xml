@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">BiteCurve ला रेट करा</string>
     <string name="send_feedback">अभिप्राय पाठवा</string>
     <string name="redeem_offer_code">ऑफर कोड रिडीम करा</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">येथे बाईट अंदाज पाहण्यासाठी BiteCurve मध्ये स्पॉट जोडा.</string>
+    <string name="bite_forecast">बाईट अंदाज</string>
+    <string name="bite_index_x">बाईट निर्देशांक %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">अंदाज अपडेट करण्यासाठी BiteCurve उघडा.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">तुमचा सर्वोत्तम स्पॉट आणि त्याची सर्वोत्तम वेळ, आज किंवा पुढच्या चांगल्या दिवशी.</string>
 </resources>

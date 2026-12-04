@@ -230,6 +230,11 @@
     <string name="rate_bitecurve">Valuta BiteCurve</string>
     <string name="send_feedback">Invia feedback</string>
     <string name="redeem_offer_code">Riscatta codice offerta</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Aggiungi uno spot in BiteCurve per vederne qui le previsioni.</string>
+    <string name="bite_forecast">Previsioni di pesca</string>
+    <string name="bite_index_x">Indice di abboccata %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Apri BiteCurve per aggiornare le previsioni.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Il tuo spot migliore e la fascia più favorevole, oggi o nel prossimo giorno buono.</string>
     <string name="paywall_headline_days">Pianifica i prossimi 10 giorni per tutti i tuoi spot</string>
     <string name="paywall_sub_days">Il punteggio di ogni giorno e la fascia migliore per ogni spot, prima di metterti in viaggio.</string>
     <string name="paywall_headline_curve">Guarda la curva completa per ogni giorno</string>

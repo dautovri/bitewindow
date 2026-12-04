@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">Ocijeni BiteCurve</string>
     <string name="send_feedback">Pošalji povratne informacije</string>
     <string name="redeem_offer_code">Iskoristi kod ponude</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Dodajte mjesto u aplikaciji BiteCurve da biste ovdje vidjeli prognozu griza.</string>
+    <string name="bite_forecast">Prognoza griza</string>
+    <string name="bite_index_x">Indeks griza %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Otvorite BiteCurve da biste ažurirali prognozu.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Vaše najbolje mjesto i njegov najbolji termin, danas ili sljedećeg dobrog dana.</string>
 </resources>

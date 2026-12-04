@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">Oceni BiteCurve</string>
     <string name="send_feedback">Pošlji povratne informacije</string>
     <string name="redeem_offer_code">Unovči kodo ponudbe</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Dodajte točko v aplikaciji BiteCurve, da tu vidite napoved prijema.</string>
+    <string name="bite_forecast">Napoved prijema</string>
+    <string name="bite_index_x">Indeks prijema %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Odprite BiteCurve, da posodobite napoved.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Vaša najboljša točka in njeno najboljše okno, danes ali naslednji dober dan.</string>
 </resources>

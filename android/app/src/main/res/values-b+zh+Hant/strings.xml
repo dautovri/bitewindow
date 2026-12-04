@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">為 BiteCurve 評分</string>
     <string name="send_feedback">傳送意見回饋</string>
     <string name="redeem_offer_code">兌換優惠代碼</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">在 BiteCurve 新增釣點，即可在這裡查看咬況預報。</string>
+    <string name="bite_forecast">咬況預報</string>
+    <string name="bite_index_x">咬況指數 %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">打開 BiteCurve 以更新預報。</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">您的最佳釣點與最佳時段，今天或下一個好日子。</string>
 </resources>

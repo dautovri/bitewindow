@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">Valora BiteCurve</string>
     <string name="send_feedback">Envia comentaris</string>
     <string name="redeem_offer_code">Bescanvia un codi d’oferta</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Afegeix un lloc a BiteCurve per veure’n aquí la previsió de picada.</string>
+    <string name="bite_forecast">Previsió de picada</string>
+    <string name="bite_index_x">Índex de picada %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Obre BiteCurve per actualitzar la previsió.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">El teu millor lloc i la seva millor franja, avui o el pròxim dia bo.</string>
 </resources>

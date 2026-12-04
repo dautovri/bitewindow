@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">Évaluer BiteCurve</string>
     <string name="send_feedback">Envoyer des commentaires</string>
     <string name="redeem_offer_code">Utiliser un code d’offre</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Ajoutez un coin dans BiteCurve pour voir ses prévisions ici.</string>
+    <string name="bite_forecast">Prévision de pêche</string>
+    <string name="bite_index_x">Indice d’activité %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Ouvrez BiteCurve pour actualiser les prévisions.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Votre meilleur coin et son meilleur créneau, aujourd’hui ou le prochain bon jour.</string>
 </resources>

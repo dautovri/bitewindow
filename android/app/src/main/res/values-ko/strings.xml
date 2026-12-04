@@ -230,6 +230,11 @@
     <string name="rate_bitecurve">BiteCurve 평가하기</string>
     <string name="send_feedback">피드백 보내기</string>
     <string name="redeem_offer_code">혜택 코드 교환</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">BiteCurve에서 포인트를 추가하면 여기에 입질 예보가 표시됩니다.</string>
+    <string name="bite_forecast">입질 예보</string>
+    <string name="bite_index_x">입질 지수 %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">예보를 업데이트하려면 BiteCurve를 여세요.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">오늘 또는 다음 좋은 날의 최고 포인트와 피크 타임.</string>
     <string name="paywall_headline_days">모든 포인트의 향후 10일 일정을 계획하세요</string>
     <string name="paywall_sub_days">출발 전에 각 포인트의 일별 점수와 최고 입질 시간대를 확인하세요.</string>
     <string name="paywall_headline_curve">매일의 전체 입질 곡선을 확인하세요</string>

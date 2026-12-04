@@ -1,6 +1,9 @@
 package com.dautovri.bitecurve
 
 import android.app.Application
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
+import androidx.lifecycle.ProcessLifecycleOwner
 import androidx.work.Constraints
 import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.NetworkType
@@ -10,17 +13,19 @@ import com.dautovri.bitecurve.alerts.BiteAlerts
 import com.dautovri.bitecurve.billing.Entitlements
 import com.dautovri.bitecurve.data.ForecastService
 import com.dautovri.bitecurve.data.Prefs
+import com.dautovri.bitecurve.data.PressureLog
 import com.dautovri.bitecurve.data.Store
 import com.dautovri.bitecurve.data.TripSharing
+import com.dautovri.bitecurve.widget.Widgets
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
-import kotlinx.coroutines.flow.drop
-import androidx.lifecycle.Lifecycle
-import androidx.lifecycle.ProcessLifecycleOwner
-import com.dautovri.bitecurve.data.PressureLog
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.drop
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import java.io.File
 import java.util.concurrent.TimeUnit
@@ -33,6 +38,7 @@ class BiteCurveApp : Application() {
     lateinit var sharing: TripSharing
     lateinit var pressureLog: PressureLog
     lateinit var pressureSampler: PressureSampler
+    lateinit var widgets: Widgets
 
     /** Work that must outlive the screen that started it (downloads, ending a trip). */
     val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
@@ -54,10 +60,36 @@ class BiteCurveApp : Application() {
         pressureLog = PressureLog(File(noBackupFilesDir, "pressure.json"))
         pressureSampler = PressureSampler(this, pressureLog)
         sampleWhileInFront()
+        widgets = Widgets(this, File(filesDir, "widget.json"))
+        keepWidgetsCurrent()
         BiteAlerts.createChannel(this)
         // Pro bought, restored or lapsed: the alerts cover a week or two days accordingly.
         scope.launch { entitlements.isPro.drop(1).collect { BiteAlerts.reschedule(this@BiteCurveApp) } }
         scheduleBackgroundRefresh()
+    }
+
+    fun updateWidgets() {
+        scope.launch { widgets.update() }
+    }
+
+    /**
+     * At every start, when a spot is added, removed or changed, when Pro changes, and on leaving
+     * the app (the home screen comes next, with whatever was just downloaded).
+     */
+    private fun keepWidgetsCurrent() {
+        scope.launch {
+            var first = true
+            store.data.map { it.spots }.distinctUntilChanged().collectLatest {
+                // A new spot's forecast is still on its way.
+                if (!first) delay(4000)
+                first = false
+                widgets.update()
+            }
+        }
+        scope.launch { entitlements.isPro.drop(1).collect { widgets.update() } }
+        ProcessLifecycleOwner.get().lifecycle.addObserver(LifecycleEventObserver { _, event ->
+            if (event == Lifecycle.Event.ON_STOP) updateWidgets()
+        })
     }
 
     /** The barometer is read only while the app is open and the switch is on. */
@@ -73,11 +105,12 @@ class BiteCurveApp : Application() {
     fun places(): List<ForecastService.Place> =
         store.data.value.spots.map { ForecastService.Place(it.latitude, it.longitude, it.isSalt) }
 
-    /** Downloads forecasts for all spots; alerts follow the newest forecast the phone has. */
+    /** Downloads forecasts for all spots; alerts and the widget follow the newest forecast the phone has. */
     suspend fun refresh(): Pair<Int, Int> {
         val all = places()
         val saved = forecasts.prefetch(all)
         BiteAlerts.reschedule(this)
+        widgets.update()
         return saved to all.size
     }
 

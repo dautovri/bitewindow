@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">تقييم BiteCurve</string>
     <string name="send_feedback">إرسال ملاحظات</string>
     <string name="redeem_offer_code">استرداد رمز العرض</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">أضف موقعًا في BiteCurve لترى توقعات نشاطه هنا.</string>
+    <string name="bite_forecast">توقعات النشاط</string>
+    <string name="bite_index_x">مؤشر النشاط %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">افتح BiteCurve لتحديث التوقعات.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">أفضل مواقعك وأفضل فترة فيه، اليوم أو في اليوم الجيد التالي.</string>
 </resources>

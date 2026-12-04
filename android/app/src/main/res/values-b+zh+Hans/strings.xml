@@ -230,6 +230,11 @@
     <string name="rate_bitecurve">为 BiteCurve 评分</string>
     <string name="send_feedback">发送反馈</string>
     <string name="redeem_offer_code">兑换优惠代码</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">在 BiteCurve 中添加钓点即可在此查看鱼口预报。</string>
+    <string name="bite_forecast">鱼口预报</string>
+    <string name="bite_index_x">咬钩指数 %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">打开 BiteCurve 以更新预报。</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">今天或下一个好钓日的最佳钓点与黄金窗口期。</string>
     <string name="paywall_headline_days">规划你所有钓点未来 10 天的行程</string>
     <string name="paywall_sub_days">出发前就能查看每个钓点每天的评分和最佳窗口期。</string>
     <string name="paywall_headline_curve">查看每天的完整鱼口曲线</string>

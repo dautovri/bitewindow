@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">ให้คะแนน BiteCurve</string>
     <string name="send_feedback">ส่งความคิดเห็น</string>
     <string name="redeem_offer_code">แลกใช้รหัสข้อเสนอ</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">เพิ่มหมายใน BiteCurve เพื่อดูพยากรณ์การกินเหยื่อที่นี่</string>
+    <string name="bite_forecast">พยากรณ์การกินเหยื่อ</string>
+    <string name="bite_index_x">ดัชนีการกินเหยื่อ %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">เปิด BiteCurve เพื่ออัปเดตพยากรณ์</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">หมายที่ดีที่สุดของคุณและช่วงที่ดีที่สุด วันนี้หรือวันดีวันถัดไป</string>
 </resources>

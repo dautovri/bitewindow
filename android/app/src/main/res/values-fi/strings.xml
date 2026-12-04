@@ -230,6 +230,11 @@
     <string name="rate_bitecurve">Arvostele BiteCurve</string>
     <string name="send_feedback">Lähetä palautetta</string>
     <string name="redeem_offer_code">Lunasta tarjouskoodi</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Lisää kalapaikka BiteCurvessa nähdäksesi sen syöntiennusteen tässä.</string>
+    <string name="bite_forecast">Syöntiennuste</string>
+    <string name="bite_index_x">Syönti-indeksi %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Päivitä ennuste avaamalla BiteCurve.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Paras kalapaikkasi ja sen paras syöntiaika, tänään tai seuraavana hyvänä päivänä.</string>
     <string name="paywall_headline_days">Suunnittele seuraavat 10 päivää kaikille kalapaikoillesi</string>
     <string name="paywall_sub_days">Jokaisen päivän pisteet ja paras syöntihetki kullekin paikalle ennen kuin lähdet ajamaan.</string>
     <string name="paywall_headline_curve">Katso koko päivän käyrä joka päivälle</string>

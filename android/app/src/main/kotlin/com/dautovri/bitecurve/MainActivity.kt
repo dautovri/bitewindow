@@ -106,7 +106,10 @@ private fun Root() {
         app.scope.launch {
             if (nowSeconds() - app.forecasts.lastPrefetch.value > 3600) app.refresh()
             // No download due, but time has passed: lay the alerts out again from now.
-            else BiteAlerts.reschedule(app)
+            else {
+                BiteAlerts.reschedule(app)
+                app.widgets.update()
+            }
         }
         app.scope.launch { app.entitlements.refresh() }
         // Trips that could not be sent earlier (no signal at the water) go now.

@@ -230,6 +230,11 @@
     <string name="rate_bitecurve">BiteCurve beoordelen</string>
     <string name="send_feedback">Feedback sturen</string>
     <string name="redeem_offer_code">Aanbiedingscode inwisselen</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Voeg een stek toe in BiteCurve om hier de bijtverwachting te zien.</string>
+    <string name="bite_forecast">Bijtverwachting</string>
+    <string name="bite_index_x">Bijtindex %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Open BiteCurve om de verwachting bij te werken.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Je beste stek en het beste tijdvak, vandaag of op de eerstvolgende goede dag.</string>
     <string name="paywall_headline_days">Plan de komende 10 dagen voor al je stekken</string>
     <string name="paywall_sub_days">De score van elke dag en het beste tijdsvenster per stek, nog voordat je vertrekt.</string>
     <string name="paywall_headline_curve">Bekijk de volledige curve voor elke dag</string>

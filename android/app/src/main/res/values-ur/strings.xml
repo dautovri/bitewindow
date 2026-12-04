@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">BiteCurve کی درجہ بندی کریں</string>
     <string name="send_feedback">رائے بھیجیں</string>
     <string name="redeem_offer_code">آفر کوڈ ریڈیم کریں</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">یہاں بائٹ کی پیشگوئی دیکھنے کے لیے BiteCurve میں مقام شامل کریں۔</string>
+    <string name="bite_forecast">بائٹ پیشگوئی</string>
+    <string name="bite_index_x">بائٹ انڈیکس %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">پیشگوئی اپ ڈیٹ کرنے کے لیے BiteCurve کھولیں۔</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">آپ کا بہترین مقام اور اس کی بہترین ونڈو، آج یا اگلے اچھے دن۔</string>
 </resources>

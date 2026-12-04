@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">Beri Nilai BiteCurve</string>
     <string name="send_feedback">Kirim Masukan</string>
     <string name="redeem_offer_code">Tukarkan Kode Penawaran</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Tambahkan spot di BiteCurve untuk melihat prakiraan makannya di sini.</string>
+    <string name="bite_forecast">Prakiraan makan</string>
+    <string name="bite_index_x">Indeks makan %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Buka BiteCurve untuk memperbarui prakiraan.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Spot terbaik Anda dan jendela terbaiknya, hari ini atau hari bagus berikutnya.</string>
 </resources>

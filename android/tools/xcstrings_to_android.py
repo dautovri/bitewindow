@@ -3,6 +3,7 @@
 translations. Run from android/:  python3 tools/xcstrings_to_android.py
 
 Reads  ../App/BiteWindow/Localizable.xcstrings   (never written to)
+       ../App/BiteWidgets/Localizable.xcstrings  (the widget strings; never written to)
 Writes app/src/main/res/values*/strings.xml and app/src/main/res/xml/locales_config.xml
 
 A resource name is the English text in snake_case (first 48 characters). `%@` and `%lld`
@@ -16,6 +17,7 @@ from xml.sax.saxutils import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATALOG = os.path.join(ROOT, "..", "App", "BiteWindow", "Localizable.xcstrings")
+WIDGETS = os.path.join(ROOT, "..", "App", "BiteWidgets", "Localizable.xcstrings")
 RES = os.path.join(ROOT, "app", "src", "main", "res")
 EXTRA = os.path.join(ROOT, "tools", "android_strings.json")
 
@@ -67,6 +69,9 @@ def drop_sentence(text):
 
 def main():
     strings = json.load(open(CATALOG, encoding="utf-8"))["strings"]
+    # Added after the app's own, so no existing resource name changes; the app's wins a tie.
+    for key, entry in json.load(open(WIDGETS, encoding="utf-8"))["strings"].items():
+        strings.setdefault(key, entry)
     extra = json.load(open(EXTRA, encoding="utf-8"))
     taken = set(ANDROID_ONLY) | set(extra)
     names = {key: name_for(key, taken) for key in strings}

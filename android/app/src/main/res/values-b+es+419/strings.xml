@@ -230,4 +230,9 @@
     <string name="rate_bitecurve">Calificar BiteCurve</string>
     <string name="send_feedback">Enviar comentarios</string>
     <string name="redeem_offer_code">Canjear código de oferta</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Agrega un lugar en BiteCurve para ver aquí su pronóstico de picada.</string>
+    <string name="bite_forecast">Pronóstico de picada</string>
+    <string name="bite_index_x">Índice de picada %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Abre BiteCurve para actualizar el pronóstico.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Tu mejor lugar y su mejor ventana, hoy o el próximo día bueno.</string>
 </resources>

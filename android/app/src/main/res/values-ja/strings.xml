@@ -230,6 +230,11 @@
     <string name="rate_bitecurve">BiteCurveを評価</string>
     <string name="send_feedback">フィードバックを送信</string>
     <string name="redeem_offer_code">オファーコードを使う</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">BiteCurveでポイントを追加すると、ここに時合い予報が表示されます。</string>
+    <string name="bite_forecast">時合い予報</string>
+    <string name="bite_index_x">食い指数 %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">BiteCurveを開いて予報を更新してください。</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">今日または次の好条件の日のベストポイントとベストな時合い。</string>
     <string name="paywall_headline_days">すべてのポイントの10日先まで計画しよう</string>
     <string name="paywall_sub_days">出発前に、各ポイントの毎日のスコアと狙い目の時間帯をチェックできます。</string>
     <string name="paywall_headline_curve">毎日の完全な予測カーブを確認</string>

@@ -230,6 +230,11 @@
     <string name="rate_bitecurve">Vurder BiteCurve</string>
     <string name="send_feedback">Send tilbakemelding</string>
     <string name="redeem_offer_code">Løs inn tilbudskode</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Legg til en fiskeplass i BiteCurve for å se bittprognosen her.</string>
+    <string name="bite_forecast">Bittprognose</string>
+    <string name="bite_index_x">Bittindeks %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Åpne BiteCurve for å oppdatere prognosen.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Din beste fiskeplass og beste bittperiode, i dag eller neste gode dag.</string>
     <string name="paywall_headline_days">Planlegg de neste 10 dagene for alle fiskeplassene dine</string>
     <string name="paywall_sub_days">Hver dags poengsum og beste vindu for hver plass, før du kjører av gårde.</string>
     <string name="paywall_headline_curve">Se hele kurven for hver dag</string>

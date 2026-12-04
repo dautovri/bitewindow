@@ -232,6 +232,11 @@
     <string name="rate_bitecurve">Rate BiteCurve</string>
     <string name="send_feedback">Send Feedback</string>
     <string name="redeem_offer_code">Redeem Offer Code</string>
+    <string name="add_a_spot_in_bitecurve_to_see_its_bite_forecast">Add a spot in BiteCurve to see its bite forecast here.</string>
+    <string name="bite_forecast">Bite forecast</string>
+    <string name="bite_index_x">Bite index %1$d</string>
+    <string name="open_bitecurve_to_update_the_forecast">Open BiteCurve to update the forecast.</string>
+    <string name="your_best_spot_and_its_best_window_today_or_the">Your best spot and its best window, today or the next good day.</string>
     <string name="paywall_headline_days">Plan the next 10 days across all your spots</string>
     <string name="paywall_sub_days">Every day\'s score and best window for each spot, before you drive.</string>
     <string name="paywall_headline_curve">See the full curve for every day</string>
