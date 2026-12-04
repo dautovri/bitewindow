@@ -542,8 +542,11 @@ fun DayStrip(days: List<StripDay>, selected: Double?, zone: ZoneId, onTap: (Stri
     val colors = Theme.colors
     val best = days.mapNotNull { it.index }.maxOrNull()
     val pro = stringResource(R.string.bitecurve_pro)
-    // Where each day sits, and one highlight under them that glides to the selected one.
-    val places = remember { mutableStateMapOf<Double, Rect>() }
+    // Where each place in the row sits, and one highlight under the days that glides to the
+    // selected one. By position, not date: a chip that stays put is not placed again when the
+    // days move along by one.
+    val places = remember { mutableStateMapOf<Int, Rect>() }
+    val selectedPlace = days.indexOfFirst { it.date == selected }
     val highlight = remember { Highlight() }
     val (from, glide) = remember(selected) {
         // Taken up from wherever the highlight is, also in the middle of a glide.
@@ -553,7 +556,7 @@ fun DayStrip(days: List<StripDay>, selected: Double?, zone: ZoneId, onTap: (Stri
     LaunchedEffect(glide) { if (glide.value < 1f) glide.animateTo(1f, Motion.spec(Motion.SELECT)) }
     Row(
         Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp).drawBehind {
-            val target = places[selected]
+            val target = places[selectedPlace]
             if (target == null) {
                 highlight.shown = null
                 return@drawBehind
@@ -570,14 +573,14 @@ fun DayStrip(days: List<StripDay>, selected: Double?, zone: ZoneId, onTap: (Stri
         },
         horizontalArrangement = Arrangement.spacedBy(4.dp),
     ) {
-        for (day in days) {
+        days.forEachIndexed { index, day ->
             val isSelected = day.date == selected
             val shape = RoundedCornerShape(16.dp)
             val description = fullDay(day.date, zone)
             val state = if (day.isLocked) pro else day.index?.let { "${it.roundToInt()}" } ?: "–"
             Column(
                 Modifier
-                    .onPlaced { places[day.date] = Rect(it.positionInParent(), it.size.toSize()) }
+                    .onPlaced { places[index] = Rect(it.positionInParent(), it.size.toSize()) }
                     .clip(shape)
                     .clickable { onTap(day) }
                     .widthIn(min = 56.dp)
