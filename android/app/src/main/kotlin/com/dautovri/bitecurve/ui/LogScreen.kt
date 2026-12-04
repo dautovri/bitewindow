@@ -290,10 +290,13 @@ private fun CatchButtons(count: Int, onCatch: () -> Unit, onTakeBack: () -> Unit
             // One line, a little smaller if it must be; at very large text sizes it wraps instead.
             val large = LocalDensity.current.fontScale >= 1.5f
             val style = MaterialTheme.typography.titleLarge
+            // A label too long even at the smallest size takes a second line, so the count is never cut off.
+            var wraps by remember { mutableStateOf(false) }
             Text(
                 stringResource(R.string.fish_caught_x, count), Modifier.weight(1f, fill = false).rollingDigits(count, roll, colors.onSolid),
-                style = style, fontWeight = FontWeight.Bold, color = colors.onSolid, onTextLayout = { roll.layout = it },
-                maxLines = if (large) Int.MAX_VALUE else 1,
+                style = style, fontWeight = FontWeight.Bold, color = colors.onSolid,
+                onTextLayout = { roll.layout = it; if (it.hasVisualOverflow) wraps = true },
+                maxLines = if (large) Int.MAX_VALUE else if (wraps) 2 else 1,
                 autoSize = if (large) null else TextAutoSize.StepBased(minFontSize = style.fontSize * 0.7f, maxFontSize = style.fontSize),
             )
         }
