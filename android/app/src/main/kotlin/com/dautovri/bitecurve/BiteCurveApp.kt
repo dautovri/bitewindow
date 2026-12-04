@@ -16,6 +16,11 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.drop
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.ProcessLifecycleOwner
+import com.dautovri.bitecurve.data.PressureLog
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.launch
 import java.io.File
 import java.util.concurrent.TimeUnit
@@ -26,6 +31,8 @@ class BiteCurveApp : Application() {
     lateinit var prefs: Prefs
     lateinit var entitlements: Entitlements
     lateinit var sharing: TripSharing
+    lateinit var pressureLog: PressureLog
+    lateinit var pressureSampler: PressureSampler
 
     /** Work that must outlive the screen that started it (downloads, ending a trip). */
     val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
@@ -43,10 +50,23 @@ class BiteCurveApp : Application() {
         forecasts = ForecastService(File(filesDir, "forecasts"), baseUrl = { apiBaseOverride ?: BuildConfig.API_BASE })
         entitlements = Entitlements(this, scope)
         sharing = TripSharing(store, prefs) { path, body -> forecasts.post(path, body) }
+        // Outside Android backup: barometer readings stay on this device.
+        pressureLog = PressureLog(File(noBackupFilesDir, "pressure.json"))
+        pressureSampler = PressureSampler(this, pressureLog)
+        sampleWhileInFront()
         BiteAlerts.createChannel(this)
         // Pro bought, restored or lapsed: the alerts cover a week or two days accordingly.
         scope.launch { entitlements.isPro.drop(1).collect { BiteAlerts.reschedule(this@BiteCurveApp) } }
         scheduleBackgroundRefresh()
+    }
+
+    /** The barometer is read only while the app is open and the switch is on. */
+    private fun sampleWhileInFront() {
+        scope.launch {
+            combine(prefs.livePressure, ProcessLifecycleOwner.get().lifecycle.currentStateFlow) { on, state ->
+                on && state.isAtLeast(Lifecycle.State.STARTED)
+            }.distinctUntilChanged().collect { if (it) pressureSampler.start() else pressureSampler.stop() }
+        }
     }
 
     /** Places to keep available offline: every saved spot. */

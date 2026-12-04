@@ -94,6 +94,9 @@ fun windSpeed(kmh: Double): String =
 fun pressure(hPa: Double): String =
     if (units() == Units.US) measure(hPa * 0.0295299830714, MeasureUnit.INCH_HG, 2) else measure(hPa, MeasureUnit.HECTOPASCAL, 0)
 
+/** The phone barometer's own reading, in hectopascals everywhere, as on iOS. */
+fun stationPressure(hPa: Double): String = measure(hPa, MeasureUnit.HECTOPASCAL, 1)
+
 fun durationHours(hours: Double): String = measure(hours, MeasureUnit.HOUR, 1)
 
 fun Species.label(context: Context): String = context.getString(

@@ -48,6 +48,16 @@ class Prefs(context: Context) : SharingSettings {
         get() = store.getString("tripSharingAngler", null)
         set(value) = store.edit().putString("tripSharingAngler", value).apply()
 
+    private val pressure = MutableStateFlow(store.getBoolean("livePressure", false))
+
+    /** "Live pressure from my phone": off until switched on. */
+    val livePressure: StateFlow<Boolean> = pressure
+
+    fun setLivePressure(value: Boolean) {
+        store.edit().putBoolean("livePressure", value).apply()
+        pressure.value = value
+    }
+
     /** The alarms laid out for bite alerts, as JSON (see `BiteAlerts`). */
     var scheduledAlerts: String
         get() = store.getString("scheduledAlerts", null) ?: "[]"

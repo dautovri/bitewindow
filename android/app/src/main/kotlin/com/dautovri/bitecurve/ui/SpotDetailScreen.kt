@@ -85,6 +85,7 @@ import com.dautovri.bitecurve.data.Forecast
 import com.dautovri.bitecurve.data.Spot
 import com.dautovri.bitecurve.data.Trip
 import com.dautovri.bitecurve.data.WaterReading
+import com.dautovri.bitecurve.data.livePressureSeries
 import com.dautovri.bitecurve.data.nowSeconds
 import com.dautovri.bitecurve.data.startOfDay
 import kotlinx.coroutines.launch
@@ -116,6 +117,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
     val lastPrefetch by app.forecasts.lastPrefetch.collectAsStateWithLifecycle()
     val didOnboard by app.prefs.didOnboard.collectAsStateWithLifecycle()
     val houbyPromoDone by app.prefs.houbyPromoDone.collectAsStateWithLifecycle()
+    val readings by app.pressureLog.samples.collectAsStateWithLifecycle()
     val spot = data.spots.firstOrNull { it.id == spotId }
     if (spot == null) {
         LaunchedEffect(Unit) { onBack() }
@@ -156,8 +158,14 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
         waterReading = spot.waterReading(service)
     }
 
+    // While a trip runs here, the phone barometer stands in for the forecast pressure trend.
+    val tripStart = data.activeTripAt(spot)?.startedAt
+    val livePressure = remember(forecast, readings, tripStart) {
+        livePressureSeries(forecast?.hours ?: emptyList(), readings, tripStart)
+    }
+
     // Free: today and tomorrow, then locked dates. Pro: the full 10-day horizon.
-    val days by produceState(emptyList<DaySummary>(), forecast, tide, isPro, spot.timeZoneId, spot.waterRaw, spot.speciesRaw, spot.bankBearingDeg, waterReading) {
+    val days by produceState(emptyList<DaySummary>(), forecast, tide, isPro, spot.timeZoneId, spot.waterRaw, spot.speciesRaw, spot.bankBearingDeg, waterReading, livePressure) {
         val f = forecast ?: return@produceState
         value = withContext(Dispatchers.Default) {
             val now = nowSeconds()
@@ -165,7 +173,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
             val count = if (isPro) Entitlements.horizonDays else Entitlements.freeDays
             val end = startOfDay(now, zone, count.toLong())
             val spotContext = spot.context(service).copy(tide = if (spot.isSalt) tide else null)
-            val points = Forecaster.curve(spotContext, f.hours, today, end, fillMissingWeather = true)
+            val points = Forecaster.curve(spotContext, f.hours, today, end, pressure = livePressure, fillMissingWeather = true)
             // Today's window starts no earlier than now; the curve still covers the whole day.
             val cutoff = now - 900
             val out = points.groupBy { startOfDay(it.time, zone) }.filter { it.key < end }
@@ -195,7 +203,10 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
     ) { padding ->
         Column(Modifier.fillMaxSize().padding(padding).verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally) {
             Column(Modifier.widthIn(max = Theme.readableWidth).padding(top = 8.dp, bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(Theme.gap)) {
-                Box(Modifier.padding(horizontal = 20.dp)) { StatusBanner(forecast) }
+                Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    StatusBanner(forecast)
+                    if (livePressure != null) Note(Icons.Filled.Speed, stringResource(R.string.pressure_trend_from_your_phone_s_barometer))
+                }
 
                 if (days.isNotEmpty()) {
                     DayStrip(days.map { StripDay(it.date, it.window?.meanIndex, it.isLocked) }, day?.date, zone) { tapped ->

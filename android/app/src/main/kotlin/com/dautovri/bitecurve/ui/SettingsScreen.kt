@@ -182,6 +182,26 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
                     }
                 }
 
+                // Phones without a barometer see nothing of this.
+                if (app.pressureSampler.isAvailable) {
+                    val livePressure by app.prefs.livePressure.collectAsStateWithLifecycle()
+                    val station by app.pressureSampler.latestHPa.collectAsStateWithLifecycle()
+                    Section(footer = stringResource(R.string.samples_are_stored_on_this_device_only_while_the)) {
+                        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                            Text(stringResource(R.string.live_pressure_from_my_phone), Modifier.weight(1f), color = colors.primaryText)
+                            Switch(livePressure, { app.prefs.setLivePressure(it) })
+                        }
+                        val hPa = station
+                        if (livePressure && hPa != null) {
+                            Hairline()
+                            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                                Text(stringResource(R.string.station_pressure), Modifier.weight(1f), color = colors.primaryText)
+                                Text(stationPressure(hPa), color = colors.secondaryText)
+                            }
+                        }
+                    }
+                }
+
                 val shared = TripSharing.sharedCount(data.trips)
                 Section(
                     footer = stringResource(R.string.off_unless_you_switch_it_on_helps_tune_the_forec) + " " + stringResource(R.string.trips_already_in_your_log_are_sent_too),
