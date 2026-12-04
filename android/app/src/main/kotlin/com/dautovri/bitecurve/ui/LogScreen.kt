@@ -20,6 +20,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -59,6 +60,7 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.CustomAccessibilityAction
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -71,52 +73,15 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.dautovri.bitecurve.BiteCurveApp
 import com.dautovri.bitecurve.R
-import com.dautovri.bitecurve.core.CatchModel
 import com.dautovri.bitecurve.core.Scorecard
-import com.dautovri.bitecurve.core.Weights
 import com.dautovri.bitecurve.data.Spot
 import com.dautovri.bitecurve.data.StoreData
 import com.dautovri.bitecurve.data.Trip
-import com.dautovri.bitecurve.data.TripFitRecord
+import com.dautovri.bitecurve.data.TripRecorder
 import com.dautovri.bitecurve.data.nowSeconds
 import kotlinx.coroutines.delay
-import kotlinx.coroutines.launch
 import java.time.ZoneId
 import kotlin.math.roundToInt
-
-/**
- * Ends the trip and stores what the model expected for it, so the trip can train the personal
- * catch rate later. Runs in the app's own scope: leaving the screen must not lose it.
- */
-fun endTrip(app: BiteCurveApp, tripId: String) {
-    val data = app.store.data.value
-    val trip = data.trips.firstOrNull { it.id == tripId } ?: return
-    val spot = data.spots.firstOrNull { it.id == trip.spotId }
-    val start = trip.startedAt
-    val finish = nowSeconds()
-    // Neutral estimate first, so the trip counts even if the app quits now.
-    app.store.updateTrip(tripId) { it.copy(expectedCatch = CatchModel.expectedCatch(emptyList(), start, finish), endedAt = finish) }
-    if (finish - start > CatchModel.maxTripHours * 3600) return
-    val service = app.forecasts
-    val base = spot?.context(service)
-    val water = spot?.waterReading(service)
-    app.scope.launch {
-        var context = base
-        if (base != null && base.water.isSalt) context = base.copy(tide = service.tideStation(base.latitude, base.longitude))
-        val points = service.tripPoints(context, start, finish)
-        app.store.updateTrip(tripId) { it.copy(expectedCatch = CatchModel.expectedCatch(points, start, finish)) }
-        val times = trip.completeCatchTimes ?: return@launch
-        val record = Scorecard.record(points, start, finish, times) ?: return@launch
-        // Kept on the phone: the only form in which this trip could ever tune the weights.
-        val fit = context?.let { c ->
-            Scorecard.slices(points, Weights.prior(c.water, c.species), start, finish, times)?.let { slices ->
-                TripFitRecord(water = c.water.raw, species = c.species.raw, waterTempC = water?.tempC, waterSource = water?.source?.wireName,
-                    hasBank = c.bankBearingDeg != null, hasTideStation = c.tide != null, slices = slices)
-            }
-        }
-        app.store.updateTrip(tripId) { it.copy(bandHours = record.hours, bandCatches = record.catches, forecastIndex = record.meanIndex, fitRecord = fit) }
-    }
-}
 
 /**
  * Trip log. Ending a trip with zero fish is a single tap, because blank trips
@@ -263,8 +228,29 @@ private fun ActiveTripCard(trip: Trip, data: StoreData) {
                     trip.completeCatchTimes?.takeIf { it.isNotEmpty() }?.let { CatchTimesLine(it, zone) }
                 }
             }
-            Button({ endTrip(app, trip.id) }, Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
+            PlannedQuestion(trip.planned) { answer -> app.store.updateTrip(trip.id) { it.copy(planned = answer) } }
+            Button({ TripRecorder.end(app, trip.id) }, Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
                 Text(stringResource(if (trip.catchCount == 0) R.string.end_trip_no_fish else R.string.end_trip), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
+            }
+        }
+    }
+}
+
+/** "Planned from forecast?" with Yes and No. Optional: tapping the chosen answer again clears it. */
+@Composable
+private fun PlannedQuestion(planned: Boolean?, onAnswer: (Boolean?) -> Unit) {
+    val colors = Theme.colors
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text(stringResource(R.string.planned_from_forecast), Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)
+        for ((value, label) in listOf(true to R.string.yes, false to R.string.no)) {
+            val on = planned == value
+            Box(
+                Modifier.clip(CircleShape).background(if (on) colors.accent else colors.well)
+                    .selectable(selected = on, role = Role.Button) { onAnswer(if (on) null else value) }
+                    .heightIn(min = 44.dp).widthIn(min = 56.dp).padding(horizontal = 14.dp),
+                contentAlignment = Alignment.Center,
+            ) {
+                Text(stringResource(label), style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, color = if (on) colors.onSolid else colors.secondaryText)
             }
         }
     }

@@ -59,6 +59,9 @@ class BiteColors(
         BiteBand.SLOW -> if (isDark) Color(0xFF94A3B8) else Color(0xFF64748B)
     }
 
+    /** Text on a solid bite or accent colour: white in light mode, near-black on the bright dark-mode fills. */
+    val onSolid: Color get() = if (isDark) Color(0xFF041017) else Color.White
+
     val positive: Color get() = if (isDark) Color(0xFF34D399) else Color(0xFF059669)
     val negative: Color get() = if (isDark) Color(0xFFFBBF24) else Color(0xFFD97706)
 }

@@ -90,6 +90,11 @@ data class Trip(
     val fitRecord: TripFitRecord? = null,
     /** When this trip was sent under opt-in sharing (not built on Android yet). */
     val sharedAt: Double? = null,
+    /**
+     * Whether the angler chose this time because of the forecast, as they answered on the
+     * running trip; null when they did not answer. Nothing is guessed.
+     */
+    val planned: Boolean? = null,
 ) {
     val isActive: Boolean get() = endedAt == null
     val hours: Double get() = ((endedAt ?: nowSeconds()) - startedAt) / 3600
@@ -137,6 +142,10 @@ data class TripFitRecord(
     val hasBank: Boolean,
     val hasTideStation: Boolean,
     val slices: List<FactorSlice>,
+    /** The scoring model the slices came from (`Forecaster.modelID`); null in records saved before it was stored. */
+    val model: String? = null,
+    /** See `Trip.planned`. */
+    val planned: Boolean? = null,
 )
 
 @Serializable

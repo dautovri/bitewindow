@@ -55,6 +55,12 @@ data class BiteWindow(val start: Double, val end: Double, val meanIndex: Double)
 data class SpeciesOutlook(val species: Species, val index: Double)
 
 object Forecaster {
+    /**
+     * Names the scoring model (terms and weights) a trip was scored with, so later fits can tell
+     * data scored by different models apart. Change it whenever the weights change.
+     */
+    const val modelID = "prior-1"
+
     /** Logistic gain. With k = 3 a fully favourable day (Σ w·z ≈ 0.9) scores ~94. */
     const val gain = 3.0
 
