@@ -3,6 +3,15 @@ import CoreTransferable
 import SwiftUI
 import UIKit
 
+/// The app's reading direction for the shared pictures: ImageRenderer does not take it from the
+/// app, so in Arabic, Hebrew and Urdu the pictures were laid out left to right.
+enum ShareLayout {
+    static var direction: LayoutDirection {
+        let language = Bundle.main.preferredLocalizations.first ?? "en"
+        return Locale.Language(identifier: language).characterDirection == .rightToLeft ? .rightToLeft : .leftToRight
+    }
+}
+
 /// A day's forecast at a spot as a picture to send to a fishing partner: the index, the best
 /// window and the date on a card, drawn only when the share sheet asks for it.
 struct ForecastShare: Transferable {
@@ -28,7 +37,8 @@ struct ForecastShare: Transferable {
 
     @MainActor
     func uiImage(scale: CGFloat) -> UIImage? {
-        let renderer = ImageRenderer(content: ForecastShareCard(share: self).environment(\.colorScheme, .dark))
+        let renderer = ImageRenderer(content: ForecastShareCard(share: self).environment(\.colorScheme, .dark)
+            .environment(\.layoutDirection, ShareLayout.direction))
         renderer.scale = scale
         return renderer.uiImage
     }
@@ -70,13 +80,111 @@ struct ForecastShareCard: View {
                         .foregroundStyle(BiteScale.color(index))
                 }
             }
-            Text("Bite index 0–100. An estimate, not a guarantee.")
-                .font(.caption)
-                .foregroundStyle(.secondary)
+            HStack(alignment: .firstTextBaseline) {
+                Text("Bite index 0–100. An estimate, not a guarantee.")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                Spacer(minLength: 8)
+                // The index is scored from WeatherKit data, so the picture carries the mark too.
+                Text(verbatim: "\u{F8FF}Weather")
+                    .font(.caption.weight(.medium))
+                    .foregroundStyle(.secondary)
+            }
+            ShareBrandLine()
         }
         .padding(24)
         .frame(width: 380, alignment: .leading)
         .foregroundStyle(.white)
         .background(Color(red: 0.027, green: 0.067, blue: 0.102))
+    }
+}
+
+/// A finished trip as a picture: what the forecast said and what was caught. No spot name and
+/// no place, so sharing it gives nothing away.
+struct TripShare: Transferable {
+    let day: Date
+    let timeZone: TimeZone
+    let index: Double
+    let catches: Int
+    let hours: Double
+
+    static var transferRepresentation: some TransferRepresentation {
+        DataRepresentation(exportedContentType: .png) { share in
+            try await share.png()
+        }
+        .suggestedFileName { _ in "BiteCurve" }
+    }
+
+    @MainActor
+    private func png() throws -> Data {
+        let renderer = ImageRenderer(content: TripShareCard(share: self).environment(\.colorScheme, .dark)
+            .environment(\.layoutDirection, ShareLayout.direction))
+        renderer.scale = 3
+        guard let data = renderer.uiImage?.pngData() else { throw ForecastShare.RenderError.failed }
+        return data
+    }
+}
+
+/// The trip picture. Always the dark palette, like the forecast card.
+struct TripShareCard: View {
+    let share: TripShare
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 18) {
+            HStack(spacing: 8) {
+                Image(systemName: "fish.fill").foregroundStyle(Theme.accent)
+                Text(verbatim: "BiteCurve").font(.headline)
+                Spacer()
+                Text(verbatim: share.day.formatted(.dateTime.weekday(.wide).month().day(), in: share.timeZone))
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+            }
+            HStack(spacing: 18) {
+                IndexGauge(index: share.index, size: 96)
+                VStack(alignment: .leading, spacing: 6) {
+                    Text("Forecast \(Int(share.index.rounded())) · \(BiteScale.label(share.index))")
+                        .font(.headline)
+                        .foregroundStyle(BiteScale.color(share.index))
+                    HStack(spacing: 8) {
+                        Image(systemName: share.catches == 0 ? "fish" : "fish.fill")
+                        if share.catches == 0 {
+                            Text("Blank")
+                        } else {
+                            Text(verbatim: "\(share.catches)").monospacedDigit()
+                        }
+                    }
+                    .font(.largeTitle.bold())
+                    Text(verbatim: Measurement(value: share.hours, unit: UnitDuration.hours)
+                        .formatted(.measurement(width: .abbreviated, usage: .asProvided, numberFormatStyle: .number.precision(.fractionLength(1)))))
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                }
+            }
+            HStack(alignment: .firstTextBaseline) {
+                Text("Bite index 0–100. An estimate, not a guarantee.")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                Spacer(minLength: 8)
+                // The index is scored from WeatherKit data, so the picture carries the mark too.
+                Text(verbatim: "\u{F8FF}Weather")
+                    .font(.caption.weight(.medium))
+                    .foregroundStyle(.secondary)
+            }
+            ShareBrandLine()
+        }
+        .padding(24)
+        .frame(width: 380, alignment: .leading)
+        .foregroundStyle(.white)
+        .background(Color(red: 0.027, green: 0.067, blue: 0.102))
+    }
+}
+
+/// The quiet last line of both pictures: where the app is, for whoever receives one.
+private struct ShareBrandLine: View {
+    var body: some View {
+        Text(verbatim: "BiteCurve · \(Legal.shortStoreLink)")
+            .font(.caption2)
+            .foregroundStyle(.tertiary)
+            .environment(\.layoutDirection, .leftToRight)
     }
 }

@@ -2,6 +2,7 @@ import BackgroundTasks
 import BiteCore
 import SwiftData
 import SwiftUI
+import os
 
 @main
 struct BiteWindowApp: App {
@@ -10,6 +11,7 @@ struct BiteWindowApp: App {
     /// purchases in their local store would wait for an Apple Account for good.
     static let isHostingTests = ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil
 
+    @UIApplicationDelegateAdaptor private var appDelegate: AppDelegate
     @State private var entitlements = EntitlementManager(listens: !BiteWindowApp.isHostingTests)
     @State private var sampler = PressureSampler()
 
@@ -29,18 +31,90 @@ struct BiteWindowApp: App {
     }
 }
 
+/// Sets up notification handling at launch, before any notification action can arrive.
+final class AppDelegate: NSObject, UIApplicationDelegate {
+    func application(_ application: UIApplication,
+                     didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
+        MainActor.assumeIsolated { NotificationHandler.install() }
+        return true
+    }
+
+    func application(_ application: UIApplication, supportedInterfaceOrientationsFor window: UIWindow?) -> UIInterfaceOrientationMask {
+        MainActor.assumeIsolated {
+            // Asked without a window (early at launch): the screen the app's scene is on.
+            let scene = window?.windowScene ?? application.connectedScenes.lazy.compactMap { $0 as? UIWindowScene }.first
+            guard let screen = scene?.screen else { return .portrait }
+            return ScreenRotation.orientations(forScreen: screen.bounds.size)
+        }
+    }
+}
+
+/// Portrait on a phone-sized screen, as the app always was. A screen as big as a small tablet
+/// (the inner screen of an unfolded iPhone Duo) turns with the device, so the app fills it.
+enum ScreenRotation {
+    /// The short side, in points, from which a screen turns: the Duo's outer screen is 466,
+    /// its inner screen 669, the largest iPhone 440.
+    static let minimumShortSide: CGFloat = 600
+
+    static func orientations(forScreen size: CGSize) -> UIInterfaceOrientationMask {
+        #if DEBUG
+        // `-BCTurnAnyScreen YES` turns on a phone too: an iPhone Pro Max on its side is a
+        // regular-width window, so UI tests can switch between one column and two, as folding does.
+        if UserDefaults.standard.bool(forKey: "BCTurnAnyScreen") { return .allButUpsideDown }
+        #endif
+        return min(size.width, size.height) >= minimumShortSide ? .all : .portrait
+    }
+
+    /// Has UIKit read the orientations again, after the app moved to the other screen.
+    @MainActor static func refresh() {
+        for case let scene as UIWindowScene in UIApplication.shared.connectedScenes {
+            for window in scene.windows {
+                window.rootViewController?.setNeedsUpdateOfSupportedInterfaceOrientations()
+            }
+        }
+    }
+}
+
 /// Keeps every spot's forecast saved on the device for use without signal.
 enum OfflineStore {
     /// Must match `BGTaskSchedulerPermittedIdentifiers` in project.yml.
     static let refreshTaskID = "com.dautovri.bitecurve.refresh"
 
+    /// Opens the store through `BiteMigrationPlan`. If it still cannot be opened (a failed
+    /// migration, a damaged file), the old files are moved aside, not deleted, and a fresh store
+    /// is opened, so the app starts instead of crashing on every launch. A later version can
+    /// read the moved files back.
     static let container: ModelContainer = {
+        let schema = Schema(versionedSchema: BiteSchemaV1.self)
+        let configuration = ModelConfiguration(schema: schema)
+        func open() throws -> ModelContainer {
+            try ModelContainer(for: schema, migrationPlan: BiteMigrationPlan.self, configurations: configuration)
+        }
         do {
-            return try ModelContainer(for: Spot.self, Trip.self, PressureSample.self)
+            return try open()
         } catch {
-            fatalError("Cannot open the data store: \(error)")
+            let log = Logger(subsystem: "com.dautovri.bitecurve", category: "store")
+            log.error("store could not be opened, moving it aside: \(error.localizedDescription, privacy: .public)")
+            moveStoreAside(configuration.url)
+            if let container = try? open() { return container }
+            // Last resort: a store in memory. Nothing is saved, but the app runs.
+            do {
+                return try ModelContainer(for: schema, configurations: ModelConfiguration(schema: schema, isStoredInMemoryOnly: true))
+            } catch {
+                fatalError("Cannot open even an in-memory store: \(error)")
+            }
         }
     }()
+
+    /// Renames the store and its journal files to `<name>.unreadable-<time>`.
+    private static func moveStoreAside(_ url: URL) {
+        let stamp = Int(Date().timeIntervalSince1970)
+        for suffix in ["", "-shm", "-wal"] {
+            let file = URL(fileURLWithPath: url.path + suffix)
+            guard FileManager.default.fileExists(atPath: file.path) else { continue }
+            try? FileManager.default.moveItem(at: file, to: URL(fileURLWithPath: file.path + ".unreadable-\(stamp)"))
+        }
+    }
 
     static func places() -> [ForecastService.Place] {
         let context = ModelContext(container)
@@ -50,6 +124,8 @@ enum OfflineStore {
 
     /// Downloads forecasts for all spots.
     static func refresh() async -> (saved: Int, total: Int) {
+        // Alerts and widgets cover the days the current Pro state allows.
+        await EntitlementManager.updateCachedPro()
         let all = places()
         let saved = await ForecastService.shared.prefetch(all)
         // Alerts and widgets follow the newest forecast the phone has.
@@ -79,12 +155,14 @@ final class AppRouter {
 
 struct RootView: View {
     @Environment(PressureSampler.self) private var sampler
+    @Environment(EntitlementManager.self) private var entitlements
     @State private var router = AppRouter()
     /// Set once the welcome screen was answered (or was never needed).
     @AppStorage("didOnboard") private var didOnboard = false
     @State private var showWelcome = false
     @Environment(\.modelContext) private var modelContext
     @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.openURL) private var openURL
     @AppStorage(PressureSampler.enabledKey) private var livePressure = false
     @AppStorage(ForecastService.lastPrefetchKey) private var lastPrefetch = 0.0
 
@@ -106,7 +184,13 @@ struct RootView: View {
         }
         .tint(Theme.accent)
         .environment(router)
+        // The medium widget's Apple Weather mark links the legal page; a widget link always
+        // opens the app first, which hands this one on to the browser.
+        .onOpenURL { url in
+            if url == AppleWeatherAttribution.legalURL { openURL(url) }
+        }
         .task {
+            CrossPromo.recordLaunch()
             pruneSamples()
             #if DEBUG
             seedSampleSpotsIfAsked()
@@ -152,6 +236,15 @@ struct RootView: View {
                 OfflineStore.scheduleBackgroundRefresh()
             }
         }
+        // Folding or unfolding an iPhone Duo moves the app to the other screen, which may turn.
+        .onGeometryChange(for: CGSize.self) { $0.size } action: { _ in ScreenRotation.refresh() }
+        // Buying or losing Pro changes how many days alerts and widgets cover.
+        .onChange(of: entitlements.isPro) {
+            Task {
+                await BiteAlerts.reschedule()
+                await WidgetSnapshotWriter.update()
+            }
+        }
         // `initial: true` restarts sampling on launch when the toggle was left on.
         .onChange(of: livePressure, initial: true) { _, on in
             if on {
@@ -185,6 +278,12 @@ extension RootView {
     /// `-BCSeedSpots YES` fills an empty install with three sample spots and a
     /// short trip log, for screenshots and UI checks. Debug builds only.
     func seedSampleSpotsIfAsked() {
+        // `-BCFreshStore YES` empties the store first, so UI tests always start from the samples.
+        if UserDefaults.standard.bool(forKey: "BCFreshStore") {
+            try? modelContext.delete(model: Trip.self)
+            try? modelContext.delete(model: Spot.self)
+            try? modelContext.save()
+        }
         guard UserDefaults.standard.bool(forKey: "BCSeedSpots"),
               ((try? modelContext.fetchCount(FetchDescriptor<Spot>())) ?? 0) == 0 else { return }
         let minnetonka = Spot(name: "Lake Minnetonka", latitude: 44.933, longitude: -93.563)
@@ -197,6 +296,12 @@ extension RootView {
         montauk.species = .rainbowTrout
         montauk.water = .coldFreshwater
         [minnetonka, fork, montauk].forEach(modelContext.insert)
+        // `-BCSeedSaltSpot YES` adds a saltwater spot outside NOAA's tide stations (no tide data).
+        if UserDefaults.standard.bool(forKey: "BCSeedSaltSpot") {
+            let kiel = Spot(name: "Kiel Fjord", latitude: 54.37, longitude: 10.17)
+            kiel.water = .inshoreSalt
+            modelContext.insert(kiel)
+        }
         let day: TimeInterval = 86_400
         for (spot, daysAgo, hours, fish) in [(minnetonka, 2.0, 3.0, 4), (minnetonka, 9.0, 2.5, 0), (fork, 16.0, 3.0, 0),
                                              (fork, 5.0, 4.0, 6), (montauk, 12.0, 3.5, 2)] {

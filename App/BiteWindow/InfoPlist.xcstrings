@@ -4,6 +4,30 @@
     "NSMotionUsageDescription": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يقرأ بارومتر هاتفك لمتابعة اتجاه الضغط المباشر في موقعك."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনার স্পটে চাপের লাইভ প্রবণতা জানতে আপনার iPhone-এর ব্যারোমিটার পড়ে।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Llegeix el baròmetre del telèfon per seguir en directe la tendència de la pressió al teu lloc."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Čte barometr vašeho telefonu a sleduje aktuální vývoj tlaku na vašem místě."
+          }
+        },
         "da": {
           "stringUnit": {
             "state": "translated",
@@ -14,6 +38,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Liest das Barometer deines iPhones aus, um den aktuellen Drucktrend an deinem Spot zu verfolgen."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαβάζει το βαρόμετρο του τηλεφώνου σας για να παρακολουθεί τη ζωντανή τάση πίεσης στο σημείο σας."
           }
         },
         "en": {
@@ -28,6 +58,12 @@
             "value": "Lee el barómetro de tu teléfono para seguir en vivo la tendencia de la presión en tu lugar de pesca."
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lee el barómetro de tu celular para seguir en vivo la tendencia de la presión en tu lugar de pesca."
+          }
+        },
         "fi": {
           "stringUnit": {
             "state": "translated",
@@ -38,6 +74,48 @@
           "stringUnit": {
             "state": "translated",
             "value": "Lit le baromètre de votre téléphone pour suivre en direct la tendance de la pression sur votre spot."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lit le baromètre de votre téléphone pour suivre en direct la tendance de la pression à votre coin de pêche."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "તમારા સ્થળ પર દબાણનો લાઇવ ટ્રેન્ડ જાણવા તમારા ફોનનું બેરોમીટર વાંચે છે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "קוראת את הברומטר של הטלפון כדי לעקוב בזמן אמת אחר מגמת הלחץ בנקודה שלכם."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपकी जगह पर दबाव का लाइव रुझान देखने के लिए आपके फ़ोन का बैरोमीटर पढ़ता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Očitava barometar vašeg telefona radi praćenja trenda tlaka uživo na vašem ribolovnom mjestu."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leolvassa a telefonod barométerét, hogy kövesse az élő légnyomástrendet a horgászhelyeden."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Membaca barometer ponsel Anda untuk memantau tren tekanan langsung di spot Anda."
           }
         },
         "it": {
@@ -52,10 +130,34 @@
             "value": "ポイントの気圧傾向をリアルタイムで把握するため、スマートフォンの気圧計を読み取ります。"
           }
         },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ನಿಮ್ಮ ಸ್ಥಳದಲ್ಲಿ ಲೈವ್ ಒತ್ತಡದ ಏರಿಳಿತವನ್ನು ಗಮನಿಸಲು ನಿಮ್ಮ ಫೋನ್‌ನ ಬ್ಯಾರೋಮೀಟರ್ ಓದುತ್ತದೆ."
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
             "value": "포인트의 실시간 기압 추세를 추적하기 위해 휴대폰의 기압계를 읽습니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "നിങ്ങളുടെ സ്പോട്ടിലെ തത്സമയ മർദ പ്രവണത പിന്തുടരാൻ ഫോണിന്റെ ബാരോമീറ്റർ വായിക്കുന്നു."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तुमच्या स्पॉटवरील दाबाचा थेट कल पाहण्यासाठी फोनचा बॅरोमीटर वाचते."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Membaca barometer telefon anda untuk menjejak trend tekanan langsung di lubuk anda."
           }
         },
         "nb": {
@@ -70,6 +172,18 @@
             "value": "Leest de barometer van je iPhone uit om de actuele druktrend op je stek te volgen."
           }
         },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଆପଣଙ୍କ ସ୍ଥାନରେ ଲାଇଭ୍ ଚାପର ଧାରା ଟ୍ରାକ୍ କରିବାକୁ ଆପଣଙ୍କ iPhone ର ବ୍ୟାରୋମିଟର ପଢ଼େ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਤੁਹਾਡੀ ਥਾਂ 'ਤੇ ਦਬਾਅ ਦੇ ਲਾਈਵ ਰੁਝਾਨ 'ਤੇ ਨਜ਼ਰ ਰੱਖਣ ਲਈ ਤੁਹਾਡੇ ਫ਼ੋਨ ਦਾ ਬੈਰੋਮੀਟਰ ਪੜ੍ਹਦਾ ਹੈ।"
+          }
+        },
         "pl": {
           "stringUnit": {
             "state": "translated",
@@ -82,16 +196,58 @@
             "value": "Lê o barômetro do seu telefone para acompanhar ao vivo a tendência da pressão no seu ponto."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lê o barómetro do teu telemóvel para acompanhar em tempo real a tendência da pressão no teu pesqueiro."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Citește barometrul telefonului ca să urmărească în timp real tendința presiunii la locul tău."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Считывает показания барометра телефона, чтобы отслеживать тренд давления на вашем месте в реальном времени."
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Číta barometer vášho telefónu a sleduje aktuálny vývoj tlaku na vašom mieste."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bere barometer vašega telefona za spremljanje sprotnega gibanja tlaka na vaši točki."
+          }
+        },
         "sv": {
           "stringUnit": {
             "state": "translated",
             "value": "Läser av barometern i din iPhone för att följa trycktrenden i realtid på din plats."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உங்கள் இடத்தின் நேரடிக் காற்றழுத்தப் போக்கைக் கண்காணிக்க, உங்கள் ஃபோனின் பாரோமீட்டரைப் படிக்கிறது."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "మీ ప్రదేశంలో ప్రత్యక్ష పీడన ధోరణిని గమనించడానికి మీ ఫోన్ బారోమీటర్‌ను చదువుతుంది."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "อ่านค่าบารอมิเตอร์ของ iPhone เพื่อติดตามแนวโน้มความกดอากาศสดที่หมายของคุณ"
           }
         },
         "tr": {
@@ -106,10 +262,28 @@
             "value": "Зчитує показники барометра телефона, щоб відстежувати тренд тиску на вашому місці в реальному часі."
           }
         },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آپ کے مقام پر دباؤ کے لائیو رجحان پر نظر رکھنے کے لیے آپ کے فون کا بیرومیٹر پڑھتا ہے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đọc khí áp kế của iPhone để theo dõi xu hướng khí áp trực tiếp tại điểm câu của bạn."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "读取手机气压计，以追踪钓点的实时气压趋势。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "讀取手機的氣壓計，以追蹤您釣點的即時氣壓趨勢。"
           }
         }
       }
@@ -117,6 +291,30 @@
     "NSLocationWhenInUseUsageDescription": {
       "extractionState": "manual",
       "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يجعل مكانك في وسط الخريطة عند الضغط على زر الموقع. يبقى موقعك على جهاز iPhone."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "লোকেশন বোতামে ট্যাপ করলে আপনি যেখানে আছেন সেখানে ম্যাপকে কেন্দ্রে আনে। আপনার লোকেশন আপনার iPhone-এই থাকে।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centra el mapa on ets quan toques el botó d’ubicació. La teva ubicació es queda al teu iPhone."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Po klepnutí na tlačítko polohy vycentruje mapu na vaši polohu. Vaše poloha neopustí váš iPhone."
+          }
+        },
         "da": {
           "stringUnit": {
             "state": "translated",
@@ -129,6 +327,12 @@
             "value": "Zentriert die Karte auf deine Position, wenn du auf die Standorttaste tippst. Dein Standort bleibt auf deinem iPhone."
           }
         },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Κεντράρει τον χάρτη εκεί που βρίσκεστε όταν πατάτε το κουμπί τοποθεσίας. Η τοποθεσία σας μένει στο iPhone σας."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -136,6 +340,12 @@
           }
         },
         "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centra el mapa donde estás al tocar el botón de ubicación. Tu ubicación no sale de tu iPhone."
+          }
+        },
+        "es-419": {
           "stringUnit": {
             "state": "translated",
             "value": "Centra el mapa donde estás al tocar el botón de ubicación. Tu ubicación no sale de tu iPhone."
@@ -153,6 +363,48 @@
             "value": "Centre la carte sur votre position lorsque vous touchez le bouton de localisation. Votre position reste sur votre iPhone."
           }
         },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centre la carte sur votre position lorsque vous touchez le bouton de localisation. Votre position reste sur votre iPhone."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "તમે લોકેશન બટન ટૅપ કરો ત્યારે નકશાને તમે જ્યાં છો ત્યાં કેન્દ્રમાં લાવે છે. તમારું લોકેશન તમારા iPhone પર જ રહે છે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ממרכזת את המפה במיקום שלכם כשאתם מקישים על כפתור המיקום. המיקום שלכם נשאר ב-iPhone."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "स्थान बटन पर टैप करने पर मैप को आपके मौजूदा स्थान पर लाता है। आपका स्थान आपके iPhone पर ही रहता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centrira kartu na vaš položaj kad dodirnete gumb za lokaciju. Vaša lokacija ostaje na vašem iPhoneu."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A helymeghatározás gombra koppintva a térképet a tartózkodási helyedre állítja. A helyzeted az iPhone-odon marad."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memusatkan peta di posisi Anda saat Anda mengetuk tombol lokasi. Lokasi Anda tetap di iPhone Anda."
+          }
+        },
         "it": {
           "stringUnit": {
             "state": "translated",
@@ -165,10 +417,34 @@
             "value": "現在地ボタンをタップしたときに、地図を現在地に合わせます。位置情報はiPhone内にのみ保持されます。"
           }
         },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ನೀವು ಸ್ಥಳ ಬಟನ್ ಟ್ಯಾಪ್ ಮಾಡಿದಾಗ ನಕ್ಷೆಯನ್ನು ನೀವು ಇರುವಲ್ಲಿಗೆ ಕೇಂದ್ರೀಕರಿಸುತ್ತದೆ. ನಿಮ್ಮ ಸ್ಥಳ ನಿಮ್ಮ iPhone ನಲ್ಲೇ ಉಳಿಯುತ್ತದೆ."
+          }
+        },
         "ko": {
           "stringUnit": {
             "state": "translated",
             "value": "위치 버튼을 탭할 때 지도를 현재 위치로 이동합니다. 위치 정보는 사용자의 iPhone에만 보관됩니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ലൊക്കേഷൻ ബട്ടൺ ടാപ്പ് ചെയ്യുമ്പോൾ നിങ്ങൾ ഉള്ളിടത്ത് മാപ്പ് കേന്ദ്രീകരിക്കുന്നു. നിങ്ങളുടെ ലൊക്കേഷൻ നിങ്ങളുടെ iPhone-ൽ തന്നെ തുടരും."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "स्थान बटणावर टॅप केल्यावर नकाशा तुम्ही जिथे आहात तिथे आणते. तुमचे स्थान तुमच्या iPhone वरच राहते."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memusatkan peta pada kedudukan anda apabila anda mengetik butang lokasi. Lokasi anda kekal dalam iPhone anda."
           }
         },
         "nb": {
@@ -183,6 +459,18 @@
             "value": "Centreert de kaart op waar je bent wanneer je op de locatieknop tikt. Je locatie blijft op je iPhone."
           }
         },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଲୋକେଶନ୍ ବଟନ୍‌ରେ ଟାପ୍ କଲେ ଆପଣ ଯେଉଁଠି ଅଛନ୍ତି ସେଠାରେ ମାନଚିତ୍ରକୁ କେନ୍ଦ୍ରିତ କରେ। ଆପଣଙ୍କ ଲୋକେଶନ୍ ଆପଣଙ୍କ iPhone ରେ ହିଁ ରହେ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਟਿਕਾਣਾ ਬਟਨ 'ਤੇ ਟੈਪ ਕਰਨ 'ਤੇ ਨਕਸ਼ੇ ਨੂੰ ਤੁਹਾਡੇ ਟਿਕਾਣੇ 'ਤੇ ਕੇਂਦਰਿਤ ਕਰਦਾ ਹੈ। ਤੁਹਾਡਾ ਟਿਕਾਣਾ ਤੁਹਾਡੇ iPhone 'ਤੇ ਹੀ ਰਹਿੰਦਾ ਹੈ।"
+          }
+        },
         "pl": {
           "stringUnit": {
             "state": "translated",
@@ -195,16 +483,58 @@
             "value": "Centraliza o mapa onde você está ao tocar no botão de localização. Sua localização permanece no seu iPhone."
           }
         },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centra o mapa onde estás quando tocas no botão de localização. A tua localização fica no teu iPhone."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Centrează harta pe locul unde ești când atingi butonul de localizare. Localizarea ta rămâne pe iPhone."
+          }
+        },
         "ru": {
           "stringUnit": {
             "state": "translated",
             "value": "Центрирует карту по вашему местоположению при нажатии кнопки геопозиции. Данные о геопозиции остаются на вашем iPhone."
           }
         },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Po ťuknutí na tlačidlo polohy vycentruje mapu na vašu polohu. Vaša poloha neopustí váš iPhone."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ko tapnete gumb za lokacijo, se zemljevid osredini na vaš položaj. Vaša lokacija ostane v vaši napravi iPhone."
+          }
+        },
         "sv": {
           "stringUnit": {
             "state": "translated",
             "value": "Centrerar kartan på din position när du trycker på platsknappen. Din platsinformation stannar på din iPhone."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "இருப்பிடப் பொத்தானைத் தட்டும்போது நீங்கள் இருக்கும் இடத்தை வரைபடத்தின் மையத்தில் காட்டுகிறது. உங்கள் இருப்பிடம் உங்கள் iPhone-இலேயே இருக்கும்."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "మీరు లొకేషన్ బటన్‌ను ట్యాప్ చేసినప్పుడు మ్యాప్ మధ్యలో మీరు ఉన్న చోటును చూపుతుంది. మీ లొకేషన్ మీ iPhoneలోనే ఉంటుంది."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ทำให้แผนที่อยู่กึ่งกลางตรงที่คุณอยู่เมื่อคุณแตะปุ่มตำแหน่งที่ตั้ง ตำแหน่งที่ตั้งของคุณจะอยู่บน iPhone เท่านั้น"
           }
         },
         "tr": {
@@ -219,10 +549,28 @@
             "value": "Центрує карту на вашому місцезнаходженні після натискання кнопки геопозиції. Ваша геопозиція залишається на вашому iPhone."
           }
         },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جب آپ لوکیشن بٹن پر ٹیپ کرتے ہیں تو نقشے کو آپ کی جگہ پر مرکوز کرتا ہے۔ آپ کی لوکیشن آپ کے iPhone پر ہی رہتی ہے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Căn giữa bản đồ vào nơi bạn đang đứng khi bạn chạm nút vị trí. Vị trí của bạn chỉ nằm trên iPhone."
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "轻点定位按钮时将地图居中到您的当前位置。您的位置信息仅保留在您的 iPhone 上。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "點一下定位按鈕時，會將地圖置中於您目前的位置。您的位置資訊只會留在您的 iPhone 上。"
           }
         }
       }

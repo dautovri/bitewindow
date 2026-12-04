@@ -67,6 +67,28 @@ struct BiteWidgetView: View {
     }
 }
 
+/// The bite index is scored from WeatherKit forecasts, so the home screen widgets carry the
+/// Apple Weather mark (guideline 5.2.5). WidgetKit allows a link only in the medium (and larger)
+/// families, so the medium widget links the legal page (the app opens it, see `RootView`); the
+/// small widget is one tap target that opens the app, where the mark and link are on every
+/// weather screen. The Lock Screen families have no room for it and accept no links.
+private struct WeatherMark: View {
+    static let legalURL = URL(string: "https://weatherkit.apple.com/legal-attribution.html")!
+    var linked = false
+
+    var body: some View {
+        let mark = Text(verbatim: "\u{F8FF}Weather")
+            .font(.caption2)
+            .foregroundStyle(.secondary)
+            .accessibilityLabel(Text(verbatim: "Apple Weather"))
+        if linked {
+            Link(destination: Self.legalURL) { mark }
+        } else {
+            mark
+        }
+    }
+}
+
 private func clock(_ date: Date, _ timeZone: TimeZone) -> String {
     var style = Date.FormatStyle(date: .omitted, time: .shortened)
     style.timeZone = timeZone
@@ -81,22 +103,35 @@ private func dayLabel(_ pick: WidgetSnapshot.Pick) -> String? {
     return pick.day.date.formatted(style)
 }
 
+/// The app's open 270° dial, with the tick at the top for the neutral 50.
 private struct Ring: View {
     let index: Double
     var size: CGFloat = 58
 
     var body: some View {
-        let width = max(4, size * 0.12)
+        let width = max(4, size * 0.11)
         ZStack {
-            Circle().stroke(Color.secondary.opacity(0.2), lineWidth: width)
             Circle()
-                .trim(from: 0, to: CGFloat(max(0, min(100, index)) / 100))
+                .trim(from: 0, to: 0.75)
+                .stroke(Color.secondary.opacity(0.2), style: StrokeStyle(lineWidth: width, lineCap: .round))
+                .rotationEffect(.degrees(135))
+            Circle()
+                .trim(from: 0, to: 0.75 * CGFloat(max(0, min(100, index)) / 100))
                 .stroke(WidgetPalette.color(index), style: StrokeStyle(lineWidth: width, lineCap: .round))
-                .rotationEffect(.degrees(-90))
+                .rotationEffect(.degrees(135))
+            Capsule()
+                .fill(Color.primary.opacity(0.7))
+                .frame(width: max(1.5, size * 0.035), height: width + max(3, size * 0.06))
+                .padding(.horizontal, max(1.5, size * 0.03))
+                .background(Color(uiColor: .systemBackground), in: .capsule)
+                .offset(y: -size / 2 + width / 2)
             Text(verbatim: "\(Int(index.rounded()))")
-                .font(.system(size: size * 0.38, weight: .bold, design: .rounded))
+                .font(.system(size: size * 0.36, weight: .bold, design: .rounded))
                 .monospacedDigit()
+                .offset(y: size * 0.03)
         }
+        // Same dial in every language: in right-to-left the rotation would turn the other way.
+        .environment(\.layoutDirection, .leftToRight)
         .frame(width: size, height: size)
     }
 }
@@ -128,6 +163,7 @@ private struct SmallView: View {
                 .monospacedDigit()
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
+            WeatherMark()
         }
         .accessibilityElement(children: .combine)
     }
@@ -156,10 +192,15 @@ private struct MediumView: View {
                     }
                     Spacer(minLength: 0)
                 }
+                // The last row stops short of the Apple Weather mark in the corner.
+                .padding(.trailing, pick.spot.id == picks.last?.spot.id ? 64 : 0)
                 .accessibilityElement(children: .combine)
             }
             if picks.count < 3 { Spacer(minLength: 0) }
         }
+        // Bottom right, where the rows end in empty space.
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+        .overlay(alignment: .bottomTrailing) { WeatherMark(linked: true) }
     }
 }
 
