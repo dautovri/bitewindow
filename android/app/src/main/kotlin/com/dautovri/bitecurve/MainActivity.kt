@@ -24,6 +24,7 @@ import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -33,6 +34,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.Density
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -63,7 +66,13 @@ class MainActivity : ComponentActivity() {
         // One launch per fresh start, not per rotation or process restore.
         if (savedInstanceState == null) app.prefs.recordLaunch()
         if (BuildConfig.DEBUG) DebugFlags.apply(app, intent)
-        setContent { BiteTheme { Root() } }
+        setContent {
+            BiteTheme {
+                val scale = if (BuildConfig.DEBUG) DebugFlags.fontScale else null
+                if (scale == null) Root()
+                else CompositionLocalProvider(LocalDensity provides Density(LocalDensity.current.density, scale)) { Root() }
+            }
+        }
     }
 
     override fun onNewIntent(intent: Intent) {

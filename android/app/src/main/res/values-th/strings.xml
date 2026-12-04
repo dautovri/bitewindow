@@ -43,7 +43,7 @@
     <string name="largemouth_bass">ปลาแบสปากกว้าง</string>
     <string name="last_download_x">ดาวน์โหลดล่าสุด: %1$s</string>
     <string name="light">แสง</string>
-    <string name="live_pressure_from_my_phone">\</string>
+    <string name="live_pressure_from_my_phone">ความกดอากาศสดจากโทรศัพท์</string>
     <string name="loading_forecast">กำลังโหลดพยากรณ์…</string>
     <string name="loading">กำลังโหลด…</string>
     <string name="log">บันทึกทริป</string>
@@ -70,7 +70,7 @@
     <string name="open_this_spot_on_the_forecast_tab_to_download_w">เปิดหมายนี้ในแท็บพยากรณ์เพื่อดาวน์โหลดสภาพอากาศ</string>
     <string name="perch">ปลาเพิร์ช</string>
     <string name="pressure_trend">แนวโน้มความกดอากาศ</string>
-    <string name="pressure_trend_from_your_phone_s_barometer">\</string>
+    <string name="pressure_trend_from_your_phone_s_barometer">แนวโน้มความกดอากาศจากบารอมิเตอร์ของโทรศัพท์</string>
     <string name="privacy_policy">นโยบายความเป็นส่วนตัว</string>
     <string name="pro_is_active">Pro เปิดใช้งานอยู่</string>
     <string name="rainbow_trout">ปลาเรนโบว์เทราต์</string>
@@ -175,7 +175,7 @@
     <string name="above_average_50">สูงกว่าเฉลี่ย (50+)</string>
     <string name="strong_bite_65">ปลากินดี (65+)</string>
     <string name="notifications_are_off_for_bitecurve_allow_them_i">การแจ้งเตือนปิดอยู่สำหรับ BiteCurve อนุญาตในแอปการตั้งค่าเพื่อรับการแจ้งเตือนปลากินเหยื่อ</string>
-    <string name="a_notification_an_hour_before_a_good_window_at_o">\</string>
+    <string name="a_notification_an_hour_before_a_good_window_at_o">แจ้งเตือนหนึ่งชั่วโมงก่อนถึงช่วงที่ดีในหมายของคุณ และในเย็นวันก่อนถึงวันที่ดี</string>
     <string name="best_window_starts_in_an_hour_x_bite_index_x">ช่วงที่ดีที่สุดจะเริ่มในอีกหนึ่งชั่วโมง: %1$s ดัชนีการกินเหยื่อ %2$d</string>
     <string name="tomorrow_looks_good_for_fishing">พรุ่งนี้น่าออกตกปลา</string>
     <string name="x_bite_index_x_best_x">%1$s: ดัชนีการกินเหยื่อ %2$d ช่วงที่ดีที่สุด %3$s</string>

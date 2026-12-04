@@ -37,6 +37,7 @@ import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Remove
 import androidx.compose.material.icons.filled.SwapVert
 import androidx.compose.material.icons.filled.Verified
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material3.Button
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
@@ -76,6 +77,8 @@ import androidx.compose.ui.semantics.customActions
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.Hyphens
+import androidx.compose.ui.text.style.LineBreak
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.dautovri.bitecurve.BiteCurveApp
@@ -280,7 +283,14 @@ private fun CatchButtons(count: Int, onCatch: () -> Unit, onTakeBack: () -> Unit
         ) {
             Icon(Icons.Filled.Add, null, tint = colors.onSolid)
             FishIcon(Modifier.size(22.dp), colors.onSolid)
-            Text(stringResource(R.string.fish_caught_x, count), Modifier.weight(1f, fill = false), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = colors.onSolid)
+            // One line, a little smaller if it must be; at very large text sizes it wraps instead.
+            val large = LocalDensity.current.fontScale >= 1.5f
+            val style = MaterialTheme.typography.titleLarge
+            Text(
+                stringResource(R.string.fish_caught_x, count), Modifier.weight(1f, fill = false), style = style, fontWeight = FontWeight.Bold, color = colors.onSolid,
+                maxLines = if (large) Int.MAX_VALUE else 1,
+                autoSize = if (large) null else TextAutoSize.StepBased(minFontSize = style.fontSize * 0.7f, maxFontSize = style.fontSize),
+            )
         }
     }
     val takeBack: @Composable (Modifier) -> Unit = { modifier ->
@@ -371,11 +381,20 @@ private fun ForecastCheckCard(summary: Scorecard.Summary) {
                 val hoursLabel = stringResource(R.string.hours)
                 val fishLabel = stringResource(R.string.fish)
                 val perHourLabel = stringResource(R.string.per_hour)
-                val number = Modifier.width(52.dp)
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(stringResource(R.string.forecast).uppercase(), Modifier.weight(1f), style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.SemiBold, color = colors.secondaryText, maxLines = 1)
+                val number = Modifier.width(48.dp * LocalDensity.current.fontScale.coerceIn(1f, 1.15f))
+                // A long band name in a narrow column breaks at a syllable, with a hyphen.
+                val bandStyle = MaterialTheme.typography.bodyMedium.copy(hyphens = Hyphens.Auto, lineBreak = LineBreak.Paragraph)
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    val header = MaterialTheme.typography.labelSmall
+                    Text(
+                        stringResource(R.string.forecast).uppercase(), Modifier.weight(1f), style = header, fontWeight = FontWeight.SemiBold, color = colors.secondaryText, maxLines = 1,
+                        autoSize = TextAutoSize.StepBased(minFontSize = header.fontSize * 0.6f, maxFontSize = header.fontSize),
+                    )
                     for (title in listOf(hoursLabel, fishLabel, perHourLabel)) {
-                        Text(title.uppercase(), number, style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.SemiBold, color = colors.secondaryText, maxLines = 2, textAlign = androidx.compose.ui.text.style.TextAlign.End)
+                        Text(
+                            title.uppercase(), number, style = header.copy(hyphens = Hyphens.Auto), fontWeight = FontWeight.SemiBold, color = colors.secondaryText, maxLines = 2, textAlign = androidx.compose.ui.text.style.TextAlign.End,
+                            autoSize = TextAutoSize.StepBased(minFontSize = header.fontSize * 0.7f, maxFontSize = header.fontSize),
+                        )
                     }
                 }
                 for (band in Scorecard.bandFloors.indices.reversed()) {
@@ -384,11 +403,11 @@ private fun ForecastCheckCard(summary: Scorecard.Summary) {
                     val label = biteLabel(context, sample)
                     val state = "$hoursLabel ${hours(summary.hours[band])}, $fishLabel ${summary.catches[band]}, $perHourLabel ${rate(summary.rate(band))}"
                     // Read as one row with its column names.
-                    Row(Modifier.clearAndSetSemantics { contentDescription = label; stateDescription = state }, verticalAlignment = Alignment.CenterVertically) {
+                    Row(Modifier.clearAndSetSemantics { contentDescription = label; stateDescription = state }, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                                 BiteShape(sample)
-                                Text(label, style = MaterialTheme.typography.bodyMedium, color = colors.primaryText, maxLines = 2)
+                                Text(label, style = bandStyle, color = colors.primaryText, maxLines = 3)
                             }
                             // The bar is the catch rate, so a forecast that holds reads as a staircase.
                             val share = if (peak > 0) ((summary.rate(band) ?: 0.0) / peak).toFloat() else 0f
@@ -425,7 +444,7 @@ private fun TotalStatCard(icon: ImageVector, value: String, label: String, modif
         Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Icon(icon, null, Modifier.size(20.dp), tint = Theme.colors.accent)
             Text(value, style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold, color = Theme.colors.primaryText, maxLines = 1)
-            Text(label, style = MaterialTheme.typography.labelMedium, color = Theme.colors.secondaryText, maxLines = 2)
+            Text(label, style = MaterialTheme.typography.labelMedium.copy(hyphens = Hyphens.Auto, lineBreak = LineBreak.Paragraph), color = Theme.colors.secondaryText, maxLines = 2)
         }
     }
 }

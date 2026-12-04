@@ -1,6 +1,8 @@
 package com.dautovri.bitecurve
 
+import android.app.UiModeManager
 import android.content.Intent
+import android.os.Build
 import com.dautovri.bitecurve.alerts.BiteAlerts
 import kotlinx.coroutines.launch
 import com.dautovri.bitecurve.core.Species
@@ -25,11 +27,16 @@ import com.dautovri.bitecurve.data.nowSeconds
  * - `BCAfterNow`: shows the next "How did it go?" alert at once, with its actions.
  * - `BCSisterApp`: shows the Houby cards while `SisterApp.IS_LIVE` is false.
  * - `BCHoubyAnyWindow`: any window counts as good for the one-time Houby card.
+ * - `BCNight` (`yes`, `no`, `system`): the app's own light or dark mode, Android 12 and later. Android
+ *   remembers it: send `system` when done.
+ * - `BCFontScale` (float): the text size inside the app, for this process only.
  */
 object DebugFlags {
     var skipWelcome = false
         private set
     var samplePlans = false
+        private set
+    var fontScale: Float? = null
         private set
 
     fun apply(app: BiteCurveApp, intent: Intent?) {
@@ -40,6 +47,15 @@ object DebugFlags {
         if (extras.containsKey("BCSisterApp")) com.dautovri.bitecurve.ui.SisterApp.debugForceLive = extras.getBoolean("BCSisterApp")
         if (extras.containsKey("BCHoubyAnyWindow")) com.dautovri.bitecurve.ui.SisterApp.debugAnyWindow = extras.getBoolean("BCHoubyAnyWindow")
         if (extras.containsKey("BCSamplePlans")) samplePlans = extras.getBoolean("BCSamplePlans")
+        if (extras.containsKey("BCFontScale")) fontScale = extras.getFloat("BCFontScale").takeIf { it > 0 }
+        if (Build.VERSION.SDK_INT >= 31) extras.getString("BCNight")?.let {
+            val mode = when (it) {
+                "yes" -> UiModeManager.MODE_NIGHT_YES
+                "no" -> UiModeManager.MODE_NIGHT_NO
+                else -> UiModeManager.MODE_NIGHT_AUTO
+            }
+            app.getSystemService(UiModeManager::class.java).setApplicationNightMode(mode)
+        }
         if (extras.getBoolean("BCAlertNow")) {
             app.scope.launch {
                 BiteAlerts.reschedule(app).firstOrNull()?.let { BiteAlerts.show(app, it) }

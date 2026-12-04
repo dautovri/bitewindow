@@ -10,7 +10,8 @@ A resource name is the English text in snake_case (first 48 characters). `%@` an
 become positional `%1$s` / `%2$d`. Strings in ANDROID_ONLY exist only here and are not
 translated. tools/android_strings.json holds the translated strings that only the Android app
 has (Google Play wording, screens iOS words differently): {name: {language: text}}, written
-with the same `%@` / `%d` placeholders.
+with the same `%@` / `%d` placeholders. Its "_overrides" entry ({resource name: {language:
+text}}) replaces catalogue translations that name the iPhone where nothing can be left out.
 """
 import json, os, re, sys
 from xml.sax.saxutils import escape
@@ -55,7 +56,7 @@ def to_android(text):
 
     out = re.sub(r"%(\d+\$)?(@|lld|d)", repl, text)
     out = escape(out).replace("\\", "\\\\").replace("'", "\\'").replace('"', '\\"').replace("\n", "\\n")
-    if out[:1] in "@?":
+    if out.startswith(("@", "?")):
         out = "\\" + out
     return out, counter[0]
 
@@ -63,7 +64,8 @@ def to_android(text):
 def drop_sentence(text):
     if DROP_SENTENCE_WITH not in text:
         return text
-    parts = re.split(r"(?<=[.。!?])\s*", text)
+    # Devanagari, Bengali, Gurmukhi and Odia end sentences with a danda, Urdu with its own stop.
+    parts = re.split(r"(?<=[.。!?।۔])\s*", text)
     return " ".join(p for p in parts if p and DROP_SENTENCE_WITH not in p).strip()
 
 
@@ -73,6 +75,7 @@ def main():
     for key, entry in json.load(open(WIDGETS, encoding="utf-8"))["strings"].items():
         strings.setdefault(key, entry)
     extra = json.load(open(EXTRA, encoding="utf-8"))
+    overrides = extra.pop("_overrides", {})
     taken = set(ANDROID_ONLY) | set(extra)
     names = {key: name_for(key, taken) for key in strings}
     langs = sorted({l for v in strings.values() for l in v.get("localizations", {})} - {"en"})
@@ -104,7 +107,13 @@ def main():
             if not unit or not unit.get("value"):
                 missing += 1
                 continue
-            rows.append((names[key], drop_sentence(unit["value"]), True))
+            value = overrides.get(names[key], {}).get(lang) or drop_sentence(unit["value"])
+            if not value:
+                # The whole translation named the iPhone: English shows until it has an override.
+                print(f"nothing left of {names[key]} in {lang}", file=sys.stderr)
+                missing += 1
+                continue
+            rows.append((names[key], value, True))
         for name, texts in extra.items():
             if texts.get(lang):
                 rows.append((name, texts[lang], True))

@@ -175,7 +175,7 @@
     <string name="above_average_50">ਔਸਤ ਤੋਂ ਵੱਧ (50+)</string>
     <string name="strong_bite_65">ਜ਼ੋਰਦਾਰ ਬਾਈਟ (65+)</string>
     <string name="notifications_are_off_for_bitecurve_allow_them_i">BiteCurve ਲਈ ਸੂਚਨਾਵਾਂ ਬੰਦ ਹਨ। ਬਾਈਟ ਅਲਰਟ ਲੈਣ ਲਈ ਸੈਟਿੰਗਾਂ ਐਪ ਵਿੱਚ ਇਨ੍ਹਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।</string>
-    <string name="a_notification_an_hour_before_a_good_window_at_o">\</string>
+    <string name="a_notification_an_hour_before_a_good_window_at_o">ਤੁਹਾਡੀ ਕਿਸੇ ਥਾਂ \'ਤੇ ਚੰਗੀ ਵਿੰਡੋ ਤੋਂ ਇੱਕ ਘੰਟਾ ਪਹਿਲਾਂ, ਅਤੇ ਚੰਗੇ ਦਿਨ ਤੋਂ ਪਿਛਲੀ ਸ਼ਾਮ ਨੂੰ ਸੂਚਨਾ।</string>
     <string name="best_window_starts_in_an_hour_x_bite_index_x">ਸਭ ਤੋਂ ਵਧੀਆ ਵਿੰਡੋ ਇੱਕ ਘੰਟੇ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਵੇਗੀ: %1$s, ਬਾਈਟ ਇੰਡੈਕਸ %2$d।</string>
     <string name="tomorrow_looks_good_for_fishing">ਕੱਲ੍ਹ ਦਾ ਦਿਨ ਮੱਛੀ ਫੜਨ ਲਈ ਵਧੀਆ ਲੱਗਦਾ ਹੈ</string>
     <string name="x_bite_index_x_best_x">%1$s: ਬਾਈਟ ਇੰਡੈਕਸ %2$d, ਸਭ ਤੋਂ ਵਧੀਆ %3$s।</string>

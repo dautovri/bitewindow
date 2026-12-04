@@ -43,7 +43,7 @@
     <string name="largemouth_bass">Forellenbarsch</string>
     <string name="last_download_x">Letzter Download: %1$s</string>
     <string name="light">Licht</string>
-    <string name="live_pressure_from_my_phone">\</string>
+    <string name="live_pressure_from_my_phone">Live-Luftdruck von meinem Handy</string>
     <string name="loading_forecast">Vorhersage wird geladen…</string>
     <string name="loading">Laden…</string>
     <string name="log">Fangbuch</string>
@@ -70,7 +70,7 @@
     <string name="open_this_spot_on_the_forecast_tab_to_download_w">Öffne diesen Spot im Tab „Prognose“, um das Wetter zu laden.</string>
     <string name="perch">Barsch</string>
     <string name="pressure_trend">Drucktrend</string>
-    <string name="pressure_trend_from_your_phone_s_barometer">\</string>
+    <string name="pressure_trend_from_your_phone_s_barometer">Drucktrend vom Barometer deines Handys</string>
     <string name="privacy_policy">Datenschutzerklärung</string>
     <string name="pro_is_active">Pro ist aktiv</string>
     <string name="rainbow_trout">Regenbogenforelle</string>

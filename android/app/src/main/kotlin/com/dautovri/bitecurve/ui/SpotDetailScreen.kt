@@ -239,7 +239,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                             Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
                                 // Away from the phone's own zone, say whose clock the times are on.
                                 val suffix = if (zone.rules.getOffset(Instant.ofEpochSecond(day.date.toLong())) ==
-                                    ZoneId.systemDefault().rules.getOffset(Instant.ofEpochSecond(day.date.toLong()))) "" else " · ${zone.getDisplayName(java.time.format.TextStyle.SHORT, java.util.Locale.getDefault())}"
+                                    ZoneId.systemDefault().rules.getOffset(Instant.ofEpochSecond(day.date.toLong()))) "" else " · ${zoneAbbreviation(day.date, zone)}"
                                 Text(fullDay(day.date, zone) + suffix, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold, color = colors.secondaryText)
                                 val window = day.window
                                 if (window != null) {
@@ -248,7 +248,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                                         Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                                             Text(stringResource(R.string.best_window), style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)
                                             Text(
-                                                "${clock(context, window.start, zone)} – ${clock(context, window.end, zone)}",
+                                                timeRangeBreakingAfterDash(clock(context, window.start, zone), clock(context, window.end, zone)),
                                                 style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = colors.primaryText, maxLines = 2,
                                             )
                                             Text(biteLabel(context, window.meanIndex), style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, color = colors.bite(window.meanIndex))

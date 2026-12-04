@@ -43,7 +43,7 @@
     <string name="largemouth_bass">Öringabborre</string>
     <string name="last_download_x">Senaste hämtning: %1$s</string>
     <string name="light">Ljus</string>
-    <string name="live_pressure_from_my_phone">\</string>
+    <string name="live_pressure_from_my_phone">Lufttryck i realtid från min telefon</string>
     <string name="loading_forecast">Läser in prognos…</string>
     <string name="loading">Läser in…</string>
     <string name="log">Loggbok</string>
@@ -70,7 +70,7 @@
     <string name="open_this_spot_on_the_forecast_tab_to_download_w">Öppna platsen på fliken Prognos för att hämta vädret.</string>
     <string name="perch">Abborre</string>
     <string name="pressure_trend">Trycktrend</string>
-    <string name="pressure_trend_from_your_phone_s_barometer">\</string>
+    <string name="pressure_trend_from_your_phone_s_barometer">Trycktrend från telefonens barometer</string>
     <string name="privacy_policy">Integritetspolicy</string>
     <string name="pro_is_active">Pro är aktivt</string>
     <string name="rainbow_trout">Regnbåge</string>

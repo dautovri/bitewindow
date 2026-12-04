@@ -43,7 +43,7 @@
     <string name="largemouth_bass">Lakseabbor</string>
     <string name="last_download_x">Siste nedlasting: %1$s</string>
     <string name="light">Lys</string>
-    <string name="live_pressure_from_my_phone">\</string>
+    <string name="live_pressure_from_my_phone">Lufttrykk i sanntid fra min telefon</string>
     <string name="loading_forecast">Laster inn prognose…</string>
     <string name="loading">Laster inn…</string>
     <string name="log">Logg</string>
@@ -70,7 +70,7 @@
     <string name="open_this_spot_on_the_forecast_tab_to_download_w">Åpne plassen i Prognose-fanen for å laste ned været.</string>
     <string name="perch">Abbor</string>
     <string name="pressure_trend">Trykktrend</string>
-    <string name="pressure_trend_from_your_phone_s_barometer">\</string>
+    <string name="pressure_trend_from_your_phone_s_barometer">Trykktrend fra barometeret i telefonen din</string>
     <string name="privacy_policy">Personvernerklæring</string>
     <string name="pro_is_active">Pro er aktivt</string>
     <string name="rainbow_trout">Regnbueørret</string>

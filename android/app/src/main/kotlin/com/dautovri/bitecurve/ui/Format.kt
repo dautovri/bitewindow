@@ -2,13 +2,14 @@ package com.dautovri.bitecurve.ui
 
 import android.content.Context
 import android.icu.text.MeasureFormat
+import android.icu.text.DisplayContext
 import android.icu.text.NumberFormat
+import android.icu.text.RelativeDateTimeFormatter
 import android.icu.util.LocaleData
 import android.icu.util.Measure
 import android.icu.util.MeasureUnit
 import android.icu.util.ULocale
 import android.text.format.DateFormat
-import android.text.format.DateUtils
 import com.dautovri.bitecurve.R
 import com.dautovri.bitecurve.core.Species
 import com.dautovri.bitecurve.core.WaterType
@@ -32,6 +33,23 @@ private fun at(time: Double, zone: ZoneId) = Instant.ofEpochMilli((time * 1000).
 fun clock(context: Context, time: Double, zone: ZoneId): String =
     pattern(if (DateFormat.is24HourFormat(context)) "Hm" else "hm").format(at(time, zone))
 
+/**
+ * "6:15 PM – 8:45 PM" that never wraps inside a time or before the dash: no-break spaces, and
+ * word joiners after the dash (line breaking allows a break after an en dash even before a
+ * no-break space) and after Chinese and Japanese characters ("下午|4:15" would break there).
+ */
+fun unbrokenTimeRange(start: String, end: String): String = wholeTime(start) + "\u00A0–\u2060\u00A0" + wholeTime(end)
+
+/** The same for large type, where the range may take two lines: it breaks after the dash only. */
+fun timeRangeBreakingAfterDash(start: String, end: String): String = wholeTime(start) + "\u00A0– " + wholeTime(end)
+
+private fun wholeTime(time: String) = buildString {
+    for ((i, c) in time.withIndex()) {
+        append(if (c == ' ') '\u00A0' else c)
+        if (c.code in 0x2E80..0x9FFF && i < time.lastIndex) append('\u2060')
+    }
+}
+
 /** The hour only, for chart axes. */
 fun hourLabel(context: Context, time: Double, zone: ZoneId): String =
     pattern(if (DateFormat.is24HourFormat(context)) "H" else "ha").format(at(time, zone))
@@ -43,9 +61,36 @@ fun fullDay(time: Double, zone: ZoneId): String = pattern("EEEEMMMd").format(at(
 fun dateAndTime(context: Context, time: Double, zone: ZoneId): String =
     pattern(if (DateFormat.is24HourFormat(context)) "yMMMdHm" else "yMMMdhm").format(at(time, zone))
 
-/** "2 hours ago", "yesterday". */
-fun relative(time: Double): String =
-    DateUtils.getRelativeTimeSpanString((time * 1000).toLong(), System.currentTimeMillis(), DateUtils.MINUTE_IN_MILLIS).toString()
+/** "WET", "CST" or "GMT+1": the zone as it stands on that day. */
+fun zoneAbbreviation(time: Double, zone: ZoneId): String = DateTimeFormatter.ofPattern("z", locale()).format(at(time, zone))
+
+/** "2 hours ago", worded for the middle of a sentence: "… gespeichert vor 20 Minuten", not "Vor". */
+fun relative(time: Double): String {
+    val formatter = RelativeDateTimeFormatter.getInstance(
+        ULocale.forLocale(locale()), null, RelativeDateTimeFormatter.Style.LONG, DisplayContext.CAPITALIZATION_FOR_MIDDLE_OF_SENTENCE,
+    )
+    val (count, unit) = ago(System.currentTimeMillis() / 1000.0 - time)
+    return formatter.format(
+        count.toDouble(), RelativeDateTimeFormatter.Direction.LAST,
+        when (unit) {
+            AgoUnit.MINUTES -> RelativeDateTimeFormatter.RelativeUnit.MINUTES
+            AgoUnit.HOURS -> RelativeDateTimeFormatter.RelativeUnit.HOURS
+            AgoUnit.DAYS -> RelativeDateTimeFormatter.RelativeUnit.DAYS
+        },
+    )
+}
+
+enum class AgoUnit { MINUTES, HOURS, DAYS }
+
+/** An age in seconds as a whole count of its largest full unit. */
+fun ago(seconds: Double): Pair<Long, AgoUnit> {
+    val minutes = (seconds / 60).toLong().coerceAtLeast(0)
+    return when {
+        minutes < 60 -> minutes to AgoUnit.MINUTES
+        minutes < 24 * 60 -> minutes / 60 to AgoUnit.HOURS
+        else -> minutes / (24 * 60) to AgoUnit.DAYS
+    }
+}
 
 fun number(value: Double, minFraction: Int, maxFraction: Int = minFraction): String =
     NumberFormat.getInstance(locale()).apply {

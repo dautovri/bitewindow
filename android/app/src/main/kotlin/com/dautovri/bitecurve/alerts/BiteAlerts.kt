@@ -275,6 +275,25 @@ object BiteAlerts {
         return builder.build()
     }
 
+    /** Replaces an answered "How did it go?" with what was logged (nothing when `catches` is null) for a few seconds. */
+    fun confirm(context: Context, notification: Int, spotName: String?, catches: Int?) {
+        if (!isAuthorized(context)) return
+        val builder = NotificationCompat.Builder(context, channelId)
+            .setSmallIcon(R.drawable.ic_stat_fish)
+            .setContentTitle(spotName ?: context.getString(R.string.app_name))
+            .setSilent(true)
+            .setOnlyAlertOnce(true)
+            .setTimeoutAfter(if (catches == null) 1 else confirmationMillis)
+        if (catches != null) builder.setContentText(context.getString(R.string.fish_caught_x, catches))
+        try {
+            NotificationManagerCompat.from(context).notify(notification, builder.build())
+        } catch (e: SecurityException) {
+            Log.i("BiteCurve", "notification not allowed")
+        }
+    }
+
+    private const val confirmationMillis = 4_000L
+
     fun show(context: Context, alert: Alert) {
         if (!isAuthorized(context)) return
         val notification = alert.id.hashCode()
@@ -329,7 +348,11 @@ class AlertActionReceiver : BroadcastReceiver() {
         val reply = RemoteInput.getResultsFromIntent(intent)?.getCharSequence(BiteAlerts.replyKey)
         val catches = BiteAlerts.catchesFor(intent.action, reply) ?: return
         val job = TripRecorder.logWindow(app, spotId, intent.getDoubleExtra("start", 0.0), intent.getDoubleExtra("end", 0.0), catches)
-        NotificationManagerCompat.from(context).cancel(intent.getIntExtra("notification", 0))
+        val notification = intent.getIntExtra("notification", 0)
+        if (reply == null) NotificationManagerCompat.from(context).cancel(notification)
+        // After a typed reply Android ignores a plain cancel and keeps the notification: it is
+        // replaced by a short confirmation that takes itself away.
+        else BiteAlerts.confirm(context, notification, app.store.data.value.spots.firstOrNull { it.id == spotId }?.name, catches.takeIf { job != null })
         if (job == null) return
         // Held while the trip's forecast is fetched, so Android does not drop the process. The
         // trip is saved already; past the time a receiver may take, it keeps the neutral estimate.

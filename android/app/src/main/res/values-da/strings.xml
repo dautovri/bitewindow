@@ -43,7 +43,7 @@
     <string name="largemouth_bass">Ørredaborre</string>
     <string name="last_download_x">Seneste hentning: %1$s</string>
     <string name="light">Lys</string>
-    <string name="live_pressure_from_my_phone">\</string>
+    <string name="live_pressure_from_my_phone">Lufttryk i realtid fra min telefon</string>
     <string name="loading_forecast">Indlæser prognose…</string>
     <string name="loading">Indlæser…</string>
     <string name="log">Logbog</string>
@@ -70,7 +70,7 @@
     <string name="open_this_spot_on_the_forecast_tab_to_download_w">Åbn pladsen under Prognose for at hente vejret.</string>
     <string name="perch">Aborre</string>
     <string name="pressure_trend">Tryktendens</string>
-    <string name="pressure_trend_from_your_phone_s_barometer">\</string>
+    <string name="pressure_trend_from_your_phone_s_barometer">Tryktendens fra barometeret i din telefon</string>
     <string name="privacy_policy">Privatlivspolitik</string>
     <string name="pro_is_active">Pro er aktivt</string>
     <string name="rainbow_trout">Regnbueørred</string>

@@ -7,6 +7,8 @@ import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -19,6 +21,7 @@ import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ChevronRight
@@ -44,6 +47,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
@@ -69,7 +73,7 @@ import kotlin.math.roundToInt
  * Where and when to go: every spot against the days ahead, coloured by the day's bite index.
  * Free shows today and tomorrow; the rest of the ten days are Pro.
  */
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) -> Unit) {
     val app = app()
@@ -153,9 +157,12 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
                             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                                 Text(stringResource(R.string.best_in_view).uppercase(), style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.SemiBold, color = colors.secondaryText)
                                 Text(spot.name, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold, color = colors.primaryText, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                                // The time range stays in one piece; at large text sizes the type gives way.
+                                val style = MaterialTheme.typography.bodyMedium
                                 Text(
-                                    "${fullDay(d.date, spot.zone)} · ${clock(context, bestWindow.start, spot.zone)} – ${clock(context, bestWindow.end, spot.zone)}",
-                                    style = MaterialTheme.typography.bodyMedium, color = colors.bite(bestWindow.meanIndex), maxLines = 2,
+                                    "${fullDay(d.date, spot.zone)} · ${unbrokenTimeRange(clock(context, bestWindow.start, spot.zone), clock(context, bestWindow.end, spot.zone))}",
+                                    style = style, color = colors.bite(bestWindow.meanIndex), maxLines = 2,
+                                    autoSize = TextAutoSize.StepBased(minFontSize = style.fontSize * 0.7f, maxFontSize = style.fontSize),
                                 )
                             }
                             Icon(Icons.Filled.ChevronRight, null, tint = colors.secondaryText)
@@ -169,11 +176,13 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
                     val cell = 46.dp
                     val gap = 6.dp
                     val nameWidth = 112.dp
+                    // The day headers are two lines of text and grow with it.
+                    val headerHeight = 34.dp * LocalDensity.current.fontScale.coerceAtLeast(1f)
                     BiteCard(padding = 12.dp) {
                         // Spot names stay put on the left; the days scroll sideways under their headers.
                         Row(horizontalArrangement = Arrangement.spacedBy(gap)) {
                             Column(verticalArrangement = Arrangement.spacedBy(gap)) {
-                                Spacer(Modifier.size(nameWidth, 34.dp))
+                                Spacer(Modifier.size(nameWidth, headerHeight))
                                 for (spot in spots) {
                                     Box(Modifier.size(nameWidth, cell), contentAlignment = Alignment.CenterStart) {
                                         Text(spot.name, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, color = colors.primaryText, maxLines = 2, overflow = TextOverflow.Ellipsis)
@@ -183,7 +192,7 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
                             Column(Modifier.horizontalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(gap)) {
                                 Row(horizontalArrangement = Arrangement.spacedBy(gap)) {
                                     dayLabels.forEachIndexed { offset, date ->
-                                        Column(Modifier.size(cell, 34.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
+                                        Column(Modifier.size(cell, headerHeight), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center) {
                                             Text(weekdayShort(date, phone), style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.SemiBold, color = if (offset == 0) colors.accent else colors.secondaryText, maxLines = 1)
                                             Text(dayOfMonth(date, phone), style = MaterialTheme.typography.bodySmall, fontWeight = FontWeight.Bold, color = colors.primaryText)
                                         }
@@ -237,7 +246,8 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
                             }
                         }
                     }
-                    Row(Modifier.padding(horizontal = 4.dp).horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    // Wraps rather than scrolls: the last step must not be cut off on a narrow phone.
+                    FlowRow(Modifier.padding(horizontal = 4.dp), horizontalArrangement = Arrangement.spacedBy(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                         for (sample in listOf(70.0, 57.0, 42.0, 20.0)) {
                             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
                                 BiteShape(sample)

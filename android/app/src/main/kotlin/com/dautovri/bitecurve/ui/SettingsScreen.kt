@@ -28,6 +28,7 @@ import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
@@ -67,6 +68,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -146,16 +148,13 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
                 Section(
                     footer = stringResource(if (alertsDenied) R.string.notifications_are_off_for_bitecurve_allow_them_i else R.string.a_notification_an_hour_before_a_good_window_at_o),
                 ) {
-                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                        Text(stringResource(R.string.bite_alerts), Modifier.weight(1f), color = colors.primaryText)
-                        Switch(alertsOn, { on ->
-                            if (!on) {
-                                app.prefs.setAlertsEnabled(false)
-                                BiteAlerts.cancelAll(app)
-                            } else {
-                                turnOnAlerts()
-                            }
-                        })
+                    SwitchRow(stringResource(R.string.bite_alerts), alertsOn) { on ->
+                        if (!on) {
+                            app.prefs.setAlertsEnabled(false)
+                            BiteAlerts.cancelAll(app)
+                        } else {
+                            turnOnAlerts()
+                        }
                     }
                     if (alertsOn) {
                         Hairline()
@@ -187,10 +186,7 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
                     val livePressure by app.prefs.livePressure.collectAsStateWithLifecycle()
                     val station by app.pressureSampler.latestHPa.collectAsStateWithLifecycle()
                     Section(footer = stringResource(R.string.samples_are_stored_on_this_device_only_while_the)) {
-                        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                            Text(stringResource(R.string.live_pressure_from_my_phone), Modifier.weight(1f), color = colors.primaryText)
-                            Switch(livePressure, { app.prefs.setLivePressure(it) })
-                        }
+                        SwitchRow(stringResource(R.string.live_pressure_from_my_phone), livePressure) { app.prefs.setLivePressure(it) }
                         val hPa = station
                         if (livePressure && hPa != null) {
                             Hairline()
@@ -206,12 +202,9 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
                 Section(
                     footer = stringResource(R.string.off_unless_you_switch_it_on_helps_tune_the_forec) + " " + stringResource(R.string.trips_already_in_your_log_are_sent_too),
                 ) {
-                    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                        Text(stringResource(R.string.share_my_catches), Modifier.weight(1f), color = colors.primaryText)
-                        Switch(sharingOn, { on ->
-                            app.prefs.setSharingEnabled(on)
-                            if (on) app.scope.launch { app.sharing.sendPending() }
-                        }, enabled = !deletingShared)
+                    SwitchRow(stringResource(R.string.share_my_catches), sharingOn, enabled = !deletingShared) { on ->
+                        app.prefs.setSharingEnabled(on)
+                        if (on) app.scope.launch { app.sharing.sendPending() }
                     }
                     if (sharingOn || deletingShared || shared > 0) {
                         Hairline()
@@ -312,6 +305,18 @@ private fun Section(header: String? = null, footer: String? = null, content: @Co
         if (header != null) CardHeader(header)
         BiteCard { Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { content() } }
         if (footer != null) Text(footer, Modifier.padding(horizontal = 4.dp), style = MaterialTheme.typography.bodySmall, color = Theme.colors.secondaryText)
+    }
+}
+
+/** The whole row switches, and a screen reader hears the label with the switch. */
+@Composable
+private fun SwitchRow(title: String, checked: Boolean, enabled: Boolean = true, onChange: (Boolean) -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).toggleable(checked, enabled = enabled, role = Role.Switch, onValueChange = onChange),
+        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp),
+    ) {
+        Text(title, Modifier.weight(1f), color = Theme.colors.primaryText)
+        Switch(checked, null, enabled = enabled)
     }
 }
 

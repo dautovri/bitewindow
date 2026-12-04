@@ -308,13 +308,18 @@ fun BiteCurveChart(
         }
         // A label every six hours of the spot's clock.
         var hour = Instant.ofEpochSecond(span.start.toLong()).atZone(zone).withMinute(0).withSecond(0)
+        var taken = -Float.MAX_VALUE
         while (hour.toEpochSecond() <= span.endInclusive) {
             val t = hour.toEpochSecond().toDouble()
             if (hour.hour % 6 == 0 && t >= span.start) {
                 drawLine(colors.secondaryText.copy(alpha = 0.18f), Offset(x(t), plot.top), Offset(x(t), plot.bottom), 1.dp.toPx())
                 val text = measurer.measure(hourLabel(context, t, zone), axisStyle)
                 val tx = (x(t) - text.size.width / 2f).coerceIn(plot.left, size.width - text.size.width)
-                drawText(text, topLeft = Offset(tx, plot.bottom + 3.dp.toPx()))
+                // Large type: a label that would run into the one before it is left out.
+                if (tx >= taken) {
+                    drawText(text, topLeft = Offset(tx, plot.bottom + 3.dp.toPx()))
+                    taken = tx + text.size.width + 4.dp.toPx()
+                }
             }
             hour = hour.plusHours(1)
         }
@@ -365,12 +370,17 @@ fun TideChart(samples: List<TideStation.Sample>, zone: ZoneId, modifier: Modifie
             drawText(text, topLeft = Offset(plot.left - text.size.width - 5.dp.toPx(), y(h) - text.size.height / 2f))
         }
         var hour = Instant.ofEpochSecond(start.toLong()).atZone(zone).withMinute(0).withSecond(0)
+        var taken = -Float.MAX_VALUE
         while (hour.toEpochSecond() <= end) {
             val t = hour.toEpochSecond().toDouble()
             if (hour.hour % 6 == 0 && t >= start) {
                 drawLine(colors.secondaryText.copy(alpha = 0.18f), Offset(x(t), plot.top), Offset(x(t), plot.bottom), 1.dp.toPx())
                 val text = measurer.measure(hourLabel(context, t, zone), axisStyle)
-                drawText(text, topLeft = Offset((x(t) - text.size.width / 2f).coerceIn(plot.left, size.width - text.size.width), plot.bottom + 3.dp.toPx()))
+                val tx = (x(t) - text.size.width / 2f).coerceIn(plot.left, size.width - text.size.width)
+                if (tx >= taken) {
+                    drawText(text, topLeft = Offset(tx, plot.bottom + 3.dp.toPx()))
+                    taken = tx + text.size.width + 4.dp.toPx()
+                }
             }
             hour = hour.plusHours(1)
         }
@@ -423,7 +433,8 @@ fun ConditionsGrid(conditions: Conditions) {
 
 @Composable
 private fun ConditionCell(icon: ImageVector, text: String, rotation: Float = 0f, trailing: ImageVector? = null) {
-    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+    // The padding keeps neighbours apart when large type leaves no room between the cells.
+    Column(Modifier.padding(end = 8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
         Icon(icon, null, Modifier.size(20.dp).rotate(rotation), tint = Theme.colors.accent)
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(2.dp)) {
             Text(text, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, color = Theme.colors.primaryText, maxLines = 1)

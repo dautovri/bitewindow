@@ -1958,5 +1958,28 @@
   "ur": "Google Play پر Houby کھولتا ہے",
   "vi": "Mở Houby trên Google Play",
   "zh-Hant": "在 Google Play 開啟 Houby"
+ },
+ "_overrides": {
+  "live_pressure_from_my_phone": {
+   "da": "Lufttryk i realtid fra min telefon",
+   "de": "Live-Luftdruck von meinem Handy",
+   "nb": "Lufttrykk i sanntid fra min telefon",
+   "nl": "Live luchtdruk van mijn telefoon",
+   "sv": "Lufttryck i realtid från min telefon",
+   "th": "ความกดอากาศสดจากโทรศัพท์",
+   "vi": "Khí áp trực tiếp từ điện thoại"
+  },
+  "pressure_trend_from_your_phone_s_barometer": {
+   "da": "Tryktendens fra barometeret i din telefon",
+   "de": "Drucktrend vom Barometer deines Handys",
+   "nb": "Trykktrend fra barometeret i telefonen din",
+   "nl": "Druktrend van de barometer van je telefoon",
+   "sv": "Trycktrend från telefonens barometer",
+   "th": "แนวโน้มความกดอากาศจากบารอมิเตอร์ของโทรศัพท์",
+   "vi": "Xu hướng khí áp từ khí áp kế của điện thoại"
+  },
+  "a_notification_an_hour_before_a_good_window_at_o": {
+   "th": "แจ้งเตือนหนึ่งชั่วโมงก่อนถึงช่วงที่ดีในหมายของคุณ และในเย็นวันก่อนถึงวันที่ดี"
+  }
  }
 }

@@ -43,7 +43,7 @@
     <string name="largemouth_bass">Forelbaars</string>
     <string name="last_download_x">Laatste download: %1$s</string>
     <string name="light">Licht</string>
-    <string name="live_pressure_from_my_phone">\</string>
+    <string name="live_pressure_from_my_phone">Live luchtdruk van mijn telefoon</string>
     <string name="loading_forecast">Voorspelling laden…</string>
     <string name="loading">Laden…</string>
     <string name="log">Logboek</string>
@@ -70,7 +70,7 @@
     <string name="open_this_spot_on_the_forecast_tab_to_download_w">Open deze stek op het tabblad Voorspelling om het weer te downloaden.</string>
     <string name="perch">Baars</string>
     <string name="pressure_trend">Druktrend</string>
-    <string name="pressure_trend_from_your_phone_s_barometer">\</string>
+    <string name="pressure_trend_from_your_phone_s_barometer">Druktrend van de barometer van je telefoon</string>
     <string name="privacy_policy">Privacybeleid</string>
     <string name="pro_is_active">Pro is actief</string>
     <string name="rainbow_trout">Regenboogforel</string>

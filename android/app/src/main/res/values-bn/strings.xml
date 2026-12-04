@@ -175,7 +175,7 @@
     <string name="above_average_50">গড়ের বেশি (50+)</string>
     <string name="strong_bite_65">জোরালো বাইট (65+)</string>
     <string name="notifications_are_off_for_bitecurve_allow_them_i">BiteCurve-এর নোটিফিকেশন বন্ধ আছে। বাইট অ্যালার্ট পেতে সেটিংস অ্যাপে অনুমতি দিন।</string>
-    <string name="a_notification_an_hour_before_a_good_window_at_o">\</string>
+    <string name="a_notification_an_hour_before_a_good_window_at_o">আপনার কোনো স্পটে ভালো বাইটের সময়ের এক ঘণ্টা আগে, আর ভালো দিনের আগের সন্ধ্যায় একটি নোটিফিকেশন।</string>
     <string name="best_window_starts_in_an_hour_x_bite_index_x">সেরা সময় এক ঘণ্টা পরে শুরু: %1$s, বাইট ইনডেক্স %2$d।</string>
     <string name="tomorrow_looks_good_for_fishing">আগামীকাল মাছ ধরার দিনটা ভালো মনে হচ্ছে</string>
     <string name="x_bite_index_x_best_x">%1$s: বাইট ইনডেক্স %2$d, সেরা সময় %3$s।</string>

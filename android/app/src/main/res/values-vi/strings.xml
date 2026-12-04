@@ -43,7 +43,7 @@
     <string name="largemouth_bass">Cá vược miệng rộng</string>
     <string name="last_download_x">Lần tải gần nhất: %1$s</string>
     <string name="light">Ánh sáng</string>
-    <string name="live_pressure_from_my_phone">\</string>
+    <string name="live_pressure_from_my_phone">Khí áp trực tiếp từ điện thoại</string>
     <string name="loading_forecast">Đang tải dự báo…</string>
     <string name="loading">Đang tải…</string>
     <string name="log">Nhật ký</string>
@@ -70,7 +70,7 @@
     <string name="open_this_spot_on_the_forecast_tab_to_download_w">Mở điểm câu này trong tab Dự báo để tải thời tiết.</string>
     <string name="perch">Cá rô châu Âu</string>
     <string name="pressure_trend">Xu hướng khí áp</string>
-    <string name="pressure_trend_from_your_phone_s_barometer">\</string>
+    <string name="pressure_trend_from_your_phone_s_barometer">Xu hướng khí áp từ khí áp kế của điện thoại</string>
     <string name="privacy_policy">Chính sách quyền riêng tư</string>
     <string name="pro_is_active">Pro đang hoạt động</string>
     <string name="rainbow_trout">Cá hồi vân</string>

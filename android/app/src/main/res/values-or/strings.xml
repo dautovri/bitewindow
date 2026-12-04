@@ -175,7 +175,7 @@
     <string name="above_average_50">ହାରାହାରିରୁ ଅଧିକ (50+)</string>
     <string name="strong_bite_65">ପ୍ରବଳ ବାଇଟ୍ (65+)</string>
     <string name="notifications_are_off_for_bitecurve_allow_them_i">BiteCurve ପାଇଁ ନୋଟିଫିକେଶନ୍ ବନ୍ଦ ଅଛି। ବାଇଟ୍ ଆଲର୍ଟ ପାଇବାକୁ ସେଟିଂସ୍ ଆପ୍‌ରେ ଅନୁମତି ଦିଅନ୍ତୁ।</string>
-    <string name="a_notification_an_hour_before_a_good_window_at_o">\</string>
+    <string name="a_notification_an_hour_before_a_good_window_at_o">ଆପଣଙ୍କ କୌଣସି ସ୍ଥାନରେ ଭଲ ବାଇଟ୍ ସମୟର ଏକ ଘଣ୍ଟା ପୂର୍ବରୁ, ଏବଂ ଭଲ ଦିନର ପୂର୍ବ ସନ୍ଧ୍ୟାରେ ଏକ ନୋଟିଫିକେଶନ୍।</string>
     <string name="best_window_starts_in_an_hour_x_bite_index_x">ସର୍ବୋତ୍ତମ ସମୟ ଏକ ଘଣ୍ଟାରେ ଆରମ୍ଭ: %1$s, ବାଇଟ୍ ଇଣ୍ଡେକ୍ସ %2$d।</string>
     <string name="tomorrow_looks_good_for_fishing">ଆସନ୍ତାକାଲି ମାଛ ଧରିବା ପାଇଁ ଭଲ ଦେଖାଯାଉଛି</string>
     <string name="x_bite_index_x_best_x">%1$s: ବାଇଟ୍ ଇଣ୍ଡେକ୍ସ %2$d, ସର୍ବୋତ୍ତମ ସମୟ %3$s।</string>
