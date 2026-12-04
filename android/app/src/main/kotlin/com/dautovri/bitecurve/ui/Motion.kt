@@ -159,7 +159,8 @@ fun Modifier.rollingDigits(count: Int, memory: RollMemory, color: Color): Modifi
     drawWithContent {
         val p = progress.value
         val to = memory.layout
-        if (p >= 1f || from == null || to == null) {
+        // A label that has just taken another line is drawn as it is: the old digits have no matching slot.
+        if (p >= 1f || from == null || to == null || from.lineCount != to.lineCount) {
             drawContent()
             return@drawWithContent
         }

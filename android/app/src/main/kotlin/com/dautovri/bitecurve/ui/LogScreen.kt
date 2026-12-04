@@ -57,6 +57,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -68,6 +69,7 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.semantics.Role
@@ -291,12 +293,16 @@ private fun CatchButtons(count: Int, onCatch: () -> Unit, onTakeBack: () -> Unit
             val large = LocalDensity.current.fontScale >= 1.5f
             val style = MaterialTheme.typography.titleLarge
             // A label too long even at the smallest size takes a second line, so the count is never cut off.
-            var wraps by remember { mutableStateOf(false) }
+            // Starts again at one line when the width, language or text size may have changed.
+            var lines by remember(LocalConfiguration.current, LocalDensity.current.fontScale) { mutableIntStateOf(1) }
             Text(
                 stringResource(R.string.fish_caught_x, count), Modifier.weight(1f, fill = false).rollingDigits(count, roll, colors.onSolid),
                 style = style, fontWeight = FontWeight.Bold, color = colors.onSolid,
-                onTextLayout = { roll.layout = it; if (it.hasVisualOverflow) wraps = true },
-                maxLines = if (large) Int.MAX_VALUE else if (wraps) 2 else 1,
+                onTextLayout = {
+                    roll.layout = it
+                    if (it.hasVisualOverflow) lines = if (lines == 1) 2 else Int.MAX_VALUE
+                },
+                maxLines = if (large) Int.MAX_VALUE else lines,
                 autoSize = if (large) null else TextAutoSize.StepBased(minFontSize = style.fontSize * 0.7f, maxFontSize = style.fontSize),
             )
         }
