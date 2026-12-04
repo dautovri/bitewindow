@@ -1,7 +1,5 @@
 package com.dautovri.bitecurve.ui
 
-import android.content.Intent
-import android.net.Uri
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -36,7 +34,6 @@ import androidx.compose.material.icons.filled.Speed
 import androidx.compose.material.icons.filled.Thermostat
 import androidx.compose.material.icons.filled.Waves
 import androidx.compose.material.icons.filled.WbSunny
-import androidx.compose.material.icons.filled.WifiOff
 import androidx.compose.material.icons.filled.Air
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.DropdownMenu
@@ -71,7 +68,6 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -127,6 +123,10 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
 
     var forecast by remember { mutableStateOf<Forecast?>(null) }
     var tide by remember { mutableStateOf<TideStation?>(null) }
+    /** The worker has answered for this place's tide (a station or "none"); false when it never could be asked. */
+    var tideAnswered by remember { mutableStateOf(false) }
+    /** False until the tide lookup has finished, so nothing claims "no tide data" while it runs. */
+    var tideLoaded by remember { mutableStateOf(!spot.isSalt) }
     /** The day the screen explains; null means today. */
     var selectedDay by remember { mutableStateOf(initialDay) }
     /** Where the water temperature in the score comes from; set again when an estimate arrives. */
@@ -140,11 +140,15 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
         // In case this screen opened before the card on the Forecast tab had asked.
         com.dautovri.bitecurve.data.SpotTimeZone.resolveIfNeeded(context, app.store, spot)
     }
-    LaunchedEffect(spot.waterRaw, spot.waterTempC) {
+    // Again after a prefetch: the screen may have opened before the signal came back.
+    LaunchedEffect(spot.waterRaw, spot.waterTempC, lastPrefetch) {
         waterReading = spot.waterReading(service)
+        // Tide first: a saved answer comes from disk at once, before the water request can time out.
+        tide = if (spot.isSalt) service.tideStation(spot.latitude, spot.longitude) else null
+        tideAnswered = spot.isSalt && service.tideAnswerSaved(spot.latitude, spot.longitude)
+        tideLoaded = true
         service.waterEstimate(spot.latitude, spot.longitude, spot.isSalt)
         waterReading = spot.waterReading(service)
-        tide = if (spot.isSalt) service.tideStation(spot.latitude, spot.longitude) else null
     }
 
     // Free: today and tomorrow, then locked dates. Pro: the full 10-day horizon.
@@ -303,6 +307,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                                     }
                                 }
                                 ConditionsGrid(conditions)
+                                if (conditions.hour != null) AppleWeatherAttribution()
                             }
                         }
 
@@ -342,7 +347,10 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                                     }
                                     add(Factor(stringResource(R.string.moon), mean { it.contributions.solunar }, moonPhase = conditions.moonPhaseAngle))
                                     // Without a station the tide term still counts: the moon phase stands in for spring and neap tides.
-                                    if (spot.isSalt) add(Factor(stringResource(R.string.tide), mean { it.contributions.tide }, Icons.Filled.Waves))
+                                    if (spot.isSalt) {
+                                        val reading = if (tide == null && tideLoaded) stringResource(R.string.moon_phase_estimate) else null
+                                        add(Factor(stringResource(R.string.tide), mean { it.contributions.tide }, Icons.Filled.Waves, reading))
+                                    }
                                 }
                                 if (isPro) {
                                     BiteCard { FactorBreakdown(factors) }
@@ -385,8 +393,12 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                                         LabeledRow(stringResource(R.string.tide_station)) {
                                             Text(station.name, style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText, textAlign = TextAlign.End)
                                         }
+                                    } else if (!tideLoaded) {
+                                        Text(stringResource(R.string.loading), style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)
                                     } else {
-                                        Text(stringResource(R.string.no_tide_station_found_near_this_spot_the_score_e), style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)
+                                        // "No station" only when the worker said so; otherwise it could not be asked.
+                                        val note = if (tideAnswered) R.string.no_tide_station_found_near_this_spot_the_score_e else R.string.no_tide_data_here_moon_estimate
+                                        Text(stringResource(note), style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)
                                     }
                                     Text(stringResource(R.string.tide_predictions_from_noaa_harmonic_constants_no), style = MaterialTheme.typography.bodySmall, color = colors.secondaryText)
                                 }
@@ -418,13 +430,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                     }
 
                     Column(Modifier.padding(horizontal = 4.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                        Text(
-                            stringResource(R.string.weather_data_apple_weather_legal_attribution),
-                            style = MaterialTheme.typography.bodySmall, color = colors.accent, textDecoration = TextDecoration.Underline,
-                            modifier = Modifier.clickable {
-                                context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://weatherkit.apple.com/legal-attribution.html")))
-                            },
-                        )
+                        AppleWeatherAttribution()
                         Text(stringResource(R.string.bite_windows_are_estimates_from_weather_sun_moon), style = MaterialTheme.typography.bodySmall, color = colors.secondaryText)
                     }
                 }
@@ -441,11 +447,8 @@ private fun StatusBanner(forecast: Forecast?) {
             CircularProgressIndicator(Modifier.size(18.dp), strokeWidth = 2.dp)
             Text(stringResource(R.string.loading_forecast), color = colors.secondaryText)
         }
-    } else if (forecast.source == Forecast.Source.CACHED) {
-        val saved = forecast.fetchedAt
-        val text = if (saved != null && forecast.hours.isNotEmpty()) stringResource(R.string.offline_forecast_saved_x, relative(saved))
-        else stringResource(R.string.no_weather_data_sun_moon_and_tide_only)
-        Note(Icons.Filled.WifiOff, text)
+    } else {
+        WeatherStatusNote(forecast)
     }
 }
 

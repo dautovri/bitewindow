@@ -664,6 +664,8 @@ private fun SpeciesNowCard(spot: Spot, outlook: SpotOutlook?, onClose: () -> Uni
             } else {
                 Text(stringResource(R.string.open_this_spot_on_the_forecast_tab_to_download_w), style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)
             }
+            // The fit (and inland the water estimate) comes from the saved Apple Weather forecast.
+            if (outlook != null) AppleWeatherAttribution()
         }
     }
 }

@@ -200,6 +200,7 @@
     <string name="no_clear_difference_so_far_x_fish_per_hour_when">No clear difference so far: %1$s fish per hour when the forecast was above 50, %2$s when it was below.</string>
     <string name="so_far_you_catch_more_in_slow_forecasts_x_fish_p">So far you catch more in slow forecasts: %1$s fish per hour below 50, %2$s above.</string>
     <string name="hours">Hours</string>
+    <string name="other_data_sources">Other data sources</string>
     <string name="per_hour">Per hour</string>
     <string name="counts_trips_with_timed_fish_and_a_saved_forecas">Counts trips with timed fish and a saved forecast: %1$d.</string>
     <string name="was_the_forecast_right">Was the forecast right?</string>
@@ -256,4 +257,8 @@
     <string name="start_trip_here">Start trip here</string>
     <string name="alerts_up_to_7_days_ahead">Alerts up to 7 days ahead</string>
     <string name="log_pro_card">%1$d trips logged. With BiteCurve Pro the expected catch is tuned to your own log, and the planner shows 10 days.</string>
+    <string name="forecast_saved_x">Forecast saved %1$s</string>
+    <string name="weather_service_unavailable_saved_x">Weather service unavailable — forecast saved %1$s</string>
+    <string name="no_tide_data_here_moon_estimate">No tide data here. The tide factor is a moon-phase estimate.</string>
+    <string name="moon_phase_estimate">Moon-phase estimate</string>
 </resources>

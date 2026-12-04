@@ -198,6 +198,7 @@
     <string name="no_clear_difference_so_far_x_fish_per_hour_when">Şimdilik belirgin bir fark yok: Tahmin 50\'nin üzerindeyken saatte %1$s balık, altındayken %2$s.</string>
     <string name="so_far_you_catch_more_in_slow_forecasts_x_fish_p">Şimdilik durgun tahminlerde daha çok yakalıyorsunuz: 50\'nin altında saatte %1$s balık, üzerinde %2$s.</string>
     <string name="hours">Saat</string>
+    <string name="other_data_sources">Diğer veri kaynakları</string>
     <string name="per_hour">Saatlik</string>
     <string name="counts_trips_with_timed_fish_and_a_saved_forecas">Saati kaydedilmiş balık ve kayıtlı tahmin içeren avların sayısı: %1$d.</string>
     <string name="was_the_forecast_right">Tahmin tuttu mu?</string>
@@ -254,4 +255,8 @@
     <string name="start_trip_here">Ava burada başla</string>
     <string name="alerts_up_to_7_days_ahead">7 gün öncesine kadar bildirimler</string>
     <string name="log_pro_card">%1$d av kaydedildi. BiteCurve Pro ile beklenen av kendi günlüğüne göre ayarlanır ve planlayıcı 10 günü gösterir.</string>
+    <string name="forecast_saved_x">Tahmin kaydedildi: %1$s</string>
+    <string name="weather_service_unavailable_saved_x">Hava durumu hizmeti kullanılamıyor — tahmin kaydedildi: %1$s</string>
+    <string name="no_tide_data_here_moon_estimate">Burada gelgit verisi yok. Gelgit etkeni ay evresinden yapılan bir tahmindir.</string>
+    <string name="moon_phase_estimate">Ay evresinden tahmin</string>
 </resources>

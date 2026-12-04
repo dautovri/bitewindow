@@ -198,6 +198,7 @@
     <string name="no_clear_difference_so_far_x_fish_per_hour_when">아직 뚜렷한 차이가 없습니다: 예보 지수 50 초과일 때 시간당 %1$s마리, 50 미만일 때 %2$s마리.</string>
     <string name="so_far_you_catch_more_in_slow_forecasts_x_fish_p">지금까지는 저조한 예보에서 더 많이 낚았습니다: 50 미만일 때 시간당 %1$s마리, 50 초과일 때 %2$s마리.</string>
     <string name="hours">시간</string>
+    <string name="other_data_sources">기타 데이터 출처</string>
     <string name="per_hour">시간당</string>
     <string name="counts_trips_with_timed_fish_and_a_saved_forecas">잡은 시각이 기록된 물고기와 저장된 예보가 있는 출조 수: %1$d.</string>
     <string name="was_the_forecast_right">예보가 맞았나요?</string>
@@ -254,4 +255,8 @@
     <string name="start_trip_here">여기서 출조 시작</string>
     <string name="alerts_up_to_7_days_ahead">최대 7일 전 알림</string>
     <string name="log_pro_card">조행 %1$d건 기록됨. BiteCurve Pro에서는 내 기록에 맞춰 예상 조과가 조정되고, 플래너에서 10일 치를 볼 수 있습니다.</string>
+    <string name="forecast_saved_x">저장된 예보 (%1$s)</string>
+    <string name="weather_service_unavailable_saved_x">날씨 서비스를 사용할 수 없음 — 저장된 예보 (%1$s)</string>
+    <string name="no_tide_data_here_moon_estimate">이곳에는 조석 데이터가 없습니다. 조석 요인은 달의 위상으로 추정한 값입니다.</string>
+    <string name="moon_phase_estimate">달의 위상으로 추정</string>
 </resources>

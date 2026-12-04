@@ -27,7 +27,6 @@ import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Place
-import androidx.compose.material.icons.filled.WifiOff
 import androidx.compose.material3.Button
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
@@ -82,7 +81,10 @@ private class SpotSnapshot(
     /** Today's curve, for the small chart. */
     val points: List<ScorePoint> = emptyList(),
     val conditions: Conditions? = null,
-    val isOffline: Boolean = false,
+    /** The forecast behind the card, for saying where its weather comes from. */
+    val forecast: Forecast? = null,
+    /** No forecast hour covers the rest of today (nothing saved, or a copy that has run out). */
+    val todayWeatherless: Boolean = false,
 )
 
 private suspend fun snapshot(spot: Spot, context: SpotContext, forecast: Forecast): SpotSnapshot = withContext(Dispatchers.Default) {
@@ -98,7 +100,8 @@ private suspend fun snapshot(spot: Spot, context: SpotContext, forecast: Forecas
         tomorrow = Forecaster.bestWindow(all.filter { it.time >= tomorrow && it.time < end }),
         points = points,
         conditions = Conditions(now, forecast.hours, spot.latitude, spot.longitude, spot.zone),
-        isOffline = forecast.source == Forecast.Source.CACHED,
+        forecast = forecast,
+        todayWeatherless = points.none { it.hasWeather },
     )
 }
 
@@ -162,6 +165,10 @@ fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onSettings: ()
                 items(spots, key = { it.id }) { spot ->
                     SpotCard(spot, isPro, onOpen = { onOpen(spot) }, onDelete = { app.store.deleteSpot(spot.id) })
                 }
+                // The cards show Apple Weather data: its mark and legal link.
+                item(key = "attribution") {
+                    Box(Modifier.widthIn(max = Theme.readableWidth).fillMaxWidth()) { AppleWeatherAttribution(Modifier.padding(horizontal = 4.dp)) }
+                }
             }
         }
     }
@@ -190,14 +197,17 @@ private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onDelete: (
         } else if (snapshot.today == null) {
             // Nothing saved yet (a new spot): sun and moon alone until the weather is in, rather
             // than an empty card for as long as the requests take with a weak signal.
+            // (LIVE here only keeps the status line away while loading; the real answer follows.)
             snapshot = snapshot(spot, spot.context(service), Forecast(emptyList(), Forecast.Source.LIVE))
         }
         val tide = if (spot.isSalt) service.tideStation(spot.latitude, spot.longitude) else null
         val forecast = service.forecast(spot.latitude, spot.longitude)
+        // Shown at once, with its status, before the water request (which can take its full timeout).
+        snapshot = snapshot(spot, spot.context(service).copy(tide = tide), forecast)
+        loaded = true
         // The water estimate feeds the score; the context is rebuilt once it is in.
         service.waterEstimate(spot.latitude, spot.longitude, spot.isSalt)
         snapshot = snapshot(spot, spot.context(service).copy(tide = tide), forecast)
-        loaded = true
         // Once the spot's zone is known the card redraws in it (the zone is one of the keys).
         com.dautovri.bitecurve.data.SpotTimeZone.resolveIfNeeded(context, app.store, spot)
     }
@@ -263,11 +273,12 @@ private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onDelete: (
                         )
                     }
                     ConditionsGrid(conditions)
-                    if (snapshot.isOffline) {
-                        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
-                            Icon(Icons.Filled.WifiOff, null, Modifier.size(14.dp), tint = colors.secondaryText)
-                            Text(stringResource(R.string.offline), style = MaterialTheme.typography.bodySmall, color = colors.secondaryText)
-                        }
+                    // Saved copy (and why), or no weather at all; nothing for a live forecast.
+                    snapshot.forecast?.let { forecast ->
+                        if (forecast.source == Forecast.Source.CACHED && forecast.hours.isNotEmpty() && snapshot.todayWeatherless) {
+                            // A saved copy that no longer covers today: say what the score really rests on.
+                            WeatherStatusNote(Forecast(emptyList(), Forecast.Source.NONE, failure = forecast.failure))
+                        } else WeatherStatusNote(forecast)
                     }
                 }
             }

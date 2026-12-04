@@ -75,7 +75,7 @@ class Entitlements(context: Context, private val scope: CoroutineScope) : Purcha
     // asked, must not treat a subscriber as free.
     @Volatile private var owned = Owned(saved.getBoolean("subscription", false), saved.getBoolean("lifetime", false), saved.getBoolean("spotsPack", false))
 
-    private val pro = MutableStateFlow(owned.subscription || owned.lifetime)
+    private val pro = MutableStateFlow(owned.subscription || owned.lifetime || com.dautovri.bitecurve.BuildConfig.TESTER_PRO)
     private val spots = MutableStateFlow(owned.subscription || owned.lifetime || owned.spotsPack)
     private val subscribed = MutableStateFlow(owned.subscription)
     private val pending = MutableStateFlow(false)
@@ -94,7 +94,7 @@ class Entitlements(context: Context, private val scope: CoroutineScope) : Purcha
 
     private fun publish() {
         val now = owned
-        pro.value = now.subscription || now.lifetime || debugPro
+        pro.value = now.subscription || now.lifetime || debugPro || com.dautovri.bitecurve.BuildConfig.TESTER_PRO
         spots.value = pro.value || now.spotsPack
         subscribed.value = now.subscription
     }

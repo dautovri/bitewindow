@@ -25,8 +25,14 @@ class Forecast(
     val source: Source,
     /** When the data was downloaded, seconds since 1970. Null when nothing is saved. */
     val fetchedAt: Double? = null,
+    /** Why the live forecast is not shown; null when it is, or when nothing was asked yet. */
+    val failure: Failure? = null,
 ) {
-    enum class Source { LIVE, CACHED }
+    /** LIVE: just downloaded. CACHED: the copy saved on disk. NONE: no weather at all. */
+    enum class Source { LIVE, CACHED, NONE }
+
+    /** UNREACHABLE: no answer (no signal, timeout). UNAVAILABLE: the worker answered with an error (429/503 budget, bad data). */
+    enum class Failure { UNREACHABLE, UNAVAILABLE }
 }
 
 /** Estimated water temperature from the worker (`/water`): "sst" at sea, "air" inland. */
@@ -110,7 +116,12 @@ class ForecastService(private val dir: File, private val baseUrl: () -> String) 
                 return Forecast(hours, Forecast.Source.LIVE, nowSeconds())
             }
         }
-        return cached(latitude, longitude) ?: Forecast(emptyList(), Forecast.Source.CACHED)
+        if (answer != null) Log.i("BiteCurve", "GET /wx answered ${answer.first}; using the saved forecast")
+        // 429/503 (`{error:"budget"}`) and any other error answer: the worker is up but has no weather for us.
+        val failure = if (answer == null) Forecast.Failure.UNREACHABLE else Forecast.Failure.UNAVAILABLE
+        val saved = withContext(Dispatchers.IO) { cached(latitude, longitude) }
+        return saved?.let { Forecast(it.hours, it.source, it.fetchedAt, failure) }
+            ?: Forecast(emptyList(), Forecast.Source.NONE, failure = failure)
     }
 
     /** `cached`, read off the calling thread (screens call this from the main thread). */
@@ -194,6 +205,12 @@ class ForecastService(private val dir: File, private val baseUrl: () -> String) 
         withContext(Dispatchers.IO) { write(file, json.encodeToString(WaterEstimate.serializer(), estimate)) }
         synchronized(waterMemo) { waterMemo[file.name] = estimate to System.currentTimeMillis() }
         return estimate
+    }
+
+    /** True when the worker has answered for this place before (a station, or "no station"). */
+    suspend fun tideAnswerSaved(latitude: Double, longitude: Double): Boolean = withContext(Dispatchers.IO) {
+        val file = tideFile(Geohash.encode(latitude, longitude, 5))
+        runCatching { json.decodeFromString<TidePayload>(file.readText()) }.isSuccess
     }
 
     /**

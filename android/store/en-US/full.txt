@@ -1,0 +1,39 @@
+Plan your time on the water around the conditions at your own spots.
+BiteCurve calculates a 0 to 100 bite index and the best two hours of each day for the places you fish.
+No account, no ads, no tracking. Your spots and trip log stay on your phone.
+
+Whether you fish lakes, rivers or the coast, BiteCurve turns weather, water, moon and tide into one clear outlook. It is an estimate to help you decide when to go, not a promise of a catch.
+
+HOW THE BITE INDEX WORKS
+For every spot you place on the map, BiteCurve weighs:
+• Light around sunrise and sunset
+• Water temperature: satellite sea-surface readings on the coast, an estimate from recent weather inland, or your own reading
+• Wind speed and direction
+• Barometric pressure trend
+• Moon position and phase
+• Tide predictions from NOAA stations for saltwater spots along US coasts and territories
+
+FISH AND WATERS
+Pick the water and the fish for each spot:
+• Largemouth bass, walleye, northern pike, rainbow trout
+• Carp, perch, bream
+• Sea bass, striped bass, red drum, cod, mackerel, flounder
+• Warm freshwater, cold freshwater, inshore saltwater
+
+PLAN THE WEEK
+• Planner: all your spots against the days ahead, with the best spot and day picked out
+• Bite alerts: a notification an hour before a good window and the evening before a good day, worked out on your phone
+• Map: your waters with the current bite index
+
+TRIP LOG
+• Log every outing, blank trips included, and tap once for each fish to record when it bit
+• "Was the forecast right?" compares your catches with what the forecast said, in plain numbers
+
+PRIVACY
+Your exact pin never leaves your phone: only a coarse 5 km map cell is sent to fetch weather data.
+
+BITECURVE PRO
+BiteCurve Pro is optional. It unlocks unlimited saved spots, the 10-day outlook and full planner, and the hourly bite curve and tide curve.
+
+Weather data: Apple Weather. Other data sources are listed in the app.
+Privacy Policy: https://apps.dautov.dev/bitecurve/privacy/

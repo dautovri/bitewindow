@@ -198,6 +198,7 @@
     <string name="no_clear_difference_so_far_x_fish_per_hour_when">Ingen klar forskjell så langt: %1$s fisk i timen når prognosen var over 50, %2$s når den var under.</string>
     <string name="so_far_you_catch_more_in_slow_forecasts_x_fish_p">Så langt får du mer når prognosen er treg: %1$s fisk i timen under 50, %2$s over.</string>
     <string name="hours">Timer</string>
+    <string name="other_data_sources">Andre datakilder</string>
     <string name="per_hour">Per time</string>
     <string name="counts_trips_with_timed_fish_and_a_saved_forecas">Teller turer med tidsregistrert fisk og lagret prognose: %1$d.</string>
     <string name="was_the_forecast_right">Stemte prognosen?</string>
@@ -254,4 +255,8 @@
     <string name="start_trip_here">Start tur her</string>
     <string name="alerts_up_to_7_days_ahead">Varsler opptil 7 dager i forveien</string>
     <string name="log_pro_card">%1$d turer logget. Med BiteCurve Pro tilpasses forventet fangst til din egen logg, og planleggeren viser 10 dager.</string>
+    <string name="forecast_saved_x">Prognose lagret %1$s</string>
+    <string name="weather_service_unavailable_saved_x">Værtjenesten er utilgjengelig — prognose lagret %1$s</string>
+    <string name="no_tide_data_here_moon_estimate">Ingen tidevannsdata her. Tidevannsfaktoren er et anslag ut fra månefasen.</string>
+    <string name="moon_phase_estimate">Anslag ut fra månefasen</string>
 </resources>

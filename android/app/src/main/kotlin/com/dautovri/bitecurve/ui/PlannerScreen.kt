@@ -24,6 +24,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.ChevronRight
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.LockOpen
+import androidx.compose.material.icons.filled.NightsStay
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -79,6 +80,8 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
     val spots = data.spots
     var rows by remember { mutableStateOf<Map<String, List<DayOutlook>>>(emptyMap()) }
     var loaded by remember { mutableStateOf(false) }
+    /** Spots with no saved weather: their days rest on sun, moon and tide alone. */
+    var weatherless by remember { mutableStateOf<Set<String>>(emptySet()) }
 
     val horizon = Entitlements.horizonDays
     val visibleDays = if (isPro) horizon else Entitlements.freeDays
@@ -89,6 +92,9 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
     LaunchedEffect(lastPrefetch, isPro, spots.joinToString { "${it.id}${it.waterRaw}${it.speciesRaw}${it.waterTempC}" }) {
         val inputs = DayOutlooks.inputs(spots, app.forecasts)
         rows = DayOutlooks.compute(inputs, horizon + 1)
+        // Nothing saved, or a saved copy whose hours have all gone by.
+        val now = com.dautovri.bitecurve.data.nowSeconds()
+        weatherless = inputs.filter { input -> input.hours.none { it.time >= now - 3600 } }.map { it.id }.toSet()
         loaded = true
     }
 
@@ -234,6 +240,17 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
                             }
                         }
                     }
+                    val withoutWeather = spots.filter { it.id in weatherless }
+                    if (loaded && withoutWeather.isNotEmpty()) {
+                        Row(Modifier.padding(horizontal = 4.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                            Icon(Icons.Filled.NightsStay, null, Modifier.size(15.dp), tint = colors.secondaryText)
+                            val note = stringResource(R.string.no_weather_data_sun_moon_and_tide_only)
+                            Text(
+                                if (withoutWeather.size == spots.size) note else "${withoutWeather.joinToString { it.name }}: $note",
+                                style = MaterialTheme.typography.bodySmall, color = colors.secondaryText,
+                            )
+                        }
+                    }
                     if (!isPro) {
                         if (weekendLooksStrong) {
                             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.Center) {
@@ -252,6 +269,8 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
                         }
                     }
                 }
+                // The days are scored from Apple Weather forecasts: its mark and legal link.
+                if (spots.isNotEmpty()) AppleWeatherAttribution(Modifier.padding(horizontal = 4.dp))
                 Spacer(Modifier.height(0.dp))
             }
         }

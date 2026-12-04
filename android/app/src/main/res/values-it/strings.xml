@@ -198,6 +198,7 @@
     <string name="no_clear_difference_so_far_x_fish_per_hour_when">Nessuna differenza netta finora: %1$s pesci all\'ora con previsione sopra 50, %2$s sotto.</string>
     <string name="so_far_you_catch_more_in_slow_forecasts_x_fish_p">Finora catturi di più con previsioni fiacche: %1$s pesci all\'ora sotto 50, %2$s sopra.</string>
     <string name="hours">Ore</string>
+    <string name="other_data_sources">Altre fonti dei dati</string>
     <string name="per_hour">All\'ora</string>
     <string name="counts_trips_with_timed_fish_and_a_saved_forecas">Conta le uscite con catture registrate con orario e previsione salvata: %1$d.</string>
     <string name="was_the_forecast_right">Le previsioni ci hanno preso?</string>
@@ -254,4 +255,8 @@
     <string name="start_trip_here">Inizia uscita qui</string>
     <string name="alerts_up_to_7_days_ahead">Avvisi fino a 7 giorni prima</string>
     <string name="log_pro_card">%1$d uscite registrate. Con BiteCurve Pro la cattura prevista si adatta al tuo diario e il pianificatore mostra 10 giorni.</string>
+    <string name="forecast_saved_x">Previsione salvata %1$s</string>
+    <string name="weather_service_unavailable_saved_x">Servizio meteo non disponibile — previsione salvata %1$s</string>
+    <string name="no_tide_data_here_moon_estimate">Nessun dato sulle maree qui. Il fattore marea è una stima dalla fase lunare.</string>
+    <string name="moon_phase_estimate">Stima dalla fase lunare</string>
 </resources>
