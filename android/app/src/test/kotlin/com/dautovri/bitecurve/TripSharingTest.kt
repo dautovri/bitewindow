@@ -109,6 +109,14 @@ class TripSharingTest {
         assertNull(settings.sharingAngler)
     }
 
+    @Test fun noIdIsMadeWhenNothingCanBeSent() = runBlocking {
+        val worker = Worker()
+        val settings = Settings(true)
+        TripSharing(store(trip("a", fit = fit.copy(slices = emptyList()))), settings, worker::post).sendPending()
+        assertTrue(worker.sent.isEmpty())
+        assertNull(settings.sharingAngler)
+    }
+
     @Test fun sentTripsAreMarkedAndNotSentAgain() = runBlocking {
         val worker = Worker()
         val settings = Settings(true)

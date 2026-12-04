@@ -107,7 +107,9 @@ class TripSharing(
             // Checked before every request: the switch may have gone off in the meantime.
             if (!settings.sharingEnabled.value) return false
             val month = Instant.ofEpochMilli((trip.startedAt * 1000).toLong()).atZone(spot.zone).monthValue
-            val payload = payload(fit, angler(), spot.latitude, spot.longitude, month, trip.completeCatchTimes ?: emptyList()) ?: continue
+            val unsigned = payload(fit, "", spot.latitude, spot.longitude, month, trip.completeCatchTimes ?: emptyList()) ?: continue
+            // The id is made only when something is about to leave: one that exists offers deletion.
+            val payload = unsigned.copy(angler = angler())
             // The answer is stored even if the switch went off while it was on its way: the
             // server has the trip then, and it must stay deletable and not be sent twice.
             when (val status = post("trip", encode(payload))) {
