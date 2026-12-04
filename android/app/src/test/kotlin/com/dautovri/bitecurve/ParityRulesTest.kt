@@ -5,6 +5,7 @@ import com.dautovri.bitecurve.data.Forecast
 import com.dautovri.bitecurve.data.isPlannerCellLocked
 import com.dautovri.bitecurve.data.startOfDay
 import com.dautovri.bitecurve.ui.BiteBand
+import com.dautovri.bitecurve.ui.statusForecast
 import com.dautovri.bitecurve.ui.tideNoteRes
 import com.dautovri.bitecurve.ui.weatherStatusRes
 import org.junit.Assert.assertEquals
@@ -45,6 +46,12 @@ class ParityRulesTest {
         if (saved) listOf(HourConditions(0.0, 1010.0, 0.5, 10.0, null, 15.0)) else emptyList(),
         if (saved) Forecast.Source.CACHED else Forecast.Source.NONE, if (saved) 0.0 else null, failure,
     )
+
+    @Test fun aSavedCopyThatReachesNoShownDayIsNoWeather() {
+        val old = forecast(Forecast.Failure.UNREACHABLE)
+        assertEquals(R.string.no_weather_data_sun_moon_and_tide_only, weatherStatusRes(statusForecast(old, weatherless = true)))
+        assertEquals(R.string.offline_forecast_saved_x, weatherStatusRes(statusForecast(old, weatherless = false)))
+    }
 
     @Test fun aBusyServiceSaysSo() {
         assertEquals(R.string.weather_service_busy_forecast_saved_x, weatherStatusRes(forecast(Forecast.Failure.UNAVAILABLE)))

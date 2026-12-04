@@ -51,22 +51,22 @@ fun WelcomeScreen(onChoice: (WelcomeChoice) -> Unit) {
     val colors = Theme.colors
     Box(Modifier.fillMaxSize().background(colors.background).safeDrawingPadding(), contentAlignment = Alignment.TopCenter) {
         Column(
-            Modifier.widthIn(max = 520.dp).verticalScroll(rememberScrollState()).padding(horizontal = 24.dp).padding(top = 36.dp, bottom = 24.dp),
-            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(28.dp),
+            Modifier.widthIn(max = 520.dp).verticalScroll(rememberScrollState()).padding(horizontal = 24.dp).padding(top = 12.dp, bottom = 8.dp),
+            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(20.dp),
         ) {
-            Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                Box(Modifier.size(96.dp).background(colors.accent.copy(alpha = 0.14f), CircleShape), contentAlignment = Alignment.Center) {
-                    FishIcon(Modifier.size(52.dp))
+            Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Box(Modifier.size(72.dp).background(colors.accent.copy(alpha = 0.14f), CircleShape), contentAlignment = Alignment.Center) {
+                    FishIcon(Modifier.size(40.dp))
                 }
                 Text(stringResource(R.string.know_when_the_fish_bite), style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.Bold, color = colors.primaryText, textAlign = TextAlign.Center)
                 Text(stringResource(R.string.a_bite_forecast_for_your_own_lake_river_or_stret), style = MaterialTheme.typography.titleMedium, color = colors.secondaryText, textAlign = TextAlign.Center)
             }
-            Column(Modifier.padding(horizontal = 4.dp), verticalArrangement = Arrangement.spacedBy(18.dp)) {
+            Column(Modifier.padding(horizontal = 4.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
                 WelcomePoint(Icons.Filled.Schedule, R.string.the_best_two_hours_of_the_day, R.string.a_0_100_bite_index_from_light_wind_pressure_wate)
                 WelcomePoint(Icons.Filled.Place, R.string.for_the_water_you_fish, R.string.drop_a_pin_on_any_lake_or_sea_no_account_needed)
                 WelcomePoint(Icons.Filled.Verified, R.string.honest_about_what_it_knows, R.string.it_is_an_estimate_from_published_fisheries_resea)
             }
-            Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Button({ onChoice(WelcomeChoice.LOCATE) }, Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
                     Icon(Icons.Filled.MyLocation, null, Modifier.size(18.dp))
                     Spacer(Modifier.width(8.dp))

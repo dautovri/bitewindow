@@ -391,9 +391,12 @@ private fun ForecastCheckCard(summary: Scorecard.Summary) {
                         autoSize = TextAutoSize.StepBased(minFontSize = header.fontSize * 0.6f, maxFontSize = header.fontSize),
                     )
                     for (title in listOf(hoursLabel, fishLabel, perHourLabel)) {
+                        // A single word gets smaller rather than lose its last letter to a second line.
+                        val words = title.trim().contains(' ')
                         Text(
-                            title.uppercase(), number, style = header.copy(hyphens = Hyphens.Auto), fontWeight = FontWeight.SemiBold, color = colors.secondaryText, maxLines = 2, textAlign = androidx.compose.ui.text.style.TextAlign.End,
-                            autoSize = TextAutoSize.StepBased(minFontSize = header.fontSize * 0.7f, maxFontSize = header.fontSize),
+                            title.uppercase(), number, style = header.copy(hyphens = Hyphens.Auto), fontWeight = FontWeight.SemiBold, color = colors.secondaryText,
+                            maxLines = if (words) 2 else 1, softWrap = words, textAlign = androidx.compose.ui.text.style.TextAlign.End,
+                            autoSize = TextAutoSize.StepBased(minFontSize = header.fontSize * 0.6f, maxFontSize = header.fontSize),
                         )
                     }
                 }

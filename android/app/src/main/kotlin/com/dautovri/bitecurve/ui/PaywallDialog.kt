@@ -11,15 +11,12 @@ import android.net.Uri
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
@@ -226,12 +223,15 @@ fun PaywallDialog(context: PaywallContext, onDismiss: () -> Unit) {
     }
 
     Dialog(onDismiss, DialogProperties(usePlatformDefaultWidth = false)) {
-        Box(Modifier.fillMaxSize().background(colors.background).safeDrawingPadding()) {
+        Column(Modifier.fillMaxSize().background(colors.background).safeDrawingPadding()) {
+            // Above the scrolling part, so text never runs under the button.
+            IconButton(onDismiss, Modifier.align(Alignment.End).padding(horizontal = 8.dp, vertical = 4.dp)) {
+                Icon(Icons.Filled.Close, stringResource(R.string.close), tint = colors.primaryText)
+            }
             Column(
-                Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 24.dp, vertical = 16.dp),
+                Modifier.fillMaxWidth().weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 24.dp).padding(bottom = 16.dp),
                 horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(14.dp),
             ) {
-                Spacer(Modifier.height(28.dp))
                 FishIcon(Modifier.size(40.dp))
                 Text(
                     stringResource(headline), Modifier.widthIn(max = Theme.readableWidth), style = MaterialTheme.typography.headlineSmall,
@@ -288,9 +288,6 @@ fun PaywallDialog(context: PaywallContext, onDismiss: () -> Unit) {
                     TextButton({ open(android, Legal.terms) }) { Text(stringResource(R.string.terms_of_use), style = MaterialTheme.typography.bodySmall) }
                     TextButton({ open(android, Legal.privacy) }) { Text(stringResource(R.string.privacy_policy), style = MaterialTheme.typography.bodySmall) }
                 }
-            }
-            IconButton(onDismiss, Modifier.align(Alignment.TopEnd).padding(8.dp)) {
-                Icon(Icons.Filled.Close, stringResource(R.string.close), tint = colors.primaryText)
             }
         }
     }

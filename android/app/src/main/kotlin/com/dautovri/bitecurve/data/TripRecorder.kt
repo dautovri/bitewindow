@@ -43,7 +43,10 @@ object TripRecorder {
         val start = trip.startedAt
         // Neutral estimate first, so the trip counts even if the app quits now.
         app.store.updateTrip(tripId) { it.copy(expectedCatch = CatchModel.expectedCatch(emptyList(), start, finish), endedAt = finish) }
-        if (finish - start > CatchModel.maxTripHours * 3600) return done()
+        // Forgotten for over a day: nothing to score, but the spot is free for alerts again.
+        if (finish - start > CatchModel.maxTripHours * 3600) {
+            return if (keepsForecastRecords) app.scope.launch { BiteAlerts.reschedule(app) } else done()
+        }
         val service = app.forecasts
         val base = spot?.context(service)
         val water = spot?.waterReading(service)

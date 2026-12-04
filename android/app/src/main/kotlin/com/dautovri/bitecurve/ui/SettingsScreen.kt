@@ -206,7 +206,9 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
                         app.prefs.setSharingEnabled(on)
                         if (on) app.scope.launch { app.sharing.sendPending() }
                     }
-                    if (sharingOn || deletingShared || shared > 0) {
+                    // An id means something may have reached the server, even when the log no longer
+                    // holds those trips: it has to stay deletable.
+                    if (sharingOn || deletingShared || shared > 0 || app.prefs.sharingAngler != null) {
                         Hairline()
                         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                             Text(stringResource(R.string.trips_shared), Modifier.weight(1f), color = colors.primaryText)

@@ -191,6 +191,33 @@ class TripSharingTest {
         assertEquals(listOf("trip", "trip/delete"), worker.sent.map { it.first })
     }
 
+    @Test fun anUploadAnsweredAfterTheSwitchWentOffIsStillRemembered() = runBlocking {
+        val worker = Worker().apply { gate = CompletableDeferred() }
+        val settings = Settings(true)
+        val store = store(trip("a"), trip("b"))
+        val sending = async { TripSharing(store, settings, worker::post).sendPending() }
+        yield()
+        settings.setSharingEnabled(false)
+        worker.gate!!.complete(Unit)
+        sending.await()
+        assertEquals(1, worker.sent.size)
+        assertEquals(1, TripSharing.sharedCount(store.data.value.trips))
+    }
+
+    @Test fun aTripEndedDuringARoundGoesRightAfterIt() = runBlocking {
+        val worker = Worker().apply { gate = CompletableDeferred() }
+        val store = store(trip("a"))
+        val sharing = TripSharing(store, Settings(true), worker::post)
+        val sending = async { sharing.sendPending() }
+        yield()
+        store.addTrip(trip("late"))
+        sharing.sendPending()
+        worker.gate!!.complete(Unit)
+        sending.await()
+        assertEquals(2, worker.sent.size)
+        assertEquals(2, TripSharing.sharedCount(store.data.value.trips))
+    }
+
     @Test fun theServicePostsJsonAndReportsTheStatus() = runBlocking {
         var seen = ""
         var answer: Int? = 204

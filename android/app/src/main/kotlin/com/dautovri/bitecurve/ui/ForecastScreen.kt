@@ -275,10 +275,8 @@ private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onDelete: (
                     ConditionsGrid(conditions)
                     // Saved copy (and why), or no weather at all; nothing for a live forecast.
                     snapshot.forecast?.let { forecast ->
-                        if (forecast.source == Forecast.Source.CACHED && forecast.hours.isNotEmpty() && snapshot.todayWeatherless) {
-                            // A saved copy that no longer covers today: say what the score really rests on.
-                            WeatherStatusNote(Forecast(emptyList(), Forecast.Source.NONE, failure = forecast.failure))
-                        } else WeatherStatusNote(forecast)
+                        // A saved copy that no longer covers today: say what the score really rests on.
+                        WeatherStatusNote(statusForecast(forecast, snapshot.todayWeatherless))
                     }
                 }
             }

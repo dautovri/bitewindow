@@ -161,8 +161,9 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
 
     // While a trip runs here, the phone barometer stands in for the forecast pressure trend.
     val tripStart = data.activeTripAt(spot)?.startedAt
-    val livePressure = remember(forecast, readings, tripStart) {
-        livePressureSeries(forecast?.hours ?: emptyList(), readings, tripStart)
+    val usePhonePressure by app.prefs.livePressure.collectAsStateWithLifecycle()
+    val livePressure = remember(forecast, readings, tripStart, usePhonePressure) {
+        livePressureSeries(forecast?.hours ?: emptyList(), readings, tripStart.takeIf { usePhonePressure })
     }
 
     // Free: today and tomorrow, then locked dates. Pro: the full 10-day horizon.
@@ -214,7 +215,8 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
         Column(Modifier.fillMaxSize().padding(padding).verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally) {
             Column(Modifier.widthIn(max = Theme.readableWidth).padding(top = 8.dp, bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(Theme.gap)) {
                 Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    StatusBanner(forecast)
+                    val shown = days.filter { !it.isLocked }
+                    StatusBanner(forecast?.let { statusForecast(it, shown.isNotEmpty() && shown.all { d -> d.weatherless }) })
                     if (livePressure != null) Note(Icons.Filled.Speed, stringResource(R.string.pressure_trend_from_your_phone_s_barometer))
                 }
 

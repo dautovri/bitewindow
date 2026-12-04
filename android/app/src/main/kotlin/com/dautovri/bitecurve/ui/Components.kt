@@ -69,6 +69,7 @@ import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.addPathNodes
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
@@ -135,7 +136,8 @@ fun IndexGauge(index: Double?, size: Dp = 44.dp) {
         }
         Text(
             index?.let { "${it.roundToInt()}" } ?: "–", Modifier.offset(y = size * 0.03f),
-            fontSize = (size.value * 0.34f).sp, fontWeight = FontWeight.Bold, color = colors.primaryText, maxLines = 1,
+            // The dial does not grow with the text size, so neither does the number in it.
+            fontSize = with(LocalDensity.current) { (size * 0.34f).toSp() }, fontWeight = FontWeight.Bold, color = colors.primaryText, maxLines = 1,
         )
     }
 }

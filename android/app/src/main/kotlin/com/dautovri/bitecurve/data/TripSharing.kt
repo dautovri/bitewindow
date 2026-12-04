@@ -67,6 +67,7 @@ class TripSharing(
     private val post: suspend (path: String, body: String) -> Int?,
 ) {
     private var sending = false
+    private var again = false
     private val deletion = MutableStateFlow(false)
     /** A deletion is on its way to the server. */
     val deleting: StateFlow<Boolean> = deletion
@@ -85,35 +86,42 @@ class TripSharing(
      * nothing while sharing is off. A trip that fails stays unsent and goes next time.
      */
     suspend fun sendPending() {
-        if (!settings.sharingEnabled.value || sending || deletion.value) return
+        if (!settings.sharingEnabled.value || deletion.value) return
+        // A trip that ended while a round is under way goes in another round right after it.
+        if (sending) { again = true; return }
         sending = true
         try {
-            val id = angler()
-            val data = store.data.value
-            for (trip in data.trips) {
-                if (trip.sharedAt != null || trip.isActive) continue
-                val fit = trip.fitRecord ?: continue
-                val spot = data.spots.firstOrNull { it.id == trip.spotId } ?: continue
-                val month = Instant.ofEpochMilli((trip.startedAt * 1000).toLong()).atZone(spot.zone).monthValue
-                val payload = payload(fit, id, spot.latitude, spot.longitude, month, trip.completeCatchTimes ?: emptyList()) ?: continue
-                // Checked before every request: the switch may have gone off in the meantime.
-                if (!settings.sharingEnabled.value) return
-                val status = post("trip", encode(payload))
-                if (!settings.sharingEnabled.value) return
-                when (status) {
-                    204 -> store.updateTrip(trip.id) { it.copy(sharedAt = nowSeconds()) }
-                    // Refused for good: do not send it again on every launch.
-                    400 -> store.updateTrip(trip.id) { it.copy(sharedAt = REFUSED) }
-                    // 429, 502, 503, no signal: later.
-                    else -> {
-                        Log.i("BiteCurve", "trip not sent, status ${status ?: -1}")
-                        return
-                    }
-                }
-            }
+            do { again = false } while (sendRound() && again)
         } finally {
             sending = false
         }
+    }
+
+    /** One pass over the log; false when it had to stop early. */
+    private suspend fun sendRound(): Boolean {
+        val data = store.data.value
+        for (trip in data.trips) {
+            if (trip.sharedAt != null || trip.isActive) continue
+            val fit = trip.fitRecord ?: continue
+            val spot = data.spots.firstOrNull { it.id == trip.spotId } ?: continue
+            // Checked before every request: the switch may have gone off in the meantime.
+            if (!settings.sharingEnabled.value) return false
+            val month = Instant.ofEpochMilli((trip.startedAt * 1000).toLong()).atZone(spot.zone).monthValue
+            val payload = payload(fit, angler(), spot.latitude, spot.longitude, month, trip.completeCatchTimes ?: emptyList()) ?: continue
+            // The answer is stored even if the switch went off while it was on its way: the
+            // server has the trip then, and it must stay deletable and not be sent twice.
+            when (val status = post("trip", encode(payload))) {
+                204 -> store.updateTrip(trip.id) { it.copy(sharedAt = nowSeconds()) }
+                // Refused for good: do not send it again on every launch.
+                400 -> store.updateTrip(trip.id) { it.copy(sharedAt = REFUSED) }
+                // 429, 502, 503, no signal: later.
+                else -> {
+                    Log.i("BiteCurve", "trip not sent, status ${status ?: -1}")
+                    return false
+                }
+            }
+        }
+        return true
     }
 
     /**

@@ -27,19 +27,26 @@ object ReviewPrompt {
         return lastVersion != version && now - lastAt >= 90 * 86_400
     }
 
+    /** Not over another app, or from a screen that has been replaced. */
+    private fun inFront(activity: Activity): Boolean = !activity.isFinishing && !activity.isDestroyed &&
+        (activity as? LifecycleOwner)?.lifecycle?.currentState?.isAtLeast(Lifecycle.State.RESUMED) != false
+
     /** Asks Google Play for its rating sheet when the trip earns it. Play decides whether it shows. */
     suspend fun askIfDue(app: BiteCurveApp, activity: Activity, tripId: String) {
-        // Not over another app, or from a screen that has been replaced.
-        if (activity.isFinishing || activity.isDestroyed || (activity as? LifecycleOwner)?.lifecycle?.currentState?.isAtLeast(Lifecycle.State.RESUMED) == false) return
+        if (!inFront(activity)) return
         val trips = app.store.data.value.trips
         val ended = trips.firstOrNull { it.id == tripId } ?: return
         val now = nowSeconds()
         if (!isDue(ended, trips, BuildConfig.VERSION_NAME, app.prefs.reviewLastVersion, app.prefs.reviewLastPromptAt, now)) return
-        // Stamped before asking, so it is not asked again soon whatever Play does.
-        app.prefs.recordReviewPrompt(BuildConfig.VERSION_NAME, now)
         try {
             val manager = ReviewManagerFactory.create(app)
-            manager.launchReview(activity, manager.requestReview())
+            val info = manager.requestReview()
+            // Asking Play takes a moment; the screen may be gone by now.
+            if (!inFront(activity)) return
+            // Stamped before the sheet, so it is not asked again soon whatever Play shows. Not
+            // earlier: without signal nothing was asked, and the next trip may try again.
+            app.prefs.recordReviewPrompt(BuildConfig.VERSION_NAME, now)
+            manager.launchReview(activity, info)
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {

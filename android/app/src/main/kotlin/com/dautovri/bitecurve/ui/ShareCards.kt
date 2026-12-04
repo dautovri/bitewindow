@@ -20,6 +20,8 @@ import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.graphics.toArgb
 import androidx.core.content.ContextCompat
 import androidx.core.content.FileProvider
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleOwner
 import com.dautovri.bitecurve.R
 import com.dautovri.bitecurve.core.BiteWindow
 import kotlinx.coroutines.CoroutineScope
@@ -266,8 +268,13 @@ object ShareRenderer {
 
 /** Draws a card and hands it to the app the user picks, with the Play Store link as the message. */
 object ShareSender {
+    /** One picture at a time (main thread): a second would delete the file of the first. */
+    private var busy = false
+
     /** `scope` outlives the screen, so a slow download of the mark is not thrown away. */
     suspend fun send(context: Context, scope: CoroutineScope, card: ShareCard) {
+        if (busy) return
+        busy = true
         try {
             val language = Locale.getDefault().toLanguageTag()
             val app = context.applicationContext
@@ -289,11 +296,16 @@ object ShareSender {
                 .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
             // The share sheet's own preview reads the picture from here.
             intent.clipData = ClipData.newUri(context.contentResolver, "BiteCurve", uri)
+            // The app was left while the picture was made: no share sheet out of nowhere.
+            val owner = context.activity() as? LifecycleOwner
+            if (owner?.lifecycle?.currentState?.isAtLeast(Lifecycle.State.STARTED) == false) return
             context.startActivity(Intent.createChooser(intent, null))
         } catch (e: kotlinx.coroutines.CancellationException) {
             throw e
         } catch (e: Exception) {
             Log.w("BiteCurve", "sharing failed", e)
+        } finally {
+            busy = false
         }
     }
 }

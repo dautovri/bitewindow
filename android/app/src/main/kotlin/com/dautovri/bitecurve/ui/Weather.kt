@@ -67,7 +67,12 @@ internal object AppleWeatherMark {
             val fresh = file.exists() && System.currentTimeMillis() - file.lastModified() < MAX_AGE_MS
             val bitmap = (if (fresh) decode(file) else null)
                 ?: download(dark, language)?.let { bytes ->
-                    runCatching { file.writeBytes(bytes) }
+                    // Written aside and moved into place: another load may be reading the file.
+                    runCatching {
+                        val temp = File.createTempFile("mark", ".tmp", context.cacheDir)
+                        temp.writeBytes(bytes)
+                        if (!temp.renameTo(file)) temp.delete()
+                    }
                     BitmapFactory.decodeByteArray(bytes, 0, bytes.size)?.asImageBitmap()
                 }
                 // A stale copy beats no mark when the download fails.
@@ -121,6 +126,15 @@ fun AppleWeatherAttribution(modifier: Modifier = Modifier) {
         )
     }
 }
+
+/**
+ * What the status line speaks about: a saved copy none of whose hours reach the days on screen
+ * (`weatherless`) counts as no weather at all.
+ */
+internal fun statusForecast(forecast: Forecast, weatherless: Boolean): Forecast =
+    if (forecast.source == Forecast.Source.CACHED && forecast.hours.isNotEmpty() && weatherless) {
+        Forecast(emptyList(), Forecast.Source.NONE, failure = forecast.failure)
+    } else forecast
 
 /**
  * Which sentence says where the forecast on screen comes from; null for a live forecast.

@@ -13,4 +13,10 @@ class TrialOfferTest {
         assertFalse(TrialOffer.applies(flagged = true, spots = 2, isPro = false))
         assertFalse(TrialOffer.applies(flagged = true, spots = 1, isPro = true))
     }
+
+    @Test fun aSecondSpotEndsTheOffer() {
+        assertFalse(TrialOffer.lapsed(0))
+        assertFalse(TrialOffer.lapsed(1))
+        assertTrue(TrialOffer.lapsed(2))
+    }
 }

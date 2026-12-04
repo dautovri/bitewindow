@@ -76,7 +76,7 @@ class Entitlements(context: Context, private val scope: CoroutineScope) : Purcha
     @Volatile private var owned = Owned(saved.getBoolean("subscription", false), saved.getBoolean("lifetime", false), saved.getBoolean("spotsPack", false))
 
     private val pro = MutableStateFlow(owned.subscription || owned.lifetime || com.dautovri.bitecurve.BuildConfig.TESTER_PRO)
-    private val spots = MutableStateFlow(owned.subscription || owned.lifetime || owned.spotsPack)
+    private val spots = MutableStateFlow(pro.value || owned.spotsPack)
     private val subscribed = MutableStateFlow(owned.subscription)
     private val pending = MutableStateFlow(false)
 
