@@ -219,6 +219,17 @@
     <string name="no">Não</string>
     <string name="see_the_weekend_with_bitecurve_pro">Veja o fim de semana com o BiteCurve Pro</string>
     <string name="a_strong_bite_is_forecast_this_weekend">Previsão de atividade forte neste fim de semana</string>
+    <string name="tide_moon_phase_estimate">Maré (estimativa pela fase da lua)</string>
+    <string name="no_tide_data_here_estimate_from_moon_phase">Sem dados de maré aqui — estimativa pela fase da lua</string>
+    <string name="weather_service_busy_forecast_saved_x">Serviço de clima ocupado — previsão salva %1$s</string>
+    <string name="weather_service_busy_no_saved_forecast_sun_moon">Serviço de clima ocupado — nenhuma previsão salva. Só sol, lua e maré.</string>
+    <string name="more_from_the_developer">Mais do desenvolvedor</string>
+    <string name="mushroom_forecast_for_forests_near_you">Previsão de cogumelos para as florestas perto de você</string>
+    <string name="shows_houby_in_the_app_store">Mostra o Houby na App Store</string>
+    <string name="hide">Ocultar</string>
+    <string name="rate_bitecurve">Avaliar BiteCurve</string>
+    <string name="send_feedback">Enviar feedback</string>
+    <string name="redeem_offer_code">Resgatar código de oferta</string>
     <string name="paywall_headline_days">Planeje os próximos 10 dias em todos os seus pontos</string>
     <string name="paywall_sub_days">A pontuação de cada dia e a melhor janela para cada ponto, antes de pegar a estrada.</string>
     <string name="paywall_headline_curve">Veja a curva completa de cada dia</string>
@@ -259,9 +270,5 @@
     <string name="weather_service_unavailable_saved_x">Serviço de meteorologia indisponível — previsão salva %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Não há dados de maré aqui. O fator maré é uma estimativa pela fase da lua.</string>
     <string name="moon_phase_estimate">Estimativa pela fase da lua</string>
-    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
-    <string name="more_from_the_developer">Mais do desenvolvedor</string>
-    <string name="sister_app_tagline">Previsão de cogumelos para as florestas perto de você</string>
     <string name="sister_app_open_hint">Abre o Houby no Google Play</string>
-    <string name="sister_app_hide">Ocultar</string>
 </resources>

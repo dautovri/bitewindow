@@ -219,6 +219,17 @@
     <string name="no">Nie</string>
     <string name="see_the_weekend_with_bitecurve_pro">Zobacz weekend z BiteCurve Pro</string>
     <string name="a_strong_bite_is_forecast_this_weekend">Prognozowane mocne brania w ten weekend</string>
+    <string name="tide_moon_phase_estimate">Pływy (szacunek z fazy Księżyca)</string>
+    <string name="no_tide_data_here_estimate_from_moon_phase">Brak danych o pływach — szacunek z fazy Księżyca</string>
+    <string name="weather_service_busy_forecast_saved_x">Serwis pogodowy przeciążony — prognoza zapisana %1$s</string>
+    <string name="weather_service_busy_no_saved_forecast_sun_moon">Serwis pogodowy przeciążony — brak zapisanej prognozy. Tylko słońce, Księżyc i pływy.</string>
+    <string name="more_from_the_developer">Więcej od twórcy</string>
+    <string name="mushroom_forecast_for_forests_near_you">Prognoza grzybowa dla lasów w Twojej okolicy</string>
+    <string name="shows_houby_in_the_app_store">Pokazuje Houby w App Store</string>
+    <string name="hide">Ukryj</string>
+    <string name="rate_bitecurve">Oceń BiteCurve</string>
+    <string name="send_feedback">Wyślij opinię</string>
+    <string name="redeem_offer_code">Zrealizuj kod oferty</string>
     <string name="paywall_headline_days">Zaplanuj najbliższe 10 dni na wszystkich swoich łowiskach</string>
     <string name="paywall_sub_days">Wynik każdego dnia i najlepsze okno brań dla każdego łowiska, zanim jeszcze wyjedziesz.</string>
     <string name="paywall_headline_curve">Zobacz pełną krzywą dla każdego dnia</string>
@@ -259,9 +270,5 @@
     <string name="weather_service_unavailable_saved_x">Serwis pogodowy niedostępny — prognoza zapisana %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Brak danych o pływach w tym miejscu. Czynnik pływów to szacunek na podstawie fazy księżyca.</string>
     <string name="moon_phase_estimate">Szacunek z fazy księżyca</string>
-    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
-    <string name="more_from_the_developer">Więcej od twórcy</string>
-    <string name="sister_app_tagline">Prognoza grzybowa dla lasów w Twojej okolicy</string>
     <string name="sister_app_open_hint">Otwiera Houby w Google Play</string>
-    <string name="sister_app_hide">Ukryj</string>
 </resources>

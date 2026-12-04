@@ -103,14 +103,14 @@ fun HoubyPromoCard(onOpen: () -> Unit, onDismiss: (() -> Unit)? = null) {
             }
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text("Houby", style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.SemiBold, color = colors.primaryText)
-                Text(stringResource(R.string.sister_app_tagline), style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)
+                Text(stringResource(R.string.mushroom_forecast_for_forests_near_you), style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)
             }
             if (onDismiss == null) Icon(Icons.Filled.ChevronRight, null, tint = colors.secondaryText)
         }
         if (onDismiss != null) {
             IconButton(onDismiss) {
                 Box(Modifier.size(30.dp).background(colors.well, CircleShape), contentAlignment = Alignment.Center) {
-                    Icon(Icons.Filled.Close, stringResource(R.string.sister_app_hide), Modifier.size(16.dp), tint = colors.secondaryText)
+                    Icon(Icons.Filled.Close, stringResource(R.string.hide), Modifier.size(16.dp), tint = colors.secondaryText)
                 }
             }
         }

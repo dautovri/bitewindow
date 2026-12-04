@@ -798,5 +798,25 @@
   "tr": "Ay evresinden tahmin",
   "uk": "Оцінка за фазою місяця",
   "zh-Hans": "根据月相估算"
+ },
+ "sister_app_open_hint": {
+  "ru": "Открывает Houby в Google Play",
+  "it": "Apre Houby su Google Play",
+  "ja": "Google Play で Houby を開きます",
+  "da": "Åbner Houby i Google Play",
+  "zh-Hans": "在 Google Play 中打开 Houby",
+  "pt-BR": "Abre o Houby no Google Play",
+  "en": "Opens Houby on Google Play",
+  "pl": "Otwiera Houby w Google Play",
+  "sv": "Öppnar Houby på Google Play",
+  "tr": "Houby'yi Google Play'de açar",
+  "fi": "Avaa Houbyn Google Playssa",
+  "fr": "Ouvre Houby sur Google Play",
+  "es": "Abre Houby en Google Play",
+  "nl": "Opent Houby in Google Play",
+  "nb": "Åpner Houby i Google Play",
+  "de": "Öffnet Houby bei Google Play",
+  "ko": "Google Play에서 Houby를 엽니다",
+  "uk": "Відкриває Houby у Google Play"
  }
 }

@@ -219,6 +219,17 @@
     <string name="no">Nee</string>
     <string name="see_the_weekend_with_bitecurve_pro">Bekijk het weekend met BiteCurve Pro</string>
     <string name="a_strong_bite_is_forecast_this_weekend">Sterke aasperiode verwacht dit weekend</string>
+    <string name="tide_moon_phase_estimate">Getij (schatting uit de maanfase)</string>
+    <string name="no_tide_data_here_estimate_from_moon_phase">Geen getijgegevens hier — schatting uit de maanfase</string>
+    <string name="weather_service_busy_forecast_saved_x">Weerdienst bezet — voorspelling bewaard %1$s</string>
+    <string name="weather_service_busy_no_saved_forecast_sun_moon">Weerdienst bezet — geen bewaarde voorspelling. Alleen zon, maan en getij.</string>
+    <string name="more_from_the_developer">Meer van de ontwikkelaar</string>
+    <string name="mushroom_forecast_for_forests_near_you">Paddenstoelenverwachting voor bossen bij jou in de buurt</string>
+    <string name="shows_houby_in_the_app_store">Toont Houby in de App Store</string>
+    <string name="hide">Verberg</string>
+    <string name="rate_bitecurve">BiteCurve beoordelen</string>
+    <string name="send_feedback">Feedback sturen</string>
+    <string name="redeem_offer_code">Aanbiedingscode inwisselen</string>
     <string name="paywall_headline_days">Plan de komende 10 dagen voor al je stekken</string>
     <string name="paywall_sub_days">De score van elke dag en het beste tijdsvenster per stek, nog voordat je vertrekt.</string>
     <string name="paywall_headline_curve">Bekijk de volledige curve voor elke dag</string>
@@ -259,9 +270,5 @@
     <string name="weather_service_unavailable_saved_x">Weerdienst niet beschikbaar — voorspelling opgeslagen %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Hier zijn geen getijdengegevens. De getijdenfactor is een schatting op basis van de maanfase.</string>
     <string name="moon_phase_estimate">Schatting op basis van de maanfase</string>
-    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
-    <string name="more_from_the_developer">Meer van de ontwikkelaar</string>
-    <string name="sister_app_tagline">Paddenstoelenverwachting voor bossen bij jou in de buurt</string>
     <string name="sister_app_open_hint">Opent Houby in Google Play</string>
-    <string name="sister_app_hide">Verberg</string>
 </resources>

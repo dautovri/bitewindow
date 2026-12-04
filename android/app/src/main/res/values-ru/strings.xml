@@ -219,6 +219,17 @@
     <string name="no">Нет</string>
     <string name="see_the_weekend_with_bitecurve_pro">Посмотреть выходные с BiteCurve Pro</string>
     <string name="a_strong_bite_is_forecast_this_weekend">В эти выходные ожидается отличный клёв</string>
+    <string name="tide_moon_phase_estimate">Прилив (оценка по фазе Луны)</string>
+    <string name="no_tide_data_here_estimate_from_moon_phase">Здесь нет данных о приливах — оценка по фазе Луны</string>
+    <string name="weather_service_busy_forecast_saved_x">Метеосервис перегружен — прогноз сохранён %1$s</string>
+    <string name="weather_service_busy_no_saved_forecast_sun_moon">Метеосервис перегружен — сохранённого прогноза нет. Только солнце, луна и прилив.</string>
+    <string name="more_from_the_developer">Другие приложения разработчика</string>
+    <string name="mushroom_forecast_for_forests_near_you">Грибной прогноз для лесов рядом с вами</string>
+    <string name="shows_houby_in_the_app_store">Открывает Houby в App Store</string>
+    <string name="hide">Скрыть</string>
+    <string name="rate_bitecurve">Оценить BiteCurve</string>
+    <string name="send_feedback">Отправить отзыв</string>
+    <string name="redeem_offer_code">Активировать код предложения</string>
     <string name="paywall_headline_days">Планируйте ближайшие 10 дней по всем вашим местам</string>
     <string name="paywall_sub_days">Оценка каждого дня и лучшее окно клёва для каждого места ещё до выезда.</string>
     <string name="paywall_headline_curve">Смотрите полную кривую на каждый день</string>
@@ -259,9 +270,5 @@
     <string name="weather_service_unavailable_saved_x">Сервис погоды недоступен — прогноз сохранён %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Здесь нет данных о приливах. Фактор прилива оценивается по фазе луны.</string>
     <string name="moon_phase_estimate">Оценка по фазе луны</string>
-    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
-    <string name="more_from_the_developer">Другие приложения разработчика</string>
-    <string name="sister_app_tagline">Грибной прогноз для лесов рядом с вами</string>
     <string name="sister_app_open_hint">Открывает Houby в Google Play</string>
-    <string name="sister_app_hide">Скрыть</string>
 </resources>

@@ -219,6 +219,17 @@
     <string name="no">Hayır</string>
     <string name="see_the_weekend_with_bitecurve_pro">BiteCurve Pro ile hafta sonunu gör</string>
     <string name="a_strong_bite_is_forecast_this_weekend">Bu hafta sonu yüksek aktivite bekleniyor</string>
+    <string name="tide_moon_phase_estimate">Gelgit (ay evresinden tahmin)</string>
+    <string name="no_tide_data_here_estimate_from_moon_phase">Burada gelgit verisi yok — ay evresinden tahmin</string>
+    <string name="weather_service_busy_forecast_saved_x">Hava durumu servisi yoğun — tahmin %1$s kaydedildi</string>
+    <string name="weather_service_busy_no_saved_forecast_sun_moon">Hava durumu servisi yoğun — kayıtlı tahmin yok. Yalnızca güneş, ay ve gelgit.</string>
+    <string name="more_from_the_developer">Geliştiricinin diğer uygulamaları</string>
+    <string name="mushroom_forecast_for_forests_near_you">Yakınınızdaki ormanlar için mantar tahmini</string>
+    <string name="shows_houby_in_the_app_store">Houby’yi App Store’da gösterir</string>
+    <string name="hide">Gizle</string>
+    <string name="rate_bitecurve">BiteCurve Uygulamasını Oyla</string>
+    <string name="send_feedback">Geri Bildirim Gönder</string>
+    <string name="redeem_offer_code">Teklif Kodunu Kullan</string>
     <string name="paywall_headline_days">Tüm noktaların için önümüzdeki 10 günü planla</string>
     <string name="paywall_sub_days">Yola çıkmadan önce her nokta için günlük puanı ve en iyi zaman aralığını gör.</string>
     <string name="paywall_headline_curve">Her gün için tam eğriyi gör</string>
@@ -259,9 +270,5 @@
     <string name="weather_service_unavailable_saved_x">Hava durumu hizmeti kullanılamıyor — tahmin kaydedildi: %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Burada gelgit verisi yok. Gelgit etkeni ay evresinden yapılan bir tahmindir.</string>
     <string name="moon_phase_estimate">Ay evresinden tahmin</string>
-    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
-    <string name="more_from_the_developer">Geliştiricinin diğer uygulamaları</string>
-    <string name="sister_app_tagline">Yakınınızdaki ormanlar için mantar tahmini</string>
     <string name="sister_app_open_hint">Houby\'yi Google Play\'de açar</string>
-    <string name="sister_app_hide">Gizle</string>
 </resources>

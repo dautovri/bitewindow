@@ -219,6 +219,17 @@
     <string name="no">No</string>
     <string name="see_the_weekend_with_bitecurve_pro">Vedi il weekend con BiteCurve Pro</string>
     <string name="a_strong_bite_is_forecast_this_weekend">Attività intensa prevista questo weekend</string>
+    <string name="tide_moon_phase_estimate">Marea (stima dalla fase lunare)</string>
+    <string name="no_tide_data_here_estimate_from_moon_phase">Nessun dato di marea qui — stima dalla fase lunare</string>
+    <string name="weather_service_busy_forecast_saved_x">Servizio meteo occupato — previsioni salvate %1$s</string>
+    <string name="weather_service_busy_no_saved_forecast_sun_moon">Servizio meteo occupato — nessuna previsione salvata. Solo sole, luna e marea.</string>
+    <string name="more_from_the_developer">Altro dallo sviluppatore</string>
+    <string name="mushroom_forecast_for_forests_near_you">Previsioni funghi per i boschi vicino a te</string>
+    <string name="shows_houby_in_the_app_store">Mostra Houby nell’App Store</string>
+    <string name="hide">Nascondi</string>
+    <string name="rate_bitecurve">Valuta BiteCurve</string>
+    <string name="send_feedback">Invia feedback</string>
+    <string name="redeem_offer_code">Riscatta codice offerta</string>
     <string name="paywall_headline_days">Pianifica i prossimi 10 giorni per tutti i tuoi spot</string>
     <string name="paywall_sub_days">Il punteggio di ogni giorno e la fascia migliore per ogni spot, prima di metterti in viaggio.</string>
     <string name="paywall_headline_curve">Guarda la curva completa per ogni giorno</string>
@@ -259,9 +270,5 @@
     <string name="weather_service_unavailable_saved_x">Servizio meteo non disponibile — previsione salvata %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Nessun dato sulle maree qui. Il fattore marea è una stima dalla fase lunare.</string>
     <string name="moon_phase_estimate">Stima dalla fase lunare</string>
-    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
-    <string name="more_from_the_developer">Altro dallo sviluppatore</string>
-    <string name="sister_app_tagline">Previsioni funghi per i boschi vicino a te</string>
     <string name="sister_app_open_hint">Apre Houby su Google Play</string>
-    <string name="sister_app_hide">Nascondi</string>
 </resources>

@@ -219,6 +219,17 @@
     <string name="no">Ei</string>
     <string name="see_the_weekend_with_bitecurve_pro">Katso viikonloppu BiteCurve Prolla</string>
     <string name="a_strong_bite_is_forecast_this_weekend">Viikonlopuksi on luvassa kova syönti</string>
+    <string name="tide_moon_phase_estimate">Vuorovesi (arvio kuun vaiheesta)</string>
+    <string name="no_tide_data_here_estimate_from_moon_phase">Ei vuorovesitietoja täällä — arvio kuun vaiheesta</string>
+    <string name="weather_service_busy_forecast_saved_x">Säätiedot ruuhkautuneet — ennuste tallennettu %1$s</string>
+    <string name="weather_service_busy_no_saved_forecast_sun_moon">Säätiedot ruuhkautuneet — ei tallennettua ennustetta. Vain aurinko, kuu ja vuorovesi.</string>
+    <string name="more_from_the_developer">Lisää samalta kehittäjältä</string>
+    <string name="mushroom_forecast_for_forests_near_you">Sieniennuste lähimetsiisi</string>
+    <string name="shows_houby_in_the_app_store">Näyttää Houbyn App Storessa</string>
+    <string name="hide">Piilota</string>
+    <string name="rate_bitecurve">Arvostele BiteCurve</string>
+    <string name="send_feedback">Lähetä palautetta</string>
+    <string name="redeem_offer_code">Lunasta tarjouskoodi</string>
     <string name="paywall_headline_days">Suunnittele seuraavat 10 päivää kaikille kalapaikoillesi</string>
     <string name="paywall_sub_days">Jokaisen päivän pisteet ja paras syöntihetki kullekin paikalle ennen kuin lähdet ajamaan.</string>
     <string name="paywall_headline_curve">Katso koko päivän käyrä joka päivälle</string>
@@ -259,9 +270,5 @@
     <string name="weather_service_unavailable_saved_x">Sääpalvelu ei ole käytettävissä — ennuste tallennettu %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Täällä ei ole vuorovesitietoja. Vuorovesitekijä on kuun vaiheeseen perustuva arvio.</string>
     <string name="moon_phase_estimate">Arvio kuun vaiheesta</string>
-    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
-    <string name="more_from_the_developer">Lisää samalta kehittäjältä</string>
-    <string name="sister_app_tagline">Sieniennuste lähimetsiisi</string>
     <string name="sister_app_open_hint">Avaa Houbyn Google Playssa</string>
-    <string name="sister_app_hide">Piilota</string>
 </resources>

@@ -219,6 +219,17 @@
     <string name="no">Non</string>
     <string name="see_the_weekend_with_bitecurve_pro">Voir le week-end avec BiteCurve Pro</string>
     <string name="a_strong_bite_is_forecast_this_weekend">Forte activité prévue ce week-end</string>
+    <string name="tide_moon_phase_estimate">Marée (estimation selon la phase lunaire)</string>
+    <string name="no_tide_data_here_estimate_from_moon_phase">Pas de données de marée ici — estimation selon la phase lunaire</string>
+    <string name="weather_service_busy_forecast_saved_x">Service météo saturé — prévisions enregistrées %1$s</string>
+    <string name="weather_service_busy_no_saved_forecast_sun_moon">Service météo saturé — aucune prévision enregistrée. Soleil, lune et marée uniquement.</string>
+    <string name="more_from_the_developer">Du même développeur</string>
+    <string name="mushroom_forecast_for_forests_near_you">Prévisions champignons pour les forêts près de chez vous</string>
+    <string name="shows_houby_in_the_app_store">Affiche Houby dans l’App Store</string>
+    <string name="hide">Masquer</string>
+    <string name="rate_bitecurve">Noter BiteCurve</string>
+    <string name="send_feedback">Envoyer un commentaire</string>
+    <string name="redeem_offer_code">Utiliser un code d’offre</string>
     <string name="paywall_headline_days">Planifiez les 10 prochains jours sur tous vos spots</string>
     <string name="paywall_sub_days">Le score de chaque jour et le meilleur créneau pour chaque spot, avant de prendre la route.</string>
     <string name="paywall_headline_curve">Consultez la courbe complète de chaque journée</string>
@@ -259,9 +270,5 @@
     <string name="weather_service_unavailable_saved_x">Service météo indisponible — prévision enregistrée %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Pas de données de marée ici. Le facteur marée est une estimation d’après la phase de la lune.</string>
     <string name="moon_phase_estimate">Estimation d’après la lune</string>
-    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
-    <string name="more_from_the_developer">Du même développeur</string>
-    <string name="sister_app_tagline">Prévisions champignons pour les forêts près de chez vous</string>
     <string name="sister_app_open_hint">Ouvre Houby sur Google Play</string>
-    <string name="sister_app_hide">Masquer</string>
 </resources>

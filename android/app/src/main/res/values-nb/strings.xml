@@ -219,6 +219,17 @@
     <string name="no">Nei</string>
     <string name="see_the_weekend_with_bitecurve_pro">Se helgen med BiteCurve Pro</string>
     <string name="a_strong_bite_is_forecast_this_weekend">Det er meldt godt napp i helgen</string>
+    <string name="tide_moon_phase_estimate">Tidevann (anslag fra månefasen)</string>
+    <string name="no_tide_data_here_estimate_from_moon_phase">Ingen tidevannsdata her — anslag fra månefasen</string>
+    <string name="weather_service_busy_forecast_saved_x">Værtjenesten er opptatt — varsel lagret %1$s</string>
+    <string name="weather_service_busy_no_saved_forecast_sun_moon">Værtjenesten er opptatt — ingen lagret varsel. Bare sol, måne og tidevann.</string>
+    <string name="more_from_the_developer">Mer fra utvikleren</string>
+    <string name="mushroom_forecast_for_forests_near_you">Soppvarsel for skogene nær deg</string>
+    <string name="shows_houby_in_the_app_store">Viser Houby i App Store</string>
+    <string name="hide">Skjul</string>
+    <string name="rate_bitecurve">Vurder BiteCurve</string>
+    <string name="send_feedback">Send tilbakemelding</string>
+    <string name="redeem_offer_code">Løs inn tilbudskode</string>
     <string name="paywall_headline_days">Planlegg de neste 10 dagene for alle fiskeplassene dine</string>
     <string name="paywall_sub_days">Hver dags poengsum og beste vindu for hver plass, før du kjører av gårde.</string>
     <string name="paywall_headline_curve">Se hele kurven for hver dag</string>
@@ -259,9 +270,5 @@
     <string name="weather_service_unavailable_saved_x">Værtjenesten er utilgjengelig — prognose lagret %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Ingen tidevannsdata her. Tidevannsfaktoren er et anslag ut fra månefasen.</string>
     <string name="moon_phase_estimate">Anslag ut fra månefasen</string>
-    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
-    <string name="more_from_the_developer">Mer fra utvikleren</string>
-    <string name="sister_app_tagline">Soppvarsel for skogene nær deg</string>
     <string name="sister_app_open_hint">Åpner Houby i Google Play</string>
-    <string name="sister_app_hide">Skjul</string>
 </resources>

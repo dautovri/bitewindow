@@ -219,6 +219,17 @@
     <string name="no">아니요</string>
     <string name="see_the_weekend_with_bitecurve_pro">BiteCurve Pro로 주말 예보 보기</string>
     <string name="a_strong_bite_is_forecast_this_weekend">이번 주말 입질이 활발할 전망입니다</string>
+    <string name="tide_moon_phase_estimate">조석 (달의 위상으로 추정)</string>
+    <string name="no_tide_data_here_estimate_from_moon_phase">이곳의 조석 데이터 없음 — 달의 위상으로 추정</string>
+    <string name="weather_service_busy_forecast_saved_x">날씨 서비스 혼잡 — 예보 저장: %1$s</string>
+    <string name="weather_service_busy_no_saved_forecast_sun_moon">날씨 서비스 혼잡 — 저장된 예보 없음. 해, 달, 조석만 반영.</string>
+    <string name="more_from_the_developer">같은 개발자의 앱</string>
+    <string name="mushroom_forecast_for_forests_near_you">가까운 숲의 버섯 예보</string>
+    <string name="shows_houby_in_the_app_store">App Store에서 Houby를 보여 줍니다</string>
+    <string name="hide">숨기기</string>
+    <string name="rate_bitecurve">BiteCurve 평가하기</string>
+    <string name="send_feedback">피드백 보내기</string>
+    <string name="redeem_offer_code">혜택 코드 교환</string>
     <string name="paywall_headline_days">모든 포인트의 향후 10일 일정을 계획하세요</string>
     <string name="paywall_sub_days">출발 전에 각 포인트의 일별 점수와 최고 입질 시간대를 확인하세요.</string>
     <string name="paywall_headline_curve">매일의 전체 입질 곡선을 확인하세요</string>
@@ -259,9 +270,5 @@
     <string name="weather_service_unavailable_saved_x">날씨 서비스를 사용할 수 없음 — 저장된 예보 (%1$s)</string>
     <string name="no_tide_data_here_moon_estimate">이곳에는 조석 데이터가 없습니다. 조석 요인은 달의 위상으로 추정한 값입니다.</string>
     <string name="moon_phase_estimate">달의 위상으로 추정</string>
-    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
-    <string name="more_from_the_developer">같은 개발자의 앱</string>
-    <string name="sister_app_tagline">가까운 숲의 버섯 예보</string>
     <string name="sister_app_open_hint">Google Play에서 Houby를 엽니다</string>
-    <string name="sister_app_hide">숨기기</string>
 </resources>

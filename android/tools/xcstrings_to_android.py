@@ -19,7 +19,8 @@ CATALOG = os.path.join(ROOT, "..", "App", "BiteWindow", "Localizable.xcstrings")
 RES = os.path.join(ROOT, "app", "src", "main", "res")
 EXTRA = os.path.join(ROOT, "tools", "android_strings.json")
 
-FOLDERS = {"pt-BR": "values-pt-rBR", "zh-Hans": "values-b+zh+Hans"}
+FOLDERS = {"pt-BR": "values-pt-rBR", "pt-PT": "values-pt-rPT", "fr-CA": "values-fr-rCA", "es-419": "values-b+es+419",
+           "zh-Hans": "values-b+zh+Hans", "zh-Hant": "values-b+zh+Hant"}
 
 # Text that names the iPhone. The sentence that does is left out on Android (in every
 # language), rather than machine-patching a translated sentence.

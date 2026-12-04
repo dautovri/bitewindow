@@ -219,6 +219,17 @@
     <string name="no">いいえ</string>
     <string name="see_the_weekend_with_bitecurve_pro">BiteCurve Proで週末の予報を見る</string>
     <string name="a_strong_bite_is_forecast_this_weekend">今週末は高活性の予報です</string>
+    <string name="tide_moon_phase_estimate">潮汐（月齢からの推定）</string>
+    <string name="no_tide_data_here_estimate_from_moon_phase">この場所の潮汐データなし — 月齢から推定</string>
+    <string name="weather_service_busy_forecast_saved_x">気象サービスが混雑中 — 予報の保存：%1$s</string>
+    <string name="weather_service_busy_no_saved_forecast_sun_moon">気象サービスが混雑中 — 保存済みの予報なし。太陽・月・潮汐のみ。</string>
+    <string name="more_from_the_developer">同じデベロッパのアプリ</string>
+    <string name="mushroom_forecast_for_forests_near_you">近くの森のキノコ予報</string>
+    <string name="shows_houby_in_the_app_store">App StoreでHoubyを表示します</string>
+    <string name="hide">非表示</string>
+    <string name="rate_bitecurve">BiteCurveを評価</string>
+    <string name="send_feedback">フィードバックを送信</string>
+    <string name="redeem_offer_code">オファーコードを使う</string>
     <string name="paywall_headline_days">すべてのポイントの10日先まで計画しよう</string>
     <string name="paywall_sub_days">出発前に、各ポイントの毎日のスコアと狙い目の時間帯をチェックできます。</string>
     <string name="paywall_headline_curve">毎日の完全な予測カーブを確認</string>
@@ -259,9 +270,5 @@
     <string name="weather_service_unavailable_saved_x">天気サービスを利用できません — 保存済みの予報（%1$s）</string>
     <string name="no_tide_data_here_moon_estimate">この場所には潮汐データがありません。潮の要素は月相からの推定です。</string>
     <string name="moon_phase_estimate">月相からの推定</string>
-    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
-    <string name="more_from_the_developer">同じデベロッパのアプリ</string>
-    <string name="sister_app_tagline">近くの森のキノコ予報</string>
     <string name="sister_app_open_hint">Google Play で Houby を開きます</string>
-    <string name="sister_app_hide">非表示</string>
 </resources>

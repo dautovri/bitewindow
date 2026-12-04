@@ -219,6 +219,17 @@
     <string name="no">No</string>
     <string name="see_the_weekend_with_bitecurve_pro">Consulta el fin de semana con BiteCurve Pro</string>
     <string name="a_strong_bite_is_forecast_this_weekend">Se prevé picada fuerte este fin de semana</string>
+    <string name="tide_moon_phase_estimate">Marea (estimación por fase lunar)</string>
+    <string name="no_tide_data_here_estimate_from_moon_phase">Sin datos de marea aquí — estimación por fase lunar</string>
+    <string name="weather_service_busy_forecast_saved_x">Servicio meteorológico saturado — pronóstico guardado %1$s</string>
+    <string name="weather_service_busy_no_saved_forecast_sun_moon">Servicio meteorológico saturado — sin pronóstico guardado. Solo sol, luna y marea.</string>
+    <string name="more_from_the_developer">Más del desarrollador</string>
+    <string name="mushroom_forecast_for_forests_near_you">Previsión de setas para los bosques cercanos</string>
+    <string name="shows_houby_in_the_app_store">Muestra Houby en el App Store</string>
+    <string name="hide">Ocultar</string>
+    <string name="rate_bitecurve">Valorar BiteCurve</string>
+    <string name="send_feedback">Enviar comentarios</string>
+    <string name="redeem_offer_code">Canjear código de oferta</string>
     <string name="paywall_headline_days">Planifica los próximos 10 días en todos tus puntos</string>
     <string name="paywall_sub_days">La puntuación de cada día y la mejor franja para cada punto, antes de salir.</string>
     <string name="paywall_headline_curve">Consulta la curva completa de cada día</string>
@@ -259,9 +270,5 @@
     <string name="weather_service_unavailable_saved_x">Servicio meteorológico no disponible — previsión guardada %1$s</string>
     <string name="no_tide_data_here_moon_estimate">No hay datos de mareas aquí. El factor de marea es una estimación según la fase lunar.</string>
     <string name="moon_phase_estimate">Estimación por fase lunar</string>
-    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
-    <string name="more_from_the_developer">Más del desarrollador</string>
-    <string name="sister_app_tagline">Previsión de setas para los bosques cercanos</string>
     <string name="sister_app_open_hint">Abre Houby en Google Play</string>
-    <string name="sister_app_hide">Ocultar</string>
 </resources>

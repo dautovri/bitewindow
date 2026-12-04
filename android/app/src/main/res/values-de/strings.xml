@@ -219,6 +219,17 @@
     <string name="no">Nein</string>
     <string name="see_the_weekend_with_bitecurve_pro">Wochenende mit BiteCurve Pro ansehen</string>
     <string name="a_strong_bite_is_forecast_this_weekend">Starke Beißphase fürs Wochenende erwartet</string>
+    <string name="tide_moon_phase_estimate">Tide (Schätzung aus der Mondphase)</string>
+    <string name="no_tide_data_here_estimate_from_moon_phase">Hier keine Gezeitendaten — Schätzung aus der Mondphase</string>
+    <string name="weather_service_busy_forecast_saved_x">Wetterdienst ausgelastet — Vorhersage gespeichert %1$s</string>
+    <string name="weather_service_busy_no_saved_forecast_sun_moon">Wetterdienst ausgelastet — keine gespeicherte Vorhersage. Nur Sonne, Mond und Gezeiten.</string>
+    <string name="more_from_the_developer">Mehr vom Entwickler</string>
+    <string name="mushroom_forecast_for_forests_near_you">Pilzprognose für Wälder in deiner Nähe</string>
+    <string name="shows_houby_in_the_app_store">Zeigt Houby im App Store</string>
+    <string name="hide">Ausblenden</string>
+    <string name="rate_bitecurve">BiteCurve bewerten</string>
+    <string name="send_feedback">Feedback senden</string>
+    <string name="redeem_offer_code">Angebotscode einlösen</string>
     <string name="paywall_headline_days">Plane die nächsten 10 Tage für alle deine Spots</string>
     <string name="paywall_sub_days">Tageswert und bestes Zeitfenster für jeden Spot, noch bevor du losfährst.</string>
     <string name="paywall_headline_curve">Sieh die komplette Kurve für jeden Tag</string>
@@ -259,9 +270,5 @@
     <string name="weather_service_unavailable_saved_x">Wetterdienst nicht erreichbar — Vorhersage gespeichert %1$s</string>
     <string name="no_tide_data_here_moon_estimate">Hier gibt es keine Gezeitendaten. Der Gezeitenfaktor ist eine Schätzung aus der Mondphase.</string>
     <string name="moon_phase_estimate">Schätzung aus der Mondphase</string>
-    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
-    <string name="more_from_the_developer">Mehr vom Entwickler</string>
-    <string name="sister_app_tagline">Pilzprognose für Wälder in deiner Nähe</string>
     <string name="sister_app_open_hint">Öffnet Houby bei Google Play</string>
-    <string name="sister_app_hide">Ausblenden</string>
 </resources>

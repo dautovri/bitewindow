@@ -52,7 +52,11 @@ android {
         buildConfig = true
     }
     androidResources {
-        localeFilters += listOf("en", "da", "de", "es", "fi", "fr", "it", "ja", "ko", "nb", "nl", "pl", "pt-rBR", "ru", "sv", "tr", "uk", "zh")
+        localeFilters += listOf(
+            "en", "ar", "bn", "ca", "cs", "da", "de", "el", "es", "b+es+419", "fi", "fr", "fr-rCA", "gu", "he", "hi", "hr", "hu", "id", "it",
+            "ja", "kn", "ko", "ml", "mr", "ms", "nb", "nl", "or", "pa", "pl", "pt-rBR", "pt-rPT", "ro", "ru", "sk", "sl", "sv", "ta",
+            "te", "th", "tr", "uk", "ur", "vi", "b+zh+Hans", "b+zh+Hant",
+        )
     }
     testOptions {
         unitTests.isReturnDefaultValues = true

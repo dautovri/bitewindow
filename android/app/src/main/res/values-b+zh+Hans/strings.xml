@@ -219,6 +219,17 @@
     <string name="no">否</string>
     <string name="see_the_weekend_with_bitecurve_pro">使用 BiteCurve Pro 查看周末预报</string>
     <string name="a_strong_bite_is_forecast_this_weekend">预计本周末咬钩活跃</string>
+    <string name="tide_moon_phase_estimate">潮汐（按月相估算）</string>
+    <string name="no_tide_data_here_estimate_from_moon_phase">此处无潮汐数据 — 按月相估算</string>
+    <string name="weather_service_busy_forecast_saved_x">天气服务繁忙 — 预报保存于%1$s</string>
+    <string name="weather_service_busy_no_saved_forecast_sun_moon">天气服务繁忙 — 无已保存的预报。仅按太阳、月亮和潮汐。</string>
+    <string name="more_from_the_developer">同一开发者的更多应用</string>
+    <string name="mushroom_forecast_for_forests_near_you">你附近森林的蘑菇预报</string>
+    <string name="shows_houby_in_the_app_store">在 App Store 中显示 Houby</string>
+    <string name="hide">隐藏</string>
+    <string name="rate_bitecurve">为 BiteCurve 评分</string>
+    <string name="send_feedback">发送反馈</string>
+    <string name="redeem_offer_code">兑换优惠代码</string>
     <string name="paywall_headline_days">规划你所有钓点未来 10 天的行程</string>
     <string name="paywall_sub_days">出发前就能查看每个钓点每天的评分和最佳窗口期。</string>
     <string name="paywall_headline_curve">查看每天的完整鱼口曲线</string>
@@ -259,9 +270,5 @@
     <string name="weather_service_unavailable_saved_x">天气服务不可用 — 已保存的预报（%1$s）</string>
     <string name="no_tide_data_here_moon_estimate">此处没有潮汐数据。潮汐因素是根据月相估算的。</string>
     <string name="moon_phase_estimate">根据月相估算</string>
-    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
-    <string name="more_from_the_developer">同一开发者的更多应用</string>
-    <string name="sister_app_tagline">你附近森林的蘑菇预报</string>
     <string name="sister_app_open_hint">在 Google Play 中打开 Houby</string>
-    <string name="sister_app_hide">隐藏</string>
 </resources>

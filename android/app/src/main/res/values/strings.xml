@@ -221,6 +221,17 @@
     <string name="no">No</string>
     <string name="see_the_weekend_with_bitecurve_pro">See the weekend with BiteCurve Pro</string>
     <string name="a_strong_bite_is_forecast_this_weekend">A strong bite is forecast this weekend</string>
+    <string name="tide_moon_phase_estimate">Tide (moon-phase estimate)</string>
+    <string name="no_tide_data_here_estimate_from_moon_phase">No tide data here — estimate from moon phase</string>
+    <string name="weather_service_busy_forecast_saved_x">Weather service busy — forecast saved %1$s</string>
+    <string name="weather_service_busy_no_saved_forecast_sun_moon">Weather service busy — no saved forecast. Sun, moon and tide only.</string>
+    <string name="more_from_the_developer">More from the developer</string>
+    <string name="mushroom_forecast_for_forests_near_you">Mushroom forecast for forests near you</string>
+    <string name="shows_houby_in_the_app_store">Shows Houby in the App Store</string>
+    <string name="hide">Hide</string>
+    <string name="rate_bitecurve">Rate BiteCurve</string>
+    <string name="send_feedback">Send Feedback</string>
+    <string name="redeem_offer_code">Redeem Offer Code</string>
     <string name="paywall_headline_days">Plan the next 10 days across all your spots</string>
     <string name="paywall_sub_days">Every day\'s score and best window for each spot, before you drive.</string>
     <string name="paywall_headline_curve">See the full curve for every day</string>
@@ -261,9 +272,5 @@
     <string name="weather_service_unavailable_saved_x">Weather service unavailable — forecast saved %1$s</string>
     <string name="no_tide_data_here_moon_estimate">No tide data here. The tide factor is a moon-phase estimate.</string>
     <string name="moon_phase_estimate">Moon-phase estimate</string>
-    <!-- Cross-promotion of the developer's mushroom app. "Houby" is a name and is never translated. -->
-    <string name="more_from_the_developer">More from the developer</string>
-    <string name="sister_app_tagline">Mushroom forecast for forests near you</string>
     <string name="sister_app_open_hint">Opens Houby on Google Play</string>
-    <string name="sister_app_hide">Hide</string>
 </resources>
