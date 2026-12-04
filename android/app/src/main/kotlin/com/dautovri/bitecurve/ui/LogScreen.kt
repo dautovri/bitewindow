@@ -33,6 +33,7 @@ import androidx.compose.material.icons.filled.Flag
 import androidx.compose.material.icons.filled.HourglassEmpty
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.RadioButtonUnchecked
+import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Remove
 import androidx.compose.material.icons.filled.SwapVert
 import androidx.compose.material.icons.filled.Verified
@@ -437,10 +438,25 @@ private fun TripHistoryCard(trip: Trip, spot: Spot?, onDelete: () -> Unit) {
     val zone = spot?.zone ?: ZoneId.systemDefault()
     var menu by remember { mutableStateOf(false) }
     val delete = stringResource(R.string.delete)
+    val shareLabel = stringResource(R.string.share)
+    val app = app()
+    // What the forecast said and what was caught; never the spot or its place.
+    val share: (() -> Unit)? = trip.forecastIndex?.let { index ->
+        {
+            val card = ShareCard.Trip(trip.startedAt, zone, index, trip.catchCount, trip.hours)
+            app.scope.launch { ShareSender.send(context, app.scope, card) }
+        }
+    }
     Box(Modifier.widthIn(max = Theme.readableWidth)) {
         BiteCard(
             Modifier.clip(RoundedCornerShape(Theme.cardRadius)).combinedClickable(onClick = {}, onLongClick = { menu = true })
-                .semantics(mergeDescendants = true) { customActions = listOf(CustomAccessibilityAction(delete) { onDelete(); true }) },
+                // The card reads as one element; this names the share button among its actions.
+                .semantics(mergeDescendants = true) {
+                    customActions = listOfNotNull(
+                        share?.let { CustomAccessibilityAction(shareLabel) { it(); true } },
+                        CustomAccessibilityAction(delete) { onDelete(); true },
+                    )
+                },
         ) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -449,7 +465,14 @@ private fun TripHistoryCard(trip: Trip, spot: Spot?, onDelete: () -> Unit) {
                     trip.forecastIndex?.let { index ->
                         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                             BiteShape(index)
-                            Text(stringResource(R.string.forecast_x_x, index.roundToInt(), biteLabel(context, index)), style = MaterialTheme.typography.bodySmall, color = colors.secondaryText)
+                            Text(stringResource(R.string.forecast_x_x, index.roundToInt(), biteLabel(context, index)), Modifier.weight(1f, fill = false), style = MaterialTheme.typography.bodySmall, color = colors.secondaryText)
+                            share?.let { send ->
+                                Box(
+                                    Modifier.size(44.dp, 32.dp).clip(RoundedCornerShape(10.dp)).clickable(role = Role.Button, onClick = send)
+                                        .clearAndSetSemantics {},
+                                    contentAlignment = Alignment.Center,
+                                ) { Icon(Icons.Filled.Share, null, Modifier.size(18.dp), tint = colors.accent) }
+                            }
                         }
                     }
                     trip.completeCatchTimes?.takeIf { it.isNotEmpty() }?.let { CatchTimesLine(it, zone) }

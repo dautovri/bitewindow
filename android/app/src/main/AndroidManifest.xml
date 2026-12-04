@@ -29,6 +29,14 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <!-- Hands the share pictures (see `ShareCards`) to the app the user picks. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.share"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/share_paths" />
+        </provider>
         <!-- Shows a bite alert at the time AlarmManager was given. -->
         <receiver android:name=".alerts.AlertReceiver" android:exported="false" />
         <!-- The "How did it go?" actions of a bite alert: logs the trip. -->

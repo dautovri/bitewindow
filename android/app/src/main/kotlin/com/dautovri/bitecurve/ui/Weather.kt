@@ -52,7 +52,7 @@ const val APPLE_WEATHER_LEGAL = "https://weatherkit.apple.com/legal-attribution.
  * Apple's Weather mark, as Apple serves it for apps (`/attribution/{language}`: JSON with the
  * light and dark logo paths). Kept in memory and on disk for 30 days, so it also shows offline.
  */
-private object AppleWeatherMark {
+internal object AppleWeatherMark {
     private const val HOST = "https://weatherkit.apple.com"
     private const val MAX_AGE_MS = 30 * 86_400_000L
     private val client = OkHttpClient.Builder()

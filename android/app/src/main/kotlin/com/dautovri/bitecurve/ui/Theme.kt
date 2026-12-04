@@ -66,21 +66,21 @@ class BiteColors(
     val negative: Color get() = if (isDark) Color(0xFFFBBF24) else Color(0xFFD97706)
 }
 
-private val Light = BiteColors(
+internal val LightBiteColors = BiteColors(
     background = Color(0xFFEEF3F6), card = Color(0xFFFFFFFF), well = Color(0xFFE3ECF2),
     stroke = Color(0xFFCBD5E1).copy(alpha = 0.45f), accent = Color(0xFF0D9488), tide = Color(0xFF0284C7),
     primaryText = Color(0xFF0B1522), secondaryText = Color(0xFF5B6B7A),
     night = Color(0xFF0B1522).copy(alpha = 0.07f), isDark = false,
 )
 
-private val Dark = BiteColors(
+internal val DarkBiteColors = BiteColors(
     background = Color(0xFF07111A), card = Color(0xFF0E1E2B), well = Color(0xFF15293A),
     stroke = Color(0xFF38BDF8).copy(alpha = 0.14f), accent = Color(0xFF2DD4BF), tide = Color(0xFF38BDF8),
     primaryText = Color(0xFFF1F5F9), secondaryText = Color(0xFF94A3B8),
     night = Color(0xFF000000).copy(alpha = 0.32f), isDark = true,
 )
 
-val LocalBiteColors = staticCompositionLocalOf { Light }
+val LocalBiteColors = staticCompositionLocalOf { LightBiteColors }
 
 object Theme {
     val colors: BiteColors @Composable get() = LocalBiteColors.current
@@ -94,7 +94,7 @@ object Theme {
 
 @Composable
 fun BiteTheme(content: @Composable () -> Unit) {
-    val colors = if (isSystemInDarkTheme()) Dark else Light
+    val colors = if (isSystemInDarkTheme()) DarkBiteColors else LightBiteColors
     val scheme = if (colors.isDark) {
         darkColorScheme(
             primary = colors.accent, onPrimary = Color(0xFF04201D), background = colors.background, onBackground = colors.primaryText,

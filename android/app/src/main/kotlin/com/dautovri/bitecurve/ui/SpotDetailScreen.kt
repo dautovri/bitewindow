@@ -30,6 +30,7 @@ import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.NightsStay
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Schedule
+import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Speed
 import androidx.compose.material.icons.filled.Thermostat
 import androidx.compose.material.icons.filled.Waves
@@ -197,6 +198,15 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
             TopAppBar(
                 title = { Text(spot.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
                 navigationIcon = { IconButton(onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, stringResource(R.string.close)) } },
+                actions = {
+                    val window = day?.window
+                    if (day != null && window != null) {
+                        IconButton({
+                            val card = ShareCard.Forecast(spot.name, day.date, window, zone)
+                            app.scope.launch { ShareSender.send(context, app.scope, card) }
+                        }) { Icon(Icons.Filled.Share, stringResource(R.string.share), tint = colors.accent) }
+                    }
+                },
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = colors.background),
             )
         },
