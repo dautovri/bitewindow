@@ -25,6 +25,7 @@ class BiteAlertsTest {
         override fun startsInAnHour(range: String, index: Int) = "soon $range $index"
         override fun tomorrowTitle() = "tomorrow"
         override fun tomorrowBody(spot: String, index: Int, range: String) = "$spot $index $range"
+        override fun howDidItGo(range: String) = "how $range"
     }
 
     private fun input(id: String) = SpotSummaryInput(id, "Spot $id", SpotContext(52.5, 13.4, WaterType.WARM_FRESHWATER, Species.NORTHERN_PIKE), berlin, emptyList())
@@ -42,14 +43,25 @@ class BiteAlertsTest {
         )
         val plan = BiteAlerts.plan(listOf(input("a"), input("b")), days, 65.0, now, wording)
         // One "tomorrow" alert at 19:00 Berlin today for the better spot, then one per window an hour ahead.
-        assertEquals(listOf("eve.${(day1 - 5 * 3600).toLong()}", "soon.a.${day1.toLong()}", "soon.b.${day1.toLong()}"), plan.map { it.id })
+        assertEquals(
+            listOf("eve.${(day1 - 5 * 3600).toLong()}", "soon.a.${day1.toLong()}", "after.a.${day1.toLong()}", "soon.b.${day1.toLong()}", "after.b.${day1.toLong()}"),
+            plan.map { it.id },
+        )
         assertEquals(utc(2026, 6, 20, 17), plan[0].fireDate, 0.0)
         assertEquals("Spot b 80 20:00 – 22:00", plan[0].body)
         assertEquals(day1 + 4 * 3600, plan[1].fireDate, 0.0)
         assertEquals("soon 05:00 – 07:00 70", plan[1].body)
+        assertEquals(day1 + 7 * 3600 + 900, plan[2].fireDate, 0.0)
+        assertEquals("how 05:00 – 07:00", plan[2].body)
+        assertEquals(BiteAlerts.Window("a", day1 + 5 * 3600, day1 + 7 * 3600), plan[2].window)
+        // None for a spot with a running trip, and none planned over one that is kept.
+        assertTrue(BiteAlerts.plan(listOf(input("a")), days, 65.0, now, wording, busySpots = setOf("a")).none { it.window != null })
+        assertTrue(BiteAlerts.plan(listOf(input("a")), days, 65.0, now, wording, keptAfterIds = setOf("after.a.${day1.toLong()}")).none { it.window != null })
+        // Switched on within the hour before the window, or during it: never asked.
+        assertTrue(BiteAlerts.plan(listOf(input("a")), days, 65.0, day1 + 4 * 3600 + 1, wording).none { it.id == "after.a.${day1.toLong()}" })
         assertTrue(plan.zipWithNext().all { (x, y) -> x.fireDate <= y.fireDate })
         // A lower threshold lets the weaker day in too.
-        assertEquals(5, BiteAlerts.plan(listOf(input("a"), input("b")), days, 50.0, now, wording).size)
+        assertEquals(8, BiteAlerts.plan(listOf(input("a"), input("b")), days, 50.0, now, wording).size)
         // Nothing in the past: a window that starts within the hour gets no "in an hour" alert.
         assertTrue(BiteAlerts.plan(listOf(input("a")), days, 65.0, day1 + 4 * 3600 + 1, wording).none { it.id.startsWith("soon.a.${day1.toLong()}") })
     }
@@ -82,6 +94,32 @@ class BiteAlertsTest {
         }
         // Every zone the table can answer with is one this platform knows.
         assertTrue(java.io.File("src/main/res/raw/tzlookup.txt").readLines()[1].split(',').all { runCatching { ZoneId.of(it) }.isSuccess })
+    }
+
+    @Test fun anAfterAlertOutlivesItsWindowUnlessTheSpotIsBusyOrGone() {
+        val start = utc(2026, 6, 20, 5)
+        val after = BiteAlerts.Alert("after.a.1", start + 2 * 3600 + 900, "a", "how", BiteAlerts.Window("a", start, start + 2 * 3600))
+        val soon = BiteAlerts.Alert("soon.a.1", start - 3600, "a", "soon")
+        val pending = listOf(soon, after)
+        fun kept(now: Double, spots: Set<String> = setOf("a"), busy: Set<String> = emptySet()) = BiteAlerts.keptAfters(pending, spots, busy, now)
+        assertEquals(listOf(after), kept(start + 600))
+        // Late delivery: still pending a while after it was due.
+        assertEquals(listOf(after), kept(after.fireDate + 3600))
+        assertTrue(kept(after.fireDate + 13 * 3600).isEmpty())
+        // Before the "in an hour" alert it is planned afresh from the newest forecast.
+        assertTrue(kept(start - 2 * 3600).isEmpty())
+        assertTrue(kept(start + 600, spots = emptySet()).isEmpty())
+        assertTrue(kept(start + 600, busy = setOf("a")).isEmpty())
+    }
+
+    @Test fun theActionsSayHowManyFish() {
+        assertEquals(0, BiteAlerts.catchesFor(BiteAlerts.actionNoFish, null))
+        assertEquals(1, BiteAlerts.catchesFor(BiteAlerts.actionOneFish, null))
+        assertEquals(7, BiteAlerts.catchesFor(BiteAlerts.actionMoreFish, "about 7 perch, 2 pike"))
+        assertEquals(2, BiteAlerts.catchesFor(BiteAlerts.actionMoreFish, "many"))
+        assertEquals(2, BiteAlerts.catchesFor(BiteAlerts.actionMoreFish, "1"))
+        assertEquals(500, BiteAlerts.catchesFor(BiteAlerts.actionMoreFish, "9000"))
+        assertEquals(null, BiteAlerts.catchesFor("other", null))
     }
 
     @Test

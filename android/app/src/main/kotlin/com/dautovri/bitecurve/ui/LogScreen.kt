@@ -79,6 +79,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.dautovri.bitecurve.BiteCurveApp
 import com.dautovri.bitecurve.R
+import com.dautovri.bitecurve.alerts.BiteAlerts
 import com.dautovri.bitecurve.core.Scorecard
 import com.dautovri.bitecurve.data.Spot
 import com.dautovri.bitecurve.data.StoreData
@@ -86,6 +87,7 @@ import com.dautovri.bitecurve.data.Trip
 import com.dautovri.bitecurve.data.TripRecorder
 import com.dautovri.bitecurve.data.nowSeconds
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 import java.time.ZoneId
 import kotlin.math.roundToInt
 
@@ -125,7 +127,11 @@ fun LogScreen(onPaywall: (PaywallContext) -> Unit) {
                         CardHeader(stringResource(R.string.current_trip))
                         ActiveTripCard(active, data)
                     } else {
-                        StartTripMenu(data.spots) { spot -> app.store.addTrip(Trip(spotId = spot?.id)) }
+                        StartTripMenu(data.spots) { spot ->
+                            app.store.addTrip(Trip(spotId = spot?.id))
+                            // No "how did it go?" for this spot while the trip runs.
+                            app.scope.launch { BiteAlerts.reschedule(app) }
+                        }
                     }
                 }
             }

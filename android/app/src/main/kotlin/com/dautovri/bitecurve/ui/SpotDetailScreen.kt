@@ -87,6 +87,7 @@ import com.dautovri.bitecurve.data.Trip
 import com.dautovri.bitecurve.data.WaterReading
 import com.dautovri.bitecurve.data.nowSeconds
 import com.dautovri.bitecurve.data.startOfDay
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.time.Instant
@@ -320,7 +321,10 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                             OutlinedButton(
                                 {
                                     // Asked again at the tap: a second tap can land before this screen is gone.
-                                    if (app.store.data.value.trips.none { it.isActive }) app.store.addTrip(Trip(spotId = spot.id))
+                                    if (app.store.data.value.trips.none { it.isActive }) {
+                                        app.store.addTrip(Trip(spotId = spot.id))
+                                        app.scope.launch { com.dautovri.bitecurve.alerts.BiteAlerts.reschedule(app) }
+                                    }
                                     onTripStarted()
                                 },
                                 Modifier.fillMaxWidth().heightIn(min = 48.dp),

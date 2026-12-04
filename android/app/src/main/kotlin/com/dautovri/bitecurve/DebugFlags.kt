@@ -22,6 +22,7 @@ import com.dautovri.bitecurve.data.nowSeconds
  * - `BCSkipWelcome`: keeps the welcome screen away.
  * - `BCSamplePlans`: the paywall shows made-up plans instead of asking Google Play (nothing can be bought).
  * - `BCAlertNow`: shows the next planned bite alert at once, to see it without waiting for it.
+ * - `BCAfterNow`: shows the next "How did it go?" alert at once, with its actions.
  * - `BCSisterApp`: shows the Houby cards while `SisterApp.IS_LIVE` is false.
  * - `BCHoubyAnyWindow`: any window counts as good for the one-time Houby card.
  */
@@ -41,7 +42,12 @@ object DebugFlags {
         if (extras.containsKey("BCSamplePlans")) samplePlans = extras.getBoolean("BCSamplePlans")
         if (extras.getBoolean("BCAlertNow")) {
             app.scope.launch {
-                BiteAlerts.reschedule(app).firstOrNull()?.let { BiteAlerts.show(app, 99, it.title, it.body) }
+                BiteAlerts.reschedule(app).firstOrNull()?.let { BiteAlerts.show(app, it) }
+            }
+        }
+        if (extras.getBoolean("BCAfterNow")) {
+            app.scope.launch {
+                BiteAlerts.reschedule(app).firstOrNull { it.window != null }?.let { BiteAlerts.show(app, it) }
             }
         }
         // Next to whatever is saved already, once.

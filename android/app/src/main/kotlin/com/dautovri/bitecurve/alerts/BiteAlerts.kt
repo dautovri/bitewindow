@@ -9,10 +9,12 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.net.Uri
 import android.os.Build
 import android.util.Log
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
+import androidx.core.app.RemoteInput
 import androidx.core.content.ContextCompat
 import com.dautovri.bitecurve.BiteCurveApp
 import com.dautovri.bitecurve.MainActivity
@@ -22,11 +24,18 @@ import com.dautovri.bitecurve.core.BiteWindow
 import com.dautovri.bitecurve.data.DayOutlook
 import com.dautovri.bitecurve.data.DayOutlooks
 import com.dautovri.bitecurve.data.SpotSummaryInput
+import com.dautovri.bitecurve.data.TripRecorder
 import com.dautovri.bitecurve.data.nowSeconds
 import com.dautovri.bitecurve.ui.clock
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withTimeoutOrNull
+import kotlinx.serialization.Serializable
+import kotlinx.serialization.builtins.ListSerializer
+import kotlinx.serialization.json.Json
 import java.time.Instant
 import java.time.ZoneId
 import kotlin.math.roundToInt
@@ -37,7 +46,8 @@ import kotlin.math.roundToInt
  * about the spots leaves the device.
  *
  * Two kinds, both only for windows at or above the chosen index:
- * - an hour before a window starts;
+ * - an hour before a window starts, and a quarter of an hour after it "How did it go?", whose
+ *   actions log the trip;
  * - at 19:00 the evening before the best such day among all spots.
  *
  * Everything pending is replaced each time forecasts are refreshed, so an alert always
@@ -52,7 +62,40 @@ object BiteAlerts {
     fun horizon(isPro: Boolean): Int = if (isPro) horizonDays else minOf(horizonDays, Entitlements.freeDays)
     private const val maxPending = 40
 
-    data class Alert(val id: String, val fireDate: Double, val title: String, val body: String)
+    /** The window an "after" notification asks about. */
+    @Serializable
+    data class Window(val spotId: String, val start: Double, val end: Double)
+
+    @Serializable
+    data class Alert(val id: String, val fireDate: Double, val title: String, val body: String, val window: Window? = null)
+
+    const val actionNoFish = "com.dautovri.bitecurve.after.0"
+    const val actionOneFish = "com.dautovri.bitecurve.after.1"
+    const val actionMoreFish = "com.dautovri.bitecurve.after.more"
+    const val replyKey = "fish"
+
+    /** An "after" alarm this long overdue is given up. */
+    private const val staleAfter = 12 * 3600.0
+
+    /** The fish an action stands for; null for anything else. */
+    fun catchesFor(action: String?, reply: CharSequence?): Int? = when (action) {
+        actionNoFish -> 0
+        actionOneFish -> 1
+        // The first number typed, 2 to 500; 2 when there is none.
+        actionMoreFish -> (reply?.toString().orEmpty().dropWhile { it !in '0'..'9' }.takeWhile { it in '0'..'9' }.toIntOrNull() ?: 2).coerceIn(2, 500)
+        else -> null
+    }
+
+    /**
+     * The "after" alerts of an earlier plan that stay as they are: once the window has begun,
+     * today's forecast no longer offers it, so it could not be planned again. Dropped only when
+     * the spot now has a running trip or no longer exists.
+     */
+    fun keptAfters(pending: List<Alert>, existingSpots: Set<String>, busySpots: Set<String>, now: Double): List<Alert> =
+        pending.filter {
+            val window = it.window ?: return@filter false
+            window.spotId in existingSpots && window.spotId !in busySpots && window.start - 3600 <= now + 300 && now - it.fireDate < staleAfter
+        }
 
     /** The wording, so `plan` can be tested without Android. */
     interface Wording {
@@ -60,10 +103,18 @@ object BiteAlerts {
         fun startsInAnHour(range: String, index: Int): String
         fun tomorrowTitle(): String
         fun tomorrowBody(spot: String, index: Int, range: String): String
+        fun howDidItGo(range: String): String
     }
 
-    /** The alerts for these forecasts, soonest first. Pure. */
-    fun plan(inputs: List<SpotSummaryInput>, days: Map<String, List<DayOutlook>>, threshold: Double, now: Double, wording: Wording): List<Alert> {
+    /**
+     * The alerts for these forecasts, soonest first. Pure. `busySpots`: spots with a running trip
+     * (no "how did it go?" for them). `keptAfterIds`: "after" alerts still pending from an
+     * earlier plan, left alone.
+     */
+    fun plan(
+        inputs: List<SpotSummaryInput>, days: Map<String, List<DayOutlook>>, threshold: Double, now: Double, wording: Wording,
+        busySpots: Set<String> = emptySet(), keptAfterIds: Set<String> = emptySet(),
+    ): List<Alert> {
         val alerts = ArrayList<Alert>()
         // Best qualifying spot per evening, for the "tomorrow" heads-up.
         val eveBest = HashMap<Double, Pair<SpotSummaryInput, BiteWindow>>()
@@ -76,8 +127,17 @@ object BiteAlerts {
                 val range = "${wording.clock(window.start, input.zone)} – ${wording.clock(window.end, input.zone)}"
 
                 val soon = window.start - 3600
-                if (soon > now + 300) {
+                val alerted = soon > now + 300
+                if (alerted) {
                     alerts.add(Alert("soon.${input.id}.${day.date.toLong()}", soon, input.name, wording.startsInAnHour(range, index)))
+                }
+
+                // A quarter of an hour after the window, one tap logs how it went. Only for
+                // windows alerted in this plan, so switching alerts on mid-window never asks.
+                val afterId = "after.${input.id}.${day.date.toLong()}"
+                val after = window.end + 900
+                if (alerted && input.id !in busySpots && afterId !in keptAfterIds && after > now + 300) {
+                    alerts.add(Alert(afterId, after, input.name, wording.howDidItGo(range), Window(input.id, window.start, window.end)))
                 }
 
                 // 19:00 the evening before, on the spot's clock.
@@ -111,28 +171,58 @@ object BiteAlerts {
 
     private fun pending(context: Context, code: Int, alert: Alert?): PendingIntent {
         val intent = Intent(context, AlertReceiver::class.java).setAction("com.dautovri.bitecurve.ALERT.$code")
-        if (alert != null) intent.putExtra("title", alert.title).putExtra("body", alert.body).putExtra("code", code)
+        if (alert != null) intent.putExtra("alert", json.encodeToString(Alert.serializer(), alert))
         return PendingIntent.getBroadcast(context, code, intent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE)
     }
 
-    /** Removes every pending alert of ours. */
-    fun cancelAll(context: Context) {
+    private val json = Json { ignoreUnknownKeys = true }
+    /** One reschedule at a time: two running at once could mix the alarms of two forecasts. */
+    private val rescheduling = Mutex()
+    /** Guards the alarms and the saved list of them. */
+    private val lock = Any()
+
+    fun decode(text: String): Alert? = runCatching { json.decodeFromString(Alert.serializer(), text) }.getOrNull()
+
+    private fun scheduled(app: BiteCurveApp): List<Alert> =
+        runCatching { json.decodeFromString(ListSerializer(Alert.serializer()), app.prefs.scheduledAlerts) }.getOrDefault(emptyList())
+
+    private fun save(app: BiteCurveApp, alerts: List<Alert>) {
+        app.prefs.scheduledAlerts = json.encodeToString(ListSerializer(Alert.serializer()), alerts)
+    }
+
+    /** An alarm went off: it is no longer pending. */
+    fun delivered(context: Context, id: String) = synchronized(lock) {
+        val app = context.applicationContext as BiteCurveApp
+        save(app, scheduled(app).filterNot { it.id == id })
+    }
+
+    private fun cancelAlarms(context: Context) {
         val app = context.applicationContext as BiteCurveApp
         val alarms = context.getSystemService(AlarmManager::class.java)
         for (code in 0 until maxOf(app.prefs.pendingAlertCount, maxPending)) alarms.cancel(pending(context, code, null))
         app.prefs.pendingAlertCount = 0
     }
 
+    /** Removes every pending alert of ours. */
+    fun cancelAll(context: Context) = synchronized(lock) {
+        cancelAlarms(context)
+        save(context.applicationContext as BiteCurveApp, emptyList())
+    }
+
     /**
      * Replaces the pending alerts with ones worked out from the saved forecasts.
      * Does nothing visible when alerts are off or not allowed. Returns the plan.
      */
-    suspend fun reschedule(context: Context, now: Double = nowSeconds()): List<Alert> {
+    suspend fun reschedule(context: Context, now: Double? = null): List<Alert> = rescheduling.withLock {
         val app = context.applicationContext as BiteCurveApp
-        cancelAll(context)
-        if (!app.prefs.alertsEnabled.value || !isAuthorized(context)) return emptyList()
+        fun allowed() = app.prefs.alertsEnabled.value && isAuthorized(context)
+        if (!allowed()) {
+            cancelAll(context)
+            return@withLock emptyList()
+        }
+        val at = now ?: nowSeconds()
         val inputs = DayOutlooks.inputs(app.store.data.value.spots, app.forecasts)
-        val days = DayOutlooks.compute(inputs, horizon(app.entitlements.isPro.value), now)
+        val days = DayOutlooks.compute(inputs, horizon(app.entitlements.isPro.value), at)
         val wording = object : Wording {
             override fun clock(time: Double, zone: ZoneId) = clock(context, time, zone)
             override fun startsInAnHour(range: String, index: Int) =
@@ -140,35 +230,72 @@ object BiteAlerts {
             override fun tomorrowTitle() = context.getString(R.string.tomorrow_looks_good_for_fishing)
             override fun tomorrowBody(spot: String, index: Int, range: String) =
                 context.getString(R.string.x_bite_index_x_best_x, spot, index, range)
+            override fun howDidItGo(range: String) = context.getString(R.string.how_did_x_go, range)
         }
-        val plan = plan(inputs, days, app.prefs.alertThreshold.value, now, wording).take(maxPending)
-        Log.i("BiteCurve", "scheduling ${plan.size} bite alerts, first: ${plan.firstOrNull()?.let { "${Instant.ofEpochSecond(it.fireDate.toLong())} ${it.title} | ${it.body}" } ?: "-"}")
-        val alarms = context.getSystemService(AlarmManager::class.java)
-        plan.forEachIndexed { code, alert ->
-            // Inexact on purpose: within a few minutes is fine an hour ahead, and it needs
-            // no "alarms and reminders" permission.
-            alarms.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, (alert.fireDate * 1000).toLong(), pending(context, code, alert))
+        synchronized(lock) {
+            // Switched off while the days were being worked out.
+            if (!allowed()) {
+                cancelAll(context)
+                return@synchronized emptyList()
+            }
+            val data = app.store.data.value
+            val existing = data.spots.map { it.id }.toSet()
+            val busy = data.spots.filter { data.activeTripAt(it) != null }.map { it.id }.toSet()
+            val kept = keptAfters(scheduled(app), existing, busy, at)
+            val planned = plan(
+                inputs.filter { it.id in existing }, days, app.prefs.alertThreshold.value, at, wording,
+                busySpots = busy, keptAfterIds = kept.map { it.id }.toSet(),
+            ).take(maxOf(0, maxPending - kept.size))
+            val all = (kept + planned).sortedBy { it.fireDate }
+            Log.i("BiteCurve", "scheduling ${all.size} bite alerts, first: ${all.firstOrNull()?.let { "${Instant.ofEpochSecond(it.fireDate.toLong())} ${it.title} | ${it.body}" } ?: "-"}")
+            cancelAlarms(context)
+            val alarms = context.getSystemService(AlarmManager::class.java)
+            all.forEachIndexed { code, alert ->
+                // Inexact on purpose: within a few minutes is fine an hour ahead, and it needs
+                // no "alarms and reminders" permission.
+                alarms.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, (alert.fireDate * 1000).toLong(), pending(context, code, alert))
+            }
+            app.prefs.pendingAlertCount = all.size
+            save(app, all)
+            all
         }
-        app.prefs.pendingAlertCount = plan.size
-        return plan
     }
 
-    fun show(context: Context, code: Int, title: String, body: String) {
+    /** One of the "How did it go?" actions; the intent names this app's own receiver. */
+    private fun action(context: Context, action: String, label: Int, alert: Alert, window: Window, notification: Int): NotificationCompat.Action {
+        val reply = action == actionMoreFish
+        val intent = Intent(context, AlertActionReceiver::class.java).setAction(action)
+            // Distinct per window, so one notification's actions never carry another's extras.
+            .setData(Uri.fromParts("bitecurve", alert.id, null))
+            .putExtra("spotId", window.spotId).putExtra("start", window.start).putExtra("end", window.end).putExtra("notification", notification)
+        // A typed reply is written into the intent by Android, which needs it mutable.
+        val mutability = if (reply && Build.VERSION.SDK_INT >= 31) PendingIntent.FLAG_MUTABLE else if (reply) 0 else PendingIntent.FLAG_IMMUTABLE
+        val builder = NotificationCompat.Action.Builder(0, context.getString(label), PendingIntent.getBroadcast(context, 0, intent, PendingIntent.FLAG_UPDATE_CURRENT or mutability))
+        if (reply) builder.addRemoteInput(RemoteInput.Builder(replyKey).setLabel(context.getString(R.string.fish)).build()).setAllowGeneratedReplies(false)
+        return builder.build()
+    }
+
+    fun show(context: Context, alert: Alert) {
         if (!isAuthorized(context)) return
+        val notification = alert.id.hashCode()
         val open = PendingIntent.getActivity(
             context, 0, Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP),
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
         )
-        val notification = NotificationCompat.Builder(context, channelId)
+        val builder = NotificationCompat.Builder(context, channelId)
             .setSmallIcon(R.drawable.ic_stat_fish)
-            .setContentTitle(title)
-            .setContentText(body)
-            .setStyle(NotificationCompat.BigTextStyle().bigText(body))
+            .setContentTitle(alert.title)
+            .setContentText(alert.body)
+            .setStyle(NotificationCompat.BigTextStyle().bigText(alert.body))
             .setContentIntent(open)
             .setAutoCancel(true)
-            .build()
+        alert.window?.let { window ->
+            builder.addAction(action(context, actionNoFish, R.string.no_fish, alert, window, notification))
+                .addAction(action(context, actionOneFish, R.string.s_1_fish, alert, window, notification))
+                .addAction(action(context, actionMoreFish, R.string.s_2_fish, alert, window, notification))
+        }
         try {
-            NotificationManagerCompat.from(context).notify(1000 + code, notification)
+            NotificationManagerCompat.from(context).notify(notification, builder.build())
         } catch (e: SecurityException) {
             Log.i("BiteCurve", "notification not allowed")
         }
@@ -177,8 +304,43 @@ object BiteAlerts {
 
 class AlertReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
-        val title = intent.getStringExtra("title") ?: return
-        BiteAlerts.show(context, intent.getIntExtra("code", 0), title, intent.getStringExtra("body") ?: "")
+        val alert = intent.getStringExtra("alert")?.let(BiteAlerts::decode)
+            ?: run {
+                // An alarm laid out by the previous version, before it was updated.
+                val title = intent.getStringExtra("title") ?: return
+                BiteAlerts.Alert("legacy.${intent.getIntExtra("code", 0)}", nowSeconds(), title, intent.getStringExtra("body") ?: "")
+            }
+        BiteAlerts.delivered(context, alert.id)
+        // No "how did it go?" for a spot that is gone or has a trip running.
+        alert.window?.let { window ->
+            val data = (context.applicationContext as BiteCurveApp).store.data.value
+            val spot = data.spots.firstOrNull { it.id == window.spotId } ?: return
+            if (data.activeTripAt(spot) != null) return
+        }
+        BiteAlerts.show(context, alert)
+    }
+}
+
+/** The "How did it go?" actions: logs the trip, also when the app was not running. */
+class AlertActionReceiver : BroadcastReceiver() {
+    override fun onReceive(context: Context, intent: Intent) {
+        val app = context.applicationContext as BiteCurveApp
+        val spotId = intent.getStringExtra("spotId") ?: return
+        val reply = RemoteInput.getResultsFromIntent(intent)?.getCharSequence(BiteAlerts.replyKey)
+        val catches = BiteAlerts.catchesFor(intent.action, reply) ?: return
+        val job = TripRecorder.logWindow(app, spotId, intent.getDoubleExtra("start", 0.0), intent.getDoubleExtra("end", 0.0), catches)
+        NotificationManagerCompat.from(context).cancel(intent.getIntExtra("notification", 0))
+        if (job == null) return
+        // Held while the trip's forecast is fetched, so Android does not drop the process. The
+        // trip is saved already; past the time a receiver may take, it keeps the neutral estimate.
+        val result = goAsync()
+        app.scope.launch {
+            try {
+                withTimeoutOrNull(8_000) { job.join() }
+            } finally {
+                result.finish()
+            }
+        }
     }
 }
 

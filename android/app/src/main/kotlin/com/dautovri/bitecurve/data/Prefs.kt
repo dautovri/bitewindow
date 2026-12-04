@@ -34,6 +34,11 @@ class Prefs(context: Context) {
         threshold.value = value
     }
 
+    /** The alarms laid out for bite alerts, as JSON (see `BiteAlerts`). */
+    var scheduledAlerts: String
+        get() = store.getString("scheduledAlerts", null) ?: "[]"
+        set(value) = store.edit().putString("scheduledAlerts", value).apply()
+
     /** The card on the Forecast tab that offers bite alerts was answered, either way. */
     var alertsPromptAnswered: Boolean
         get() = store.getBoolean("alertsPromptAnswered", false)

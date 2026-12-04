@@ -8,6 +8,7 @@ import com.dautovri.bitecurve.data.Store
 import com.dautovri.bitecurve.data.StoreData
 import com.dautovri.bitecurve.data.Trip
 import com.dautovri.bitecurve.data.TripRecorder
+import com.dautovri.bitecurve.data.windowTrip
 import kotlinx.serialization.json.Json
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
@@ -45,6 +46,23 @@ class TripRecorderTest {
         assertNull(scored.fitRecord)
         assertNull(scored.bandHours)
         assertNull(scored.forecastIndex)
+    }
+
+    @Test fun aWindowIsLoggedOnceAndNeverOverAnotherTrip() {
+        val spot = com.dautovri.bitecurve.data.Spot(id = "a", name = "A", latitude = 52.5, longitude = 13.4)
+        val data = StoreData(spots = listOf(spot))
+        val trip = data.windowTrip("a", start, finish, 900)!!
+        assertEquals(finish, trip.endedAt!!, 0.0)
+        assertEquals(500, trip.catchCount)
+        assertNotNull(trip.expectedCatch)
+        assertNull(trip.catchTimes)
+        assertNull(data.copy(trips = listOf(trip)).windowTrip("a", start, finish, 1))
+        // A running trip there, an unknown spot, an empty window.
+        assertNull(data.copy(trips = listOf(Trip(spotId = "a", startedAt = finish + 10))).windowTrip("a", start, finish, 1))
+        assertNull(data.windowTrip("b", start, finish, 1))
+        assertNull(data.windowTrip("a", finish, start, 1))
+        // A trip that ended before the window does not count.
+        assertNotNull(data.copy(trips = listOf(Trip(spotId = "a", startedAt = start - 7200, endedAt = start))).windowTrip("a", start, finish, 0))
     }
 
     @Test fun savedDataFromTheLastReleaseStillLoads() {

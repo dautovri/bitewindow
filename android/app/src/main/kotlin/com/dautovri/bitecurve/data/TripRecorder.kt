@@ -1,6 +1,7 @@
 package com.dautovri.bitecurve.data
 
 import com.dautovri.bitecurve.BiteCurveApp
+import com.dautovri.bitecurve.alerts.BiteAlerts
 import com.dautovri.bitecurve.core.CatchModel
 import com.dautovri.bitecurve.core.Forecaster
 import com.dautovri.bitecurve.core.ScorePoint
@@ -9,6 +10,18 @@ import com.dautovri.bitecurve.core.SpotContext
 import com.dautovri.bitecurve.core.Weights
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
+
+/** The finished trip `TripRecorder.logWindow` would add; null when it must not add one. */
+fun StoreData.windowTrip(spotId: String, start: Double, end: Double, catches: Int): Trip? {
+    if (end <= start) return null
+    val spot = spots.firstOrNull { it.id == spotId } ?: return null
+    val overlaps = tripsAt(spot).any { it.startedAt < end && (it.endedAt ?: Double.MAX_VALUE) > start }
+    if (overlaps || activeTripAt(spot) != null) return null
+    return Trip(
+        spotId = spotId, startedAt = start, endedAt = end, catchCount = catches.coerceIn(0, 500),
+        expectedCatch = CatchModel.expectedCatch(emptyList(), start, end),
+    )
+}
 
 /**
  * Port of App/BiteWindow/Services/TripRecorder.swift: ends trips and stores what the forecast
@@ -39,7 +52,25 @@ object TripRecorder {
             if (base != null && base.water.isSalt) context = base.copy(tide = service.tideStation(base.latitude, base.longitude))
             val points = service.tripPoints(context, start, finish)
             app.store.updateTrip(tripId) { scored(it, context, water, points, start, finish, keepsForecastRecords) }
+            if (keepsForecastRecords) BiteAlerts.reschedule(app)
         }
+    }
+
+    /**
+     * Logs a finished trip over a bite window from the "How did it go?" notification. Does
+     * nothing (null) when the spot is gone or a trip there already covers part of the window.
+     * The hours are assumed and the fish untimed, so the trip feeds the personal catch rate
+     * only. The trip is saved as finished before this returns; the job adds the expected catch.
+     */
+    fun logWindow(app: BiteCurveApp, spotId: String, start: Double, end: Double, catches: Int): Job? {
+        var logged: Trip? = null
+        // Checked and added in one step: two taps cannot log the window twice.
+        app.store.update { data ->
+            logged = data.windowTrip(spotId, start, end, catches)
+            logged?.let { data.copy(trips = data.trips + it) } ?: data
+        }
+        val trip = logged ?: return null
+        return end(app, trip.id, finish = end, keepsForecastRecords = false)
     }
 
     private fun done(): Job = Job().apply { complete() }
