@@ -263,6 +263,17 @@ private struct ProActiveCard: View {
     }
 }
 
+/// `.presentationSizing(.page)` where the system has it (iOS 18); the default sheet before.
+private struct PageSizedSheet: ViewModifier {
+    func body(content: Content) -> some View {
+        if #available(iOS 18.0, *) {
+            content.presentationSizing(.page)
+        } else {
+            content
+        }
+    }
+}
+
 struct PaywallView: View {
     @Environment(EntitlementManager.self) private var entitlements
     @Environment(\.dismiss) private var dismiss
@@ -343,6 +354,9 @@ struct PaywallView: View {
         }
         .tint(Theme.accent)
         .background(Theme.background.ignoresSafeArea())
+        // A page-sized sheet on iPad, so every plan shows above the purchase button.
+        // An iPhone sheet is full height either way.
+        .modifier(PageSizedSheet())
         .task(id: attempt) {
             await verifyProductsLoad()
         }

@@ -49,7 +49,7 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         ITSAppUsesNonExemptEncryption: false
         UILaunchScreen: {}
-        # Portrait on phone-sized screens; the open iPhone Duo's inner screen turns every way.
+        # Portrait on phone-sized screens; iPad and the open iPhone Duo's inner screen turn every way.
         # The app delegate narrows this per screen (ScreenRotation in BiteWindowApp.swift).
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
@@ -71,7 +71,7 @@ targets:
         SWIFT_VERSION: "5.0"
         MARKETING_VERSION: "1.2.2"
         CURRENT_PROJECT_VERSION: "7"
-        TARGETED_DEVICE_FAMILY: "1"
+        TARGETED_DEVICE_FAMILY: "1,2"
   # Home and lock screen widgets. They read the snapshot the app writes; no scoring, no network.
   BiteWidgets:
     type: app-extension
@@ -99,7 +99,7 @@ targets:
         SWIFT_VERSION: "5.0"
         MARKETING_VERSION: "1.2.2"
         CURRENT_PROJECT_VERSION: "7"
-        TARGETED_DEVICE_FAMILY: "1"
+        TARGETED_DEVICE_FAMILY: "1,2"
         SKIP_INSTALL: YES
   BiteWindowTests:
     type: bundle.unit-test

@@ -17,4 +17,12 @@ final class ScreenRotationTests: XCTestCase {
         XCTAssertEqual(ScreenRotation.orientations(forScreen: CGSize(width: 951, height: 669)), .all)
         XCTAssertEqual(ScreenRotation.orientations(forScreen: CGSize(width: 669, height: 951)), .all)
     }
+
+    func testIPadScreensTurn() {
+        // iPad mini and iPad Pro 13-inch, either way round.
+        for size in [CGSize(width: 744, height: 1133), CGSize(width: 1133, height: 744),
+                     CGSize(width: 1032, height: 1376), CGSize(width: 1376, height: 1032)] {
+            XCTAssertEqual(ScreenRotation.orientations(forScreen: size), .all, "\(size)")
+        }
+    }
 }
