@@ -134,20 +134,42 @@ final class ForecastService {
                     // with its own time, and kept only when it is newer than the copy on disk.
                     let serverTime = fetchedAt ?? .distantPast
                     // Read now, not before the request: another view may have saved a newer copy meanwhile.
+                    let best: Forecast
                     if let saved = cached(latitude: latitude, longitude: longitude), (saved.fetchedAt ?? .distantPast) >= serverTime {
-                        return Forecast(hours: saved.hours, source: .cached, fetchedAt: saved.fetchedAt, unavailable: .serviceBusy)
+                        best = Forecast(hours: saved.hours, source: .cached, fetchedAt: saved.fetchedAt, unavailable: .serviceBusy)
+                    } else {
+                        try? data.write(to: Self.cacheFile(gh), options: .atomic)
+                        best = Forecast(hours: hours, source: .cached, fetchedAt: fetchedAt, unavailable: .serviceBusy)
                     }
-                    try? data.write(to: Self.cacheFile(gh), options: .atomic)
-                    return Forecast(hours: hours, source: .cached, fetchedAt: fetchedAt, unavailable: .serviceBusy)
+                    // An hour old or more: Apple Weather from the phone may have a fresh one.
+                    if Self.isHourOld(best.fetchedAt), let live = await deviceForecast(gh: gh) { return live }
+                    return best
                 }
                 try? data.write(to: Self.cacheFile(gh), options: .atomic)
                 return Forecast(hours: hours, source: .live, fetchedAt: fetchedAt ?? Date())
             }
         }
-        guard let saved = cached(latitude: latitude, longitude: longitude) else {
+        let saved = cached(latitude: latitude, longitude: longitude)
+        // No fresh forecast from the server: ask Apple Weather from the phone, unless the saved
+        // copy is under an hour old (the server would not have had a newer one either).
+        if Self.isHourOld(saved?.fetchedAt), let live = await deviceForecast(gh: gh) { return live }
+        guard let saved else {
             return Forecast(hours: [], source: .cached, unavailable: unavailable)
         }
         return Forecast(hours: saved.hours, source: .cached, fetchedAt: saved.fetchedAt, unavailable: unavailable)
+    }
+
+    /// No saved time, or an hour or more ago.
+    private static func isHourOld(_ fetchedAt: Date?) -> Bool {
+        fetchedAt.map { Date().timeIntervalSince($0) >= 3600 } ?? true
+    }
+
+    /// Apple Weather asked from the phone (see `DeviceWeather`), saved like a server answer.
+    private func deviceForecast(gh: String) async -> Forecast? {
+        guard let data = await DeviceWeather.forecast(gh: gh), case let (hours, fetchedAt)? = Self.decode(data),
+              !hours.isEmpty else { return nil }
+        try? data.write(to: Self.cacheFile(gh), options: .atomic)
+        return Forecast(hours: hours, source: .live, fetchedAt: fetchedAt ?? Date())
     }
 
     /// One GET that finishes even when the caller is cancelled. Views load in `.task`, which
@@ -361,7 +383,7 @@ final class ForecastService {
     }
 
     /// The hours of a worker answer, and when the worker fetched them.
-    private static func decode(_ data: Data) -> ([HourConditions], Date?)? {
+    static func decode(_ data: Data) -> ([HourConditions], Date?)? {
         guard let payload = try? JSONDecoder().decode(Payload.self, from: data) else { return nil }
         let plain = ISO8601DateFormatter()
         let fractional = ISO8601DateFormatter()

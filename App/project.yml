@@ -24,6 +24,8 @@ targets:
       path: BiteWindow/BiteWindow.entitlements
       properties:
         keychain-access-groups: ["$(AppIdentifierPrefix)com.dautovri.bitecurve.shared"]
+        # Apple Weather from the phone when the weather server has no fresh forecast (DeviceWeather).
+        com.apple.developer.weatherkit: true
     scheme:
       testTargets: [BiteWindowTests, BiteWindowUITests]
       storeKitConfiguration: BiteWindow.storekit
