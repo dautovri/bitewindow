@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">ଫଟୋ ସହ ମାଛ</string>
+    <string name="catch_add_details">ବିବରଣୀ ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="catch_new_catch">ନୂଆ ଶିକାର</string>
+    <string name="catch_title">ଶିକାର</string>
+    <string name="catch_remove_details">ବିବରଣୀ ହଟାନ୍ତୁ</string>
+    <string name="catch_remove_details_message">ମାଛଟି ଟ୍ରିପରେ ଗଣାଯାଇ ରହେ।</string>
+    <string name="catch_no_photo_yet">ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ଫଟୋ ନାହିଁ</string>
+    <string name="catch_take_photo">ଫଟୋ ନିଅନ୍ତୁ</string>
+    <string name="catch_choose_photo">ଫଟୋ ବାଛନ୍ତୁ</string>
+    <string name="catch_remove_photo">ଫଟୋ ହଟାନ୍ତୁ</string>
+    <string name="catch_photos_stay_on_device">ଫଟୋଗୁଡ଼ିକ ଏହି ଡିଭାଇସରେ ରହେ।</string>
+    <string name="catch_species">ପ୍ରଜାତି</string>
+    <string name="catch_not_set">ସେଟ୍ ହୋଇନାହିଁ</string>
+    <string name="catch_length">ଲମ୍ବ</string>
+    <string name="catch_weight">ଓଜନ</string>
+    <string name="catch_bait">ଚାରା</string>
+    <string name="catch_optional">ବୈକଳ୍ପିକ</string>
+    <string name="catch_released">ଛାଡ଼ି ଦିଆଗଲା</string>
+    <string name="catch_note">ନୋଟ୍</string>
+    <string name="catch_add_where_i_am">ମୁଁ ଯେଉଁଠି ଅଛି ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="catch_locating">ଆପଣଙ୍କ ସ୍ଥାନ ଖୋଜାଯାଉଛି…</string>
+    <string name="catch_no_precise_position">ସଠିକ୍ ସ୍ଥାନ ନାହିଁ। ଖୋଲା ଜାଗାରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="catch_remove_place">ସ୍ଥାନ ହଟାନ୍ତୁ</string>
+    <string name="catch_place_saved">ସ୍ଥାନ ସେଭ୍ ହେଲା</string>
+    <string name="catch_at_the_spot">ସ୍ପଟରେ</string>
+    <string name="catch_from_the_spot">ସ୍ପଟଠାରୁ %1$s</string>
+    <string name="catch_location_denied">ଯେଉଁଠି ଶିକାର ଧରିଲେ ସେଠାରେ ଚିହ୍ନିତ କରିବାକୁ ସେଟିଂସରେ ଲୋକେସନ ଅନୁମତି ଦିଅନ୍ତୁ। ଆପ୍ ଏହା ବିନା ମଧ୍ୟ ଚାଲେ।</string>
+</resources>

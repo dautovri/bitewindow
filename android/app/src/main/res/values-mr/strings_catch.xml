@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">फोटोसह मासा</string>
+    <string name="catch_add_details">तपशील जोडा</string>
+    <string name="catch_new_catch">नवा झेल</string>
+    <string name="catch_title">झेल</string>
+    <string name="catch_remove_details">तपशील काढा</string>
+    <string name="catch_remove_details_message">मासा ट्रिपमध्ये मोजलेलाच राहतो.</string>
+    <string name="catch_no_photo_yet">अजून फोटो नाही</string>
+    <string name="catch_take_photo">फोटो काढा</string>
+    <string name="catch_choose_photo">फोटो निवडा</string>
+    <string name="catch_remove_photo">फोटो काढून टाका</string>
+    <string name="catch_photos_stay_on_device">फोटो याच डिव्हाइसवर राहतात.</string>
+    <string name="catch_species">प्रजाती</string>
+    <string name="catch_not_set">सेट नाही</string>
+    <string name="catch_length">लांबी</string>
+    <string name="catch_weight">वजन</string>
+    <string name="catch_bait">आमिष</string>
+    <string name="catch_optional">पर्यायी</string>
+    <string name="catch_released">सोडून दिला</string>
+    <string name="catch_note">टीप</string>
+    <string name="catch_add_where_i_am">मी जिथे आहे ते जोडा</string>
+    <string name="catch_locating">तुमचे स्थान शोधत आहे…</string>
+    <string name="catch_no_precise_position">अचूक स्थान नाही. मोकळ्या जागेत पुन्हा प्रयत्न करा.</string>
+    <string name="catch_remove_place">ठिकाण काढा</string>
+    <string name="catch_place_saved">ठिकाण जतन केले</string>
+    <string name="catch_at_the_spot">स्पॉटवर</string>
+    <string name="catch_from_the_spot">स्पॉटपासून %1$s</string>
+    <string name="catch_location_denied">जिथे झेल पकडला तिथे चिन्हांकित करण्यासाठी सेटिंग्जमध्ये स्थानाला परवानगी द्या. अ‍ॅप त्याशिवायही चालते.</string>
+</resources>

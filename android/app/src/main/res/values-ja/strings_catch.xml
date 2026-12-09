@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">写真付きの魚</string>
+    <string name="catch_add_details">詳細を追加</string>
+    <string name="catch_new_catch">新しい釣果</string>
+    <string name="catch_title">釣果</string>
+    <string name="catch_remove_details">詳細を削除</string>
+    <string name="catch_remove_details_message">魚は釣行の数に残ります。</string>
+    <string name="catch_no_photo_yet">まだ写真はありません</string>
+    <string name="catch_take_photo">写真を撮る</string>
+    <string name="catch_choose_photo">写真を選ぶ</string>
+    <string name="catch_remove_photo">写真を削除</string>
+    <string name="catch_photos_stay_on_device">写真はこのデバイスにのみ保存されます。</string>
+    <string name="catch_species">魚種</string>
+    <string name="catch_not_set">未設定</string>
+    <string name="catch_length">全長</string>
+    <string name="catch_weight">重さ</string>
+    <string name="catch_bait">エサ・ルアー</string>
+    <string name="catch_optional">任意</string>
+    <string name="catch_released">リリース</string>
+    <string name="catch_note">メモ</string>
+    <string name="catch_add_where_i_am">現在地を追加</string>
+    <string name="catch_locating">現在地を取得中…</string>
+    <string name="catch_no_precise_position">正確な位置がありません。開けた場所でもう一度お試しください。</string>
+    <string name="catch_remove_place">場所を削除</string>
+    <string name="catch_place_saved">場所を保存しました</string>
+    <string name="catch_at_the_spot">ポイントで</string>
+    <string name="catch_from_the_spot">ポイントから%1$s</string>
+    <string name="catch_location_denied">釣った場所に記録するには、設定で位置情報を許可してください。許可しなくてもアプリは使えます。</string>
+</resources>

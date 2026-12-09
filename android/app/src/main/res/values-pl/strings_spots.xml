@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Edytuj łowisko</string>
+    <string name="spot_edit_done">Gotowe</string>
+    <string name="spot_edit_delete">Usuń łowisko</string>
+    <string name="spot_edit_delete_confirm">Usunąć to łowisko?</string>
+    <string name="spot_edit_trips_stay">Jego wyprawy zostaną w dzienniku.</string>
+    <string name="spot_edit_move">Przenieś na celownik</string>
+    <string name="spot_edit_move_note">Przenosi łowisko na celownik na środku mapy. Najpierw przesuń tam mapę.</string>
+</resources>

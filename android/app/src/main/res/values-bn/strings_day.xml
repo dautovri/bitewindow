@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">ঘণ্টায় ঘণ্টায়</string>
+    <string name="day_gusts">দমকা</string>
+    <string name="day_gusts_x">দমকা %1$s %2$s</string>
+    <string name="day_chance_precip_x">বৃষ্টি বা তুষারের সম্ভাবনা %1$s</string>
+    <string name="day_solunar_times">সোলুনার সময়</string>
+    <string name="day_moon_overhead">চাঁদ মাথার উপরে</string>
+    <string name="day_moon_underfoot">চাঁদ পায়ের নিচে</string>
+    <string name="day_moonrise">চন্দ্রোদয়</string>
+    <string name="day_moonset">চন্দ্রাস্ত</string>
+    <string name="day_new_moon">অমাবস্যা</string>
+    <string name="day_waxing_crescent">বর্ধমান অর্ধচন্দ্র</string>
+    <string name="day_first_quarter">প্রথম চতুর্থাংশ</string>
+    <string name="day_waxing_gibbous">বর্ধমান কুঁজো চাঁদ</string>
+    <string name="day_full_moon">পূর্ণিমা</string>
+    <string name="day_waning_gibbous">ক্ষয়িষ্ণু কুঁজো চাঁদ</string>
+    <string name="day_last_quarter">শেষ চতুর্থাংশ</string>
+    <string name="day_waning_crescent">ক্ষয়িষ্ণু অর্ধচন্দ্র</string>
+    <string name="day_no_moon_events">এই দিনে চাঁদের কোনো ঘটনা নেই।</string>
+    <string name="day_solunar_explainer">প্রধান সময়: চাঁদ মাথার উপরে বা পায়ের নিচে থাকার আশেপাশে দুই ঘণ্টা। গৌণ সময়: চন্দ্রোদয় ও চন্দ্রাস্তের আশেপাশে এক ঘণ্টা।</string>
+    <string name="day_major">প্রধান</string>
+    <string name="day_minor">গৌণ</string>
+    <string name="day_now">এখন</string>
+    <string name="day_rising">বাড়ছে</string>
+    <string name="day_falling">কমছে</string>
+    <string name="day_high_water_at">%1$s সময়ে জোয়ার · %2$s</string>
+    <string name="day_low_water_at">%1$s সময়ে ভাটা · %2$s</string>
+    <string name="day_spring_tides">ভরা জোয়ার: প্রবল স্রোত</string>
+    <string name="day_neap_tides">মরা জোয়ার: দুর্বল স্রোত</string>
+    <string name="day_unlock_tide_curve">জোয়ারের বক্ররেখা আনলক করুন</string>
+    <string name="day_high">জোয়ার</string>
+    <string name="day_low">ভাটা</string>
+    <string name="day_tide_curve_a11y">সারাদিনের জোয়ারের উচ্চতা</string>
+    <string name="day_helps">অনুকূল</string>
+    <string name="day_hurts">প্রতিকূল</string>
+</resources>

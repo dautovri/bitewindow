@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">جگہ میں ترمیم کریں</string>
+    <string name="spot_edit_done">ہو گیا</string>
+    <string name="spot_edit_delete">جگہ حذف کریں</string>
+    <string name="spot_edit_delete_confirm">کیا یہ جگہ حذف کرنی ہے؟</string>
+    <string name="spot_edit_trips_stay">اس کے سفر لاگ میں رہیں گے۔</string>
+    <string name="spot_edit_move">کراس ہیئر پر لے جائیں</string>
+    <string name="spot_edit_move_note">جگہ کو نقشے کے بیچ والے کراس ہیئر پر لے جاتا ہے۔ پہلے نقشے کو وہاں کھسکائیں۔</string>
+</resources>

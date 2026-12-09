@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Hal fotóval</string>
+    <string name="catch_add_details">Részletek hozzáadása</string>
+    <string name="catch_new_catch">Új fogás</string>
+    <string name="catch_title">Fogás</string>
+    <string name="catch_remove_details">Részletek törlése</string>
+    <string name="catch_remove_details_message">A hal továbbra is számít a túrában.</string>
+    <string name="catch_no_photo_yet">Még nincs fotó</string>
+    <string name="catch_take_photo">Fotó készítése</string>
+    <string name="catch_choose_photo">Fotó választása</string>
+    <string name="catch_remove_photo">Fotó törlése</string>
+    <string name="catch_photos_stay_on_device">A fotók ezen az eszközön maradnak.</string>
+    <string name="catch_species">Faj</string>
+    <string name="catch_not_set">Nincs megadva</string>
+    <string name="catch_length">Hossz</string>
+    <string name="catch_weight">Súly</string>
+    <string name="catch_bait">Csali</string>
+    <string name="catch_optional">Nem kötelező</string>
+    <string name="catch_released">Visszaengedve</string>
+    <string name="catch_note">Jegyzet</string>
+    <string name="catch_add_where_i_am">Hol vagyok hozzáadása</string>
+    <string name="catch_locating">Pozíció keresése…</string>
+    <string name="catch_no_precise_position">Nincs pontos pozíció. Próbáld újra szabad ég alatt.</string>
+    <string name="catch_remove_place">Hely törlése</string>
+    <string name="catch_place_saved">Hely mentve</string>
+    <string name="catch_at_the_spot">A helyen</string>
+    <string name="catch_from_the_spot">%1$s a helytől</string>
+    <string name="catch_location_denied">Engedélyezd a helymeghatározást a Beállításokban, hogy a fogást oda jelöld, ahol fogtad. Az app nélküle is működik.</string>
+</resources>

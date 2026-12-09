@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Uredi mesto</string>
+    <string name="spot_edit_done">Končano</string>
+    <string name="spot_edit_delete">Izbriši mesto</string>
+    <string name="spot_edit_delete_confirm">Želite izbrisati to mesto?</string>
+    <string name="spot_edit_trips_stay">Njegovi izleti ostanejo v dnevniku.</string>
+    <string name="spot_edit_move">Premakni na merek</string>
+    <string name="spot_edit_move_note">Premakne mesto na merek na sredini zemljevida. Najprej premaknite zemljevid tja.</string>
+</resources>

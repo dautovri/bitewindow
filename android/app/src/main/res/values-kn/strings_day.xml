@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">ಗಂಟೆಗೊಮ್ಮೆ</string>
+    <string name="day_gusts">ರಭಸ</string>
+    <string name="day_gusts_x">ರಭಸ %1$s %2$s</string>
+    <string name="day_chance_precip_x">ಮಳೆ ಅಥವಾ ಹಿಮದ ಸಾಧ್ಯತೆ %1$s</string>
+    <string name="day_solunar_times">ಸೊಲುನಾರ್ ಸಮಯಗಳು</string>
+    <string name="day_moon_overhead">ಚಂದ್ರ ನೆತ್ತಿಯ ಮೇಲೆ</string>
+    <string name="day_moon_underfoot">ಚಂದ್ರ ಪಾದದ ಕೆಳಗೆ</string>
+    <string name="day_moonrise">ಚಂದ್ರೋದಯ</string>
+    <string name="day_moonset">ಚಂದ್ರಾಸ್ತ</string>
+    <string name="day_new_moon">ಅಮಾವಾಸ್ಯೆ</string>
+    <string name="day_waxing_crescent">ಬೆಳೆಯುವ ಬಿದಿಗೆ</string>
+    <string name="day_first_quarter">ಮೊದಲ ಪಾದ</string>
+    <string name="day_waxing_gibbous">ಬೆಳೆಯುವ ಚಂದ್ರ</string>
+    <string name="day_full_moon">ಹುಣ್ಣಿಮೆ</string>
+    <string name="day_waning_gibbous">ಕ್ಷೀಣಿಸುವ ಚಂದ್ರ</string>
+    <string name="day_last_quarter">ಕೊನೆಯ ಪಾದ</string>
+    <string name="day_waning_crescent">ಕ್ಷೀಣಿಸುವ ಬಿದಿಗೆ</string>
+    <string name="day_no_moon_events">ಈ ದಿನ ಚಂದ್ರನ ಘಟನೆಗಳಿಲ್ಲ.</string>
+    <string name="day_solunar_explainer">ಪ್ರಮುಖ ಅವಧಿಗಳು: ಚಂದ್ರ ನೆತ್ತಿಯ ಮೇಲೆ ಅಥವಾ ಪಾದದ ಕೆಳಗೆ ಇರುವ ಸುತ್ತ ಎರಡು ಗಂಟೆ. ಸಣ್ಣ ಅವಧಿಗಳು: ಚಂದ್ರೋದಯ ಮತ್ತು ಚಂದ್ರಾಸ್ತದ ಸುತ್ತ ಒಂದು ಗಂಟೆ.</string>
+    <string name="day_major">ಪ್ರಮುಖ</string>
+    <string name="day_minor">ಸಣ್ಣ</string>
+    <string name="day_now">ಈಗ</string>
+    <string name="day_rising">ಏರುತ್ತಿದೆ</string>
+    <string name="day_falling">ಇಳಿಯುತ್ತಿದೆ</string>
+    <string name="day_high_water_at">ಭರತ %1$s ಕ್ಕೆ · %2$s</string>
+    <string name="day_low_water_at">ಇಳಿತ %1$s ಕ್ಕೆ · %2$s</string>
+    <string name="day_spring_tides">ಹುಣ್ಣಿಮೆ ಉಬ್ಬರ: ಬಲವಾದ ಹರಿವು</string>
+    <string name="day_neap_tides">ಕಿರು ಉಬ್ಬರ: ದುರ್ಬಲ ಹರಿವು</string>
+    <string name="day_unlock_tide_curve">ಉಬ್ಬರ ವಕ್ರರೇಖೆ ಅನ್‌ಲಾಕ್ ಮಾಡಿ</string>
+    <string name="day_high">ಭರತ</string>
+    <string name="day_low">ಇಳಿತ</string>
+    <string name="day_tide_curve_a11y">ದಿನವಿಡೀ ಉಬ್ಬರದ ಎತ್ತರ</string>
+    <string name="day_helps">ಅನುಕೂಲ</string>
+    <string name="day_hurts">ಪ್ರತಿಕೂಲ</string>
+</resources>

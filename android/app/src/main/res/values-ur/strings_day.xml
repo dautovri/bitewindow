@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">گھنٹہ بہ گھنٹہ</string>
+    <string name="day_gusts">جھونکے</string>
+    <string name="day_gusts_x">جھونکے %1$s %2$s</string>
+    <string name="day_chance_precip_x">بارش یا برف کا امکان %1$s</string>
+    <string name="day_solunar_times">سولونر اوقات</string>
+    <string name="day_moon_overhead">چاند سر کے اوپر</string>
+    <string name="day_moon_underfoot">چاند پاؤں کے نیچے</string>
+    <string name="day_moonrise">طلوع قمر</string>
+    <string name="day_moonset">غروب قمر</string>
+    <string name="day_new_moon">نیا چاند</string>
+    <string name="day_waxing_crescent">بڑھتا ہلال</string>
+    <string name="day_first_quarter">پہلی چوتھائی</string>
+    <string name="day_waxing_gibbous">بڑھتا چاند</string>
+    <string name="day_full_moon">پورا چاند</string>
+    <string name="day_waning_gibbous">گھٹتا چاند</string>
+    <string name="day_last_quarter">آخری چوتھائی</string>
+    <string name="day_waning_crescent">گھٹتا ہلال</string>
+    <string name="day_no_moon_events">اس دن چاند کے کوئی واقعات نہیں۔</string>
+    <string name="day_solunar_explainer">بڑے ادوار: چاند کے سر کے اوپر یا پاؤں کے نیچے ہونے کے گرد دو گھنٹے۔ چھوٹے ادوار: طلوع اور غروب قمر کے گرد ایک گھنٹہ۔</string>
+    <string name="day_major">بڑا</string>
+    <string name="day_minor">چھوٹا</string>
+    <string name="day_now">ابھی</string>
+    <string name="day_rising">چڑھ رہا ہے</string>
+    <string name="day_falling">اتر رہا ہے</string>
+    <string name="day_high_water_at">مد %1$s · %2$s</string>
+    <string name="day_low_water_at">جزر %1$s · %2$s</string>
+    <string name="day_spring_tides">بڑا جوار: تیز بہاؤ</string>
+    <string name="day_neap_tides">چھوٹا جوار: کمزور بہاؤ</string>
+    <string name="day_unlock_tide_curve">جوار کا منحنی کھولیں</string>
+    <string name="day_high">مد</string>
+    <string name="day_low">جزر</string>
+    <string name="day_tide_curve_a11y">دن بھر مدوجزر کی اونچائی</string>
+    <string name="day_helps">مددگار</string>
+    <string name="day_hurts">نقصان دہ</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">แก้ไขจุดตกปลา</string>
+    <string name="spot_edit_done">เสร็จ</string>
+    <string name="spot_edit_delete">ลบจุดตกปลา</string>
+    <string name="spot_edit_delete_confirm">ลบจุดตกปลานี้หรือไม่</string>
+    <string name="spot_edit_trips_stay">ทริปของจุดนี้ยังอยู่ในบันทึก</string>
+    <string name="spot_edit_move">ย้ายไปที่เป้าเล็ง</string>
+    <string name="spot_edit_move_note">ย้ายจุดไปที่เป้าเล็งกลางแผนที่ เลื่อนแผนที่ไปที่นั่นก่อน</string>
+</resources>

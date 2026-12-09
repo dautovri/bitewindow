@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">સ્થળ સંપાદિત કરો</string>
+    <string name="spot_edit_done">થઈ ગયું</string>
+    <string name="spot_edit_delete">સ્થળ કાઢી નાખો</string>
+    <string name="spot_edit_delete_confirm">આ સ્થળ કાઢી નાખવું છે?</string>
+    <string name="spot_edit_trips_stay">તેની ટ્રિપ્સ લૉગમાં રહેશે.</string>
+    <string name="spot_edit_move">ક્રોસહેર પર ખસેડો</string>
+    <string name="spot_edit_move_note">સ્થળને નકશાની વચ્ચેના ક્રોસહેર પર ખસેડે છે. પહેલાં નકશો ત્યાં ખસેડો.</string>
+</resources>

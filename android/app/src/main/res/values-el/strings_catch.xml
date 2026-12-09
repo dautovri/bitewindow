@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Ψάρι με φωτογραφία</string>
+    <string name="catch_add_details">Προσθήκη λεπτομερειών</string>
+    <string name="catch_new_catch">Νέα ψαριά</string>
+    <string name="catch_title">Ψαριά</string>
+    <string name="catch_remove_details">Αφαίρεση λεπτομερειών</string>
+    <string name="catch_remove_details_message">Το ψάρι μετράει ακόμη στην εξόρμηση.</string>
+    <string name="catch_no_photo_yet">Καμία φωτογραφία ακόμη</string>
+    <string name="catch_take_photo">Λήψη φωτογραφίας</string>
+    <string name="catch_choose_photo">Επιλογή φωτογραφίας</string>
+    <string name="catch_remove_photo">Αφαίρεση φωτογραφίας</string>
+    <string name="catch_photos_stay_on_device">Οι φωτογραφίες μένουν σε αυτή τη συσκευή.</string>
+    <string name="catch_species">Είδος</string>
+    <string name="catch_not_set">Δεν ορίστηκε</string>
+    <string name="catch_length">Μήκος</string>
+    <string name="catch_weight">Βάρος</string>
+    <string name="catch_bait">Δόλωμα</string>
+    <string name="catch_optional">Προαιρετικό</string>
+    <string name="catch_released">Απελευθερώθηκε</string>
+    <string name="catch_note">Σημείωση</string>
+    <string name="catch_add_where_i_am">Προσθήκη θέσης μου</string>
+    <string name="catch_locating">Αναζήτηση θέσης…</string>
+    <string name="catch_no_precise_position">Καμία ακριβής θέση. Δοκιμάστε ξανά σε ανοιχτό χώρο.</string>
+    <string name="catch_remove_place">Αφαίρεση τοποθεσίας</string>
+    <string name="catch_place_saved">Η τοποθεσία αποθηκεύτηκε</string>
+    <string name="catch_at_the_spot">Στο σημείο</string>
+    <string name="catch_from_the_spot">%1$s από το σημείο</string>
+    <string name="catch_location_denied">Επιτρέψτε την τοποθεσία στις Ρυθμίσεις για να σημειώνετε μια ψαριά εκεί που την πιάσατε. Η εφαρμογή λειτουργεί και χωρίς αυτήν.</string>
+</resources>

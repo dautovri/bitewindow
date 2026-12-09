@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">逐時</string>
+    <string name="day_gusts">陣風</string>
+    <string name="day_gusts_x">陣風 %1$s %2$s</string>
+    <string name="day_chance_precip_x">雨雪機率 %1$s</string>
+    <string name="day_solunar_times">日月時段</string>
+    <string name="day_moon_overhead">月亮中天</string>
+    <string name="day_moon_underfoot">月亮下中天</string>
+    <string name="day_moonrise">月出</string>
+    <string name="day_moonset">月落</string>
+    <string name="day_new_moon">新月</string>
+    <string name="day_waxing_crescent">眉月</string>
+    <string name="day_first_quarter">上弦月</string>
+    <string name="day_waxing_gibbous">盈凸月</string>
+    <string name="day_full_moon">滿月</string>
+    <string name="day_waning_gibbous">虧凸月</string>
+    <string name="day_last_quarter">下弦月</string>
+    <string name="day_waning_crescent">殘月</string>
+    <string name="day_no_moon_events">這一天沒有月相事件。</string>
+    <string name="day_solunar_explainer">主要時段：月亮中天或下中天前後兩小時。次要時段：月出和月落前後一小時。</string>
+    <string name="day_major">主要</string>
+    <string name="day_minor">次要</string>
+    <string name="day_now">現在</string>
+    <string name="day_rising">漲潮</string>
+    <string name="day_falling">退潮</string>
+    <string name="day_high_water_at">滿潮 %1$s · %2$s</string>
+    <string name="day_low_water_at">乾潮 %1$s · %2$s</string>
+    <string name="day_spring_tides">大潮：水流強</string>
+    <string name="day_neap_tides">小潮：水流弱</string>
+    <string name="day_unlock_tide_curve">解鎖潮汐曲線</string>
+    <string name="day_high">滿潮</string>
+    <string name="day_low">乾潮</string>
+    <string name="day_tide_curve_a11y">全天潮高</string>
+    <string name="day_helps">有利</string>
+    <string name="day_hurts">不利</string>
+</resources>

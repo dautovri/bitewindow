@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">编辑钓点</string>
+    <string name="spot_edit_done">完成</string>
+    <string name="spot_edit_delete">删除钓点</string>
+    <string name="spot_edit_delete_confirm">删除此钓点？</string>
+    <string name="spot_edit_trips_stay">它的出钓记录会保留在日志中。</string>
+    <string name="spot_edit_move">移到十字准星</string>
+    <string name="spot_edit_move_note">将钓点移到地图中央的十字准星处。请先把地图移到那里。</string>
+</resources>

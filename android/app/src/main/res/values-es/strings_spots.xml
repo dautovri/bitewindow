@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Editar lugar</string>
+    <string name="spot_edit_done">Hecho</string>
+    <string name="spot_edit_delete">Eliminar lugar</string>
+    <string name="spot_edit_delete_confirm">¿Eliminar este lugar?</string>
+    <string name="spot_edit_trips_stay">Sus salidas se quedan en el registro.</string>
+    <string name="spot_edit_move">Mover a la mira</string>
+    <string name="spot_edit_move_note">Mueve el lugar a la mira del centro del mapa. Primero desplaza el mapa hasta allí.</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Vis met foto</string>
+    <string name="catch_add_details">Details toevoegen</string>
+    <string name="catch_new_catch">Nieuwe vangst</string>
+    <string name="catch_title">Vangst</string>
+    <string name="catch_remove_details">Details verwijderen</string>
+    <string name="catch_remove_details_message">De vis blijft meegeteld in de trip.</string>
+    <string name="catch_no_photo_yet">Nog geen foto</string>
+    <string name="catch_take_photo">Foto maken</string>
+    <string name="catch_choose_photo">Foto kiezen</string>
+    <string name="catch_remove_photo">Foto verwijderen</string>
+    <string name="catch_photos_stay_on_device">Foto’s blijven op dit apparaat.</string>
+    <string name="catch_species">Soort</string>
+    <string name="catch_not_set">Niet ingesteld</string>
+    <string name="catch_length">Lengte</string>
+    <string name="catch_weight">Gewicht</string>
+    <string name="catch_bait">Aas</string>
+    <string name="catch_optional">Optioneel</string>
+    <string name="catch_released">Teruggezet</string>
+    <string name="catch_note">Notitie</string>
+    <string name="catch_add_where_i_am">Mijn locatie toevoegen</string>
+    <string name="catch_locating">Positie zoeken…</string>
+    <string name="catch_no_precise_position">Geen precieze positie. Probeer het opnieuw in de open lucht.</string>
+    <string name="catch_remove_place">Plaats verwijderen</string>
+    <string name="catch_place_saved">Plaats bewaard</string>
+    <string name="catch_at_the_spot">Bij de stek</string>
+    <string name="catch_from_the_spot">%1$s van de stek</string>
+    <string name="catch_location_denied">Sta locatie toe in Instellingen om een vangst te markeren waar je hem ving. De app werkt ook zonder.</string>
+</resources>

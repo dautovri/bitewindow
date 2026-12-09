@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">시간별</string>
+    <string name="day_gusts">돌풍</string>
+    <string name="day_gusts_x">돌풍 %1$s %2$s</string>
+    <string name="day_chance_precip_x">비 또는 눈 확률 %1$s</string>
+    <string name="day_solunar_times">솔루나 시간</string>
+    <string name="day_moon_overhead">달 남중</string>
+    <string name="day_moon_underfoot">달 하중</string>
+    <string name="day_moonrise">월출</string>
+    <string name="day_moonset">월몰</string>
+    <string name="day_new_moon">삭</string>
+    <string name="day_waxing_crescent">초승달</string>
+    <string name="day_first_quarter">상현</string>
+    <string name="day_waxing_gibbous">차오르는 볼록달</string>
+    <string name="day_full_moon">보름달</string>
+    <string name="day_waning_gibbous">기우는 볼록달</string>
+    <string name="day_last_quarter">하현</string>
+    <string name="day_waning_crescent">그믐달</string>
+    <string name="day_no_moon_events">이날은 달 이벤트가 없습니다.</string>
+    <string name="day_solunar_explainer">메이저 시간대: 달 남중 또는 하중 전후 2시간. 마이너 시간대: 월출과 월몰 전후 1시간.</string>
+    <string name="day_major">메이저</string>
+    <string name="day_minor">마이너</string>
+    <string name="day_now">지금</string>
+    <string name="day_rising">들물</string>
+    <string name="day_falling">날물</string>
+    <string name="day_high_water_at">만조 %1$s · %2$s</string>
+    <string name="day_low_water_at">간조 %1$s · %2$s</string>
+    <string name="day_spring_tides">사리: 강한 조류</string>
+    <string name="day_neap_tides">조금: 약한 조류</string>
+    <string name="day_unlock_tide_curve">조석 곡선 잠금 해제</string>
+    <string name="day_high">만조</string>
+    <string name="day_low">간조</string>
+    <string name="day_tide_curve_a11y">하루 동안의 조위</string>
+    <string name="day_helps">도움</string>
+    <string name="day_hurts">불리</string>
+</resources>

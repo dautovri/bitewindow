@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Cá kèm ảnh</string>
+    <string name="catch_add_details">Thêm chi tiết</string>
+    <string name="catch_new_catch">Mẻ cá mới</string>
+    <string name="catch_title">Mẻ cá</string>
+    <string name="catch_remove_details">Xóa chi tiết</string>
+    <string name="catch_remove_details_message">Con cá vẫn được tính trong chuyến đi.</string>
+    <string name="catch_no_photo_yet">Chưa có ảnh</string>
+    <string name="catch_take_photo">Chụp ảnh</string>
+    <string name="catch_choose_photo">Chọn ảnh</string>
+    <string name="catch_remove_photo">Xóa ảnh</string>
+    <string name="catch_photos_stay_on_device">Ảnh chỉ lưu trên thiết bị này.</string>
+    <string name="catch_species">Loài</string>
+    <string name="catch_not_set">Chưa đặt</string>
+    <string name="catch_length">Chiều dài</string>
+    <string name="catch_weight">Cân nặng</string>
+    <string name="catch_bait">Mồi</string>
+    <string name="catch_optional">Tùy chọn</string>
+    <string name="catch_released">Đã thả</string>
+    <string name="catch_note">Ghi chú</string>
+    <string name="catch_add_where_i_am">Thêm vị trí của tôi</string>
+    <string name="catch_locating">Đang tìm vị trí…</string>
+    <string name="catch_no_precise_position">Không có vị trí chính xác. Hãy thử lại ở nơi thoáng.</string>
+    <string name="catch_remove_place">Xóa địa điểm</string>
+    <string name="catch_place_saved">Đã lưu địa điểm</string>
+    <string name="catch_at_the_spot">Tại điểm câu</string>
+    <string name="catch_from_the_spot">Cách điểm câu %1$s</string>
+    <string name="catch_location_denied">Cho phép vị trí trong Cài đặt để ghim mẻ cá nơi bạn câu được. Ứng dụng vẫn hoạt động khi không có vị trí.</string>
+</resources>

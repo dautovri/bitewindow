@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">带照片的鱼</string>
+    <string name="catch_add_details">添加详情</string>
+    <string name="catch_new_catch">新渔获</string>
+    <string name="catch_title">渔获</string>
+    <string name="catch_remove_details">移除详情</string>
+    <string name="catch_remove_details_message">这条鱼仍计入本次出钓。</string>
+    <string name="catch_no_photo_yet">还没有照片</string>
+    <string name="catch_take_photo">拍照</string>
+    <string name="catch_choose_photo">选择照片</string>
+    <string name="catch_remove_photo">移除照片</string>
+    <string name="catch_photos_stay_on_device">照片只保存在本设备上。</string>
+    <string name="catch_species">鱼种</string>
+    <string name="catch_not_set">未设置</string>
+    <string name="catch_length">长度</string>
+    <string name="catch_weight">重量</string>
+    <string name="catch_bait">饵料</string>
+    <string name="catch_optional">可选</string>
+    <string name="catch_released">已放流</string>
+    <string name="catch_note">备注</string>
+    <string name="catch_add_where_i_am">添加我所在的位置</string>
+    <string name="catch_locating">正在获取位置…</string>
+    <string name="catch_no_precise_position">没有精确位置。请到开阔处再试。</string>
+    <string name="catch_remove_place">移除地点</string>
+    <string name="catch_place_saved">地点已保存</string>
+    <string name="catch_at_the_spot">在钓点</string>
+    <string name="catch_from_the_spot">距钓点 %1$s</string>
+    <string name="catch_location_denied">在设置中允许位置，即可在钓到鱼的地方标记渔获。不允许也能使用本应用。</string>
+</resources>

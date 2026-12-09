@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Edita el lloc</string>
+    <string name="spot_edit_done">Fet</string>
+    <string name="spot_edit_delete">Elimina el lloc</string>
+    <string name="spot_edit_delete_confirm">Vols eliminar aquest lloc?</string>
+    <string name="spot_edit_trips_stay">Les seves sortides es queden al registre.</string>
+    <string name="spot_edit_move">Mou al punt de mira</string>
+    <string name="spot_edit_move_note">Mou el lloc al punt de mira del centre del mapa. Primer desplaça el mapa fins allà.</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Fisch mit Foto</string>
+    <string name="catch_add_details">Details hinzufügen</string>
+    <string name="catch_new_catch">Neuer Fang</string>
+    <string name="catch_title">Fang</string>
+    <string name="catch_remove_details">Details entfernen</string>
+    <string name="catch_remove_details_message">Der Fisch bleibt im Ausflug gezählt.</string>
+    <string name="catch_no_photo_yet">Noch kein Foto</string>
+    <string name="catch_take_photo">Foto aufnehmen</string>
+    <string name="catch_choose_photo">Foto auswählen</string>
+    <string name="catch_remove_photo">Foto entfernen</string>
+    <string name="catch_photos_stay_on_device">Fotos bleiben auf diesem Gerät.</string>
+    <string name="catch_species">Art</string>
+    <string name="catch_not_set">Nicht gesetzt</string>
+    <string name="catch_length">Länge</string>
+    <string name="catch_weight">Gewicht</string>
+    <string name="catch_bait">Köder</string>
+    <string name="catch_optional">Optional</string>
+    <string name="catch_released">Zurückgesetzt</string>
+    <string name="catch_note">Notiz</string>
+    <string name="catch_add_where_i_am">Meinen Standort hinzufügen</string>
+    <string name="catch_locating">Position wird gesucht…</string>
+    <string name="catch_no_precise_position">Keine genaue Position. Versuch es im Freien noch einmal.</string>
+    <string name="catch_remove_place">Ort entfernen</string>
+    <string name="catch_place_saved">Ort gespeichert</string>
+    <string name="catch_at_the_spot">Am Spot</string>
+    <string name="catch_from_the_spot">%1$s vom Spot</string>
+    <string name="catch_location_denied">Erlaube den Standort in den Einstellungen, um einen Fang dort zu markieren, wo du ihn gefangen hast. Die App funktioniert auch ohne.</string>
+</resources>

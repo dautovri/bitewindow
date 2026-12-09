@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Saat saat</string>
+    <string name="day_gusts">Hamle</string>
+    <string name="day_gusts_x">Rüzgar hamlesi %1$s %2$s</string>
+    <string name="day_chance_precip_x">Yağmur veya kar olasılığı %1$s</string>
+    <string name="day_solunar_times">Solunar zamanlar</string>
+    <string name="day_moon_overhead">Ay tepede</string>
+    <string name="day_moon_underfoot">Ay ayak altında</string>
+    <string name="day_moonrise">Ay doğuşu</string>
+    <string name="day_moonset">Ay batışı</string>
+    <string name="day_new_moon">Yeni ay</string>
+    <string name="day_waxing_crescent">Büyüyen hilal</string>
+    <string name="day_first_quarter">İlk dördün</string>
+    <string name="day_waxing_gibbous">Büyüyen şişkin ay</string>
+    <string name="day_full_moon">Dolunay</string>
+    <string name="day_waning_gibbous">Küçülen şişkin ay</string>
+    <string name="day_last_quarter">Son dördün</string>
+    <string name="day_waning_crescent">Küçülen hilal</string>
+    <string name="day_no_moon_events">Bu gün ay olayı yok.</string>
+    <string name="day_solunar_explainer">Ana dönemler: ay tepedeyken veya ayak altındayken etrafında iki saat. Küçük dönemler: ay doğuşu ve batışı etrafında bir saat.</string>
+    <string name="day_major">Ana</string>
+    <string name="day_minor">Küçük</string>
+    <string name="day_now">Şimdi</string>
+    <string name="day_rising">Yükseliyor</string>
+    <string name="day_falling">Alçalıyor</string>
+    <string name="day_high_water_at">Yüksek su %1$s · %2$s</string>
+    <string name="day_low_water_at">Alçak su %1$s · %2$s</string>
+    <string name="day_spring_tides">Kuvvetli gelgit: güçlü akıntı</string>
+    <string name="day_neap_tides">Zayıf gelgit: zayıf akıntı</string>
+    <string name="day_unlock_tide_curve">Gelgit eğrisinin kilidini aç</string>
+    <string name="day_high">Yüksek</string>
+    <string name="day_low">Alçak</string>
+    <string name="day_tide_curve_a11y">Gün boyunca gelgit yüksekliği</string>
+    <string name="day_helps">Yardımcı</string>
+    <string name="day_hurts">Zararlı</string>
+</resources>

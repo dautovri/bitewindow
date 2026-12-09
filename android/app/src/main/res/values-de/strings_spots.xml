@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Platz bearbeiten</string>
+    <string name="spot_edit_done">Fertig</string>
+    <string name="spot_edit_delete">Platz löschen</string>
+    <string name="spot_edit_delete_confirm">Diesen Platz löschen?</string>
+    <string name="spot_edit_trips_stay">Seine Ausflüge bleiben im Logbuch.</string>
+    <string name="spot_edit_move">Zum Fadenkreuz verschieben</string>
+    <string name="spot_edit_move_note">Verschiebt den Platz zum Fadenkreuz in der Kartenmitte. Verschiebe die Karte zuerst dorthin.</string>
+</resources>

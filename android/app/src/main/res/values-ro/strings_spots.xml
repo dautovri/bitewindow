@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Editează locul</string>
+    <string name="spot_edit_done">Gata</string>
+    <string name="spot_edit_delete">Șterge locul</string>
+    <string name="spot_edit_delete_confirm">Ștergi acest loc?</string>
+    <string name="spot_edit_trips_stay">Partidele lui rămân în jurnal.</string>
+    <string name="spot_edit_move">Mută la cătare</string>
+    <string name="spot_edit_move_note">Mută locul la cătarea din mijlocul hărții. Mută mai întâi harta acolo.</string>
+</resources>

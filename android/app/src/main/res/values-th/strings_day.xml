@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">รายชั่วโมง</string>
+    <string name="day_gusts">ลมกระโชก</string>
+    <string name="day_gusts_x">ลมกระโชก %1$s %2$s</string>
+    <string name="day_chance_precip_x">โอกาสฝนหรือหิมะ %1$s</string>
+    <string name="day_solunar_times">เวลาโซลูนาร์</string>
+    <string name="day_moon_overhead">ดวงจันทร์เหนือศีรษะ</string>
+    <string name="day_moon_underfoot">ดวงจันทร์ใต้เท้า</string>
+    <string name="day_moonrise">ดวงจันทร์ขึ้น</string>
+    <string name="day_moonset">ดวงจันทร์ตก</string>
+    <string name="day_new_moon">จันทร์ดับ</string>
+    <string name="day_waxing_crescent">ข้างขึ้นเสี้ยว</string>
+    <string name="day_first_quarter">ขึ้นครึ่งดวง</string>
+    <string name="day_waxing_gibbous">ข้างขึ้นค่อนดวง</string>
+    <string name="day_full_moon">จันทร์เต็มดวง</string>
+    <string name="day_waning_gibbous">ข้างแรมค่อนดวง</string>
+    <string name="day_last_quarter">แรมครึ่งดวง</string>
+    <string name="day_waning_crescent">ข้างแรมเสี้ยว</string>
+    <string name="day_no_moon_events">ไม่มีเหตุการณ์ดวงจันทร์ในวันนี้</string>
+    <string name="day_solunar_explainer">ช่วงหลัก: สองชั่วโมงรอบเวลาที่ดวงจันทร์อยู่เหนือศีรษะหรือใต้เท้า ช่วงรอง: หนึ่งชั่วโมงรอบเวลาดวงจันทร์ขึ้นและตก</string>
+    <string name="day_major">หลัก</string>
+    <string name="day_minor">รอง</string>
+    <string name="day_now">ตอนนี้</string>
+    <string name="day_rising">น้ำขึ้น</string>
+    <string name="day_falling">น้ำลง</string>
+    <string name="day_high_water_at">น้ำขึ้นสูงสุด %1$s · %2$s</string>
+    <string name="day_low_water_at">น้ำลงต่ำสุด %1$s · %2$s</string>
+    <string name="day_spring_tides">น้ำเกิด: กระแสแรง</string>
+    <string name="day_neap_tides">น้ำตาย: กระแสอ่อน</string>
+    <string name="day_unlock_tide_curve">ปลดล็อกกราฟน้ำขึ้นน้ำลง</string>
+    <string name="day_high">สูง</string>
+    <string name="day_low">ต่ำ</string>
+    <string name="day_tide_curve_a11y">ระดับน้ำขึ้นน้ำลงตลอดวัน</string>
+    <string name="day_helps">ส่งผลดี</string>
+    <string name="day_hurts">ส่งผลเสีย</string>
+</resources>

@@ -183,7 +183,10 @@ fun LogScreen(onPaywall: (PaywallContext) -> Unit) {
                 }
             } else {
                 items(finished, key = { it.id }) { trip ->
-                    TripHistoryCard(trip, data.spots.firstOrNull { it.id == trip.spotId }) { app.store.deleteTrip(trip.id) }
+                    TripHistoryCard(trip, data.spots.firstOrNull { it.id == trip.spotId }) {
+                        CatchPhotos.remove(app, trip.details)
+                        app.store.deleteTrip(trip.id)
+                    }
                 }
             }
         }
@@ -237,11 +240,18 @@ private fun ActiveTripCard(trip: Trip, data: StoreData) {
                     CatchButtons(
                         trip.catchCount,
                         onCatch = { app.store.updateTrip(trip.id) { if (it.catchCount < 500) it.withCatch() else it } },
-                        onTakeBack = { app.store.updateTrip(trip.id) { it.withoutLastCatch() } },
+                        onTakeBack = {
+                            app.store.updateTrip(trip.id) { it.withoutLastCatch() }
+                            // A fish taken back takes its details and photo with it.
+                            CatchPhotos.removeDropped(context, trip, app.store.data.value.trips.firstOrNull { it.id == trip.id })
+                        },
                     )
                     trip.completeCatchTimes?.takeIf { it.isNotEmpty() }?.let { CatchTimesLine(it, zone) }
                 }
             }
+            CatchStrip(trip, spot, newestFirst = true,
+                onSave = { detail -> app.store.updateTrip(trip.id) { it.withCatchDetail(detail) } },
+                onRemove = { detail -> CatchPhotos.remove(context, detail.id); app.store.updateTrip(trip.id) { it.withoutCatchDetail(detail.id) } })
             PlannedQuestion(trip.planned) { answer -> app.store.updateTrip(trip.id) { it.copy(planned = answer) } }
             // Secondary and set apart, so a bumped thumb never ends the trip.
             OutlinedButton(
@@ -494,6 +504,7 @@ private fun TripHistoryCard(trip: Trip, spot: Spot?, onDelete: () -> Unit) {
                     )
                 },
         ) {
+          Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     Text(spot?.name ?: stringResource(R.string.no_spot), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold, color = colors.primaryText)
@@ -537,6 +548,12 @@ private fun TripHistoryCard(trip: Trip, spot: Spot?, onDelete: () -> Unit) {
                     }
                 }
             }
+            if (trip.catchCount > 0) {
+                CatchStrip(trip, spot, newestFirst = false,
+                    onSave = { detail -> app.store.updateTrip(trip.id) { it.withCatchDetail(detail) } },
+                    onRemove = { detail -> CatchPhotos.remove(context, detail.id); app.store.updateTrip(trip.id) { it.withoutCatchDetail(detail.id) } })
+            }
+          }
         }
         DropdownMenu(menu, { menu = false }) {
             DropdownMenuItem(text = { Text(delete) }, leadingIcon = { Icon(Icons.Filled.Delete, null) }, onClick = { menu = false; onDelete() })

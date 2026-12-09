@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">ఫోటోతో చేప</string>
+    <string name="catch_add_details">వివరాలు జోడించండి</string>
+    <string name="catch_new_catch">కొత్త పట్టు</string>
+    <string name="catch_title">పట్టు</string>
+    <string name="catch_remove_details">వివరాలు తీసివేయండి</string>
+    <string name="catch_remove_details_message">చేప ట్రిప్‌లో లెక్కలోనే ఉంటుంది.</string>
+    <string name="catch_no_photo_yet">ఇంకా ఫోటో లేదు</string>
+    <string name="catch_take_photo">ఫోటో తీయండి</string>
+    <string name="catch_choose_photo">ఫోటో ఎంచుకోండి</string>
+    <string name="catch_remove_photo">ఫోటో తీసివేయండి</string>
+    <string name="catch_photos_stay_on_device">ఫోటోలు ఈ పరికరంలోనే ఉంటాయి.</string>
+    <string name="catch_species">జాతి</string>
+    <string name="catch_not_set">సెట్ చేయలేదు</string>
+    <string name="catch_length">పొడవు</string>
+    <string name="catch_weight">బరువు</string>
+    <string name="catch_bait">ఎర</string>
+    <string name="catch_optional">ఐచ్ఛికం</string>
+    <string name="catch_released">వదిలేశారు</string>
+    <string name="catch_note">గమనిక</string>
+    <string name="catch_add_where_i_am">నేనున్న చోటు జోడించండి</string>
+    <string name="catch_locating">మీ స్థానం కనుగొంటోంది…</string>
+    <string name="catch_no_precise_position">ఖచ్చితమైన స్థానం లేదు. బహిరంగ ప్రదేశంలో మళ్లీ ప్రయత్నించండి.</string>
+    <string name="catch_remove_place">స్థలం తీసివేయండి</string>
+    <string name="catch_place_saved">స్థలం సేవ్ అయింది</string>
+    <string name="catch_at_the_spot">స్పాట్ వద్ద</string>
+    <string name="catch_from_the_spot">స్పాట్ నుండి %1$s</string>
+    <string name="catch_location_denied">పట్టిన చోట గుర్తించడానికి సెట్టింగ్‌లలో లొకేషన్ అనుమతించండి. యాప్ అది లేకుండానూ పనిచేస్తుంది.</string>
+</resources>

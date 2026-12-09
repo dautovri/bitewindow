@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Editar local</string>
+    <string name="spot_edit_done">OK</string>
+    <string name="spot_edit_delete">Apagar local</string>
+    <string name="spot_edit_delete_confirm">Apagar este local?</string>
+    <string name="spot_edit_trips_stay">As saídas dele ficam no registo.</string>
+    <string name="spot_edit_move">Mover para a mira</string>
+    <string name="spot_edit_move_note">Move o local para a mira no centro do mapa. Arraste primeiro o mapa até lá.</string>
+</resources>

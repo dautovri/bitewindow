@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">דג עם תמונה</string>
+    <string name="catch_add_details">הוספת פרטים</string>
+    <string name="catch_new_catch">שלל חדש</string>
+    <string name="catch_title">שלל</string>
+    <string name="catch_remove_details">הסרת פרטים</string>
+    <string name="catch_remove_details_message">הדג נשאר בספירה של הטיול.</string>
+    <string name="catch_no_photo_yet">אין תמונה עדיין</string>
+    <string name="catch_take_photo">צילום תמונה</string>
+    <string name="catch_choose_photo">בחירת תמונה</string>
+    <string name="catch_remove_photo">הסרת תמונה</string>
+    <string name="catch_photos_stay_on_device">התמונות נשארות במכשיר הזה.</string>
+    <string name="catch_species">מין</string>
+    <string name="catch_not_set">לא נקבע</string>
+    <string name="catch_length">אורך</string>
+    <string name="catch_weight">משקל</string>
+    <string name="catch_bait">פיתיון</string>
+    <string name="catch_optional">אופציונלי</string>
+    <string name="catch_released">שוחרר</string>
+    <string name="catch_note">הערה</string>
+    <string name="catch_add_where_i_am">הוספת המיקום שלי</string>
+    <string name="catch_locating">מאתר מיקום…</string>
+    <string name="catch_no_precise_position">אין מיקום מדויק. נסו שוב בשטח פתוח.</string>
+    <string name="catch_remove_place">הסרת מקום</string>
+    <string name="catch_place_saved">המקום נשמר</string>
+    <string name="catch_at_the_spot">בנקודה</string>
+    <string name="catch_from_the_spot">%1$s מהנקודה</string>
+    <string name="catch_location_denied">אפשרו מיקום בהגדרות כדי לסמן שלל במקום שבו תפסתם אותו. האפליקציה עובדת גם בלעדיו.</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Ikan dengan foto</string>
+    <string name="catch_add_details">Tambah butiran</string>
+    <string name="catch_new_catch">Tangkapan baharu</string>
+    <string name="catch_title">Tangkapan</string>
+    <string name="catch_remove_details">Buang butiran</string>
+    <string name="catch_remove_details_message">Ikan tetap dikira dalam trip.</string>
+    <string name="catch_no_photo_yet">Belum ada foto</string>
+    <string name="catch_take_photo">Ambil foto</string>
+    <string name="catch_choose_photo">Pilih foto</string>
+    <string name="catch_remove_photo">Buang foto</string>
+    <string name="catch_photos_stay_on_device">Foto kekal pada peranti ini.</string>
+    <string name="catch_species">Spesies</string>
+    <string name="catch_not_set">Tidak ditetapkan</string>
+    <string name="catch_length">Panjang</string>
+    <string name="catch_weight">Berat</string>
+    <string name="catch_bait">Umpan</string>
+    <string name="catch_optional">Pilihan</string>
+    <string name="catch_released">Dilepaskan</string>
+    <string name="catch_note">Nota</string>
+    <string name="catch_add_where_i_am">Tambah lokasi saya</string>
+    <string name="catch_locating">Mencari kedudukan anda…</string>
+    <string name="catch_no_precise_position">Tiada kedudukan tepat. Cuba lagi di kawasan terbuka.</string>
+    <string name="catch_remove_place">Buang tempat</string>
+    <string name="catch_place_saved">Tempat disimpan</string>
+    <string name="catch_at_the_spot">Di lubuk</string>
+    <string name="catch_from_the_spot">%1$s dari lubuk</string>
+    <string name="catch_location_denied">Benarkan lokasi dalam Tetapan untuk menanda tangkapan di tempat anda menangkapnya. Apl berfungsi tanpanya.</string>
+</resources>

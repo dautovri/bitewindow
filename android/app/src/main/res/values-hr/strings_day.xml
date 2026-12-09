@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Sat po sat</string>
+    <string name="day_gusts">Udari</string>
+    <string name="day_gusts_x">Udari %1$s %2$s</string>
+    <string name="day_chance_precip_x">Vjerojatnost kiše ili snijega %1$s</string>
+    <string name="day_solunar_times">Solunarna vremena</string>
+    <string name="day_moon_overhead">Mjesec u zenitu</string>
+    <string name="day_moon_underfoot">Mjesec u nadiru</string>
+    <string name="day_moonrise">Izlazak mjeseca</string>
+    <string name="day_moonset">Zalazak mjeseca</string>
+    <string name="day_new_moon">Mlađak</string>
+    <string name="day_waxing_crescent">Rastući srp</string>
+    <string name="day_first_quarter">Prva četvrt</string>
+    <string name="day_waxing_gibbous">Rastući mjesec</string>
+    <string name="day_full_moon">Uštap</string>
+    <string name="day_waning_gibbous">Opadajući mjesec</string>
+    <string name="day_last_quarter">Zadnja četvrt</string>
+    <string name="day_waning_crescent">Opadajući srp</string>
+    <string name="day_no_moon_events">Nema mjesečevih događaja ovog dana.</string>
+    <string name="day_solunar_explainer">Glavna razdoblja: dva sata oko mjeseca u zenitu ili nadiru. Sporedna razdoblja: sat oko izlaska i zalaska mjeseca.</string>
+    <string name="day_major">Glavno</string>
+    <string name="day_minor">Sporedno</string>
+    <string name="day_now">Sada</string>
+    <string name="day_rising">Raste</string>
+    <string name="day_falling">Opada</string>
+    <string name="day_high_water_at">Plima u %1$s · %2$s</string>
+    <string name="day_low_water_at">Oseka u %1$s · %2$s</string>
+    <string name="day_spring_tides">Živa morska mijena: jaka struja</string>
+    <string name="day_neap_tides">Mrtva morska mijena: slaba struja</string>
+    <string name="day_unlock_tide_curve">Otključaj krivulju plime i oseke</string>
+    <string name="day_high">Plima</string>
+    <string name="day_low">Oseka</string>
+    <string name="day_tide_curve_a11y">Visina plime tijekom dana</string>
+    <string name="day_helps">Pomaže</string>
+    <string name="day_hurts">Šteti</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Pește cu fotografie</string>
+    <string name="catch_add_details">Adaugă detalii</string>
+    <string name="catch_new_catch">Captură nouă</string>
+    <string name="catch_title">Captură</string>
+    <string name="catch_remove_details">Elimină detaliile</string>
+    <string name="catch_remove_details_message">Peștele rămâne numărat în ieșire.</string>
+    <string name="catch_no_photo_yet">Încă nicio fotografie</string>
+    <string name="catch_take_photo">Fă o fotografie</string>
+    <string name="catch_choose_photo">Alege o fotografie</string>
+    <string name="catch_remove_photo">Elimină fotografia</string>
+    <string name="catch_photos_stay_on_device">Fotografiile rămân pe acest dispozitiv.</string>
+    <string name="catch_species">Specie</string>
+    <string name="catch_not_set">Nesetată</string>
+    <string name="catch_length">Lungime</string>
+    <string name="catch_weight">Greutate</string>
+    <string name="catch_bait">Momeală</string>
+    <string name="catch_optional">Opțional</string>
+    <string name="catch_released">Eliberat</string>
+    <string name="catch_note">Notă</string>
+    <string name="catch_add_where_i_am">Adaugă unde sunt</string>
+    <string name="catch_locating">Se caută poziția…</string>
+    <string name="catch_no_precise_position">Nicio poziție precisă. Încearcă din nou în aer liber.</string>
+    <string name="catch_remove_place">Elimină locul</string>
+    <string name="catch_place_saved">Loc salvat</string>
+    <string name="catch_at_the_spot">La loc</string>
+    <string name="catch_from_the_spot">La %1$s de loc</string>
+    <string name="catch_location_denied">Permite localizarea în Setări pentru a marca o captură acolo unde ai prins-o. Aplicația funcționează și fără.</string>
+</resources>

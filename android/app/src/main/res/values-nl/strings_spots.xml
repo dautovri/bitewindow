@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Stek bewerken</string>
+    <string name="spot_edit_done">Gereed</string>
+    <string name="spot_edit_delete">Stek verwijderen</string>
+    <string name="spot_edit_delete_confirm">Deze stek verwijderen?</string>
+    <string name="spot_edit_trips_stay">De trips blijven in het logboek.</string>
+    <string name="spot_edit_move">Naar vizier verplaatsen</string>
+    <string name="spot_edit_move_note">Verplaatst de stek naar het vizier midden op de kaart. Schuif de kaart er eerst heen.</string>
+</resources>

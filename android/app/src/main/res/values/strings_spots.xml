@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Edit spot</string>
+    <string name="spot_edit_done">Done</string>
+    <string name="spot_edit_delete">Delete spot</string>
+    <string name="spot_edit_delete_confirm">Delete this spot?</string>
+    <string name="spot_edit_trips_stay">Its trips stay in the Log.</string>
+    <string name="spot_edit_move">Move to crosshair</string>
+    <string name="spot_edit_move_note">Moves the spot to the crosshair in the middle of the map. Pan the map there first.</string>
+</resources>

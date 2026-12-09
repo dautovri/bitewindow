@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">કલાકે કલાકે</string>
+    <string name="day_gusts">ઝાપટાં</string>
+    <string name="day_gusts_x">ઝાપટાં %1$s %2$s</string>
+    <string name="day_chance_precip_x">વરસાદ અથવા બરફની શક્યતા %1$s</string>
+    <string name="day_solunar_times">સોલ્યુનર સમય</string>
+    <string name="day_moon_overhead">ચંદ્ર માથા ઉપર</string>
+    <string name="day_moon_underfoot">ચંદ્ર પગ નીચે</string>
+    <string name="day_moonrise">ચંદ્રોદય</string>
+    <string name="day_moonset">ચંદ્રાસ્ત</string>
+    <string name="day_new_moon">અમાસ</string>
+    <string name="day_waxing_crescent">વધતી બીજ</string>
+    <string name="day_first_quarter">પ્રથમ ચતુર્થાંશ</string>
+    <string name="day_waxing_gibbous">વધતો ચંદ્ર</string>
+    <string name="day_full_moon">પૂનમ</string>
+    <string name="day_waning_gibbous">ઘટતો ચંદ્ર</string>
+    <string name="day_last_quarter">અંતિમ ચતુર્થાંશ</string>
+    <string name="day_waning_crescent">ઘટતી બીજ</string>
+    <string name="day_no_moon_events">આ દિવસે ચંદ્રની કોઈ ઘટના નથી.</string>
+    <string name="day_solunar_explainer">મુખ્ય સમયગાળા: ચંદ્ર માથા ઉપર કે પગ નીચે હોય ત્યારે આસપાસ બે કલાક. ગૌણ સમયગાળા: ચંદ્રોદય અને ચંદ્રાસ્તની આસપાસ એક કલાક.</string>
+    <string name="day_major">મુખ્ય</string>
+    <string name="day_minor">ગૌણ</string>
+    <string name="day_now">હમણાં</string>
+    <string name="day_rising">ચઢી રહી છે</string>
+    <string name="day_falling">ઊતરી રહી છે</string>
+    <string name="day_high_water_at">ભરતી %1$s વાગ્યે · %2$s</string>
+    <string name="day_low_water_at">ઓટ %1$s વાગ્યે · %2$s</string>
+    <string name="day_spring_tides">મોટી ભરતી: મજબૂત પ્રવાહ</string>
+    <string name="day_neap_tides">નાની ભરતી: નબળો પ્રવાહ</string>
+    <string name="day_unlock_tide_curve">ભરતી વળાંક અનલૉક કરો</string>
+    <string name="day_high">ભરતી</string>
+    <string name="day_low">ઓટ</string>
+    <string name="day_tide_curve_a11y">દિવસ દરમિયાન ભરતીની ઊંચાઈ</string>
+    <string name="day_helps">મદદરૂપ</string>
+    <string name="day_hurts">નુકસાનકારક</string>
+</resources>

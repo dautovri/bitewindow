@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">ساعة بساعة</string>
+    <string name="day_gusts">هبّات</string>
+    <string name="day_gusts_x">هبّات %1$s %2$s</string>
+    <string name="day_chance_precip_x">احتمال المطر أو الثلج %1$s</string>
+    <string name="day_solunar_times">أوقات الشمس والقمر</string>
+    <string name="day_moon_overhead">القمر في السمت</string>
+    <string name="day_moon_underfoot">القمر في النظير</string>
+    <string name="day_moonrise">شروق القمر</string>
+    <string name="day_moonset">غروب القمر</string>
+    <string name="day_new_moon">محاق</string>
+    <string name="day_waxing_crescent">هلال متزايد</string>
+    <string name="day_first_quarter">التربيع الأول</string>
+    <string name="day_waxing_gibbous">أحدب متزايد</string>
+    <string name="day_full_moon">بدر</string>
+    <string name="day_waning_gibbous">أحدب متناقص</string>
+    <string name="day_last_quarter">التربيع الأخير</string>
+    <string name="day_waning_crescent">هلال متناقص</string>
+    <string name="day_no_moon_events">لا توجد أحداث قمرية في هذا اليوم.</string>
+    <string name="day_solunar_explainer">الفترات الرئيسية: ساعتان حول وجود القمر في السمت أو النظير. الفترات الثانوية: ساعة حول شروق القمر وغروبه.</string>
+    <string name="day_major">رئيسية</string>
+    <string name="day_minor">ثانوية</string>
+    <string name="day_now">الآن</string>
+    <string name="day_rising">يرتفع</string>
+    <string name="day_falling">ينخفض</string>
+    <string name="day_high_water_at">المد العالي في %1$s · %2$s</string>
+    <string name="day_low_water_at">جزر في %1$s · %2$s</string>
+    <string name="day_spring_tides">مد الربيع: تيار قوي</string>
+    <string name="day_neap_tides">مد المحاق: تيار ضعيف</string>
+    <string name="day_unlock_tide_curve">فتح منحنى المد والجزر</string>
+    <string name="day_high">مد</string>
+    <string name="day_low">جزر</string>
+    <string name="day_tide_curve_a11y">ارتفاع المد على مدار اليوم</string>
+    <string name="day_helps">يساعد</string>
+    <string name="day_hurts">يضر</string>
+</resources>

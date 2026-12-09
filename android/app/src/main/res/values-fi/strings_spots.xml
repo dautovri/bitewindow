@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Muokkaa paikkaa</string>
+    <string name="spot_edit_done">Valmis</string>
+    <string name="spot_edit_delete">Poista paikka</string>
+    <string name="spot_edit_delete_confirm">Poistetaanko tämä paikka?</string>
+    <string name="spot_edit_trips_stay">Sen reissut jäävät lokiin.</string>
+    <string name="spot_edit_move">Siirrä tähtäimeen</string>
+    <string name="spot_edit_move_note">Siirtää paikan kartan keskellä olevaan tähtäimeen. Siirrä kartta ensin sinne.</string>
+</resources>

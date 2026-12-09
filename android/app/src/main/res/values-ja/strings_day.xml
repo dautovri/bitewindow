@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">1時間ごと</string>
+    <string name="day_gusts">突風</string>
+    <string name="day_gusts_x">突風 %1$s %2$s</string>
+    <string name="day_chance_precip_x">雨または雪の確率 %1$s</string>
+    <string name="day_solunar_times">ソーラナータイム</string>
+    <string name="day_moon_overhead">月の南中</string>
+    <string name="day_moon_underfoot">月の北中</string>
+    <string name="day_moonrise">月の出</string>
+    <string name="day_moonset">月の入り</string>
+    <string name="day_new_moon">新月</string>
+    <string name="day_waxing_crescent">三日月</string>
+    <string name="day_first_quarter">上弦</string>
+    <string name="day_waxing_gibbous">十三夜月</string>
+    <string name="day_full_moon">満月</string>
+    <string name="day_waning_gibbous">寝待月</string>
+    <string name="day_last_quarter">下弦</string>
+    <string name="day_waning_crescent">有明月</string>
+    <string name="day_no_moon_events">この日は月のイベントはありません。</string>
+    <string name="day_solunar_explainer">メジャー: 月の南中・北中の前後2時間。マイナー: 月の出・月の入りの前後1時間。</string>
+    <string name="day_major">メジャー</string>
+    <string name="day_minor">マイナー</string>
+    <string name="day_now">現在</string>
+    <string name="day_rising">上げ潮</string>
+    <string name="day_falling">下げ潮</string>
+    <string name="day_high_water_at">満潮 %1$s · %2$s</string>
+    <string name="day_low_water_at">干潮 %1$s · %2$s</string>
+    <string name="day_spring_tides">大潮: 流れが強い</string>
+    <string name="day_neap_tides">小潮: 流れが弱い</string>
+    <string name="day_unlock_tide_curve">潮汐カーブのロックを解除</string>
+    <string name="day_high">満潮</string>
+    <string name="day_low">干潮</string>
+    <string name="day_tide_curve_a11y">1日の潮位変化</string>
+    <string name="day_helps">プラス</string>
+    <string name="day_hurts">マイナス</string>
+</resources>

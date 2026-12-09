@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Riba s fotografijom</string>
+    <string name="catch_add_details">Dodaj pojedinosti</string>
+    <string name="catch_new_catch">Novi ulov</string>
+    <string name="catch_title">Ulov</string>
+    <string name="catch_remove_details">Ukloni pojedinosti</string>
+    <string name="catch_remove_details_message">Riba ostaje uračunata u izlet.</string>
+    <string name="catch_no_photo_yet">Još nema fotografije</string>
+    <string name="catch_take_photo">Snimi fotografiju</string>
+    <string name="catch_choose_photo">Odaberi fotografiju</string>
+    <string name="catch_remove_photo">Ukloni fotografiju</string>
+    <string name="catch_photos_stay_on_device">Fotografije ostaju na ovom uređaju.</string>
+    <string name="catch_species">Vrsta</string>
+    <string name="catch_not_set">Nije postavljeno</string>
+    <string name="catch_length">Duljina</string>
+    <string name="catch_weight">Težina</string>
+    <string name="catch_bait">Mamac</string>
+    <string name="catch_optional">Neobavezno</string>
+    <string name="catch_released">Puštena</string>
+    <string name="catch_note">Bilješka</string>
+    <string name="catch_add_where_i_am">Dodaj gdje sam</string>
+    <string name="catch_locating">Tražim položaj…</string>
+    <string name="catch_no_precise_position">Nema preciznog položaja. Pokušajte ponovno na otvorenom.</string>
+    <string name="catch_remove_place">Ukloni mjesto</string>
+    <string name="catch_place_saved">Mjesto spremljeno</string>
+    <string name="catch_at_the_spot">Na lovnom mjestu</string>
+    <string name="catch_from_the_spot">%1$s od lovnog mjesta</string>
+    <string name="catch_location_denied">Dopustite lokaciju u Postavkama kako biste označili ulov tamo gdje ste ga ulovili. Aplikacija radi i bez nje.</string>
+</resources>

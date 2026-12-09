@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">இடத்தைத் திருத்து</string>
+    <string name="spot_edit_done">முடிந்தது</string>
+    <string name="spot_edit_delete">இடத்தை நீக்கு</string>
+    <string name="spot_edit_delete_confirm">இந்த இடத்தை நீக்கவா?</string>
+    <string name="spot_edit_trips_stay">இதன் பயணங்கள் பதிவில் இருக்கும்.</string>
+    <string name="spot_edit_move">குறுக்குக்கோட்டுக்கு நகர்த்து</string>
+    <string name="spot_edit_move_note">இடத்தை வரைபடத்தின் நடுவில் உள்ள குறுக்குக்கோட்டுக்கு நகர்த்தும். முதலில் வரைபடத்தை அங்கே நகர்த்தவும்.</string>
+</resources>

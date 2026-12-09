@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">사진이 있는 물고기</string>
+    <string name="catch_add_details">세부 정보 추가</string>
+    <string name="catch_new_catch">새 조과</string>
+    <string name="catch_title">조과</string>
+    <string name="catch_remove_details">세부 정보 삭제</string>
+    <string name="catch_remove_details_message">물고기는 출조 기록에 계속 포함됩니다.</string>
+    <string name="catch_no_photo_yet">아직 사진 없음</string>
+    <string name="catch_take_photo">사진 찍기</string>
+    <string name="catch_choose_photo">사진 선택</string>
+    <string name="catch_remove_photo">사진 삭제</string>
+    <string name="catch_photos_stay_on_device">사진은 이 기기에만 저장됩니다.</string>
+    <string name="catch_species">어종</string>
+    <string name="catch_not_set">설정 안 함</string>
+    <string name="catch_length">길이</string>
+    <string name="catch_weight">무게</string>
+    <string name="catch_bait">미끼</string>
+    <string name="catch_optional">선택 사항</string>
+    <string name="catch_released">방생</string>
+    <string name="catch_note">메모</string>
+    <string name="catch_add_where_i_am">현재 위치 추가</string>
+    <string name="catch_locating">위치를 찾는 중…</string>
+    <string name="catch_no_precise_position">정확한 위치가 없습니다. 탁 트인 곳에서 다시 시도하세요.</string>
+    <string name="catch_remove_place">장소 삭제</string>
+    <string name="catch_place_saved">장소 저장됨</string>
+    <string name="catch_at_the_spot">포인트에서</string>
+    <string name="catch_from_the_spot">포인트에서 %1$s</string>
+    <string name="catch_location_denied">잡은 곳에 조과를 표시하려면 설정에서 위치를 허용하세요. 허용하지 않아도 앱은 작동합니다.</string>
+</resources>

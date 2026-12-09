@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Fotoğraflı balık</string>
+    <string name="catch_add_details">Ayrıntı ekle</string>
+    <string name="catch_new_catch">Yeni av</string>
+    <string name="catch_title">Av</string>
+    <string name="catch_remove_details">Ayrıntıları kaldır</string>
+    <string name="catch_remove_details_message">Balık gezide sayılmaya devam eder.</string>
+    <string name="catch_no_photo_yet">Henüz fotoğraf yok</string>
+    <string name="catch_take_photo">Fotoğraf çek</string>
+    <string name="catch_choose_photo">Fotoğraf seç</string>
+    <string name="catch_remove_photo">Fotoğrafı kaldır</string>
+    <string name="catch_photos_stay_on_device">Fotoğraflar bu cihazda kalır.</string>
+    <string name="catch_species">Tür</string>
+    <string name="catch_not_set">Ayarlanmadı</string>
+    <string name="catch_length">Uzunluk</string>
+    <string name="catch_weight">Ağırlık</string>
+    <string name="catch_bait">Yem</string>
+    <string name="catch_optional">İsteğe bağlı</string>
+    <string name="catch_released">Salındı</string>
+    <string name="catch_note">Not</string>
+    <string name="catch_add_where_i_am">Bulunduğum yeri ekle</string>
+    <string name="catch_locating">Konum bulunuyor…</string>
+    <string name="catch_no_precise_position">Kesin konum yok. Açık alanda yeniden deneyin.</string>
+    <string name="catch_remove_place">Yeri kaldır</string>
+    <string name="catch_place_saved">Yer kaydedildi</string>
+    <string name="catch_at_the_spot">Noktada</string>
+    <string name="catch_from_the_spot">Noktaya %1$s</string>
+    <string name="catch_location_denied">Bir avı yakaladığınız yerde işaretlemek için Ayarlar’da konuma izin verin. Uygulama onsuz da çalışır.</string>
+</resources>

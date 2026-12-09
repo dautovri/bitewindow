@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">تعديل الموقع</string>
+    <string name="spot_edit_done">تم</string>
+    <string name="spot_edit_delete">حذف الموقع</string>
+    <string name="spot_edit_delete_confirm">هل تريد حذف هذا الموقع؟</string>
+    <string name="spot_edit_trips_stay">تبقى رحلاته في السجل.</string>
+    <string name="spot_edit_move">نقل إلى علامة التصويب</string>
+    <string name="spot_edit_move_note">ينقل الموقع إلى علامة التصويب في منتصف الخريطة. حرّك الخريطة إلى هناك أولاً.</string>
+</resources>

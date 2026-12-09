@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Риба з фото</string>
+    <string name="catch_add_details">Додати деталі</string>
+    <string name="catch_new_catch">Новий улов</string>
+    <string name="catch_title">Улов</string>
+    <string name="catch_remove_details">Видалити деталі</string>
+    <string name="catch_remove_details_message">Риба залишається в рахунку поїздки.</string>
+    <string name="catch_no_photo_yet">Фото ще немає</string>
+    <string name="catch_take_photo">Зробити фото</string>
+    <string name="catch_choose_photo">Вибрати фото</string>
+    <string name="catch_remove_photo">Видалити фото</string>
+    <string name="catch_photos_stay_on_device">Фото залишаються на цьому пристрої.</string>
+    <string name="catch_species">Вид</string>
+    <string name="catch_not_set">Не вказано</string>
+    <string name="catch_length">Довжина</string>
+    <string name="catch_weight">Вага</string>
+    <string name="catch_bait">Наживка</string>
+    <string name="catch_optional">Необовʼязково</string>
+    <string name="catch_released">Відпущена</string>
+    <string name="catch_note">Нотатка</string>
+    <string name="catch_add_where_i_am">Додати, де я</string>
+    <string name="catch_locating">Визначаємо місцезнаходження…</string>
+    <string name="catch_no_precise_position">Немає точного місцезнаходження. Спробуйте на відкритому місці.</string>
+    <string name="catch_remove_place">Видалити місце</string>
+    <string name="catch_place_saved">Місце збережено</string>
+    <string name="catch_at_the_spot">На місці лову</string>
+    <string name="catch_from_the_spot">%1$s від місця лову</string>
+    <string name="catch_location_denied">Дозвольте геолокацію в Налаштуваннях, щоб позначати улов там, де ви його впіймали. Застосунок працює і без неї.</string>
+</resources>

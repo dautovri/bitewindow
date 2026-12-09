@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Fish with photo</string>
+    <string name="catch_add_details">Add details</string>
+    <string name="catch_new_catch">New catch</string>
+    <string name="catch_title">Catch</string>
+    <string name="catch_remove_details">Remove details</string>
+    <string name="catch_remove_details_message">The fish stays counted in the trip.</string>
+    <string name="catch_no_photo_yet">No photo yet</string>
+    <string name="catch_take_photo">Take photo</string>
+    <string name="catch_choose_photo">Choose photo</string>
+    <string name="catch_remove_photo">Remove photo</string>
+    <string name="catch_photos_stay_on_device">Photos stay on this device.</string>
+    <string name="catch_species">Species</string>
+    <string name="catch_not_set">Not set</string>
+    <string name="catch_length">Length</string>
+    <string name="catch_weight">Weight</string>
+    <string name="catch_bait">Bait</string>
+    <string name="catch_optional">Optional</string>
+    <string name="catch_released">Released</string>
+    <string name="catch_note">Note</string>
+    <string name="catch_add_where_i_am">Add where I am</string>
+    <string name="catch_locating">Finding your position…</string>
+    <string name="catch_no_precise_position">No precise position. Try again in the open.</string>
+    <string name="catch_remove_place">Remove place</string>
+    <string name="catch_place_saved">Place saved</string>
+    <string name="catch_at_the_spot">At the spot</string>
+    <string name="catch_from_the_spot">%1$s from the spot</string>
+    <string name="catch_location_denied">Allow location in Settings to pin a catch where you caught it. The app works without it.</string>
+</resources>

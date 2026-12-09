@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Modifica posto</string>
+    <string name="spot_edit_done">Fine</string>
+    <string name="spot_edit_delete">Elimina posto</string>
+    <string name="spot_edit_delete_confirm">Eliminare questo posto?</string>
+    <string name="spot_edit_trips_stay">Le sue uscite restano nel registro.</string>
+    <string name="spot_edit_move">Sposta sul mirino</string>
+    <string name="spot_edit_move_note">Sposta il posto sul mirino al centro della mappa. Prima trascina la mappa lì.</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Hely szerkesztése</string>
+    <string name="spot_edit_done">Kész</string>
+    <string name="spot_edit_delete">Hely törlése</string>
+    <string name="spot_edit_delete_confirm">Törlöd ezt a helyet?</string>
+    <string name="spot_edit_trips_stay">A horgászatai a naplóban maradnak.</string>
+    <string name="spot_edit_move">Áthelyezés a célkereszthez</string>
+    <string name="spot_edit_move_note">A helyet a térkép közepén lévő célkereszthez helyezi. Előbb húzd oda a térképet.</string>
+</resources>

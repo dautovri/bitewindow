@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Fisk med foto</string>
+    <string name="catch_add_details">Tilføj detaljer</string>
+    <string name="catch_new_catch">Ny fangst</string>
+    <string name="catch_title">Fangst</string>
+    <string name="catch_remove_details">Fjern detaljer</string>
+    <string name="catch_remove_details_message">Fisken tæller stadig med i turen.</string>
+    <string name="catch_no_photo_yet">Intet foto endnu</string>
+    <string name="catch_take_photo">Tag foto</string>
+    <string name="catch_choose_photo">Vælg foto</string>
+    <string name="catch_remove_photo">Fjern foto</string>
+    <string name="catch_photos_stay_on_device">Fotos bliver på denne enhed.</string>
+    <string name="catch_species">Art</string>
+    <string name="catch_not_set">Ikke valgt</string>
+    <string name="catch_length">Længde</string>
+    <string name="catch_weight">Vægt</string>
+    <string name="catch_bait">Agn</string>
+    <string name="catch_optional">Valgfrit</string>
+    <string name="catch_released">Genudsat</string>
+    <string name="catch_note">Note</string>
+    <string name="catch_add_where_i_am">Tilføj hvor jeg er</string>
+    <string name="catch_locating">Finder din position…</string>
+    <string name="catch_no_precise_position">Ingen præcis position. Prøv igen i det fri.</string>
+    <string name="catch_remove_place">Fjern sted</string>
+    <string name="catch_place_saved">Sted gemt</string>
+    <string name="catch_at_the_spot">Ved fiskepladsen</string>
+    <string name="catch_from_the_spot">%1$s fra fiskepladsen</string>
+    <string name="catch_location_denied">Tillad placering i Indstillinger for at markere en fangst, hvor du fangede den. Appen virker også uden.</string>
+</resources>

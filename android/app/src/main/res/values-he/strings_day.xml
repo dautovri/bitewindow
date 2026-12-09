@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">שעה אחר שעה</string>
+    <string name="day_gusts">משבים</string>
+    <string name="day_gusts_x">משבים %1$s %2$s</string>
+    <string name="day_chance_precip_x">סיכוי לגשם או שלג %1$s</string>
+    <string name="day_solunar_times">זמנים סולונריים</string>
+    <string name="day_moon_overhead">ירח בשיא</string>
+    <string name="day_moon_underfoot">ירח בשפל</string>
+    <string name="day_moonrise">זריחת ירח</string>
+    <string name="day_moonset">שקיעת ירח</string>
+    <string name="day_new_moon">מולד</string>
+    <string name="day_waxing_crescent">סהר מתמלא</string>
+    <string name="day_first_quarter">רבע ראשון</string>
+    <string name="day_waxing_gibbous">ירח מתמלא</string>
+    <string name="day_full_moon">ירח מלא</string>
+    <string name="day_waning_gibbous">ירח מתמעט</string>
+    <string name="day_last_quarter">רבע אחרון</string>
+    <string name="day_waning_crescent">סהר מתמעט</string>
+    <string name="day_no_moon_events">אין אירועי ירח ביום זה.</string>
+    <string name="day_solunar_explainer">תקופות עיקריות: שעתיים סביב הירח בשיא או בשפל. תקופות משניות: שעה סביב זריחת הירח ושקיעתו.</string>
+    <string name="day_major">עיקרית</string>
+    <string name="day_minor">משנית</string>
+    <string name="day_now">עכשיו</string>
+    <string name="day_rising">עולה</string>
+    <string name="day_falling">יורד</string>
+    <string name="day_high_water_at">גאות ב־%1$s · %2$s</string>
+    <string name="day_low_water_at">שפל ב־%1$s · %2$s</string>
+    <string name="day_spring_tides">גאות שיא: זרם חזק</string>
+    <string name="day_neap_tides">גאות קטנה: זרם חלש</string>
+    <string name="day_unlock_tide_curve">פתח את עקומת הגאות</string>
+    <string name="day_high">גאות</string>
+    <string name="day_low">שפל</string>
+    <string name="day_tide_curve_a11y">גובה הגאות לאורך היום</string>
+    <string name="day_helps">עוזר</string>
+    <string name="day_hurts">מפריע</string>
+</resources>

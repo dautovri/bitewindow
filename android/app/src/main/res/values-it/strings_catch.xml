@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Pesce con foto</string>
+    <string name="catch_add_details">Aggiungi dettagli</string>
+    <string name="catch_new_catch">Nuova cattura</string>
+    <string name="catch_title">Cattura</string>
+    <string name="catch_remove_details">Rimuovi dettagli</string>
+    <string name="catch_remove_details_message">Il pesce resta contato nell’uscita.</string>
+    <string name="catch_no_photo_yet">Ancora nessuna foto</string>
+    <string name="catch_take_photo">Scatta foto</string>
+    <string name="catch_choose_photo">Scegli foto</string>
+    <string name="catch_remove_photo">Rimuovi foto</string>
+    <string name="catch_photos_stay_on_device">Le foto restano su questo dispositivo.</string>
+    <string name="catch_species">Specie</string>
+    <string name="catch_not_set">Non impostata</string>
+    <string name="catch_length">Lunghezza</string>
+    <string name="catch_weight">Peso</string>
+    <string name="catch_bait">Esca</string>
+    <string name="catch_optional">Facoltativo</string>
+    <string name="catch_released">Rilasciato</string>
+    <string name="catch_note">Nota</string>
+    <string name="catch_add_where_i_am">Aggiungi dove sono</string>
+    <string name="catch_locating">Ricerca della posizione…</string>
+    <string name="catch_no_precise_position">Nessuna posizione precisa. Riprova all’aperto.</string>
+    <string name="catch_remove_place">Rimuovi luogo</string>
+    <string name="catch_place_saved">Luogo salvato</string>
+    <string name="catch_at_the_spot">Allo spot</string>
+    <string name="catch_from_the_spot">A %1$s dallo spot</string>
+    <string name="catch_location_denied">Consenti la posizione nelle Impostazioni per segnare una cattura dove l’hai presa. L’app funziona anche senza.</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">ଘଣ୍ଟା ପ୍ରତି ଘଣ୍ଟା</string>
+    <string name="day_gusts">ଝଡ଼ବେଗ</string>
+    <string name="day_gusts_x">ଝଡ଼ବେଗ %1$s %2$s</string>
+    <string name="day_chance_precip_x">ବର୍ଷା କିମ୍ବା ତୁଷାରପାତର ସମ୍ଭାବନା %1$s</string>
+    <string name="day_solunar_times">ସୋଲୁନାର୍ ସମୟ</string>
+    <string name="day_moon_overhead">ମୁଣ୍ଡ ଉପରେ ଚନ୍ଦ୍ର</string>
+    <string name="day_moon_underfoot">ପାଦ ତଳେ ଚନ୍ଦ୍ର</string>
+    <string name="day_moonrise">ଚନ୍ଦ୍ରୋଦୟ</string>
+    <string name="day_moonset">ଚନ୍ଦ୍ରାସ୍ତ</string>
+    <string name="day_new_moon">ଅମାବାସ୍ୟା</string>
+    <string name="day_waxing_crescent">ଶୁକ୍ଳ ଅର୍ଦ୍ଧଚନ୍ଦ୍ର</string>
+    <string name="day_first_quarter">ପ୍ରଥମ ଚତୁର୍ଥାଂଶ</string>
+    <string name="day_waxing_gibbous">ଶୁକ୍ଳ ଅଧିକ ଚନ୍ଦ୍ର</string>
+    <string name="day_full_moon">ପୂର୍ଣ୍ଣିମା</string>
+    <string name="day_waning_gibbous">କୃଷ୍ଣ ଅଧିକ ଚନ୍ଦ୍ର</string>
+    <string name="day_last_quarter">ଶେଷ ଚତୁର୍ଥାଂଶ</string>
+    <string name="day_waning_crescent">କୃଷ୍ଣ ଅର୍ଦ୍ଧଚନ୍ଦ୍ର</string>
+    <string name="day_no_moon_events">ଏହି ଦିନ କୌଣସି ଚନ୍ଦ୍ର ଘଟଣା ନାହିଁ।</string>
+    <string name="day_solunar_explainer">ମୁଖ୍ୟ ଅବଧି: ଚନ୍ଦ୍ର ମୁଣ୍ଡ ଉପରେ ବା ପାଦ ତଳେ ଥିବା ସମୟର ଦୁଇ ଘଣ୍ଟା। ଗୌଣ ଅବଧି: ଚନ୍ଦ୍ରୋଦୟ ଓ ଚନ୍ଦ୍ରାସ୍ତର ଏକ ଘଣ୍ଟା।</string>
+    <string name="day_major">ମୁଖ୍ୟ</string>
+    <string name="day_minor">ଗୌଣ</string>
+    <string name="day_now">ଏବେ</string>
+    <string name="day_rising">ବଢ଼ୁଛି</string>
+    <string name="day_falling">କମୁଛି</string>
+    <string name="day_high_water_at">%1$s ରେ ଜୁଆର · %2$s</string>
+    <string name="day_low_water_at">%1$s ରେ ଭଟ୍ଟା · %2$s</string>
+    <string name="day_spring_tides">ବଡ଼ ଜୁଆର: ତୀବ୍ର ସ୍ରୋତ</string>
+    <string name="day_neap_tides">ଛୋଟ ଜୁଆର: ଦୁର୍ବଳ ସ୍ରୋତ</string>
+    <string name="day_unlock_tide_curve">ଜୁଆର ବକ୍ରରେଖା ଅନଲକ୍ କରନ୍ତୁ</string>
+    <string name="day_high">ଜୁଆର</string>
+    <string name="day_low">ଭଟ୍ଟା</string>
+    <string name="day_tide_curve_a11y">ଦିନସାରା ଜୁଆରର ଉଚ୍ଚତା</string>
+    <string name="day_helps">ଅନୁକୂଳ</string>
+    <string name="day_hurts">ପ୍ରତିକୂଳ</string>
+</resources>

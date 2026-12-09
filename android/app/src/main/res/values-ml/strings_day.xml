@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">മണിക്കൂർ തോറും</string>
+    <string name="day_gusts">ശക്തിക്കാറ്റ്</string>
+    <string name="day_gusts_x">ശക്തിക്കാറ്റ് %1$s %2$s</string>
+    <string name="day_chance_precip_x">മഴയ്‌ക്കോ മഞ്ഞിനോ സാധ്യത %1$s</string>
+    <string name="day_solunar_times">സോളുനാർ സമയങ്ങൾ</string>
+    <string name="day_moon_overhead">ചന്ദ്രൻ തലയ്ക്കു മുകളിൽ</string>
+    <string name="day_moon_underfoot">ചന്ദ്രൻ കാൽക്കീഴിൽ</string>
+    <string name="day_moonrise">ചന്ദ്രോദയം</string>
+    <string name="day_moonset">ചന്ദ്രാസ്തമയം</string>
+    <string name="day_new_moon">അമാവാസി</string>
+    <string name="day_waxing_crescent">വളരുന്ന ചന്ദ്രക്കല</string>
+    <string name="day_first_quarter">ഒന്നാം പാദം</string>
+    <string name="day_waxing_gibbous">വളരുന്ന ചന്ദ്രൻ</string>
+    <string name="day_full_moon">പൗർണമി</string>
+    <string name="day_waning_gibbous">ക്ഷയിക്കുന്ന ചന്ദ്രൻ</string>
+    <string name="day_last_quarter">അവസാന പാദം</string>
+    <string name="day_waning_crescent">ക്ഷയിക്കുന്ന ചന്ദ്രക്കല</string>
+    <string name="day_no_moon_events">ഈ ദിവസം ചന്ദ്ര സംഭവങ്ങളില്ല.</string>
+    <string name="day_solunar_explainer">പ്രധാന സമയങ്ങൾ: ചന്ദ്രൻ തലയ്ക്കു മുകളിലോ കാൽക്കീഴിലോ ആകുന്നതിന് ചുറ്റും രണ്ട് മണിക്കൂർ. ചെറിയ സമയങ്ങൾ: ചന്ദ്രോദയത്തിനും അസ്തമയത്തിനും ചുറ്റും ഒരു മണിക്കൂർ.</string>
+    <string name="day_major">പ്രധാനം</string>
+    <string name="day_minor">ചെറുത്</string>
+    <string name="day_now">ഇപ്പോൾ</string>
+    <string name="day_rising">ഉയരുന്നു</string>
+    <string name="day_falling">താഴുന്നു</string>
+    <string name="day_high_water_at">വേലിയേറ്റം %1$s ന് · %2$s</string>
+    <string name="day_low_water_at">വേലിയിറക്കം %1$s ന് · %2$s</string>
+    <string name="day_spring_tides">വലിയ വേലി: ശക്തമായ ഒഴുക്ക്</string>
+    <string name="day_neap_tides">ചെറിയ വേലി: ദുർബലമായ ഒഴുക്ക്</string>
+    <string name="day_unlock_tide_curve">വേലി വക്രം അൺലോക്ക് ചെയ്യുക</string>
+    <string name="day_high">വേലിയേറ്റം</string>
+    <string name="day_low">വേലിയിറക്കം</string>
+    <string name="day_tide_curve_a11y">ദിവസം മുഴുവനുമുള്ള വേലിയേറ്റ ഉയരം</string>
+    <string name="day_helps">അനുകൂലം</string>
+    <string name="day_hurts">പ്രതികൂലം</string>
+</resources>

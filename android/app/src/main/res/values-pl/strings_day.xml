@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Godzina po godzinie</string>
+    <string name="day_gusts">Porywy</string>
+    <string name="day_gusts_x">Porywy %1$s %2$s</string>
+    <string name="day_chance_precip_x">Szansa na deszcz lub śnieg %1$s</string>
+    <string name="day_solunar_times">Czasy solunarne</string>
+    <string name="day_moon_overhead">Księżyc w górowaniu</string>
+    <string name="day_moon_underfoot">Księżyc w dołowaniu</string>
+    <string name="day_moonrise">Wschód księżyca</string>
+    <string name="day_moonset">Zachód księżyca</string>
+    <string name="day_new_moon">Nów</string>
+    <string name="day_waxing_crescent">Przybywający sierp</string>
+    <string name="day_first_quarter">Pierwsza kwadra</string>
+    <string name="day_waxing_gibbous">Przybywający garb</string>
+    <string name="day_full_moon">Pełnia</string>
+    <string name="day_waning_gibbous">Ubywający garb</string>
+    <string name="day_last_quarter">Ostatnia kwadra</string>
+    <string name="day_waning_crescent">Ubywający sierp</string>
+    <string name="day_no_moon_events">Brak zdarzeń księżyca tego dnia.</string>
+    <string name="day_solunar_explainer">Okresy główne: dwie godziny wokół górowania lub dołowania księżyca. Okresy mniejsze: godzina wokół wschodu i zachodu księżyca.</string>
+    <string name="day_major">Główny</string>
+    <string name="day_minor">Mniejszy</string>
+    <string name="day_now">Teraz</string>
+    <string name="day_rising">Przypływ</string>
+    <string name="day_falling">Odpływ</string>
+    <string name="day_high_water_at">Wysoka woda o %1$s · %2$s</string>
+    <string name="day_low_water_at">Niska woda o %1$s · %2$s</string>
+    <string name="day_spring_tides">Pływy syzygijne: silny prąd</string>
+    <string name="day_neap_tides">Pływy kwadraturowe: słaby prąd</string>
+    <string name="day_unlock_tide_curve">Odblokuj krzywą pływów</string>
+    <string name="day_high">Wysoka</string>
+    <string name="day_low">Niska</string>
+    <string name="day_tide_curve_a11y">Wysokość pływu w ciągu dnia</string>
+    <string name="day_helps">Pomaga</string>
+    <string name="day_hurts">Szkodzi</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Επεξεργασία σημείου</string>
+    <string name="spot_edit_done">Τέλος</string>
+    <string name="spot_edit_delete">Διαγραφή σημείου</string>
+    <string name="spot_edit_delete_confirm">Διαγραφή αυτού του σημείου;</string>
+    <string name="spot_edit_trips_stay">Οι εξορμήσεις του μένουν στο ημερολόγιο.</string>
+    <string name="spot_edit_move">Μετακίνηση στο σταυρόνημα</string>
+    <string name="spot_edit_move_note">Μετακινεί το σημείο στο σταυρόνημα στο κέντρο του χάρτη. Μετακινήστε πρώτα τον χάρτη εκεί.</string>
+</resources>

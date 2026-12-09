@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Kala ja kuva</string>
+    <string name="catch_add_details">Lisää tiedot</string>
+    <string name="catch_new_catch">Uusi saalis</string>
+    <string name="catch_title">Saalis</string>
+    <string name="catch_remove_details">Poista tiedot</string>
+    <string name="catch_remove_details_message">Kala pysyy laskettuna reissussa.</string>
+    <string name="catch_no_photo_yet">Ei vielä kuvaa</string>
+    <string name="catch_take_photo">Ota kuva</string>
+    <string name="catch_choose_photo">Valitse kuva</string>
+    <string name="catch_remove_photo">Poista kuva</string>
+    <string name="catch_photos_stay_on_device">Kuvat pysyvät tällä laitteella.</string>
+    <string name="catch_species">Laji</string>
+    <string name="catch_not_set">Ei valittu</string>
+    <string name="catch_length">Pituus</string>
+    <string name="catch_weight">Paino</string>
+    <string name="catch_bait">Syötti</string>
+    <string name="catch_optional">Valinnainen</string>
+    <string name="catch_released">Vapautettu</string>
+    <string name="catch_note">Muistiinpano</string>
+    <string name="catch_add_where_i_am">Lisää sijaintini</string>
+    <string name="catch_locating">Haetaan sijaintia…</string>
+    <string name="catch_no_precise_position">Ei tarkkaa sijaintia. Yritä uudelleen avoimella paikalla.</string>
+    <string name="catch_remove_place">Poista paikka</string>
+    <string name="catch_place_saved">Paikka tallennettu</string>
+    <string name="catch_at_the_spot">Kalapaikalla</string>
+    <string name="catch_from_the_spot">%1$s kalapaikasta</string>
+    <string name="catch_location_denied">Salli sijainti asetuksissa merkitäksesi saaliin sinne, mistä sen sait. Sovellus toimii ilmankin.</string>
+</resources>

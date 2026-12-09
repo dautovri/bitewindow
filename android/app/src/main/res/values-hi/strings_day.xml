@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">घंटे दर घंटे</string>
+    <string name="day_gusts">झोंके</string>
+    <string name="day_gusts_x">झोंके %1$s %2$s</string>
+    <string name="day_chance_precip_x">बारिश या बर्फ़ की संभावना %1$s</string>
+    <string name="day_solunar_times">सोलूनर समय</string>
+    <string name="day_moon_overhead">चाँद सिर के ऊपर</string>
+    <string name="day_moon_underfoot">चाँद पैरों के नीचे</string>
+    <string name="day_moonrise">चंद्रोदय</string>
+    <string name="day_moonset">चंद्रास्त</string>
+    <string name="day_new_moon">अमावस्या</string>
+    <string name="day_waxing_crescent">बढ़ता अर्धचंद्र</string>
+    <string name="day_first_quarter">प्रथम चतुर्थांश</string>
+    <string name="day_waxing_gibbous">बढ़ता उत्तल चाँद</string>
+    <string name="day_full_moon">पूर्णिमा</string>
+    <string name="day_waning_gibbous">घटता उत्तल चाँद</string>
+    <string name="day_last_quarter">अंतिम चतुर्थांश</string>
+    <string name="day_waning_crescent">घटता अर्धचंद्र</string>
+    <string name="day_no_moon_events">इस दिन कोई चंद्र घटना नहीं।</string>
+    <string name="day_solunar_explainer">मुख्य अवधि: चाँद के सिर के ऊपर या पैरों के नीचे होने के आसपास दो घंटे। गौण अवधि: चंद्रोदय और चंद्रास्त के आसपास एक घंटा।</string>
+    <string name="day_major">मुख्य</string>
+    <string name="day_minor">गौण</string>
+    <string name="day_now">अभी</string>
+    <string name="day_rising">चढ़ रहा</string>
+    <string name="day_falling">उतर रहा</string>
+    <string name="day_high_water_at">उच्च ज्वार %1$s पर · %2$s</string>
+    <string name="day_low_water_at">निम्न ज्वार %1$s पर · %2$s</string>
+    <string name="day_spring_tides">बृहत ज्वार: तेज़ बहाव</string>
+    <string name="day_neap_tides">लघु ज्वार: कमज़ोर बहाव</string>
+    <string name="day_unlock_tide_curve">ज्वार कर्व अनलॉक करें</string>
+    <string name="day_high">उच्च</string>
+    <string name="day_low">निम्न</string>
+    <string name="day_tide_curve_a11y">दिन भर ज्वार की ऊँचाई</string>
+    <string name="day_helps">मददगार</string>
+    <string name="day_hurts">नुक़सानदेह</string>
+</resources>

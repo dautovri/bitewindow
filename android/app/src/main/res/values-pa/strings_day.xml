@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">ਘੰਟਾ-ਦਰ-ਘੰਟਾ</string>
+    <string name="day_gusts">ਝੋਂਕੇ</string>
+    <string name="day_gusts_x">ਝੋਂਕੇ %1$s %2$s</string>
+    <string name="day_chance_precip_x">ਮੀਂਹ ਜਾਂ ਬਰਫ਼ ਦੀ ਸੰਭਾਵਨਾ %1$s</string>
+    <string name="day_solunar_times">ਸੋਲੂਨਰ ਸਮੇਂ</string>
+    <string name="day_moon_overhead">ਚੰਨ ਸਿਰ ਉੱਤੇ</string>
+    <string name="day_moon_underfoot">ਚੰਨ ਪੈਰਾਂ ਹੇਠ</string>
+    <string name="day_moonrise">ਚੰਨ ਚੜ੍ਹਨਾ</string>
+    <string name="day_moonset">ਚੰਨ ਡੁੱਬਣਾ</string>
+    <string name="day_new_moon">ਮੱਸਿਆ</string>
+    <string name="day_waxing_crescent">ਵਧਦਾ ਅੱਧ-ਚੰਨ</string>
+    <string name="day_first_quarter">ਪਹਿਲੀ ਚੌਥਾਈ</string>
+    <string name="day_waxing_gibbous">ਵਧਦਾ ਚੰਨ</string>
+    <string name="day_full_moon">ਪੂਰਨਮਾਸ਼ੀ</string>
+    <string name="day_waning_gibbous">ਘਟਦਾ ਚੰਨ</string>
+    <string name="day_last_quarter">ਆਖ਼ਰੀ ਚੌਥਾਈ</string>
+    <string name="day_waning_crescent">ਘਟਦਾ ਅੱਧ-ਚੰਨ</string>
+    <string name="day_no_moon_events">ਇਸ ਦਿਨ ਚੰਨ ਦੀ ਕੋਈ ਘਟਨਾ ਨਹੀਂ।</string>
+    <string name="day_solunar_explainer">ਮੁੱਖ ਸਮੇਂ: ਚੰਨ ਸਿਰ ਉੱਤੇ ਜਾਂ ਪੈਰਾਂ ਹੇਠ ਹੋਣ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਦੋ ਘੰਟੇ। ਛੋਟੇ ਸਮੇਂ: ਚੰਨ ਚੜ੍ਹਨ ਅਤੇ ਡੁੱਬਣ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਇੱਕ ਘੰਟਾ।</string>
+    <string name="day_major">ਮੁੱਖ</string>
+    <string name="day_minor">ਛੋਟਾ</string>
+    <string name="day_now">ਹੁਣ</string>
+    <string name="day_rising">ਚੜ੍ਹ ਰਿਹਾ</string>
+    <string name="day_falling">ਉਤਰ ਰਿਹਾ</string>
+    <string name="day_high_water_at">%1$s ਵਜੇ ਜਵਾਰ · %2$s</string>
+    <string name="day_low_water_at">%1$s ਵਜੇ ਭਾਟਾ · %2$s</string>
+    <string name="day_spring_tides">ਵੱਡੀ ਜਵਾਰ: ਤੇਜ਼ ਵਹਾਅ</string>
+    <string name="day_neap_tides">ਛੋਟੀ ਜਵਾਰ: ਕਮਜ਼ੋਰ ਵਹਾਅ</string>
+    <string name="day_unlock_tide_curve">ਜਵਾਰ ਕਰਵ ਅਨਲੌਕ ਕਰੋ</string>
+    <string name="day_high">ਜਵਾਰ</string>
+    <string name="day_low">ਭਾਟਾ</string>
+    <string name="day_tide_curve_a11y">ਦਿਨ ਭਰ ਜਵਾਰ ਦੀ ਉਚਾਈ</string>
+    <string name="day_helps">ਮਦਦਗਾਰ</string>
+    <string name="day_hurts">ਨੁਕਸਾਨਦੇਹ</string>
+</resources>

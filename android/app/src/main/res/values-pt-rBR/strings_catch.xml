@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Peixe com foto</string>
+    <string name="catch_add_details">Adicionar detalhes</string>
+    <string name="catch_new_catch">Nova captura</string>
+    <string name="catch_title">Captura</string>
+    <string name="catch_remove_details">Remover detalhes</string>
+    <string name="catch_remove_details_message">O peixe continua contado na pescaria.</string>
+    <string name="catch_no_photo_yet">Ainda sem foto</string>
+    <string name="catch_take_photo">Tirar foto</string>
+    <string name="catch_choose_photo">Escolher foto</string>
+    <string name="catch_remove_photo">Remover foto</string>
+    <string name="catch_photos_stay_on_device">As fotos ficam neste aparelho.</string>
+    <string name="catch_species">Espécie</string>
+    <string name="catch_not_set">Não definida</string>
+    <string name="catch_length">Comprimento</string>
+    <string name="catch_weight">Peso</string>
+    <string name="catch_bait">Isca</string>
+    <string name="catch_optional">Opcional</string>
+    <string name="catch_released">Solto</string>
+    <string name="catch_note">Nota</string>
+    <string name="catch_add_where_i_am">Adicionar onde estou</string>
+    <string name="catch_locating">Buscando sua posição…</string>
+    <string name="catch_no_precise_position">Sem posição precisa. Tente de novo em área aberta.</string>
+    <string name="catch_remove_place">Remover local</string>
+    <string name="catch_place_saved">Local salvo</string>
+    <string name="catch_at_the_spot">No ponto</string>
+    <string name="catch_from_the_spot">A %1$s do ponto</string>
+    <string name="catch_location_denied">Permita a localização nos Ajustes para marcar uma captura onde você a pegou. O app funciona sem ela.</string>
+</resources>

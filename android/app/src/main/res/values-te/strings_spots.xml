@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">స్థలాన్ని సవరించండి</string>
+    <string name="spot_edit_done">పూర్తయింది</string>
+    <string name="spot_edit_delete">స్థలాన్ని తొలగించండి</string>
+    <string name="spot_edit_delete_confirm">ఈ స్థలాన్ని తొలగించాలా?</string>
+    <string name="spot_edit_trips_stay">దీని ట్రిప్‌లు లాగ్‌లోనే ఉంటాయి.</string>
+    <string name="spot_edit_move">క్రాస్‌హెయిర్‌కు తరలించండి</string>
+    <string name="spot_edit_move_note">స్థలాన్ని మ్యాప్ మధ్యలోని క్రాస్‌హెయిర్‌కు తరలిస్తుంది. ముందుగా మ్యాప్‌ను అక్కడికి జరపండి.</string>
+</resources>

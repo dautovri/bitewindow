@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Noktayı düzenle</string>
+    <string name="spot_edit_done">Bitti</string>
+    <string name="spot_edit_delete">Noktayı sil</string>
+    <string name="spot_edit_delete_confirm">Bu nokta silinsin mi?</string>
+    <string name="spot_edit_trips_stay">Gezileri günlükte kalır.</string>
+    <string name="spot_edit_move">Nişangaha taşı</string>
+    <string name="spot_edit_move_note">Noktayı haritanın ortasındaki nişangaha taşır. Önce haritayı oraya kaydırın.</string>
+</resources>

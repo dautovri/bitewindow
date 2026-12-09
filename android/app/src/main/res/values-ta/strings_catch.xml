@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">புகைப்படத்துடன் மீன்</string>
+    <string name="catch_add_details">விவரங்களைச் சேர்</string>
+    <string name="catch_new_catch">புதிய பிடிப்பு</string>
+    <string name="catch_title">பிடிப்பு</string>
+    <string name="catch_remove_details">விவரங்களை நீக்கு</string>
+    <string name="catch_remove_details_message">மீன் பயணத்தில் கணக்கில் இருக்கும்.</string>
+    <string name="catch_no_photo_yet">இன்னும் புகைப்படம் இல்லை</string>
+    <string name="catch_take_photo">புகைப்படம் எடு</string>
+    <string name="catch_choose_photo">புகைப்படம் தேர்ந்தெடு</string>
+    <string name="catch_remove_photo">புகைப்படத்தை நீக்கு</string>
+    <string name="catch_photos_stay_on_device">புகைப்படங்கள் இந்தச் சாதனத்திலேயே இருக்கும்.</string>
+    <string name="catch_species">இனம்</string>
+    <string name="catch_not_set">அமைக்கப்படவில்லை</string>
+    <string name="catch_length">நீளம்</string>
+    <string name="catch_weight">எடை</string>
+    <string name="catch_bait">இரை</string>
+    <string name="catch_optional">விருப்பத்தேர்வு</string>
+    <string name="catch_released">விடுவிக்கப்பட்டது</string>
+    <string name="catch_note">குறிப்பு</string>
+    <string name="catch_add_where_i_am">நான் இருக்கும் இடத்தைச் சேர்</string>
+    <string name="catch_locating">உங்கள் இருப்பிடம் தேடப்படுகிறது…</string>
+    <string name="catch_no_precise_position">துல்லியமான இருப்பிடம் இல்லை. திறந்த வெளியில் மீண்டும் முயலவும்.</string>
+    <string name="catch_remove_place">இடத்தை நீக்கு</string>
+    <string name="catch_place_saved">இடம் சேமிக்கப்பட்டது</string>
+    <string name="catch_at_the_spot">ஸ்பாட்டில்</string>
+    <string name="catch_from_the_spot">ஸ்பாட்டிலிருந்து %1$s</string>
+    <string name="catch_location_denied">பிடித்த இடத்தில் குறிக்க அமைப்புகளில் இருப்பிட அனுமதி தரவும். ஆப் அது இல்லாமலும் இயங்கும்.</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Sửa điểm câu</string>
+    <string name="spot_edit_done">Xong</string>
+    <string name="spot_edit_delete">Xóa điểm câu</string>
+    <string name="spot_edit_delete_confirm">Xóa điểm câu này?</string>
+    <string name="spot_edit_trips_stay">Các chuyến đi của nó vẫn còn trong Nhật ký.</string>
+    <string name="spot_edit_move">Chuyển đến tâm ngắm</string>
+    <string name="spot_edit_move_note">Chuyển điểm câu đến tâm ngắm ở giữa bản đồ. Hãy kéo bản đồ đến đó trước.</string>
+</resources>

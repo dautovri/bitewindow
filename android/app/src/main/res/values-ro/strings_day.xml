@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Oră cu oră</string>
+    <string name="day_gusts">Rafale</string>
+    <string name="day_gusts_x">Rafale %1$s %2$s</string>
+    <string name="day_chance_precip_x">Șanse de ploaie sau ninsoare %1$s</string>
+    <string name="day_solunar_times">Perioade solunare</string>
+    <string name="day_moon_overhead">Luna la zenit</string>
+    <string name="day_moon_underfoot">Luna la nadir</string>
+    <string name="day_moonrise">Răsărit de lună</string>
+    <string name="day_moonset">Apus de lună</string>
+    <string name="day_new_moon">Lună nouă</string>
+    <string name="day_waxing_crescent">Semilună crescătoare</string>
+    <string name="day_first_quarter">Primul pătrar</string>
+    <string name="day_waxing_gibbous">Lună gibboasă crescătoare</string>
+    <string name="day_full_moon">Lună plină</string>
+    <string name="day_waning_gibbous">Lună gibboasă descrescătoare</string>
+    <string name="day_last_quarter">Ultimul pătrar</string>
+    <string name="day_waning_crescent">Semilună descrescătoare</string>
+    <string name="day_no_moon_events">Niciun eveniment lunar în această zi.</string>
+    <string name="day_solunar_explainer">Perioade majore: două ore în jurul lunii la zenit sau la nadir. Perioade minore: o oră în jurul răsăritului și apusului lunii.</string>
+    <string name="day_major">Majoră</string>
+    <string name="day_minor">Minoră</string>
+    <string name="day_now">Acum</string>
+    <string name="day_rising">În creștere</string>
+    <string name="day_falling">În scădere</string>
+    <string name="day_high_water_at">Flux la %1$s · %2$s</string>
+    <string name="day_low_water_at">Reflux la %1$s · %2$s</string>
+    <string name="day_spring_tides">Maree vie: curent puternic</string>
+    <string name="day_neap_tides">Maree moartă: curent slab</string>
+    <string name="day_unlock_tide_curve">Deblochează curba mareei</string>
+    <string name="day_high">Flux</string>
+    <string name="day_low">Reflux</string>
+    <string name="day_tide_curve_a11y">Înălțimea mareei pe parcursul zilei</string>
+    <string name="day_helps">Ajută</string>
+    <string name="day_hurts">Dăunează</string>
+</resources>

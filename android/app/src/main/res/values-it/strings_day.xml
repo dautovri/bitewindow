@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Ora per ora</string>
+    <string name="day_gusts">Raffiche</string>
+    <string name="day_gusts_x">Raffiche %1$s %2$s</string>
+    <string name="day_chance_precip_x">Probabilità di pioggia o neve %1$s</string>
+    <string name="day_solunar_times">Orari solunari</string>
+    <string name="day_moon_overhead">Luna allo zenit</string>
+    <string name="day_moon_underfoot">Luna al nadir</string>
+    <string name="day_moonrise">Sorgere della luna</string>
+    <string name="day_moonset">Tramonto della luna</string>
+    <string name="day_new_moon">Luna nuova</string>
+    <string name="day_waxing_crescent">Luna crescente</string>
+    <string name="day_first_quarter">Primo quarto</string>
+    <string name="day_waxing_gibbous">Gibbosa crescente</string>
+    <string name="day_full_moon">Luna piena</string>
+    <string name="day_waning_gibbous">Gibbosa calante</string>
+    <string name="day_last_quarter">Ultimo quarto</string>
+    <string name="day_waning_crescent">Luna calante</string>
+    <string name="day_no_moon_events">Nessun evento lunare in questo giorno.</string>
+    <string name="day_solunar_explainer">Periodi maggiori: due ore attorno alla luna allo zenit o al nadir. Periodi minori: un\'ora attorno al sorgere e al tramonto della luna.</string>
+    <string name="day_major">Maggiore</string>
+    <string name="day_minor">Minore</string>
+    <string name="day_now">Adesso</string>
+    <string name="day_rising">In crescita</string>
+    <string name="day_falling">In calo</string>
+    <string name="day_high_water_at">Alta marea alle %1$s · %2$s</string>
+    <string name="day_low_water_at">Bassa marea alle %1$s · %2$s</string>
+    <string name="day_spring_tides">Maree vive: corrente forte</string>
+    <string name="day_neap_tides">Maree morte: corrente debole</string>
+    <string name="day_unlock_tide_curve">Sblocca la curva di marea</string>
+    <string name="day_high">Alta</string>
+    <string name="day_low">Bassa</string>
+    <string name="day_tide_curve_a11y">Altezza della marea nell’arco della giornata</string>
+    <string name="day_helps">Aiuta</string>
+    <string name="day_hurts">Penalizza</string>
+</resources>

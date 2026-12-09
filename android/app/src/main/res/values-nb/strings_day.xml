@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Time for time</string>
+    <string name="day_gusts">Vindkast</string>
+    <string name="day_gusts_x">Vindkast %1$s %2$s</string>
+    <string name="day_chance_precip_x">Sjanse for regn eller snø %1$s</string>
+    <string name="day_solunar_times">Solunartider</string>
+    <string name="day_moon_overhead">Månen i sør</string>
+    <string name="day_moon_underfoot">Månen i nord</string>
+    <string name="day_moonrise">Måneoppgang</string>
+    <string name="day_moonset">Månenedgang</string>
+    <string name="day_new_moon">Nymåne</string>
+    <string name="day_waxing_crescent">Voksende månesigd</string>
+    <string name="day_first_quarter">Første kvarter</string>
+    <string name="day_waxing_gibbous">Voksende måne</string>
+    <string name="day_full_moon">Fullmåne</string>
+    <string name="day_waning_gibbous">Minkende måne</string>
+    <string name="day_last_quarter">Siste kvarter</string>
+    <string name="day_waning_crescent">Minkende månesigd</string>
+    <string name="day_no_moon_events">Ingen månehendelser denne dagen.</string>
+    <string name="day_solunar_explainer">Hovedperioder: to timer rundt når månen står høyest eller lavest. Mindre perioder: én time rundt måneoppgang og månenedgang.</string>
+    <string name="day_major">Hoved</string>
+    <string name="day_minor">Mindre</string>
+    <string name="day_now">Nå</string>
+    <string name="day_rising">Stigende</string>
+    <string name="day_falling">Synkende</string>
+    <string name="day_high_water_at">Høyvann kl. %1$s · %2$s</string>
+    <string name="day_low_water_at">Lavvann kl. %1$s · %2$s</string>
+    <string name="day_spring_tides">Springflo: sterk strøm</string>
+    <string name="day_neap_tides">Nippflo: svak strøm</string>
+    <string name="day_unlock_tide_curve">Lås opp tidevannskurven</string>
+    <string name="day_high">Høy</string>
+    <string name="day_low">Lav</string>
+    <string name="day_tide_curve_a11y">Tidevannshøyde gjennom dagen</string>
+    <string name="day_helps">Hjelper</string>
+    <string name="day_hurts">Skader</string>
+</resources>

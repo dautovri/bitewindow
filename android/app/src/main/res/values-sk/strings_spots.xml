@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Upraviť miesto</string>
+    <string name="spot_edit_done">Hotovo</string>
+    <string name="spot_edit_delete">Vymazať miesto</string>
+    <string name="spot_edit_delete_confirm">Vymazať toto miesto?</string>
+    <string name="spot_edit_trips_stay">Jeho výpravy zostanú v denníku.</string>
+    <string name="spot_edit_move">Presunúť na zameriavač</string>
+    <string name="spot_edit_move_note">Presunie miesto na zameriavač uprostred mapy. Najprv posuňte mapu na nové miesto.</string>
+</resources>

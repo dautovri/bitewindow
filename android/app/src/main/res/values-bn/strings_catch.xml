@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">ছবিসহ মাছ</string>
+    <string name="catch_add_details">বিস্তারিত যোগ করুন</string>
+    <string name="catch_new_catch">নতুন শিকার</string>
+    <string name="catch_title">শিকার</string>
+    <string name="catch_remove_details">বিস্তারিত সরান</string>
+    <string name="catch_remove_details_message">মাছটি ট্রিপে গোনা থাকবে।</string>
+    <string name="catch_no_photo_yet">এখনো কোনো ছবি নেই</string>
+    <string name="catch_take_photo">ছবি তুলুন</string>
+    <string name="catch_choose_photo">ছবি বেছে নিন</string>
+    <string name="catch_remove_photo">ছবি সরান</string>
+    <string name="catch_photos_stay_on_device">ছবিগুলো এই ডিভাইসেই থাকে।</string>
+    <string name="catch_species">প্রজাতি</string>
+    <string name="catch_not_set">সেট করা নেই</string>
+    <string name="catch_length">দৈর্ঘ্য</string>
+    <string name="catch_weight">ওজন</string>
+    <string name="catch_bait">টোপ</string>
+    <string name="catch_optional">ঐচ্ছিক</string>
+    <string name="catch_released">ছেড়ে দেওয়া</string>
+    <string name="catch_note">নোট</string>
+    <string name="catch_add_where_i_am">আমার অবস্থান যোগ করুন</string>
+    <string name="catch_locating">আপনার অবস্থান খোঁজা হচ্ছে…</string>
+    <string name="catch_no_precise_position">সঠিক অবস্থান নেই। খোলা জায়গায় আবার চেষ্টা করুন।</string>
+    <string name="catch_remove_place">জায়গা সরান</string>
+    <string name="catch_place_saved">জায়গা সংরক্ষিত</string>
+    <string name="catch_at_the_spot">স্পটে</string>
+    <string name="catch_from_the_spot">স্পট থেকে %1$s</string>
+    <string name="catch_location_denied">যেখানে মাছ ধরেছেন সেখানে চিহ্নিত করতে সেটিংসে লোকেশনের অনুমতি দিন। অ্যাপটি এটি ছাড়াও চলে।</string>
+</resources>

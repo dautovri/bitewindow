@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Ryba s fotkou</string>
+    <string name="catch_add_details">Pridať podrobnosti</string>
+    <string name="catch_new_catch">Nový úlovok</string>
+    <string name="catch_title">Úlovok</string>
+    <string name="catch_remove_details">Odstrániť podrobnosti</string>
+    <string name="catch_remove_details_message">Ryba zostáva započítaná vo výprave.</string>
+    <string name="catch_no_photo_yet">Zatiaľ bez fotky</string>
+    <string name="catch_take_photo">Odfotiť</string>
+    <string name="catch_choose_photo">Vybrať fotku</string>
+    <string name="catch_remove_photo">Odstrániť fotku</string>
+    <string name="catch_photos_stay_on_device">Fotky zostávajú v tomto zariadení.</string>
+    <string name="catch_species">Druh</string>
+    <string name="catch_not_set">Nenastavené</string>
+    <string name="catch_length">Dĺžka</string>
+    <string name="catch_weight">Hmotnosť</string>
+    <string name="catch_bait">Nástraha</string>
+    <string name="catch_optional">Voliteľné</string>
+    <string name="catch_released">Pustená</string>
+    <string name="catch_note">Poznámka</string>
+    <string name="catch_add_where_i_am">Pridať moju polohu</string>
+    <string name="catch_locating">Hľadám polohu…</string>
+    <string name="catch_no_precise_position">Žiadna presná poloha. Skúste to znova vonku.</string>
+    <string name="catch_remove_place">Odstrániť miesto</string>
+    <string name="catch_place_saved">Miesto uložené</string>
+    <string name="catch_at_the_spot">Na mieste</string>
+    <string name="catch_from_the_spot">%1$s od miesta</string>
+    <string name="catch_location_denied">Povoľte polohu v Nastaveniach, aby ste mohli úlovok označiť tam, kde ste ho chytili. Aplikácia funguje aj bez nej.</string>
+</resources>

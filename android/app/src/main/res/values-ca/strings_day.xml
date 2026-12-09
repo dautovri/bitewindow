@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Hora a hora</string>
+    <string name="day_gusts">Ràfegues</string>
+    <string name="day_gusts_x">Ràfegues %1$s %2$s</string>
+    <string name="day_chance_precip_x">Probabilitat de pluja o neu %1$s</string>
+    <string name="day_solunar_times">Hores solunars</string>
+    <string name="day_moon_overhead">Lluna al zenit</string>
+    <string name="day_moon_underfoot">Lluna al nadir</string>
+    <string name="day_moonrise">Sortida de la lluna</string>
+    <string name="day_moonset">Posta de la lluna</string>
+    <string name="day_new_moon">Lluna nova</string>
+    <string name="day_waxing_crescent">Lluna creixent</string>
+    <string name="day_first_quarter">Quart creixent</string>
+    <string name="day_waxing_gibbous">Gibosa creixent</string>
+    <string name="day_full_moon">Lluna plena</string>
+    <string name="day_waning_gibbous">Gibosa minvant</string>
+    <string name="day_last_quarter">Quart minvant</string>
+    <string name="day_waning_crescent">Lluna minvant</string>
+    <string name="day_no_moon_events">No hi ha esdeveniments lunars aquest dia.</string>
+    <string name="day_solunar_explainer">Períodes majors: dues hores al voltant de la lluna al zenit o al nadir. Períodes menors: una hora al voltant de la sortida i la posta de la lluna.</string>
+    <string name="day_major">Major</string>
+    <string name="day_minor">Menor</string>
+    <string name="day_now">Ara</string>
+    <string name="day_rising">Pujant</string>
+    <string name="day_falling">Baixant</string>
+    <string name="day_high_water_at">Plenamar a les %1$s · %2$s</string>
+    <string name="day_low_water_at">Baixamar a les %1$s · %2$s</string>
+    <string name="day_spring_tides">Marees vives: corrent fort</string>
+    <string name="day_neap_tides">Marees mortes: corrent feble</string>
+    <string name="day_unlock_tide_curve">Desbloquejar la corba de marees</string>
+    <string name="day_high">Plenamar</string>
+    <string name="day_low">Baixamar</string>
+    <string name="day_tide_curve_a11y">Alçada de la marea al llarg del dia</string>
+    <string name="day_helps">Afavoreix</string>
+    <string name="day_hurts">Perjudica</string>
+</resources>

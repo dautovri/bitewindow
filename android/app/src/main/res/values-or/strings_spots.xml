@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">ସ୍ଥାନ ସମ୍ପାଦନ କରନ୍ତୁ</string>
+    <string name="spot_edit_done">ହୋଇଗଲା</string>
+    <string name="spot_edit_delete">ସ୍ଥାନ ବିଲୋପ କରନ୍ତୁ</string>
+    <string name="spot_edit_delete_confirm">ଏହି ସ୍ଥାନ ବିଲୋପ କରିବେ?</string>
+    <string name="spot_edit_trips_stay">ଏହାର ଯାତ୍ରାଗୁଡ଼ିକ ଲଗରେ ରହିବ।</string>
+    <string name="spot_edit_move">କ୍ରସହେୟାରକୁ ଘୁଞ୍ଚାନ୍ତୁ</string>
+    <string name="spot_edit_move_note">ସ୍ଥାନକୁ ମାନଚିତ୍ରର ମଝିରେ ଥିବା କ୍ରସହେୟାରକୁ ଘୁଞ୍ଚାଏ। ପ୍ରଥମେ ମାନଚିତ୍ରକୁ ସେଠାକୁ ଘୁଞ୍ଚାନ୍ତୁ।</string>
+</resources>

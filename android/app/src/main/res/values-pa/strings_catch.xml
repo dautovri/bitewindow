@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">ਫੋਟੋ ਸਮੇਤ ਮੱਛੀ</string>
+    <string name="catch_add_details">ਵੇਰਵੇ ਸ਼ਾਮਲ ਕਰੋ</string>
+    <string name="catch_new_catch">ਨਵਾਂ ਸ਼ਿਕਾਰ</string>
+    <string name="catch_title">ਸ਼ਿਕਾਰ</string>
+    <string name="catch_remove_details">ਵੇਰਵੇ ਹਟਾਓ</string>
+    <string name="catch_remove_details_message">ਮੱਛੀ ਟ੍ਰਿਪ ਵਿੱਚ ਗਿਣੀ ਰਹਿੰਦੀ ਹੈ।</string>
+    <string name="catch_no_photo_yet">ਹਾਲੇ ਕੋਈ ਫੋਟੋ ਨਹੀਂ</string>
+    <string name="catch_take_photo">ਫੋਟੋ ਖਿੱਚੋ</string>
+    <string name="catch_choose_photo">ਫੋਟੋ ਚੁਣੋ</string>
+    <string name="catch_remove_photo">ਫੋਟੋ ਹਟਾਓ</string>
+    <string name="catch_photos_stay_on_device">ਫੋਟੋਆਂ ਇਸੇ ਡਿਵਾਈਸ ਉੱਤੇ ਰਹਿੰਦੀਆਂ ਹਨ।</string>
+    <string name="catch_species">ਪ੍ਰਜਾਤੀ</string>
+    <string name="catch_not_set">ਸੈੱਟ ਨਹੀਂ</string>
+    <string name="catch_length">ਲੰਬਾਈ</string>
+    <string name="catch_weight">ਭਾਰ</string>
+    <string name="catch_bait">ਚਾਰਾ</string>
+    <string name="catch_optional">ਵਿਕਲਪਿਕ</string>
+    <string name="catch_released">ਛੱਡ ਦਿੱਤੀ</string>
+    <string name="catch_note">ਨੋਟ</string>
+    <string name="catch_add_where_i_am">ਮੈਂ ਜਿੱਥੇ ਹਾਂ ਸ਼ਾਮਲ ਕਰੋ</string>
+    <string name="catch_locating">ਤੁਹਾਡੀ ਸਥਿਤੀ ਲੱਭੀ ਜਾ ਰਹੀ ਹੈ…</string>
+    <string name="catch_no_precise_position">ਸਹੀ ਸਥਿਤੀ ਨਹੀਂ। ਖੁੱਲ੍ਹੀ ਥਾਂ ਵਿੱਚ ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।</string>
+    <string name="catch_remove_place">ਥਾਂ ਹਟਾਓ</string>
+    <string name="catch_place_saved">ਥਾਂ ਸੁਰੱਖਿਅਤ ਕੀਤੀ</string>
+    <string name="catch_at_the_spot">ਸਪਾਟ ਉੱਤੇ</string>
+    <string name="catch_from_the_spot">ਸਪਾਟ ਤੋਂ %1$s</string>
+    <string name="catch_location_denied">ਜਿੱਥੇ ਸ਼ਿਕਾਰ ਫੜਿਆ ਉੱਥੇ ਨਿਸ਼ਾਨ ਲਾਉਣ ਲਈ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਟਿਕਾਣੇ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ। ਐਪ ਇਸ ਤੋਂ ਬਿਨਾਂ ਵੀ ਚੱਲਦੀ ਹੈ।</string>
+</resources>

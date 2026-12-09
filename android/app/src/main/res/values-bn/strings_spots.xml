@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">স্থান সম্পাদনা</string>
+    <string name="spot_edit_done">সম্পন্ন</string>
+    <string name="spot_edit_delete">স্থান মুছুন</string>
+    <string name="spot_edit_delete_confirm">এই স্থানটি মুছবেন?</string>
+    <string name="spot_edit_trips_stay">এর ট্রিপগুলো লগে থেকে যাবে।</string>
+    <string name="spot_edit_move">ক্রসহেয়ারে সরান</string>
+    <string name="spot_edit_move_note">স্থানটিকে মানচিত্রের মাঝের ক্রসহেয়ারে সরায়। আগে মানচিত্রটি সেখানে সরান।</string>
+</resources>

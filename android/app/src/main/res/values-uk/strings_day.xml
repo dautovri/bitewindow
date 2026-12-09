@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Щогодини</string>
+    <string name="day_gusts">Пориви</string>
+    <string name="day_gusts_x">Пориви %1$s %2$s</string>
+    <string name="day_chance_precip_x">Імовірність дощу або снігу %1$s</string>
+    <string name="day_solunar_times">Солунарні періоди</string>
+    <string name="day_moon_overhead">Місяць у зеніті</string>
+    <string name="day_moon_underfoot">Місяць у надирі</string>
+    <string name="day_moonrise">Схід місяця</string>
+    <string name="day_moonset">Захід місяця</string>
+    <string name="day_new_moon">Молодик</string>
+    <string name="day_waxing_crescent">Молодий місяць</string>
+    <string name="day_first_quarter">Перша чверть</string>
+    <string name="day_waxing_gibbous">Прибуваючий місяць</string>
+    <string name="day_full_moon">Повня</string>
+    <string name="day_waning_gibbous">Спадаючий місяць</string>
+    <string name="day_last_quarter">Остання чверть</string>
+    <string name="day_waning_crescent">Старий місяць</string>
+    <string name="day_no_moon_events">Цього дня немає місячних подій.</string>
+    <string name="day_solunar_explainer">Основні періоди: дві години навколо місяця в зеніті чи надирі. Другорядні періоди: година навколо сходу й заходу місяця.</string>
+    <string name="day_major">Основний</string>
+    <string name="day_minor">Другорядний</string>
+    <string name="day_now">Зараз</string>
+    <string name="day_rising">Приплив</string>
+    <string name="day_falling">Відплив</string>
+    <string name="day_high_water_at">Повна вода о %1$s · %2$s</string>
+    <string name="day_low_water_at">Мала вода о %1$s · %2$s</string>
+    <string name="day_spring_tides">Сизигійні припливи: сильна течія</string>
+    <string name="day_neap_tides">Квадратурні припливи: слабка течія</string>
+    <string name="day_unlock_tide_curve">Розблокувати криву припливів</string>
+    <string name="day_high">Повна вода</string>
+    <string name="day_low">Мала вода</string>
+    <string name="day_tide_curve_a11y">Висота припливу протягом дня</string>
+    <string name="day_helps">Допомагає</string>
+    <string name="day_hurts">Заважає</string>
+</resources>

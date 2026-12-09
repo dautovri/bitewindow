@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">ปลาพร้อมรูป</string>
+    <string name="catch_add_details">เพิ่มรายละเอียด</string>
+    <string name="catch_new_catch">ปลาที่ได้ใหม่</string>
+    <string name="catch_title">ปลาที่ได้</string>
+    <string name="catch_remove_details">ลบรายละเอียด</string>
+    <string name="catch_remove_details_message">ปลายังนับอยู่ในทริป</string>
+    <string name="catch_no_photo_yet">ยังไม่มีรูป</string>
+    <string name="catch_take_photo">ถ่ายรูป</string>
+    <string name="catch_choose_photo">เลือกรูป</string>
+    <string name="catch_remove_photo">ลบรูป</string>
+    <string name="catch_photos_stay_on_device">รูปจะอยู่ในอุปกรณ์นี้เท่านั้น</string>
+    <string name="catch_species">ชนิด</string>
+    <string name="catch_not_set">ไม่ได้ตั้ง</string>
+    <string name="catch_length">ความยาว</string>
+    <string name="catch_weight">น้ำหนัก</string>
+    <string name="catch_bait">เหยื่อ</string>
+    <string name="catch_optional">ไม่บังคับ</string>
+    <string name="catch_released">ปล่อยคืน</string>
+    <string name="catch_note">บันทึก</string>
+    <string name="catch_add_where_i_am">เพิ่มตำแหน่งของฉัน</string>
+    <string name="catch_locating">กำลังหาตำแหน่ง…</string>
+    <string name="catch_no_precise_position">ไม่มีตำแหน่งที่แม่นยำ ลองอีกครั้งในที่โล่ง</string>
+    <string name="catch_remove_place">ลบสถานที่</string>
+    <string name="catch_place_saved">บันทึกสถานที่แล้ว</string>
+    <string name="catch_at_the_spot">ที่จุดตกปลา</string>
+    <string name="catch_from_the_spot">ห่างจากจุดตกปลา %1$s</string>
+    <string name="catch_location_denied">อนุญาตตำแหน่งในการตั้งค่าเพื่อปักหมุดปลาตรงที่คุณจับได้ แอปใช้งานได้โดยไม่ต้องใช้ตำแหน่ง</string>
+</resources>

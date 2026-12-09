@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Ryba ze zdjęciem</string>
+    <string name="catch_add_details">Dodaj szczegóły</string>
+    <string name="catch_new_catch">Nowy połów</string>
+    <string name="catch_title">Połów</string>
+    <string name="catch_remove_details">Usuń szczegóły</string>
+    <string name="catch_remove_details_message">Ryba nadal liczy się w wyprawie.</string>
+    <string name="catch_no_photo_yet">Jeszcze bez zdjęcia</string>
+    <string name="catch_take_photo">Zrób zdjęcie</string>
+    <string name="catch_choose_photo">Wybierz zdjęcie</string>
+    <string name="catch_remove_photo">Usuń zdjęcie</string>
+    <string name="catch_photos_stay_on_device">Zdjęcia zostają na tym urządzeniu.</string>
+    <string name="catch_species">Gatunek</string>
+    <string name="catch_not_set">Nie ustawiono</string>
+    <string name="catch_length">Długość</string>
+    <string name="catch_weight">Waga</string>
+    <string name="catch_bait">Przynęta</string>
+    <string name="catch_optional">Opcjonalnie</string>
+    <string name="catch_released">Wypuszczona</string>
+    <string name="catch_note">Notatka</string>
+    <string name="catch_add_where_i_am">Dodaj moją pozycję</string>
+    <string name="catch_locating">Szukanie pozycji…</string>
+    <string name="catch_no_precise_position">Brak dokładnej pozycji. Spróbuj ponownie na otwartym terenie.</string>
+    <string name="catch_remove_place">Usuń miejsce</string>
+    <string name="catch_place_saved">Miejsce zapisane</string>
+    <string name="catch_at_the_spot">Na łowisku</string>
+    <string name="catch_from_the_spot">%1$s od łowiska</string>
+    <string name="catch_location_denied">Zezwól na lokalizację w Ustawieniach, aby oznaczyć połów tam, gdzie go złowiłeś. Aplikacja działa bez tego.</string>
+</resources>

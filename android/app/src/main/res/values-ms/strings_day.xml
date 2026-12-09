@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Jam demi jam</string>
+    <string name="day_gusts">Tiupan</string>
+    <string name="day_gusts_x">Tiupan %1$s %2$s</string>
+    <string name="day_chance_precip_x">Peluang hujan atau salji %1$s</string>
+    <string name="day_solunar_times">Waktu solunar</string>
+    <string name="day_moon_overhead">Bulan di atas kepala</string>
+    <string name="day_moon_underfoot">Bulan di bawah kaki</string>
+    <string name="day_moonrise">Bulan terbit</string>
+    <string name="day_moonset">Bulan terbenam</string>
+    <string name="day_new_moon">Anak bulan</string>
+    <string name="day_waxing_crescent">Sabit awal</string>
+    <string name="day_first_quarter">Suku pertama</string>
+    <string name="day_waxing_gibbous">Bulan cembung awal</string>
+    <string name="day_full_moon">Bulan purnama</string>
+    <string name="day_waning_gibbous">Bulan cembung akhir</string>
+    <string name="day_last_quarter">Suku akhir</string>
+    <string name="day_waning_crescent">Sabit akhir</string>
+    <string name="day_no_moon_events">Tiada peristiwa bulan pada hari ini.</string>
+    <string name="day_solunar_explainer">Tempoh utama: dua jam sekitar bulan di atas kepala atau di bawah kaki. Tempoh kecil: sejam sekitar bulan terbit dan terbenam.</string>
+    <string name="day_major">Utama</string>
+    <string name="day_minor">Kecil</string>
+    <string name="day_now">Kini</string>
+    <string name="day_rising">Naik</string>
+    <string name="day_falling">Surut</string>
+    <string name="day_high_water_at">Air pasang pada %1$s · %2$s</string>
+    <string name="day_low_water_at">Air surut pada %1$s · %2$s</string>
+    <string name="day_spring_tides">Air pasang besar: arus kuat</string>
+    <string name="day_neap_tides">Air pasang perbani: arus lemah</string>
+    <string name="day_unlock_tide_curve">Buka kunci lengkung pasang surut</string>
+    <string name="day_high">Pasang</string>
+    <string name="day_low">Surut</string>
+    <string name="day_tide_curve_a11y">Ketinggian pasang surut sepanjang hari</string>
+    <string name="day_helps">Membantu</string>
+    <string name="day_hurts">Menjejaskan</string>
+</resources>

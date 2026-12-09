@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">ਥਾਂ ਸੋਧੋ</string>
+    <string name="spot_edit_done">ਹੋ ਗਿਆ</string>
+    <string name="spot_edit_delete">ਥਾਂ ਮਿਟਾਓ</string>
+    <string name="spot_edit_delete_confirm">ਕੀ ਇਹ ਥਾਂ ਮਿਟਾਉਣੀ ਹੈ?</string>
+    <string name="spot_edit_trips_stay">ਇਸਦੀਆਂ ਯਾਤਰਾਵਾਂ ਲੌਗ ਵਿੱਚ ਰਹਿਣਗੀਆਂ।</string>
+    <string name="spot_edit_move">ਕ੍ਰਾਸਹੇਅਰ \'ਤੇ ਲਿਜਾਓ</string>
+    <string name="spot_edit_move_note">ਥਾਂ ਨੂੰ ਨਕਸ਼ੇ ਦੇ ਵਿਚਕਾਰ ਵਾਲੇ ਕ੍ਰਾਸਹੇਅਰ \'ਤੇ ਲਿਜਾਂਦਾ ਹੈ। ਪਹਿਲਾਂ ਨਕਸ਼ੇ ਨੂੰ ਉੱਥੇ ਖਿਸਕਾਓ।</string>
+</resources>

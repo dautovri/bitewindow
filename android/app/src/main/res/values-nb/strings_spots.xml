@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Rediger plass</string>
+    <string name="spot_edit_done">Ferdig</string>
+    <string name="spot_edit_delete">Slett plass</string>
+    <string name="spot_edit_delete_confirm">Vil du slette denne plassen?</string>
+    <string name="spot_edit_trips_stay">Turene blir værende i loggen.</string>
+    <string name="spot_edit_move">Flytt til trådkorset</string>
+    <string name="spot_edit_move_note">Flytter plassen til trådkorset midt på kartet. Flytt kartet dit først.</string>
+</resources>

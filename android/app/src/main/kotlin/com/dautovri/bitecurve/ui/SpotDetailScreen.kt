@@ -236,6 +236,31 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                             Conditions(moment, forecast?.hours ?: emptyList(), spot.latitude, spot.longitude, zone)
                         }
 
+                        // Mean weighted contribution of each active factor over the window, with the reading behind it.
+                        val factors: List<Factor>? = day.window?.let { w ->
+                            val inside = day.points.filter { it.time >= w.start && it.time <= w.end }
+                            if (inside.isEmpty()) return@let null
+                            fun mean(pick: (ScorePoint) -> Double) = inside.sumOf(pick) / inside.size
+                            buildList {
+                                add(Factor(stringResource(R.string.light), mean { it.contributions.light }, Icons.Filled.WbSunny, conditions.cloud))
+                                waterReading?.let { water ->
+                                    // "≈" marks an estimate.
+                                    val degrees = temperature(water.tempC)
+                                    add(Factor(stringResource(R.string.water_temperature), mean { it.contributions.thermal }, Icons.Filled.Thermostat, if (water.isMeasured) degrees else "≈ $degrees"))
+                                }
+                                if (!day.weatherless) {
+                                    add(Factor(stringResource(R.string.wind), mean { it.contributions.wind }, Icons.Filled.Air, conditions.wind))
+                                    add(Factor(stringResource(R.string.pressure_trend), mean { it.contributions.pressure }, Icons.Filled.Speed, conditions.pressure, conditions.pressureTrend))
+                                }
+                                add(Factor(stringResource(R.string.moon), mean { it.contributions.solunar }, moonPhase = conditions.moonPhaseAngle))
+                                // Without a station the tide term still counts: the moon phase stands in for spring and neap tides.
+                                if (spot.isSalt) {
+                                    val reading = if (tide == null && tideLoaded) stringResource(R.string.moon_phase_estimate) else null
+                                    add(Factor(stringResource(R.string.tide), mean { it.contributions.tide }, Icons.Filled.Waves, reading))
+                                }
+                            }
+                        }
+
                         // The day's index and best window, the curve, and the expected catch.
                         BiteCard {
                             Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
@@ -272,11 +297,6 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                                         day.points, day.window, conditions.sunrise, conditions.sunset, zone, Modifier.height(190.dp),
                                         entranceKey = "curve:${spot.id}",
                                     )
-                                    val station = tide
-                                    if (isPro && spot.isSalt && station != null) {
-                                        val samples = remember(station, day.date) { station.curve(day.date, dayEnd) }
-                                        TideChart(samples, zone, Modifier.height(84.dp))
-                                    }
                                 } else {
                                     // The day's real frame (daylight, best window) with the curve withheld, never a made-up one.
                                     Box(Modifier.clip(RoundedCornerShape(14.dp)).clickable { onPaywall(PaywallContext.CURVE) }, contentAlignment = Alignment.Center) {
@@ -298,6 +318,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                                 }
 
                                 if (window != null) {
+                                    factors?.let { HelpsHurts(it) }
                                     Hairline()
                                     // Pro: the number, with the personal multiplier it includes. Free: the label and a lock.
                                     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -342,6 +363,16 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                             }
                         }
 
+                        // Everyone: the weather hour by hour. Pro: with each hour's bite index.
+                        val dayEndTime = startOfDay(day.date + 3600, zone, 1)
+                        val nowOnDay = if (isToday) nowSeconds() else null
+                        val dayHours = remember(forecast, day.date) {
+                            (forecast?.hours ?: emptyList()).filter { it.time >= day.date && it.time < dayEndTime }.sortedBy { it.time }
+                        }
+                        if (dayHours.isNotEmpty()) {
+                            HourlyCard(dayHours, if (isPro) day.points else null, conditions.sunrise, conditions.sunset, zone, nowOnDay)
+                        }
+
                         // One tap from the forecast to the log, while no trip is running.
                         if (isToday && data.trips.none { it.isActive }) {
                             OutlinedButton(
@@ -364,28 +395,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                         val window = day.window
                         // Pro: every factor, on every day. Free: the two that move today's score most.
                         if ((isPro || isToday) && window != null) {
-                            // Mean weighted contribution of each active factor over the window, with the reading behind it.
-                            val inside = day.points.filter { it.time >= window.start && it.time <= window.end }
-                            if (inside.isNotEmpty()) {
-                                fun mean(pick: (ScorePoint) -> Double) = inside.sumOf(pick) / inside.size
-                                val factors = buildList {
-                                    add(Factor(stringResource(R.string.light), mean { it.contributions.light }, Icons.Filled.WbSunny, conditions.cloud))
-                                    waterReading?.let { water ->
-                                        // "≈" marks an estimate.
-                                        val degrees = temperature(water.tempC)
-                                        add(Factor(stringResource(R.string.water_temperature), mean { it.contributions.thermal }, Icons.Filled.Thermostat, if (water.isMeasured) degrees else "≈ $degrees"))
-                                    }
-                                    if (!day.weatherless) {
-                                        add(Factor(stringResource(R.string.wind), mean { it.contributions.wind }, Icons.Filled.Air, conditions.wind))
-                                        add(Factor(stringResource(R.string.pressure_trend), mean { it.contributions.pressure }, Icons.Filled.Speed, conditions.pressure, conditions.pressureTrend))
-                                    }
-                                    add(Factor(stringResource(R.string.moon), mean { it.contributions.solunar }, moonPhase = conditions.moonPhaseAngle))
-                                    // Without a station the tide term still counts: the moon phase stands in for spring and neap tides.
-                                    if (spot.isSalt) {
-                                        val reading = if (tide == null && tideLoaded) stringResource(R.string.moon_phase_estimate) else null
-                                        add(Factor(stringResource(R.string.tide), mean { it.contributions.tide }, Icons.Filled.Waves, reading))
-                                    }
-                                }
+                            if (factors != null) {
                                 if (isPro) {
                                     BiteCard { FactorBreakdown(factors) }
                                 } else {
@@ -409,11 +419,16 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                             }
                         }
 
+                        val solunar = remember(day.date, spot.latitude, spot.longitude) { SolunarDay(day.date, dayEndTime, spot.latitude, spot.longitude) }
+                        SolunarCard(solunar, zone, nowOnDay)
+
                         // Everyone: tide times at saltwater spots, and where they come from.
-                        if (spot.isSalt) {
+                        val station = tide
+                        if (spot.isSalt && station != null) {
+                            TideCard(station, day.date, dayEndTime, zone, nowOnDay, showsCurve = isPro) { onPaywall(PaywallContext.CURVE) }
+                        } else if (spot.isSalt) {
                             BiteCard {
                                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                                    val station = tide
                                     if (station != null) {
                                         val extremes = remember(station, day.date) { station.extremes(day.date, startOfDay(day.date + 3600, zone, 1)) }
                                         if (extremes.isNotEmpty()) {

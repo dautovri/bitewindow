@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Изменить место</string>
+    <string name="spot_edit_done">Готово</string>
+    <string name="spot_edit_delete">Удалить место</string>
+    <string name="spot_edit_delete_confirm">Удалить это место?</string>
+    <string name="spot_edit_trips_stay">Его рыбалки останутся в журнале.</string>
+    <string name="spot_edit_move">Переместить к прицелу</string>
+    <string name="spot_edit_move_note">Переносит место к прицелу в центре карты. Сначала сдвиньте карту туда.</string>
+</resources>

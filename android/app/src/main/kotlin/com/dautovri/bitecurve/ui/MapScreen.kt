@@ -42,6 +42,7 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Cancel
+import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material.icons.filled.MyLocation
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.AlertDialog
@@ -196,6 +197,8 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (
     val scope = rememberCoroutineScope()
     val focus = LocalFocusManager.current
     val data by app.store.data.collectAsStateWithLifecycle()
+    val catchTotals = remember(data) { data.catchTotalsBySpot() }
+    val catchPlaces = remember(data) { data.catchPlaces() }
     val unlimitedSpots by app.entitlements.hasUnlimitedSpots.collectAsStateWithLifecycle()
     val lastPrefetch by app.forecasts.lastPrefetch.collectAsStateWithLifecycle()
     val spots = data.spots
@@ -205,6 +208,8 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (
     var cameraTick by remember { mutableIntStateOf(0) }
     var center by remember { mutableStateOf<LatLng?>(null) }
     var selectedSpotId by remember { mutableStateOf<String?>(null) }
+    /** The spot whose settings sheet is open, from the edit button on its card. */
+    var editingSpotId by remember { mutableStateOf<String?>(null) }
     var myLocation by remember { mutableStateOf<LatLng?>(null) }
     var showLocationHelp by remember { mutableStateOf(false) }
     var query by remember { mutableStateOf("") }
@@ -365,10 +370,16 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (
                 val p = projection.toScreenLocation(me)
                 Box(Modifier.pinAt(p.x, p.y, 9.dp).size(18.dp).shadow(3.dp, CircleShape).background(Color.White, CircleShape).padding(3.dp).background(Color(0xFF2563EB), CircleShape))
             }
+            // Single catches saved with their place, under the spot pins.
+            for ((_, detail) in catchPlaces) {
+                val (lat, lon) = detail.place ?: continue
+                val p = projection.toScreenLocation(LatLng(lat, lon))
+                Box(Modifier.pinAt(p.x, p.y, 11.dp)) { CatchPin() }
+            }
             for (spot in spots) {
                 val p = projection.toScreenLocation(LatLng(spot.latitude, spot.longitude))
                 Box(Modifier.pinAt(p.x, p.y, 17.dp)) {
-                    SpotPin(spot.name, indices[spot.id], outlooks[spot.id]?.ranked?.firstOrNull()) {
+                    SpotPin(spot.name, indices[spot.id], outlooks[spot.id]?.ranked?.firstOrNull(), catchTotals[spot.id] ?: 0) {
                         focus.clearFocus()
                         selectedSpotId = spot.id
                     }
@@ -415,7 +426,7 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (
         Box(Modifier.align(Alignment.BottomCenter).padding(16.dp).widthIn(max = Theme.readableWidth)) {
             val selected = spots.firstOrNull { it.id == selectedSpotId }
             if (selected != null) {
-                SpeciesNowCard(selected, outlooks[selected.id]) { selectedSpotId = null }
+                SpeciesNowCard(selected, outlooks[selected.id], onEdit = { editingSpotId = selected.id }) { selectedSpotId = null }
             } else {
                 // Out of the way while a spot's card is open, so the map stays visible.
                 Button(
@@ -449,6 +460,21 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (
         }
     }
 
+    editingSpotId?.let { id ->
+        SpotEditSheet(
+            id,
+            onDismiss = { editingSpotId = null },
+            // Pan the map so the crosshair sits on the new place; the spot jumps there. Its zone
+            // is looked up again for the new place.
+            onMove = {
+                center?.let { at ->
+                    app.store.updateSpot(id) { it.copy(latitude = at.latitude, longitude = at.longitude, timeZoneId = null) }
+                    editingSpotId = null
+                    selectedSpotId = null
+                }
+            },
+        )
+    }
     if (pending != null) {
         AddSpotDialog(suggestion, onDismiss = { pending = null }, onSave = ::addSpot)
     }
@@ -584,15 +610,27 @@ private fun SpotPill(name: String, index: Double?, onClick: () -> Unit) {
     }
 }
 
+/** A small fish marker where a single catch was made. */
+@Composable
+private fun CatchPin() {
+    val label = stringResource(R.string.catch_title)
+    Box(
+        Modifier.size(22.dp).shadow(2.dp, CircleShape).background(Color.White, CircleShape).padding(1.5.dp)
+            .background(Theme.colors.accent, CircleShape).semantics { contentDescription = label },
+        contentAlignment = Alignment.Center,
+    ) { FishIcon(Modifier.size(12.dp), Color.White) }
+}
+
 /** Pin for a saved spot: its index in a circle, its name, and the fish the water suits best now. */
 @Composable
-private fun SpotPin(name: String, index: Double?, best: SpeciesOutlook?, onClick: () -> Unit) {
+private fun SpotPin(name: String, index: Double?, best: SpeciesOutlook?, catches: Int, onClick: () -> Unit) {
     val context = LocalContext.current
     val colors = Theme.colors
     val shown = best?.takeIf { it.index >= 50 }
     val state = listOfNotNull(
         index?.let { "${stringResource(R.string.bite_index)} ${it.roundToInt()}" },
         shown?.let { "${stringResource(R.string.best_match_right_now)}: ${it.species.label(context)}" },
+        catches.takeIf { it > 0 }?.let { stringResource(R.string.fish_caught_x, it) },
     ).joinToString(", ")
     Column(
         Modifier.clickable(onClick = onClick, indication = null, interactionSource = null)
@@ -607,10 +645,22 @@ private fun SpotPin(name: String, index: Double?, best: SpeciesOutlook?, onClick
             if (index != null) Text("${index.roundToInt()}", color = Color.White, fontSize = 14.sp, fontWeight = FontWeight.Bold)
             else FishIcon(Modifier.size(16.dp), Color.White)
         }
-        Text(
-            name, style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.SemiBold, color = colors.primaryText, maxLines = 1,
-            modifier = Modifier.background(colors.card.copy(alpha = 0.94f), CircleShape).border(0.5.dp, colors.stroke, CircleShape).padding(horizontal = 7.dp, vertical = 3.dp),
-        )
+        Row(
+            Modifier.background(colors.card.copy(alpha = 0.94f), CircleShape).border(0.5.dp, colors.stroke, CircleShape).padding(horizontal = 7.dp, vertical = 3.dp),
+            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp),
+        ) {
+            Text(name, style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.SemiBold, color = colors.primaryText, maxLines = 1)
+            // Fish logged here on all trips: where it worked, at a glance.
+            if (catches > 0) {
+                Row(
+                    Modifier.background(colors.accent.copy(alpha = 0.16f), CircleShape).padding(horizontal = 5.dp, vertical = 1.dp),
+                    verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(2.dp),
+                ) {
+                    FishIcon(Modifier.size(10.dp), colors.accent)
+                    Text("$catches", style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.Bold, color = colors.accent)
+                }
+            }
+        }
         if (shown != null) {
             Row(
                 Modifier.background(colors.bite(shown.index), CircleShape).border(1.dp, Color.White.copy(alpha = 0.8f), CircleShape).padding(start = 4.dp, end = 8.dp, top = 2.dp, bottom = 2.dp),
@@ -625,7 +675,7 @@ private fun SpotPin(name: String, index: Double?, best: SpeciesOutlook?, onClick
 
 /** Card for a tapped spot: the fish the water suits right now, with their bite index. */
 @Composable
-private fun SpeciesNowCard(spot: Spot, outlook: SpotOutlook?, onClose: () -> Unit) {
+private fun SpeciesNowCard(spot: Spot, outlook: SpotOutlook?, onEdit: () -> Unit, onClose: () -> Unit) {
     val context = LocalContext.current
     val colors = Theme.colors
     BiteCard(padding = 14.dp) {
@@ -643,6 +693,8 @@ private fun SpeciesNowCard(spot: Spot, outlook: SpotOutlook?, onClose: () -> Uni
                         Text(text, style = MaterialTheme.typography.bodySmall, color = colors.secondaryText)
                     }
                 }
+                Icon(Icons.Filled.Tune, stringResource(R.string.spot_edit_title), Modifier.size(26.dp).clip(CircleShape).clickable(onClick = onEdit).padding(2.dp), tint = colors.accent)
+                Spacer(Modifier.width(10.dp))
                 Icon(Icons.Filled.Cancel, stringResource(R.string.close), Modifier.size(26.dp).clip(CircleShape).clickable(onClick = onClose), tint = colors.secondaryText)
             }
             val ranked = outlook?.ranked ?: emptyList()

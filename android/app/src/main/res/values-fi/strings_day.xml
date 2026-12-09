@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Tunti tunnilta</string>
+    <string name="day_gusts">Puuskat</string>
+    <string name="day_gusts_x">Puuskat %1$s %2$s</string>
+    <string name="day_chance_precip_x">Sateen tai lumen todennäköisyys %1$s</string>
+    <string name="day_solunar_times">Solunaariajat</string>
+    <string name="day_moon_overhead">Kuu ylimmillään</string>
+    <string name="day_moon_underfoot">Kuu alimmillaan</string>
+    <string name="day_moonrise">Kuunnousu</string>
+    <string name="day_moonset">Kuunlasku</string>
+    <string name="day_new_moon">Uusikuu</string>
+    <string name="day_waxing_crescent">Kasvava sirppi</string>
+    <string name="day_first_quarter">Ensimmäinen neljännes</string>
+    <string name="day_waxing_gibbous">Kasvava kuu</string>
+    <string name="day_full_moon">Täysikuu</string>
+    <string name="day_waning_gibbous">Vähenevä kuu</string>
+    <string name="day_last_quarter">Viimeinen neljännes</string>
+    <string name="day_waning_crescent">Vähenevä sirppi</string>
+    <string name="day_no_moon_events">Ei kuutapahtumia tänä päivänä.</string>
+    <string name="day_solunar_explainer">Pääjaksot: kaksi tuntia kuun ylimmän tai alimman kohdan ympärillä. Sivujaksot: tunti kuunnousun ja kuunlaskun ympärillä.</string>
+    <string name="day_major">Pääjakso</string>
+    <string name="day_minor">Sivujakso</string>
+    <string name="day_now">Nyt</string>
+    <string name="day_rising">Nousee</string>
+    <string name="day_falling">Laskee</string>
+    <string name="day_high_water_at">Nousuvesi klo %1$s · %2$s</string>
+    <string name="day_low_water_at">Laskuvesi klo %1$s · %2$s</string>
+    <string name="day_spring_tides">Tulvavuoksi: voimakas virtaus</string>
+    <string name="day_neap_tides">Vähävuoksi: heikko virtaus</string>
+    <string name="day_unlock_tide_curve">Avaa vuorovesikäyrä</string>
+    <string name="day_high">Nousuvesi</string>
+    <string name="day_low">Laskuvesi</string>
+    <string name="day_tide_curve_a11y">Vuoroveden korkeus päivän aikana</string>
+    <string name="day_helps">Auttaa</string>
+    <string name="day_hurts">Haittaa</string>
+</resources>

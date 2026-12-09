@@ -95,6 +95,8 @@ data class Trip(
      * running trip; null when they did not answer. Nothing is guessed.
      */
     val planned: Boolean? = null,
+    /** The noted fish of this trip, oldest first (see `CatchDetail`); null in trips saved before the catch log. */
+    val catchDetails: List<CatchDetail>? = null,
 ) {
     val isActive: Boolean get() = endedAt == null
     val hours: Double get() = ((endedAt ?: nowSeconds()) - startedAt) / 3600
@@ -106,11 +108,58 @@ data class Trip(
         return copy(catchCount = catchCount + 1, catchTimes = times)
     }
 
-    /** Takes back the last fish. */
+    /** Takes back the last fish; details beyond the new count go with it (see `trimmedCatchDetails`). */
     fun withoutLastCatch(): Trip {
         if (catchCount <= 0) return this
         val times = catchTimes?.let { if (it.size == catchCount) it.dropLast(1) else it }
-        return copy(catchCount = catchCount - 1, catchTimes = times)
+        return copy(catchCount = catchCount - 1, catchTimes = times).trimmedCatchDetails()
+    }
+
+    /** The noted fish, oldest first. */
+    val details: List<CatchDetail> get() = catchDetails ?: emptyList()
+
+    /**
+     * Whether another fish can still get details. A running trip always can (the fish is counted
+     * with it); a finished one only up to its count, which stays as logged because the forecast
+     * check was filed with it.
+     */
+    val canAddCatchDetail: Boolean
+        get() = if (isActive) catchCount < MAX_CATCHES else details.size < catchCount
+
+    /** The time a new detail gets: now on a running trip, else the time of the next fish without details. */
+    fun nextDetailTime(now: Double = nowSeconds()): Double {
+        if (isActive) return now
+        val noted = details.size
+        completeCatchTimes?.let { if (noted < it.size) return it[noted] }
+        return endedAt ?: startedAt
+    }
+
+    /** Saves a detail; a new one on a running trip counts its fish too. */
+    fun withCatchDetail(detail: CatchDetail): Trip {
+        val all = details
+        val index = all.indexOfFirst { it.id == detail.id }
+        if (index >= 0) return copy(catchDetails = all.toMutableList().also { it[index] = detail }.sortedBy { it.time })
+        if (!canAddCatchDetail) return this
+        val counted = if (isActive) withCatch(detail.time) else this
+        return counted.copy(catchDetails = (all + detail).sortedBy { it.time })
+    }
+
+    /** Removes the notes and the photo record; the fish stays counted. */
+    fun withoutCatchDetail(id: String): Trip =
+        copy(catchDetails = details.filter { it.id != id }.ifEmpty { null })
+
+    /** No more details than fish: the newest go first. */
+    fun trimmedCatchDetails(): Trip {
+        val all = catchDetails ?: return this
+        if (all.size <= catchCount) return this
+        return copy(catchDetails = all.take(catchCount.coerceAtLeast(0)).ifEmpty { null })
+    }
+
+    /** Where this trip's noted fish were caught, as (latitude, longitude). For map pins. */
+    fun catchPlaces(): List<Pair<Double, Double>> = details.mapNotNull { it.place }
+
+    companion object {
+        const val MAX_CATCHES = 500
     }
 
     /** The catch times, when every fish of the trip has one. */
@@ -126,6 +175,34 @@ data class Trip(
             if (h.size != Scorecard.bandFloors.size || c.size != Scorecard.bandFloors.size) return null
             return Scorecard.TripRecord(h, c, index)
         }
+}
+
+/**
+ * One noted fish of a trip: what, how big, on what, and where. Everything is optional; the fish
+ * counts in the trip whether or not it has details. Sizes are stored in cm and kg; the photo,
+ * when there is one, is `files/catch_photos/<id>.jpg` (see `CatchPhotos`).
+ */
+@Serializable
+data class CatchDetail(
+    val id: String = UUID.randomUUID().toString(),
+    val time: Double = nowSeconds(),
+    /** `Species.raw`; null when not set. */
+    val species: String? = null,
+    val lengthCm: Double? = null,
+    val weightKg: Double? = null,
+    val bait: String = "",
+    val note: String = "",
+    val hasPhoto: Boolean = false,
+    val released: Boolean? = null,
+    /** Bumped when the photo is replaced, so cached thumbnails are not reused. */
+    val photoVersion: Int? = null,
+    val latitude: Double? = null,
+    val longitude: Double? = null,
+) {
+    val place: Pair<Double, Double>?
+        get() = if (latitude != null && longitude != null) latitude to longitude else null
+
+    val speciesValue: Species? get() = species?.let { Species.fromRaw(it) }
 }
 
 /**
@@ -162,6 +239,14 @@ data class StoreData(val spots: List<Spot> = emptyList(), val trips: List<Trip> 
      * Your catch rate at this spot relative to the global model. Trips ended
      * before expectations were stored count as neutral-weather trips.
      */
+    /** Fish caught at each spot over all its trips, by spot id. For pins on the map. */
+    fun catchTotalsBySpot(): Map<String, Int> =
+        trips.filter { it.spotId != null }.groupBy { it.spotId!! }.mapValues { (_, t) -> t.sumOf { it.catchCount } }
+
+    /** Every noted fish with a place, with its trip. For catch pins on the map. */
+    fun catchPlaces(): List<Pair<Trip, CatchDetail>> =
+        trips.flatMap { t -> t.details.filter { it.place != null }.map { t to it } }
+
     fun catchMultiplier(spot: Spot): CatchRateMultiplier =
         CatchRateMultiplier.fitted(fittedTrips(spot).map {
             CatchRateMultiplier.Observation(it.catchCount, it.expectedCatch ?: (CatchModel.baselineFishPerHour * it.hours))

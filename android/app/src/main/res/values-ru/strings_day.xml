@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">По часам</string>
+    <string name="day_gusts">Порывы</string>
+    <string name="day_gusts_x">Порывы %1$s %2$s</string>
+    <string name="day_chance_precip_x">Вероятность дождя или снега %1$s</string>
+    <string name="day_solunar_times">Солунарное время</string>
+    <string name="day_moon_overhead">Луна в зените</string>
+    <string name="day_moon_underfoot">Луна в надире</string>
+    <string name="day_moonrise">Восход луны</string>
+    <string name="day_moonset">Заход луны</string>
+    <string name="day_new_moon">Новолуние</string>
+    <string name="day_waxing_crescent">Растущий серп</string>
+    <string name="day_first_quarter">Первая четверть</string>
+    <string name="day_waxing_gibbous">Растущая луна</string>
+    <string name="day_full_moon">Полнолуние</string>
+    <string name="day_waning_gibbous">Убывающая луна</string>
+    <string name="day_last_quarter">Последняя четверть</string>
+    <string name="day_waning_crescent">Убывающий серп</string>
+    <string name="day_no_moon_events">В этот день нет лунных событий.</string>
+    <string name="day_solunar_explainer">Главные периоды: два часа вокруг луны в зените или надире. Малые периоды: час вокруг восхода и захода луны.</string>
+    <string name="day_major">Главный</string>
+    <string name="day_minor">Малый</string>
+    <string name="day_now">Сейчас</string>
+    <string name="day_rising">Прилив</string>
+    <string name="day_falling">Отлив</string>
+    <string name="day_high_water_at">Полная вода в %1$s · %2$s</string>
+    <string name="day_low_water_at">Малая вода в %1$s · %2$s</string>
+    <string name="day_spring_tides">Сизигийный прилив: сильное течение</string>
+    <string name="day_neap_tides">Квадратурный прилив: слабое течение</string>
+    <string name="day_unlock_tide_curve">Открыть кривую приливов</string>
+    <string name="day_high">Полная</string>
+    <string name="day_low">Малая</string>
+    <string name="day_tide_curve_a11y">Высота прилива в течение дня</string>
+    <string name="day_helps">Помогает</string>
+    <string name="day_hurts">Мешает</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Óráról órára</string>
+    <string name="day_gusts">Széllökés</string>
+    <string name="day_gusts_x">Széllökések %1$s %2$s</string>
+    <string name="day_chance_precip_x">Eső vagy hó esélye %1$s</string>
+    <string name="day_solunar_times">Szolunáris idők</string>
+    <string name="day_moon_overhead">Hold delel</string>
+    <string name="day_moon_underfoot">Hold alsó delelése</string>
+    <string name="day_moonrise">Holdkelte</string>
+    <string name="day_moonset">Holdnyugta</string>
+    <string name="day_new_moon">Újhold</string>
+    <string name="day_waxing_crescent">Növő holdsarló</string>
+    <string name="day_first_quarter">Első negyed</string>
+    <string name="day_waxing_gibbous">Növő hold</string>
+    <string name="day_full_moon">Telihold</string>
+    <string name="day_waning_gibbous">Fogyó hold</string>
+    <string name="day_last_quarter">Utolsó negyed</string>
+    <string name="day_waning_crescent">Fogyó holdsarló</string>
+    <string name="day_no_moon_events">Ezen a napon nincs holdesemény.</string>
+    <string name="day_solunar_explainer">Fő időszakok: két óra a hold delelése vagy alsó delelése körül. Mellék időszakok: egy óra holdkelte és holdnyugta körül.</string>
+    <string name="day_major">Fő</string>
+    <string name="day_minor">Mellék</string>
+    <string name="day_now">Most</string>
+    <string name="day_rising">Emelkedik</string>
+    <string name="day_falling">Apad</string>
+    <string name="day_high_water_at">Dagály: %1$s · %2$s</string>
+    <string name="day_low_water_at">Apály: %1$s · %2$s</string>
+    <string name="day_spring_tides">Szökőár: erős áramlás</string>
+    <string name="day_neap_tides">Vakár: gyenge áramlás</string>
+    <string name="day_unlock_tide_curve">Árapálygörbe feloldása</string>
+    <string name="day_high">Dagály</string>
+    <string name="day_low">Apály</string>
+    <string name="day_tide_curve_a11y">Árapály-vízszint a nap folyamán</string>
+    <string name="day_helps">Segít</string>
+    <string name="day_hurts">Ront</string>
+</resources>

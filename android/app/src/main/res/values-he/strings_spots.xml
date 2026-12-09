@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">עריכת מקום</string>
+    <string name="spot_edit_done">סיום</string>
+    <string name="spot_edit_delete">מחיקת מקום</string>
+    <string name="spot_edit_delete_confirm">למחוק את המקום הזה?</string>
+    <string name="spot_edit_trips_stay">היציאות שלו נשארות ביומן.</string>
+    <string name="spot_edit_move">העברה לכוונת</string>
+    <string name="spot_edit_move_note">מעביר את המקום לכוונת שבמרכז המפה. הזיזו קודם את המפה לשם.</string>
+</resources>

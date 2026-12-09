@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Theo từng giờ</string>
+    <string name="day_gusts">Gió giật</string>
+    <string name="day_gusts_x">Gió giật %1$s %2$s</string>
+    <string name="day_chance_precip_x">Khả năng mưa hoặc tuyết %1$s</string>
+    <string name="day_solunar_times">Giờ solunar</string>
+    <string name="day_moon_overhead">Trăng trên đỉnh</string>
+    <string name="day_moon_underfoot">Trăng dưới chân</string>
+    <string name="day_moonrise">Trăng mọc</string>
+    <string name="day_moonset">Trăng lặn</string>
+    <string name="day_new_moon">Trăng non</string>
+    <string name="day_waxing_crescent">Trăng lưỡi liềm đầu tháng</string>
+    <string name="day_first_quarter">Bán nguyệt đầu tháng</string>
+    <string name="day_waxing_gibbous">Trăng khuyết đầu tháng</string>
+    <string name="day_full_moon">Trăng tròn</string>
+    <string name="day_waning_gibbous">Trăng khuyết cuối tháng</string>
+    <string name="day_last_quarter">Bán nguyệt cuối tháng</string>
+    <string name="day_waning_crescent">Trăng lưỡi liềm cuối tháng</string>
+    <string name="day_no_moon_events">Không có sự kiện mặt trăng trong ngày này.</string>
+    <string name="day_solunar_explainer">Thời kỳ chính: hai giờ quanh lúc trăng trên đỉnh hoặc dưới chân. Thời kỳ phụ: một giờ quanh lúc trăng mọc và trăng lặn.</string>
+    <string name="day_major">Chính</string>
+    <string name="day_minor">Phụ</string>
+    <string name="day_now">Hiện tại</string>
+    <string name="day_rising">Đang lên</string>
+    <string name="day_falling">Đang xuống</string>
+    <string name="day_high_water_at">Nước lớn lúc %1$s · %2$s</string>
+    <string name="day_low_water_at">Nước ròng lúc %1$s · %2$s</string>
+    <string name="day_spring_tides">Triều cường: dòng chảy mạnh</string>
+    <string name="day_neap_tides">Triều kém: dòng chảy yếu</string>
+    <string name="day_unlock_tide_curve">Mở khóa đường thủy triều</string>
+    <string name="day_high">Lớn</string>
+    <string name="day_low">Ròng</string>
+    <string name="day_tide_curve_a11y">Độ cao thủy triều trong ngày</string>
+    <string name="day_helps">Có lợi</string>
+    <string name="day_hurts">Bất lợi</string>
+</resources>

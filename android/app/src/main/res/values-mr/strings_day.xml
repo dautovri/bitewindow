@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">तासानुसार</string>
+    <string name="day_gusts">झोत</string>
+    <string name="day_gusts_x">झोत %1$s %2$s</string>
+    <string name="day_chance_precip_x">पाऊस किंवा बर्फाची शक्यता %1$s</string>
+    <string name="day_solunar_times">सोलुनर वेळा</string>
+    <string name="day_moon_overhead">चंद्र डोक्यावर</string>
+    <string name="day_moon_underfoot">चंद्र पायाखाली</string>
+    <string name="day_moonrise">चंद्रोदय</string>
+    <string name="day_moonset">चंद्रास्त</string>
+    <string name="day_new_moon">अमावस्या</string>
+    <string name="day_waxing_crescent">वाढती कोर</string>
+    <string name="day_first_quarter">प्रथम चतुर्थी</string>
+    <string name="day_waxing_gibbous">वाढता चंद्र</string>
+    <string name="day_full_moon">पौर्णिमा</string>
+    <string name="day_waning_gibbous">घटता चंद्र</string>
+    <string name="day_last_quarter">अंतिम चतुर्थी</string>
+    <string name="day_waning_crescent">घटती कोर</string>
+    <string name="day_no_moon_events">या दिवशी चंद्राच्या घटना नाहीत.</string>
+    <string name="day_solunar_explainer">मुख्य कालावधी: चंद्र डोक्यावर किंवा पायाखाली असताना आसपासचे दोन तास. गौण कालावधी: चंद्रोदय आणि चंद्रास्ताच्या आसपास एक तास.</string>
+    <string name="day_major">मुख्य</string>
+    <string name="day_minor">गौण</string>
+    <string name="day_now">आता</string>
+    <string name="day_rising">चढत आहे</string>
+    <string name="day_falling">उतरत आहे</string>
+    <string name="day_high_water_at">भरती %1$s वाजता · %2$s</string>
+    <string name="day_low_water_at">ओहोटी %1$s वाजता · %2$s</string>
+    <string name="day_spring_tides">उधाण भरती: जोरदार प्रवाह</string>
+    <string name="day_neap_tides">भांग भरती: कमकुवत प्रवाह</string>
+    <string name="day_unlock_tide_curve">भरती-ओहोटी वक्र अनलॉक करा</string>
+    <string name="day_high">भरती</string>
+    <string name="day_low">ओहोटी</string>
+    <string name="day_tide_curve_a11y">दिवसभरातील भरतीची उंची</string>
+    <string name="day_helps">पोषक</string>
+    <string name="day_hurts">बाधक</string>
+</resources>

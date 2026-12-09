@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Edit tempat</string>
+    <string name="spot_edit_done">Selesai</string>
+    <string name="spot_edit_delete">Padam tempat</string>
+    <string name="spot_edit_delete_confirm">Padam tempat ini?</string>
+    <string name="spot_edit_trips_stay">Tripnya kekal dalam Log.</string>
+    <string name="spot_edit_move">Alih ke garis bidik</string>
+    <string name="spot_edit_move_note">Mengalihkan tempat ke garis bidik di tengah peta. Gerakkan peta ke situ dahulu.</string>
+</resources>

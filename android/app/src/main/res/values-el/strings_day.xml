@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Ώρα με την ώρα</string>
+    <string name="day_gusts">Ριπές</string>
+    <string name="day_gusts_x">Ριπές %1$s %2$s</string>
+    <string name="day_chance_precip_x">Πιθανότητα βροχής ή χιονιού %1$s</string>
+    <string name="day_solunar_times">Σολουνάρ ώρες</string>
+    <string name="day_moon_overhead">Σελήνη στο ζενίθ</string>
+    <string name="day_moon_underfoot">Σελήνη στο ναδίρ</string>
+    <string name="day_moonrise">Ανατολή σελήνης</string>
+    <string name="day_moonset">Δύση σελήνης</string>
+    <string name="day_new_moon">Νέα σελήνη</string>
+    <string name="day_waxing_crescent">Αύξων μηνίσκος</string>
+    <string name="day_first_quarter">Πρώτο τέταρτο</string>
+    <string name="day_waxing_gibbous">Αύξουσα αμφίκυρτη</string>
+    <string name="day_full_moon">Πανσέληνος</string>
+    <string name="day_waning_gibbous">Φθίνουσα αμφίκυρτη</string>
+    <string name="day_last_quarter">Τελευταίο τέταρτο</string>
+    <string name="day_waning_crescent">Φθίνων μηνίσκος</string>
+    <string name="day_no_moon_events">Κανένα σεληνιακό γεγονός αυτή τη μέρα.</string>
+    <string name="day_solunar_explainer">Κύριες περίοδοι: δύο ώρες γύρω από τη σελήνη στο ζενίθ ή στο ναδίρ. Δευτερεύουσες περίοδοι: μία ώρα γύρω από την ανατολή και τη δύση της σελήνης.</string>
+    <string name="day_major">Κύρια</string>
+    <string name="day_minor">Δευτερεύουσα</string>
+    <string name="day_now">Τώρα</string>
+    <string name="day_rising">Ανεβαίνει</string>
+    <string name="day_falling">Κατεβαίνει</string>
+    <string name="day_high_water_at">Πλήμμη στις %1$s · %2$s</string>
+    <string name="day_low_water_at">Ρηχία στις %1$s · %2$s</string>
+    <string name="day_spring_tides">Συζυγιακές παλίρροιες: ισχυρό ρεύμα</string>
+    <string name="day_neap_tides">Τεταρτημοριακές παλίρροιες: ασθενές ρεύμα</string>
+    <string name="day_unlock_tide_curve">Ξεκλείδωμα καμπύλης παλίρροιας</string>
+    <string name="day_high">Πλήμμη</string>
+    <string name="day_low">Ρηχία</string>
+    <string name="day_tide_curve_a11y">Ύψος παλίρροιας μέσα στην ημέρα</string>
+    <string name="day_helps">Βοηθά</string>
+    <string name="day_hurts">Εμποδίζει</string>
+</resources>

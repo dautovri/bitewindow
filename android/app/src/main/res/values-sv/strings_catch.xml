@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Fisk med foto</string>
+    <string name="catch_add_details">Lägg till detaljer</string>
+    <string name="catch_new_catch">Ny fångst</string>
+    <string name="catch_title">Fångst</string>
+    <string name="catch_remove_details">Ta bort detaljer</string>
+    <string name="catch_remove_details_message">Fisken räknas fortfarande i turen.</string>
+    <string name="catch_no_photo_yet">Inget foto än</string>
+    <string name="catch_take_photo">Ta foto</string>
+    <string name="catch_choose_photo">Välj foto</string>
+    <string name="catch_remove_photo">Ta bort foto</string>
+    <string name="catch_photos_stay_on_device">Foton stannar på den här enheten.</string>
+    <string name="catch_species">Art</string>
+    <string name="catch_not_set">Inte vald</string>
+    <string name="catch_length">Längd</string>
+    <string name="catch_weight">Vikt</string>
+    <string name="catch_bait">Bete</string>
+    <string name="catch_optional">Valfritt</string>
+    <string name="catch_released">Återutsatt</string>
+    <string name="catch_note">Anteckning</string>
+    <string name="catch_add_where_i_am">Lägg till var jag är</string>
+    <string name="catch_locating">Söker din position…</string>
+    <string name="catch_no_precise_position">Ingen exakt position. Försök igen ute i det fria.</string>
+    <string name="catch_remove_place">Ta bort plats</string>
+    <string name="catch_place_saved">Plats sparad</string>
+    <string name="catch_at_the_spot">Vid fiskeplatsen</string>
+    <string name="catch_from_the_spot">%1$s från fiskeplatsen</string>
+    <string name="catch_location_denied">Tillåt plats i Inställningar för att markera en fångst där du fick den. Appen fungerar utan.</string>
+</resources>

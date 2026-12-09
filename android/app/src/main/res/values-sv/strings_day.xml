@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Timme för timme</string>
+    <string name="day_gusts">Byar</string>
+    <string name="day_gusts_x">Byar %1$s %2$s</string>
+    <string name="day_chance_precip_x">Risk för regn eller snö %1$s</string>
+    <string name="day_solunar_times">Solunartider</string>
+    <string name="day_moon_overhead">Månen i zenit</string>
+    <string name="day_moon_underfoot">Månen i nadir</string>
+    <string name="day_moonrise">Månuppgång</string>
+    <string name="day_moonset">Månnedgång</string>
+    <string name="day_new_moon">Nymåne</string>
+    <string name="day_waxing_crescent">Tilltagande skära</string>
+    <string name="day_first_quarter">Första kvarteret</string>
+    <string name="day_waxing_gibbous">Tilltagande måne</string>
+    <string name="day_full_moon">Fullmåne</string>
+    <string name="day_waning_gibbous">Avtagande måne</string>
+    <string name="day_last_quarter">Sista kvarteret</string>
+    <string name="day_waning_crescent">Avtagande skära</string>
+    <string name="day_no_moon_events">Inga månhändelser den här dagen.</string>
+    <string name="day_solunar_explainer">Huvudperioder: två timmar kring månen i zenit eller nadir. Mindre perioder: en timme kring månuppgång och månnedgång.</string>
+    <string name="day_major">Huvud</string>
+    <string name="day_minor">Mindre</string>
+    <string name="day_now">Nu</string>
+    <string name="day_rising">Stigande</string>
+    <string name="day_falling">Fallande</string>
+    <string name="day_high_water_at">Högvatten kl. %1$s · %2$s</string>
+    <string name="day_low_water_at">Lågvatten kl. %1$s · %2$s</string>
+    <string name="day_spring_tides">Springflod: stark ström</string>
+    <string name="day_neap_tides">Nipflod: svag ström</string>
+    <string name="day_unlock_tide_curve">Lås upp tidvattenkurvan</string>
+    <string name="day_high">Hög</string>
+    <string name="day_low">Låg</string>
+    <string name="day_tide_curve_a11y">Tidvattenhöjd under dagen</string>
+    <string name="day_helps">Hjälper</string>
+    <string name="day_hurts">Stjälper</string>
+</resources>

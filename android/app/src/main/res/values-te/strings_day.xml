@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">గంట గంటకు</string>
+    <string name="day_gusts">ఈదురు</string>
+    <string name="day_gusts_x">ఈదురు %1$s %2$s</string>
+    <string name="day_chance_precip_x">వర్షం లేదా మంచు అవకాశం %1$s</string>
+    <string name="day_solunar_times">సోలునార్ సమయాలు</string>
+    <string name="day_moon_overhead">తలపై చంద్రుడు</string>
+    <string name="day_moon_underfoot">కాళ్ల కింద చంద్రుడు</string>
+    <string name="day_moonrise">చంద్రోదయం</string>
+    <string name="day_moonset">చంద్రాస్తమయం</string>
+    <string name="day_new_moon">అమావాస్య</string>
+    <string name="day_waxing_crescent">శుక్ల నెలవంక</string>
+    <string name="day_first_quarter">ప్రథమ పాదం</string>
+    <string name="day_waxing_gibbous">శుక్ల పక్షం</string>
+    <string name="day_full_moon">పౌర్ణమి</string>
+    <string name="day_waning_gibbous">కృష్ణ పక్షం</string>
+    <string name="day_last_quarter">చివరి పాదం</string>
+    <string name="day_waning_crescent">కృష్ణ నెలవంక</string>
+    <string name="day_no_moon_events">ఈ రోజు చంద్ర సంఘటనలు లేవు.</string>
+    <string name="day_solunar_explainer">ప్రధాన కాలాలు: చంద్రుడు తలపై లేదా కాళ్ల కింద ఉన్నప్పుడు చుట్టూ రెండు గంటలు. చిన్న కాలాలు: చంద్రోదయం, చంద్రాస్తమయం చుట్టూ ఒక గంట.</string>
+    <string name="day_major">ప్రధానం</string>
+    <string name="day_minor">చిన్నది</string>
+    <string name="day_now">ఇప్పుడు</string>
+    <string name="day_rising">పెరుగుతోంది</string>
+    <string name="day_falling">తగ్గుతోంది</string>
+    <string name="day_high_water_at">అధిక పోటు %1$s · %2$s</string>
+    <string name="day_low_water_at">అల్ప పోటు %1$s · %2$s</string>
+    <string name="day_spring_tides">పెద్ద ఆటు: బలమైన ప్రవాహం</string>
+    <string name="day_neap_tides">చిన్న ఆటు: బలహీన ప్రవాహం</string>
+    <string name="day_unlock_tide_curve">పోటు వక్రరేఖను అన్‌లాక్ చేయి</string>
+    <string name="day_high">పోటు</string>
+    <string name="day_low">ఆటు</string>
+    <string name="day_tide_curve_a11y">రోజంతా పోటు ఎత్తు</string>
+    <string name="day_helps">అనుకూలం</string>
+    <string name="day_hurts">ప్రతికూలం</string>
+</resources>

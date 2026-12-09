@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Modifier le spot</string>
+    <string name="spot_edit_done">OK</string>
+    <string name="spot_edit_delete">Supprimer le spot</string>
+    <string name="spot_edit_delete_confirm">Supprimer ce spot?</string>
+    <string name="spot_edit_trips_stay">Ses sorties restent dans le journal.</string>
+    <string name="spot_edit_move">Déplacer vers le viseur</string>
+    <string name="spot_edit_move_note">Déplace le spot vers le viseur au centre de la carte. Faites d’abord glisser la carte jusque-là.</string>
+</resources>

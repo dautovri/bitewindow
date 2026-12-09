@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">ठिकाण संपादित करा</string>
+    <string name="spot_edit_done">पूर्ण</string>
+    <string name="spot_edit_delete">ठिकाण हटवा</string>
+    <string name="spot_edit_delete_confirm">हे ठिकाण हटवायचे?</string>
+    <string name="spot_edit_trips_stay">त्याच्या सहली लॉगमध्ये राहतील.</string>
+    <string name="spot_edit_move">क्रॉसहेअरवर हलवा</string>
+    <string name="spot_edit_move_note">ठिकाण नकाशाच्या मध्यभागी असलेल्या क्रॉसहेअरवर हलवते. आधी नकाशा तिथे सरकवा.</string>
+</resources>

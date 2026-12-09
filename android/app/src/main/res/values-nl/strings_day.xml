@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Uur per uur</string>
+    <string name="day_gusts">Windstoten</string>
+    <string name="day_gusts_x">Windstoten %1$s %2$s</string>
+    <string name="day_chance_precip_x">Kans op regen of sneeuw %1$s</string>
+    <string name="day_solunar_times">Solunaire tijden</string>
+    <string name="day_moon_overhead">Maan in het zuiden</string>
+    <string name="day_moon_underfoot">Maan onder de horizon</string>
+    <string name="day_moonrise">Maanopkomst</string>
+    <string name="day_moonset">Maanondergang</string>
+    <string name="day_new_moon">Nieuwe maan</string>
+    <string name="day_waxing_crescent">Wassende sikkel</string>
+    <string name="day_first_quarter">Eerste kwartier</string>
+    <string name="day_waxing_gibbous">Wassende maan</string>
+    <string name="day_full_moon">Volle maan</string>
+    <string name="day_waning_gibbous">Afnemende maan</string>
+    <string name="day_last_quarter">Laatste kwartier</string>
+    <string name="day_waning_crescent">Afnemende sikkel</string>
+    <string name="day_no_moon_events">Geen maangebeurtenissen op deze dag.</string>
+    <string name="day_solunar_explainer">Grote periodes: twee uur rond de maan in het zuiden of onder je voeten. Kleine periodes: één uur rond maanopkomst en maanondergang.</string>
+    <string name="day_major">Groot</string>
+    <string name="day_minor">Klein</string>
+    <string name="day_now">Nu</string>
+    <string name="day_rising">Opkomend</string>
+    <string name="day_falling">Afgaand</string>
+    <string name="day_high_water_at">Hoogwater om %1$s · %2$s</string>
+    <string name="day_low_water_at">Laagwater om %1$s · %2$s</string>
+    <string name="day_spring_tides">Springtij: sterke stroming</string>
+    <string name="day_neap_tides">Doodtij: zwakke stroming</string>
+    <string name="day_unlock_tide_curve">Ontgrendel de getijcurve</string>
+    <string name="day_high">Hoog</string>
+    <string name="day_low">Laag</string>
+    <string name="day_tide_curve_a11y">Getijhoogte door de dag</string>
+    <string name="day_helps">Helpt</string>
+    <string name="day_hurts">Schaadt</string>
+</resources>

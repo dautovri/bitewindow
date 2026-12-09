@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">تصویر کے ساتھ مچھلی</string>
+    <string name="catch_add_details">تفصیلات شامل کریں</string>
+    <string name="catch_new_catch">نیا شکار</string>
+    <string name="catch_title">شکار</string>
+    <string name="catch_remove_details">تفصیلات ہٹائیں</string>
+    <string name="catch_remove_details_message">مچھلی ٹرپ میں گنی رہتی ہے۔</string>
+    <string name="catch_no_photo_yet">ابھی کوئی تصویر نہیں</string>
+    <string name="catch_take_photo">تصویر لیں</string>
+    <string name="catch_choose_photo">تصویر منتخب کریں</string>
+    <string name="catch_remove_photo">تصویر ہٹائیں</string>
+    <string name="catch_photos_stay_on_device">تصاویر اسی ڈیوائس پر رہتی ہیں۔</string>
+    <string name="catch_species">نسل</string>
+    <string name="catch_not_set">سیٹ نہیں</string>
+    <string name="catch_length">لمبائی</string>
+    <string name="catch_weight">وزن</string>
+    <string name="catch_bait">چارا</string>
+    <string name="catch_optional">اختیاری</string>
+    <string name="catch_released">چھوڑ دی گئی</string>
+    <string name="catch_note">نوٹ</string>
+    <string name="catch_add_where_i_am">میری جگہ شامل کریں</string>
+    <string name="catch_locating">آپ کا مقام تلاش ہو رہا ہے…</string>
+    <string name="catch_no_precise_position">درست مقام نہیں ملا۔ کھلی جگہ پر دوبارہ کوشش کریں۔</string>
+    <string name="catch_remove_place">جگہ ہٹائیں</string>
+    <string name="catch_place_saved">جگہ محفوظ ہو گئی</string>
+    <string name="catch_at_the_spot">اسپاٹ پر</string>
+    <string name="catch_from_the_spot">اسپاٹ سے %1$s</string>
+    <string name="catch_location_denied">جہاں شکار پکڑا وہاں نشان لگانے کے لیے ترتیبات میں مقام کی اجازت دیں۔ ایپ اس کے بغیر بھی چلتی ہے۔</string>
+</resources>

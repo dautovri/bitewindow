@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">स्थान संपादित करें</string>
+    <string name="spot_edit_done">हो गया</string>
+    <string name="spot_edit_delete">स्थान हटाएँ</string>
+    <string name="spot_edit_delete_confirm">यह स्थान हटाएँ?</string>
+    <string name="spot_edit_trips_stay">इसकी यात्राएँ लॉग में बनी रहेंगी।</string>
+    <string name="spot_edit_move">क्रॉसहेयर पर ले जाएँ</string>
+    <string name="spot_edit_move_note">स्थान को मानचित्र के बीच वाले क्रॉसहेयर पर ले जाता है। पहले मानचित्र को वहाँ खिसकाएँ।</string>
+</resources>

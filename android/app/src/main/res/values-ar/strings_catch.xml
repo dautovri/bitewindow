@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">سمكة مع صورة</string>
+    <string name="catch_add_details">إضافة تفاصيل</string>
+    <string name="catch_new_catch">صيد جديد</string>
+    <string name="catch_title">صيد</string>
+    <string name="catch_remove_details">إزالة التفاصيل</string>
+    <string name="catch_remove_details_message">تبقى السمكة محسوبة في الرحلة.</string>
+    <string name="catch_no_photo_yet">لا صورة بعد</string>
+    <string name="catch_take_photo">التقاط صورة</string>
+    <string name="catch_choose_photo">اختيار صورة</string>
+    <string name="catch_remove_photo">إزالة الصورة</string>
+    <string name="catch_photos_stay_on_device">تبقى الصور على هذا الجهاز.</string>
+    <string name="catch_species">النوع</string>
+    <string name="catch_not_set">غير محدد</string>
+    <string name="catch_length">الطول</string>
+    <string name="catch_weight">الوزن</string>
+    <string name="catch_bait">الطُّعم</string>
+    <string name="catch_optional">اختياري</string>
+    <string name="catch_released">أُطلقت</string>
+    <string name="catch_note">ملاحظة</string>
+    <string name="catch_add_where_i_am">إضافة موقعي</string>
+    <string name="catch_locating">جارٍ تحديد موقعك…</string>
+    <string name="catch_no_precise_position">لا يوجد موقع دقيق. حاول مرة أخرى في مكان مفتوح.</string>
+    <string name="catch_remove_place">إزالة المكان</string>
+    <string name="catch_place_saved">تم حفظ المكان</string>
+    <string name="catch_at_the_spot">عند المكان</string>
+    <string name="catch_from_the_spot">على بعد %1$s من المكان</string>
+    <string name="catch_location_denied">اسمح بالموقع في الإعدادات لتحديد الصيد حيث اصطدته. يعمل التطبيق بدونه.</string>
+</resources>

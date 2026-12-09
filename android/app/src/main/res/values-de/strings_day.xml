@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Stunde für Stunde</string>
+    <string name="day_gusts">Böen</string>
+    <string name="day_gusts_x">Böen %1$s %2$s</string>
+    <string name="day_chance_precip_x">Regen- oder Schneewahrscheinlichkeit %1$s</string>
+    <string name="day_solunar_times">Solunarzeiten</string>
+    <string name="day_moon_overhead">Mond im Zenit</string>
+    <string name="day_moon_underfoot">Mond im Nadir</string>
+    <string name="day_moonrise">Mondaufgang</string>
+    <string name="day_moonset">Monduntergang</string>
+    <string name="day_new_moon">Neumond</string>
+    <string name="day_waxing_crescent">Zunehmende Sichel</string>
+    <string name="day_first_quarter">Erstes Viertel</string>
+    <string name="day_waxing_gibbous">Zunehmender Mond</string>
+    <string name="day_full_moon">Vollmond</string>
+    <string name="day_waning_gibbous">Abnehmender Mond</string>
+    <string name="day_last_quarter">Letztes Viertel</string>
+    <string name="day_waning_crescent">Abnehmende Sichel</string>
+    <string name="day_no_moon_events">Keine Mondereignisse an diesem Tag.</string>
+    <string name="day_solunar_explainer">Hauptzeiten: zwei Stunden um Mond im Zenit oder Nadir. Nebenzeiten: eine Stunde um Mondaufgang und Monduntergang.</string>
+    <string name="day_major">Hauptzeit</string>
+    <string name="day_minor">Nebenzeit</string>
+    <string name="day_now">Jetzt</string>
+    <string name="day_rising">Steigend</string>
+    <string name="day_falling">Fallend</string>
+    <string name="day_high_water_at">Hochwasser um %1$s · %2$s</string>
+    <string name="day_low_water_at">Niedrigwasser um %1$s · %2$s</string>
+    <string name="day_spring_tides">Springtide: starke Strömung</string>
+    <string name="day_neap_tides">Nipptide: schwache Strömung</string>
+    <string name="day_unlock_tide_curve">Gezeitenkurve freischalten</string>
+    <string name="day_high">Hoch</string>
+    <string name="day_low">Niedrig</string>
+    <string name="day_tide_curve_a11y">Tidenhöhe im Tagesverlauf</string>
+    <string name="day_helps">Hilft</string>
+    <string name="day_hurts">Schadet</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Redigera plats</string>
+    <string name="spot_edit_done">Klar</string>
+    <string name="spot_edit_delete">Radera plats</string>
+    <string name="spot_edit_delete_confirm">Radera den här platsen?</string>
+    <string name="spot_edit_trips_stay">Dess turer finns kvar i loggen.</string>
+    <string name="spot_edit_move">Flytta till hårkorset</string>
+    <string name="spot_edit_move_note">Flyttar platsen till hårkorset mitt på kartan. Flytta kartan dit först.</string>
+</resources>

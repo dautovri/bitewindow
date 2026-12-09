@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">ಫೋಟೋ ಸಹಿತ ಮೀನು</string>
+    <string name="catch_add_details">ವಿವರಗಳನ್ನು ಸೇರಿಸಿ</string>
+    <string name="catch_new_catch">ಹೊಸ ಹಿಡಿತ</string>
+    <string name="catch_title">ಹಿಡಿತ</string>
+    <string name="catch_remove_details">ವಿವರಗಳನ್ನು ತೆಗೆದುಹಾಕಿ</string>
+    <string name="catch_remove_details_message">ಮೀನು ಪ್ರವಾಸದಲ್ಲಿ ಎಣಿಕೆಯಾಗಿಯೇ ಇರುತ್ತದೆ.</string>
+    <string name="catch_no_photo_yet">ಇನ್ನೂ ಫೋಟೋ ಇಲ್ಲ</string>
+    <string name="catch_take_photo">ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <string name="catch_choose_photo">ಫೋಟೋ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="catch_remove_photo">ಫೋಟೋ ತೆಗೆದುಹಾಕಿ</string>
+    <string name="catch_photos_stay_on_device">ಫೋಟೋಗಳು ಈ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತವೆ.</string>
+    <string name="catch_species">ಪ್ರಭೇದ</string>
+    <string name="catch_not_set">ಹೊಂದಿಸಿಲ್ಲ</string>
+    <string name="catch_length">ಉದ್ದ</string>
+    <string name="catch_weight">ತೂಕ</string>
+    <string name="catch_bait">ಎರೆ</string>
+    <string name="catch_optional">ಐಚ್ಛಿಕ</string>
+    <string name="catch_released">ಬಿಡುಗಡೆ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="catch_note">ಟಿಪ್ಪಣಿ</string>
+    <string name="catch_add_where_i_am">ನಾನಿರುವ ಸ್ಥಳ ಸೇರಿಸಿ</string>
+    <string name="catch_locating">ನಿಮ್ಮ ಸ್ಥಾನ ಹುಡುಕಲಾಗುತ್ತಿದೆ…</string>
+    <string name="catch_no_precise_position">ನಿಖರ ಸ್ಥಾನವಿಲ್ಲ. ತೆರೆದ ಜಾಗದಲ್ಲಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="catch_remove_place">ಸ್ಥಳ ತೆಗೆದುಹಾಕಿ</string>
+    <string name="catch_place_saved">ಸ್ಥಳ ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="catch_at_the_spot">ಸ್ಪಾಟ್‌ನಲ್ಲಿ</string>
+    <string name="catch_from_the_spot">ಸ್ಪಾಟ್‌ನಿಂದ %1$s</string>
+    <string name="catch_location_denied">ಹಿಡಿದ ಸ್ಥಳದಲ್ಲಿ ಗುರುತಿಸಲು ಸೆಟ್ಟಿಂಗ್ಸ್‌ನಲ್ಲಿ ಸ್ಥಳಕ್ಕೆ ಅನುಮತಿ ನೀಡಿ. ಆ್ಯಪ್ ಅದಿಲ್ಲದೆಯೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ.</string>
+</resources>

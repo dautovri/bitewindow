@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Editar ponto</string>
+    <string name="spot_edit_done">OK</string>
+    <string name="spot_edit_delete">Apagar ponto</string>
+    <string name="spot_edit_delete_confirm">Apagar este ponto?</string>
+    <string name="spot_edit_trips_stay">As pescarias dele continuam no registro.</string>
+    <string name="spot_edit_move">Mover para a mira</string>
+    <string name="spot_edit_move_note">Move o ponto para a mira no centro do mapa. Arraste o mapa até lá primeiro.</string>
+</resources>

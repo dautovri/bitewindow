@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">സ്ഥലം എഡിറ്റ് ചെയ്യുക</string>
+    <string name="spot_edit_done">പൂർത്തിയായി</string>
+    <string name="spot_edit_delete">സ്ഥലം ഇല്ലാതാക്കുക</string>
+    <string name="spot_edit_delete_confirm">ഈ സ്ഥലം ഇല്ലാതാക്കണോ?</string>
+    <string name="spot_edit_trips_stay">ഇതിന്റെ യാത്രകൾ ലോഗിൽ തുടരും.</string>
+    <string name="spot_edit_move">ക്രോസ്ഹെയറിലേക്ക് നീക്കുക</string>
+    <string name="spot_edit_move_note">സ്ഥലത്തെ മാപ്പിന്റെ നടുവിലെ ക്രോസ്ഹെയറിലേക്ക് നീക്കുന്നു. ആദ്യം മാപ്പ് അവിടേക്ക് നീക്കുക.</string>
+</resources>

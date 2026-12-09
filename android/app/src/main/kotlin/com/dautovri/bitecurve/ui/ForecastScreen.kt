@@ -26,6 +26,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.Tune
 import androidx.compose.material.icons.filled.Place
 import androidx.compose.material3.Button
 import androidx.compose.material3.DropdownMenu
@@ -116,6 +117,8 @@ fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onSettings: ()
     val alertsOn by app.prefs.alertsEnabled.collectAsStateWithLifecycle()
     var alertsPromptAnswered by remember { mutableStateOf(app.prefs.alertsPromptAnswered) }
     val spots = data.spots
+    /** The spot whose settings sheet is open (long-press menu or accessibility action). */
+    var editingSpotId by remember { mutableStateOf<String?>(null) }
     // The cards fade and rise once, when the list first shows. One clock for all of them, so a
     // card scrolled to later is simply there.
     val entrance = rememberEntrance("home", Motion.ENTER, ready = spots.isNotEmpty())
@@ -171,7 +174,7 @@ fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onSettings: ()
                         alpha = entrance.value
                         translationY = (1 - entrance.value) * Motion.RISE_DP.dp.toPx()
                     }
-                    SpotCard(spot, isPro, onOpen = { onOpen(spot) }, onDelete = { app.store.deleteSpot(spot.id) }, modifier = rising)
+                    SpotCard(spot, isPro, onOpen = { onOpen(spot) }, onEdit = { editingSpotId = spot.id }, onDelete = { app.store.deleteSpot(spot.id) }, modifier = rising)
                 }
                 // The cards show Apple Weather data: its mark and legal link.
                 item(key = "attribution") {
@@ -180,12 +183,15 @@ fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onSettings: ()
             }
         }
     }
+    editingSpotId?.let { id ->
+        SpotEditSheet(id, onDismiss = { editingSpotId = null }, onDelete = { app.store.deleteSpot(id) })
+    }
 }
 
 /** One spot on the Forecast tab. */
 @OptIn(ExperimentalFoundationApi::class, ExperimentalLayoutApi::class)
 @Composable
-private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onDelete: () -> Unit, modifier: Modifier = Modifier) {
+private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onEdit: () -> Unit, onDelete: () -> Unit, modifier: Modifier = Modifier) {
     val app = app()
     val context = LocalContext.current
     val colors = Theme.colors
@@ -221,12 +227,13 @@ private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onDelete: (
     }
 
     val delete = stringResource(R.string.delete)
+    val edit = stringResource(R.string.spot_edit_title)
     Box(modifier.widthIn(max = Theme.readableWidth)) {
         BiteCard(
             Modifier
                 .clip(RoundedCornerShape(Theme.cardRadius))
                 .combinedClickable(onClick = onOpen, onLongClick = { menu = true })
-                .semantics { customActions = listOf(CustomAccessibilityAction(delete) { onDelete(); true }) },
+                .semantics { customActions = listOf(CustomAccessibilityAction(edit) { onEdit(); true }, CustomAccessibilityAction(delete) { onDelete(); true }) },
         ) {
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -290,6 +297,11 @@ private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onDelete: (
             }
         }
         DropdownMenu(menu, { menu = false }) {
+            DropdownMenuItem(
+                text = { Text(edit) },
+                leadingIcon = { Icon(Icons.Filled.Tune, null) },
+                onClick = { menu = false; onEdit() },
+            )
             DropdownMenuItem(
                 text = { Text(delete) },
                 leadingIcon = { Icon(Icons.Filled.Delete, null) },

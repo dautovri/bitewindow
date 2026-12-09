@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The catch log (ui/CatchLog.kt). -->
+<resources>
+    <string name="catch_fish_with_photo">Peix amb foto</string>
+    <string name="catch_add_details">Afegeix detalls</string>
+    <string name="catch_new_catch">Nova captura</string>
+    <string name="catch_title">Captura</string>
+    <string name="catch_remove_details">Elimina els detalls</string>
+    <string name="catch_remove_details_message">El peix continua comptat a la sortida.</string>
+    <string name="catch_no_photo_yet">Encara no hi ha foto</string>
+    <string name="catch_take_photo">Fes una foto</string>
+    <string name="catch_choose_photo">Tria una foto</string>
+    <string name="catch_remove_photo">Elimina la foto</string>
+    <string name="catch_photos_stay_on_device">Les fotos es queden en aquest dispositiu.</string>
+    <string name="catch_species">Espècie</string>
+    <string name="catch_not_set">No definida</string>
+    <string name="catch_length">Longitud</string>
+    <string name="catch_weight">Pes</string>
+    <string name="catch_bait">Esquer</string>
+    <string name="catch_optional">Opcional</string>
+    <string name="catch_released">Alliberat</string>
+    <string name="catch_note">Nota</string>
+    <string name="catch_add_where_i_am">Afegeix on soc</string>
+    <string name="catch_locating">Cercant la teva posició…</string>
+    <string name="catch_no_precise_position">No hi ha posició precisa. Torna-ho a provar a l’aire lliure.</string>
+    <string name="catch_remove_place">Elimina el lloc</string>
+    <string name="catch_place_saved">Lloc desat</string>
+    <string name="catch_at_the_spot">Al punt</string>
+    <string name="catch_from_the_spot">A %1$s del punt</string>
+    <string name="catch_location_denied">Permet la ubicació a Configuració per marcar una captura on la vas fer. L’app funciona sense.</string>
+</resources>

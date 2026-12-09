@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">மணிநேர வாரியாக</string>
+    <string name="day_gusts">காற்றுவீச்சு</string>
+    <string name="day_gusts_x">காற்றுவீச்சு %1$s %2$s</string>
+    <string name="day_chance_precip_x">மழை அல்லது பனி வாய்ப்பு %1$s</string>
+    <string name="day_solunar_times">சோலூனார் நேரங்கள்</string>
+    <string name="day_moon_overhead">சந்திரன் உச்சியில்</string>
+    <string name="day_moon_underfoot">சந்திரன் அடியில்</string>
+    <string name="day_moonrise">சந்திரோதயம்</string>
+    <string name="day_moonset">சந்திர அஸ்தமனம்</string>
+    <string name="day_new_moon">அமாவாசை</string>
+    <string name="day_waxing_crescent">வளர்பிறை பிறை</string>
+    <string name="day_first_quarter">முதல் கால்</string>
+    <string name="day_waxing_gibbous">வளர்பிறை</string>
+    <string name="day_full_moon">பௌர்ணமி</string>
+    <string name="day_waning_gibbous">தேய்பிறை</string>
+    <string name="day_last_quarter">கடைசி கால்</string>
+    <string name="day_waning_crescent">தேய்பிறை பிறை</string>
+    <string name="day_no_moon_events">இந்த நாளில் சந்திர நிகழ்வுகள் இல்லை.</string>
+    <string name="day_solunar_explainer">முக்கிய காலங்கள்: சந்திரன் உச்சியில் அல்லது அடியில் இருக்கும் நேரத்தைச் சுற்றி இரண்டு மணி நேரம். சிறிய காலங்கள்: சந்திரோதயம், அஸ்தமனத்தைச் சுற்றி ஒரு மணி நேரம்.</string>
+    <string name="day_major">முக்கியம்</string>
+    <string name="day_minor">சிறியது</string>
+    <string name="day_now">இப்போது</string>
+    <string name="day_rising">உயர்கிறது</string>
+    <string name="day_falling">இறங்குகிறது</string>
+    <string name="day_high_water_at">உயர் அலை %1$s · %2$s</string>
+    <string name="day_low_water_at">தாழ் அலை %1$s · %2$s</string>
+    <string name="day_spring_tides">பெரும் ஓதம்: வலுவான ஓட்டம்</string>
+    <string name="day_neap_tides">சிறு ஓதம்: பலவீனமான ஓட்டம்</string>
+    <string name="day_unlock_tide_curve">அலை வளைவைத் திற</string>
+    <string name="day_high">உயர்</string>
+    <string name="day_low">தாழ்</string>
+    <string name="day_tide_curve_a11y">நாள் முழுவதும் ஓத உயரம்</string>
+    <string name="day_helps">சாதகம்</string>
+    <string name="day_hurts">பாதகம்</string>
+</resources>

@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- The only files another app can be given: the share pictures. -->
+<!-- The only files another app can be given: the share pictures and the camera target of a catch photo. -->
 <paths>
     <cache-path name="share" path="share/" />
+    <!-- The camera app writes a catch photo here; it is then copied into files/catch_photos. -->
+    <cache-path name="catch" path="catch/" />
 </paths>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Hodinu po hodine</string>
+    <string name="day_gusts">Nárazy</string>
+    <string name="day_gusts_x">Nárazy %1$s %2$s</string>
+    <string name="day_chance_precip_x">Pravdepodobnosť dažďa alebo snehu %1$s</string>
+    <string name="day_solunar_times">Solunárne časy</string>
+    <string name="day_moon_overhead">Mesiac nad hlavou</string>
+    <string name="day_moon_underfoot">Mesiac pod nohami</string>
+    <string name="day_moonrise">Východ mesiaca</string>
+    <string name="day_moonset">Západ mesiaca</string>
+    <string name="day_new_moon">Nov</string>
+    <string name="day_waxing_crescent">Dorastajúci kosák</string>
+    <string name="day_first_quarter">Prvá štvrť</string>
+    <string name="day_waxing_gibbous">Dorastajúci mesiac</string>
+    <string name="day_full_moon">Spln</string>
+    <string name="day_waning_gibbous">Cúvajúci mesiac</string>
+    <string name="day_last_quarter">Posledná štvrť</string>
+    <string name="day_waning_crescent">Cúvajúci kosák</string>
+    <string name="day_no_moon_events">V tento deň žiadne udalosti mesiaca.</string>
+    <string name="day_solunar_explainer">Hlavné obdobia: dve hodiny okolo mesiaca nad hlavou alebo pod nohami. Vedľajšie obdobia: hodina okolo východu a západu mesiaca.</string>
+    <string name="day_major">Hlavné</string>
+    <string name="day_minor">Vedľajšie</string>
+    <string name="day_now">Teraz</string>
+    <string name="day_rising">Stúpa</string>
+    <string name="day_falling">Klesá</string>
+    <string name="day_high_water_at">Príliv o %1$s · %2$s</string>
+    <string name="day_low_water_at">Odliv o %1$s · %2$s</string>
+    <string name="day_spring_tides">Skočný príliv: silný prúd</string>
+    <string name="day_neap_tides">Hluchý príliv: slabý prúd</string>
+    <string name="day_unlock_tide_curve">Odomknúť krivku prílivu</string>
+    <string name="day_high">Príliv</string>
+    <string name="day_low">Odliv</string>
+    <string name="day_tide_curve_a11y">Výška prílivu počas dňa</string>
+    <string name="day_helps">Pomáha</string>
+    <string name="day_hurts">Škodí</string>
+</resources>

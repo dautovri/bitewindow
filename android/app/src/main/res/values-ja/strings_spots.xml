@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">スポットを編集</string>
+    <string name="spot_edit_done">完了</string>
+    <string name="spot_edit_delete">スポットを削除</string>
+    <string name="spot_edit_delete_confirm">このスポットを削除しますか？</string>
+    <string name="spot_edit_trips_stay">釣行の記録はログに残ります。</string>
+    <string name="spot_edit_move">照準へ移動</string>
+    <string name="spot_edit_move_note">スポットを地図中央の照準へ移動します。先に地図をその場所まで動かしてください。</string>
+</resources>

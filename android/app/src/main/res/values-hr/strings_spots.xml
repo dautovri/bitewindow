@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spot_edit_title">Uredi mjesto</string>
+    <string name="spot_edit_done">Gotovo</string>
+    <string name="spot_edit_delete">Izbriši mjesto</string>
+    <string name="spot_edit_delete_confirm">Izbrisati ovo mjesto?</string>
+    <string name="spot_edit_trips_stay">Njegovi izlasci ostaju u dnevniku.</string>
+    <string name="spot_edit_move">Premjesti na nišan</string>
+    <string name="spot_edit_move_note">Premješta mjesto na nišan u sredini karte. Najprije pomaknite kartu onamo.</string>
+</resources>

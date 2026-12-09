@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Hour by hour</string>
+    <string name="day_gusts">Gusts</string>
+    <string name="day_gusts_x">Gusts %1$s %2$s</string>
+    <string name="day_chance_precip_x">Chance of rain or snow %1$s</string>
+    <string name="day_solunar_times">Solunar times</string>
+    <string name="day_moon_overhead">Moon overhead</string>
+    <string name="day_moon_underfoot">Moon underfoot</string>
+    <string name="day_moonrise">Moonrise</string>
+    <string name="day_moonset">Moonset</string>
+    <string name="day_new_moon">New moon</string>
+    <string name="day_waxing_crescent">Waxing crescent</string>
+    <string name="day_first_quarter">First quarter</string>
+    <string name="day_waxing_gibbous">Waxing gibbous</string>
+    <string name="day_full_moon">Full moon</string>
+    <string name="day_waning_gibbous">Waning gibbous</string>
+    <string name="day_last_quarter">Last quarter</string>
+    <string name="day_waning_crescent">Waning crescent</string>
+    <string name="day_no_moon_events">No moon events on this day.</string>
+    <string name="day_solunar_explainer">Major periods: two hours around the moon overhead or underfoot. Minor periods: one hour around moonrise and moonset.</string>
+    <string name="day_major">Major</string>
+    <string name="day_minor">Minor</string>
+    <string name="day_now">Now</string>
+    <string name="day_rising">Rising</string>
+    <string name="day_falling">Falling</string>
+    <string name="day_high_water_at">High water at %1$s · %2$s</string>
+    <string name="day_low_water_at">Low water at %1$s · %2$s</string>
+    <string name="day_spring_tides">Spring tides: strong flow</string>
+    <string name="day_neap_tides">Neap tides: weak flow</string>
+    <string name="day_unlock_tide_curve">Unlock the tide curve</string>
+    <string name="day_high">High</string>
+    <string name="day_low">Low</string>
+    <string name="day_tide_curve_a11y">Tide height through the day</string>
+    <string name="day_helps">Helps</string>
+    <string name="day_hurts">Hurts</string>
+</resources>

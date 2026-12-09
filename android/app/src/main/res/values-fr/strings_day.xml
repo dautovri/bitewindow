@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day screen strings, from Localizable.xcstrings. -->
+<resources>
+    <string name="day_hour_by_hour">Heure par heure</string>
+    <string name="day_gusts">Rafales</string>
+    <string name="day_gusts_x">Rafales %1$s %2$s</string>
+    <string name="day_chance_precip_x">Risque de pluie ou de neige %1$s</string>
+    <string name="day_solunar_times">Périodes solunaires</string>
+    <string name="day_moon_overhead">Lune au zénith</string>
+    <string name="day_moon_underfoot">Lune au nadir</string>
+    <string name="day_moonrise">Lever de lune</string>
+    <string name="day_moonset">Coucher de lune</string>
+    <string name="day_new_moon">Nouvelle lune</string>
+    <string name="day_waxing_crescent">Premier croissant</string>
+    <string name="day_first_quarter">Premier quartier</string>
+    <string name="day_waxing_gibbous">Gibbeuse croissante</string>
+    <string name="day_full_moon">Pleine lune</string>
+    <string name="day_waning_gibbous">Gibbeuse décroissante</string>
+    <string name="day_last_quarter">Dernier quartier</string>
+    <string name="day_waning_crescent">Dernier croissant</string>
+    <string name="day_no_moon_events">Aucun événement lunaire ce jour-là.</string>
+    <string name="day_solunar_explainer">Périodes majeures : deux heures autour de la lune au zénith ou au nadir. Périodes mineures : une heure autour du lever et du coucher de la lune.</string>
+    <string name="day_major">Majeure</string>
+    <string name="day_minor">Mineure</string>
+    <string name="day_now">Maintenant</string>
+    <string name="day_rising">Montante</string>
+    <string name="day_falling">Descendante</string>
+    <string name="day_high_water_at">Pleine mer à %1$s · %2$s</string>
+    <string name="day_low_water_at">Basse mer à %1$s · %2$s</string>
+    <string name="day_spring_tides">Vives-eaux : courant fort</string>
+    <string name="day_neap_tides">Mortes-eaux : courant faible</string>
+    <string name="day_unlock_tide_curve">Débloquer la courbe des marées</string>
+    <string name="day_high">Pleine mer</string>
+    <string name="day_low">Basse mer</string>
+    <string name="day_tide_curve_a11y">Hauteur de la marée au fil de la journée</string>
+    <string name="day_helps">Aide</string>
+    <string name="day_hurts">Nuit</string>
+</resources>
