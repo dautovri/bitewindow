@@ -9,6 +9,7 @@ import UIKit
 /// permission is needed; "my location" asks for it only when tapped.
 struct SpotMapView: View {
     @Query private var spots: [Spot]
+    @Query private var trips: [Trip]
     @Environment(\.modelContext) private var modelContext
     @Environment(EntitlementManager.self) private var entitlements
     @Environment(AppRouter.self) private var router
@@ -42,6 +43,16 @@ struct SpotMapView: View {
     @State private var showLocationHelp = false
     @FocusState private var searchFocused: Bool
 
+    /// Catches saved with their exact place, from every trip.
+    private var catchPins: [CatchMapPin] {
+        // All trips, also those without a spot; skip the JSON of trips with no notes at all.
+        trips.filter { $0.catchDetailsData != nil }.flatMap { trip in
+            trip.catchDetails.compactMap { detail in
+                detail.coordinate.map { CatchMapPin(id: detail.id, coordinate: $0, title: detail.caption ?? String(localized: "Catch")) }
+            }
+        }
+    }
+
     var body: some View {
         NavigationStack {
             Map(position: $position, selection: $selectedSpotID) {
@@ -54,6 +65,12 @@ struct SpotMapView: View {
                     }
                     .annotationTitles(.hidden)
                     .tag(spot.id)
+                }
+                ForEach(catchPins) { pin in
+                    Annotation(pin.title, coordinate: pin.coordinate, anchor: .bottom) {
+                        CatchPin()
+                    }
+                    .annotationTitles(.hidden)
                 }
             }
             .mapStyle(isHybrid ? .hybrid : .standard)
@@ -540,6 +557,26 @@ struct SpotOutlook: Equatable {
     var reading: Spot.WaterReading?
     /// Best first; empty without a water temperature or at a saltwater spot.
     var ranked: [SpeciesOutlook]
+}
+
+private struct CatchMapPin: Identifiable {
+    let id: UUID
+    let coordinate: CLLocationCoordinate2D
+    let title: String
+}
+
+/// A small fish marker where a single catch was made.
+private struct CatchPin: View {
+    var body: some View {
+        Image(systemName: "fish.fill")
+            .font(.caption2.weight(.bold))
+            .foregroundStyle(.white)
+            .frame(width: 22, height: 22)
+            .background(Theme.accent, in: .circle)
+            .overlay(Circle().strokeBorder(.white, lineWidth: 1.5))
+            .shadow(color: .black.opacity(0.25), radius: 2, y: 1)
+            .accessibilityLabel(Text("Catch"))
+    }
 }
 
 /// Custom annotation pin for a saved spot on the map.

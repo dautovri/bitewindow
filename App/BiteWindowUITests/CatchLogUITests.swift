@@ -40,6 +40,44 @@ final class CatchLogUITests: XCTestCase {
         attach("running trip with catch")
     }
 
+    /// "Add where I am" asks for location once, saves the place with the fish, and the map
+    /// shows the catch as its own pin. The simulator location is set near Lake Minnetonka.
+    func testCatchPlaceIsSavedAndPinned() {
+        let start = app.buttons["Start trip"]
+        XCTAssertTrue(start.waitForExistence(timeout: 30))
+        start.tap()
+        let spot = app.buttons["Lake Minnetonka"]
+        if spot.waitForExistence(timeout: 5) { spot.tap() }
+
+        let add = app.buttons["Fish with photo"]
+        XCTAssertTrue(add.waitForExistence(timeout: 10))
+        add.tap()
+        XCTAssertTrue(app.navigationBars["New catch"].waitForExistence(timeout: 10))
+        let place = app.staticTexts.matching(NSPredicate(format: "label CONTAINS 'from the spot' OR label == 'At the spot'")).firstMatch
+        // Once location was allowed, a fish on a running trip gets its place without a tap.
+        if !place.waitForExistence(timeout: 20) {
+            let addPlace = app.buttons["addCatchPlace"]
+            if !addPlace.exists { app.swipeUp() }
+            XCTAssertTrue(addPlace.waitForExistence(timeout: 5))
+            addPlace.tap()
+            let allow = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Allow While Using App"]
+            if allow.waitForExistence(timeout: 5) { allow.tap() }
+        }
+        XCTAssertTrue(place.waitForExistence(timeout: 15))
+        attach("catch place added")
+        app.buttons["Save"].tap()
+        XCTAssertFalse(app.navigationBars["New catch"].waitForExistence(timeout: 3))
+
+        app.tabBars.buttons["Map"].tap()
+        let pin = app.descendants(matching: .any).matching(NSPredicate(format: "label == 'Catch'")).firstMatch
+        XCTAssertTrue(pin.waitForExistence(timeout: 15))
+        // Fly to the phone's position (allowed above) to see the pin apart from the spot's.
+        let me = app.buttons.matching(NSPredicate(format: "label CONTAINS[c] 'location'")).firstMatch
+        if me.waitForExistence(timeout: 3) { me.tap() }
+        sleep(4)
+        attach("catch pin on map")
+    }
+
     /// A finished trip's fish: edit, then remove the details; the fish stays counted.
     func testFinishedTripEditAndRemove() {
         let tile = app.buttons.matching(NSPredicate(format: "label CONTAINS ' cm'")).firstMatch
@@ -48,10 +86,10 @@ final class CatchLogUITests: XCTestCase {
         XCTAssertTrue(app.navigationBars["Catch"].waitForExistence(timeout: 10))
 
         let length = app.textFields["Length"]
-        length.tap()
-        length.press(forDuration: 1.2)
-        if app.menuItems["Select All"].waitForExistence(timeout: 2) { app.menuItems["Select All"].tap() }
-        length.typeText(XCUIKeyboardKey.delete.rawValue)
+        // Cursor at the end, then delete what is there: a long-press menu lands wherever the tap did.
+        length.coordinate(withNormalizedOffset: CGVector(dx: 0.95, dy: 0.5)).tap()
+        let current = (length.value as? String) ?? ""
+        length.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: current.count + 2))
         length.typeText("77")
         app.buttons["Save"].tap()
         let edited = app.buttons.matching(NSPredicate(format: "label CONTAINS '77 cm'")).firstMatch

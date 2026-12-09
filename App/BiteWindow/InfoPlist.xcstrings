@@ -294,283 +294,283 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يجعل مكانك في وسط الخريطة عند الضغط على زر الموقع. يبقى موقعك على جهاز iPhone."
+            "value": "يوسّط الخريطة على موقعك ويثبّت الصيدة في مكان صيدها عندما تطلب ذلك. يبقى موقعك على جهاز iPhone."
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "লোকেশন বোতামে ট্যাপ করলে আপনি যেখানে আছেন সেখানে ম্যাপকে কেন্দ্রে আনে। আপনার লোকেশন আপনার iPhone-এই থাকে।"
+            "value": "আপনি চাইলে ম্যাপকে আপনার অবস্থানে আনে এবং মাছ ধরার জায়গায় চিহ্ন দেয়। আপনার লোকেশন আপনার iPhone-এই থাকে।"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centra el mapa on ets quan toques el botó d’ubicació. La teva ubicació es queda al teu iPhone."
+            "value": "Centra el mapa on ets i marca una captura on l'has feta, quan ho demanes. La teva ubicació es queda a l'iPhone."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Po klepnutí na tlačítko polohy vycentruje mapu na vaši polohu. Vaše poloha neopustí váš iPhone."
+            "value": "Na požádání vycentruje mapu na vaši polohu a označí úlovek tam, kde jste ho chytili. Vaše poloha zůstává v iPhonu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centrerer kortet på din position, når du trykker på lokalitetsknappen. Din lokalitet bliver på din iPhone."
+            "value": "Centrerer kortet om, hvor du er, og markerer en fangst, hvor du fangede den, når du beder om det. Din lokalitet bliver på din iPhone."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zentriert die Karte auf deine Position, wenn du auf die Standorttaste tippst. Dein Standort bleibt auf deinem iPhone."
+            "value": "Zentriert die Karte auf deine Position und markiert einen Fang dort, wo du ihn gefangen hast, wenn du es möchtest. Dein Standort bleibt auf deinem iPhone."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Κεντράρει τον χάρτη εκεί που βρίσκεστε όταν πατάτε το κουμπί τοποθεσίας. Η τοποθεσία σας μένει στο iPhone σας."
+            "value": "Κεντράρει τον χάρτη στη θέση σας και σημειώνει την ψαριά εκεί που την πιάσατε, όταν το ζητήσετε. Η τοποθεσία σας μένει στο iPhone σας."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centres the map on where you are when you tap the location button. Your location stays on your iPhone."
+            "value": "Centres the map on where you are and pins a catch where you caught it, when you ask for it. Your location stays on your iPhone."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centra el mapa donde estás al tocar el botón de ubicación. Tu ubicación no sale de tu iPhone."
+            "value": "Centra el mapa donde estás y marca una captura donde la sacaste, cuando lo pides. Tu ubicación se queda en tu iPhone."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centra el mapa donde estás al tocar el botón de ubicación. Tu ubicación no sale de tu iPhone."
+            "value": "Centra el mapa donde estás y marca una captura donde la sacaste, cuando lo pides. Tu ubicación se queda en tu iPhone."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keskittää kartan sijaintiisi, kun napautat sijaintipainiketta. Sijaintitietosi pysyvät iPhonessasi."
+            "value": "Keskittää kartan sijaintiisi ja merkitsee saaliin sinne, missä sait sen, kun pyydät. Sijaintisi pysyy iPhonessasi."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centre la carte sur votre position lorsque vous touchez le bouton de localisation. Votre position reste sur votre iPhone."
+            "value": "Centre la carte sur votre position et place une prise là où vous l'avez faite, quand vous le demandez. Votre position reste sur votre iPhone."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centre la carte sur votre position lorsque vous touchez le bouton de localisation. Votre position reste sur votre iPhone."
+            "value": "Centre la carte sur votre position et place une prise là où vous l'avez faite, quand vous le demandez. Votre position reste sur votre iPhone."
           }
         },
         "gu": {
           "stringUnit": {
             "state": "translated",
-            "value": "તમે લોકેશન બટન ટૅપ કરો ત્યારે નકશાને તમે જ્યાં છો ત્યાં કેન્દ્રમાં લાવે છે. તમારું લોકેશન તમારા iPhone પર જ રહે છે."
+            "value": "તમે માગો ત્યારે નકશો તમારા સ્થાને લાવે છે અને માછલી પકડી ત્યાં નિશાન મૂકે છે. તમારું લોકેશન તમારા iPhone પર જ રહે છે."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "ממרכזת את המפה במיקום שלכם כשאתם מקישים על כפתור המיקום. המיקום שלכם נשאר ב-iPhone."
+            "value": "ממרכז את המפה במיקום שלך ומסמן שלל במקום שבו נתפס, כשמבקשים. המיקום שלך נשאר ב‑iPhone."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "स्थान बटन पर टैप करने पर मैप को आपके मौजूदा स्थान पर लाता है। आपका स्थान आपके iPhone पर ही रहता है।"
+            "value": "आपके कहने पर मैप को आपकी जगह पर लाता है और मछली पकड़ने की जगह पर निशान लगाता है। आपकी लोकेशन आपके iPhone पर ही रहती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centrira kartu na vaš položaj kad dodirnete gumb za lokaciju. Vaša lokacija ostaje na vašem iPhoneu."
+            "value": "Centrira kartu na vaš položaj i označava ulov gdje ste ga uhvatili, kad to zatražite. Vaša lokacija ostaje na iPhoneu."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "A helymeghatározás gombra koppintva a térképet a tartózkodási helyedre állítja. A helyzeted az iPhone-odon marad."
+            "value": "Kérésre a térképet a helyzetedre állítja, és a fogást ott jelöli, ahol kifogtad. A helyzeted az iPhone-odon marad."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memusatkan peta di posisi Anda saat Anda mengetuk tombol lokasi. Lokasi Anda tetap di iPhone Anda."
+            "value": "Memusatkan peta ke posisi Anda dan menandai tangkapan di tempat Anda menangkapnya, saat Anda memintanya. Lokasi Anda tetap di iPhone."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centra la mappa su dove ti trovi quando tocchi il pulsante della posizione. La tua posizione resta sul tuo iPhone."
+            "value": "Centra la mappa dove ti trovi e segna una cattura dove l'hai presa, quando lo chiedi. La tua posizione resta sul tuo iPhone."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "現在地ボタンをタップしたときに、地図を現在地に合わせます。位置情報はiPhone内にのみ保持されます。"
+            "value": "求めたときに地図を現在地に合わせ、釣った場所に記録します。位置情報はiPhoneの中だけに残ります。"
           }
         },
         "kn": {
           "stringUnit": {
             "state": "translated",
-            "value": "ನೀವು ಸ್ಥಳ ಬಟನ್ ಟ್ಯಾಪ್ ಮಾಡಿದಾಗ ನಕ್ಷೆಯನ್ನು ನೀವು ಇರುವಲ್ಲಿಗೆ ಕೇಂದ್ರೀಕರಿಸುತ್ತದೆ. ನಿಮ್ಮ ಸ್ಥಳ ನಿಮ್ಮ iPhone ನಲ್ಲೇ ಉಳಿಯುತ್ತದೆ."
+            "value": "ನೀವು ಕೇಳಿದಾಗ ನಕ್ಷೆಯನ್ನು ನಿಮ್ಮ ಸ್ಥಳಕ್ಕೆ ತರುತ್ತದೆ ಮತ್ತು ಮೀನು ಹಿಡಿದ ಸ್ಥಳದಲ್ಲಿ ಗುರುತಿಸುತ್ತದೆ. ನಿಮ್ಮ ಲೊಕೇಶನ್ ನಿಮ್ಮ iPhone ನಲ್ಲೇ ಇರುತ್ತದೆ."
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "위치 버튼을 탭할 때 지도를 현재 위치로 이동합니다. 위치 정보는 사용자의 iPhone에만 보관됩니다."
+            "value": "요청할 때 지도를 현재 위치로 옮기고 잡은 곳에 조과를 표시합니다. 위치 정보는 iPhone에만 남습니다."
           }
         },
         "ml": {
           "stringUnit": {
             "state": "translated",
-            "value": "ലൊക്കേഷൻ ബട്ടൺ ടാപ്പ് ചെയ്യുമ്പോൾ നിങ്ങൾ ഉള്ളിടത്ത് മാപ്പ് കേന്ദ്രീകരിക്കുന്നു. നിങ്ങളുടെ ലൊക്കേഷൻ നിങ്ങളുടെ iPhone-ൽ തന്നെ തുടരും."
+            "value": "നിങ്ങൾ ആവശ്യപ്പെടുമ്പോൾ മാപ്പ് നിങ്ങളുടെ സ്ഥലത്തേക്ക് നീക്കുകയും മീൻ പിടിച്ച സ്ഥലത്ത് അടയാളപ്പെടുത്തുകയും ചെയ്യുന്നു. നിങ്ങളുടെ ലൊക്കേഷൻ iPhone-ൽ തന്നെ തുടരും."
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "स्थान बटणावर टॅप केल्यावर नकाशा तुम्ही जिथे आहात तिथे आणते. तुमचे स्थान तुमच्या iPhone वरच राहते."
+            "value": "तुम्ही सांगाल तेव्हा नकाशा तुमच्या ठिकाणी आणतो आणि मासा पकडलेल्या जागी खूण करतो. तुमचे लोकेशन तुमच्या iPhone वरच राहते."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memusatkan peta pada kedudukan anda apabila anda mengetik butang lokasi. Lokasi anda kekal dalam iPhone anda."
+            "value": "Memusatkan peta pada kedudukan anda dan menanda tangkapan di tempat anda menangkapnya, apabila diminta. Lokasi anda kekal pada iPhone anda."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sentrerer kartet der du er når du trykker på posisjonsknappen. Posisjonen din forblir på iPhonen din."
+            "value": "Sentrerer kartet der du er og markerer en fangst der du fikk den, når du ber om det. Posisjonen din blir på iPhonen."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centreert de kaart op waar je bent wanneer je op de locatieknop tikt. Je locatie blijft op je iPhone."
+            "value": "Centreert de kaart op waar je bent en markeert een vangst waar je hem ving, als je erom vraagt. Je locatie blijft op je iPhone."
           }
         },
         "or": {
           "stringUnit": {
             "state": "translated",
-            "value": "ଲୋକେଶନ୍ ବଟନ୍‌ରେ ଟାପ୍ କଲେ ଆପଣ ଯେଉଁଠି ଅଛନ୍ତି ସେଠାରେ ମାନଚିତ୍ରକୁ କେନ୍ଦ୍ରିତ କରେ। ଆପଣଙ୍କ ଲୋକେଶନ୍ ଆପଣଙ୍କ iPhone ରେ ହିଁ ରହେ।"
+            "value": "ଆପଣ ଚାହିଁଲେ ମାନଚିତ୍ରକୁ ଆପଣଙ୍କ ସ୍ଥାନକୁ ଆଣେ ଏବଂ ମାଛ ଧରିଥିବା ସ୍ଥାନରେ ଚିହ୍ନ ଦିଏ। ଆପଣଙ୍କ ଲୋକେସନ ଆପଣଙ୍କ iPhone ରେ ହିଁ ରହେ।"
           }
         },
         "pa": {
           "stringUnit": {
             "state": "translated",
-            "value": "ਟਿਕਾਣਾ ਬਟਨ 'ਤੇ ਟੈਪ ਕਰਨ 'ਤੇ ਨਕਸ਼ੇ ਨੂੰ ਤੁਹਾਡੇ ਟਿਕਾਣੇ 'ਤੇ ਕੇਂਦਰਿਤ ਕਰਦਾ ਹੈ। ਤੁਹਾਡਾ ਟਿਕਾਣਾ ਤੁਹਾਡੇ iPhone 'ਤੇ ਹੀ ਰਹਿੰਦਾ ਹੈ।"
+            "value": "ਤੁਹਾਡੇ ਕਹਿਣ 'ਤੇ ਨਕਸ਼ੇ ਨੂੰ ਤੁਹਾਡੀ ਥਾਂ 'ਤੇ ਲਿਆਉਂਦੀ ਹੈ ਅਤੇ ਮੱਛੀ ਫੜਨ ਵਾਲੀ ਥਾਂ 'ਤੇ ਨਿਸ਼ਾਨ ਲਾਉਂਦੀ ਹੈ। ਤੁਹਾਡੀ ਲੋਕੇਸ਼ਨ ਤੁਹਾਡੇ iPhone 'ਤੇ ਹੀ ਰਹਿੰਦੀ ਹੈ।"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Wyśrodkowuje mapę na Twojej pozycji po stuknięciu przycisku lokalizacji. Twoja lokalizacja pozostaje na iPhonie."
+            "value": "Na Twoją prośbę centruje mapę na Twojej pozycji i oznacza rybę tam, gdzie ją złowiłeś. Twoja lokalizacja zostaje na iPhonie."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centraliza o mapa onde você está ao tocar no botão de localização. Sua localização permanece no seu iPhone."
+            "value": "Centraliza o mapa onde você está e marca uma captura onde você a pegou, quando você pede. Sua localização fica no seu iPhone."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centra o mapa onde estás quando tocas no botão de localização. A tua localização fica no teu iPhone."
+            "value": "Centra o mapa onde está e marca uma captura onde a apanhou, quando pede. A sua localização fica no iPhone."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centrează harta pe locul unde ești când atingi butonul de localizare. Localizarea ta rămâne pe iPhone."
+            "value": "Centrează harta pe poziția ta și marchează o captură acolo unde ai prins-o, când ceri. Locația ta rămâne pe iPhone."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Центрирует карту по вашему местоположению при нажатии кнопки геопозиции. Данные о геопозиции остаются на вашем iPhone."
+            "value": "По вашему запросу центрирует карту на вашем местоположении и отмечает улов там, где вы его поймали. Геопозиция остаётся на вашем iPhone."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Po ťuknutí na tlačidlo polohy vycentruje mapu na vašu polohu. Vaša poloha neopustí váš iPhone."
+            "value": "Na požiadanie vycentruje mapu na vašu polohu a označí úlovok tam, kde ste ho chytili. Vaša poloha zostáva v iPhone."
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ko tapnete gumb za lokacijo, se zemljevid osredini na vaš položaj. Vaša lokacija ostane v vaši napravi iPhone."
+            "value": "Na zahtevo usredini zemljevid na vaš položaj in označi ulov tam, kjer ste ga ujeli. Vaša lokacija ostane na iPhonu."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centrerar kartan på din position när du trycker på platsknappen. Din platsinformation stannar på din iPhone."
+            "value": "Centrerar kartan där du är och markerar en fångst där du fick den, när du ber om det. Din plats stannar på din iPhone."
           }
         },
         "ta": {
           "stringUnit": {
             "state": "translated",
-            "value": "இருப்பிடப் பொத்தானைத் தட்டும்போது நீங்கள் இருக்கும் இடத்தை வரைபடத்தின் மையத்தில் காட்டுகிறது. உங்கள் இருப்பிடம் உங்கள் iPhone-இலேயே இருக்கும்."
+            "value": "நீங்கள் கேட்கும்போது வரைபடத்தை உங்கள் இடத்துக்குக் கொண்டுவந்து மீன் பிடித்த இடத்தில் குறிக்கிறது. உங்கள் இருப்பிடம் உங்கள் iPhone-இலேயே இருக்கும்."
           }
         },
         "te": {
           "stringUnit": {
             "state": "translated",
-            "value": "మీరు లొకేషన్ బటన్‌ను ట్యాప్ చేసినప్పుడు మ్యాప్ మధ్యలో మీరు ఉన్న చోటును చూపుతుంది. మీ లొకేషన్ మీ iPhoneలోనే ఉంటుంది."
+            "value": "మీరు అడిగినప్పుడు మ్యాప్‌ను మీ స్థానానికి తెస్తుంది, చేప పట్టిన చోట గుర్తు పెడుతుంది. మీ లొకేషన్ మీ iPhone లోనే ఉంటుంది."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ทำให้แผนที่อยู่กึ่งกลางตรงที่คุณอยู่เมื่อคุณแตะปุ่มตำแหน่งที่ตั้ง ตำแหน่งที่ตั้งของคุณจะอยู่บน iPhone เท่านั้น"
+            "value": "เลื่อนแผนที่มาที่ตำแหน่งของคุณและปักหมุดปลาตรงจุดที่จับได้เมื่อคุณขอ ตำแหน่งของคุณอยู่ใน iPhone เท่านั้น"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Konum düğmesine dokunduğunuzda haritayı bulunduğunuz yere ortalar. Konumunuz iPhone’unuzda kalır."
+            "value": "İstediğinde haritayı bulunduğun yere ortalar ve avı tuttuğun yerde işaretler. Konumun iPhone'unda kalır."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Центрує карту на вашому місцезнаходженні після натискання кнопки геопозиції. Ваша геопозиція залишається на вашому iPhone."
+            "value": "На ваш запит центрує мапу на вашому місці та позначає улов там, де ви його впіймали. Геопозиція лишається на вашому iPhone."
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "جب آپ لوکیشن بٹن پر ٹیپ کرتے ہیں تو نقشے کو آپ کی جگہ پر مرکوز کرتا ہے۔ آپ کی لوکیشن آپ کے iPhone پر ہی رہتی ہے۔"
+            "value": "آپ کے کہنے پر نقشے کو آپ کے مقام پر لاتی ہے اور مچھلی پکڑنے کی جگہ پر نشان لگاتی ہے۔ آپ کا مقام آپ کے iPhone پر ہی رہتا ہے۔"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Căn giữa bản đồ vào nơi bạn đang đứng khi bạn chạm nút vị trí. Vị trí của bạn chỉ nằm trên iPhone."
+            "value": "Đưa bản đồ về vị trí của bạn và ghim cá ngay nơi câu được khi bạn yêu cầu. Vị trí của bạn chỉ nằm trên iPhone."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "轻点定位按钮时将地图居中到您的当前位置。您的位置信息仅保留在您的 iPhone 上。"
+            "value": "在你需要时将地图定位到你所在的位置，并把渔获标在钓到的地方。你的位置只保留在 iPhone 上。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "點一下定位按鈕時，會將地圖置中於您目前的位置。您的位置資訊只會留在您的 iPhone 上。"
+            "value": "在你需要時將地圖移到你所在的位置，並把漁獲標在釣到的地方。你的位置只保留在 iPhone 上。"
           }
         }
       }

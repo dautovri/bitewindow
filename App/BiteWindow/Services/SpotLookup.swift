@@ -134,3 +134,68 @@ enum ColdWaterHint {
         return height >= coldElevationMeters
     }
 }
+
+/// One position fix for a catch. Asks for location only when the angler taps "Add where I am";
+/// fills in by itself on a running trip once location was allowed earlier.
+@MainActor
+@Observable
+final class CatchLocator: NSObject, @MainActor CLLocationManagerDelegate {
+    private let manager = CLLocationManager()
+    private(set) var isLocating = false
+    private(set) var isDenied = false
+    private(set) var coordinate: CLLocationCoordinate2D?
+    /// Goes up with every accepted fix, so the same position twice still counts.
+    private(set) var fixes = 0
+    /// True after a tap gave no usable position (error, or worse than 200 m).
+    private(set) var failed = false
+    @ObservationIgnored private var wantsFix = false
+
+    override init() {
+        super.init()
+        manager.delegate = self
+        manager.desiredAccuracy = kCLLocationAccuracyNearestTenMeters
+    }
+
+    var isAuthorized: Bool {
+        manager.authorizationStatus == .authorizedWhenInUse || manager.authorizationStatus == .authorizedAlways
+    }
+
+    func locate() {
+        failed = false
+        switch manager.authorizationStatus {
+        case .notDetermined:
+            wantsFix = true
+            isLocating = true
+            manager.requestWhenInUseAuthorization()
+        case .denied, .restricted:
+            isDenied = true
+        default:
+            isLocating = true
+            manager.requestLocation()
+        }
+    }
+
+    func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
+        isDenied = manager.authorizationStatus == .denied || manager.authorizationStatus == .restricted
+        guard wantsFix, manager.authorizationStatus != .notDetermined else { return }
+        wantsFix = false
+        if isAuthorized { manager.requestLocation() } else { isLocating = false }
+        if isDenied { isLocating = false }
+    }
+
+    func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
+        isLocating = false
+        // A fix worse than 200 m would put the pin on the wrong bank.
+        guard let fix = locations.last, fix.horizontalAccuracy >= 0, fix.horizontalAccuracy <= 200 else {
+            failed = true
+            return
+        }
+        coordinate = fix.coordinate
+        fixes += 1
+    }
+
+    func locationManager(_ manager: CLLocationManager, didFailWithError error: any Error) {
+        isLocating = false
+        failed = true
+    }
+}

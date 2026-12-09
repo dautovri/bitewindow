@@ -1,3 +1,4 @@
+import CoreLocation
 import BiteCore
 import ImageIO
 import PhotosUI
@@ -21,6 +22,14 @@ struct CatchDetail: Codable, Identifiable, Equatable {
     var released: Bool?
     /// Goes up each time the photo is replaced, so tiles load the new file.
     var photoVersion: Int?
+    /// Where the fish was caught; nil when not saved.
+    var latitude: Double?
+    var longitude: Double?
+
+    var coordinate: CLLocationCoordinate2D? {
+        guard let latitude, let longitude else { return nil }
+        return CLLocationCoordinate2D(latitude: latitude, longitude: longitude)
+    }
 
     var speciesName: String? { species.flatMap(Species.init(rawValue:))?.localizedName }
 
@@ -342,6 +351,11 @@ struct CatchEditor: View {
     @State private var confirmsDelete = false
     @FocusState private var focused: Bool
     @State private var didLoad = false
+    @State private var locator = CatchLocator()
+    @State private var place: CLLocationCoordinate2D?
+    @State private var showLocationHelp = false
+    /// Set when the angler removes the place: a late automatic fix must not bring it back.
+    @State private var placeRemoved = false
 
     private var water: WaterType? { trip.spot?.water }
     private var speciesChoices: [Species] {
@@ -500,9 +514,73 @@ struct CatchEditor: View {
                 .lineLimit(2...5)
                 .focused($focused)
                 .padding(.vertical, 6)
+            Divider().overlay(Theme.stroke)
+            placeRow
         }
         .tint(Theme.accent)
         .card()
+    }
+
+    private var placeRow: some View {
+        LabeledContent("Place") {
+            if let place {
+                HStack(spacing: 8) {
+                    Label(placeText(place), systemImage: "mappin.and.ellipse")
+                        .foregroundStyle(Theme.accent)
+                    Button {
+                        self.place = nil
+                        placeRemoved = true
+                    } label: {
+                        Image(systemName: "xmark.circle.fill").foregroundStyle(.secondary)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel(Text("Remove place"))
+                }
+            } else if locator.isLocating {
+                ProgressView()
+            } else {
+                VStack(alignment: .trailing, spacing: 2) {
+                    Button {
+                        placeRemoved = false
+                        locator.locate()
+                        showLocationHelp = locator.isDenied
+                    } label: {
+                        Label("Add where I am", systemImage: "location")
+                    }
+                    if locator.failed {
+                        Text("No precise position. Try again in the open.")
+                            .font(.caption)
+                            .foregroundStyle(.secondary)
+                            .multilineTextAlignment(.trailing)
+                    }
+                }
+                .foregroundStyle(Theme.accent)
+                .accessibilityIdentifier("addCatchPlace")
+            }
+        }
+        .padding(.vertical, 6)
+        .onChange(of: locator.fixes) {
+            if !placeRemoved, let c = locator.coordinate { place = c }
+        }
+        .alert("Location is off for BiteCurve", isPresented: $showLocationHelp) {
+            Button("Open Settings") {
+                if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
+            }
+            Button("Cancel", role: .cancel) {}
+        } message: {
+            Text("Allow location in Settings to pin a catch where you caught it. The app works without it.")
+        }
+    }
+
+    /// "120 m from the spot", or "At the spot" when within 30 m.
+    private func placeText(_ c: CLLocationCoordinate2D) -> String {
+        guard let spot = trip.spot else { return String(localized: "Place saved") }
+        let meters = CLLocation(latitude: c.latitude, longitude: c.longitude)
+            .distance(from: CLLocation(latitude: spot.latitude, longitude: spot.longitude))
+        if meters < 30 { return String(localized: "At the spot") }
+        let distance = Measurement(value: meters, unit: UnitLength.meters)
+            .formatted(.measurement(width: .abbreviated, usage: .road))
+        return String(localized: "\(distance) from the spot")
     }
 
     private func numberRow(_ title: LocalizedStringKey, text: Binding<String>, unit: String) -> some View {
@@ -535,10 +613,13 @@ struct CatchEditor: View {
             bait = existing.bait
             note = existing.note
             released = existing.released ?? false
+            place = existing.coordinate
         } else if let target = trip.spot?.species, target != .general {
             // The fish the spot is set to is the likely one.
             species = target
         }
+        // A new fish on a running trip: pin it where the angler stands, if location was allowed before.
+        if existing == nil, trip.isActive, locator.isAuthorized { locator.locate() }
     }
 
     private func save() {
@@ -549,6 +630,8 @@ struct CatchEditor: View {
         detail.bait = bait.trimmingCharacters(in: .whitespacesAndNewlines)
         detail.note = note.trimmingCharacters(in: .whitespacesAndNewlines)
         detail.released = released ? true : nil
+        detail.latitude = place?.latitude
+        detail.longitude = place?.longitude
         if let newPhoto {
             detail.hasPhoto = CatchPhotos.save(newPhoto, for: detail.id)
             detail.photoVersion = (detail.photoVersion ?? 0) + 1
