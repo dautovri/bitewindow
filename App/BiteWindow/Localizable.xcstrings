@@ -78128,6 +78128,12 @@
             "state": "translated",
             "value": "沿曲線拖移。此預覽僅使用太陽和月亮；儲存水域後會加入天氣。"
           }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drag along the curve. This preview uses sun and moon only; weather is added once you save a spot."
+          }
         }
       }
     },

@@ -136,71 +136,137 @@ private struct Ring: View {
     }
 }
 
+/// The day screen's words for the steps of the scale.
+private func levelLabel(_ index: Double) -> String {
+    switch index.rounded() {
+    case 65...: return String(localized: "Strong bite")
+    case 50..<65: return String(localized: "Above average")
+    case 35..<50: return String(localized: "Below average")
+    default: return String(localized: "Slow")
+    }
+}
+
+/// The best window in a recessed pill with a clock, as on the Spots list and the day screen.
+private struct WindowPill: View {
+    let pick: WidgetSnapshot.Pick
+    var font: Font = .caption.weight(.semibold)
+
+    var body: some View {
+        HStack(spacing: 4) {
+            Image(systemName: "clock.fill")
+                .foregroundStyle(WidgetPalette.color(pick.index))
+            Text(verbatim: "\(clock(pick.start, pick.spot.timeZone)) – \(clock(pick.end, pick.spot.timeZone))")
+                .monospacedDigit()
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
+        }
+        .font(font)
+        .padding(.horizontal, 8)
+        .padding(.vertical, 4)
+        .background(WidgetPalette.well, in: .capsule)
+    }
+}
+
+/// The level word in the bite colour, with the day when it is not today.
+private struct LevelLine: View {
+    let pick: WidgetSnapshot.Pick
+
+    var body: some View {
+        Text(verbatim: [dayLabel(pick), levelLabel(pick.index)].compactMap { $0 }.joined(separator: " · "))
+            .font(.caption2.weight(.semibold))
+            .foregroundStyle(WidgetPalette.color(pick.index))
+            .lineLimit(1)
+            .minimumScaleFactor(0.8)
+    }
+}
+
 private struct SmallView: View {
     let pick: WidgetSnapshot.Pick
     let now: Date
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
+        VStack(alignment: .leading, spacing: 5) {
             HStack(alignment: .top) {
-                Ring(index: pick.index)
+                Ring(index: pick.index, size: 54)
                 Spacer(minLength: 0)
-                Image(systemName: "fish.fill")
-                    .font(.footnote)
-                    .foregroundStyle(WidgetPalette.accent)
+                WeatherMark()
             }
             Spacer(minLength: 0)
             Text(verbatim: pick.spot.name)
                 .font(.subheadline.weight(.semibold))
                 .lineLimit(1)
                 .minimumScaleFactor(0.8)
-            if let day = dayLabel(pick) {
-                Text(verbatim: day).font(.caption2).foregroundStyle(.secondary)
-            }
-            Text(verbatim: "\(clock(pick.start, pick.spot.timeZone)) – \(clock(pick.end, pick.spot.timeZone))")
-                .font(.caption.weight(.semibold))
-                .foregroundStyle(WidgetPalette.color(pick.index))
-                .monospacedDigit()
-                .lineLimit(1)
-                .minimumScaleFactor(0.7)
-            WeatherMark()
+            LevelLine(pick: pick)
+            WindowPill(pick: pick)
         }
         .accessibilityElement(children: .combine)
     }
 }
 
+/// The best spot as on the day screen, then its next days as scored chips.
 private struct MediumView: View {
     let picks: [WidgetSnapshot.Pick]
     let now: Date
 
+    private var first: WidgetSnapshot.Pick { picks[0] }
+
+    /// Today and the next days at the spot that carry a score, at most five.
+    private var days: [WidgetSnapshot.Day] {
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = first.spot.timeZone
+        let today = calendar.startOfDay(for: now)
+        return Array(first.spot.days.filter { $0.date >= today && $0.index != nil }.prefix(5))
+    }
+
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
-            ForEach(picks, id: \.spot.id) { pick in
-                HStack(spacing: 10) {
-                    Ring(index: pick.index, size: 34)
-                    VStack(alignment: .leading, spacing: 1) {
-                        Text(verbatim: pick.spot.name)
-                            .font(.subheadline.weight(.semibold))
-                            .lineLimit(1)
-                        Text(verbatim: [dayLabel(pick), "\(clock(pick.start, pick.spot.timeZone)) – \(clock(pick.end, pick.spot.timeZone))"]
-                            .compactMap { $0 }.joined(separator: " · "))
-                            .font(.caption)
-                            .foregroundStyle(WidgetPalette.color(pick.index))
-                            .monospacedDigit()
-                            .lineLimit(1)
-                            .minimumScaleFactor(0.8)
-                    }
-                    Spacer(minLength: 0)
+            HStack(alignment: .center, spacing: 12) {
+                Ring(index: first.index, size: 50)
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(verbatim: first.spot.name)
+                        .font(.subheadline.weight(.semibold))
+                        .lineLimit(1)
+                    LevelLine(pick: first)
+                    WindowPill(pick: first)
                 }
-                // The last row stops short of the Apple Weather mark in the corner.
-                .padding(.trailing, pick.spot.id == picks.last?.spot.id ? 64 : 0)
-                .accessibilityElement(children: .combine)
+                Spacer(minLength: 0)
             }
-            if picks.count < 3 { Spacer(minLength: 0) }
+            .accessibilityElement(children: .combine)
+            Spacer(minLength: 0)
+            HStack(spacing: 6) {
+                ForEach(days, id: \.date) { day in
+                    DayChip(day: day, timeZone: first.spot.timeZone)
+                }
+            }
         }
-        // Bottom right, where the rows end in empty space.
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
-        .overlay(alignment: .bottomTrailing) { WeatherMark(linked: true) }
+        .overlay(alignment: .topTrailing) { WeatherMark(linked: true) }
+    }
+}
+
+/// A weekday over its score, coloured like the day strip on the day screen.
+private struct DayChip: View {
+    let day: WidgetSnapshot.Day
+    let timeZone: TimeZone
+
+    var body: some View {
+        let index = day.index ?? 0
+        var style = Date.FormatStyle().weekday(.abbreviated)
+        style.timeZone = timeZone
+        return VStack(spacing: 2) {
+            Text(verbatim: day.date.formatted(style).uppercased())
+                .font(.system(size: 9, weight: .semibold))
+                .foregroundStyle(.secondary)
+                .lineLimit(1)
+            Text(verbatim: "\(Int(index.rounded()))")
+                .font(.system(.caption, design: .rounded, weight: .bold))
+                .monospacedDigit()
+                .foregroundStyle(index.rounded() >= 50 ? WidgetPalette.onSolid : Color.primary)
+                .frame(width: 40, height: 20)
+                .background(index.rounded() >= 50 ? WidgetPalette.color(index) : WidgetPalette.well,
+                            in: .rect(cornerRadius: 6, style: .continuous))
+        }
+        .accessibilityElement(children: .combine)
     }
 }
 
@@ -268,8 +334,14 @@ extension WidgetSnapshot {
         func spot(_ name: String, _ index: Double, _ hour: Double) -> Spot {
             let start = today.addingTimeInterval(hour * 3600)
             let late = max(start, now.addingTimeInterval(1800))
+            // Five scored days, so the medium widget's day chips show in the gallery too.
+            let later = [8.0, -14, 3, 11].enumerated().map { offset, delta in
+                let date = Calendar.current.date(byAdding: .day, value: offset + 1, to: today) ?? today
+                return Day(date: date, index: index + delta, start: date.addingTimeInterval(hour * 3600),
+                           end: date.addingTimeInterval(hour * 3600 + 7200))
+            }
             return Spot(id: UUID(), name: name, timeZoneID: TimeZone.current.identifier,
-                        days: [Day(date: today, index: index, start: late, end: late.addingTimeInterval(7200))])
+                        days: [Day(date: today, index: index, start: late, end: late.addingTimeInterval(7200))] + later)
         }
         return WidgetSnapshot(updated: now, spots: [spot("Lake Fork", 72, 16), spot("Mill Pond", 58, 17.5), spot("North Bay", 44, 6)])
     }

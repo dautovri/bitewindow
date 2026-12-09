@@ -123,6 +123,8 @@ struct WidgetSnapshot: Codable, Equatable {
 /// has its own shape.
 enum WidgetPalette {
     static let accent = Color(light: 0x0F766E, dark: 0x38E2C7)
+    /// A recessed pill, as `Theme.well` in the app.
+    static let well = Color(light: 0xE5EDF2, dark: 0x152534)
 
     /// Steps go by the number shown, so a 49.6 that reads "50" is above average like any 50.
     static func color(_ index: Double) -> Color {
