@@ -18,6 +18,12 @@ data class HourConditions(
     /** Compass bearing the wind comes FROM, degrees. */
     val windFromDeg: Double?,
     val airTempC: Double,
+    /** Strongest gust in the hour, km/h; null when unknown. Shown, not scored. */
+    val gustKmh: Double? = null,
+    /** Chance of rain or snow in the hour, 0...1; null when unknown. Shown, not scored. */
+    val precipChance: Double? = null,
+    /** True when the expected precipitation is snow, sleet or hail rather than rain. */
+    val precipIsSnow: Boolean? = null,
 )
 
 data class SpotContext(
@@ -85,6 +91,9 @@ object Forecaster {
             windSpeedKmh = mix(a.windSpeedKmh, b.windSpeedKmh),
             windFromDeg = if (f < 0.5) a.windFromDeg else b.windFromDeg,
             airTempC = mix(a.airTempC, b.airTempC),
+            gustKmh = if (f < 0.5) a.gustKmh else b.gustKmh,
+            precipChance = if (f < 0.5) a.precipChance else b.precipChance,
+            precipIsSnow = if (f < 0.5) a.precipIsSnow else b.precipIsSnow,
         )
     }
 

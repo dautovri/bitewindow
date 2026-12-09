@@ -112,3 +112,16 @@ test("worker: every response carries security headers", async () => {
     assert.match(res.headers.get("content-security-policy") ?? "", /default-src 'none'/, path);
   }
 });
+
+test("slim passes gust and precipitation when WeatherKit has them", () => {
+  const now = new Date("2026-12-09T12:00:00Z");
+  const raw = { forecastHourly: { hours: [
+    { forecastStart: "2026-12-09T12:00:00Z", pressure: 1012, windGust: 31.5, precipitationChance: 0.4, precipitationType: "rain" },
+    { forecastStart: "2026-12-09T13:00:00Z", pressure: 1011, precipitationChance: 0.7, precipitationType: "sleet" },
+    { forecastStart: "2026-12-09T14:00:00Z", pressure: 1010 },
+  ] } };
+  const [a, b, c] = slim("u33dc", raw, now).hours;
+  assert.equal(a.g, 31.5); assert.equal(a.pc, 0.4); assert.equal(a.pt, "rain");
+  assert.equal(b.g, undefined); assert.equal(b.pt, "snow");
+  assert.equal("pc" in c, false); assert.equal("g" in c, false);
+});

@@ -103,7 +103,11 @@ class ForecastService(
         val hours: List<Hour> = emptyList(),
     ) {
         @Serializable
-        class Hour(val t: String, val p: Double, val c: Double, val ws: Double, val wd: Double? = null, val ta: Double)
+        class Hour(
+            val t: String, val p: Double, val c: Double, val ws: Double, val wd: Double? = null, val ta: Double,
+            /** Gust km/h, chance of precipitation 0...1, and "snow" when it is not rain (worker since 1.4). */
+            val g: Double? = null, val pc: Double? = null, val pt: String? = null,
+        )
     }
 
     @Serializable
@@ -170,7 +174,12 @@ class ForecastService(
         val payload = runCatching { json.decodeFromString<Payload>(text) }.getOrNull() ?: return null
         val hours = payload.hours.mapNotNull { h ->
             val time = seconds(h.t) ?: return@mapNotNull null
-            HourConditions(time, h.p, h.c, h.ws, h.wd, h.ta)
+            HourConditions(
+                time, h.p, h.c, h.ws, h.wd, h.ta,
+                gustKmh = h.g?.takeIf { it.isFinite() && it >= 0 },
+                precipChance = h.pc?.takeIf { it.isFinite() }?.coerceIn(0.0, 1.0),
+                precipIsSnow = h.pc?.let { h.pt == "snow" },
+            )
         }
         // A time in the future would make a saved copy look fresher than it is.
         return hours to payload.fetchedAt?.let(::seconds)?.let { minOf(it, clock() / 1000.0) }

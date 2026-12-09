@@ -11,11 +11,19 @@ public struct HourConditions: Codable, Sendable, Equatable {
     /// Compass bearing the wind comes FROM, degrees.
     public var windFromDeg: Double?
     public var airTempC: Double
+    /// Strongest gust in the hour, km/h; nil in forecasts saved before 1.4. Shown, not scored.
+    public var gustKmh: Double?
+    /// Chance of rain or snow in the hour, 0...1; nil when unknown. Shown, not scored.
+    public var precipChance: Double?
+    /// True when the expected precipitation is snow, sleet or hail rather than rain.
+    public var precipIsSnow: Bool?
 
     public init(time: Date, pressureHPa: Double, cloudCover: Double,
-                windSpeedKmh: Double, windFromDeg: Double?, airTempC: Double) {
+                windSpeedKmh: Double, windFromDeg: Double?, airTempC: Double,
+                gustKmh: Double? = nil, precipChance: Double? = nil, precipIsSnow: Bool? = nil) {
         self.time = time; self.pressureHPa = pressureHPa; self.cloudCover = cloudCover
         self.windSpeedKmh = windSpeedKmh; self.windFromDeg = windFromDeg; self.airTempC = airTempC
+        self.gustKmh = gustKmh; self.precipChance = precipChance; self.precipIsSnow = precipIsSnow
     }
 }
 
@@ -95,7 +103,10 @@ public enum Forecaster {
                               cloudCover: mix(a.cloudCover, b.cloudCover),
                               windSpeedKmh: mix(a.windSpeedKmh, b.windSpeedKmh),
                               windFromDeg: f < 0.5 ? a.windFromDeg : b.windFromDeg,
-                              airTempC: mix(a.airTempC, b.airTempC))
+                              airTempC: mix(a.airTempC, b.airTempC),
+                              gustKmh: f < 0.5 ? a.gustKmh : b.gustKmh,
+                              precipChance: f < 0.5 ? a.precipChance : b.precipChance,
+                              precipIsSnow: f < 0.5 ? a.precipIsSnow : b.precipIsSnow)
     }
 
     /// Scores `[from, to]` every `step` seconds. `hours` should start 48 h before

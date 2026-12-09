@@ -52,6 +52,9 @@ export interface SlimHour {
   ws: number; // wind speed, km/h
   wd: number | null; // wind FROM bearing, degrees
   ta: number; // air temperature, °C
+  g?: number; // strongest gust, km/h (shown in the app, not scored)
+  pc?: number; // chance of precipitation, 0..1
+  pt?: "rain" | "snow"; // what falls, when pc is set
 }
 
 export interface SlimForecast {
@@ -64,13 +67,17 @@ export interface SlimForecast {
 export function slim(gh: string, raw: any, now: Date): SlimForecast {
   const hours: SlimHour[] = (raw?.forecastHourly?.hours ?? [])
     .filter((h: any) => typeof h?.forecastStart === "string" && Number.isFinite(h?.pressure))
-    .map((h: any) => ({
+    .map((h: any): SlimHour => ({
       t: h.forecastStart,
       p: h.pressure,
       c: Number.isFinite(h.cloudCover) ? h.cloudCover : 0.5,
       ws: Number.isFinite(h.windSpeed) ? h.windSpeed : 0,
       wd: Number.isFinite(h.windDirection) ? h.windDirection : null,
       ta: Number.isFinite(h.temperature) ? h.temperature : 15,
+      ...(Number.isFinite(h.windGust) ? { g: h.windGust } : {}),
+      ...(Number.isFinite(h.precipitationChance)
+        ? { pc: h.precipitationChance, pt: ["snow", "sleet", "hail", "mixed"].includes(h.precipitationType) ? "snow" : "rain" }
+        : {}),
     }));
   return { gh, fetchedAt: now.toISOString(), hours };
 }

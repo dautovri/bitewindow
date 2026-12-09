@@ -4,8 +4,8 @@ import SwiftUI
 
 // MARK: Hour by hour
 
-/// The day's weather hour by hour: sky, temperature and wind, with the bite index of each hour
-/// for Pro. Everything comes from the forecast already downloaded for the score.
+/// The day's weather hour by hour: sky, chance of rain, temperature, wind and gusts, with the
+/// bite index of each hour for Pro. Everything comes from the forecast already downloaded for the score.
 struct HourlyCard: View {
     let hours: [HourConditions]
     /// The day's score points; nil hides the index row (free plan).
@@ -24,6 +24,9 @@ struct HourlyCard: View {
 
     private func skySymbol(_ hour: HourConditions) -> String {
         let night = isNight(hour.time)
+        if let chance = hour.precipChance, chance >= 0.5 {
+            return hour.precipIsSnow == true ? "cloud.snow.fill" : "cloud.rain.fill"
+        }
         if hour.cloudCover < 0.25 { return night ? "moon.stars.fill" : "sun.max.fill" }
         if hour.cloudCover < 0.7 { return night ? "cloud.moon.fill" : "cloud.sun.fill" }
         return "cloud.fill"
@@ -40,6 +43,22 @@ struct HourlyCard: View {
         Measurement(value: hour.windSpeedKmh, unit: UnitSpeed.kilometersPerHour).converted(to: Self.windUnit).value
             .formatted(.number.precision(.fractionLength(0)))
     }
+
+    /// Gusts worth showing: at least 8 km/h above the mean wind.
+    private func gust(_ hour: HourConditions) -> String? {
+        guard let g = hour.gustKmh, g >= hour.windSpeedKmh + 8 else { return nil }
+        return Measurement(value: g, unit: UnitSpeed.kilometersPerHour).converted(to: Self.windUnit).value
+            .formatted(.number.precision(.fractionLength(0)))
+    }
+
+    /// Chance of rain or snow, shown from 20 %.
+    private func precip(_ hour: HourConditions) -> String? {
+        guard let c = hour.precipChance, c >= 0.2 else { return nil }
+        return ((c * 10).rounded() / 10).formatted(.percent.precision(.fractionLength(0)))
+    }
+
+    private var hasGusts: Bool { hours.contains { gust($0) != nil } }
+    private var hasPrecip: Bool { hours.contains { precip($0) != nil } }
 
     private static var windUnit: UnitSpeed {
         switch Locale.current.measurementSystem {
@@ -69,6 +88,14 @@ struct HourlyCard: View {
                 }
                 .font(.caption)
                 .foregroundStyle(.secondary)
+                if hasGusts {
+                    Text("Gusts")
+                        .font(.caption2.weight(.medium))
+                        .foregroundStyle(.secondary)
+                        .padding(.horizontal, 6)
+                        .padding(.vertical, 2)
+                        .background(Theme.well, in: .capsule)
+                }
             }
             ScrollViewReader { proxy in
                 ScrollView(.horizontal) {
@@ -112,6 +139,14 @@ struct HourlyCard: View {
                 .symbolRenderingMode(.hierarchical)
                 .foregroundStyle(Theme.ink2)
                 .frame(height: 20)
+            if hasPrecip {
+                Text(verbatim: precip(hour) ?? " ")
+                    .font(.caption2.weight(.semibold))
+                    .monospacedDigit()
+                    .foregroundStyle(Theme.tide)
+                    .lineLimit(1)
+                    .fixedSize()
+            }
             Text(verbatim: temperature(hour))
                 .font(.subheadline.weight(.semibold))
                 .monospacedDigit()
@@ -125,6 +160,16 @@ struct HourlyCard: View {
                 Text(verbatim: wind(hour))
                     .font(.caption.weight(.medium))
                     .monospacedDigit()
+                if hasGusts {
+                    Text(verbatim: gust(hour) ?? " ")
+                        .font(.caption2.weight(.medium))
+                        .monospacedDigit()
+                        .foregroundStyle(.secondary)
+                        .padding(.horizontal, 5)
+                        .padding(.vertical, 1)
+                        .background(gust(hour) == nil ? Color.clear : Theme.well, in: .capsule)
+                        .fixedSize()
+                }
             }
         }
         .frame(minWidth: 46)
@@ -133,7 +178,10 @@ struct HourlyCard: View {
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text(verbatim: hour.time.clock(in: timeZone)))
         .accessibilityValue(Text(verbatim: [score.map { "\(Int($0.rounded()))" }, temperature(hour),
-                                            wind(hour) + " " + Self.windUnit.symbol].compactMap { $0 }.joined(separator: ", ")))
+                                            wind(hour) + " " + Self.windUnit.symbol,
+                                            gust(hour).map { String(localized: "Gusts \($0) \(Self.windUnit.symbol)") },
+                                            precip(hour).map { String(localized: "Chance of rain or snow \($0)") }]
+                                            .compactMap { $0 }.joined(separator: ", ")))
     }
 }
 

@@ -52,7 +52,10 @@ enum DeviceWeather {
                      c: h.cloudCover,
                      ws: h.wind.speed.converted(to: .kilometersPerHour).value,
                      wd: h.wind.direction.converted(to: .degrees).value,
-                     ta: h.temperature.converted(to: .celsius).value)
+                     ta: h.temperature.converted(to: .celsius).value,
+                     g: h.wind.gust?.converted(to: .kilometersPerHour).value,
+                     pc: h.precipitationChance,
+                     snow: [.snow, .sleet, .hail, .mixed].contains(h.precipitation))
             }
             // JSONSerialization cannot write NaN or infinity (it raises, which `try?` cannot catch).
             .filter { $0.p.isFinite && $0.p > 0 && $0.c.isFinite && $0.ws.isFinite && $0.ta.isFinite }
@@ -80,6 +83,9 @@ enum DeviceWeather {
         let ws: Double
         let wd: Double?
         let ta: Double
+        var g: Double? = nil
+        var pc: Double? = nil
+        var snow = false
     }
 
     /// The JSON the server's `/wx` sends, which `ForecastService` decodes and saves.
@@ -93,6 +99,11 @@ enum DeviceWeather {
             "hours": hours.map { h -> [String: Any] in
                 var row: [String: Any] = ["t": iso.string(from: h.t), "p": h.p, "c": h.c, "ws": h.ws, "ta": h.ta]
                 if let wd = h.wd, wd.isFinite { row["wd"] = wd }
+                if let g = h.g, g.isFinite { row["g"] = g }
+                if let pc = h.pc, pc.isFinite {
+                    row["pc"] = pc
+                    row["pt"] = h.snow ? "snow" : "rain"
+                }
                 return row
             },
         ]

@@ -35,6 +35,10 @@ final class ForecastService {
             let ws: Double
             let wd: Double?
             let ta: Double
+            /// Gust km/h, chance of precipitation 0...1, and "snow" when it is not rain (since 1.4).
+            let g: Double?
+            let pc: Double?
+            let pt: String?
         }
         let gh: String
         /// When the server got this forecast from WeatherKit (missing in very old saved files).
@@ -392,7 +396,10 @@ final class ForecastService {
         let hours: [HourConditions] = payload.hours.compactMap { h in
             guard let time = plain.date(from: h.t) ?? fractional.date(from: h.t) else { return nil }
             return HourConditions(time: time, pressureHPa: h.p, cloudCover: h.c,
-                                  windSpeedKmh: h.ws, windFromDeg: h.wd, airTempC: h.ta)
+                                  windSpeedKmh: h.ws, windFromDeg: h.wd, airTempC: h.ta,
+                                  gustKmh: h.g.flatMap { $0.isFinite && $0 >= 0 ? $0 : nil },
+                                  precipChance: h.pc.flatMap { $0.isFinite ? min(1, max(0, $0)) : nil },
+                                  precipIsSnow: h.pc == nil ? nil : h.pt == "snow")
         }
         // A time in the future would make a saved copy look fresher than it is.
         return (hours, fetchedAt.map { min($0, Date()) })
@@ -414,7 +421,10 @@ final class ForecastService {
                                   cloudCover: 0.5 + 0.4 * sin(x / 17),
                                   windSpeedKmh: 14 + 8 * sin(x / 11),
                                   windFromDeg: 240,
-                                  airTempC: 16 + 5 * sin((x - 9) * .pi / 12))
+                                  airTempC: 16 + 5 * sin((x - 9) * .pi / 12),
+                                  gustKmh: 24 + 12 * sin(x / 11),
+                                  precipChance: max(0, 0.6 * sin(x / 9)),
+                                  precipIsSnow: false)
         }
     }
 }
