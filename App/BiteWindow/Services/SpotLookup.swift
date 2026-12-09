@@ -109,3 +109,28 @@ final class LocationCenter: NSObject, @MainActor CLLocationManagerDelegate {
         }
     }
 }
+
+/// Cold or warm fresh water, from the ground's height and the latitude. Asked once in the
+/// background after a spot is added; nil (no answer) keeps the regional default.
+enum ColdWaterHint {
+    /// Mountain lakes (Tahoe, alpine lakes) and the far north hold trout, not walleye or pike.
+    static let coldElevationMeters = 1500.0
+    static let coldLatitude = 55.0
+
+    static func isCold(latitude: Double, longitude: Double) async -> Bool? {
+        if abs(latitude) >= coldLatitude { return true }
+        var components = URLComponents(string: "https://api.open-meteo.com/v1/elevation")
+        components?.queryItems = [
+            URLQueryItem(name: "latitude", value: String(format: "%.2f", latitude)),
+            URLQueryItem(name: "longitude", value: String(format: "%.2f", longitude)),
+        ]
+        guard let url = components?.url else { return nil }
+        var request = URLRequest(url: url)
+        request.timeoutInterval = 8
+        struct Payload: Decodable { let elevation: [Double] }
+        guard let (data, response) = try? await URLSession.shared.data(for: request),
+              (response as? HTTPURLResponse)?.statusCode == 200,
+              let height = (try? JSONDecoder().decode(Payload.self, from: data))?.elevation.first else { return nil }
+        return height >= coldElevationMeters
+    }
+}

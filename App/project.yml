@@ -61,6 +61,7 @@ targets:
         BGTaskSchedulerPermittedIdentifiers:
           - com.dautovri.bitecurve.refresh
         NSMotionUsageDescription: Reads your phone's barometer to track the live pressure trend at your spot.
+        NSCameraUsageDescription: Takes a photo of your catch for your journal. Photos stay on your iPhone.
         NSLocationWhenInUseUsageDescription: Centres the map on where you are when you tap the location button. Your location stays on your iPhone.
         # Weather cache worker (see backend/). Set to a URL containing REPLACE to run on sample weather.
         BiteAPIBase: https://bitewindow-wx.dautov.workers.dev
@@ -69,8 +70,8 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.dautovri.bitecurve
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         SWIFT_VERSION: "5.0"
-        MARKETING_VERSION: "1.2.2"
-        CURRENT_PROJECT_VERSION: "7"
+        MARKETING_VERSION: "1.3.0"
+        CURRENT_PROJECT_VERSION: "8"
         TARGETED_DEVICE_FAMILY: "1,2"
   # Home and lock screen widgets. They read the snapshot the app writes; no scoring, no network.
   BiteWidgets:
@@ -97,8 +98,8 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.dautovri.bitecurve.widgets
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         SWIFT_VERSION: "5.0"
-        MARKETING_VERSION: "1.2.2"
-        CURRENT_PROJECT_VERSION: "7"
+        MARKETING_VERSION: "1.3.0"
+        CURRENT_PROJECT_VERSION: "8"
         TARGETED_DEVICE_FAMILY: "1,2"
         SKIP_INSTALL: YES
   BiteWindowTests:

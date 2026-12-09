@@ -59,6 +59,11 @@ final class EntitlementManager {
         }
         #if DEBUG
         // `-BCPro YES` unlocks Pro in Debug builds (screenshots, UI checks).
+        // Passed once at launch, it is kept, so a test device stays unlocked when the app is
+        // opened from the home screen. `-BCPro NO` turns it off again.
+        if ProcessInfo.processInfo.arguments.contains("-BCPro") {
+            UserDefaults.standard.set(UserDefaults.standard.bool(forKey: "BCPro"), forKey: "BCPro")
+        }
         if UserDefaults.standard.bool(forKey: "BCPro") { pro = true }
         #endif
         UserDefaults.standard.set(pro, forKey: cachedProKey)

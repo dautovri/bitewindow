@@ -5,6 +5,7 @@ import SwiftUI
 struct SettingsView: View {
     @Environment(EntitlementManager.self) private var entitlements
     @Environment(PressureSampler.self) private var sampler
+    @Environment(AppRouter.self) private var router
     @State private var showPaywall = false
     @State private var showOfferCode = false
     /// Sampling itself is started and stopped by `RootView`, which observes the same key.
@@ -48,7 +49,7 @@ struct SettingsView: View {
                     if alertsDenied {
                         Text("Notifications are off for BiteCurve. Allow them in the Settings app to get bite alerts.")
                     } else {
-                        Text("A notification an hour before a good window at one of your spots, and the evening before a good day. Worked out on this iPhone from the saved forecasts.")
+                        Text("A notification an hour before a good window at one of your spots, and the evening before a good day. Worked out on this device from the saved forecasts.")
                     }
                 }
                 .listRowBackground(Theme.card)
@@ -154,6 +155,7 @@ struct SettingsView: View {
 
                 Section {
                     NavigationLink("How the score works") { HowItWorksView() }
+                    Button("Show welcome screen") { router.showWelcome = true }
                 }
                 .listRowBackground(Theme.card)
 
@@ -188,6 +190,12 @@ struct SettingsView: View {
             .screenBackground()
             .tint(Theme.accent)
             .navigationTitle("Settings")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Done") { router.showSettings = false }
+                }
+            }
             .sheet(isPresented: $showPaywall) { PaywallView() }
             .offerCodeRedemption(isPresented: $showOfferCode) { _ in
                 Task { await entitlements.refresh() }
@@ -236,6 +244,7 @@ private struct ProBannerCard: View {
                     .frame(maxWidth: .infinity)
             }
             .buttonStyle(.borderedProminent)
+            .foregroundStyle(BiteScale.onSolid)
             .tint(Theme.accent)
         }
         .padding(Theme.cardPadding)
@@ -298,6 +307,7 @@ struct PaywallView: View {
                         attempt += 1
                     }
                     .buttonStyle(.borderedProminent)
+                    .foregroundStyle(BiteScale.onSolid)
                     .tint(Theme.accent)
                     Button("Restore Purchases") {
                         Task {

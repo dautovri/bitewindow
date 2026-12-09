@@ -102,7 +102,15 @@ final class Spot {
 
     /// Times at a spot are shown in the spot's zone, not the phone's: a window at a lake two
     /// zones away is planned on that lake's clock. The phone's zone until the lookup answers.
-    var timeZone: TimeZone { timeZoneID.flatMap(TimeZone.init(identifier:)) ?? .current }
+    var timeZone: TimeZone {
+        if let zone = timeZoneID.flatMap(TimeZone.init(identifier:)) { return zone }
+        // Not looked up yet (offline, geocoder refused): a spot near the phone's own offset
+        // keeps the phone's zone and its daylight saving; one far away gets the offset its
+        // longitude implies, so a lake in Minnesota never shows Berlin clock times.
+        let guess = Int((longitude / 15).rounded()) * 3600
+        if abs(guess - TimeZone.current.secondsFromGMT()) <= 3600 { return .current }
+        return TimeZone(secondsFromGMT: guess) ?? .current
+    }
 
     /// Days at the spot begin at its own midnight.
     var calendar: Calendar {
@@ -156,6 +164,8 @@ final class Trip {
     /// Whether the angler chose this time because of the forecast, as they answered on the
     /// running trip; nil when they did not answer. Nothing is guessed.
     var planned: Bool?
+    /// Photo and notes of single fish (`[CatchDetail]` as JSON, see `catchDetails`); nil without any.
+    var catchDetailsData: Data?
     var spot: Spot?
 
     init(spot: Spot?) {

@@ -53,10 +53,11 @@ class BiteColors(
     /** Colour for a bite index: four clearly different steps, a slow day is quiet slate. */
     fun bite(index: Double?): Color = when (index?.let(BiteBand::of)) {
         null -> secondaryText
-        BiteBand.STRONG -> if (isDark) Color(0xFF34D399) else Color(0xFF059669)
-        BiteBand.ABOVE -> if (isDark) Color(0xFF22D3EE) else Color(0xFF0891B2)
-        BiteBand.BELOW -> if (isDark) Color(0xFFFBBF24) else Color(0xFFD97706)
-        BiteBand.SLOW -> if (isDark) Color(0xFF94A3B8) else Color(0xFF64748B)
+        // Same family as iOS: deep teal, cyan, then two quiet slates (shapes carry the step too).
+        BiteBand.STRONG -> if (isDark) Color(0xFF2DD4BF) else Color(0xFF0F766E)
+        BiteBand.ABOVE -> if (isDark) Color(0xFF67E8F9) else Color(0xFF0E7490)
+        BiteBand.BELOW -> if (isDark) Color(0xFF94A3B8) else Color(0xFF64748B)
+        BiteBand.SLOW -> if (isDark) Color(0xFF64748B) else Color(0xFF8E99A6)
     }
 
     /** Text on a solid bite or accent colour: white in light mode, near-black on the bright dark-mode fills. */
@@ -68,7 +69,7 @@ class BiteColors(
 
 internal val LightBiteColors = BiteColors(
     background = Color(0xFFEEF3F6), card = Color(0xFFFFFFFF), well = Color(0xFFE3ECF2),
-    stroke = Color(0xFFCBD5E1).copy(alpha = 0.45f), accent = Color(0xFF0D9488), tide = Color(0xFF0284C7),
+    stroke = Color(0xFFCBD5E1).copy(alpha = 0.45f), accent = Color(0xFF0F766E), tide = Color(0xFF0284C7),
     primaryText = Color(0xFF0B1522), secondaryText = Color(0xFF5B6B7A),
     night = Color(0xFF0B1522).copy(alpha = 0.07f), isDark = false,
 )

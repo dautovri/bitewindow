@@ -160,6 +160,8 @@ struct BiteCurveChart: View {
     var timeZone: TimeZone = .current
     /// Off when a tide chart sits right under it on the same clock: the hours show once, below.
     var showsTimeLabels = true
+    /// The curve's colour when no window is shaded (a slow day keeps its own colour).
+    var tint: Color? = nil
 
     private var span: ClosedRange<Date>? {
         if let domain { return domain }
@@ -176,7 +178,7 @@ struct BiteCurveChart: View {
     private var zoneCalendar: Calendar { var c = Calendar.current; c.timeZone = timeZone; return c }
 
     var body: some View {
-        let color = BiteScale.color(window?.meanIndex)
+        let color = tint ?? BiteScale.color(window?.meanIndex)
         let night = Color(light: 0x0B1522, dark: 0x000000, lightOpacity: 0.07, darkOpacity: 0.32)
         Chart {
             if let span {
@@ -395,5 +397,48 @@ struct AppleWeatherAttribution: View {
                 .tint(Theme.accent)
         }
         .font(.footnote)
+    }
+}
+
+
+/// Opens Settings, which sit behind this button on every tab instead of in the tab bar.
+struct SettingsButton: View {
+    @Environment(AppRouter.self) private var router
+
+    var body: some View {
+        Button {
+            router.showSettings = true
+        } label: {
+            Label("Settings", systemImage: "gearshape")
+        }
+    }
+}
+
+extension BiteWindow {
+    /// Below this a day is slow all through: its "best" two hours are shown as a slow day,
+    /// not as a window to plan around.
+    static let worthPlanningIndex = 35.0
+    var isWorthPlanning: Bool { meanIndex.rounded() >= Self.worthPlanningIndex }
+}
+
+/// The next ten days as bars: height and colour from each day's index. Days the free tier
+/// does not include are short grey stubs.
+struct OutlookBars: View {
+    /// One entry per day from today; nil = no forecast or locked.
+    let days: [Double?]
+    var count = 10
+
+    var body: some View {
+        HStack(alignment: .bottom, spacing: 3) {
+            ForEach(0..<count, id: \.self) { i in
+                let index = i < days.count ? days[i] : nil
+                RoundedRectangle(cornerRadius: 2.5, style: .continuous)
+                    .fill(index.map { $0.rounded() >= 50 ? BiteScale.color($0) : Theme.ink2.opacity(0.45) } ?? Theme.well)
+                    .frame(height: index.map { 5 + 23 * min(1, max(0, ($0 - 20) / 50)) } ?? 5)
+                    .frame(maxWidth: .infinity)
+            }
+        }
+        .frame(height: 28, alignment: .bottom)
+        .accessibilityHidden(true)
     }
 }

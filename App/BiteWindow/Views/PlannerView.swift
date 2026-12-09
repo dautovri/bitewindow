@@ -115,6 +115,7 @@ struct PlannerView: View {
                             .frame(maxWidth: .infinity)
                         }
                         .buttonStyle(.borderedProminent)
+                        .foregroundStyle(BiteScale.onSolid)
                         .buttonBorderShape(.capsule)
                         .tint(Theme.accent)
                     }

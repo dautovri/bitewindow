@@ -14,70 +14,95 @@ struct LogView: View {
     private var active: Trip? { trips.first { $0.isActive } }
     private var finished: [Trip] { trips.filter { !$0.isActive } }
 
+    @Environment(\.horizontalSizeClass) private var sizeClass
+
     var body: some View {
         NavigationStack {
             ScrollView {
-                LazyVStack(alignment: .leading, spacing: Theme.gap) {
-                    if let trip = active {
-                        VStack(alignment: .leading, spacing: 8) {
-                            CardHeader(title: "Current trip")
-                            ActiveTripRow(trip: trip) { ended in
-                                // After the card has moved to the history, never over a running
-                                // trip; checked right before asking.
-                                Task {
-                                    try? await Task.sleep(for: .milliseconds(800))
-                                    if ReviewPrompt.isDue(after: ended) { requestReview() }
-                                }
-                            }
-                        }
-                    } else {
-                        StartTripMenu(spots: spots) { spot in
-                            modelContext.insert(Trip(spot: spot))
+                // iPad and wide windows: the trip and totals beside the history, so the
+                // screen is used rather than a phone-wide column in the middle.
+                if sizeClass == .regular {
+                    HStack(alignment: .top, spacing: Theme.gap * 1.5) {
+                        VStack(alignment: .leading, spacing: Theme.gap) { tripSection; summarySections }
+                            .frame(maxWidth: .infinity)
+                        VStack(alignment: .leading, spacing: Theme.gap) { historySection }
+                            .frame(maxWidth: .infinity)
+                    }
+                    .padding(.horizontal, Theme.cardPadding * 1.5)
+                    .padding(.top, 8)
+                } else {
+                    LazyVStack(alignment: .leading, spacing: Theme.gap) {
+                        tripSection
+                        summarySections
+                        historySection
+                    }
+                    .padding(.horizontal, Theme.cardPadding)
+                    .padding(.top, 8)
+                    .frame(maxWidth: Theme.readableWidth)
+                    .frame(maxWidth: .infinity)
+                }
+            }
+            .screenBackground()
+            .navigationTitle("Journal")
+            .toolbar { ToolbarItem(placement: .topBarTrailing) { SettingsButton() } }
+        }
+    }
+
+    @ViewBuilder private var tripSection: some View {
+        if let trip = active {
+            VStack(alignment: .leading, spacing: 8) {
+                CardHeader(title: "Current trip")
+                ActiveTripRow(trip: trip) { ended in
+                    // After the card has moved to the history, never over a running
+                    // trip; checked right before asking.
+                    Task {
+                        try? await Task.sleep(for: .milliseconds(800))
+                        if ReviewPrompt.isDue(after: ended) { requestReview() }
+                    }
+                }
+            }
+        } else {
+            StartTripMenu(spots: spots) { spot in
+                modelContext.insert(Trip(spot: spot))
+                try? modelContext.save()
+                // No "how did it go?" for this spot while the trip runs.
+                Task { await BiteAlerts.reschedule() }
+            }
+        }
+    }
+
+    @ViewBuilder private var summarySections: some View {
+        if !finished.isEmpty {
+            VStack(alignment: .leading, spacing: 8) {
+                CardHeader(title: "Totals")
+                TotalsGrid(finished: finished)
+            }
+            VStack(alignment: .leading, spacing: 8) {
+                CardHeader(title: "Was the forecast right?")
+                ForecastCheckCard(summary: Scorecard.summary(finished.compactMap(\.scoreRecord)))
+            }
+        }
+    }
+
+    private var historySection: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            CardHeader(title: "History")
+            if finished.isEmpty {
+                Text("No finished trips yet. Log every trip, blank ones included.")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                    .card()
+            } else {
+                LazyVStack(spacing: 10) {
+                    ForEach(finished) { trip in
+                        TripHistoryCard(trip: trip) {
+                            CatchPhotos.remove(trip.catchDetails)
+                            modelContext.delete(trip)
                             try? modelContext.save()
-                            // No "how did it go?" for this spot while the trip runs.
-                            Task { await BiteAlerts.reschedule() }
-                        }
-                    }
-
-                    if !finished.isEmpty {
-                        VStack(alignment: .leading, spacing: 8) {
-                            CardHeader(title: "Totals")
-                            TotalsGrid(finished: finished)
-                        }
-                    }
-
-                    if !finished.isEmpty {
-                        VStack(alignment: .leading, spacing: 8) {
-                            CardHeader(title: "Was the forecast right?")
-                            ForecastCheckCard(summary: Scorecard.summary(finished.compactMap(\.scoreRecord)))
-                        }
-                    }
-
-                    VStack(alignment: .leading, spacing: 8) {
-                        CardHeader(title: "History")
-                        if finished.isEmpty {
-                            Text("No finished trips yet. Log every trip, blank ones included.")
-                                .font(.subheadline)
-                                .foregroundStyle(.secondary)
-                                .card()
-                        } else {
-                            LazyVStack(spacing: 10) {
-                                ForEach(finished) { trip in
-                                    TripHistoryCard(trip: trip) {
-                                        modelContext.delete(trip)
-                                    }
-                                }
-                            }
                         }
                     }
                 }
-                .padding(.horizontal, Theme.cardPadding)
-                .padding(.top, 8)
-                .frame(maxWidth: Theme.readableWidth)
-                .frame(maxWidth: .infinity)
             }
-            .screenBackground()
-            .navigationTitle("Log")
         }
     }
 }
@@ -95,7 +120,8 @@ private struct StartTripMenu: View {
         } label: {
             Label("Start trip", systemImage: "play.fill")
                 .font(.title3.weight(.semibold))
-                .foregroundStyle(.white)
+                // White on the light-mode teal, near-black on the bright dark-mode teal.
+                .foregroundStyle(BiteScale.onSolid)
                 .padding(.vertical, 16)
                 .padding(.horizontal, 20)
                 .frame(maxWidth: .infinity, minHeight: 56)
@@ -157,13 +183,14 @@ private struct ActiveTripRow: View {
                     .accessibilityAdjustableAction { direction in
                         switch direction {
                         case .increment: if trip.catchCount < 500 { trip.logCatch() }
-                        case .decrement: trip.removeLastCatch()
+                        case .decrement: trip.removeLastCatch(); trip.trimCatchDetails()
                         @unknown default: break
                         }
                     }
 
                     Button {
                         trip.removeLastCatch()
+                        trip.trimCatchDetails()
                     } label: {
                         Image(systemName: "minus")
                             .font(.title3.weight(.bold))
@@ -180,6 +207,9 @@ private struct ActiveTripRow: View {
                 if let times = trip.completeCatchTimes, !times.isEmpty {
                     CatchTimesLine(times: times, timeZone: trip.spot?.timeZone ?? .current)
                 }
+                // A fish with its photo, size and bait; the plain plus stays the fast way.
+                CatchStrip(entries: trip.catchDetails.reversed().map { .init(trip: trip, detail: $0) }, addTo: trip)
+                    .padding(.top, 2)
             }
             .well()
 
@@ -453,9 +483,12 @@ private struct TripHistoryCard: View {
             if let times = trip.completeCatchTimes, !times.isEmpty {
                 CatchTimesLine(times: times, timeZone: trip.spot?.timeZone ?? .current)
             }
+            if trip.catchCount > 0 {
+                CatchStrip(entries: trip.catchDetails.map { .init(trip: trip, detail: $0) }, addTo: trip)
+            }
         }
         .card()
-        .accessibilityElement(children: .combine)
+        .accessibilityElement(children: .contain)
         .accessibilityAction(named: Text("Delete"), onDelete)
         .contextMenu {
             Button(role: .destructive, action: onDelete) {

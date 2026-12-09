@@ -18,6 +18,7 @@ extension WaterType {
 /// In a wide window (an unfolded iPhone Duo) the cards stand in a column beside the forecast of
 /// the spot they open; on a phone, and on the Duo's outer screen, a spot opens over the list.
 struct SpotsView: View {
+    @Environment(AppRouter.self) private var router
     var onAddSpot: () -> Void = {}
     @Query(sort: \Spot.createdAt) private var spots: [Spot]
     @Environment(\.modelContext) private var modelContext
@@ -25,6 +26,40 @@ struct SpotsView: View {
     @State private var opened: Spot?
     @Environment(EntitlementManager.self) private var entitlements
     @State private var showPlanner = false
+    /// The spot whose settings sheet is open.
+    @State private var editing: Spot?
+    /// "added", "today" or "best": the order of the rows.
+    @AppStorage("spotSort") private var sortRaw = "added"
+    @State private var sortKeys: [UUID: SortKey] = [:]
+    @AppStorage(ForecastService.lastPrefetchKey) private var lastPrefetch = 0.0
+
+    private struct SortKey {
+        var today: Double
+        var best: Double
+    }
+
+    /// The rows in the chosen order; spots without a saved forecast go last.
+    private var sortedSpots: [Spot] {
+        switch sortRaw {
+        case "today": spots.sorted { (sortKeys[$0.id]?.today ?? -1) > (sortKeys[$1.id]?.today ?? -1) }
+        case "best": spots.sorted { (sortKeys[$0.id]?.best ?? -1) > (sortKeys[$1.id]?.best ?? -1) }
+        default: spots
+        }
+    }
+
+    /// Today's index and the best day's, from the saved forecasts.
+    private func loadSortKeys() {
+        guard sortRaw != "added" else { return }
+        let count = entitlements.isPro ? 10 : EntitlementManager.freeDays
+        var keys: [UUID: SortKey] = [:]
+        for spot in spots {
+            guard let saved = ForecastService.shared.cached(latitude: spot.latitude, longitude: spot.longitude) else { continue }
+            let days = DayOutlooks.days(context: spot.context, hours: saved.hours, calendar: spot.calendar, days: count)
+                .map { $0.window?.meanIndex ?? 0 }
+            keys[spot.id] = SortKey(today: days.first ?? 0, best: days.max() ?? 0)
+        }
+        withAnimation { sortKeys = keys }
+    }
     /// The Pro plans, from the trial offer, the spot screen or the planner.
     @State private var showPaywall = false
     /// The open spot's forecast, day and scroll position, and the card at the top of the list.
@@ -51,7 +86,7 @@ struct SpotsView: View {
     /// only when it was tapped.
     private var shownSpot: Spot? {
         let tapped = opened.flatMap { opened in opened.isDeleted ? nil : spots.first { $0.id == opened.id } }
-        return isWide ? tapped ?? spots.first { !$0.isDeleted } : tapped
+        return isWide ? tapped ?? sortedSpots.first { !$0.isDeleted } : tapped
     }
 
     var body: some View {
@@ -61,6 +96,7 @@ struct SpotsView: View {
             if isWide { columns } else { stack }
         }
         .sheet(isPresented: $showPaywall) { PaywallView() }
+        .task(id: "\(sortRaw)|\(spots.count)|\(lastPrefetch)") { loadSortKeys() }
         .onGeometryChange(for: CGFloat?.self) { Fold.position(in: $0) } action: { foldX = $0 }
         // Folded back to one column: what the forecast column showed is pushed over the list.
         .onChange(of: isWide) { _, wide in
@@ -80,6 +116,12 @@ struct SpotsView: View {
         // the list (no spot on screen) keeps it, so unfolding shows the same day and place.
         .onChange(of: shownSpot?.id, initial: true) { _, id in
             if let id, detail.spotID != id { detail = SpotDetailState(spotID: id) }
+        }
+        // From the map's card: this spot's forecast.
+        .onChange(of: router.openSpotID, initial: true) {
+            guard let id = router.openSpotID else { return }
+            router.openSpotID = nil
+            if let spot = spots.first(where: { $0.id == id }) { open(spot) }
         }
     }
 
@@ -142,13 +184,14 @@ struct SpotsView: View {
                     } actions: {
                         Button("Add your first spot", action: onAddSpot)
                             .buttonStyle(.borderedProminent)
+                            .foregroundStyle(BiteScale.onSolid)
                     }
                     .background(Theme.background.ignoresSafeArea())
                 } else {
                     cardList(marking: nil)
                 }
             }
-            .navigationTitle("Forecast")
+            .navigationTitle("Spots")
             .navigationDestination(item: $opened) { spot in
                 SpotDetailView(spot: spot, keeper: detail, paywall: $showPaywall)
             }
@@ -176,7 +219,7 @@ struct SpotsView: View {
     private var columns: some View {
         NavigationSplitView {
             cardList(marking: showPlanner ? nil : shownSpot)
-                .navigationTitle("Forecast")
+                .navigationTitle("Spots")
                 .toolbar { toolbarItems }
                 // The list on one half of an unfolded Duo, the forecast on the other.
                 .navigationSplitViewColumnWidth(min: 320, ideal: max(foldX ?? 380, 320), max: max(foldX ?? 0, 440))
@@ -215,7 +258,7 @@ struct SpotsView: View {
         ScrollView {
             LazyVGrid(columns: [GridItem(.adaptive(minimum: 320, maximum: Theme.readableWidth), spacing: Theme.gap)],
                       spacing: Theme.gap) {
-                ForEach(spots) { spot in
+                ForEach(sortedSpots) { spot in
                     Button {
                         open(spot)
                     } label: {
@@ -223,12 +266,18 @@ struct SpotsView: View {
                     }
                     .buttonStyle(.plain)
                     .contextMenu {
+                        Button {
+                            editing = spot
+                        } label: {
+                            Label("Edit spot", systemImage: "slider.horizontal.3")
+                        }
                         Button(role: .destructive) {
                             delete(spot)
                         } label: {
                             Label("Delete", systemImage: "trash")
                         }
                     }
+                    .accessibilityAction(named: Text("Edit spot")) { editing = spot }
                     .accessibilityAction(named: Text("Delete")) { delete(spot) }
                 }
             }
@@ -245,16 +294,33 @@ struct SpotsView: View {
         }
         .scrollPosition(id: $listTop)
         .screenBackground()
+        .sheet(item: $editing) { spot in
+            SpotEditSheet(spot: spot) { delete(spot) }
+        }
+        #if DEBUG
+        // `-BCEditSpot YES` opens the first spot's settings (UI checks without taps).
+        .onAppear { if UserDefaults.standard.bool(forKey: "BCEditSpot"), editing == nil { editing = sortedSpots.first } }
+        #endif
     }
 
     @ToolbarContentBuilder private var toolbarItems: some ToolbarContent {
         if !spots.isEmpty {
             ToolbarItem(placement: .topBarLeading) {
-                Button(action: openPlanner) {
-                    Label("Planner", systemImage: "calendar")
+                Menu {
+                    Picker("Sort", selection: $sortRaw) {
+                        Text("Date added").tag("added")
+                        Text("Best today").tag("today")
+                        Text("Best day ahead").tag("best")
+                    }
+                    Button(action: openPlanner) {
+                        Label("Planner", systemImage: "calendar")
+                    }
+                } label: {
+                    Label("Sort", systemImage: "arrow.up.arrow.down")
                 }
             }
         }
+        ToolbarItem(placement: .topBarTrailing) { SettingsButton() }
         ToolbarItem(placement: .primaryAction) {
             Button(action: onAddSpot) {
                 Label("Add spot", systemImage: "plus")
@@ -306,11 +372,13 @@ private struct SpotUpdates: ViewModifier {
 }
 
 /// What a spot card shows, worked out from one forecast.
-private struct SpotSnapshot {
+struct SpotSnapshot {
     var today: BiteWindow?
     var tomorrow: BiteWindow?
     /// Today's curve, for the small chart.
     var points: [ScorePoint] = []
+    /// Each day's index from today, as far as the forecast reaches.
+    var days: [Double?] = []
     var conditions: Conditions?
     /// Why the card shows a saved forecast; nil while it is live (or still loading).
     var unavailable: Forecast.Unavailable?
@@ -319,8 +387,9 @@ private struct SpotSnapshot {
     init() {}
 
     init(spot: Spot, context: SpotContext, forecast: Forecast, now: Date = Date(), calendar: Calendar = .current) {
-        let days = DayOutlooks.days(context: context, hours: forecast.hours, calendar: calendar, days: 2, now: now)
-        guard days.count == 2 else { return }
+        let days = DayOutlooks.days(context: context, hours: forecast.hours, calendar: calendar, days: 10, now: now)
+        guard days.count >= 2 else { return }
+        self.days = days.map { $0.window?.meanIndex }
         points = days[0].points
         self.today = days[0].window
         self.tomorrow = days[1].window
@@ -352,77 +421,34 @@ private struct SpotCard: View {
                         .font(.title3.weight(.bold))
                         .multilineTextAlignment(.leading)
                         .fixedSize(horizontal: false, vertical: true)
-                    HStack(spacing: 6) {
-                        if spot.species != .general {
-                            spot.species.image
-                                .resizable()
-                                .scaledToFit()
-                                .frame(width: 34, height: 18)
-                                .accessibilityHidden(true)
-                        } else {
-                            Image(systemName: spot.isSalt ? "water.waves" : "drop.fill")
-                                .foregroundStyle(Theme.ink2)
-                                .accessibilityHidden(true)
-                        }
-                        Text(verbatim: "\(spot.species.localizedName) · \(spot.water.localizedName)")
-                            // Up to two lines (long languages on a small iPhone); at accessibility
-                            // text sizes it wraps rather than cuts off.
-                            .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2)
-                            .minimumScaleFactor(0.8)
-                    }
-                    .font(.subheadline)
-                    .foregroundStyle(Theme.ink2)
+                    Text(verbatim: "\(spot.species.localizedName) · \(spot.water.localizedName)")
+                        .font(.subheadline)
+                        .foregroundStyle(Theme.ink2)
+                        .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2)
                 }
                 Spacer(minLength: 8)
-                IndexGauge(index: snapshot.today?.meanIndex, size: 60)
+                IndexGauge(index: (snapshot.today ?? snapshot.tomorrow)?.meanIndex, size: 56)
             }
-
-            // The verdict first: today's window, with the day's shape (Pro) or tomorrow (free) beside it.
-            ViewThatFits(in: .horizontal) {
-                HStack(alignment: .center, spacing: 12) {
-                    windowPill.fixedSize()
-                    Spacer(minLength: 0)
-                    trailingPreview
-                }
-                VStack(alignment: .leading, spacing: 10) {
-                    windowPill
-                    trailingPreview
-                }
-            }
-            .padding(6)
-            .background(Theme.well.opacity(0.6), in: .rect(cornerRadius: Theme.wellRadius + 6, style: .continuous))
-
-            if let conditions = snapshot.conditions {
-                VStack(alignment: .leading, spacing: 8) {
-                    if conditions.hour != nil {
-                        Text("Now")
-                            .font(.caption.weight(.bold))
-                            .foregroundStyle(Theme.ink2)
-                            .textCase(.uppercase)
-                            .tracking(0.5)
-                    }
-                    WeatherStrip(conditions: conditions)
-                    SunMoonStrip(conditions: conditions)
-                }
-                if let unavailable = snapshot.unavailable {
-                    Group {
-                        if let saved = snapshot.savedAt {
-                            let ago = saved.formatted(.relative(presentation: .named))
-                            if unavailable == .serviceBusy {
-                                Label("Weather service busy — forecast saved \(ago)", systemImage: "clock.arrow.circlepath")
-                            } else {
-                                Label("Offline — forecast saved \(ago)", systemImage: "wifi.slash")
-                            }
-                        } else if unavailable == .serviceBusy {
-                            Label("Weather service busy — no saved forecast. Sun, moon and tide only.", systemImage: "clock.arrow.circlepath")
+            windowPill
+            // The days ahead at a glance; the free tier's days only, the rest as stubs.
+            OutlookBars(days: snapshot.days.enumerated().map { entitlements.isPro || $0.offset < EntitlementManager.freeDays ? $0.element : nil })
+            if let unavailable = snapshot.unavailable {
+                Group {
+                    if let saved = snapshot.savedAt {
+                        let ago = saved.formatted(.relative(presentation: .named))
+                        if unavailable == .serviceBusy {
+                            Label("Weather service busy — forecast saved \(ago)", systemImage: "clock.arrow.circlepath")
                         } else {
-                            // Nothing saved: the index on this card is sun and moon only, so say so.
-                            Label("No weather data — sun, moon and tide only", systemImage: "wifi.slash")
+                            Label("Offline — forecast saved \(ago)", systemImage: "wifi.slash")
                         }
+                    } else if unavailable == .serviceBusy {
+                        Label("Weather service busy — no saved forecast. Sun, moon and tide only.", systemImage: "clock.arrow.circlepath")
+                    } else {
+                        Label("No weather data — sun, moon and tide only", systemImage: "wifi.slash")
                     }
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
                 }
+                .font(.caption)
+                .foregroundStyle(.secondary)
             }
         }
         .card()
@@ -439,7 +465,15 @@ private struct SpotCard: View {
 
     /// Today's best window, or why there is none.
     @ViewBuilder private var windowPill: some View {
-        if let window = snapshot.today {
+        if let window = snapshot.today, !window.isWorthPlanning {
+            // A slow day has no window worth planning around: say so instead of naming one.
+            Label("Slow day", systemImage: "moon.zzz.fill")
+                .font(.callout.weight(.bold))
+                .foregroundStyle(Theme.ink2)
+                .padding(.vertical, 8)
+                .padding(.horizontal, 12)
+                .background(Theme.well, in: .capsule)
+        } else if let window = snapshot.today {
             let color = BiteScale.color(window.meanIndex)
             Label {
                 Text(verbatim: "\(window.start.clock(in: spot.timeZone)) – \(window.end.clock(in: spot.timeZone))")
@@ -453,69 +487,46 @@ private struct SpotCard: View {
             .padding(.horizontal, 12)
             .background(color.opacity(0.14), in: .capsule)
             .accessibilityLabel(Text("Best today \(window.start.clock(in: spot.timeZone)) – \(window.end.clock(in: spot.timeZone))"))
-        } else {
-            // Sun and moon fill any gap in the weather, so a missing window means the day is nearly over.
-            Text(loaded ? "Not enough forecast left for today." : "Loading…")
-                .font(.subheadline)
-                .foregroundStyle(.secondary)
-        }
-    }
-
-    /// Pro: today's curve in small. Free: tomorrow's index, which the free tier includes.
-    @ViewBuilder private var trailingPreview: some View {
-        if entitlements.isPro {
-            if snapshot.points.count > 1 {
-                MiniCurve(points: snapshot.points, window: snapshot.today, color: BiteScale.color(snapshot.today?.meanIndex))
-                    .frame(minWidth: 96, maxWidth: .infinity)
-                    .frame(height: 36)
-                    .padding(.trailing, 8)
-            }
         } else if let tomorrow = snapshot.tomorrow {
-            HStack(spacing: 6) {
-                Text("Tomorrow").foregroundStyle(.secondary)
-                Circle().fill(BiteScale.color(tomorrow.meanIndex)).frame(width: 8, height: 8).accessibilityHidden(true)
-                Text(verbatim: "\(Int(tomorrow.meanIndex.rounded()))")
-                    .fontWeight(.semibold)
-                    .monospacedDigit()
+            // Today is nearly over: the next window, tomorrow's, instead of an empty card.
+            let color = BiteScale.color(tomorrow.meanIndex)
+            Label {
+                Text("Tomorrow") + Text(verbatim: " · \(tomorrow.start.clock(in: spot.timeZone)) – \(tomorrow.end.clock(in: spot.timeZone))")
+            } icon: {
+                Image(systemName: "clock")
             }
-            .font(.subheadline)
+            .monospacedDigit()
+            .font(.callout.weight(.bold))
+            .foregroundStyle(color)
             .padding(.vertical, 8)
             .padding(.horizontal, 12)
-            .background(Theme.well, in: .capsule)
-            .fixedSize()
+            .background(color.opacity(0.14), in: .capsule)
+        } else {
+            // Sun and moon fill any gap in the weather, so a missing window means the day is nearly over.
+            if loaded {
+                Text("Not enough forecast left for today.")
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+            } else {
+                // The pill's own shape while loading, so nothing moves when the times arrive.
+                Label { Text(verbatim: "00:00 – 00:00").monospacedDigit() } icon: { Image(systemName: "clock.fill") }
+                    .font(.callout.weight(.bold))
+                    .padding(.vertical, 8)
+                    .padding(.horizontal, 12)
+                    .redacted(reason: .placeholder)
+                    .accessibilityLabel(Text("Loading…"))
+            }
         }
     }
 
     private func load() async {
-        var context = spot.context
-        // Saved forecast first, so the card fills at once with weak or no signal;
-        // the network result (up to the 10 s timeout) replaces it.
-        if let saved = ForecastService.shared.cached(latitude: spot.latitude, longitude: spot.longitude) {
-            snapshot = SpotSnapshot(spot: spot, context: context, forecast: saved, calendar: spot.calendar)
-            loaded = true
-        }
-        // Tide and forecast at the same time: with no signal each can take the full timeout.
-        let (latitude, longitude, isSalt) = (spot.latitude, spot.longitude, spot.isSalt)
-        async let tideRequest = isSalt ? ForecastService.shared.tideStation(latitude: latitude, longitude: longitude) : nil
-        async let forecastRequest = ForecastService.shared.forecast(latitude: latitude, longitude: longitude)
-        let (tide, forecast) = await (tideRequest, forecastRequest)
-        // Shown now, not after the water estimate's own wait; redrawn once that is in.
-        context.tide = tide
-        snapshot = SpotSnapshot(spot: spot, context: context, forecast: forecast, calendar: spot.calendar)
-        loaded = true
-        // The water estimate feeds the score; the context is rebuilt once it is in.
-        await ForecastService.shared.waterEstimate(latitude: latitude, longitude: longitude, isSalt: isSalt)
-        context = spot.context
-        context.tide = tide
-        snapshot = SpotSnapshot(spot: spot, context: context, forecast: forecast, calendar: spot.calendar)
-        // Once the spot's zone is known the card redraws in it (the zone is part of the task id).
-        await SpotTimeZone.resolveIfNeeded(spot)
+        await SpotSnapshot.load(spot) { snapshot = $0; loaded = true }
     }
 }
 
 /// Today's curve without axes: the best window shaded, so the peak lines up with the times
 /// beside it, a dashed neutral 50, and a dot at the current time.
-private struct MiniCurve: View {
+struct MiniCurve: View {
     let points: [ScorePoint]
     let window: BiteWindow?
     let color: Color
@@ -551,5 +562,29 @@ private struct MiniCurve: View {
         .chartYAxis(.hidden)
         .chartLegend(.hidden)
         .accessibilityHidden(true)
+    }
+}
+
+extension SpotSnapshot {
+    /// Fills a spot's snapshot in steps: the saved forecast at once, then the download, then
+    /// again with the water estimate. Shared by the Spots rows and the map's spot sheet.
+    @MainActor static func load(_ spot: Spot, update: (SpotSnapshot) -> Void) async {
+        var context = spot.context
+        if let saved = ForecastService.shared.cached(latitude: spot.latitude, longitude: spot.longitude) {
+            update(SpotSnapshot(spot: spot, context: context, forecast: saved, calendar: spot.calendar))
+        }
+        // Tide and forecast at the same time: with no signal each can take the full timeout.
+        let (latitude, longitude, isSalt) = (spot.latitude, spot.longitude, spot.isSalt)
+        async let tideRequest = isSalt ? ForecastService.shared.tideStation(latitude: latitude, longitude: longitude) : nil
+        async let forecastRequest = ForecastService.shared.forecast(latitude: latitude, longitude: longitude)
+        let (tide, forecast) = await (tideRequest, forecastRequest)
+        context.tide = tide
+        update(SpotSnapshot(spot: spot, context: context, forecast: forecast, calendar: spot.calendar))
+        // The water estimate feeds the score; the context is rebuilt once it is in.
+        await ForecastService.shared.waterEstimate(latitude: latitude, longitude: longitude, isSalt: isSalt)
+        context = spot.context
+        context.tide = tide
+        update(SpotSnapshot(spot: spot, context: context, forecast: forecast, calendar: spot.calendar))
+        await SpotTimeZone.resolveIfNeeded(spot)
     }
 }

@@ -19,6 +19,8 @@ struct SpotMapView: View {
     @State private var newName = ""
     @State private var showNamePrompt = false
     @State private var showPaywall = false
+    /// The spot whose settings sheet is open.
+    @State private var editingSpot: Spot?
     @State private var isHybrid = true
     /// Today's best-window index per spot, worked out once per forecast download rather than
     /// on every frame of a map pan.
@@ -32,6 +34,9 @@ struct SpotMapView: View {
     /// What the geocoder found at the crosshair when "Add spot" was tapped.
     @State private var suggestion = SpotSuggestion()
     @State private var isLookingUp = false
+    /// The place last picked in the search, offered as the spot's name when the lookup at
+    /// the crosshair finds no water name.
+    @State private var searchedName: String?
     /// The crosshair position the lookup was made for; the spot is saved exactly there.
     @State private var pendingCoordinate: CLLocationCoordinate2D?
     @State private var showLocationHelp = false
@@ -45,7 +50,7 @@ struct SpotMapView: View {
                 ForEach(spots) { spot in
                     let index = indices[spot.id]
                     Annotation(spot.name, coordinate: CLLocationCoordinate2D(latitude: spot.latitude, longitude: spot.longitude)) {
-                        SpotAnnotationPin(name: spot.name, index: index, best: outlooks[spot.id]?.ranked.first)
+                        SpotAnnotationPin(name: spot.name, index: index, best: outlooks[spot.id]?.ranked.first, catches: spot.totalCatches)
                     }
                     .annotationTitles(.hidden)
                     .tag(spot.id)
@@ -78,6 +83,12 @@ struct SpotMapView: View {
             // first forecast in the meantime.
             .onAppear { appearances += 1 }
             // From the welcome screen: go to the phone's position, or open the search.
+            #if DEBUG
+            // `-BCMapSheet YES` opens the first spot's sheet (UI checks without taps).
+            .task(id: spots.count) {
+                if UserDefaults.standard.bool(forKey: "BCMapSheet"), selectedSpotID == nil { selectedSpotID = spots.first?.id }
+            }
+            #endif
             .onChange(of: router.mapRequest, initial: true) {
                 guard let request = router.mapRequest else { return }
                 router.mapRequest = nil
@@ -87,6 +98,8 @@ struct SpotMapView: View {
                     showLocationHelp = locationCenter.isDenied
                 case .search:
                     searchFocused = true
+                case .sample(let water):
+                    openSample(water)
                 }
             }
             .task(id: "\(appearances)|\(lastPrefetch)|\(spots.map { "\($0.id)\($0.waterRaw)\($0.speciesRaw)\($0.waterTempC ?? -999)\($0.timeZoneID ?? "")" }.joined())") {
@@ -126,6 +139,7 @@ struct SpotMapView: View {
                 Text("Allow location in Settings to centre the map on where you are. The app works without it.")
             }
             .sheet(isPresented: $showPaywall) { PaywallView() }
+            .sheet(item: $editingSpot, onDismiss: { appearances += 1 }) { SpotEditSheet(spot: $0) }
         }
     }
 
@@ -136,9 +150,17 @@ struct SpotMapView: View {
     private var topOverlay: some View {
         VStack(spacing: 8) {
             HStack(spacing: 8) {
-                SearchBar(completer: searchCompleter, isFocused: $searchFocused) { completion in
+                SearchBar(completer: searchCompleter, isFocused: $searchFocused, onSubmitFirst: { completion in
                     selectSuggestion(completion)
-                }
+                }, onSubmitText: {
+                    searchFocused = false
+                    searchedName = searchCompleter.query.trimmingCharacters(in: .whitespaces)
+                    Task {
+                        if let region = await searchCompleter.resolveTyped() {
+                            withAnimation { position = .region(region) }
+                        }
+                    }
+                })
                 Button {
                     isHybrid.toggle()
                 } label: {
@@ -164,6 +186,17 @@ struct SpotMapView: View {
                         .overlay(Circle().strokeBorder(Theme.stroke, lineWidth: 1))
                 }
                 .accessibilityLabel(Text("My location"))
+                Button {
+                    router.showSettings = true
+                } label: {
+                    Image(systemName: "gearshape")
+                        .font(.body.weight(.semibold))
+                        .foregroundStyle(Theme.accent)
+                        .frame(width: 44, height: 44)
+                        .background(.regularMaterial, in: .circle)
+                        .overlay(Circle().strokeBorder(Theme.stroke, lineWidth: 1))
+                }
+                .accessibilityLabel(Text("Settings"))
             }
             .frame(maxWidth: Theme.readableWidth)
 
@@ -198,6 +231,7 @@ struct SpotMapView: View {
 
     private func selectSuggestion(_ completion: MKLocalSearchCompletion) {
         searchFocused = false
+        searchedName = completion.title
         Task {
             if let region = await searchCompleter.resolve(completion) {
                 withAnimation {
@@ -210,9 +244,13 @@ struct SpotMapView: View {
     private var bottomBar: some View {
         VStack(spacing: 10) {
             if let id = selectedSpotID, let spot = spots.first(where: { $0.id == id }) {
-                SpeciesNowCard(name: spot.name, isSalt: spot.isSalt, outlook: outlooks[id]) {
+                SpeciesNowCard(spot: spot, name: spot.name, isSalt: spot.isSalt, outlook: outlooks[id], onOpen: {
+                    router.openSpotID = id
+                    router.selectedTab = AppRouter.Tab.forecast
+                }, onEdit: { editingSpot = spot }) {
                     selectedSpotID = nil
                 }
+                .id(id)
                 .frame(maxWidth: Theme.readableWidth)
                 .transition(.move(edge: .bottom).combined(with: .opacity))
             } else if !(searchFocused && isShowingSuggestions) {
@@ -236,18 +274,24 @@ struct SpotMapView: View {
                 pendingCoordinate = center
                 Task {
                     suggestion = await SpotSuggestion.lookup(latitude: center.latitude, longitude: center.longitude)
-                    newName = suggestion.waterName ?? ""
+                    newName = suggestion.waterName ?? searchedName ?? ""
                     isLookingUp = false
                     showNamePrompt = true
                 }
             }
         } label: {
-            Label("Add spot at crosshair", systemImage: "plus")
+            // The water lookup can take a few seconds: the button says it is working.
+            Label {
+                Text("Add spot at crosshair")
+            } icon: {
+                if isLookingUp { ProgressView().tint(BiteScale.onSolid) } else { Image(systemName: "plus") }
+            }
                 .font(.headline)
                 .padding(.horizontal, 6)
                 .padding(.vertical, 2)
         }
         .buttonStyle(.borderedProminent)
+        .foregroundStyle(BiteScale.onSolid)
         .buttonBorderShape(.capsule)
         .tint(Theme.accent)
         .controlSize(.large)
@@ -272,7 +316,10 @@ struct SpotMapView: View {
         }
         var context = spot.context
         context.tide = tide
-        return DayOutlooks.days(context: context, hours: saved.hours, calendar: spot.calendar, days: 1).first?.window?.meanIndex
+        // Late in the evening today has no window left: the pin shows the next one (tomorrow's)
+        // rather than no score at all.
+        return DayOutlooks.days(context: context, hours: saved.hours, calendar: spot.calendar, days: 2)
+            .lazy.compactMap(\.window).first?.meanIndex
     }
 
     /// Fish ranked by how well the water suits them now, from the saved forecast only. The
@@ -293,6 +340,39 @@ struct SpotMapView: View {
         return SpotOutlook(reading: reading, ranked: ranked)
     }
 
+    /// From the welcome screen: the sample water saved as a spot (or the one already saved
+    /// there), the map on it and its card open.
+    private func openSample(_ water: SampleWater) {
+        let region = MKCoordinateRegion(center: CLLocationCoordinate2D(latitude: water.latitude, longitude: water.longitude),
+                                        span: MKCoordinateSpan(latitudeDelta: 0.25, longitudeDelta: 0.25))
+        var spot = spots.first { abs($0.latitude - water.latitude) < 0.01 && abs($0.longitude - water.longitude) < 0.01 }
+        // Never a paywall from the welcome screen: with the free spots used, the map only
+        // moves there and the crosshair is on the water.
+        if spot == nil, entitlements.isPro || spots.count < EntitlementManager.freeSpotLimit {
+            let new = water.makeSpot()
+            modelContext.insert(new)
+            try? modelContext.save()
+            spot = new
+            fetchForecast(for: new)
+        }
+        withAnimation {
+            position = .region(region)
+            selectedSpotID = spot?.id
+        }
+    }
+
+    /// A new spot's weather, downloaded here so its pin and card show a score on the map
+    /// without a visit to the Forecast tab; the scores are then worked out again.
+    private func fetchForecast(for spot: Spot) {
+        let (latitude, longitude, isSalt) = (spot.latitude, spot.longitude, spot.isSalt)
+        Task {
+            _ = await ForecastService.shared.forecast(latitude: latitude, longitude: longitude)
+            appearances += 1
+            await ForecastService.shared.waterEstimate(latitude: latitude, longitude: longitude, isSalt: isSalt)
+            appearances += 1
+        }
+    }
+
     private func addSpot() {
         guard let center = pendingCoordinate ?? center else { return }
         pendingCoordinate = nil
@@ -301,8 +381,6 @@ struct SpotMapView: View {
             showPaywall = true
             return
         }
-        // Asked before the insert: the query may already count the new spot afterwards.
-        let isFirstSpot = spots.isEmpty
         let name = newName.trimmingCharacters(in: .whitespaces)
         let spot = Spot(name: name.isEmpty ? String(localized: "Spot \(spots.count + 1)") : name,
                         latitude: center.latitude, longitude: center.longitude)
@@ -316,8 +394,25 @@ struct SpotMapView: View {
         // lost if the app is closed right after it was added.
         try? modelContext.save()
         Task { await SpotTimeZone.resolveIfNeeded(spot) }
-        // The first spot: straight to its forecast.
-        if isFirstSpot { router.selectedTab = 0 }
+        // Mountain or far-north fresh water: cold water and trout. Only while the spot still
+        // has the defaults set here, so a choice the user made meanwhile is kept.
+        if !spot.water.isSalt {
+            let (water, species, latitude, longitude) = (spot.water, spot.species, spot.latitude, spot.longitude)
+            Task {
+                guard await ColdWaterHint.isCold(latitude: latitude, longitude: longitude) == true,
+                      !spot.isDeleted, spot.water == water, spot.species == species else { return }
+                spot.water = .coldFreshwater
+                spot.species = .rainbowTrout
+                try? modelContext.save()
+                appearances += 1
+            }
+        }
+        fetchForecast(for: spot)
+        searchedName = nil
+        searchCompleter.clear()
+        // Stay on the map: the new spot's card opens and fills in as its forecast arrives,
+        // rather than the screen switching to another tab.
+        withAnimation { selectedSpotID = spot.id }
     }
 }
 
@@ -326,6 +421,7 @@ private struct SearchBar: View {
     @Bindable var completer: PlaceSearchCompleter
     var isFocused: FocusState<Bool>.Binding
     var onSubmitFirst: (MKLocalSearchCompletion) -> Void
+    var onSubmitText: () -> Void = {}
 
     var body: some View {
         HStack(spacing: 8) {
@@ -342,6 +438,8 @@ private struct SearchBar: View {
             .onSubmit {
                 if let first = completer.results.first {
                     onSubmitFirst(first)
+                } else {
+                    onSubmitText()
                 }
             }
             if !completer.query.isEmpty {
@@ -450,6 +548,8 @@ private struct SpotAnnotationPin: View {
     let index: Double?
     /// The fish the water suits best now; shown under the name when it is biting above average.
     var best: SpeciesOutlook?
+    /// Fish logged here on all trips: where it worked, at a glance.
+    var catches = 0
 
     var body: some View {
         VStack(spacing: 3) {
@@ -474,7 +574,20 @@ private struct SpotAnnotationPin: View {
                     .font(.caption.weight(.semibold))
                     .foregroundStyle(.primary)
                     .lineLimit(1)
-                    .padding(.trailing, 8)
+                    .padding(.trailing, catches > 0 ? 0 : 8)
+                if catches > 0 {
+                    HStack(spacing: 2) {
+                        Image(systemName: "fish.fill")
+                        Text(verbatim: "\(catches)").monospacedDigit()
+                    }
+                    .font(.caption2.weight(.bold))
+                    .foregroundStyle(Theme.accent)
+                    .padding(.horizontal, 6)
+                    .padding(.vertical, 3)
+                    .background(Theme.accent.opacity(0.16), in: .capsule)
+                    .padding(.trailing, 5)
+                    .accessibilityLabel(Text("Fish caught: \(catches)"))
+                }
             }
             .padding(2)
             .background(.regularMaterial, in: .capsule)
@@ -515,9 +628,64 @@ private struct SpotAnnotationPin: View {
 
 /// Card for a tapped spot: the fish the water suits right now, with their bite index.
 private struct SpeciesNowCard: View {
+    let spot: Spot
+    @Environment(EntitlementManager.self) private var entitlements
+    @Environment(\.horizontalSizeClass) private var sizeClass
+    @State private var snapshot = SpotSnapshot()
+    @State private var loaded = false
+    @AppStorage(ForecastService.lastPrefetchKey) private var lastPrefetch = 0.0
+
+    /// Today's score, window and curve: the answer first, the fish under it. Its size is the
+    /// same while loading, so the sheet does not grow.
+    @ViewBuilder private var summary: some View {
+        let window = snapshot.today ?? snapshot.tomorrow
+        HStack(spacing: 14) {
+            IndexGauge(index: window?.meanIndex, size: 64)
+            VStack(alignment: .leading, spacing: 2) {
+                Group {
+                    if snapshot.today == nil, snapshot.tomorrow != nil { Text("Tomorrow") } else { Text("Today") }
+                }
+                .font(.caption.weight(.semibold))
+                .foregroundStyle(.secondary)
+                .textCase(.uppercase)
+                Group {
+                    if let window, window.isWorthPlanning {
+                        Text(verbatim: "\(window.start.clock(in: spot.timeZone)) – \(window.end.clock(in: spot.timeZone))")
+                    } else if window != nil {
+                        Text("No good window")
+                    } else if loaded {
+                        Text("No forecast")
+                    } else {
+                        Text(verbatim: "00:00 – 00:00")
+                    }
+                }
+                .font(.title3.weight(.bold))
+                .monospacedDigit()
+                Text(verbatim: BiteScale.label(window?.meanIndex ?? 50))
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(BiteScale.color(window?.meanIndex))
+            }
+            Spacer(minLength: 0)
+        }
+        .redacted(reason: loaded ? [] : .placeholder)
+        .accessibilityElement(children: .combine)
+        if entitlements.isPro {
+            if snapshot.points.count > 1 {
+                MiniCurve(points: snapshot.points, window: snapshot.today, color: BiteScale.color(snapshot.today?.meanIndex))
+                    .frame(height: 56)
+            } else {
+                RoundedRectangle(cornerRadius: 10, style: .continuous).fill(Theme.well)
+                    .frame(height: 56)
+                    .accessibilityHidden(true)
+            }
+        }
+    }
+
     let name: String
     let isSalt: Bool
     let outlook: SpotOutlook?
+    var onOpen: (() -> Void)? = nil
+    var onEdit: (() -> Void)? = nil
     let onClose: () -> Void
 
     var body: some View {
@@ -544,6 +712,28 @@ private struct SpeciesNowCard: View {
                     }
                 }
                 Spacer()
+                if let onOpen {
+                    // The full forecast for this spot, on the Forecast tab.
+                    Button(action: onOpen) {
+                        Label("Forecast", systemImage: "chart.line.uptrend.xyaxis")
+                            .font(.subheadline.weight(.semibold))
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .foregroundStyle(BiteScale.onSolid)
+                    .buttonBorderShape(.capsule)
+                    .tint(Theme.accent)
+                    .controlSize(.small)
+                }
+                if let onEdit {
+                    Button(action: onEdit) {
+                        Image(systemName: "slider.horizontal.3")
+                            .font(.subheadline.weight(.semibold))
+                            .frame(width: 30, height: 30)
+                            .background(Theme.well, in: .circle)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel(Text("Edit spot"))
+                }
                 Button(action: onClose) {
                     Image(systemName: "xmark.circle.fill")
                         .font(.title3)
@@ -553,12 +743,25 @@ private struct SpeciesNowCard: View {
                 .accessibilityLabel(Text("Close"))
             }
 
+            summary
+
+            // Where it worked: the fish noted here, newest first.
+            let catches = spot.catchEntries
+            if !catches.isEmpty {
+                Text("Your catches here")
+                    .font(.caption.weight(.semibold))
+                    .foregroundStyle(.secondary)
+                    .textCase(.uppercase)
+                CatchStrip(entries: catches, showsDate: true)
+            }
+
             if let ranked = outlook?.ranked, !ranked.isEmpty {
                 Text("Best match right now")
                     .font(.caption.weight(.semibold))
                     .foregroundStyle(.secondary)
                     .textCase(.uppercase)
-                ForEach(ranked.prefix(3), id: \.species) { item in
+                // On a phone the catches above already take a row: two fish, so the map stays in view.
+                ForEach(ranked.prefix(sizeClass == .compact && !catches.isEmpty ? 2 : 3), id: \.species) { item in
                     SpeciesNowRow(item: item)
                 }
                 Text("Conditions that suit each fish, not a survey of this water.")
@@ -567,12 +770,16 @@ private struct SpeciesNowCard: View {
                 AppleWeatherAttribution()
             } else if isSalt, outlook != nil {
                 // Weather is saved but no sea temperature has arrived for this spot yet.
-                message("No sea temperature for this spot yet. Open it on the Forecast tab while online.")
+                message("No sea temperature for this spot yet. Open it on the Spots tab while online.")
             } else {
-                message("Open this spot on the Forecast tab to download weather.")
+                message("Open this spot on the Spots tab to download weather.")
             }
         }
         .card(padding: 14)
+        .task(id: lastPrefetch) {
+            await SpotSnapshot.load(spot) { snapshot = $0; loaded = true }
+            loaded = true
+        }
     }
 
     private func message(_ text: LocalizedStringKey) -> some View {
@@ -718,6 +925,25 @@ private final class PlaceSearchCompleter: NSObject, @MainActor MKLocalSearchComp
             return MKCoordinateRegion(center: coord, span: span)
         }
         return response.boundingRegion
+    }
+
+    /// Return pressed before any suggestion arrived (slow network): a full search for the
+    /// typed text, so the key never does nothing.
+    func resolveTyped() async -> MKCoordinateRegion? {
+        let text = query.trimmingCharacters(in: .whitespaces)
+        guard !text.isEmpty else { return nil }
+        let request = MKLocalSearch.Request()
+        request.naturalLanguageQuery = text
+        guard let response = try? await MKLocalSearch(request: request).start() else { return nil }
+        completer.cancel()
+        results = []
+        if let item = response.mapItems.first {
+            let span = response.boundingRegion.span.latitudeDelta > 0
+                ? response.boundingRegion.span
+                : MKCoordinateSpan(latitudeDelta: 0.08, longitudeDelta: 0.08)
+            return MKCoordinateRegion(center: item.placemark.coordinate, span: span)
+        }
+        return nil
     }
 
     func completerDidUpdateResults(_ completer: MKLocalSearchCompleter) {

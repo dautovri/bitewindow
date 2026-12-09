@@ -127,10 +127,12 @@ enum WidgetPalette {
     /// Steps go by the number shown, so a 49.6 that reads "50" is above average like any 50.
     static func color(_ index: Double) -> Color {
         switch index.rounded() {
-        case 65...: return Color(light: 0x046A4E, dark: 0x2EE59D)
-        case 50..<65: return Color(light: 0x0062CC, dark: 0x52A8FF)
-        case 35..<50: return Color(light: 0xB54708, dark: 0xFB923C)
-        default: return Color(light: 0x5E6B7C, dark: 0x8B9BB0)
+        // One family with the app's teal: deep teal, cyan, then two quiet slates. The steps
+        // differ in lightness as well as hue, and each has its own shape (`symbol`).
+        case 65...: return Color(light: 0x0F766E, dark: 0x2DD4BF)
+        case 50..<65: return Color(light: 0x0E7490, dark: 0x67E8F9)
+        case 35..<50: return Color(light: 0x64748B, dark: 0x94A3B8)
+        default: return Color(light: 0x8E99A6, dark: 0x64748B)
         }
     }
 

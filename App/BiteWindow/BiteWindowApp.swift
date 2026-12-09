@@ -147,8 +147,16 @@ enum OfflineStore {
 @MainActor
 @Observable
 final class AppRouter {
-    enum MapRequest { case locate, search }
-    var selectedTab = 0
+    /// Tab tags. The map comes first: a water is found and judged there.
+    enum Tab { static let map = 0, forecast = 1, log = 2, settings = 3 }
+    enum MapRequest: Equatable { case locate, search, sample(SampleWater) }
+    var selectedTab = Tab.map
+    /// A spot the Forecast tab should open (from the map's card); it clears it when done.
+    var openSpotID: UUID?
+    /// Set to show the welcome screen again (Settings).
+    var showWelcome = false
+    /// Set by the gear button on each tab.
+    var showSettings = false
     /// Something the Map tab should do as soon as it is in front; it clears it when done.
     var mapRequest: MapRequest?
 }
@@ -169,19 +177,18 @@ struct RootView: View {
     var body: some View {
         @Bindable var router = router
         TabView(selection: $router.selectedTab) {
-            SpotsView(onAddSpot: { router.selectedTab = 1 })
-                .tabItem { Label("Forecast", systemImage: "chart.line.uptrend.xyaxis") }
-                .tag(0)
             SpotMapView()
                 .tabItem { Label("Map", systemImage: "map") }
-                .tag(1)
+                .tag(AppRouter.Tab.map)
+            SpotsView(onAddSpot: { router.selectedTab = AppRouter.Tab.map })
+                .tabItem { Label("Spots", systemImage: "list.bullet") }
+                .tag(AppRouter.Tab.forecast)
             LogView()
-                .tabItem { Label("Log", systemImage: "book") }
-                .tag(2)
-            SettingsView()
-                .tabItem { Label("Settings", systemImage: "gearshape") }
-                .tag(3)
+                .tabItem { Label("Journal", systemImage: "book") }
+                .tag(AppRouter.Tab.log)
         }
+        // Settings are not a tab: the gear on each tab opens them here.
+        .sheet(isPresented: $router.showSettings) { SettingsView() }
         .tint(Theme.accent)
         .environment(router)
         // The medium widget's Apple Weather mark links the legal page; a widget link always
@@ -194,6 +201,14 @@ struct RootView: View {
             pruneSamples()
             #if DEBUG
             seedSampleSpotsIfAsked()
+            // `-BCTab 1` opens a tab, `-BCSettings YES` the settings (UI checks without taps).
+            if UserDefaults.standard.object(forKey: "BCTab") != nil { router.selectedTab = UserDefaults.standard.integer(forKey: "BCTab") }
+            if UserDefaults.standard.bool(forKey: "BCSettings") { router.showSettings = true }
+            // `-BCOpenSpot "Lake Fork"` opens that spot's day screen on the Spots tab.
+            if let name = UserDefaults.standard.string(forKey: "BCOpenSpot"),
+               let spot = try? modelContext.fetch(FetchDescriptor<Spot>()).first(where: { $0.name == name }) {
+                router.openSpotID = spot.id
+            }
             #endif
             // A first launch with nothing saved gets the welcome screen; anyone who already
             // has spots (an update, a restored phone) never sees it.
@@ -205,15 +220,29 @@ struct RootView: View {
                 }
             }
         }
+        .onChange(of: router.showWelcome) {
+            guard router.showWelcome else { return }
+            router.showWelcome = false
+            // Asked from Settings, which is a sheet: it closes first, then the welcome opens.
+            let wait = router.showSettings
+            router.showSettings = false
+            Task {
+                if wait { try? await Task.sleep(for: .milliseconds(600)) }
+                showWelcome = true
+            }
+        }
         .fullScreenCover(isPresented: $showWelcome) {
             WelcomeView { choice in
+                // The trial is offered once, after the first forecast has been seen; a second
+                // visit from Settings does not offer it again.
+                if !didOnboard { UserDefaults.standard.set(true, forKey: WelcomeView.offerTrialKey) }
                 didOnboard = true
                 showWelcome = false
-                // The trial is offered once, after the first forecast has been seen.
-                UserDefaults.standard.set(true, forKey: WelcomeView.offerTrialKey)
+                router.selectedTab = AppRouter.Tab.map
                 switch choice {
-                case .locate: router.mapRequest = .locate; router.selectedTab = 1
-                case .search: router.mapRequest = .search; router.selectedTab = 1
+                case .sample(let water): router.mapRequest = .sample(water)
+                case .locate: router.mapRequest = .locate
+                case .search: router.mapRequest = .search
                 case .skip: break
                 }
             }
@@ -302,6 +331,13 @@ extension RootView {
             kiel.water = .inshoreSalt
             modelContext.insert(kiel)
         }
+        // `-BCSeedTideSpot YES` adds a saltwater spot next to a NOAA tide station.
+        if UserDefaults.standard.bool(forKey: "BCSeedTideSpot") {
+            let montaukPoint = Spot(name: "Montauk Point", latitude: 41.07, longitude: -71.86)
+            montaukPoint.water = .inshoreSalt
+            montaukPoint.species = .stripedBass
+            modelContext.insert(montaukPoint)
+        }
         let day: TimeInterval = 86_400
         for (spot, daysAgo, hours, fish) in [(minnetonka, 2.0, 3.0, 4), (minnetonka, 9.0, 2.5, 0), (fork, 16.0, 3.0, 0),
                                              (fork, 5.0, 4.0, 6), (montauk, 12.0, 3.5, 2)] {
@@ -322,6 +358,28 @@ extension RootView {
             trip.fitRecord = try? JSONEncoder().encode(TripFitRecord(water: spot.water.rawValue, species: spot.species.rawValue,
                                                                      waterTempC: 12, waterSource: "modelled", hasBank: false,
                                                                      hasTideStation: false, slices: slices))
+            // Two noted fish with a drawn stand-in photo, to look at the catch log.
+            if fish > 0 {
+                let kinds: [(Species, Double, String)] = [(spot.species, 48, "Spinner"), (spot.species, 61, "Soft plastic")]
+                trip.catchDetails = kinds.prefix(min(2, fish)).enumerated().map { offset, kind in
+                    var detail = CatchDetail(time: trip.catchTimes?[offset] ?? trip.startedAt)
+                    detail.species = kind.0.rawValue
+                    detail.lengthCm = kind.1
+                    detail.bait = kind.2
+                    let size = CGSize(width: 800, height: 600)
+                    let image = UIGraphicsImageRenderer(size: size).image { context in
+                        let colors = [UIColor(red: 0.07, green: 0.35, blue: 0.42, alpha: 1).cgColor,
+                                      UIColor(red: 0.55, green: 0.78, blue: 0.72, alpha: 1).cgColor] as CFArray
+                        if let gradient = CGGradient(colorsSpace: nil, colors: colors, locations: nil) {
+                            context.cgContext.drawLinearGradient(gradient, start: .zero, end: CGPoint(x: 800, y: 600), options: [])
+                        }
+                        UIImage(systemName: "fish.fill")?.withTintColor(.white.withAlphaComponent(0.9))
+                            .draw(in: CGRect(x: 220, y: 190, width: 360, height: 220))
+                    }
+                    detail.hasPhoto = CatchPhotos.save(image, for: detail.id)
+                    return detail
+                }
+            }
             modelContext.insert(trip)
         }
         try? modelContext.save()

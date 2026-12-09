@@ -574,6 +574,292 @@
           }
         }
       }
+    },
+    "NSCameraUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Takes a photo of your catch for your journal. Photos stay on your iPhone."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يلتقط صورة لصيدك من أجل سجلك. تبقى الصور على جهاز iPhone."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনার জার্নালের জন্য শিকারের ছবি তোলে। ছবি আপনার iPhone-এই থাকে।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fa una foto de la teva captura per al teu diari. Les fotos es queden al teu iPhone."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pořídí fotku vašeho úlovku do deníku. Fotky zůstávají ve vašem iPhonu."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tager et foto af din fangst til din journal. Fotos bliver på din iPhone."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nimmt ein Foto deines Fangs für dein Journal auf. Fotos bleiben auf deinem iPhone."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Τραβά μια φωτογραφία της ψαριάς σου για το ημερολόγιό σου. Οι φωτογραφίες μένουν στο iPhone σου."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hace una foto de tu captura para tu diario. Las fotos se quedan en tu iPhone."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toma una foto de tu captura para tu diario. Las fotos permanecen en tu iPhone."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ottaa kuvan saaliistasi päiväkirjaan. Kuvat pysyvät iPhonessasi."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prend une photo de votre prise pour votre journal. Les photos restent sur votre iPhone."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prend une photo de votre prise pour votre journal. Les photos restent sur votre iPhone."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "તમારી જર્નલ માટે તમારા શિકારનો ફોટો લે છે. ફોટા તમારા iPhone પર રહે છે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מצלם את השלל שלך עבור היומן. התמונות נשארות ב־iPhone שלך."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपकी जर्नल के लिए आपकी पकड़ की फ़ोटो लेता है। फ़ोटो आपके iPhone पर रहती हैं।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snima fotografiju tvog ulova za dnevnik. Fotografije ostaju na tvom iPhoneu."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fotót készít a fogásodról a naplódhoz. A fotók az iPhone-odon maradnak."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mengambil foto tangkapan Anda untuk jurnal. Foto tetap di iPhone Anda."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scatta una foto della tua cattura per il diario. Le foto restano sul tuo iPhone."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "釣行記用に釣果の写真を撮ります。写真はiPhoneに保存されます。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ನಿಮ್ಮ ಜರ್ನಲ್‌ಗಾಗಿ ನಿಮ್ಮ ಹಿಡಿತದ ಫೋಟೋ ತೆಗೆಯುತ್ತದೆ. ಫೋಟೋಗಳು ನಿಮ್ಮ iPhone ನಲ್ಲೇ ಇರುತ್ತವೆ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "조행기에 남길 조과 사진을 찍습니다. 사진은 iPhone에만 저장됩니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "നിങ്ങളുടെ ജേണലിനായി പിടുത്തത്തിന്റെ ഫോട്ടോ എടുക്കുന്നു. ഫോട്ടോകൾ നിങ്ങളുടെ iPhone-ൽ തന്നെ നിൽക്കും."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तुमच्या जर्नलसाठी तुमच्या पकडीचा फोटो घेते. फोटो तुमच्या iPhone वर राहतात."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mengambil foto tangkapan anda untuk jurnal anda. Foto kekal pada iPhone anda."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tar et bilde av fangsten til dagboken din. Bildene blir på iPhonen din."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maakt een foto van je vangst voor je logboek. Foto's blijven op je iPhone."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଆପଣଙ୍କ ଜର୍ଣ୍ଣାଲ ପାଇଁ ଆପଣଙ୍କ ଶିକାରର ଫଟୋ ନିଏ। ଫଟୋଗୁଡ଼ିକ ଆପଣଙ୍କ iPhoneରେ ରହେ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਤੁਹਾਡੇ ਜਰਨਲ ਲਈ ਤੁਹਾਡੇ ਸ਼ਿਕਾਰ ਦੀ ਫ਼ੋਟੋ ਖਿੱਚਦਾ ਹੈ। ਫ਼ੋਟੋਆਂ ਤੁਹਾਡੇ iPhone 'ਤੇ ਰਹਿੰਦੀਆਂ ਹਨ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Robi zdjęcie twojego połowu do dziennika. Zdjęcia zostają na twoim iPhonie."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tira uma foto da sua captura para o seu diário. As fotos ficam no seu iPhone."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tira uma fotografia da sua captura para o seu diário. As fotografias ficam no seu iPhone."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Face o poză capturii tale pentru jurnal. Pozele rămân pe iPhone-ul tău."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Снимает фото улова для вашего журнала. Фото остаются на вашем iPhone."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odfotí váš úlovok do denníka. Fotky zostávajú vo vašom iPhone."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posname fotografijo vašega ulova za dnevnik. Fotografije ostanejo v vašem iPhonu."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tar en bild av din fångst till loggboken. Bilderna stannar på din iPhone."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உங்கள் பதிவேட்டிற்காக உங்கள் பிடிப்பைப் புகைப்படம் எடுக்கிறது. புகைப்படங்கள் உங்கள் iPhone இல் மட்டுமே இருக்கும்."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "మీ జర్నల్ కోసం మీ పట్టు ఫోటో తీస్తుంది. ఫోటోలు మీ iPhone లోనే ఉంటాయి."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ถ่ายรูปปลาที่คุณจับได้เพื่อเก็บในบันทึก รูปภาพอยู่บน iPhone ของคุณเท่านั้น"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Günlüğünüz için avınızın fotoğrafını çeker. Fotoğraflar iPhone'unuzda kalır."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фотографує ваш улов для журналу. Фото залишаються на вашому iPhone."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آپ کے جرنل کے لیے آپ کے شکار کی تصویر لیتا ہے۔ تصاویر آپ کے iPhone پر رہتی ہیں۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chụp ảnh cá bạn câu được cho nhật ký. Ảnh chỉ lưu trên iPhone của bạn."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "为你的日志拍摄渔获照片。照片仅保存在你的 iPhone 上。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "為你的日誌拍攝漁獲照片。照片僅儲存在你的 iPhone 上。"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

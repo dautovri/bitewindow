@@ -57,8 +57,6 @@ struct SpotDetailView: View {
     /// Where the water temperature in the score comes from; set again when an estimate arrives,
     /// which also redraws the screen with it.
     @State private var waterReading: Spot.WaterReading?
-    /// What is typed in the water temperature field (see `storeWaterTemperature`).
-    @State private var waterText = ""
     /// A small picture of the share card for the share sheet's header.
     @State private var shareThumbnail: Image?
     @AppStorage(ForecastService.lastPrefetchKey) private var lastPrefetch = 0.0
@@ -83,12 +81,14 @@ struct SpotDetailView: View {
 
     /// Free: today and tomorrow, then locked dates. Pro: the full 10-day horizon.
     private func computeDays(pressure: Terms.PressureSeries?) -> [DaySummary] {
-        guard let forecast else { return [] }
+        // Before the first download: sun and moon only, so the screen has its full layout at
+        // once and only the numbers change when the weather arrives.
+        let hours = forecast?.hours ?? []
         let calendar = spot.calendar
         let today = calendar.startOfDay(for: Date())
         let count = entitlements.isPro ? Self.horizonDays : Self.freeDays
         // Today's window starts no earlier than now; the curve still covers the whole day.
-        var days = DayOutlooks.days(context: context, hours: forecast.hours, calendar: calendar, days: count, pressure: pressure)
+        var days = DayOutlooks.days(context: context, hours: hours, calendar: calendar, days: count, pressure: pressure)
             .filter { !$0.points.isEmpty }
             .map { DaySummary(id: $0.date, window: $0.window, points: $0.points) }
         if !entitlements.isPro {
@@ -114,52 +114,6 @@ struct SpotDetailView: View {
     }
 
     private var tripCount: Int { spot.fittedTrips.count }
-
-    /// The side of the water the angler stands on, as the bearing from open water to that bank.
-    private static let banks: [(degrees: Double, name: LocalizedStringKey)] = [
-        (0, "North bank"), (45, "Northeast bank"), (90, "East bank"), (135, "Southeast bank"),
-        (180, "South bank"), (225, "Southwest bank"), (270, "West bank"), (315, "Northwest bank"),
-    ]
-
-    /// The unit the forecast shows temperatures in (°F in the US), so the field matches it.
-    private var temperatureUnit: UnitTemperature { UnitTemperature(forLocale: .current, usage: .weather) }
-
-    /// The measured water temperature as the angler types it, in that unit. Kept as text
-    /// while typing ("68." must not lose its dot); every valid state is stored in °C at once,
-    /// and an empty field goes back to the estimate. Comma and dot both count as the decimal mark.
-    private func storeWaterTemperature(_ text: String) {
-        let trimmed = text.trimmingCharacters(in: .whitespaces).replacingOccurrences(of: ",", with: ".")
-        if trimmed.isEmpty {
-            spot.waterTempC = nil
-        } else if let value = Double(trimmed) {
-            let celsius = Measurement(value: value, unit: temperatureUnit).converted(to: .celsius).value
-            // Liquid water an angler can fish in.
-            if (-3...40).contains(celsius) { spot.waterTempC = celsius }
-        }
-    }
-
-    private func waterTemperatureString() -> String {
-        guard let celsius = spot.waterTempC else { return "" }
-        let value = Measurement(value: celsius, unit: UnitTemperature.celsius).converted(to: temperatureUnit).value
-        return value.formatted(.number.precision(.fractionLength(0...1)).grouping(.never))
-    }
-
-    /// The estimate in use, shown greyed in the empty field ("≈ 6").
-    private var estimatePrompt: String? {
-        guard let waterReading, !waterReading.isMeasured else { return nil }
-        let value = Measurement(value: waterReading.tempC, unit: UnitTemperature.celsius).converted(to: temperatureUnit).value
-        return "≈ " + value.formatted(.number.precision(.fractionLength(0)))
-    }
-
-    /// Says where the temperature in the score comes from.
-    private var waterSourceNote: LocalizedStringKey? {
-        switch waterReading {
-        case .satellite: return "Estimated from NOAA satellite sea-surface data. Type your own reading to replace it."
-        case .modelled: return "Estimated from the last 30 days of air temperature. Type your own reading to replace it."
-        case .measured: return "Your reading. Clear the field to go back to the estimate."
-        case nil: return nil
-        }
-    }
 
     private func presentPaywall() {
         if let paywall { paywall.wrappedValue = true } else { ownPaywall = true }
@@ -253,10 +207,16 @@ struct SpotDetailView: View {
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .padding(.horizontal, 4)
                         .id("attribution")
+                    hourlyCard(day, conditions)
+                        .id("hourly")
                     if entitlements.isPro, let window = day.window {
                         FactorBreakdown(factors: factors(day, window, conditions)).card()
                             .id("factors")
                     }
+                    SolunarCard(solunar: SolunarDay(dayStart: day.id, dayEnd: dayEnd(day), latitude: spot.latitude,
+                                                    longitude: spot.longitude),
+                                conditions: conditions, timeZone: spot.timeZone, now: nowOn(day))
+                        .id("solunar")
                     tideCard(day)
                         .id("tide")
                     if CrossPromo.offersOnSpot(windowIndex: day.window?.meanIndex, launches: launchCount,
@@ -318,9 +278,13 @@ struct SpotDetailView: View {
             state.tide = station
         }
         .onChange(of: spot.waterTempC) { waterReading = spot.waterReading }
-        .onChange(of: waterText) { storeWaterTemperature(waterText) }
         .onAppear {
-            waterText = waterTemperatureString()
+            #if DEBUG
+            // `-BCScrollTo tide` opens the day screen at that card (UI checks without swipes).
+            if let anchor = UserDefaults.standard.string(forKey: "BCScrollTo") {
+                Task { try? await Task.sleep(for: .seconds(2)); state.scrollAnchor = anchor }
+            }
+            #endif
             if state.selectedDay == nil { state.selectedDay = initialDay }
         }
         .toolbar {
@@ -399,19 +363,29 @@ struct SpotDetailView: View {
             // Away from the phone's own zone, say whose clock the times are on.
             Text(verbatim: day.id.formatted(.dateTime.weekday(.wide).month().day(), in: spot.timeZone)
                  + (spot.timeZone.secondsFromGMT(for: day.id) == TimeZone.current.secondsFromGMT(for: day.id)
-                    ? "" : " · " + (spot.timeZone.abbreviation(for: day.id) ?? spot.timeZone.identifier)))
+                    ? "" : " · " + (spot.timeZone.abbreviation(for: day.id) ?? spot.timeZone.identifier))
+                 + " · " + spot.species.localizedName)
                 .font(.subheadline.weight(.semibold))
                 .foregroundStyle(.secondary)
             if let window = day.window {
                 HStack(spacing: 16) {
                     IndexGauge(index: window.meanIndex, size: 76)
                     VStack(alignment: .leading, spacing: 4) {
-                        Text("Best window").font(.subheadline).foregroundStyle(.secondary)
-                        Text(verbatim: timeRange(window))
-                            .font(.title2.weight(.bold))
-                            .monospacedDigit()
-                            .minimumScaleFactor(0.7)
-                            .lineLimit(1)
+                        if window.isWorthPlanning {
+                            Text("Best window").font(.subheadline).foregroundStyle(.secondary)
+                            Text(verbatim: timeRange(window))
+                                .font(.title2.weight(.bold))
+                                .monospacedDigit()
+                                .minimumScaleFactor(0.7)
+                                .lineLimit(1)
+                        } else {
+                            // Slow all day: no two hours are worth planning around.
+                            Text("Slow day").font(.subheadline).foregroundStyle(.secondary)
+                            Text("No good window")
+                                .font(.title2.weight(.bold))
+                                .minimumScaleFactor(0.7)
+                                .lineLimit(1)
+                        }
                         Text(BiteScale.label(window.meanIndex))
                             .font(.subheadline.weight(.semibold))
                             .foregroundStyle(BiteScale.color(window.meanIndex))
@@ -433,6 +407,7 @@ struct SpotDetailView: View {
             chart(day, conditions)
 
             if let window = day.window {
+                HelpsHurts(factors: factors(day, window, conditions))
                 Divider().overlay(Theme.stroke)
                 expectedCatchRow(day, window)
             }
@@ -496,26 +471,45 @@ struct SpotDetailView: View {
         }
     }
 
+    private func shadedWindow(_ day: DaySummary) -> BiteWindow? {
+        day.window.flatMap { $0.isWorthPlanning ? $0 : nil }
+    }
+
+    private func dayEnd(_ day: DaySummary) -> Date {
+        spot.calendar.date(byAdding: .day, value: 1, to: day.id) ?? day.id.addingTimeInterval(86_400)
+    }
+
+    /// The moment "now" on the day shown, nil on other days.
+    private func nowOn(_ day: DaySummary) -> Date? {
+        spot.calendar.isDateInToday(day.id) ? Date() : nil
+    }
+
+    /// Everyone: the weather hour by hour. Pro: with each hour's bite index.
+    @ViewBuilder
+    private func hourlyCard(_ day: DaySummary, _ conditions: Conditions) -> some View {
+        let end = dayEnd(day)
+        let hours = (forecast?.hours ?? []).filter { $0.time >= day.id && $0.time < end }.sorted { $0.time < $1.time }
+        if !hours.isEmpty {
+            HourlyCard(hours: hours, points: entitlements.isPro ? day.points : nil, sunrise: conditions.sunrise,
+                       sunset: conditions.sunset, timeZone: spot.timeZone, now: nowOn(day))
+        }
+    }
+
     /// Pro: the day's curve, with the tide under it at saltwater spots. Free: the day's real
     /// frame (daylight, best window) with the curve withheld, never a made-up one.
     @ViewBuilder
     private func chart(_ day: DaySummary, _ conditions: Conditions) -> some View {
-        let dayEnd = spot.calendar.date(byAdding: .day, value: 1, to: day.id) ?? day.id.addingTimeInterval(86_400)
+        let dayEnd = dayEnd(day)
         if entitlements.isPro {
-            VStack(alignment: .leading, spacing: 16) {
-                BiteCurveChart(points: day.points, window: day.window, sunrise: conditions.sunrise, sunset: conditions.sunset,
-                               timeZone: spot.timeZone, showsTimeLabels: !(isSalt && tide != nil))
-                    .frame(height: 190)
-                if isSalt, let tide {
-                    TideChart(samples: tide.curve(from: day.id, to: dayEnd), timeZone: spot.timeZone)
-                        .frame(height: 84)
-                }
-            }
+            // A slow day shades no window: there is none worth planning around.
+            BiteCurveChart(points: day.points, window: shadedWindow(day), sunrise: conditions.sunrise, sunset: conditions.sunset,
+                           timeZone: spot.timeZone, tint: BiteScale.color(day.window?.meanIndex))
+                .frame(height: 190)
         } else {
             Button {
                 presentPaywall()
             } label: {
-                BiteCurveChart(points: [], window: day.window, sunrise: conditions.sunrise, sunset: conditions.sunset,
+                BiteCurveChart(points: [], window: shadedWindow(day), sunrise: conditions.sunrise, sunset: conditions.sunset,
                                domain: day.id...dayEnd, timeZone: spot.timeZone)
                     .frame(height: 170)
                     .overlay {
@@ -537,32 +531,21 @@ struct SpotDetailView: View {
     @ViewBuilder
     private func tideCard(_ day: DaySummary) -> some View {
         if isSalt {
-            VStack(alignment: .leading, spacing: 10) {
-                if let tide {
-                    let end = spot.calendar.date(byAdding: .day, value: 1, to: day.id) ?? day.id.addingTimeInterval(86_400)
-                    let extremes = tide.extremes(from: day.id, to: end)
-                    if !extremes.isEmpty {
-                        LabeledContent("Tides") {
-                            Text(verbatim: extremes.map { "\($0.isHigh ? "▲" : "▼") \($0.time.clock(in: spot.timeZone))" }
-                                .joined(separator: "  "))
-                                .font(.footnote.monospacedDigit())
-                        }
-                    }
-                    LabeledContent("Tide station", value: tide.name)
-                    Text("Tide predictions from NOAA harmonic constants. Not for navigation.")
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
-                } else {
-                    // Outside NOAA's US stations: say plainly that there is no tide data, so the
-                    // moon-phase estimate in the score is not taken for one.
+            if let tide {
+                TideCard(station: tide, dayStart: day.id, dayEnd: dayEnd(day), timeZone: spot.timeZone, now: nowOn(day),
+                         showsCurve: entitlements.isPro) { presentPaywall() }
+            } else {
+                // Outside NOAA's US stations: say plainly that there is no tide data, so the
+                // moon-phase estimate in the score is not taken for one.
+                VStack(alignment: .leading, spacing: 10) {
                     Label("No tide data here — estimate from moon phase", systemImage: "moon.haze")
                         .font(.subheadline.weight(.semibold))
                     Text("No tide station found near this spot. The score estimates tide strength from the moon phase: spring tides at new and full moon.")
                         .foregroundStyle(.secondary)
                 }
+                .font(.subheadline)
+                .card()
             }
-            .font(.subheadline)
-            .card()
         }
     }
 
@@ -578,6 +561,10 @@ struct SpotDetailView: View {
                                    label: "Your catch rate here")
                     }
                 }
+                let catches = spot.catchEntries
+                if !catches.isEmpty {
+                    CatchStrip(entries: catches, showsDate: true)
+                }
                 Text(tripCount == 0
                      ? "Log trips here, blank ones included, and the expected catch adapts to you."
                      : "Relative to the starting estimate. It moves slowly until about 20 trips are logged.")
@@ -591,65 +578,7 @@ struct SpotDetailView: View {
     private var spotCard: some View {
         VStack(alignment: .leading, spacing: 8) {
             CardHeader(title: "Spot")
-            VStack(spacing: 6) {
-                LabeledContent("Target species") {
-                    Picker("Target species", selection: $spot.species) {
-                        ForEach(Species.choices(for: spot.water), id: \.self) { Text(verbatim: $0.localizedName).tag($0) }
-                    }
-                    .labelsHidden()
-                    .pickerStyle(.menu)
-                    .fixedSize()
-                }
-                Divider().overlay(Theme.stroke)
-                LabeledContent("Water") {
-                    Picker("Water", selection: $spot.water) {
-                        ForEach(WaterType.allCases, id: \.self) { Text(verbatim: $0.localizedName).tag($0) }
-                    }
-                    .labelsHidden()
-                    .pickerStyle(.menu)
-                    .fixedSize()
-                }
-                Divider().overlay(Theme.stroke)
-                // Wind blowing onto the bank you stand on scores higher than wind off it.
-                LabeledContent("Bank you fish from") {
-                    Picker("Bank you fish from", selection: $spot.bankBearingDeg) {
-                        Text("Not set").tag(Double?.none)
-                        ForEach(Self.banks, id: \.degrees) { bank in
-                            Text(bank.name).tag(Double?.some(bank.degrees))
-                        }
-                    }
-                    .labelsHidden()
-                    .pickerStyle(.menu)
-                    .fixedSize()
-                }
-                Divider().overlay(Theme.stroke)
-                LabeledContent("Water temperature") {
-                    HStack(spacing: 4) {
-                        TextField(text: $waterText, prompt: Text(verbatim: estimatePrompt ?? String(localized: "Optional"))) {
-                            Text("Water temperature")
-                        }
-                            .keyboardType(.decimalPad)
-                            .multilineTextAlignment(.trailing)
-                            .foregroundStyle(Theme.accent)
-                            .frame(maxWidth: 80)
-                        Text(verbatim: temperatureUnit.symbol)
-                            .foregroundStyle(.secondary)
-                    }
-                    // Looks like a field to type in, next to the two pickers above it.
-                    .padding(.horizontal, 10)
-                    .padding(.vertical, 6)
-                    .background(Theme.well, in: .rect(cornerRadius: 10, style: .continuous))
-                }
-                .padding(.vertical, 6)
-                if let waterSourceNote {
-                    Text(waterSourceNote)
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                }
-            }
-            .tint(Theme.accent)
-            .card()
+            SpotEditor(spot: spot)
         }
     }
 
