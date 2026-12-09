@@ -146,6 +146,14 @@ private func levelLabel(_ index: Double) -> String {
     }
 }
 
+/// "Thu" for a later day, so the level word keeps its room.
+private func shortDayLabel(_ pick: WidgetSnapshot.Pick) -> String? {
+    guard pick.isLater else { return nil }
+    var style = Date.FormatStyle().weekday(.abbreviated)
+    style.timeZone = pick.spot.timeZone
+    return pick.day.date.formatted(style)
+}
+
 /// The best window in a recessed pill with a clock, as on the Spots list and the day screen.
 private struct WindowPill: View {
     let pick: WidgetSnapshot.Pick
@@ -172,7 +180,7 @@ private struct LevelLine: View {
     let pick: WidgetSnapshot.Pick
 
     var body: some View {
-        Text(verbatim: [dayLabel(pick), levelLabel(pick.index)].compactMap { $0 }.joined(separator: " · "))
+        Text(verbatim: [shortDayLabel(pick), levelLabel(pick.index)].compactMap { $0 }.joined(separator: " · "))
             .font(.caption2.weight(.semibold))
             .foregroundStyle(WidgetPalette.color(pick.index))
             .lineLimit(1)
@@ -231,6 +239,8 @@ private struct MediumView: View {
                 }
                 Spacer(minLength: 0)
             }
+            // Clear of the Apple Weather mark in the top corner.
+            .padding(.trailing, 64)
             .accessibilityElement(children: .combine)
             Spacer(minLength: 0)
             HStack(spacing: 6) {
@@ -253,11 +263,14 @@ private struct DayChip: View {
         let index = day.index ?? 0
         var style = Date.FormatStyle().weekday(.abbreviated)
         style.timeZone = timeZone
+        var full = Date.FormatStyle().weekday(.wide)
+        full.timeZone = timeZone
         return VStack(spacing: 2) {
             Text(verbatim: day.date.formatted(style).uppercased())
                 .font(.system(size: 9, weight: .semibold))
                 .foregroundStyle(.secondary)
                 .lineLimit(1)
+                .minimumScaleFactor(0.6)
             Text(verbatim: "\(Int(index.rounded()))")
                 .font(.system(.caption, design: .rounded, weight: .bold))
                 .monospacedDigit()
@@ -266,7 +279,9 @@ private struct DayChip: View {
                 .background(index.rounded() >= 50 ? WidgetPalette.color(index) : WidgetPalette.well,
                             in: .rect(cornerRadius: 6, style: .continuous))
         }
-        .accessibilityElement(children: .combine)
+        .frame(width: 40)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(Text(verbatim: "\(day.date.formatted(full)), \(Int(index.rounded())), \(levelLabel(index))"))
     }
 }
 
