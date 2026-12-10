@@ -12,8 +12,8 @@ android {
         applicationId = "com.dautovri.bitecurve"
         minSdk = 29
         targetSdk = 36
-        versionCode = 3
-        versionName = "1.3.0"
+        versionCode = 4
+        versionName = "1.3.1"
         // The same deployed worker the iOS app uses (backend/).
         // Closed-test builds (BITECURVE_TESTER_PRO=1) unlock Pro for everyone, so testers and Play reviewers see all content.
         buildConfigField("boolean", "TESTER_PRO", (System.getenv("BITECURVE_TESTER_PRO") == "1").toString())
