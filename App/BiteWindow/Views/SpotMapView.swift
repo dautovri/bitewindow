@@ -31,8 +31,17 @@ struct SpotMapView: View {
     @State private var selectedSpotID: UUID?
     @Environment(\.horizontalSizeClass) private var mapSizeClass
     /// Fixed distance of the Maps logo from the screen bottom. iPad: in the bottom-left corner,
-    /// beside the centred tab bar and Add button. iPhone: just above the full-width tab bar.
-    private var logoBottomMargin: CGFloat { mapSizeClass == .regular ? 20 : 100 }
+    /// beside the centred tab bar and Add button. iPhone: above the full-width tab bar and Add button.
+    private var isRegular: Bool { mapSizeClass == .regular }
+    private static let sideCardWidth: CGFloat = 420
+    @State private var mapFrame: CGRect = .zero
+    private var mapSize: CGSize { mapFrame.size }
+    @State private var mapProxy: MapProxy?
+    @State private var cameraDistance: Double = 0
+    /// Measured in the map's space: where the card starts and where the search bar and chips end.
+    @State private var cardTop: CGFloat = 0
+    @State private var topBarBottom: CGFloat = 0
+    private var logoBottomMargin: CGFloat { mapSizeClass == .regular ? 20 : 170 }
     /// The visible span, so a selected pin can be moved clear of the card.
     @State private var visibleSpan = MKCoordinateSpan(latitudeDelta: 20, longitudeDelta: 20)
     @State private var appearances = 0
@@ -61,6 +70,8 @@ struct SpotMapView: View {
 
     var body: some View {
         NavigationStack {
+            // The proxy turns screen points into map coordinates, to move a selected pin clear of the card.
+            MapReader { proxy in
             Map(position: $position, selection: $selectedSpotID) {
                 // Only once location was allowed: MapKit would otherwise ask for it by itself.
                 if locationCenter.isAuthorized { UserAnnotation() }
@@ -80,6 +91,8 @@ struct SpotMapView: View {
                 }
             }
             .mapStyle(isHybrid ? .hybrid : .standard)
+            // The map's own frame on screen: MapProxy points are relative to it.
+            .onGeometryChange(for: CGRect.self) { $0.frame(in: .global) } action: { mapFrame = $0 }
             // The Maps logo and Legal link follow the map's bottom safe area. The tab bar, the
             // keyboard and the bottom bar all change it, so the map ignores them and gets one
             // fixed bottom margin instead: the logo never moves.
@@ -98,6 +111,7 @@ struct SpotMapView: View {
             .onMapCameraChange(frequency: .continuous) { context in
                 center = context.region.center
                 visibleSpan = context.region.span
+                cameraDistance = context.camera.distance
             }
             .overlay {
                 // Hidden while a spot's card is open: adding is off then, and it would sit on the pin.
@@ -106,17 +120,19 @@ struct SpotMapView: View {
                     .allowsHitTesting(false)
                     .accessibilityHidden(true)
             }
-            // Inside the bottom inset, so the card sits above the Maps logo.
-            .overlay(alignment: .bottom) {
-                spotCard
-            }
             .safeAreaInset(edge: .top, spacing: 8) {
                 topOverlay
+                    .onGeometryChange(for: CGFloat.self) { $0.frame(in: .global).maxY } action: { topBarBottom = $0 }
             }
             // The bar keeps one fixed height, so the Maps logo and Legal link never move;
             // the spot card floats above them instead of resizing the map's safe area.
             .safeAreaInset(edge: .bottom) {
                 bottomBar
+            }
+            // Outside the bottom bar's inset: the card sits right above the tab bar, with no gap
+            // for the hidden Add button. iPad: a side panel at the left, so the map stays visible.
+            .overlay(alignment: isRegular ? .bottomLeading : .bottom) {
+                spotCard
             }
             // Again each time the tab comes forward: the Forecast tab may have saved a spot's
             // first forecast in the meantime.
@@ -125,7 +141,10 @@ struct SpotMapView: View {
             #if DEBUG
             // `-BCMapSheet YES` opens the first spot's sheet (UI checks without taps).
             .task(id: spots.count) {
-                if UserDefaults.standard.bool(forKey: "BCMapSheet"), selectedSpotID == nil { selectedSpotID = spots.first?.id }
+                guard UserDefaults.standard.bool(forKey: "BCMapSheet") else { return }
+                // After the map has settled, as a real tap would be.
+                try? await Task.sleep(for: .seconds(4))
+                if selectedSpotID == nil { selectedSpotID = spots.first?.id }
             }
             #endif
             .onChange(of: router.mapRequest, initial: true) {
@@ -179,6 +198,8 @@ struct SpotMapView: View {
             }
             .sheet(isPresented: $showPaywall) { PaywallView() }
             .sheet(item: $editingSpot, onDismiss: { appearances += 1 }) { SpotEditSheet(spot: $0) }
+                .onAppear { mapProxy = proxy }
+            }
         }
     }
 
@@ -247,7 +268,8 @@ struct SpotMapView: View {
             }
 
             // Out of the way while suggestions are open, so they sit over clear map.
-            if !spots.isEmpty && !isShowingSuggestions {
+            // On iPhone the chips step aside while a card is open, so the selected pin has room above it.
+            if !spots.isEmpty && !isShowingSuggestions && (isRegular || selectedSpotID == nil) {
                 ScrollView(.horizontal, showsIndicators: false) {
                     HStack(spacing: 8) {
                         ForEach(spots) { spot in
@@ -299,10 +321,17 @@ struct SpotMapView: View {
                 selectedSpotID = nil
             }
             .id(id)
-            .frame(maxWidth: Theme.readableWidth)
+            // Once the card has slid in and its height is known, move the pin into the space above it.
+            .onGeometryChange(for: CGFloat.self) { $0.frame(in: .global).minY } action: { cardTop = $0 }
+            .task(id: Int(cardTop)) {
+                try? await Task.sleep(for: .milliseconds(450))
+                if !Task.isCancelled, !isRegular { revealAboveCard(spot) }
+            }
+            .onDisappear { cardTop = 0 }
+            .frame(maxWidth: isRegular ? Self.sideCardWidth : Theme.readableWidth)
             .padding(.horizontal)
-            // Clear of the Maps logo and Legal link at the bottom edge of the map.
-            .padding(.bottom, 30)
+            // Clear of the Maps logo and Legal link (bottom-left on iPad; on iPhone above the Add button's place).
+            .padding(.bottom, isRegular ? 36 : 116)
             .transition(.move(edge: .bottom).combined(with: .opacity))
         }
     }
@@ -465,9 +494,30 @@ struct SpotMapView: View {
     private func revealAboveCard(_ spot: Spot) {
         // A search or sample may have just set the zoom it wants: keep that span.
         let span = position.region?.span ?? visibleSpan
-        // Put the pin about a quarter down the map: the camera centre goes that far south of it.
-        let center = CLLocationCoordinate2D(latitude: spot.latitude - span.latitudeDelta * 0.26,
-                                            longitude: spot.longitude)
+        let pin = CLLocationCoordinate2D(latitude: spot.latitude, longitude: spot.longitude)
+        let w = mapSize.width, h = mapSize.height
+        // Where the pin should end up on screen.
+        let target: CGPoint
+        if isRegular, w > Self.sideCardWidth * 1.6 {
+            // iPad: the card covers the left; the pin goes in the middle of the map to its right.
+            target = CGPoint(x: (Self.sideCardWidth + 32 + w) / 2, y: h / 2)
+        } else {
+            // iPhone: the card covers the bottom; the pin goes midway between the search bar and the card.
+            let y = (cardTop > topBarBottom && topBarBottom > 0) ? (topBarBottom + cardTop) / 2 - mapFrame.minY : h * 0.24
+            target = CGPoint(x: w / 2, y: y)
+        }
+        // MapKit's own projection (the map is Mercator, so degrees are not linear on screen):
+        // the new centre is the point that is as far from the pin as the screen centre is from the target.
+        var center = pin
+        if let proxy = mapProxy, let p = proxy.convert(pin, to: .local),
+           let c = proxy.convert(CGPoint(x: p.x + w / 2 - target.x, y: p.y + h / 2 - target.y), from: .local) {
+            center = c
+        }
+        // Same zoom (camera distance), new centre: a region would let MapKit refit the zoom.
+        if cameraDistance > 0 {
+            withAnimation(.snappy) { position = .camera(MapCamera(centerCoordinate: center, distance: cameraDistance)) }
+            return
+        }
         withAnimation(.snappy) { position = .region(MKCoordinateRegion(center: center, span: span)) }
     }
 }
