@@ -29,6 +29,8 @@ struct SpotMapView: View {
     /// Which fish the water suits right now, per spot, worked out with the indices.
     @State private var outlooks: [UUID: SpotOutlook] = [:]
     @State private var selectedSpotID: UUID?
+    /// Distance of the map's attribution from the screen bottom: clear of the tab bar and the Add button.
+    private static let logoBottomMargin: CGFloat = 170
     /// The visible span, so a selected pin can be moved clear of the card.
     @State private var visibleSpan = MKCoordinateSpan(latitudeDelta: 20, longitudeDelta: 20)
     @State private var appearances = 0
@@ -76,8 +78,11 @@ struct SpotMapView: View {
                 }
             }
             .mapStyle(isHybrid ? .hybrid : .standard)
-            // The on-screen keyboard would otherwise lift the Maps logo and Legal link.
-            .ignoresSafeArea(.keyboard)
+            // The Maps logo and Legal link follow the map's bottom safe area. The tab bar, the
+            // keyboard and the bottom bar all change it, so the map ignores them and gets one
+            // fixed bottom margin instead: the logo never moves.
+            .safeAreaPadding(.bottom, Self.logoBottomMargin)
+            .ignoresSafeArea(.all, edges: .bottom)
             .animation(.snappy, value: selectedSpotID)
             .onChange(of: selectedSpotID) {
                 guard let id = selectedSpotID, let spot = spots.first(where: { $0.id == id }) else { return }
