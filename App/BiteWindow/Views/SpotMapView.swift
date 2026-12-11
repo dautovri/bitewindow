@@ -90,9 +90,15 @@ struct SpotMapView: View {
                     .allowsHitTesting(false)
                     .accessibilityHidden(true)
             }
+            // Inside the bottom inset, so the card sits above the Maps logo.
+            .overlay(alignment: .bottom) {
+                spotCard
+            }
             .safeAreaInset(edge: .top, spacing: 8) {
                 topOverlay
             }
+            // The bar keeps one fixed height, so the Maps logo and Legal link never move;
+            // the spot card floats above them instead of resizing the map's safe area.
             .safeAreaInset(edge: .bottom) {
                 bottomBar
             }
@@ -132,8 +138,8 @@ struct SpotMapView: View {
                 indices = fresh
                 outlooks = freshOutlooks
             }
-            .navigationTitle("Map")
-            .navigationBarTitleDisplayMode(.inline)
+            // No bar: the tab already says Map, and the search sits right under the status bar.
+            .toolbar(.hidden, for: .navigationBar)
             .alert("Name this spot", isPresented: $showNamePrompt) {
                 TextField("Name", text: $newName)
                 Button("Save") { addSpot() }
@@ -259,24 +265,30 @@ struct SpotMapView: View {
     }
 
     private var bottomBar: some View {
-        VStack(spacing: 10) {
-            if let id = selectedSpotID, let spot = spots.first(where: { $0.id == id }) {
-                SpeciesNowCard(spot: spot, name: spot.name, isSalt: spot.isSalt, outlook: outlooks[id], onOpen: {
-                    router.openSpotID = id
-                    router.selectedTab = AppRouter.Tab.forecast
-                }, onEdit: { editingSpot = spot }) {
-                    selectedSpotID = nil
-                }
-                .id(id)
-                .frame(maxWidth: Theme.readableWidth)
-                .transition(.move(edge: .bottom).combined(with: .opacity))
-            } else if !(searchFocused && isShowingSuggestions) {
-                // Out of the way while a spot's card or the search suggestions are open.
-                addSpotButton
-                    .transition(.scale(scale: 0.9).combined(with: .opacity))
+        // Hidden but still laid out, so the inset (and the Maps attribution above it) never changes height.
+        addSpotButton
+            .opacity(selectedSpotID == nil && !(searchFocused && isShowingSuggestions) ? 1 : 0)
+            .allowsHitTesting(selectedSpotID == nil && !(searchFocused && isShowingSuggestions))
+            .accessibilityHidden(selectedSpotID != nil || (searchFocused && isShowingSuggestions))
+            .animation(.snappy, value: selectedSpotID)
+            .padding()
+    }
+
+    @ViewBuilder private var spotCard: some View {
+        if let id = selectedSpotID, let spot = spots.first(where: { $0.id == id }) {
+            SpeciesNowCard(spot: spot, name: spot.name, isSalt: spot.isSalt, outlook: outlooks[id], onOpen: {
+                router.openSpotID = id
+                router.selectedTab = AppRouter.Tab.forecast
+            }, onEdit: { editingSpot = spot }) {
+                selectedSpotID = nil
             }
+            .id(id)
+            .frame(maxWidth: Theme.readableWidth)
+            .padding(.horizontal)
+            // Clear of the Maps logo and Legal link at the bottom edge of the map.
+            .padding(.bottom, 30)
+            .transition(.move(edge: .bottom).combined(with: .opacity))
         }
-        .padding()
     }
 
     private var addSpotButton: some View {
