@@ -94,10 +94,35 @@ interface Head {
   description: string;
   canonical: string;
   robots?: string;
-  jsonLd?: unknown;
+  jsonLd?: Record<string, unknown>;
+  crumbs?: Array<[string, string]>;
+  faq?: Array<[string, string]>;
+}
+
+const OG_IMAGE = `${SITE}/bitecurve/img/og.jpg`;
+
+function graph(head: Head): unknown {
+  const nodes: Array<Record<string, unknown>> = [];
+  if (head.jsonLd) nodes.push(head.jsonLd);
+  if (head.crumbs?.length) {
+    const trail: Array<[string, string]> = [["Apps by Ruslan Dautov", "/"], ...head.crumbs];
+    nodes.push({ "@type": "BreadcrumbList", itemListElement: trail.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: SITE + path })) });
+  }
+  if (head.faq?.length) nodes.push({ "@type": "FAQPage", mainEntity: head.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) });
+  if (!nodes.length) return null;
+  return { "@context": "https://schema.org", "@graph": nodes.map(({ ["@context"]: _c, ...rest }) => rest) };
+}
+
+export function crumbsHtml(crumbs: Array<[string, string]>): string {
+  return `<nav class="crumbs" aria-label="Breadcrumb"><ol>${crumbs.map(([name, path], i) => i === crumbs.length - 1 ? `<li aria-current="page">${esc(name)}</li>` : `<li><a href="${esc(path)}">${esc(name)}</a></li>`).join("")}</ol></nav>`;
+}
+
+export function faqHtml(faq: Array<[string, string]>): string {
+  return faq.length ? `<h2>Questions and answers</h2>\n<div class="faq">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}</div>` : "";
 }
 
 function page(head: Head, body: string): string {
+  const ld = graph(head);
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -112,9 +137,12 @@ ${head.robots ? `<meta name="robots" content="${esc(head.robots)}">\n` : ""}<met
 <meta property="og:title" content="${esc(head.title)}">
 <meta property="og:description" content="${esc(head.description)}">
 <meta property="og:url" content="${esc(head.canonical)}">
+<meta property="og:site_name" content="Apps by Ruslan Dautov">
+<meta property="og:image" content="${OG_IMAGE}">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/guides.css">
 <link rel="stylesheet" href="/bitecurve/fishing/forecast.css">
-${head.jsonLd ? `<script type="application/ld+json">${JSON.stringify(head.jsonLd).replace(/</g, "\\u003c")}</script>\n` : ""}<script src="/consent.js" defer></script>
+${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>\n` : ""}<script src="/consent.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -235,7 +263,9 @@ ${dayTable(w, d, page, d.date === today)}
   const nearby = WATERS.filter((o) => o.state === w.state && o !== w && o.kind === w.kind).slice(0, 12);
   const otherKind = WATERS.filter((o) => o.state === w.state && o.kind !== w.kind).slice(0, 6);
 
-  const body = `<header class="hero">
+  const faq = waterFaq(w, days, today, now);
+  const body = `${crumbsHtml(waterCrumbs(w))}
+<header class="hero">
 <p class="eyebrow">Fishing forecast · ${esc(state)}</p>
 <h1>${esc(w.name)} fishing forecast</h1>
 <p class="lede">The best times to fish ${esc(w.name)} today and tomorrow for ${esc(target)}, worked out from the ${factors}. ${esc(updated)} Times are local (${esc(zoneName(tz, now))}).</p>
@@ -256,13 +286,37 @@ ${w.kind === "coast" ? "<li><strong>Tide:</strong> moving water fishes better th
 ${nearby.length ? `<h2>More ${w.kind === "coast" ? "coastal spots" : "lakes"} in ${esc(state)}</h2>
 <ul class="links">${nearby.map((o) => `<li><a href="${pathOf(o)}">${esc(o.name)}</a></li>`).join("")}</ul>` : ""}
 ${otherKind.length ? `<p>${w.kind === "coast" ? "Lakes" : "Coastal spots"} in ${esc(state)}: ${otherKind.map((o) => `<a href="${pathOf(o)}">${esc(o.name)}</a>`).join(", ")}.</p>` : ""}
+${faqHtml(faq)}
 ${attribution(page)}`;
 
   const canonical = SITE + pathOf(w);
-  return page_(w, canonical, body, days.length > 0);
+  return page_(w, canonical, body, days.length > 0, faq);
 }
 
-function page_(w: Water, canonical: string, body: string, indexable: boolean): string {
+function waterCrumbs(w: Water): Array<[string, string]> {
+  return [["Fishing forecasts", "/bitecurve/fishing/"], [STATE_NAMES[w.state] ?? w.state, `/bitecurve/fishing/${w.state.toLowerCase()}/`], [w.name, pathOf(w)]];
+}
+
+/** Questions people search, answered from this page's own forecast. */
+export function waterFaq(w: Water, days: DayOut[], today: string, now: number): Array<[string, string]> {
+  const tz = w.tz;
+  const faq: Array<[string, string]> = [];
+  const d0 = days.find((d) => d.date === today);
+  if (d0) {
+    const best = d0.species.map((s) => ({ name: DISPLAY_NAME[s.species], win: s.windows[0] })).filter((x) => x.win).sort((a, b) => b.win.index - a.win.index)[0];
+    if (best) faq.push([`What is the best time to fish ${w.name} today?`,
+      `The strongest two-hour window today is ${clock(tz, best.win.start)}–${clock(tz, best.win.end)} for ${best.name.toLowerCase()}, with a bite index of ${Math.round(best.win.index)} (${biteLabel(best.win.index).label.toLowerCase()}; 50 is an average day).`]);
+    if (d0.tides && d0.tides.length) faq.push([`When are the tides at ${w.name} today?`,
+      d0.tides.map((x) => `${x.isHigh ? "High" : "Low"} tide at ${clock(tz, x.time)} (${feet(x.heightM)} ft)`).join(", ") + "."]);
+    faq.push([`What are the solunar times at ${w.name} today?`,
+      `Major times: ${list(tz, d0.majors)}. Minor times: ${list(tz, d0.minors)}. Moon: ${moonPhaseName(d0.moonPhase).toLowerCase()}, ${Math.round(d0.moonIllumination * 100)}% lit.`]);
+  }
+  void now;
+  faq.push(["How is the bite index worked out?", "From light (sunrise, sunset, cloud), barometric pressure trend, wind, solunar periods" + (w.kind === "coast" ? " and tidal movement" : " and estimated water temperature") + ". It runs from 0 to 100; 50 is an average day. A high number means conditions favour feeding, not that you will catch fish."]);
+  return faq;
+}
+
+function page_(w: Water, canonical: string, body: string, indexable: boolean, faq: Array<[string, string]> = []): string {
   const state = STATE_NAMES[w.state] ?? w.state;
   return page(
     {
@@ -278,6 +332,8 @@ function page_(w: Water, canonical: string, body: string, indexable: boolean): s
         about: { "@type": w.kind === "coast" ? "Place" : "LakeBodyOfWater", name: w.name, geo: { "@type": "GeoCoordinates", latitude: w.lat, longitude: w.lon } },
         isPartOf: { "@type": "WebSite", name: "Apps by Ruslan Dautov", url: SITE + "/" },
       },
+      crumbs: waterCrumbs(w),
+      faq,
     },
     body,
   );
@@ -313,7 +369,9 @@ ${coasts.length ? `<h3>Coast and tides</h3><ul class="links">${li(coasts)}</ul>`
   const name = statePick ? STATE_NAMES[statePick.toUpperCase()] ?? statePick.toUpperCase() : null;
   const title = name ? `${name} Fishing Forecast: Best Times Today by Lake and Coast` : "Fishing Forecast by Lake and Coast: Best Times Today";
   const path = statePick ? `/bitecurve/fishing/${statePick}/` : "/bitecurve/fishing/";
-  const body = `<header class="hero">
+  const crumbs: Array<[string, string]> = name ? [["Fishing forecasts", "/bitecurve/fishing/"], [name, path]] : [["Fishing forecasts", "/bitecurve/fishing/"]];
+  const body = `${crumbsHtml(crumbs)}
+<header class="hero">
 <p class="eyebrow">Fishing forecasts${name ? ` · ${esc(name)}` : ""}</p>
 <h1>${name ? `${esc(name)} fishing forecast` : "Fishing forecast: best times today"}</h1>
 <p class="lede">The best two-hour fishing windows for today and tomorrow, with solunar times, sunrise and sunset, wind and pressure${name ? "" : ", for lakes and coasts across the southern United States"}. Updated twice a day.</p>
@@ -321,7 +379,8 @@ ${coasts.length ? `<h3>Coast and tides</h3><ul class="links">${li(coasts)}</ul>`
 ${blocks}
 ${appCta("Your own spots, with the hourly bite curve")}
 ${attribution(null)}`;
-  return page({ title, description: `${title}. Bite windows, solunar times, tides and weather, updated twice a day.`, canonical: SITE + path }, body);
+  return page({ title, description: `${title}. Bite windows, solunar times, tides and weather, updated twice a day.`, canonical: SITE + path, crumbs,
+    jsonLd: { "@type": "CollectionPage", name: title, url: SITE + path, isPartOf: { "@type": "WebSite", name: "Apps by Ruslan Dautov", url: SITE + "/" } } }, body);
 }
 
 export function sitemap(live: Set<string>): string {
@@ -349,6 +408,12 @@ export const CSS = `.day{margin-top:1.5rem}
 @media (min-width:700px){.links{columns:3}}
 .attribution{margin-top:3rem;border-top:1px solid var(--line);padding-top:1rem}
 .wk-mark img{vertical-align:middle;height:18px;width:auto}
+.crumbs ol{list-style:none;padding:0;margin:1.2rem 0 0;display:flex;flex-wrap:wrap;gap:.3rem;font-size:.85rem;color:var(--muted)}
+.crumbs li{margin:0}
+.crumbs li+li::before{content:"›";margin-right:.3rem}
+.faq details{background:var(--card);border-radius:14px;padding:.8rem 1rem;margin:0 0 .5rem}
+.faq summary{cursor:pointer;font-weight:600}
+.faq p{margin:.5rem 0 0;color:var(--muted)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 th[scope=row]{white-space:normal;width:38%}
 `;
