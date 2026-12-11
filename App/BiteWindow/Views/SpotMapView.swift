@@ -38,10 +38,9 @@ struct SpotMapView: View {
     private var mapSize: CGSize { mapFrame.size }
     @State private var mapProxy: MapProxy?
     @State private var cameraDistance: Double = 0
-    /// Measured in the map's space: where the card starts and where the search bar and chips end.
-    @State private var cardTop: CGFloat = 0
+    /// Where the search bar (and chips) end on screen.
     @State private var topBarBottom: CGFloat = 0
-    private var logoBottomMargin: CGFloat { mapSizeClass == .regular ? 20 : 170 }
+    private var logoBottomMargin: CGFloat { mapSizeClass == .regular ? 20 : 200 }
     /// The visible span, so a selected pin can be moved clear of the card.
     @State private var visibleSpan = MKCoordinateSpan(latitudeDelta: 20, longitudeDelta: 20)
     @State private var appearances = 0
@@ -197,7 +196,7 @@ struct SpotMapView: View {
                 Text("Allow location in Settings to centre the map on where you are. The app works without it.")
             }
             .sheet(isPresented: $showPaywall) { PaywallView() }
-            .sheet(item: $editingSpot, onDismiss: { appearances += 1 }) { SpotEditSheet(spot: $0) }
+            .sheet(item: phoneSheetSpot) { phoneSheet($0) }
                 .onAppear { mapProxy = proxy }
             }
         }
@@ -312,29 +311,52 @@ struct SpotMapView: View {
             .padding()
     }
 
+    /// iPad: a panel at the bottom-left of the map (as Apple Maps on iPad).
     @ViewBuilder private var spotCard: some View {
-        if let id = selectedSpotID, let spot = spots.first(where: { $0.id == id }) {
-            SpeciesNowCard(spot: spot, name: spot.name, isSalt: spot.isSalt, outlook: outlooks[id], onOpen: {
-                router.openSpotID = id
-                router.selectedTab = AppRouter.Tab.forecast
-            }, onEdit: { editingSpot = spot }) {
-                selectedSpotID = nil
-            }
-            .id(id)
-            // Once the card has slid in and its height is known, move the pin into the space above it.
-            .onGeometryChange(for: CGFloat.self) { $0.frame(in: .global).minY } action: { cardTop = $0 }
-            .task(id: Int(cardTop)) {
-                try? await Task.sleep(for: .milliseconds(450))
-                if !Task.isCancelled, !isRegular { revealAboveCard(spot) }
-            }
-            .onDisappear { cardTop = 0 }
-            .frame(maxWidth: isRegular ? Self.sideCardWidth : Theme.readableWidth)
-            .padding(.horizontal)
-            // Clear of the Maps logo and Legal link (bottom-left on iPad; on iPhone above the Add button's place).
-            .padding(.bottom, isRegular ? 36 : 116)
-            .transition(.move(edge: .bottom).combined(with: .opacity))
+        if isRegular, let id = selectedSpotID, let spot = spots.first(where: { $0.id == id }) {
+            spotCardContent(spot, chrome: true)
+                .id(id)
+                .frame(maxWidth: Self.sideCardWidth)
+                .padding(.horizontal)
+                // Clear of the Maps logo and Legal link in the bottom-left corner.
+                .padding(.bottom, 36)
+                .transition(.move(edge: .bottom).combined(with: .opacity))
         }
     }
+
+    private func spotCardContent(_ spot: Spot, chrome: Bool) -> some View {
+        SpeciesNowCard(spot: spot, name: spot.name, isSalt: spot.isSalt, outlook: outlooks[spot.id], onOpen: {
+            selectedSpotID = nil
+            router.openSpotID = spot.id
+            router.selectedTab = AppRouter.Tab.forecast
+        }, onEdit: { editingSpot = spot }, chrome: chrome) {
+            selectedSpotID = nil
+        }
+        // From the card itself, so it also opens over the iPhone sheet.
+        .sheet(item: $editingSpot, onDismiss: { appearances += 1 }) { SpotEditSheet(spot: $0) }
+    }
+
+    /// iPhone: the system sheet, as Apple Maps shows a place. Small, medium and full heights;
+    /// the map stays usable behind the small and medium ones.
+    private var phoneSheetSpot: Binding<Spot?> {
+        Binding(get: { isRegular ? nil : spots.first { $0.id == selectedSpotID } },
+                set: { if $0 == nil, !isRegular { selectedSpotID = nil } })
+    }
+
+    private func phoneSheet(_ spot: Spot) -> some View {
+        ScrollView {
+            spotCardContent(spot, chrome: false)
+                .padding(.horizontal, 20)
+                .padding(.top, 20)
+        }
+        .scrollBounceBehavior(.basedOnSize)
+        .presentationDetents([.height(Self.peekHeight), .medium, .large])
+        .presentationBackgroundInteraction(.enabled(upThrough: .medium))
+        .presentationDragIndicator(.visible)
+    }
+
+    /// The sheet's smallest height: name, score and best window; the Maps logo stays above it.
+    private static let peekHeight: CGFloat = 150
 
     private var addSpotButton: some View {
         Button {
@@ -495,22 +517,24 @@ struct SpotMapView: View {
         // A search or sample may have just set the zoom it wants: keep that span.
         let span = position.region?.span ?? visibleSpan
         let pin = CLLocationCoordinate2D(latitude: spot.latitude, longitude: spot.longitude)
-        let w = mapSize.width, h = mapSize.height
-        // Where the pin should end up on screen.
+        let frame = mapFrame
+        // Where the pin should end up, in screen points.
         let target: CGPoint
-        if isRegular, w > Self.sideCardWidth * 1.6 {
-            // iPad: the card covers the left; the pin goes in the middle of the map to its right.
-            target = CGPoint(x: (Self.sideCardWidth + 32 + w) / 2, y: h / 2)
+        if isRegular, frame.width > Self.sideCardWidth * 1.6 {
+            // iPad: the panel covers the left; the pin goes in the middle of the map to its right.
+            target = CGPoint(x: frame.minX + (Self.sideCardWidth + 32 + frame.width) / 2, y: frame.midY)
         } else {
-            // iPhone: the card covers the bottom; the pin goes midway between the search bar and the card.
-            let y = (cardTop > topBarBottom && topBarBottom > 0) ? (topBarBottom + cardTop) / 2 - mapFrame.minY : h * 0.24
-            target = CGPoint(x: w / 2, y: y)
+            // iPhone: between the search bar and the small sheet.
+            // The map's layout frame ends at the fixed logo margin; the map itself reaches the screen bottom.
+            let screenBottom = frame.maxY + logoBottomMargin
+            target = CGPoint(x: frame.midX, y: (max(topBarBottom, frame.minY) + screenBottom - Self.peekHeight) / 2)
         }
         // MapKit's own projection (the map is Mercator, so degrees are not linear on screen):
-        // the new centre is the point that is as far from the pin as the screen centre is from the target.
+        // the new centre is as far from the pin as the screen centre is from the target.
         var center = pin
-        if let proxy = mapProxy, let p = proxy.convert(pin, to: .local),
-           let c = proxy.convert(CGPoint(x: p.x + w / 2 - target.x, y: p.y + h / 2 - target.y), from: .local) {
+        if let proxy = mapProxy, let now = self.center, let p = proxy.convert(pin, to: .global),
+           let mid = proxy.convert(now, to: .global),
+           let c = proxy.convert(CGPoint(x: p.x + mid.x - target.x, y: p.y + mid.y - target.y), from: .global) {
             center = c
         }
         // Same zoom (camera distance), new centre: a region would let MapKit refit the zoom.
@@ -812,6 +836,8 @@ private struct SpeciesNowCard: View {
     let outlook: SpotOutlook?
     var onOpen: (() -> Void)? = nil
     var onEdit: (() -> Void)? = nil
+    /// Off inside a system sheet, which draws its own (Liquid Glass) background.
+    var chrome = true
     let onClose: () -> Void
 
     var body: some View {
@@ -901,7 +927,7 @@ private struct SpeciesNowCard: View {
                 message("Open this spot on the Spots tab to download weather.")
             }
         }
-        .card(padding: 14)
+        .modifier(SpotCardChrome(on: chrome))
         .task(id: lastPrefetch) {
             await SpotSnapshot.load(spot) { snapshot = $0; loaded = true }
             loaded = true
@@ -1078,5 +1104,14 @@ private final class PlaceSearchCompleter: NSObject, @MainActor MKLocalSearchComp
 
     func completer(_ completer: MKLocalSearchCompleter, didFailWithError error: any Error) {
         results = []
+    }
+}
+
+
+/// The card's own white panel, or none inside a system sheet.
+private struct SpotCardChrome: ViewModifier {
+    let on: Bool
+    func body(content: Content) -> some View {
+        if on { content.card(padding: 14) } else { content.frame(maxWidth: .infinity, alignment: .leading) }
     }
 }
