@@ -29,8 +29,10 @@ struct SpotMapView: View {
     /// Which fish the water suits right now, per spot, worked out with the indices.
     @State private var outlooks: [UUID: SpotOutlook] = [:]
     @State private var selectedSpotID: UUID?
-    /// Distance of the map's attribution from the screen bottom: clear of the tab bar and the Add button.
-    private static let logoBottomMargin: CGFloat = 170
+    @Environment(\.horizontalSizeClass) private var mapSizeClass
+    /// Fixed distance of the Maps logo from the screen bottom. iPad: in the bottom-left corner,
+    /// beside the centred tab bar and Add button. iPhone: just above the full-width tab bar.
+    private var logoBottomMargin: CGFloat { mapSizeClass == .regular ? 20 : 100 }
     /// The visible span, so a selected pin can be moved clear of the card.
     @State private var visibleSpan = MKCoordinateSpan(latitudeDelta: 20, longitudeDelta: 20)
     @State private var appearances = 0
@@ -81,7 +83,7 @@ struct SpotMapView: View {
             // The Maps logo and Legal link follow the map's bottom safe area. The tab bar, the
             // keyboard and the bottom bar all change it, so the map ignores them and gets one
             // fixed bottom margin instead: the logo never moves.
-            .safeAreaPadding(.bottom, Self.logoBottomMargin)
+            .safeAreaPadding(.bottom, logoBottomMargin)
             .ignoresSafeArea(.all, edges: .bottom)
             .animation(.snappy, value: selectedSpotID)
             .onChange(of: selectedSpotID) {
