@@ -170,6 +170,8 @@ struct RootView: View {
     @State private var showWelcome = false
     @Environment(\.modelContext) private var modelContext
     @Environment(\.scenePhase) private var scenePhase
+    /// The window's real width class: the tab bar is forced compact, the screens are not.
+    @Environment(\.horizontalSizeClass) private var sizeClass
     @Environment(\.openURL) private var openURL
     @AppStorage(PressureSampler.enabledKey) private var livePressure = false
     @AppStorage(ForecastService.lastPrefetchKey) private var lastPrefetch = 0.0
@@ -178,15 +180,21 @@ struct RootView: View {
         @Bindable var router = router
         TabView(selection: $router.selectedTab) {
             SpotMapView()
+                .environment(\.horizontalSizeClass, sizeClass)
                 .tabItem { Label("Map", systemImage: "map") }
                 .tag(AppRouter.Tab.map)
             SpotsView(onAddSpot: { router.selectedTab = AppRouter.Tab.map })
+                .environment(\.horizontalSizeClass, sizeClass)
                 .tabItem { Label("Spots", systemImage: "list.bullet") }
                 .tag(AppRouter.Tab.forecast)
             LogView()
+                .environment(\.horizontalSizeClass, sizeClass)
                 .tabItem { Label("Journal", systemImage: "book") }
                 .tag(AppRouter.Tab.log)
         }
+        // Compact here puts Map / Spots / Journal at the bottom on iPad too, as on iPhone,
+        // instead of the iPad's tab bar at the top.
+        .environment(\.horizontalSizeClass, .compact)
         // Settings are not a tab: the gear on each tab opens them here.
         .sheet(isPresented: $router.showSettings) { SettingsView() }
         .tint(Theme.accent)

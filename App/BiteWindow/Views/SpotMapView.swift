@@ -29,6 +29,8 @@ struct SpotMapView: View {
     /// Which fish the water suits right now, per spot, worked out with the indices.
     @State private var outlooks: [UUID: SpotOutlook] = [:]
     @State private var selectedSpotID: UUID?
+    /// The visible span, so a selected pin can be moved clear of the card.
+    @State private var visibleSpan = MKCoordinateSpan(latitudeDelta: 20, longitudeDelta: 20)
     @State private var appearances = 0
     @State private var searchCompleter = PlaceSearchCompleter()
     @State private var locationCenter = LocationCenter()
@@ -74,14 +76,21 @@ struct SpotMapView: View {
                 }
             }
             .mapStyle(isHybrid ? .hybrid : .standard)
+            // The on-screen keyboard would otherwise lift the Maps logo and Legal link.
+            .ignoresSafeArea(.keyboard)
             .animation(.snappy, value: selectedSpotID)
-            .onChange(of: selectedSpotID) { if selectedSpotID != nil { searchFocused = false } }
+            .onChange(of: selectedSpotID) {
+                guard let id = selectedSpotID, let spot = spots.first(where: { $0.id == id }) else { return }
+                searchFocused = false
+                revealAboveCard(spot)
+            }
             .mapControls {
                 MapCompass()
                 MapScaleView()
             }
             .onMapCameraChange(frequency: .continuous) { context in
                 center = context.region.center
+                visibleSpan = context.region.span
             }
             .overlay {
                 // Hidden while a spot's card is open: adding is off then, and it would sit on the pin.
@@ -442,6 +451,17 @@ struct SpotMapView: View {
         // Stay on the map: the new spot's card opens and fills in as its forecast arrives,
         // rather than the screen switching to another tab.
         withAnimation { selectedSpotID = spot.id }
+    }
+
+    /// Pans the map so the selected pin sits in the band between the search bar and the card,
+    /// instead of under the card. Keeps the zoom level.
+    private func revealAboveCard(_ spot: Spot) {
+        // A search or sample may have just set the zoom it wants: keep that span.
+        let span = position.region?.span ?? visibleSpan
+        // Put the pin about a quarter down the map: the camera centre goes that far south of it.
+        let center = CLLocationCoordinate2D(latitude: spot.latitude - span.latitudeDelta * 0.26,
+                                            longitude: spot.longitude)
+        withAnimation(.snappy) { position = .region(MKCoordinateRegion(center: center, span: span)) }
     }
 }
 
