@@ -1,0 +1,38 @@
+{
+  "id": "smallmouthBass",
+  "summary": "A hard-fighting bass of cool, clear North American lakes and rivers. Known for leaps and strong runs on light tackle.",
+  "identify": "Bronze to brown body with dark vertical bars or blotches. Red eye in many fish. Upper jaw ends below the eye, not past it. Shallow notch between the spiny and soft dorsal fins.",
+  "lookAlikes": [
+    {
+      "id": "largemouthBass",
+      "tell": "Largemouth has a dark side stripe and a jaw past the eye; smallmouth is bronze with bars and a jaw ending below the eye."
+    }
+  ],
+  "where": "Rocky and gravel lakes and clear rivers with current. Points, boulders, gravel flats, ledges and current breaks. Moves shallow in spring and deeper rock structure in summer.",
+  "when": "Spawns in spring at about 15 to 18 C on gravel nests. Active from spring to autumn, with good autumn feeding. Low light and windy days help in clear water.",
+  "baits": [
+    "Crayfish",
+    "Hellgrammites",
+    "Live minnows",
+    "Leeches",
+    "Nightcrawlers"
+  ],
+  "lures": [
+    "Tube jigs",
+    "Ned rigs",
+    "Drop-shot plastics",
+    "Jerkbaits",
+    "Crankbaits",
+    "Hair jigs"
+  ],
+  "tactics": "Drag a tube or Ned rig slowly over rocks and gravel, imitating a crayfish. In rivers, cast a small crankbait across current breaks behind boulders.",
+  "lengthCm": {
+    "typical": [
+      25,
+      45
+    ],
+    "max": 69
+  },
+  "eating": "Good firm white meat. Many anglers release smallmouth, especially big fish.",
+  "care": "Some waters restrict harvest during spawning or are catch and release. Keep nest-guarding fish near their nest when released."
+}

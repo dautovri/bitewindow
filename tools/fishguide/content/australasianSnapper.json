@@ -1,0 +1,32 @@
+{
+  "id": "australasianSnapper",
+  "summary": "A pink reef fish of southern Australia and New Zealand, often just called snapper. A top target for boat and land-based anglers and highly valued for the table.",
+  "identify": "Deep pink to coppery body with many small bright blue spots on the upper half, fading with size. Large old fish develop a bump on the forehead and fleshy nose. Strong canine teeth, single spiny dorsal fin.",
+  "lookAlikes": [],
+  "where": "Coastal reefs, rubble and gravel patches, sand edges near reef, and large bays such as Port Phillip, usually 5 to 80 m. Smaller fish in estuaries and harbours; big fish around rock walls and deep reef.",
+  "when": "Spawns mostly in spring and summer (southern hemisphere), drawing big fish into bays. Feeds best around dawn, dusk, at night and at the change of tide, especially after a blow stirs up the water.",
+  "baits": [
+    "Pilchard",
+    "Squid",
+    "Salted tuna",
+    "Prawn",
+    "Fish fillet",
+    "Crab"
+  ],
+  "lures": [
+    "Soft plastic jerk shad",
+    "Micro jig",
+    "Blade or vibe",
+    "Slow-pitch jig"
+  ],
+  "tactics": "Anchor up-current of reef, berley and float an unweighted pilchard back down the trail. Or hop soft plastics on light jig heads over reef and sand edges, letting them sink slowly.",
+  "lengthCm": {
+    "typical": [
+      30,
+      60
+    ],
+    "max": 130
+  },
+  "eating": "Excellent white flesh, best from fish of moderate size. Bleed and ice.",
+  "care": "Size and bag limits apply and some areas close fishing during spawning. Big fish are old breeders and survive release well from shallow water."
+}

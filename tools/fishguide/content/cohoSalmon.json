@@ -1,0 +1,40 @@
+{
+  "id": "cohoSalmon",
+  "summary": "A Pacific salmon also called silver salmon. Anadromous, with stocked populations in the Great Lakes. Known for aerial fights and readily taking lures.",
+  "identify": "Metallic blue back, bright silver sides, small black spots on the back and on the upper lobe of the tail only. White gums at the base of the teeth. Spawning males turn red with a hooked jaw.",
+  "lookAlikes": [
+    {
+      "id": "chinookSalmon",
+      "tell": "Coho have white gums and spots only on the upper tail lobe; chinook have black gums and spots on the whole tail."
+    },
+    {
+      "id": "rainbowTrout",
+      "tell": "Rainbows have a pink band and spots right across the tail; silver coho lack the pink band."
+    }
+  ],
+  "where": "Near the surface over deeper water at sea, along tide lines and around bait schools. In lakes it roams open water following temperature breaks. In rivers it holds in slow pools, sloughs and near woody cover.",
+  "when": "Enters rivers from late summer into winter and spawns in autumn and early winter, then dies. Fish are near the surface early in the day. Rain that raises rivers often brings fresh fish in.",
+  "baits": [
+    "Cured salmon roe",
+    "Herring strip",
+    "Anchovy",
+    "Shrimp"
+  ],
+  "lures": [
+    "Inline spinner",
+    "Spoon",
+    "Flasher and hoochie",
+    "Twitching jig",
+    "Streamer fly"
+  ],
+  "tactics": "Troll fast near the surface with spoons or bait behind a flasher. In rivers, cast spinners or twitch jigs through slow pools and retrieve steadily.",
+  "lengthCm": {
+    "typical": [
+      50,
+      75
+    ],
+    "max": 105
+  },
+  "eating": "Very good, mild red flesh. Bleed and chill quickly. Check local contaminant advice for Great Lakes fish.",
+  "care": "Wild and hatchery fish can have different rules, often based on whether the adipose fin is clipped. Seasons and retention change from year to year."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "northernPike",
+  "summary": "A long-bodied predator found across northern North America and Europe. Aggressive strikes and size make it a top target for lure anglers.",
+  "identify": "Long body with the dorsal fin set far back. Duck-bill snout full of sharp teeth. Green to olive with rows of light bean-shaped spots. Cheek fully scaled, gill cover scaled only on the upper half.",
+  "lookAlikes": [
+    {
+      "id": "muskellunge",
+      "tell": "Muskie has dark marks on a light body and no scales on the lower cheek; pike has light spots on a dark body."
+    }
+  ],
+  "where": "Weedy bays, reed edges, slow river stretches and drop-offs in lakes. Small pike hold in weeds; big pike move to deeper, cooler water in summer and patrol edges near bait fish schools.",
+  "when": "Spawns in early spring in flooded shallows soon after ice-out. Feeds well in cool water, so spring, autumn and winter are prime; in summer fish early or deep. Active through the day, often best in low light.",
+  "baits": [
+    "Dead roach or herring",
+    "Smelt",
+    "Live bait fish",
+    "Sardine"
+  ],
+  "lures": [
+    "Spoons",
+    "Spinnerbaits",
+    "Large soft swimbaits",
+    "Jerkbaits",
+    "Inline spinners",
+    "Pike streamers"
+  ],
+  "tactics": "Cast spoons or jerkbaits along weed edges and over sunken weed tops, varying speed. In winter, fish a deadbait on the bottom near drop-offs. Always use a wire or heavy leader.",
+  "lengthCm": {
+    "typical": [
+      50,
+      90
+    ],
+    "max": 150
+  },
+  "eating": "Tasty white meat with many Y-shaped bones; smaller pike are best for the table. Release large females.",
+  "care": "Closed seasons in spring are common, especially in Europe. Use a wire leader, long pliers and a large net; unhook quickly and support the body."
+}

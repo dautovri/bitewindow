@@ -1,0 +1,1797 @@
+{
+ "species": {
+  "largemouthBass": {
+   "name": "Bass wielkogębowy",
+   "summary": "Najpopularniejsza sportowa ryba słodkowodna Ameryki Północnej, wsiedlana także w części Europy. Mocno atakuje przynęty, trzyma się osłon i dobrze holuje.",
+   "identify": "Grzbiet od zielonego do oliwkowego, jasny brzuch, przerywany ciemny pas wzdłuż boku. Duży pysk: górna szczęka sięga za tylną krawędź oka. Głębokie wcięcie prawie rozdziela płetwę grzbietową kolczastą i miękką.",
+   "where": "Ciepłe, zarośnięte jeziora, stawy i wolno płynące rzeki. Szukaj wzdłuż krawędzi roślin, liści grążeli, zatopionych drzew, pomostów i spadów dna. Płytko wiosną, na głębszych krawędziach i w cieniu w środku lata, jesienią z powrotem na płycizny.",
+   "when": "Trze się wiosną, gdy woda ma około 15 do 20 °C, pilnując gniazd w płytkiej wodzie. Najaktywniejszy w ciepłych miesiącach; latem najlepszy jest świt, zmierzch i pochmurne dni. Zwalnia poniżej około 10 °C.",
+   "tactics": "Wrzucaj obciążoną gumę lub jig w luki w osłonach i pozwól jej opaść, obserwując żyłkę w poszukiwaniu szarpnięcia. Przy słabym świetle prowadź powoli przynętę powierzchniową nad łanami roślin, z przerwami.",
+   "eating": "Dobre, delikatne białe mięso z mniejszych ryb. Większe bassy lepiej wypuszczać. Stosuj się do lokalnych ostrzeżeń o rtęci w rybach jeziorowych.",
+   "care": "W niektórych miejscach łowienie lub zatrzymywanie bassów w okresie tarła jest ograniczone. Tam, gdzie gatunek jest introdukowany, mogą obowiązywać zasady dotyczące przenoszenia lub wypuszczania.",
+   "baits": [
+    "Żywe płotki",
+    "Dendrobeny",
+    "Raki",
+    "Żaby",
+    "Małe sunfishe"
+   ],
+   "lures": [
+    "Gumowe robaki",
+    "Spinnerbaity",
+    "Crankbaity",
+    "Powierzchniowe żaby",
+    "Jigi",
+    "Popery"
+   ],
+   "lookAlikes": {
+    "smallmouthBass": "Bass małogębowy jest brązowy z pionowymi pręgami, a jego szczęka kończy się pod okiem; wielkogębowy ma pas na boku, a szczęka sięga za oko."
+   }
+  },
+  "walleye": {
+   "name": "Sandacz amerykański",
+   "summary": "Duży północnoamerykański okoń, ceniony za smak. Żeruje głównie przy słabym świetle, więc wędkowanie wieczorem i w nocy się opłaca.",
+   "identify": "Długie, obłe ciało, od oliwkowego do złotego, z ciemnymi plamami na grzbiecie. Duże, szkliste oczy odbijające światło. Ostre zęby. Ciemna plama z tyłu płetwy grzbietowej kolczastej i biała końcówka dolnego płata ogona.",
+   "where": "Duże jeziora, zbiorniki zaporowe i rzeki. Żwirowe i kamienne rafy, cyple, krawędzie roślin i miejsca załamania nurtu poniżej zapór. Płytko o zmierzchu i w nocy, głębiej w jasne dni i w środku lata.",
+   "when": "Trze się wczesną wiosną, tuż po zejściu lodu, na żwirze i kamieniach w płytkiej wodzie lub w rzekach. Najlepszy wiosną i jesienią. Żeruje najchętniej o świcie, o zmierzchu, w nocy oraz w wietrzne i pochmurne dni, gdy światła jest mało.",
+   "tactics": "Powoli ciągnij po dnie jig z małą rybką na kamienistych cyplach. Wieczorem trolinguj lub rzucaj płytko schodzące crankbaity wzdłuż krawędzi raf i wiatrem smaganych brzegów.",
+   "eating": "Jedna z najlepszych ryb słodkowodnych na stół: mięso zwarte, białe i delikatne. Sprawdź lokalne ostrzeżenia o rtęci w dużych rybach.",
+   "care": "Często obowiązują zakazy w okresie tarła i limity wymiaru. Uważaj na ostre zęby i pokrywy skrzelowe przy wyjmowaniu haczyka.",
+   "baits": [
+    "Dendrobeny",
+    "Żywe rybki",
+    "Pijawki",
+    "Paski ryby"
+   ],
+   "lures": [
+    "Jig z rybką",
+    "Jig z gumą",
+    "Crankbaity",
+    "Blade baity",
+    "Zestawy ze spinnerem"
+   ],
+   "lookAlikes": {
+    "zander": "Sandacz to jego europejski krewny: nie ma białej końcówki dolnego płata ogona ani ciemnej plamy z tyłu pierwszej płetwy grzbietowej.",
+    "yellowPerch": "Okoń żółty ma wyższe ciało z wyraźnymi pionowymi pręgami, mały pysk i nie ma kłów."
+   }
+  },
+  "northernPike": {
+   "name": "Szczupak",
+   "summary": "Długi drapieżnik spotykany w północnej Ameryce Północnej i w Europie. Agresywne ataki i rozmiary czynią go jednym z głównych celów dla spinningistów.",
+   "identify": "Długie ciało z płetwą grzbietową umieszczoną daleko z tyłu. Pysk jak kaczy dziób pełen ostrych zębów. Od zielonego do oliwkowego, w rzędach jasnych plam w kształcie fasoli. Policzek całkowicie pokryty łuskami, pokrywa skrzelowa łuskowana tylko w górnej połowie.",
+   "where": "Zarośnięte zatoki, krawędzie trzcin, wolne odcinki rzek i spady dna w jeziorach. Małe szczupaki trzymają się roślin; duże latem przenoszą się na głębszą, chłodniejszą wodę i patrolują krawędzie przy ławicach drobnicy.",
+   "when": "Trze się wczesną wiosną na zalanych płyciznach, tuż po zejściu lodu. Dobrze żeruje w chłodnej wodzie, więc wiosna, jesień i zima to najlepszy czas; latem łów wcześnie rano lub głęboko. Aktywny w ciągu dnia, często najlepszy przy słabym świetle.",
+   "tactics": "Rzucaj błystki lub jerkbaity wzdłuż krawędzi roślin i nad czubkami zatopionych roślin, zmieniając tempo. Zimą połóż martwą rybkę na dnie przy spadach. Zawsze używaj stalowego lub grubego przyponu.",
+   "eating": "Smaczne białe mięso z wieloma ościami w kształcie litery Y; na stół najlepsze są mniejsze szczupaki. Duże samice wypuszczaj.",
+   "care": "Wiosenne okresy ochronne są częste, zwłaszcza w Europie. Używaj stalowego przyponu, długich kleszczy i dużego podbieraka; szybko wyjmuj haczyk i podpieraj ciało ryby.",
+   "baits": [
+    "Martwa płoć lub śledź",
+    "Stynka",
+    "Żywe rybki przynętowe",
+    "Sardynka"
+   ],
+   "lures": [
+    "Błystki",
+    "Spinnerbaity",
+    "Duże swimbaity gumowe",
+    "Jerkbaity",
+    "Błystki obrotowe",
+    "Streamery na szczupaka"
+   ],
+   "lookAlikes": {
+    "muskellunge": "Muskie ma ciemne znaki na jasnym ciele i brak łusek na dolnej części policzka; szczupak ma jasne plamy na ciemnym ciele."
+   }
+  },
+  "rainbowTrout": {
+   "name": "Pstrąg tęczowy",
+   "summary": "Pochodzi z zachodu Ameryki Północnej, szeroko zarybiany w Europie i Australii. Mocno holuje, skacze i bierze przynęty naturalne, sztuczne oraz muchy.",
+   "identify": "Smukłe, srebrzyste do oliwkowego ciało z różowym lub czerwonym pasem na boku. Małe czarne plamki na grzbiecie, płetwie grzbietowej i całym ogonie. Mała płetwa tłuszczowa. Pysk kończy się w pobliżu tylnej krawędzi oka.",
+   "where": "Chłodne rzeki, strumienie, jeziora i zbiorniki. W rzekach na bystrzach, na początku plos i na granicach nurtu. W jeziorach przy dopływach, na cyplach i w chłodniejszych głębiach latem. Ryby z zarybień często krążą blisko powierzchni.",
+   "when": "Dzikie ryby trą się od późnej zimy do wiosny w żwirowych potokach (w Australii mniej więcej od czerwca do października). Najlepszy, gdy woda ma około 10 do 18 °C. Żeruje o świcie, o zmierzchu i podczas wylotów owadów; unika ciepłej wody.",
+   "tactics": "W rzekach pozwól nimfie lub dżdżownicy naturalnie dryfować przez bystrza i granice nurtu. W jeziorach rzucaj i powoli zwijaj mały spinner lub błystkę albo zawieś przynętę pod spławikiem przy dopływach.",
+   "eating": "Bardzo smaczny, mięso od różowego do białego. Trzymaj w chłodzie i jedz świeżo. W niektórych wodach dzikie ryby są tylko do wypuszczenia.",
+   "care": "Okresy ochronne, przepisy o sprzęcie i łowiska typu złów i wypuść są częste przy pstrągach. Zamocz ręce przed dotknięciem i trzymaj rybę w wodzie przy wypuszczaniu.",
+   "baits": [
+    "Dżdżownice",
+    "Białe robaki",
+    "Ikra łososia",
+    "Kukurydza",
+    "Ciasto",
+    "Mączniki"
+   ],
+   "lures": [
+    "Małe spinnery",
+    "Błystki",
+    "Nimfy",
+    "Muchy suche",
+    "Woolly buggery",
+    "Małe woblery"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Pstrąg potokowy ma czerwone lub pomarańczowe plamy z jasnymi obwódkami i mało plam na ogonie; tęczowy ma różowy pas i plamisty ogon.",
+    "cohoSalmon": "Łosoś kiżucz ma białe dziąsła w ciemnym pysku i plamy tylko na górnym płacie ogona; tęczowy ma jasny pysk i całkowicie plamisty ogon."
+   }
+  },
+  "crucianCarp": {
+   "name": "Karaś",
+   "summary": "Mały, wysoki europejski karp stawów i jezior. Płochliwy, o delikatnych braniach, nagradza lekki sprzęt spławikowy.",
+   "identify": "Bardzo wysokie, zaokrąglone ciało, od brązowego do złotego. Brak wąsików. Długa płetwa grzbietowa o wypukłej krawędzi (wygiętej na zewnątrz). Zaokrąglone płetwy i ogon. Młode ryby często mają ciemną plamę u nasady ogona.",
+   "where": "Małe, stojące, zarośnięte stawy, stare żwirownie i brzegi jezior. Szukaj przy liściach grążeli, w trzcinach i na miękkim, mulistym dnie, zwykle na głębokości poniżej 2 m.",
+   "when": "Trze się od późnej wiosny do początku lata, w ciepłej wodzie. Żeruje najlepiej od późnej wiosny do wczesnej jesieni, najchętniej o świcie i o zmierzchu. Bardzo ospały w zimnej wodzie.",
+   "tactics": "Używaj czułego spławika obciążonego tak, by wystawał tylko maleńki czubek, cienkiej żyłki i małego haczyka. Łów nad odrobiną luźnej zanęty blisko grążeli i zacinaj przy najmniejszym zanurzeniu lub uniesieniu.",
+   "eating": "Jadalny, ale ościsty; wędkarze najczęściej go wypuszczają.",
+   "care": "Prawdziwe karasie zanikają w niektórych miejscach, częściowo przez krzyżowanie ze złotymi rybkami i karpiami. Wiele łowisk prosi o wypuszczanie wszystkich.",
+   "baits": [
+    "Białe robaki",
+    "Kukurydza",
+    "Kulki z chleba",
+    "Małe pellety",
+    "Dżdżownice",
+    "Poczwarki much"
+   ],
+   "lures": [
+    "Małe nimfy",
+    "Maleńkie muchy z chleba",
+    "Małe muchy z białych robaków"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Karp ma cztery wąsiki wokół pyska i dłuższe ciało; karaś nie ma wąsików.",
+    "commonBream": "Leszcz jest bardziej spłaszczony, z długą płetwą odbytową i wysuwanym pyskiem; karaś jest bardziej okrągły, z krótką płetwą odbytową."
+   }
+  },
+  "commonCarp": {
+   "name": "Karp",
+   "summary": "Silna, ciężka ryba żerująca przy dnie, pochodząca z Europy i Azji, wsiedlona w Ameryce Północnej i Australii. Poszukiwana za rozmiary oraz długie, potężne holowanie.",
+   "identify": "Grube ciało, od brązowego do złotego, z dużymi łuskami (karp lustrzeń ma rozproszone duże łuski, karp skórzasty prawie żadnych). Cztery wąsiki przy pysku. Długa płetwa grzbietowa z ząbkowanym kolcem z przodu.",
+   "where": "Jeziora, stawy, wolne rzeki i kanały. Wzdłuż trzcin, grążeli, nawisających drzew, żwirowych ław i mulistych zatok. Ciepłe, płytkie brzegi wiosną i latem; głębsze miejsca zimą.",
+   "when": "Trze się od późnej wiosny do początku lata na zarośniętych płyciznach, gdy woda ma około 18 °C. Żeruje najchętniej od wiosny do jesieni, często o świcie, o zmierzchu i w nocy. Zimą też się łowi, ale wolniej.",
+   "tactics": "Łów kulką proteinową lub kukurydzą na włosie, na zestawie bolt rig, nad niewielkim łożem zanęty i czekaj. Latem podchodź do brzegów i puszczaj na wodzie chleb lub karmę dla psów dla ryb żerujących przy powierzchni.",
+   "eating": "Szeroko jadany w Europie i Azji; w niektórych wodach może mieć posmak mułu. Używaj miękkiej maty i ostrożnie wyjmuj haczyk z ryb, które wypuszczasz.",
+   "care": "W Australii i części Ameryki Północnej to szkodnik i często nie wolno go wypuszczać żywego. Wiele łowisk europejskich wymaga wypuszczania wszystkich karpi.",
+   "baits": [
+    "Kulki proteinowe",
+    "Kukurydza",
+    "Chleb",
+    "Pellety",
+    "Dżdżownice",
+    "Orzechy tygrysie"
+   ],
+   "lures": [
+    "Muchy z chleba lub karmy dla psów",
+    "Małe nimfy",
+    "Muchy imitujące ikrę karpia"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Karaś nie ma wąsików i ma wyższe, bardziej okrągłe ciało; karp ma cztery wąsiki.",
+    "tench": "Lin jest oliwkowozielony, z drobnymi łuskami, czerwonymi oczami i tylko dwoma małymi wąsikami."
+   }
+  },
+  "europeanPerch": {
+   "name": "Okoń",
+   "summary": "Pręgowany okoń europejskich jezior i rzek, wsiedlony także w Australii pod nazwą redfin. Śmiały, łatwy do złowienia i smaczny.",
+   "identify": "Garbaty grzbiet, zielonkawe ciało z pięcioma do dziewięciu ciemnymi pionowymi pręgami. Dwie oddzielne płetwy grzbietowe, pierwsza kolczasta z ciemną plamą z tyłu. Płetwy brzuszne i odbytowa od pomarańczowych do czerwonych. Szorstkie łuski.",
+   "where": "Jeziora, wolne rzeki, kanały i zbiorniki. Wokół łanów roślin, trzcin, pomostów, cumujących łodzi, zatopionych drzew i spadów dna. Małe okonie tworzą ławice na płyciźnie; większe trzymają się głębiej i przy przeszkodach.",
+   "when": "Trze się wiosną, składając wstęgi ikry na roślinach i gałęziach. Bierze przez cały rok; jesień i zima dają największe ryby. Najaktywniejszy o świcie, o zmierzchu i w pochmurne dni.",
+   "tactics": "Łów metodą drop-shot małą gumą przy pomostach, łodziach i spadach, prawie nie poruszając przynętą. Albo łów na spławik dżdżownicą blisko osłon; okonie często stoją pod zacumowanymi łodziami.",
+   "eating": "Doskonałe, zwarte białe filety. Kolczaste płetwy i twarde łuski; oskórz lub filetuj.",
+   "care": "Ostre kolce na płetwie grzbietowej i pokrywie skrzelowej. W części Australii redfin to zadeklarowany szkodnik i nie wolno go wypuszczać żywego ani przenosić.",
+   "baits": [
+    "Dżdżownice",
+    "Białe robaki",
+    "Małe żywe rybki",
+    "Krewetki",
+    "Poczwarki much"
+   ],
+   "lures": [
+    "Małe spinnery",
+    "Gumy w drop-shocie",
+    "Małe jigi",
+    "Małe crankbaity",
+    "Streamery"
+   ],
+   "lookAlikes": {
+    "yellowPerch": "Okoń żółty wygląda bardzo podobnie, ale ma żółtawe dolne płetwy; żyje w Ameryce Północnej, nie w Europie.",
+    "zander": "Sandacz jest smuklejszy, ma szkliste oczy, kły i blade znaki; okoń jest garbaty z wyraźnymi pręgami."
+   }
+  },
+  "commonBream": {
+   "name": "Leszcz",
+   "summary": "Wysoka europejska ryba stadna jezior, kanałów i wolnych rzek. Łowiony w dużych ilościach na feeder i spławik, podstawa zawodów wędkarskich.",
+   "identify": "Wysokie, cienkie, bocznie spłaszczone ciało, brązowe u dorosłych i srebrzyste u młodych (podleszcz). Długa płetwa odbytowa. Mała głowa z pyskiem wysuwanym w dół jak rurka. Ciemnoszare płetwy. Bardzo śliski.",
+   "where": "Duże jeziora, zbiorniki, kanały i wolne, głębokie rzeki. Żeruje nad miękkim mułem i szlamem na otwartej wodzie, często w głębszych środkowych partiach. Ławice wędrują, więc szukaj bąbli i mętnej wody.",
+   "when": "Trze się od późnej wiosny do początku lata na zarośniętych płyciznach. Najlepszy od późnej wiosny do jesieni. Żeruje intensywnie o zmierzchu, w nocy i w ciepłe, pochmurne dni z lekką falą.",
+   "tactics": "Łów feederem koszykowym lub method feederem nad łożem zanęty z białymi robakami i kukurydzą, celnie rzucając w to samo miejsce. Ławice żerują zrywami, więc uzupełniaj łowisko.",
+   "eating": "Ościsty i rzadko jadany w zachodniej Europie; zwykle wypuszczany. W obszernym podsaku trzymaj tylko krótko.",
+   "care": "W niektórych krajach ryby rzeczne mają wiosenne okresy ochronne. Obchodź się delikatnie; gruby śluz chroni skórę.",
+   "baits": [
+    "Białe robaki",
+    "Dżdżownice",
+    "Kukurydza",
+    "Poczwarki much",
+    "Chleb",
+    "Pellety"
+   ],
+   "lures": [
+    "Małe nimfy",
+    "Muchy z larw ochotki",
+    "Małe muchy buzzer"
+   ],
+   "lookAlikes": {
+    "roach": "Płoć ma czerwone oko, krótką płetwę odbytową i bardziej okrągłe ciało; leszcz ma długą płetwę odbytową i płaskie, śliskie ciało.",
+    "crucianCarp": "Karaś ma długą płetwę grzbietową i krótką odbytową; leszcz ma krótką grzbietową i długą odbytową."
+   }
+  },
+  "europeanSeaBass": {
+   "name": "Labraks",
+   "summary": "Srebrny, walczący drapieżnik europejskich wybrzeży. Poluje w przybojach, wśród skał i w estuariach, bierze przynęty naturalne i sztuczne blisko brzegu.",
+   "identify": "Smukłe srebrne ciało z ciemnoszarym grzbietem i białym brzuchem. Dwie oddzielne płetwy grzbietowe, pierwsza z mocnymi kolcami. Ostre kolce na pokrywie skrzelowej. Duże łuski. Młode ryby mogą mieć czarne plamki.",
+   "where": "Plaże z przybojem, rafy skaliste, mola portowe, estuaria i ujścia rzek. Poluje w białej wodzie, wokół skał i wzdłuż linii pływów. W ciepłych miesiącach głównie w płytkiej wodzie przy brzegu.",
+   "when": "Przy brzegu głównie od wiosny do późnej jesieni, ze szczytem latem i jesienią. Trze się na otwartym morzu zimą i wczesną wiosną. Najlepszy przy przypływie, o świcie, o zmierzchu i w nocy oraz w przyboju po sztormie.",
+   "tactics": "O świcie rzucaj płytko schodzący woblerek lub przynętę powierzchniową nad skalistym dnem lub w przybój i zwijaj równomiernie. Albo łów na świeżo wylinkowanego kraba przy dnie w kanałach estuariów podczas przypływu.",
+   "eating": "Doskonały na stół, mięso zwarte i białe. Uważaj na kolce przy obróbce i filetowaniu.",
+   "care": "W Wielkiej Brytanii i UE obowiązują surowe przepisy: minimalne wymiary, limity połowów i okresy łowienia z wypuszczaniem, zmieniające się z roku na rok. Kolce płetw i pokryw skrzelowych kaleczą.",
+   "baits": [
+    "Krab wylinkowy",
+    "Wieloszczety (ragworm)",
+    "Dobijak (sandeel)",
+    "Kałamarnica",
+    "Pasek makreli",
+    "Wieloszczety (lugworm)"
+   ],
+   "lures": [
+    "Przynęty powierzchniowe",
+    "Gumowe dobijaki",
+    "Woblerki minnow",
+    "Metalowe jigi",
+    "Muchy Clouser"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticCod": {
+   "name": "Dorsz",
+   "summary": "Duża ryba zimnych wód Północnego Atlantyku, łowiona z łodzi i z brzegu. Słynie z jakości mięsa i zimowego wędkowania.",
+   "identify": "Masywne ciało z trzema płetwami grzbietowymi i dwiema odbytowymi. Jeden wąsik pod brodą. Górna szczęka dłuższa od dolnej. Brązowy, zielony lub czerwonawy, z cętkami i jasną, zakrzywioną linią boczną.",
+   "where": "Skaliste dno, wraki, rafy i mielizny na otwartym morzu; także strome plaże, mola i skaliste brzegi w zimnych miesiącach. Duże ryby często głębiej, przy strukturach i na dnie żwirowym lub z małżami.",
+   "when": "Wędkowanie z brzegu najlepsze późną jesienią i zimą, zwłaszcza po sztormach i przy dużych pływach. Łowienie z łodzi nad wrakami działa przez większą część roku. Trze się od późnej zimy do wiosny. Żeruje dniem i nocą.",
+   "tactics": "Z łodzi prowadź pilkera lub miękkiego szada blisko dna nad wrakami i rafami. Z brzegu łów na koktajle z robaków i kałamarnicy na zestawie pulley na trudnym dnie, po wietrze od morza.",
+   "eating": "Doskonałe, łuszczące się białe mięso. Wykrwaw i schłodź po złowieniu. Zasoby są wyczerpane w wielu miejscach, więc zabieraj tylko tyle, ile potrzebujesz.",
+   "care": "Zasoby dorsza są pod presją w wielu regionach; limity wymiaru i połowów oraz zamknięcia są częste i często się zmieniają.",
+   "baits": [
+    "Wieloszczet (lugworm)",
+    "Krab wylinkowy",
+    "Kałamarnica",
+    "Omułki",
+    "Makrela",
+    "Szablowiec (razor clam)"
+   ],
+   "lures": [
+    "Pilkery",
+    "Gumowe szady",
+    "Pióra lub muppety",
+    "Metalowe jigi"
+   ],
+   "lookAlikes": {
+    "pollack": "Rdzawiec ma wysuniętą żuchwę, ciemną, zakrzywioną linię boczną i brak wąsika na brodzie.",
+    "saithe": "Czarniak ma prostą jasną linię boczną, nieco dłuższą żuchwę i tylko maleńki wąsik albo żaden.",
+    "whiting": "Witlinek jest smukły, z ciemną plamą u nasady płetwy piersiowej i bez wąsika lub z bardzo małym."
+   }
+  },
+  "atlanticMackerel": {
+   "name": "Makrela",
+   "summary": "Szybka ryba stadna Północnego Atlantyku. Latem podchodzi blisko brzegu i jest łowiona masowo na pióra i małe przynęty, na jedzenie i jako przynęta.",
+   "identify": "Ciało w kształcie torpedy. Opalizujący niebieskozielony grzbiet z ciemnymi falistymi pręgami, srebrzystobiały brzuch. Dwie dobrze oddzielone płetwy grzbietowe i rząd małych płetewek przed głęboko rozwidlonym ogonem.",
+   "where": "Otwarte wybrzeże, mola, falochrony, skały i łodzie. Ściga drobne ryby w toni i przy powierzchni. Podchodzi blisko brzegu z ciepłą wodą, a na zimę odchodzi na głębszą.",
+   "when": "Przy brzegu głównie od późnej wiosny do wczesnej jesieni na Północnym Atlantyku. Trze się wiosną i na początku lata. Najlepsza o świcie, o zmierzchu i przy przypływie, często tam, gdzie nurkujące ptaki wskazują drobnicę.",
+   "tactics": "Rzucaj zestaw piór lub małą metalową przynętę z mola lub łodzi, pozwól jej opaść, potem zwijaj szybko z podrywami. Gdy jedna ryba wejdzie, ławica jest zwykle blisko.",
+   "eating": "Tłusta, bogata i bardzo dobra na świeżo. Szybko się psuje: trzymaj w chłodzie i zjedz lub zamroź tego samego dnia.",
+   "care": "Zabieraj tylko tyle, ile zużyjesz. W niektórych miejscach obowiązują limity połowów makreli.",
+   "baits": [
+    "Pasek makreli",
+    "Dobijak (sandeel)",
+    "Pasek ryby pod spławikiem",
+    "Wieloszczety (ragworm)"
+   ],
+   "lures": [
+    "Pióra",
+    "Małe metalowe spinnery",
+    "Zestawy sabiki",
+    "Małe metalowe jigi"
+   ],
+   "lookAlikes": {}
+  },
+  "seaTrout": {
+   "name": "Troć wędrowna",
+   "summary": "Morska forma pstrąga potokowego (Salmo trutta, ten sam gatunek co pstrąg potokowy). Wraca z morza do rzek na tarło i jest łowiona głównie nocą.",
+   "identify": "Srebrne ciało jak łosoś, z czarnymi plamami, często w kształcie litery X, głównie powyżej linii bocznej. Gruby trzon ogonowy i prosty ogon. Górna szczęka sięga za tylną krawędź oka. Ten sam gatunek co pstrąg potokowy.",
+   "where": "Estuaria, fiordy, osłonięte wybrzeża i rzeki. W rzekach odpoczywa za dnia w głębokich plosach i pod osłonami, a w nocy wychodzi na końce plos i gładkie odcinki. W morzu przy glonach, skałach i ujściach rzek.",
+   "when": "Wchodzi do rzek głównie od późnej wiosny do jesieni, ze szczytem latem. Trze się późną jesienią i zimą. W rzekach łów nocą, najlepiej po zmroku w ciepłe letnie noce. W słonej wodzie o świcie i o zmierzchu.",
+   "tactics": "W nocy prowadź mokrą muchę w poprzek i z prądem przez końcówki plos na wolno tonącej lince. W estuariach i na wybrzeżu rzucaj smukłe błystki lub małe woblerki nad glonami i skałami o świcie.",
+   "eating": "Doskonałe różowe mięso. Wiele rzek zachęca do wypuszczania dużych lub wybarwionych ryb.",
+   "care": "Częste są licencje, sezony, przepisy o metodach i łowienie z wypuszczaniem. Przy wyjmowaniu haczyka trzymaj rybę mokrą i w wodzie.",
+   "baits": [
+    "Dżdżownice",
+    "Dobijak (sandeel)",
+    "Małe rybki",
+    "Krewetki",
+    "Wieloszczety (ragworm)"
+   ],
+   "lures": [
+    "Mokre muchy",
+    "Tube flies",
+    "Małe spinnery",
+    "Smukłe błystki",
+    "Małe woblerki",
+    "Przynęty powierzchniowe"
+   ],
+   "lookAlikes": {
+    "atlanticSalmon": "Łosoś ma smukły trzon ogonowy, rozwidlony ogon i szczękę kończącą się pod okiem; szczęka troci sięga za oko.",
+    "brownTrout": "Ten sam gatunek. Pstrągi potokowe mieszkające w rzece są złociste z czerwonymi plamami; trocie są srebrne z czarnymi plamami."
+   }
+  },
+  "flounder": {
+   "name": "Stornia",
+   "summary": "Mała ryba płaska europejskich wybrzeży, która wpływa też do słodkiej wody. Łowiona z plaż, estuariów i rzek, często zimą.",
+   "identify": "Płaska, owalna ryba, oczy zwykle po prawej stronie. Górna strona od brązowej do zielonkawej, czasem z matowymi pomarańczowymi plamami. Szorstkie, kłujące łuski wzdłuż linii bocznej i u nasady płetw. Spód biały.",
+   "where": "Mętne i piaszczyste estuaria, porty, rzeki pływowe i osłonięte plaże. Podczas przypływu wchodzi kanałami i strumieniami żerować na mulistych płyciznach. Może wędrować daleko w górę rzek, aż do słodkiej wody.",
+   "when": "Najlepsza w estuariach od późnego lata do zimy. Odchodzi na morze na tarło od późnej zimy do wiosny. Żeruje podczas przypływu i w pierwszej części odpływu, dniem i nocą.",
+   "tactics": "Łów na wieloszczety lub kraba wylinkowego na dwuhaczykowym zestawie flapper w kanałach estuariów podczas przypływu. Małe jasne koraliki nad haczykiem pomagają. Co kilka minut wolno podciągaj, by poruszyć przynętę.",
+   "eating": "Od przeciętnej do dobrej, najlepsza świeża z czystej wody. Filetuj lub gotuj w całości.",
+   "care": "W niektórych miejscach obowiązują minimalne wymiary wyładunku.",
+   "baits": [
+    "Wieloszczety (ragworm)",
+    "Krab wylinkowy",
+    "Wieloszczet (lugworm)",
+    "Omułki",
+    "Krewetki"
+   ],
+   "lures": [
+    "Błystki na stornię z przynętą",
+    "Małe gumowe robaki",
+    "Zestawy z koralikami-wabikami"
+   ],
+   "lookAlikes": {
+    "plaice": "Gładzica ma jaskrawe pomarańczowe plamy, gładką skórę i kostne guzki za oczami; stornia jest szorstka u nasady płetw."
+   }
+  },
+  "stripedBass": {
+   "name": "Skalnik pręgowany",
+   "summary": "Duży pręgowany bass z atlantyckiego wybrzeża USA, który wpływa w górę rzek na tarło; zarybiany także w jeziorach. Czołowy cel w przybojach i estuariach.",
+   "identify": "Długie srebrne ciało z siedmioma lub ośmioma nieprzerwanymi ciemnymi pasami po bokach. Dwie oddzielne płetwy grzbietowe, pierwsza kolczasta. Grzbiet od ciemnooliwkowego do niebieskiego, biały brzuch. Dolna szczęka nieco dłuższa.",
+   "where": "Plaże z przybojem, skaliste brzegi, falochrony, wloty, estuaria i rzeki pływowe; w jeziorach otwarta woda nad cyplami i kanałami. Trzyma się bystrzy, granic nurtu i ławic drobnicy. Wiosną wędruje na północ, jesienią na południe.",
+   "when": "Trze się wiosną w rzekach. Na wybrzeżu atlantyckim wiosenne i jesienne wędrówki to szczyt sezonu. Żeruje najlepiej przy słabym świetle, w nocy i przy ruchu pływów; latem ryby często schodzą głęboko lub żerują w nocy.",
+   "tactics": "O świcie i o zmierzchu rzucaj pływające woblery lub bucktaile w przyboje, bystrza i wloty i zwijaj równomiernie. Albo łów kawałki bunkera przy dnie na haczyk kołowy podczas odpływu.",
+   "eating": "Dobre białe mięso. Duże ryby gromadzą więcej zanieczyszczeń; stosuj się do ostrzeżeń stanowych i przestrzegaj limitów.",
+   "care": "Częste są limity okna wymiarowego, przepisy o wymiarach, sezony i wymóg haczyków kołowych, a zmieniają się często. Duże ryby tarłowe wypuszczaj ostrożnie.",
+   "baits": [
+    "Bunker",
+    "Małże",
+    "Węgorze",
+    "Krwawe robaki",
+    "Piaskowe robaki",
+    "Kałamarnica"
+   ],
+   "lures": [
+    "Jigi bucktail",
+    "Gumowe szady",
+    "Pływające woblery",
+    "Pencile powierzchniowe",
+    "Muchy Clouser"
+   ],
+   "lookAlikes": {
+    "whiteBass": "Bass biały jest krótszy i wyższy, z bladymi, przerywanymi pasami; skalnik pręgowany jest dłuższy, z wyraźnymi, nieprzerwanymi pasami."
+   }
+  },
+  "redDrum": {
+   "name": "Kulbak czerwony",
+   "summary": "Miedziany kulbak z atlantyckiego i zatokowego wybrzeża USA. Żeruje w płytkiej wodzie bagien i płycizn, ulubieniec wędkarstwa na widoku.",
+   "identify": "Długie ciało, grzbiet od miedzianego do brązowego przechodzący w biały brzuch. Jedna lub więcej czarnych plam przy nasadzie ogona. Pysk skierowany w dół, bez wąsików na brodzie. Ogon o prostej krawędzi.",
+   "where": "Płytkie płycizny, brzegi bagien, ławice ostryg, ujścia strumieni, pomosty i przyboje. Mniejsze ryby w estuariach i na bagnach, często z ogonem nad wodą w płytkiej wodzie. Duże ryby tarłowe trzymają się w przyboju i przy wlotach.",
+   "when": "Obecny przez cały rok w dużej części zasięgu. Duże ryby trą się od późnego lata do jesieni przy wlotach i przesmykach. Najlepszy przy ruchu pływów; przypływ spycha ryby na płycizny. Żeruje dniem i nocą.",
+   "tactics": "Rzucaj na widok złotą błystkę lub gumę przed rybami żerującymi z ogonem nad wodą na płyciznach. W przyboju i przesmykach łów na kawałki cefala lub kraba przy dnie na haczyk kołowy.",
+   "eating": "Średnie ryby są bardzo dobre; duże bull redy są twarde i zwykle wypuszczane.",
+   "care": "Częste są limity okna wymiarowego i limity połowów; duże ryby tarłowe zwykle trzeba wypuszczać. Z przynętą naturalną używaj haczyków kołowych.",
+   "baits": [
+    "Krewetki",
+    "Kawałki cefala",
+    "Krab",
+    "Menhaden",
+    "Cięta przynęta"
+   ],
+   "lures": [
+    "Złote błystki",
+    "Gumowe paddletaile",
+    "Jigi",
+    "Powierzchniowe walkery",
+    "Muchy imitujące kraby i krewetki"
+   ],
+   "lookAlikes": {
+    "spottedSeatrout": "Cynoscion plamisty ma wiele małych plam na grzbiecie i płetwach oraz dwa duże kły; kulbak czerwony ma kilka plam przy ogonie."
+   }
+  },
+  "smallmouthBass": {
+   "name": "Bass małogębowy",
+   "summary": "Waleczny bass chłodnych, czystych jezior i rzek Ameryki Północnej. Znany ze skoków i mocnych odjazdów na lekkim sprzęcie.",
+   "identify": "Ciało od brązowego do brunatnego z ciemnymi pionowymi pręgami lub plamami. U wielu ryb czerwone oko. Górna szczęka kończy się pod okiem, nie za nim. Płytkie wcięcie między płetwą grzbietową kolczastą a miękką.",
+   "where": "Skaliste i żwirowe jeziora oraz czyste rzeki z prądem. Cyple, głazy, żwirowe płycizny, stopnie i granice nurtu. Wiosną przenosi się płytko, latem na głębsze struktury skalne.",
+   "when": "Trze się wiosną w temperaturze około 15 do 18 °C na żwirowych gniazdach. Aktywny od wiosny do jesieni, dobrze żeruje jesienią. W czystej wodzie pomagają słabe światło i wietrzne dni.",
+   "tactics": "Powoli ciągnij tube lub zestaw Ned po kamieniach i żwirze, naśladując raka. W rzekach rzucaj mały crankbait w poprzek granic nurtu za głazami.",
+   "eating": "Dobre zwarte białe mięso. Wielu wędkarzy wypuszcza małogębowe, zwłaszcza duże.",
+   "care": "Niektóre wody ograniczają zabieranie ryb w okresie tarła lub są tylko do wypuszczenia. Rybę pilnującą gniazda wypuść blisko jej gniazda.",
+   "baits": [
+    "Raki",
+    "Hellgrammity",
+    "Żywe rybki",
+    "Pijawki",
+    "Dendrobeny"
+   ],
+   "lures": [
+    "Tube jigi",
+    "Zestawy Ned",
+    "Gumy w drop-shocie",
+    "Jerkbaity",
+    "Crankbaity",
+    "Jigi z włosia"
+   ],
+   "lookAlikes": {
+    "largemouthBass": "Bass wielkogębowy ma ciemny pas na boku i szczękę sięgającą za oko; małogębowy jest brązowy z pręgami, a szczęka kończy się pod okiem."
+   }
+  },
+  "muskellunge": {
+   "name": "Szczupak amerykański",
+   "summary": "Największy szczupak Ameryki Północnej, rzadkie i potężne trofeum. Znany jako ryba dziesięciu tysięcy rzutów.",
+   "identify": "Bardzo długie ciało z płetwą grzbietową umieszczoną daleko z tyłu. Szczęki jak kaczy dziób z dużymi zębami. Jasnozielony, srebrny lub brązowy, w ciemne pręgi lub plamy, albo bez znaków. Dolna połowa policzka i pokrywy skrzelowej bez łusek.",
+   "where": "Czyste jeziora i duże rzeki. Krawędzie roślin, skaliste rafy, cyple i otwarta woda przy drobnicy latem. Duże ryby często przy najgłębszych krawędziach roślin i mielizn.",
+   "when": "Trze się wiosną, zwykle po szczupaku, w płytkich zatokach. Późne lato i jesień to czas najlepszy, z największymi rybami w zimnej wodzie przed zamarznięciem. Pochmurne dni oraz wschód lub zachód księżyca mogą wyzwalać żerowanie.",
+   "tactics": "Rzucaj duże bucktaile lub jerkbaity nad krawędziami roślin i każde zwijanie kończ ósemką przy łodzi. Jesienią trolinguj duże crankbaity wzdłuż spadów.",
+   "eating": "Jadalny, ale prawie zawsze wypuszczany; rośnie wolno i jest nieliczny.",
+   "care": "Częste są wysokie limity wymiaru i łowienie z wypuszczaniem. Używaj ciężkiego sprzętu, dużego podbieraka, długich kleszczy i stalowych przyponów; trzymaj rybę w wodzie.",
+   "baits": [
+    "Duże żywe kleniowate (suckery)",
+    "Duże żywe płotki",
+    "Duże martwe rybki"
+   ],
+   "lures": [
+    "Duże spinnery bucktail",
+    "Jerkbaity",
+    "Glide baity",
+    "Duże swimbaity gumowe",
+    "Przynęty powierzchniowe"
+   ],
+   "lookAlikes": {
+    "northernPike": "Szczupak ma jasne plamy na ciemnym ciele i w pełni łuskowany policzek; muskie ma ciemne znaki na jasnym ciele."
+   }
+  },
+  "yellowPerch": {
+   "name": "Okoń żółty",
+   "summary": "Mały, stadny północnoamerykański okoń. Łatwy do złowienia, liczny i jedna z najlepszych smacznych ryb na patelnię, zwłaszcza spod lodu.",
+   "identify": "Ciało od żółtego do złotego z sześcioma do ośmiu ciemnymi pionowymi pręgami. Dwie oddzielne płetwy grzbietowe, pierwsza kolczasta. Dolne płetwy od żółtawych do pomarańczowych. Mały pysk, bez dużych zębów.",
+   "where": "Jeziora, stawy, zbiorniki i wolne rzeki. Przy krawędziach roślin, piaszczystych płyciznach, kamiennych podwyższeniach i na miękkim dnie tuż za spadami. Ławice schodzą głębiej latem i zimą.",
+   "when": "Trze się wczesną wiosną, składając galaretowate wstęgi ikry na roślinach i gałęziach. Bierze przez cały rok i jest jednym z najlepszych gatunków do łowienia spod lodu. Żeruje głównie za dnia, najlepiej rano i wieczorem.",
+   "tactics": "Znajdź ławicę echosondą i prowadź małą błystkę lub jig z dodatkiem tuż przy dnie. Gdy jeden weźmie, zostań na miejscu. Latem łów na spławik rybki wzdłuż krawędzi roślin.",
+   "eating": "Doskonałe, delikatne białe filety. Kolczaste płetwy; filetuj lub łuszcz ostrożnie.",
+   "care": "Kolczaste płetwy i pokrywy skrzelowe. Limity połowów małych ryb patelniowych są częste.",
+   "baits": [
+    "Żywe rybki",
+    "Dżdżownice",
+    "Larwy barciaka",
+    "Oczy okonia",
+    "Białe robaki"
+   ],
+   "lures": [
+    "Małe jigi",
+    "Błystki pionowe",
+    "Małe spinnery",
+    "Gumy w drop-shocie"
+   ],
+   "lookAlikes": {
+    "europeanPerch": "Niemal bliźniak; okoń europejski ma czerwonopomarańczowe dolne płetwy i żyje w Europie i Australii.",
+    "walleye": "Młode sandacze amerykańskie mają szkliste oczy, ostre zęby i plamy na grzbiecie, a nie wyraźne pręgi."
+   }
+  },
+  "bluegill": {
+   "name": "Bluegill",
+   "summary": "Mały sunfish spotykany niemal w każdym stawie i jeziorze Ameryki Północnej. Łatwy do złowienia i świetny dla początkujących oraz muszkarzy.",
+   "identify": "Okrągłe, płaskie ciało, od oliwkowego do niebieskofioletowego, z bladymi pionowymi pręgami. Czarny płat przy pokrywie skrzelowej (ucho) i ciemna plama z tyłu miękkiej płetwy grzbietowej. Bardzo mały pysk. Samce w okresie godowym mają pomarańczową pierś.",
+   "where": "Stawy, jeziora i wolne rzeki. Płytkie rośliny, pomosty, liście grążeli i zatopione drzewa. Kolonie tarłowe robią okrągłe gniazda na piasku lub żwirze w płytkiej wodzie. Większe ryby głębiej latem.",
+   "when": "Trze się od późnej wiosny przez lato w wodzie powyżej około 20 °C, często falami. Najaktywniejszy w ciepłych miesiącach, za dnia. Zwalnia w zimnej wodzie, ale bierze spod lodu.",
+   "tactics": "Zawieś kawałek dżdżownicy pod małym spławikiem blisko pomostów lub krawędzi roślin. Na wędkę muchową łów małym popperem lub nimfą z gumowymi nóżkami nad łożami tarłowymi.",
+   "eating": "Słodkie białe mięso, dobre smażone w całości lub jako małe filety.",
+   "care": "Zabieranie małych ryb patelniowych jest zwykle dozwolone, ale często limitowane. W stawach z przeludnioną, drobną rybą utrzymuj równowagę, zabierając mniejsze ryby.",
+   "baits": [
+    "Dżdżownice",
+    "Świerszcze",
+    "Larwy barciaka",
+    "Mączniki",
+    "Chleb"
+   ],
+   "lures": [
+    "Małe jigi",
+    "Małe popery",
+    "Nimfy",
+    "Małe spinnery",
+    "Maleńkie gumy"
+   ],
+   "lookAlikes": {
+    "blackCrappie": "Pomoksis ma czarne cętki, duży pysk i długą płetwę odbytową; bluegill ma maleńki pysk i ciemny płat na pokrywie."
+   }
+  },
+  "blackCrappie": {
+   "name": "Pomoksis czarny",
+   "summary": "Stadna północnoamerykańska ryba patelniowa znana z doskonałego smaku. Łowiona przy gałęziach, pomostach i zwalonych drzewach oraz spod lodu.",
+   "identify": "Wysokie, płaskie srebrne ciało z nieregularnymi czarnymi cętkami. Duży pysk. Długie płetwy odbytowa i grzbietowa prawie tej samej wielkości, grzbietowa z siedmioma lub ośmioma kolcami. Tył głowy tworzy wgłębienie.",
+   "where": "Czyste jeziora, zbiorniki, stawy i wolne rzeki. Stosy gałęzi, stojące drzewa, pomosty, filary mostów i krawędzie roślin. Często zawieszony na otwartej wodzie nad głębszymi basenami latem i zimą.",
+   "when": "Trze się wiosną, gdy woda osiąga około 15 do 18 °C, w płytkich osłonach. Wiosna to najłatwiejszy czas. Żeruje najbardziej o świcie, o zmierzchu i w nocy pod światłami. Dobrze bierze spod lodu.",
+   "tactics": "Opuszczaj pionowo mały jig lub rybkę w stosy gałęzi i zwalone drzewa, sprawdzając głębokość po głębokości. Wiosną trzymaj jig na spławiku na małej głębokości wzdłuż osłon przy miejscach tarła.",
+   "eating": "Doskonałe delikatne, łuszczące się białe mięso. Cienki pysk łatwo się rwie; holuj rybę łagodnie.",
+   "care": "Limity połowów i wymiaru pomoksisów są częste.",
+   "baits": [
+    "Żywe rybki",
+    "Małe płotki",
+    "Larwy barciaka"
+   ],
+   "lures": [
+    "Małe tube jigi",
+    "Grubby z zakręconym ogonkiem",
+    "Jigi z włosia",
+    "Małe błystki",
+    "Małe spinnery"
+   ],
+   "lookAlikes": {
+    "bluegill": "Bluegill ma maleńki pysk i ciemny płat na pokrywie; pomoksis jest cętkowany z dużym pyskiem o cienkich wargach."
+   }
+  },
+  "channelCatfish": {
+   "name": "Sum kanałowy",
+   "summary": "Najbardziej rozpowszechniony sum Ameryki Północnej, w rzekach, jeziorach i stawach. Silny holownik i smaczny.",
+   "identify": "Gładkie ciało bez łusek, od szarego do oliwkowego z jasnym brzuchem. Młode i średnie ryby mają rozproszone ciemne plamki. Głęboko rozwidlony ogon. Zaokrąglona płetwa odbytowa. Osiem wąsików wokół pyska.",
+   "where": "Rzeki, zbiorniki, jeziora i stawy. Doły, krawędzie kanałów, podmyte brzegi, zatory z kłód i narzut kamienny. W rzekach głębokie plosa i zawietrzna strona granic nurtu.",
+   "when": "Trze się od późnej wiosny do początku lata w ciepłej wodzie, w jamach. Najlepszy w ciepłych miesiącach. Żeruje najchętniej o zmierzchu i w nocy oraz po deszczu, który podnosi i barwi wodę.",
+   "tactics": "Łów na cięte przynęty lub wątrobę na zestawie z przesuwnym ciężarkiem przy dnie dołów i krawędzi kanałów, w nocy. Używaj haczyka kołowego i pozwól wędce się obciążyć, zanim zaczniesz zwijać.",
+   "eating": "Bardzo smaczny, zwłaszcza mniejsze ryby z czystej wody. Przed gotowaniem zdejmij skórę.",
+   "care": "Ostre kolce płetw grzbietowej i piersiowych mogą powodować bolesne rany. Trzymaj za płetwami piersiowymi.",
+   "baits": [
+    "Kurza wątroba",
+    "Cięty shad",
+    "Dendrobeny",
+    "Stink bait",
+    "Krewetki",
+    "Ciasto"
+   ],
+   "lures": [
+    "Jigi z przynętą",
+    "Małe crankbaity",
+    "Małe błystki"
+   ],
+   "lookAlikes": {
+    "blueCatfish": "Sum błękitny nie ma plam i ma prostą krawędź płetwy odbytowej; płetwa odbytowa suma kanałowego jest zaokrąglona.",
+    "flatheadCatfish": "Sum płaskogłowy ma płaską głowę, wysuniętą żuchwę i prosty ogon; sum kanałowy ma rozwidlony ogon."
+   }
+  },
+  "blueCatfish": {
+   "name": "Sumik błękitny",
+   "summary": "Największy sum Ameryki Północnej. Żyje w dużych rzekach i zbiornikach i jest poszukiwany ze względu na trofealne rozmiary.",
+   "identify": "Masywne ciało bez łusek, łupkowoniebieskie do szarego powyżej, białe poniżej, bez ciemnych plam. Głęboko rozwidlony ogon. Długa płetwa odbytowa o prostej krawędzi. Osiem wąsików wokół pyska. Garbaty grzbiet u dużych ryb.",
+   "where": "Duże rzeki, zbiorniki i rzeki pływowe. Głębokie kanały, stopnie, doły wymyte poniżej zapór i granice nurtu. Podąża za ławicami shadów, często na otwartej wodzie.",
+   "when": "Trze się od późnej wiosny do początku lata, w jamach. Aktywny cały rok, z dobrym zimowym łowieniem dużych ryb. Żeruje dniem i nocą, często najlepiej w prądzie poniżej zapór.",
+   "tactics": "Zakotwicz powyżej głębokiego dołu lub stopnia i łów świeżego ciętego shada przy dnie na haczyk kołowy. Zimą powoli prowadź przynęty wzdłuż krawędzi kanału.",
+   "eating": "Mniejsze ryby są smaczne. Duże, stare ryby gromadzą więcej zanieczyszczeń; stosuj się do lokalnych ostrzeżeń.",
+   "care": "Ostre kolce płetw. Introdukowany i inwazyjny w niektórych wodach poza naturalnym zasięgiem, gdzie zabieranie może być zalecane. W niektórych miejscach obowiązują limity dla trofeów.",
+   "baits": [
+    "Cięty shad",
+    "Cięty skipjack",
+    "Żywy shad",
+    "Pierś kurczaka",
+    "Cięty bluegill"
+   ],
+   "lures": [
+    "Duże jigi",
+    "Błystki",
+    "Blade baity"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Sum kanałowy często ma ciemne plamki i zaokrągloną płetwę odbytową; sumik błękitny nie ma plam i ma prostą płetwę odbytową.",
+    "flatheadCatfish": "Sum płaskogłowy jest marmurkowy żółtobrązowy z prostym ogonem; sumik błękitny jest szaroniebieski z rozwidlonym ogonem."
+   }
+  },
+  "flatheadCatfish": {
+   "name": "Sum płaskogłowy",
+   "summary": "Duży drapieżny sum północnoamerykańskich rzek i zbiorników. Je żywe ryby i jest łowiony głównie nocą przy gęstych osłonach.",
+   "identify": "Bardzo płaska, szeroka głowa z wysuniętą żuchwą. Marmurkowy żółty, oliwkowy i brązowy. Ogon prosty do lekko wcięty, nie rozwidlony. Małe oczy. Osiem wąsików wokół pyska.",
+   "where": "Rzeki i zbiorniki z zatorami z kłód, zatopionymi drzewami, podmytymi brzegami, stosami kamieni i głębokimi dołami. Za dnia odpoczywa w gęstych osłonach, a w nocy przenosi się na płytsze płycizny i krawędzie polować.",
+   "when": "Trze się wczesnym latem w jamach i dołach. Najlepszy od późnej wiosny do wczesnej jesieni, w ciepłej wodzie. Żeruje głównie w nocy; od zmierzchu do po północy to szczyt.",
+   "tactics": "W nocy łów żywą, żwawą rybką na ciężkim zestawie blisko zatorów z kłód lub krawędzi głębokiego dołu. Używaj mocnej żyłki i dużego haczyka kołowego, i daj rybie czas obrócić przynętę.",
+   "eating": "Uważany za najsmaczniejszego dużego suma: mięso zwarte, białe. Bardzo duże ryby tarłowe wypuszczaj.",
+   "care": "Przepisy o używaniu żywych rybek różnią się w zależności od obszaru. Ostre kolce płetw. Inwazyjny w niektórych rzekach poza naturalnym zasięgiem.",
+   "baits": [
+    "Żywe sunfishe",
+    "Żywe bullheady",
+    "Żywe shady",
+    "Żywe suckery"
+   ],
+   "lures": [
+    "Duże jigi",
+    "Duże crankbaity",
+    "Duże swimbaity"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Sum kanałowy ma rozwidlony ogon i wysuniętą górną szczękę; sum płaskogłowy ma prosty ogon i dłuższą żuchwę.",
+    "blueCatfish": "Sumik błękitny jest szaroniebieski z rozwidlonym ogonem; sum płaskogłowy jest marmurkowy żółtobrązowy z prostym ogonem."
+   }
+  },
+  "brownTrout": {
+   "name": "Pstrąg potokowy",
+   "summary": "Rzeczna i jeziorowa forma Salmo trutta, tego samego gatunku co troć wędrowna. Ostrożny, waleczny pstrąg ceniony przez muszkarzy i spinningistów w chłodnej, czystej wodzie.",
+   "identify": "Grzbiet od złocistobrązowego do oliwkowego, boki maślane z czarnymi i czerwonymi plamami, często z jasną obwódką. Ogon prosty lub lekko rozwidlony, z niewieloma plamami lub bez. Płetwa tłuszczowa często z pomarańczowym odcieniem. Ten sam gatunek co srebrna troć.",
+   "where": "Trzyma się przy osłonach: podmyte brzegi, głazy, łany roślin i końce plos. W rzekach szukaj granic między szybką a wolną wodą. W jeziorach patroluje brzegi i spady, latem schodząc głębiej.",
+   "when": "Trze się jesienią i wczesną zimą na czystym żwirze. Najaktywniejszy w wodzie około 8 do 16 °C. Najlepszy wiosną i jesienią; latem łów o świcie, o zmierzchu i w nocy. Żeruje mocno podczas wylotów owadów i gdy deszcz zabarwi wodę.",
+   "tactics": "Rzucaj pod prąd i pozwól nimfie lub suchej musze naturalnie dryfować na granice nurtu i początki plos. W mętnej wodzie prowadź spinner lub streamer w poprzek i z prądem obok osłon, potem zwijaj blisko brzegu.",
+   "eating": "Smaczny, mięso od różowego do białego. Zabieraj tylko małe ryby tam, gdzie wolno, a duże dzikie ryby, będące tarlakami, wypuszczaj.",
+   "care": "Okresy ochronne, limity wymiaru i wody tylko na muchę lub złów i wypuść są częste. Wiele wód wymaga licencji i dodatkowego zezwolenia. Zamocz ręce przed dotknięciem.",
+   "baits": [
+    "Dżdżownica",
+    "Białe robaki",
+    "Larwy chruścików",
+    "Mała rybka",
+    "Konik polny"
+   ],
+   "lures": [
+    "Błystka obrotowa",
+    "Mała błystka wahadłowa",
+    "Wobler minnow",
+    "Mucha sucha",
+    "Nimfa",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Ten sam gatunek. Trocie są srebrne z mniejszą liczbą plam w kształcie x po czasie spędzonym w morzu; pstrągi potokowe pozostają złociste z czerwonymi plamami.",
+    "rainbowTrout": "Tęczowe mają różowy pas boczny i wiele małych plam na ogonie; potokowe nie mają pasa i mają ogon prawie bez plam.",
+    "atlanticSalmon": "Łosoś ma rozwidlony ogon, smukły trzon ogonowy i szczękę kończącą się pod okiem; u pstrągów szczęka sięga za oko."
+   }
+  },
+  "brookTrout": {
+   "name": "Pstrąg źródlany",
+   "summary": "Mały, jaskrawo ubarwiony golec pochodzący ze wschodu Ameryki Północnej, wprowadzony w części Europy. Żyje w zimnych, czystych strumieniach i stawach i jest kochany za wygląd.",
+   "identify": "Ciemnooliwkowy grzbiet z jasnymi, falistymi znakami jak robaki, jasnymi plamami i małymi czerwonymi plamkami z niebieskimi obwódkami na bokach. Dolne płetwy mają jaskrawobiałą przednią krawędź, a za nią czerń. Ogon prawie prosty.",
+   "where": "Zimne górskie strumienie, potoki zasilane źródłami, stawy bobrowe i czyste jeziora. Trzyma się pod kłodami, podmytymi brzegami i w wirach pod progami. Unika wody znacznie powyżej 20 °C, więc latem szukaj przy źródłach i dopływach.",
+   "when": "Trze się jesienią na żwirze, często tam, gdzie wypływa woda gruntowa. Dobrze żeruje od wiosny do jesieni, gdy tylko woda pozostaje chłodna. Na małych strumieniach najlepsze jest słabe światło o świcie i o zmierzchu. Spod lodu zimą w niektórych jeziorach.",
+   "tactics": "Do małych strumieni podchodź nisko i powoli, od dołu. Opuść dżdżownicę lub nimfę w każdą kieszeń i pod każdą kłodę. Na stawach dobrze działa powoli zwijany mały streamer lub spinner przy krawędziach roślin.",
+   "eating": "Doskonały, delikatne mięso. Ryby są małe, więc zabieraj tylko kilka tam, gdzie wolno. Dzikie ryby w małych strumieniach łatwo przełowić.",
+   "care": "Dzikie rodzime populacje są chronione w niektórych miejscach, a gdzie indziej gatunek jest obcy i zabieranie jest zalecane. Sprawdź lokalne przepisy i sezony.",
+   "baits": [
+    "Dżdżownica",
+    "Małe larwy",
+    "Mącznik",
+    "Konik polny",
+    "Świerszcz"
+   ],
+   "lures": [
+    "Mała błystka obrotowa",
+    "Mikro błystka",
+    "Mucha sucha",
+    "Nimfa",
+    "Mały streamer"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Pstrąg źródlany ma jasne plamy na ciemnym ciele i znaki jak robaki na grzbiecie; potokowy ma ciemne plamy na jasnym ciele.",
+    "lakeTrout": "Palia jeziorowa ma głęboko rozwidlony ogon, brak czerwonych plam i szare ubarwienie; pstrąg źródlany ma bardziej prosty ogon i czerwone plamy.",
+    "arcticChar": "Golec zwyczajny nie ma znaków jak robaki na grzbiecie i płetwie grzbietowej, które pstrąg źródlany zawsze ma."
+   }
+  },
+  "lakeTrout": {
+   "name": "Palia jeziorowa",
+   "summary": "Duży, długowieczny golec głębokich, zimnych jezior Ameryki Północnej. Poławiany na trolling latem i spod lodu zimą, rośnie powoli i może osiągać wielkie rozmiary.",
+   "identify": "Ciało od szarego do zielonego pokryte jasnymi plamami, bez czerwonych lub różowych plam. Głęboko rozwidlony ogon. Duża głowa i pysk z ostrymi zębami. Dolne płetwy mogą mieć cienką białą krawędź.",
+   "where": "Głębokie, czyste, zimne jeziora. Blisko powierzchni i brzegu wiosną po zejściu lodu i znów jesienią. Latem schodzi głęboko, często 15 do 40 m, pod termoklinę, przy rafach, podwyższeniach i ławicach drobnicy.",
+   "when": "Trze się jesienią na skalistych mieliznach, często w nocy. Płytko wiosną i późną jesienią, głęboko przez lato. Woli wodę około 8 do 12 °C. Bardzo popularna spod lodu zimą. W głębokiej wodzie światło ma mniejsze znaczenie.",
+   "tactics": "Trolinguj błystki lub woblery z downriggerami lub linką z rdzeniem ołowianym na głębokości, na której sonar pokazuje drobnicę. Spod lodu prowadź tube lub ciężką błystkę blisko dna, potem powoli unoś, by przyciągnąć ryby w górę.",
+   "eating": "Bogate, tłuste mięso. Duże ryby w niektórych jeziorach mają wyższy poziom zanieczyszczeń, więc sprawdź lokalne ostrzeżenia i na stół wybieraj mniejsze ryby.",
+   "care": "Powolny wzrost sprawia, że populacje łatwo przełowić, więc wiele wód ma limity i sezony. Ryby wyciągnięte z głębokiej wody mogą wymagać szybkiego, ostrożnego wypuszczenia.",
+   "baits": [
+    "Martwa stynka",
+    "Paski ciso",
+    "Mięso suckera",
+    "Rybka"
+   ],
+   "lures": [
+    "Ciężki jig",
+    "Tube jig",
+    "Błystka do trollingu",
+    "Błystka flutter",
+    "Duży swimbait"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Pstrąg źródlany ma czerwone plamy, znaki jak robaki na grzbiecie i prawie prosty ogon; palia jeziorowa ma głęboko rozwidlony ogon.",
+    "arcticChar": "Golec zwyczajny często ma różowe lub czerwone plamy na brzuchu i płycej rozwidlony ogon; plamy palii są wszystkie jasne."
+   }
+  },
+  "chinookSalmon": {
+   "name": "Łosoś czawycza",
+   "summary": "Największy łosoś pacyficzny, zwany też king salmon. Anadromiczny, z zarybianymi populacjami słodkowodnymi w takich miejscach jak Wielkie Jeziora. Poszukiwany za rozmiar i siłę.",
+   "identify": "Niebieskozielony grzbiet, srebrne boki, czarne plamy na grzbiecie i na obu płatach ogona. Czarne dziąsła u nasady zębów. Ryby w okresie tarła ciemnieją, stają się czerwonawe lub oliwkowe. Duże, mocne ciało.",
+   "where": "Na morzu wzdłuż krawędzi prądów, cypli i ławic drobnicy, często głęboko. W dużych jeziorach podąża za zimną wodą i drobnicą, latem głęboko. W rzekach trzyma się w głębokich plosach i wchodzi w górę podczas wędrówki tarłowej.",
+   "when": "Wstępy wchodzą do rzek od wiosny do jesieni, zależnie od stada, i trą się od późnego lata do jesieni, po czym giną. Ryby jeziorowe gromadzą się przy ujściach rzek pod koniec lata. Najlepszy o świcie i w pochmurne dni.",
+   "tactics": "Trolinguj z flasherem i hoochie lub ciętym śledziem na głębokości, na której sonar pokazuje drobnicę. W rzekach prowadź woblery wstecznie lub puszczaj ikrę z prądem przez głęboką wodę, w której stoi ryba.",
+   "eating": "Doskonałe, bogate mięso. Szybko wykrwaw i schłódź rybę lodem. W niektórych jeziorach obowiązują ostrzeżenia o spożyciu dużych ryb.",
+   "care": "Niektóre wstępy są zagrożone, więc sezony, zasady zatrzymywania i limity sprzętu często się zmieniają i mogą zostać zamknięte w krótkim czasie. Przed każdą wyprawą sprawdź aktualne przepisy.",
+   "baits": [
+    "Peklowana ikra łososia",
+    "Śledź",
+    "Sardela",
+    "Paski sardynki"
+   ],
+   "lures": [
+    "Błystka do trollingu",
+    "Flasher i hoochie",
+    "Wobler",
+    "Duży spinner",
+    "Drift bobber"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Czawycza ma czarne dziąsła i plamy na obu płatach ogona; kiżucz ma białe dziąsła i plamy tylko na górnym płacie ogona.",
+    "rainbowTrout": "Tęczaki morskie (steelhead) mają biały pysk, mniej promieni płetwy odbytowej i różowy pas; w pysku czawyczy jest czarny."
+   }
+  },
+  "cohoSalmon": {
+   "name": "Łosoś kiżucz",
+   "summary": "Łosoś pacyficzny zwany też silver salmon. Anadromiczny, z zarybianymi populacjami w Wielkich Jeziorach. Znany z powietrznych holów i chętnie bierze przynęty sztuczne.",
+   "identify": "Metalicznie niebieski grzbiet, jaskrawosrebrne boki, małe czarne plamy na grzbiecie i tylko na górnym płacie ogona. Białe dziąsła u nasady zębów. Samce w okresie tarła stają się czerwone, z haczykowatą szczęką.",
+   "where": "Blisko powierzchni nad głębszą wodą na morzu, wzdłuż linii pływów i wokół ławic drobnicy. W jeziorach krąży po otwartej wodzie, podążając za granicami temperatury. W rzekach trzyma się w wolnych plosach, starorzeczach i przy drewnianych osłonach.",
+   "when": "Wchodzi do rzek od późnego lata do zimy i trze się jesienią i wczesną zimą, po czym ginie. Rano ryby są blisko powierzchni. Deszcz podnoszący rzeki często przyprowadza świeże ryby.",
+   "tactics": "Trolinguj szybko blisko powierzchni z błystkami lub przynętą za flasherem. W rzekach rzucaj spinnery lub jigi z podrywami przez wolne plosa i zwijaj równomiernie.",
+   "eating": "Bardzo dobre, delikatne czerwone mięso. Szybko wykrwaw i schłódź. Sprawdź lokalne wskazówki o zanieczyszczeniach dla ryb z Wielkich Jezior.",
+   "care": "Ryby dzikie i z wylęgarni mogą mieć różne przepisy, często zależne od tego, czy płetwa tłuszczowa jest obcięta. Sezony i zasady zatrzymywania zmieniają się z roku na rok.",
+   "baits": [
+    "Peklowana ikra łososia",
+    "Pasek śledzia",
+    "Sardela",
+    "Krewetki"
+   ],
+   "lures": [
+    "Błystka obrotowa",
+    "Błystka",
+    "Flasher i hoochie",
+    "Jig z podrywami",
+    "Mucha streamer"
+   ],
+   "lookAlikes": {
+    "chinookSalmon": "Kiżucz ma białe dziąsła i plamy tylko na górnym płacie ogona; czawycza ma czarne dziąsła i plamy na całym ogonie.",
+    "rainbowTrout": "Tęczowe mają różowy pas i plamy na całym ogonie; srebrny kiżucz nie ma różowego pasa."
+   }
+  },
+  "whiteBass": {
+   "name": "Bass biały",
+   "summary": "Mały, stadny bass strefy umiarkowanej z rzek i zbiorników Ameryki Północnej. Często występuje w dużych ilościach i jest łowiony szybko, gdy ławice ścigają drobnicę przy powierzchni.",
+   "identify": "Srebrzyste, wysokie i bocznie spłaszczone ciało z cienkimi ciemnymi poziomymi pasami, często bladymi lub przerywanymi. Dwie płetwy grzbietowe, prawie rozdzielone. Mała głowa z lekko wysuniętą dolną szczęką.",
+   "where": "Otwarta woda zbiorników i dużych rzek przy cyplach, płyciznach i krawędziach kanałów. Wiosną gromadzi się poniżej zapór i w dopływach. Latem podąża za ławicami shadów i widać, jak łamie powierzchnię.",
+   "when": "Trze się wiosną w dopływach i poniżej zapór, gdy woda osiąga około 12 do 18 °C. Lato i początek jesieni przynoszą żerowanie przy powierzchni o świcie i o zmierzchu. Ławice są w ruchu, więc obserwuj ptaki i wiry.",
+   "tactics": "Gdy ryby łamią powierzchnię, rzuć małą błystkę lub jig w wir i zwijaj szybko. Wiosną łów jigami lub rybkami w prądzie poniżej zapór i w dopływach.",
+   "eating": "Smaczny na świeżo. Usuń ciemnoczerwoną linię z filetu dla łagodniejszego smaku. Zwykle jest go dużo.",
+   "care": "Często obowiązują szczodre limity, ale niektóre wody mają przepisy tam, gdzie bass biały miesza się z hybrydami lub skalnikiem pręgowanym. Kolce płetwy grzbietowej są ostre.",
+   "baits": [
+    "Żywa rybka",
+    "Shad",
+    "Mały rak",
+    "Cięta przynęta"
+   ],
+   "lures": [
+    "Mała błystka",
+    "Błystka obrotowa",
+    "Grub na główce jig",
+    "Popper powierzchniowy",
+    "Blade bait"
+   ],
+   "lookAlikes": {
+    "stripedBass": "Skalniki są dłuższe i smuklejsze, z wyraźnymi nieprzerwanymi pasami i dwiema płytkami zębów na języku; bass biały ma jedną."
+   }
+  },
+  "zander": {
+   "name": "Sandacz",
+   "summary": "Duży europejski drapieżnik spokrewniony z okoniem i sandaczem amerykańskim. Dzięki dużym oczom żeruje przy słabym świetle i jest poszukiwany za holowanie i doskonałe białe mięso.",
+   "identify": "Długie, smukłe ciało, szarozielony grzbiet, srebrne boki z ciemniejszymi pionowymi pręgami. Dwie oddzielne płetwy grzbietowe, pierwsza kolczasta, z rzędami ciemnych plam. Duże, szkliste oczy. Wyraźne, kłopodobne zęby.",
+   "where": "Mętne jeziora, wolne rzeki, kanały i zbiorniki. Trzyma się przy strukturach dna: spadach, krawędziach kanałów, filarach mostów, nabrzeżach portowych i zawadach. Przy słabym świetle i w mętnej wodzie wchodzi płycej.",
+   "when": "Trze się wiosną, gdy woda osiąga około 10 do 14 °C, a samce pilnują gniazd. Najlepszy od późnego lata przez jesień i zimę. Żeruje najchętniej o zmierzchu, o świcie, w nocy oraz w pochmurne dni lub w mętnej wodzie.",
+   "tactics": "Podbijaj gumowego szada przy dnie krótkimi podrywami, utrzymując kontakt przy opadzie. Z łodzi łów pionowo na krawędziach. Statyczne martwe rybki na lekkich zestawach działają o zmierzchu, bo sandacz wypuszcza przynętę, gdy czuje opór.",
+   "eating": "Doskonałe zwarte białe mięso z niewielką liczbą ości. Zabieraj tylko tyle, ile potrzebujesz, i wypuszczaj duże tarlaki.",
+   "care": "W Europie kontynentalnej częste są wiosenne okresy ochronne i limity wymiaru. W części Wielkiej Brytanii jest gatunkiem obcym, a przepisy o wypuszczaniu lub przenoszeniu się różnią. Uważaj na zęby i kolce płetwy grzbietowej.",
+   "baits": [
+    "Małe martwe rybki",
+    "Żywa płoć",
+    "Pasek ryby",
+    "Dżdżownica"
+   ],
+   "lures": [
+    "Gumowy szad na główce jig",
+    "Robak drop shot",
+    "Smukły crankbait",
+    "Blade bait",
+    "Jig pionowy"
+   ],
+   "lookAlikes": {
+    "walleye": "Sandacz amerykański ma białą końcówkę dolnego płata ogona i ciemną plamę z tyłu pierwszej płetwy grzbietowej; sandacz europejski nie ma żadnej z nich.",
+    "europeanPerch": "Okoń ma wysokie ciało z wyraźnymi ciemnymi pręgami, czerwone dolne płetwy i nie ma kłów; sandacz jest smukły i ma duże kły."
+   }
+  },
+  "tench": {
+   "name": "Lin",
+   "summary": "Krępa, oliwkowozielona ryba stojących i wolno płynących wód Europy, wsiedlona także w Australii. Lubiany przez wędkarzy łowiących ryby spokojnego żeru za mocne holowanie na zarośniętych łowiskach.",
+   "identify": "Grube ciało z drobnymi łuskami pod warstwą śluzu, od oliwkowego do złotozielonego. Małe, czerwonopomarańczowe oko. Jeden mały wąsik w każdym kąciku pyska. Zaokrąglone płetwy, u samców większe brzuszne.",
+   "where": "Zarośnięte jeziora, stawy, żwirownie i wolne rzeki z miękkim dnem. Żeruje blisko grążeli, trzcin i krawędzi roślin, zwykle przy dnie. Bąble wydobywające się w zwartych skupiskach często zdradzają żerujące ryby.",
+   "when": "Trze się późną wiosną i latem, gdy woda przekroczy około 18 °C. Najlepsze wędkowanie od późnej wiosny do wczesnej jesieni. Żeruje najchętniej o świcie i w pierwszych godzinach światła. W zimnej wodzie staje się ospały.",
+   "tactics": "Przegrab lub zanęć łowisko przy roślinach, potem łów na spławik leżący, z kukurydzą lub dżdżownicą. Method feeder lub koszyczek otwarty z zanętą i białymi robakami też dobrze działa nad czystym miejscem.",
+   "eating": "Jadalny, ale często ma posmak mułu i rzadko jest zabierany. Większość wędkarzy szybko wypuszcza wszystkie liny.",
+   "care": "Wiele wód ma okresy ochronne dla ryb spokojnego żeru lub przepisy o zabieraniu i przenoszeniu ryb. Z ochronnym śluzem obchodź się ostrożnie: mokre ręce i miękka mata.",
+   "baits": [
+    "Kukurydza",
+    "Białe robaki",
+    "Poczwarki much",
+    "Czerwony robak",
+    "Płatki chleba",
+    "Małe pellety"
+   ],
+   "lures": [
+    "Mała obciążona nimfa",
+    "Mucha z larwy ochotki",
+    "Mała mucha buzzer"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Karaś jest wysoki, brązowy i bez wąsików; lin jest oliwkowozielony, z drobnymi łuskami, czerwonymi oczami i dwoma wąsikami."
+   }
+  },
+  "roach": {
+   "name": "Płoć",
+   "summary": "Jedna z najpospolitszych ryb spokojnego żeru Europy. Srebrzysty gatunek stadny, który żeruje przez cały rok i jest podstawą dla wędkarzy zawodniczych i rekreacyjnych.",
+   "identify": "Srebrne ciało z niebieskozielonym grzbietem, czerwonym okiem i płetwami dolnymi od pomarańczowych do czerwonych. Początek płetwy grzbietowej leży dokładnie nad nasadą płetw brzusznych. Pysk na wysokości lub nieco poniżej czubka głowy.",
+   "where": "Jeziora, kanały i wolniejsze rzeki. Latem na krawędziach roślin i nad żwirem, zimą w głębszej, wolniejszej wodzie, np. w przystaniach, zakolach i zagłębieniach. W czystej wodzie często w toni, a gdy zimno, blisko dna.",
+   "when": "Trze się wiosną wśród roślin, gdy woda ogrzeje się do około 12 °C. Żeruje przez cały rok i jest jednym z najlepszych gatunków zimowych. Najlepsza przy słabym świetle i w lekko zabarwionej wodzie. Jasne, słoneczne dni spychają ryby głębiej.",
+   "tactics": "Podawaj stały strumyk białych robaków lub konopi i łów na lekki spławik nad zanętą, dopasowując głębokość do braku brań. Na rzekach prowadź spławik z prądem z szybkością nurtu.",
+   "eating": "Jadalna, ale bardzo oścista, więc rzadko jadana. Często używana jako żywa lub martwa przynęta, tam gdzie wolno.",
+   "care": "Okresy ochronne dla ryb spokojnego żeru obowiązują na wielu rzekach. Przepisy o używaniu płoci jako przynęty i przenoszeniu ryb między wodami różnią się, więc sprawdź przed zabraniem jakiejkolwiek.",
+   "baits": [
+    "Białe robaki",
+    "Poczwarki much",
+    "Ziarna konopi",
+    "Kulki z chleba",
+    "Kukurydza",
+    "Larwy ochotki"
+   ],
+   "lures": [
+    "Mała nimfa",
+    "Mała mucha mokra",
+    "Maleńka mucha sucha"
+   ],
+   "lookAlikes": {
+    "rudd": "Wzdręga ma pysk skierowany ku górze, złociste boki i płetwę grzbietową za brzusznymi; płoć ma czerwone oko i grzbietową nad brzusznymi.",
+    "commonBream": "Młode leszcze są wyższe i bardziej spłaszczone, z długą płetwą odbytową i matowymi płetwami; płoć jest bardziej okrągła, z czerwonymi płetwami.",
+    "ide": "Jaź ma mniejszą głowę z liczniejszymi, drobniejszymi łuskami, żółte oko i lekko wklęsłą płetwę odbytową."
+   }
+  },
+  "rudd": {
+   "name": "Wzdręga",
+   "summary": "Złocista ryba spokojnego żeru zarośniętych, stojących wód Europy, żerująca przy powierzchni. Jaskrawe płetwy i chęć brania blisko powierzchni czynią ją letnim ulubieńcem.",
+   "identify": "Wysokie, złotobrązowe ciało z jaskrawoszkarłatnymi płetwami. Pysk skierowany ku górze, przystosowany do żerowania przy powierzchni. Płetwa grzbietowa wyraźnie za linią płetw brzusznych. Ostry kil na brzuchu między brzusznymi a odbytową.",
+   "where": "Płytkie, zarośnięte jeziora, stawy, rowy melioracyjne i wolne rzeki. Żeruje przy powierzchni wzdłuż trzcin i grążeli. W ciepłą pogodę krąży w górnych warstwach; w zimną schodzi przy dno.",
+   "when": "Trze się późną wiosną i na początku lata nad roślinnością. Najlepsza od późnej wiosny do wczesnej jesieni, w ciepłą, spokojną pogodę. Wieczorem żeruje na owadach przy powierzchni. Zimą spokojniejsza niż płoć.",
+   "tactics": "Zanęcaj pływającym chlebem lub białymi robakami blisko trzcin i łów na lekki spławik ustawiony płytko albo przynętą powoli opadającą. Mała mucha sucha na lekkiej wędce muchowej łowi latem krążące ryby.",
+   "eating": "Oścista i rzadko jadana. Wypuszczaj ryby ostrożnie.",
+   "care": "Okresy ochronne dla ryb spokojnego żeru i przepisy o przenoszeniu ryb obowiązują w wielu wodach.",
+   "baits": [
+    "Pływający chleb",
+    "Białe robaki",
+    "Poczwarki much",
+    "Kukurydza",
+    "Małe owady"
+   ],
+   "lures": [
+    "Mała mucha sucha",
+    "Mała nimfa",
+    "Mała mucha mokra",
+    "Maleńki spinner"
+   ],
+   "lookAlikes": {
+    "roach": "Płoć ma prosty pysk, czerwone oko i płetwę grzbietową dokładnie nad brzusznymi; wzdręga ma pysk skierowany ku górze i bardziej czerwone płetwy."
+   }
+  },
+  "chub": {
+   "name": "Kleń",
+   "summary": "Śmiała, wytrzymała ryba rzeczna Europy, która zjada niemal wszystko. Klenie można łowić przez cały rok i są klasycznym celem na małych rzekach.",
+   "identify": "Długie, obłe ciało z szeroką głową i dużym pyskiem. Duże łuski z ciemnymi obwódkami tworzące siatkowy wzór. Ciemnoszarozielony grzbiet, mosiężne boki. Płetwa grzbietowa szara, odbytowa i brzuszne pomarańczowoczerwone. Zaokrąglona, wypukła płetwa odbytowa.",
+   "where": "Rzeki i strumienie, czasem jeziora. Trzyma się pod nawisającymi drzewami, przy zawadach, podmytych brzegach, tratwach z gałęzi i filarach mostów. Latem stoi na szybszych gładkich odcinkach; zimą w wolnych, głębokich miejscach przy osłonach.",
+   "when": "Trze się późną wiosną na żwirowych płyciznach. Żeruje cały rok, także w zimnej wodzie, gdy niewiele innych ryb bierze. Zmierzch i pochmurne dni są owocne. Przybierająca, zabarwiona woda po deszczu jest często doskonała.",
+   "tactics": "Łów luźną żyłką lub metodą touch-legering dużym kawałkiem chleba lub pasty serowej blisko zawady i trzymaj wędkę. Latem rzucaj małym crankbaitem lub muchą powierzchniową pod nawisające drzewa.",
+   "eating": "Ościsty, z miękkim mięsem i rzadko jadany. Wypuszczaj ryby.",
+   "care": "Rzeki często mają wiosenne okresy ochronne dla ryb spokojnego żeru. Klenie są ostrożne, więc zachowuj się nisko i cicho przy brzegu.",
+   "baits": [
+    "Płatki chleba",
+    "Pasta serowa",
+    "Duży robak",
+    "Ślimaki bezskorupowe",
+    "Białe robaki",
+    "Mielonka"
+   ],
+   "lures": [
+    "Mały crankbait",
+    "Błystka obrotowa",
+    "Mucha powierzchniowa",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "ide": "Jaź ma mniejszą głowę, liczniejsze i drobniejsze łuski oraz wklęsłą krawędź płetwy odbytowej; kleń ma dużą głowę i wypukłą płetwę odbytową.",
+    "asp": "Boleń ma ogromny pysk sięgający pod oko i wysuniętą żuchwę; kleń ma bardziej okrągłą, tępą głowę."
+   }
+  },
+  "barbel": {
+   "name": "Brzana",
+   "summary": "Potężna ryba rzeczna Europy żerująca przy dnie, stworzona do silnego prądu. Słynie z odjazdów, od których kołowrotek aż krzyczy, i jest czołowym celem rzecznych wędkarzy trofeowych.",
+   "identify": "Długie ciało z płaskim brzuchem, grzbiet i boki od brązowego do złotobrązowego. Dolny pysk z grubymi wargami i czterema wąsikami. Dolne płetwy od koralowych do pomarańczowych. Wysoka płetwa grzbietowa ze sztywnym, ząbkowanym przednim promieniem.",
+   "where": "Rzeki o szybkim do średniego nurcie, z żwirowym lub kamienistym dnem. Trzyma się pod łanami roślin, przy zawadach, w głębszych korytach i na granicy szybkiej i wolnej wody. Żeruje przy dnie, często w silnym prądzie.",
+   "when": "Trze się późną wiosną na czystych żwirowych płyciznach. Najlepsza od lata do jesieni. Żeruje najbardziej o zmierzchu i w ciemności. Okres ocieplenia lub przybierająca, zabarwiona woda mogą ożywić ryby zimą.",
+   "tactics": "Zanęć żwirowy odcinek konopiami i pelletami, potem łów ciężkim feederem lub z ołowiem i pelletem na włosie. Trzymaj sprzęt mocno, bo branie zwykle jest nagłym szarpnięciem.",
+   "eating": "Ikra brzany jest trująca i nigdy nie wolno jej jeść. Ryba jest oścista i prawie zawsze wypuszczana.",
+   "care": "Brzanę po pełnym odzyskaniu sił wypuść głową pod prąd, bo po długim holu jest zmęczona. Okresy ochronne na rzekach są częste.",
+   "baits": [
+    "Pellety z halibuta",
+    "Kulki proteinowe",
+    "Mielonka",
+    "Ziarna konopi",
+    "Białe robaki",
+    "Duży robak"
+   ],
+   "lures": [
+    "Ciężka nimfa",
+    "Mały jig",
+    "Mała guma"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Karp ma wysokie ciało z długą płetwą grzbietową wzdłuż grzbietu; brzana jest smukła, z płaskim brzuchem i krótką płetwą grzbietową."
+   }
+  },
+  "ide": {
+   "name": "Jaź",
+   "summary": "Stadny przedstawiciel rodziny karpiowatych w większych rzekach i jeziorach Europy. Hodowany także jako złota orfa. Bierze przynęty naturalne, sztuczne i muchy.",
+   "identify": "Krępe ciało, od srebrnego do mosiężnego, ciemniejszy grzbiet. Głowa mała w porównaniu z głową klenia. Płetwy od różowawych do czerwonawych. Oko żółtawe. Krawędź płetwy odbytowej lekko wklęsła. Łuski mniejsze niż u klenia.",
+   "where": "Duże nizinne rzeki, starorzecza, kanały i jeziora, także słonawe części Bałtyku. Trzyma się przy roślinach, mostach i zmianach głębokości, często w toni. Wiosną wędruje w górę do żwiru.",
+   "when": "Trze się wcześnie wiosną na żwirze lub zalanej roślinności, często gdy woda jest jeszcze zimna. Żeruje od wiosny do jesieni, często przy powierzchni, na owadach. Wieczór jest zwykle najlepszy.",
+   "tactics": "Łów na spławik z białymi robakami lub dżdżownicą nad luźną zanętą w spokojnej wodzie. Latem rzucaj małe spinnery lub muchy suche do ryb żerujących blisko powierzchni.",
+   "eating": "Jadalny, ale ościsty. Zwykle wypuszczany.",
+   "care": "Wiosenne okresy ochronne obowiązują w wielu regionach. Przepisy o przenoszeniu ryb obowiązują, zwłaszcza dla ozdobnej złotej orfy w niektórych krajach.",
+   "baits": [
+    "Białe robaki",
+    "Poczwarki much",
+    "Chleb",
+    "Dżdżownice",
+    "Kukurydza"
+   ],
+   "lures": [
+    "Mały spinner",
+    "Mała błystka",
+    "Nimfa",
+    "Mucha sucha"
+   ],
+   "lookAlikes": {
+    "chub": "Kleń ma szeroką głowę, większe łuski i wypukłą płetwę odbytową; jaź ma mniejszą głowę i lekko wklęsłą płetwę odbytową.",
+    "roach": "Płoć ma czerwone oko, mniejsze, wyższe ciało i większe łuski; jaź ma żółte oko i dłuższe ciało."
+   }
+  },
+  "asp": {
+   "name": "Boleń",
+   "summary": "Szybki, drapieżny przedstawiciel karpiowatych z Europy Środkowej i Wschodniej. Poluje na drobnicę przy powierzchni i jest emocjonującym celem dla spinningistów na dużych rzekach.",
+   "identify": "Długie, opływowe srebrne ciało z ciemnym grzbietem. Bardzo duży pysk sięgający pod oko, z wysuniętą żuchwą wchodzącą we wcięcie górnej. Brak zębów w szczękach. Szare płetwy grzbietowa i ogonowa.",
+   "where": "Duże rzeki, zbiorniki i jeziora z otwartą wodą. Poluje przy jazach, główkach ostróg, ujściach rzek i granicach nurtu. Często ściga drobnicę przy powierzchni, zostawiając widoczne pluski.",
+   "when": "Trze się wcześnie wiosną na żwirze w prądzie. Najlepszy od późnej wiosny do jesieni. Żerowanie przy powierzchni jest najsilniejsze o świcie i o zmierzchu oraz w ciepłe letnie dni. Zimą spokojniejszy, żeruje głębiej.",
+   "tactics": "Obserwuj ataki przy powierzchni, potem rzucaj daleko za nie smukłą, ciężką przynętą i zwijaj szybko. Przy jazach rzucaj w poprzek nurtu i zwijaj szybko tuż pod powierzchnią.",
+   "eating": "Jadalny, ale z wieloma drobnymi ościami. Najczęściej wypuszczany.",
+   "care": "Chroniony lub objęty okresami ochronnymi w części zasięgu. Sprawdź lokalne przepisy.",
+   "baits": [
+    "Małe rybki przynętowe",
+    "Ukleja",
+    "Duże owady"
+   ],
+   "lures": [
+    "Jig do rzutu",
+    "Smukła błystka",
+    "Stickbait powierzchniowy",
+    "Pencil popper",
+    "Mały wobler minnow",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "chub": "Kleń ma okrągłą, tępą głowę i mniejszy pysk; boleń ma długi, szeroki pysk i wysuniętą żuchwę.",
+    "ide": "Jaź ma mały pysk i wyższe ciało; boleń jest smukły, z pyskiem sięgającym ku oku."
+   }
+  },
+  "welsCatfish": {
+   "name": "Sum europejski",
+   "summary": "Największa ryba słodkowodna Europy, ogromny sum wielkich rzek i jezior. Poszukiwany przez wyspecjalizowanych wędkarzy ze względu na rozmiary i siłę.",
+   "identify": "Długie ciało bez łusek z szeroką, płaską głową i bardzo szerokim pyskiem. Dwa długie wąsy na górnej szczęce i cztery krótkie pod brodą. Maleńka płetwa grzbietowa i bardzo długa płetwa odbytowa sięgająca ogona. Ciemne, marmurkowe ubarwienie.",
+   "where": "Duże, wolne rzeki, głębokie jeziora i zbiorniki. Leży w głębokich dołach, pod podmytymi brzegami, przy zwalonych drzewach i w miejscach pełnych zawad. W nocy przenosi się na płytsze żerowiska.",
+   "when": "Trze się od późnej wiosny do początku lata, gdy woda osiąga około 20 °C. Najaktywniejszy od późnej wiosny do jesieni, w ciepłej wodzie. Żeruje głównie nocą i przy słabym świetle. W zimnej zimowej wodzie nieaktywny.",
+   "tactics": "Nocą łów żywą lub martwą rybką pod spławikiem lub na mocnym zestawie przydennym blisko zawad. Z łodzi używaj klonka, by przywołać ryby, i podawaj przynętę na zestawie pionowym.",
+   "eating": "Małe ryby są smaczne. Duże mogą mieć wyższy poziom zanieczyszczeń, więc je wypuszczaj.",
+   "care": "W niektórych krajach introdukowany, a przepisy ograniczające przenoszenie lub zabieranie się różnią. Używaj mocnego sprzętu i obchodź się ostrożnie z dużymi rybami, na mokrej macie lub w wodzie.",
+   "baits": [
+    "Żywe ryby",
+    "Kałamarnica",
+    "Pęk robaków",
+    "Pijawki",
+    "Pellety z halibuta"
+   ],
+   "lures": [
+    "Duży gumowy szad",
+    "Duży spinnerbait",
+    "Duży wobler",
+    "Crankbait lipless"
+   ],
+   "lookAlikes": {
+    "burbot": "Miętus ma jeden wąs na brodzie, dwie płetwy grzbietowe i marmurkowe płowe ubarwienie; sum ma sześć wąsów i maleńką płetwę grzbietową."
+   }
+  },
+  "grayling": {
+   "name": "Lipień",
+   "summary": "Smukła, srebrzysta ryba zimnych, czystych rzek Europy z dużą, żagłowatą płetwą grzbietową. Popularna wśród muszkarzy, zwłaszcza jesienią i zimą.",
+   "identify": "Srebrnoszare ciało z rozproszonymi czarnymi plamami. Bardzo duża płetwa grzbietowa z czerwonymi i fioletowymi znakami, większa u samców. Mały pysk, źrenice w kształcie gruszki. Ma małą płetwę tłuszczową jak pstrągi.",
+   "where": "Zimne rzeki o szybkim do średniego nurcie, z żwirowym dnem. Trzyma się stadami na gładkich odcinkach, głębszych bystrzach i końcach plos, zwykle blisko dna. Czysta, dobrze natleniona woda jest niezbędna.",
+   "when": "Trze się wiosną na żwirze. Najlepszy od późnego lata do zimy, gdy lipienie dobrze żerują w zimnej wodzie. Zimą często najlepsze jest południe. Bardzo wrażliwy na ciepłą wodę i zanieczyszczenia.",
+   "tactics": "Łów małymi obciążonymi nimfami blisko dna na krótkiej lince, w stylu czeskim lub euro, przez bystrza i gładkie odcinki. Prowadzenie białych robaków na spławiku stick też działa.",
+   "eating": "Delikatne mięso, które podobno pachnie tymiankiem. Najlepszy świeży, ale wielu wędkarzy wypuszcza wszystkie lipienie.",
+   "care": "Chroniony lub tylko do wypuszczenia na wielu rzekach. Obchodź się delikatnie i wypuszczaj szybko, bo lipień jest wrażliwy na stres.",
+   "baits": [
+    "Białe robaki",
+    "Czerwony robak",
+    "Larwy chruścików",
+    "Kukurydza"
+   ],
+   "lures": [
+    "Mała nimfa",
+    "Mucha sucha",
+    "Zestaw do euro nymphingu",
+    "Mały spinner"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Pstrąg potokowy ma czerwone plamy i małą płetwę grzbietową; lipień ma wysoką, żagłowatą płetwę grzbietową i mały pysk."
+   }
+  },
+  "atlanticSalmon": {
+   "name": "Łosoś atlantycki",
+   "summary": "Łosoś północnego Atlantyku, rodzący się w rzekach i dojrzewający w morzu, zanim wróci na tarło. Tradycyjny cel muszkarzy w Europie i północno-wschodniej Ameryce Północnej.",
+   "identify": "Srebrne ciało z ciemnym grzbietem i małymi czarnymi plamami w kształcie x, niewiele poniżej linii bocznej. Smukły trzon ogonowy i lekko rozwidlony ogon. Górna szczęka kończy się pod okiem. Samce w okresie tarła stają się brązowoczerwone z haczykowatą szczęką.",
+   "where": "Rzeki w drodze na tarliska. Leży w plosach i na bystrzach, na końcach plos, powyżej i poniżej progów oraz przy głazach. Rusza przy przybierającej wodzie i odpoczywa w głębszych plosach, gdy rzeki są niskie.",
+   "when": "Wchodzi do rzek od wiosny do jesieni, zależnie od rzeki, i trze się późną jesienią i zimą. Świeże ryby po deszczu i przy przybierającej wodzie najchętniej biorą. Słabe światło i chłodna woda pomagają.",
+   "tactics": "Prowadź mokrą muchę lub tube fly w poprzek i z prądem przez ploso, pozwalając jej powoli przejść. Po każdym rzucie zrób krok, by pokryć całą wodę. Spinning działa tam, gdzie jest dozwolony.",
+   "eating": "Doskonałe mięso, ale dzikie łososie są w większości wypuszczane. To, co zwykle kupujesz, to łosoś hodowlany.",
+   "care": "Dzikie stada zanikają w wielu regionach, a obowiązkowe wypuszczanie, przepisy tylko na muchę i sezony są częste. Wiele wód wymaga licencji i zezwolenia na odcinek.",
+   "baits": [
+    "Krewetka duża",
+    "Krewetka",
+    "Dżdżownica"
+   ],
+   "lures": [
+    "Mucha mokra",
+    "Tube fly",
+    "Błystka",
+    "Spinner",
+    "Wobler"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Troć ma prosty ogon, grubszy trzon ogonowy i szczękę sięgającą za oko; łosoś ma rozwidlony ogon i smukły trzon.",
+    "brownTrout": "Pstrąg potokowy jest złocistobrązowy z czerwonymi plamami i wieloma plamami poniżej linii bocznej; łosoś jest srebrny, z niewieloma."
+   }
+  },
+  "arcticChar": {
+   "name": "Golec zwyczajny",
+   "summary": "Golec zimnych wód północnych jezior i rzek oraz najbardziej północna ryba słodkowodna. Istnieją formy osiadłe i morskie. Barwny, zwłaszcza w okresie tarła.",
+   "identify": "Smukłe ciało, ciemny grzbiet, boki od srebrnych do pomarańczowych z bladoróżowymi, czerwonymi lub kremowymi plamami. Brzuch od pomarańczowego do czerwonego u ryb w okresie tarła. Dolne płetwy z białą przednią krawędzią. Ogon lekko rozwidlony.",
+   "where": "Głębokie, zimne, czyste jeziora, latem często w głębokiej wodzie; także górskie strumienie, północne rzeki i wybrzeża. Płytko tuż po zejściu lodu i jesienią na żwirze. Formy morskie gromadzą się przy ujściach rzek.",
+   "when": "Trze się jesienią na żwirowym lub skalistym dnie w jeziorach i rzekach. Najlepszy wczesnym latem przy brzegu i spod lodu zimą. W czystych jeziorach najlepsze jest słabe światło.",
+   "tactics": "Spod lodu prowadź małą błystkę lub jig z białym robakiem blisko dna. Na otwartej wodzie trolinguj lub rzucaj małe błystki wczesnym latem wzdłuż brzegów i dopływów.",
+   "eating": "Doskonałe różowe mięso. Zabieraj tylko kilka tam, gdzie wolno.",
+   "care": "Odizolowane populacje są wrażliwe i w niektórych miejscach chronione. Sezony i limity bardzo się różnią. Ryby wyciągnięte z głębokiej wody wymagają szybkiego wypuszczenia.",
+   "baits": [
+    "Robak",
+    "Biały robak",
+    "Pasek małej rybki",
+    "Krewetka"
+   ],
+   "lures": [
+    "Mała błystka",
+    "Mały jig",
+    "Spinner",
+    "Nimfa",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Pstrąg źródlany ma znaki jak robaki na grzbiecie i płetwie grzbietowej; golec zwyczajny ich nie ma.",
+    "lakeTrout": "Palia jeziorowa ma głęboko rozwidlony ogon i tylko jasne plamy; golec ma płytsze rozwidlenie i czerwone lub różowe plamy.",
+    "brownTrout": "Pstrąg potokowy ma czarne plamy; golec zwyczajny tylko jasne, bez czarnych."
+   }
+  },
+  "burbot": {
+   "name": "Miętus",
+   "summary": "Jedyny słodkowodny przedstawiciel rodziny dorszowatych. Zimnolubna ryba przydenna północnych jezior i rzek, łowiona głównie spod lodu zimą.",
+   "identify": "Długie, węgorzowate ciało, marmurkowo żółtobrązowe z ciemnymi znakami. Jeden wyraźny wąsik pod brodą. Dwie płetwy grzbietowe, druga bardzo długa, i długa odbytowa. Drobne łuski i śliska skóra.",
+   "where": "Głębokie, zimne jeziora i rzeki ze skalistym lub miękkim dnem. Zimą przenosi się płycej na tarło nad żwirem i piaskiem. Latem schodzi głęboko, pod kamienie i w zimną wodę.",
+   "when": "Trze się w środku zimy, często pod lodem. Najlepszy od późnej jesieni do wczesnej wiosny. Żeruje głównie nocą, przy dnie. W ciepłej letniej wodzie nieaktywny.",
+   "tactics": "Łów przy dnie martwą rybką lub świecącym jigiem z kawałkiem ryby, nocą, spod lodu lub z brzegu. Układaj przynęty nad piaskiem lub żwirem blisko skalistych stoków.",
+   "eating": "Bardzo dobre, zwarte białe mięso. W niektórych krajach jada się wątrobę. Przed gotowaniem zdejmij skórę.",
+   "care": "Wyginął w części zasięgu, w tym w Wielkiej Brytanii, i jest chroniony w niektórych miejscach. Sprawdź lokalne przepisy.",
+   "baits": [
+    "Martwa rybka",
+    "Pasek ryby",
+    "Dendrobena",
+    "Stynka"
+   ],
+   "lures": [
+    "Świecący jig",
+    "Błystka pionowa",
+    "Błystka z grzechotką"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Sum ma sześć wąsów i maleńką płetwę grzbietową; miętus ma jeden wąs na brodzie i dwie płetwy grzbietowe."
+   }
+  },
+  "murrayCod": {
+   "name": "Dorsz murrayski",
+   "summary": "Największa ryba słodkowodna Australii, rodzima dla dorzecza Murray-Darling. Długowieczny, potężny drapieżnik i ikoniczny cel spinningistów.",
+   "identify": "Grube ciało, marmurkowo zielone do żółtozielonego, z ciemniejszymi plamami i kremowym brzuchem. Duża, szeroka głowa z dużym pyskiem. Zaokrąglony ogon i płetwy. Płetwy często mają białe krawędzie.",
+   "where": "Rzeki, starorzecza (billabongi) i zbiorniki dorzecza Murray-Darling. Trzyma się przy zawadach, takich jak zwalone drzewa, kamienne progi i podmyte brzegi. Często w głębszych dołach, zasadzając się na zdobycz z osłony.",
+   "when": "Trze się od wiosny do początku lata (półkula południowa, mniej więcej od października do grudnia). Najlepsze łowienie od późnego lata do wczesnej zimy. Aktywny o świcie, o zmierzchu, w nocy i przy przybierających rzekach.",
+   "tactics": "Rzucaj spinnerbaity lub głęboko schodzące crankbaity tuż przy zawadach i zwijaj blisko struktury. Przynęty powierzchniowe nocą nad zawadami mogą sprowokować duże ryby.",
+   "eating": "Smaczny, ale duże ryby lepiej wypuszczać, bo są pierwszorzędnymi tarlakami.",
+   "care": "Wiosenny okres ochronny i limity okna wymiarowego obowiązują w dużej części zasięgu. Ryby rodzime są ściśle chronione. Z dużymi rybami obchodź się ostrożnie.",
+   "baits": [
+    "Yabby",
+    "Krewetki",
+    "Larwy bardi",
+    "Dżdżownice"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Głęboko schodzący crankbait",
+    "Przynęta powierzchniowa",
+    "Duży swimbait",
+    "Chatterbait"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenPerch": {
+   "name": "Okoń złoty",
+   "summary": "Rodzima australijska ryba słodkowodna, znana też jako yellowbelly lub callop. Występuje w rzekach i jeziorach śródlądowych i jest zarybiana w zbiornikach.",
+   "identify": "Wysokie, bocznie spłaszczone ciało, grzbiet od oliwkowozielonego do brązowego, żółty brzuch. Mała głowa z wklęsłym profilem czoła. Zaokrąglony ogon. Przednia część płetwy grzbietowej kolczasta.",
+   "where": "Rzeki, jeziora i zbiorniki wewnątrz kraju w dorzeczu Murray-Darling i dalej. Trzyma się przy zawadach, kamiennych progach i drewnie w zbiornikach. Gdy ciepło, porusza się wzdłuż brzegów i w płytkiej wodzie.",
+   "when": "Trze się wiosną i latem (półkula południowa) po wezbraniach rzek. Najlepszy od wiosny do jesieni, w cieplejszej wodzie. Żeruje w dzień i w nocy, zwłaszcza po deszczu.",
+   "tactics": "Rzucaj małe crankbaity lub spinnerbaity blisko drewna i zwijaj powoli. W zbiornikach trolinguj małymi głęboko schodzącymi woblerami wzdłuż krawędzi zatopionego drewna.",
+   "eating": "Dobre zwarte białe mięso. Zabieraj tylko ryby o legalnym wymiarze.",
+   "care": "W wielu miejscach obowiązują limity wymiaru i połowów. Zarybiane zbiorniki mogą mieć własne przepisy.",
+   "baits": [
+    "Yabby",
+    "Krewetki",
+    "Dżdżownice",
+    "Larwy bardi"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Mały crankbait",
+    "Guma",
+    "Crankbait lipless"
+   ],
+   "lookAlikes": {
+    "australianBass": "Bass australijski jest smuklejszy, srebrnobrązowy, z prostym profilem głowy; okoń złoty ma wklęsłe czoło i żółty brzuch."
+   }
+  },
+  "australianBass": {
+   "name": "Bass australijski",
+   "summary": "Rodzima australijska ryba rzek i estuariów wschodniego wybrzeża, często zwana po prostu bass. Znana z mocnego holu i brania przynęt sztucznych i much.",
+   "identify": "Ciało od srebrnobrązowego do ciemnobrązowego, wysokie i bocznie spłaszczone. Duże oczy i proste czoło. Dwie płetwy grzbietowe połączone u podstawy, pierwsza kolczasta. Rozwidlony ogon.",
+   "where": "Rzeki przybrzeżne, estuaria i zbiorniki wschodniej Australii. Trzyma się przy zawadach, podmytych brzegach i nawisających drzewach. Zimą wędruje do estuariów na tarło.",
+   "when": "Trze się zimą w estuariach (półkula południowa, około czerwca do sierpnia). Najlepszy od wiosny do jesieni w rzekach i zbiornikach. Zmierzch i świt są najbardziej owocne.",
+   "tactics": "Rzucaj przynęty powierzchniowe blisko nawisających drzew o zmierzchu. W zbiornikach łów głęboko schodzącymi crankbaitami lub gumami wokół drewna i cypli.",
+   "eating": "Jadalny, ale w większości wypuszczany. Lepszy do sportu niż na stół.",
+   "care": "W niektórych miejscach obowiązują sezonowe zamknięcia estuariów w czasie zimowego tarła. Wypuszczaj ryby ostrożnie.",
+   "baits": [
+    "Krewetki",
+    "Świerszcze",
+    "Dżdżownice",
+    "Małe rybki"
+   ],
+   "lures": [
+    "Przynęta powierzchniowa",
+    "Spinnerbait",
+    "Mały crankbait",
+    "Guma",
+    "Mucha"
+   ],
+   "lookAlikes": {
+    "goldenPerch": "Okoń złoty ma wklęsłe czoło i żółty brzuch; bass australijski ma proste czoło i srebrnobrązowe ciało."
+   }
+  },
+  "barramundi": {
+   "name": "Barramundi",
+   "summary": "Duży, potężny drapieżnik rzek i estuariów północnej Australii. Znany z holu ze skokami i świetnej jakości na stole.",
+   "identify": "Wydłużone, srebrne ciało z ciemnym grzbietem. Duży pysk sięgający za oko. Dwie płetwy grzbietowe, pierwsza kolczasta. Zaokrąglony ogon. Wklęsły profil głowy. W pewnym świetle oczy błyszczą czerwonopomarańczowo.",
+   "where": "Tropikalne rzeki, estuaria, mangrowce i wody przybrzeżne północnej Australii. Trzyma się przy zawadach, kamiennych progach, ujściach strumieni, rowach i wylotach równin zalewowych. W porze deszczowej przy powodziach wędruje w górę rzek.",
+   "when": "Trze się w estuariach i przy ujściach rzek w okolicach pory deszczowej (półkula południowa, mniej więcej od października do lutego). Najlepszy przed porą deszczową i po niej, przy spływie wód. Żeruje intensywnie przy pływach, o świcie i o zmierzchu.",
+   "tactics": "Rzucaj twarde woblery minnow lub gumy w zawady i rowy podczas odpływu. Trolinguj głęboko schodzącymi woblerami wzdłuż kamiennych progów i krawędzi zawad na rzekach.",
+   "eating": "Doskonałe białe mięso. Zabieraj tylko ryby o legalnym wymiarze i wypuszczaj duże samice tarłowe.",
+   "care": "W części północnej Australii obowiązują okresy ochronne w okolicach tarła oraz limity wymiaru i połowów. Pokrywy skrzelowe są ostre, więc obchodź się ostrożnie.",
+   "baits": [
+    "Żywy cefal",
+    "Żywe krewetki",
+    "Cherabin",
+    "Pasek ryby"
+   ],
+   "lures": [
+    "Twardy wobler minnow",
+    "Guma paddle tail",
+    "Powierzchniowy walker",
+    "Mucha",
+    "Przynęta wibracyjna"
+   ],
+   "lookAlikes": {}
+  },
+  "pollack": {
+   "name": "Rdzawiec",
+   "summary": "Brązowo-oliwkowa ryba z rodziny dorszowatych, spotykana nad skalistym dnem i wrakami we wschodnim Atlantyku. Wędkarze cenią jego mocny pierwszy odjazd w dół na lekkim sprzęcie spinningowym.",
+   "identify": "Opływowe ciało, grzbiet od oliwkowego do brązowego, jasny brzuch. Trzy płetwy grzbietowe, dwie odbytowe. Dolna szczęka wyraźnie wysunięta przed górną i brak wąsika na brodzie. Ciemna linia boczna wygina się w górę nad płetwą piersiową.",
+   "where": "Lasy listownic, skaliste cyple, rafy i falochrony z brzegu; większe ryby na wrakach i iglicach na otwartym morzu. Trzyma się blisko struktury i unosi się nad nią, by żerować, zwłaszcza w prądzie pływowym.",
+   "when": "Przy brzegu od późnej wiosny do jesieni, a większe ryby na wrakach zimą i wczesną wiosną, gdy się trą. Najlepszy o świcie, o zmierzchu i do zmroku ze skał; jasne południowe słońce spycha ryby głębiej.",
+   "tactics": "Ze skał rzucaj bezzaczepową gumę i zwijaj powoli nad listownicami o zmierzchu. Nad wrakami opuść szada na dno i zwijaj równomiernie w górę; gdy uderzy, zwijaj dalej i nie pozwól rybie zanurkować z powrotem w osłonę.",
+   "eating": "Dobra biała ryba, nieco bardziej miękka niż dorsz. Szybko wykrwaw i schłódź oraz jedz świeżą.",
+   "care": "Lokalne zasoby bywają wyczerpane, a minimalne wymiary są częste. Ryb z głębokich wraków często nie da się skutecznie wypuścić, więc zabieraj tylko tyle, ile potrzebujesz.",
+   "baits": [
+    "Żywy lub martwy dobijak (sandeel)",
+    "Wieloszczety (ragworm)",
+    "Pasek makreli",
+    "Krewetka",
+    "Żywy plamiak lub mała rybka"
+   ],
+   "lures": [
+    "Gumowy dobijak",
+    "Bezzaczepowy gumowy szad",
+    "Metalowy jig",
+    "Płytko nurkujący wobler",
+    "Opadający stickbait"
+   ],
+   "lookAlikes": {
+    "saithe": "Ciemna linia boczna rdzawca wygina się nad płetwą piersiową; czarniak ma prostą jasną linię i ciemniejszy, bardziej zielony grzbiet.",
+    "whiting": "Witlinek ma ciemną plamę u nasady płetwy piersiowej i górną szczękę wystającą nad dolną; u rdzawca wysunięta jest dolna szczęka."
+   }
+  },
+  "saithe": {
+   "name": "Czarniak",
+   "summary": "Ciemny, szybki krewniak dorsza z północnego Atlantyku, zwany coley w Wielkiej Brytanii i pollock w Ameryce Północnej. Ławice mocno atakują przynęty sztuczne i naturalne nad wrakami i północnymi skalistymi wybrzeżami.",
+   "identify": "Ciało w kształcie torpedy, grzbiet od ciemnozielonego do niemal czarnego, boki srebrnoszare, jasny brzuch. Trzy płetwy grzbietowe. Prosta, jasna linia boczna. Dolna szczęka nieco dłuższa od górnej, wąsik na brodzie maleńki lub nieobecny. Lekko rozwidlony ogon.",
+   "where": "Młode ryby wokół portów, mol i skalistych brzegów; dorosłe nad wrakami, rafami i stromymi stopniami na otwartym morzu, często w toni, a nie przy dnie. Pospolity wzdłuż Norwegii, Szkocji, Islandii i Nowej Anglii.",
+   "when": "Trze się na głębokiej wodzie pod koniec zimy i na początku wiosny. Wędkowanie przy brzegu jest najlepsze od lata do jesieni; ławice żerują przez cały dzień, a przy brzegu aktywność szczytuje o świcie, o zmierzchu i przy prądzie pływowym.",
+   "tactics": "Nad wrakami lub stopniami opuść pilkera lub szada na dno i zwijaj szybko przez toń, bo czarniak często stoi wysoko nad strukturą. Z północnych brzegów rzucaj metalowe jigi pod prąd o zmierzchu.",
+   "eating": "Smaczny, z lekko szarym mięsem, które po ugotowaniu staje się białe. Wykrwaw i schłódź szybko; świetny na kotlety rybne i smażone filety.",
+   "care": "Przepisy o wymiarze i połowach różnią się w zależności od kraju i obszaru, więc sprawdź przed zabraniem ryb.",
+   "baits": [
+    "Pasek makreli",
+    "Śledź",
+    "Dobijak (sandeel)",
+    "Kałamarnica",
+    "Wieloszczety (ragworm)"
+   ],
+   "lures": [
+    "Pilker",
+    "Gumowy szad",
+    "Pióra lub zestawy z krewetkami",
+    "Metalowy jig",
+    "Błystka"
+   ],
+   "lookAlikes": {
+    "pollack": "Czarniak ma prostą jasną linię boczną; ciemna linia rdzawca wygina się nad płetwą piersiową, a jego grzbiet jest brązowy.",
+    "atlanticCod": "Dorsz jest cętkowany, z wyraźnym wąsikiem na brodzie i łukowatą jasną linią boczną; czarniak jest jednolity i ciemny, z maleńkim wąsikiem lub bez niego."
+   }
+  },
+  "plaice": {
+   "name": "Gładzica",
+   "summary": "Prawooka ryba płaska europejskich piaszczystych i żwirowych den, łatwa do poznania po pomarańczowych plamach. Popularna wśród wędkarzy z łodzi i z plaży ze względu na smak.",
+   "identify": "Płaskie, owalne ciało leżące na lewym boku, z oboma oczami po prawej stronie. Górna strona brązowa z jaskrawopomarańczowymi do czerwonych plamami, spód biały. Gładka skóra, rząd 4 do 7 kostnych guzków za oczami, mały pysk.",
+   "where": "Piasek, drobny żwir i ławice omułków, od płytkich zatok do około 50 m. Często na ławicach i piaszczystych grzbietach, gdzie pływy wypłukują pokarm, oraz wokół ławic małży wiosną.",
+   "when": "Trze się na otwartym morzu zimą i wczesną wiosną. Przychodzi blisko brzegu żerować od wiosny do jesieni, często chuda po tarle i w najlepszej kondycji od połowy lata. Żeruje głównie za dnia, przy ruchu wody.",
+   "tactics": "Łów z dryfu lub z kotwicy nad piaskiem na długim przyponie, dodając kolorowe koraliki lub błystkę nad haczykiem z przynętą. Pozwól ołowiowi powoli podskakiwać po dnie i daj braniom czas, zanim zatniesz.",
+   "eating": "Doskonałe, słodkie białe mięso. Jedz świeżą; filetuj z obu stron lub smaż w całości na kości.",
+   "care": "W wielu miejscach obowiązują minimalne wymiary wyładunku. Małe ryby szybko wypuszczaj i zamocz ręce przed dotknięciem.",
+   "baits": [
+    "Wieloszczety (ragworm)",
+    "Wieloszczety (lugworm)",
+    "Krab wylinkowy",
+    "Omułki",
+    "Szablowiec (razor clam)",
+    "Pasek kałamarnicy"
+   ],
+   "lures": [
+    "Błystka na płastugi przed przynętą",
+    "Kolorowe koraliki i cekiny",
+    "Mały spinner z przynętą"
+   ],
+   "lookAlikes": {
+    "flounder": "Stornia ma szorstką, kłującą skórę u nasady płetw i linii bocznej oraz matowe plamy; gładzica jest gładka z jaskrawopomarańczowymi plamami."
+   }
+  },
+  "giltheadBream": {
+   "name": "Dorada",
+   "summary": "Wysoka ryba z rodziny prażmowatych Morza Śródziemnego i wschodniego Atlantyku, która obecnie rozprzestrzenia się na północ do Wielkiej Brytanii. Mocno holuje i jest jedną z najbardziej cenionych ryb na stół.",
+   "identify": "Wysokie, owalne, srebrnoszare ciało ze złotym pasem między oczami i ciemną plamą na górze pokrywy skrzelowej. Cienkie ciemne linie po bokach. Stromy łeb, mocne szczęki z zębami jak trzonowe, jedna płetwa grzbietowa kolczasta.",
+   "where": "Estuaria, laguny, porty i osłonięte zatoki nad piaskiem, mułem i skałami pokrytymi małżami, zwykle 1 do 30 m. Lubi ciepłą, płytką wodę; w okresach chłodu przenosi się głębiej.",
+   "when": "W Morzu Śródziemnym trze się w głębszej wodzie od późnej jesieni do zimy. Najlepsze łowienie od późnej wiosny do jesieni, gdy woda jest ciepła, ze szczytami o świcie, o zmierzchu i przy przypływie nad ławicami małży.",
+   "tactics": "Połóż przynętę z kraba lub omułka na mocnym haczyku z krótkim trzonkiem nad ławicami małży i czekaj; ryba często przeżuwa przynętę, zanim ją mocno weźmie. Zacinaj dopiero, gdy wędka ciągnięta jest równo w dół.",
+   "eating": "Doskonałe zwarte białe mięso, często grillowane lub pieczone w całości. Dobrze oczyść z łusek.",
+   "care": "Mocne szczęki mogą zgnieść lekkie haczyki i przynęty z małży. W wielu krajach obowiązują minimalne wymiary; duże ryby wypuszczaj, gdy możesz.",
+   "baits": [
+    "Krab twardopancerny lub wylinkowy",
+    "Omułki",
+    "Szablowiec (razor clam)",
+    "Wieloszczety (ragworm)",
+    "Krewetki lub krewetki duże"
+   ],
+   "lures": [
+    "Mała gumowa imitacja kraba",
+    "Mała gumowa krewetka",
+    "Lekka główka jig z grubem"
+   ],
+   "lookAlikes": {}
+  },
+  "garfish": {
+   "name": "Belona",
+   "summary": "Smukła, dziobata ryba przypowierzchniowa, która latem podchodzi blisko brzegu, często razem z makrelą. Skacze i chodzi po wodzie na ogonie na lekkim sprzęcie i jest częstym połowem z mol i skał.",
+   "identify": "Bardzo długie, cienkie ciało z długim dziobem z wąskich szczęk wyłożonych drobnymi ostrymi zębami. Grzbiet zielononiebieski, boki i brzuch jaskrawosrebrne. Płetwy grzbietowa i odbytowa umieszczone daleko z tyłu, blisko rozwidlonego ogona. Kości są zielone.",
+   "where": "Przy powierzchni wzdłuż skalistych brzegów, mol, wejść do portów i otwartych plaż oraz wokół pływających glonów. Podąża za ławicami drobnicy w czystej wodzie nad rafami i piaskiem.",
+   "when": "W północnej Europie belona podchodzi do brzegu późną wiosną, trze się na roślinach na początku lata i zostaje do jesieni. Żeruje za dnia blisko powierzchni i jest najbardziej aktywna w ciepłej, spokojnej i czystej wodzie.",
+   "tactics": "Łów na spławik cienkim paskiem makreli 1 do 2 m pod powierzchnią i pozwól spławikowi odpłynąć, zanim zatniesz, bo kościsty dziób trudno zaciąć. Lekki spinning z małymi błystkami też dobrze działa.",
+   "eating": "Smaczna. Zielone kości są nieszkodliwe i zawdzięczają kolor naturalnemu barwnikowi.",
+   "care": "Małe zęby na dziobie mogą nacinać palce. Szybko wyjmuj haczyk i delikatnie wypuszczaj, jeśli wypuszczasz.",
+   "baits": [
+    "Cienki pasek makreli",
+    "Dobijak (sandeel)",
+    "Pasek małej rybki",
+    "Wieloszczety (ragworm)"
+   ],
+   "lures": [
+    "Mały spinner",
+    "Cienka metalowa błystka",
+    "Mała przynęta powierzchniowa",
+    "Mucha streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "ballanWrasse": {
+   "name": "Wargacz kniazik",
+   "summary": "Największy pospolity wargacz skalistych wybrzeży Europy. Grubowargi i silny, po zacięciu nurkuje prosto z powrotem w listownice, co czyni go ulubieńcem wędkarzy łowiących lekkimi przynętami i na spławik.",
+   "identify": "Gruby, wysoki korpus z dużymi łuskami i dużymi, gumowatymi wargami. Ubarwienie bywa różne: zielone, brązowe lub czerwonawe, nakrapiane jasnymi plamami. Długa pojedyncza płetwa grzbietowa z ostrymi kolcami z przodu. Zaokrąglony ogon.",
+   "where": "Rafy skaliste, lasy listownic, rozpadliny i falochrony portowe, od linii brzegu do około 20 m. Trzyma się blisko skał i roślin, często w odległości kilku metrów od osłony.",
+   "when": "Najaktywniejszy od późnej wiosny do jesieni, gdy woda się ogrzewa; zimą przenosi się głębiej. Buduje gniazda z glonów i trze się późną wiosną i na początku lata. Żeruje tylko za dnia, a w nocy odpoczywa między skałami.",
+   "tactics": "Łów przynętą z kraba lub robaka blisko skał, pod spławikiem lub na lekkim zestawie przydennym, albo powoli prowadź bezzaczepową gumę przez listownice. Przy braniu trzymaj mocno i nie pozwól rybie zanurkować z powrotem w osłonę.",
+   "eating": "Jadalny, ale ościsty i miękki; większość wędkarzy go wypuszcza.",
+   "care": "Wolno rosnący i długowieczny, więc większość wędkarzy go wypuszcza. Uważaj na ostre kolce płetwy grzbietowej. W niektórych miejscach obowiązują minimalne wymiary.",
+   "baits": [
+    "Krab twardopancerny lub wylinkowy",
+    "Wieloszczety (ragworm)",
+    "Krewetka duża",
+    "Omułki",
+    "Patella (limpet)"
+   ],
+   "lures": [
+    "Bezzaczepowa guma",
+    "Przynęta typu creature w układzie texas",
+    "Robak w drop-shocie",
+    "Mała główka jig z grubem"
+   ],
+   "lookAlikes": {}
+  },
+  "whiting": {
+   "name": "Witlinek",
+   "summary": "Mały, smukły krewniak dorsza, pospolity przy europejskich wybrzeżach jesienią i zimą. Pewny połów dla wędkarzy plażowych i z łodzi łowiących po zmroku.",
+   "identify": "Smukłe ciało z piaskowym lub niebieskoszarym grzbietem, srebrnymi bokami i jasnym brzuchem. Trzy płetwy grzbietowe, dwie odbytowe. Mała ciemna plama u nasady płetwy piersiowej. Górna szczęka wystaje nad dolną; wąsik na brodzie maleńki lub nieobecny.",
+   "where": "Piaszczyste i muliste dno przed plażami, przy ujściach estuariów, molach i w portach, od płytkiego przyboju po głębszą wodę na otwartym morzu. W zimnych miesiącach podchodzi w licznych ławicach blisko brzegu.",
+   "when": "Trze się wiosną. W Wielkiej Brytanii i Irlandii najlepsze łowienie z brzegu trwa od jesieni do zimy, z większością brań po zmroku i podczas przypływu.",
+   "tactics": "Rzucaj dwu- lub trzyhaczykowy zestaw flapper z małymi paskami ryby lub robaka z plaży lub mola, nocą. Z łodzi dryfuj nad piaskiem z pierzastymi przynętami z przynętą tuż nad dnem.",
+   "eating": "Miękkie, delikatne białe mięso. Jedz bardzo świeże; najlepsze smażone lub w kotletach rybnych.",
+   "care": "W wielu miejscach obowiązują minimalne wymiary. Małe ryby szybko wypuszczaj.",
+   "baits": [
+    "Pasek makreli",
+    "Pasek kałamarnicy",
+    "Wieloszczet (lugworm)",
+    "Wieloszczety (ragworm)",
+    "Dobijak (sandeel)"
+   ],
+   "lures": [
+    "Pióra lub zestawy z krewetkami",
+    "Mały metalowy jig",
+    "Flapper z przynętą i koralikami"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Dorsz jest cętkowany, z wyraźnym wąsikiem na brodzie; witlinek jest gładki srebrny, z maleńkim wąsikiem lub bez niego i ciemną plamą u nasady piersiowej.",
+    "pollack": "Dolna szczęka rdzawca wystaje, a linia boczna jest wygięta; u witlinka wystaje górna szczęka, a linia jest prosta."
+   }
+  },
+  "spottedSeatrout": {
+   "name": "Cynoscion plamisty",
+   "summary": "Srebrzysty, cętkowany przedstawiciel rodziny kulbakowatych w estuariach Zatoki Meksykańskiej i południowo-wschodnich USA, zwany też speckled trout. Jedna z najpopularniejszych ryb przybrzeżnych dla wędkarzy łowiących przynętami sztucznymi i naturalnymi.",
+   "identify": "Wydłużone srebrne ciało z ciemnoszarozielonym grzbietem i licznymi okrągłymi czarnymi plamami na grzbiecie, płetwach grzbietowych i ogonie. Pysk pomarańczowy w środku, z jednym lub dwoma wyraźnymi kłami na czubku górnej szczęki. Dwie płetwy grzbietowe.",
+   "where": "Płytkie płycizny z trawą, piaszczyste kotliny, ławice ostryg i brzegi bagien, zwykle 1 do 3 m. W chłodną pogodę lub w letnim upale przenosi się do głębszych kanałów, kanałów sztucznych i dołów.",
+   "when": "Trze się nocą od wiosny do lata. Żeruje najbardziej o świcie, o zmierzchu i przy ruchu wody. Najlepsze miesiące różnią się w zależności od regionu; zimowe fronty chłodu spychają ryby w głęboką, cieplejszą wodę.",
+   "tactics": "Dryfuj nad płyciznami z trawą z żywą krewetką lub gumą pod spławikiem popping, strzelając nim co kilka sekund. O pierwszym świetle prowadź powierzchniowego walkera nad płytką trawą i kotlinami.",
+   "eating": "Łagodne, miękkie białe mięso. Szybko schłódź lodem i jedz świeżo, bo źle znosi mrożenie.",
+   "care": "Miękki pysk łatwo się rwie, więc używaj lekkiego hamulca i podbieraka. Częste są limity wymiaru, połowów i okna wymiarowego; z dużymi rybami obchodź się delikatnie.",
+   "baits": [
+    "Żywe krewetki",
+    "Małe cefale",
+    "Pinfish",
+    "Croaker",
+    "Menhaden"
+   ],
+   "lures": [
+    "Guma paddle tail",
+    "Zestaw ze spławikiem popping",
+    "Przynęta powierzchniowa walk-the-dog",
+    "Zawieszony twitchbait",
+    "Złota błystka"
+   ],
+   "lookAlikes": {
+    "redDrum": "Kulbak czerwony jest brązowy z jedną lub więcej czarnych plam u nasady ogona i bez plam na grzbiecie; cynoscion jest srebrny z wieloma plamami."
+   }
+  },
+  "snook": {
+   "name": "Snook",
+   "summary": "Długi, srebrny drapieżnik z zasadzki z Florydy i Zatoki Meksykańskiej, spotykany wokół mangrowców, pomostów i wlotów. Słynie z mocnych odjazdów i skoków oraz z przecinania żyłki na strukturach.",
+   "identify": "Długie srebrne ciało z wyraźną czarną linią boczną biegnącą aż do ogona. Pochyłe czoło, duży pysk z wysuniętą żuchwą. Dwie oddzielne płetwy grzbietowe. Krawędź pokrywy skrzelowej jest bardzo ostra.",
+   "where": "Brzegi mangrowców, pomosty, mosty, nabrzeża, wloty i przesmyki oraz plaże latem. W zimną pogodę wędruje w górę rzek, kanałów i do głębokich basenów osiedlowych.",
+   "when": "Trze się latem wokół przesmyków, wlotów i plaż. Wrażliwy na zimno, w chłodnej wodzie przestaje żerować. Najlepiej bierze przy ruchu wody i w nocy, pod światłami pomostów i mostów.",
+   "tactics": "Puść żywą sardynkę swobodnie w stronę krawędzi mangrowców podczas odpływu. W nocy rzucaj jigi lub muchy pod prąd od linii cienia pod światłami pomostów i pozwól im dryfować w światło.",
+   "eating": "Dobre białe mięso. Przed gotowaniem zdejmij skórę, bo daje mydlany posmak.",
+   "care": "Zwykle ściśle regulowany okresami ochronnymi i limitami okna wymiarowego. Ostra pokrywa skrzelowa może przeciąć żyłkę i ręce. Podpieraj ciało przy obchodzeniu się i szybko wypuszczaj duże ryby.",
+   "baits": [
+    "Żywa sardynka",
+    "Pinfish",
+    "Cefal",
+    "Żywe krewetki",
+    "Kawałek ladyfisha"
+   ],
+   "lures": [
+    "Guma paddle tail",
+    "Jig bucktail",
+    "Wobler powierzchniowy",
+    "Zawieszony twitchbait",
+    "Biała mucha streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "tarpon": {
+   "name": "Tarpon atlantycki",
+   "summary": "Gigantyczna srebrna ryba sportowa ciepłych wybrzeży Atlantyku i Zatoki, zwana silver king. Poszukiwana za spektakularne skoki i długie holowanie, prawie zawsze w systemie złów i wypuść.",
+   "identify": "Duże, wysokie srebrne ciało pokryte bardzo dużymi, płytkowatymi łuskami. Pysk skierowany ku górze z kościstą, wysuniętą szczęką. Jedna płetwa grzbietowa z długim, zwisającym ostatnim promieniem. Głęboko rozwidlony ogon. Często obraca się przy powierzchni, by połknąć powietrze.",
+   "where": "Wloty, przesmyki, mosty, plaże, zaplecza mangrowców i rzeki. Młode żyją w słonawych kanałach i stawach. Duże ryby podążają wzdłuż plaż i przepływają przez przesmyki z pływami.",
+   "when": "Na Florydzie główna wędrówka trwa od wiosny do połowy lata, a tarło odbywa się na otwartym morzu latem. Potrzebuje ciepłej wody i milknie w chłodne okresy. Najlepiej bierze o świcie, o zmierzchu, w nocy i przy silnych pływach.",
+   "tactics": "Puść żywego kraba na haczyku kołowym z odpływem przez przesmyk. Na plażach łów na widok muchą ryby obracające się przy powierzchni. Gdy ryba skoczy, opuść szczytówkę ku niej, by nie zerwać zestawu.",
+   "eating": "Nie jada się; oścista i kiepska na stół. Wypuszczaj wszystkie ryby.",
+   "care": "Złów i wypuść to norma, a zabieranie ryb jest w wielu miejscach ograniczone. Duże ryby trzymaj w wodzie do zdjęć i ożywiaj przed wypuszczeniem.",
+   "baits": [
+    "Żywy krab",
+    "Cefal",
+    "Pinfish",
+    "Threadfin herring",
+    "Żywe krewetki"
+   ],
+   "lures": [
+    "Mucha na tarpona",
+    "Duży gumowy swimbait",
+    "Jig bucktail",
+    "Pływający wobler"
+   ],
+   "lookAlikes": {}
+  },
+  "bluefish": {
+   "name": "Lufar",
+   "summary": "Szybki, zębaty drapieżnik stadny spotykany na całym świecie, zwany tailor w Australii. Znany z gwałtownych ataków przy powierzchni i mocnego holu na przynęty sztuczne i naturalne, z plaż i łodzi.",
+   "identify": "Opływowe ciało z niebieskozielonym grzbietem i srebrnymi bokami. Duży pysk z wysuniętą dolną szczęką i rzędami zębów ostrych jak brzytwa. Dwie płetwy grzbietowe, rozwidlony ogon i ciemna plama u nasady płetwy piersiowej.",
+   "where": "Plaże z przybojem, wloty, ujścia rzek, cyple, mola i otwarta woda, wszędzie tam, gdzie gromadzą się ławice drobnicy. Przemieszcza się wzdłuż wybrzeży w dużych ławicach, często wpychając drobnicę na płycizny.",
+   "when": "W północno-wschodnich USA sezon trwa od późnej wiosny do jesieni; na Morzu Śródziemnym głównie od lata do jesieni. We wschodniej Australii tailor biegnie od jesieni do zimy (półkula południowa). Żeruje najintensywniej o świcie i o zmierzchu.",
+   "tactics": "Rzucaj metalowe slugi lub popery w żerujące ławice o pierwszym świetle i zwijaj szybko. W australijskim przyboju rzucaj sardynkę na haczykach połączonych w szereg w rynny. Używaj krótkiego stalowego lub grubego przyponu, by uniknąć odgryzień.",
+   "eating": "Tłusty i o mocnym smaku; wykrwaw i od razu włóż do lodu oraz jedz świeżo. W niektórych miejscach wydawane są zalecenia dotyczące spożycia dużych ryb.",
+   "care": "Zęby powodują głębokie rany: wyjmuj haczyk długimi kleszczami i trzymaj palce z dala od pyska. Limity wymiaru i połowów są częste.",
+   "baits": [
+    "Menhaden lub bunker",
+    "Cefal",
+    "Sardynka na połączonych haczykach",
+    "Kałamarnica",
+    "Dobijak (sandeel)"
+   ],
+   "lures": [
+    "Metalowy slug lub błystka",
+    "Popper",
+    "Pływający wobler",
+    "Guma na ciężkim jigu",
+    "Spinner ze stalowym przyponem"
+   ],
+   "lookAlikes": {}
+  },
+  "summerFlounder": {
+   "name": "Flądra letnia",
+   "summary": "Duża lewooka ryba płaska z atlantyckiego wybrzeża USA, zwana też fluke. Ceniona za smak i za zębate, agresywne żerowanie.",
+   "identify": "Płaskie ciało leżące na prawym boku, z obydwoma oczami po lewej stronie. Górna strona brązowa z rozproszonymi plamami, w tym kilkoma wyraźnymi oczkami otoczonymi jasną obwódką. Spód biały. Duży pysk z ostrymi zębami.",
+   "where": "Piaszczyste i muliste dno w zatokach, wlotach i na krawędziach kanałów, często leżąc na zboczu spadu. Większe ryby późnym latem przenoszą się na przybrzeżne wraki, rafy i podwyższenia.",
+   "when": "Wchodzi do zatok od późnej wiosny i zostaje przez lato, potem odchodzi na otwarte morze jesienią na tarło. Żeruje najlepiej przy ruchu wody, w czystej wodzie, głównie za dnia.",
+   "tactics": "Łów z dryfu bucktailem z paskiem kałamarnicy lub gumowym ogonkiem, utrzymując go stukającym o dno wzdłuż krawędzi kanałów. Gdy poczujesz ciężar, poczekaj chwilę, potem zatnij zdecydowanie.",
+   "eating": "Doskonałe, łagodne białe mięso. Filetuj z obu stron.",
+   "care": "Sezony i limity wymiaru są zwykle surowe. Używaj podbieraka, bo ryby często zrywają się przy powierzchni, i uważaj na zęby.",
+   "baits": [
+    "Pasek kałamarnicy",
+    "Żywy killifish",
+    "Dobijak (sand eel)",
+    "Shiner lub spearing",
+    "Pasek brzucha fluke"
+   ],
+   "lures": [
+    "Jig bucktail z miękkim ogonem",
+    "Guma na główce jig",
+    "Zestaw ze spinnerem i przynętą"
+   ],
+   "lookAlikes": {}
+  },
+  "blackSeaBass": {
+   "name": "Bass morski czarny",
+   "summary": "Krępa ryba przydenna skalistego dna wzdłuż atlantyckiego wybrzeża USA. Liczna nad wrakami i rafami i jedna z najsmaczniejszych ryb w swoim zasięgu.",
+   "identify": "Krępe ciało, od ciemnoszarego do czarnego, z jasnymi środkami łusek tworzącymi siatkowy wzór. Długa kolczasta płetwa grzbietowa z białym obrzeżem. Ogon często ma długi promień u góry. Samce w okresie godowym mają niebieski garb na głowie.",
+   "where": "Skaliste dno, wraki, rafy, główki i ławice omułków, zwykle 5 do 40 m. Trzyma się blisko struktury, często w grupach. Zimą przenosi się głębiej na otwarte morze.",
+   "when": "W środkowym Atlantyku i Nowej Anglii przebywa blisko brzegu od późnej wiosny do jesieni i trze się późną wiosną i latem. Bierze w ciągu dnia; ruch pływów pomaga.",
+   "tactics": "Łów na przydenny zestaw high-low z paskami kałamarnicy bezpośrednio nad wrakami i rafą. Trzymaj żyłkę pionowo, zacinaj przy pierwszym stuknięciu i często zmieniaj miejsce, gdy brania ustaną.",
+   "eating": "Doskonałe zwarte białe mięso, dobre w całości lub w filetach.",
+   "care": "Ostre kolce płetwy grzbietowej i pokryw skrzelowych; obchodź się ostrożnie. Sezony i minimalne wymiary są częste. Ryby z głębokiej wody mogą cierpieć z powodu zmian ciśnienia.",
+   "baits": [
+    "Pasek kałamarnicy",
+    "Małż",
+    "Krab",
+    "Cięta ryba",
+    "Piaskowy robak"
+   ],
+   "lures": [
+    "Mały jig bucktail",
+    "Jig diamond",
+    "Jig slow-pitch",
+    "Zestaw high-low z teaserem"
+   ],
+   "lookAlikes": {}
+  },
+  "sheepshead": {
+   "name": "Sheepshead",
+   "summary": "Pręgowana, wysoka ryba atlantyckich i zatokowych wybrzeży USA, żywiąca się mięczakami wokół pali i skał. Znana jako sprawny złodziej przynęt i smaczna.",
+   "identify": "Wysokie, spłaszczone ciało, srebrnoszare z pięcioma lub sześcioma wyraźnymi czarnymi pionowymi pręgami. Mocne kolce płetw grzbietowej i odbytowej. Tępy pysk i usta pełne szerokich, ludzkopodobnych zębów.",
+   "where": "Pale mostów i pomostów, główki, nabrzeża, stosy kamieni i ławice ostryg, blisko wszystkiego, co pokryte jest pąklami. Przenosi się na przybrzeżne rafy i wraki na tarło.",
+   "when": "Trze się pod koniec zimy i na początku wiosny, gdy ryby gromadzą się licznie. Najlepsze łowienie na Florydzie i w Zatoce trwa od zimy do wiosny. Najlepiej bierze przy ruchu wody; żeruje za dnia.",
+   "tactics": "Opuść kraba skrzypka na małym, mocnym haczyku pionowo w dół obok pali. Wyczuj lekkie stuknięcie i od razu zatnij zdecydowanie. Zdrapywanie pąkli z pali przyciąga ryby.",
+   "eating": "Dobre, łagodne białe mięso, chociaż grube łuski i kolce spowalniają czyszczenie.",
+   "care": "Kolce płetw są ostre. Limity wymiaru i połowów są częste.",
+   "baits": [
+    "Krab skrzypek",
+    "Pchła piaskowa",
+    "Pąkla lub ostryga",
+    "Żywe krewetki",
+    "Omułki"
+   ],
+   "lures": [
+    "Mały jig z przynętą",
+    "Mała mucha z krabem",
+    "Mała gumowa imitacja kraba"
+   ],
+   "lookAlikes": {}
+  },
+  "redSnapper": {
+   "name": "Lucjan czerwony",
+   "summary": "Różowoczerwona ryba rafowa Zatoki Meksykańskiej i południowo-wschodnich USA. Ceniona ryba stołowa łowiona nad rafami, wrakami i platformami na otwartym morzu, zwykle w ściśle regulowanych sezonach.",
+   "identify": "Różowoczerwone ciało blednące do różu na brzuchu, z czerwonym okiem i spiczastym pyskiem. Jedna płetwa grzbietowa z kolcami z przodu. Młode ryby mają ciemną plamę na górze, pod miękką płetwą grzbietową.",
+   "where": "Rafy na otwartym morzu, wraki, stopnie, rafy sztuczne i platformy naftowe i gazowe, głównie 20 do 100 m. Duże ryby trzymają się blisko dna; mniejsze często unoszą się nad strukturą.",
+   "when": "Trze się latem. Można łowić przez cały rok tam, gdzie jest otwarty, ale sezony rekreacyjne są często krótkie. Bierze dniem i nocą; ruch pływów pomaga.",
+   "tactics": "Opuść zestaw przydenny z haczykami kołowymi i cięta przynętą nad strukturę; zwijaj, gdy wędka się obciąży. Gdy duże ryby są nieśmiałe, puść swobodnie lekko obciążoną przynętę po śladzie zanęty.",
+   "eating": "Doskonałe zwarte białe mięso.",
+   "care": "Zwykle krótkie sezony otwarte i surowe limity. Haczyki kołowe i urządzenie do opuszczania pomagają wypuszczonym rybom przeżyć.",
+   "baits": [
+    "Cięta kałamarnica",
+    "Menhaden",
+    "Sardynka",
+    "Cigar minnow",
+    "Żywy pinfish"
+   ],
+   "lures": [
+    "Jig pionowy",
+    "Jig bucktail",
+    "Jig slow-pitch",
+    "Jig butterfly"
+   ],
+   "lookAlikes": {}
+  },
+  "kingMackerel": {
+   "name": "Makrela królewska",
+   "summary": "Długi, zębaty drapieżnik pelagiczny południowego wschodu USA i Zatoki, zwany kingfish. Znany z szybkiego pierwszego odjazdu i łowiony trollingiem oraz na żywą przynętę blisko raf i mol.",
+   "identify": "Długie, smukłe srebrne ciało z oliwkowoniebieskim grzbietem. Linia boczna gwałtownie opada pod drugą płetwą grzbietową. Przednia płetwa grzbietowa jest gładko szara, bez czarnej plamy. Pysk pełen ostrych zębów. Głęboko rozwidlony ogon.",
+   "where": "Rafy przybrzeżne, wraki, stopnie, linie pływów, wloty i końce pomostów wędkarskich, zwykle w czystej, ciepłej wodzie. Podąża za ławicami menhadenów i innej drobnicy.",
+   "when": "Wędruje na północ wiosną i na południe jesienią, ze szczytami łowienia podczas tych wędrówek. Trze się latem. Woli ciepłą wodę i najlepiej bierze wcześnie rano.",
+   "tactics": "Wolno trolinguj żywą przynętę na zestawie ze stalowym stingerem wzdłuż krawędzi raf i linii pływów. Ustaw hamulec lekko i pozwól pierwszemu odjazdowi się odbyć, bo mocny nacisk wyrywa haczyki.",
+   "eating": "Tłusta, najlepsza wędzona lub grillowana świeża. Duże ryby mają dużo rtęci, więc ogranicz spożycie, zwłaszcza w ciąży.",
+   "care": "Zęby przecinają żyłkę i palce; używaj stali i kleszczy. Limity wymiaru i połowów są częste.",
+   "baits": [
+    "Żywy menhaden",
+    "Blue runner",
+    "Ribbonfish",
+    "Cigar minnow",
+    "Cefal"
+   ],
+   "lures": [
+    "Błystka do trollingu",
+    "Pływający wobler",
+    "Zestaw ballyhoo ze spódniczką",
+    "Jig z piórami"
+   ],
+   "lookAlikes": {}
+  },
+  "mahiMahi": {
+   "name": "Koryfena",
+   "summary": "Szybko rosnąca, jaskrawo ubarwiona ryba błękitnych wód, spotykana w ciepłych morzach całego świata, zwana też dolphinfish lub dorado. Świetna do łowienia i doskonała na stół.",
+   "identify": "Długie ciało zwężające się ku rozwidlonemu ogonowi, z płetwą grzbietową biegnącą niemal przez całą długość grzbietu. Żywa zieleń, błękit i złoto za życia, blednące po śmierci. Dorosłe samce mają strome, kwadratowe czoło.",
+   "where": "Na otwartym morzu w ciepłej, błękitnej wodzie, wzdłuż linii pływających glonów, szczątków, boi i granic temperatury. Ławice zbierają się pod wszystkim, co pływa.",
+   "when": "Przy wschodnim wybrzeżu USA i w Zatoce głównie od późnej wiosny do lata; na Morzu Śródziemnym od późnego lata do jesieni; w Australii głównie latem, od grudnia do kwietnia (półkula południowa). Żeruje za dnia, w ciepłej wodzie.",
+   "tactics": "Trolinguj małymi przynętami ze spódniczką lub przygotowanym ballyhoo wzdłuż linii glonów. Pierwszą złowioną rybę trzymaj w wodzie przy łodzi, bo reszta ławicy często zostaje blisko; potem rzucaj do nich przynętami lub jigami.",
+   "eating": "Doskonałe, łagodne mięso. Od razu schłódź: źle schłodzone ryby mogą powodować zatrucie skombroidowe.",
+   "care": "Szybko rośnie, ale jest popularna; limity połowów są częste. Szarpiące się na pokładzie ryby mogą ranić ludzi, więc szybko je opanuj.",
+   "baits": [
+    "Ballyhoo",
+    "Kałamarnica",
+    "Kawałek ciętej ryby",
+    "Żywa sardynka"
+   ],
+   "lures": [
+    "Przynęta trollingowa ze spódniczką",
+    "Pióra do trollingu",
+    "Popper",
+    "Jig bucktail",
+    "Mucha imitująca drobnicę"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinTuna": {
+   "name": "Tuńczyk żółtopłetwy",
+   "summary": "Potężny tuńczyk ciepłych wód, łowiony na otwartym morzu w Ameryce Północnej i Australii. Poszukiwany za długie, głębokie holowanie i wysokiej jakości mięso.",
+   "identify": "Ciało w kształcie torpedy z ciemnym, metalicznie niebieskim grzbietem i srebrnobiałym brzuchem. Złotożółty pas wzdłuż boku. Jaskrawożółte płetewki. Dorosłe osobniki mają długą, sierpowatą, żółtą drugą płetwę grzbietową i odbytową.",
+   "where": "Błękitna woda na otwartym morzu nad kanionami, krawędziami szelfu, górami podwodnymi i granicami temperatury, często pod ptakami, wokół delfinów, pływających obiektów i urządzeń agregujących ryby.",
+   "when": "W Zatoce Meksykańskiej często przez cały rok; u północno-wschodnich wybrzeży USA latem i jesienią; w południowo-wschodniej Australii często od późnej jesieni do zimy (półkula południowa). Najaktywniejszy o świcie i o zmierzchu.",
+   "tactics": "Trolinguj przynętami ze spódniczką wokół pracujących ptaków i granic temperatury. Albo zakotwicz się lub dryfuj i podawaj stały ślad ciętych kawałków, spuszczając kawałek z haczykiem po tym śladzie na przyponie z fluorokarbonu.",
+   "eating": "Doskonały. Wykrwaw, wypatrosz i natychmiast włóż do lodu. Duży tuńczyk ma umiarkowaną ilość rtęci, więc nie jedz go codziennie.",
+   "care": "Limity połowów i wymiaru obowiązują w większości wód. Długie holowanie męczy ryby; ożywiaj te, które wypuszczasz, trzymając je w wodzie przy powoli płynącej łodzi.",
+   "baits": [
+    "Żywa sardynka lub makrela",
+    "Kawałki ciętej przynęty",
+    "Kałamarnica",
+    "Ryba latająca"
+   ],
+   "lures": [
+    "Przynęta trollingowa ze spódniczką",
+    "Cedar plug",
+    "Stickbait",
+    "Popper",
+    "Metalowy jig"
+   ],
+   "lookAlikes": {}
+  },
+  "australasianSnapper": {
+   "name": "Snapper australijski",
+   "summary": "Różowa ryba rafowa południowej Australii i Nowej Zelandii, często zwana po prostu snapper. Czołowy cel wędkarzy z łodzi i z lądu, bardzo ceniona na stół.",
+   "identify": "Ciało od głębokiego różu do miedzianego, z wieloma małymi jaskrawoniebieskimi plamkami na górnej połowie, bledniejącymi z wiekiem. Duże, stare ryby rozwijają garb na czole i mięsisty nos. Mocne kły, jedna kolczasta płetwa grzbietowa.",
+   "where": "Rafy przybrzeżne, płaty żwiru i rumoszu, krawędzie piasku przy rafie i duże zatoki, takie jak Port Phillip, zwykle 5 do 80 m. Mniejsze ryby w estuariach i portach; duże wokół skalnych ścian i głębokich raf.",
+   "when": "Trze się głównie wiosną i latem (półkula południowa), przyciągając duże ryby do zatok. Żeruje najlepiej o świcie, o zmierzchu, w nocy i przy zmianie pływów, zwłaszcza po wietrze, który mąci wodę.",
+   "tactics": "Zakotwicz się pod prąd od rafy, zanęcaj i puść nieobciążoną sardynkę w dół po śladzie. Albo podskakuj gumami na lekkich główkach jig nad rafą i krawędziami piasku, pozwalając im powoli opadać.",
+   "eating": "Doskonałe białe mięso, najlepsze z ryb średniej wielkości. Wykrwaw i włóż do lodu.",
+   "care": "Obowiązują limity wymiaru i połowów, a niektóre obszary zamykają łowienie w czasie tarła. Duże ryby to stare tarlaki i dobrze znoszą wypuszczenie z płytkiej wody.",
+   "baits": [
+    "Sardynka",
+    "Kałamarnica",
+    "Solony tuńczyk",
+    "Krewetka duża",
+    "Filet z ryby",
+    "Krab"
+   ],
+   "lures": [
+    "Gumowy jerk shad",
+    "Mikro jig",
+    "Blade lub vibe",
+    "Jig slow-pitch"
+   ],
+   "lookAlikes": {}
+  },
+  "duskyFlathead": {
+   "name": "Płaskogłów ciemny",
+   "summary": "Największy z płaskogłowów, drapieżnik z zasadzki wschodnioaustralijskich estuariów. Częsty połów na gumy i przynętę naturalną, bardzo ceniony na talerzu.",
+   "identify": "Długie, spłaszczone ciało z szeroką, płaską głową i oczami na wierzchu. Od piaskowobrązowego do ciemnoszarego, marmurkowe, jasny brzuch. Duży pysk z małymi zębami. Ostre kolce na pokrywach skrzelowych i płetwie grzbietowej.",
+   "where": "Piaszczyste i muliste płycizny, spady kanałów, krawędzie roślin i ujścia strumieni w estuariach, leży zakopany z widocznymi tylko oczami. Ustawia się czołem do prądu, czekając, aż woda przyniesie pokarm.",
+   "when": "Trze się wiosną i latem w pobliżu ujść estuariów (półkula południowa). Łowienie najlepsze od wiosny do jesieni; wolniejsze zimą. Odpływ z płycizn jest często najbardziej owocny.",
+   "tactics": "Powoli podskakuj gumą po dnie w dół spadów, gdy woda opada, z pauzami, by przynęta spoczęła na piasku. Albo dryfuj z krewetką lub sardynką nad płyciznami i krawędziami kanałów.",
+   "eating": "Doskonałe białe mięso. Filetuj ostrożnie wokół kolców.",
+   "care": "Kolce pokryw skrzelowych powodują bolesne skaleczenia; chwytaj za głową lub użyj lip gripa. Duże ryby to samice tarłowe i wiele obszarów chroni je maksymalnym limitem wymiaru.",
+   "baits": [
+    "Żywa lub świeża krewetka",
+    "Sardynka",
+    "Mały cefal (poddy)",
+    "Whitebait",
+    "Robak plażowy lub krwawy"
+   ],
+   "lures": [
+    "Guma paddletail",
+    "Blade lub vibe",
+    "Twardy wobler płytko nurkujący",
+    "Gumowy grub"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinBream": {
+   "name": "Leszcz morski żółtopłetwy",
+   "summary": "Srebrzysty leszcz morski estuariów i plaż wschodniej Australii. Ostrożny, waleczny i spotykany wokół niemal każdej struktury, jest podstawą lekkiego łowienia i wędkarstwa spinningowego.",
+   "identify": "Wysokie, owalne srebrne ciało z zielonkawym do brązowego grzbietem. Żółte płetwy brzuszne i odbytowa oraz żółtawy odcień dolnej części ogona. Mały pysk z mocnymi zębami, jedna kolczasta płetwa grzbietowa.",
+   "where": "Stojaki z ostrygami, kamienne ściany, krawędzie mangrowców, pomosty, mosty, zawady i plaże z przybojem, od płytkich płycizn do głębszych kanałów. Często żeruje tuż przy strukturze.",
+   "when": "Zimą przenosi się do ujść estuariów i na plaże na tarło (półkula południowa). Łowiony przez cały rok; najlepszy przy słabym świetle, po deszczu i przy napływającej fali w czystej wodzie.",
+   "tactics": "Opuść lekko obciążoną krewetkę obok stojaków z ostrygami lub zawad na cienkiej żyłce. Rzucaj małymi crankbaitami blisko kamiennych ścian i pozwól im uderzać o kamienie.",
+   "eating": "Dobre, słodkie białe mięso, najlepsze ze średnich ryb. Oczyść z łusek i wykrwaw.",
+   "care": "Ostre kolce płetwy grzbietowej. W większości stanów obowiązują limity wymiaru i połowów.",
+   "baits": [
+    "Krewetka",
+    "Nipper lub yabby",
+    "Robak plażowy",
+    "Pasek cefala",
+    "Pipi"
+   ],
+   "lures": [
+    "Gumowy grub",
+    "Mały crankbait",
+    "Blade",
+    "Mały walker powierzchniowy"
+   ],
+   "lookAlikes": {}
+  },
+  "kingGeorgeWhiting": {
+   "name": "Whiting King George",
+   "summary": "Cętkowany whiting z zatok i płycizn z trawą morską południowej Australii. Ceniony jako jedna z najsmaczniejszych ryb w kraju i ulubieniec wędkarzy z małych łodzi.",
+   "identify": "Długie, smukłe ciało ze spiczastym pyskiem i małą paszczą. Od kremowego do srebrnego, z rzędami brązowych plam i przerywanymi liniami na górnej części ciała. Dwie płetwy grzbietowe, lekko rozwidlony ogon.",
+   "where": "Piaszczyste płaty wśród łąk trawy morskiej w płytkich zatokach i zatokach morskich, takich jak Port Phillip, Western Port i Spencer Gulf, zwykle 2 do 10 m. Większe ryby nad głębszym piaskiem i krawędziami raf.",
+   "when": "Najlepsze łowienie latem i jesienią w południowej Australii (półkula południowa). Dorosłe ryby przenoszą się na otwarte wybrzeże na tarło późną jesienią i zimą. Najlepiej biorą przy zmianie pływów i przy słabym świetle.",
+   "tactics": "Zakotwicz się nad piaszczystymi płatami obok trawy morskiej i zanęcaj. Używaj przesuwnego ciężarka i długiego przyponu z małym haczykiem o długim trzonku z pipi lub kałamarnicą. Czekaj na równe pociągnięcie zamiast zacinać przy stuknięciach.",
+   "eating": "Doskonałe, delikatne białe mięso. Filetuj i przyrządzaj prosto.",
+   "care": "Obowiązują limity wymiaru i połowów. Małe ryby obchodź się delikatnie i szybko wypuszczaj.",
+   "baits": [
+    "Pipi",
+    "Pasek kałamarnicy",
+    "Omułki",
+    "Bass yabby",
+    "Koktajl z pipi i kałamarnicy"
+   ],
+   "lures": [
+    "Mały gumowy robak",
+    "Blade z przynętą",
+    "Mała błystka"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowtailKingfish": {
+   "name": "Seriola żółtoogonowa",
+   "summary": "Potężny jack umiarkowanych wód Pacyfiku, zwany kingfish w Australii i yellowtail w Kalifornii. Znany z brutalnych odjazdów w stronę rafy i pomostów na ciężkim sprzęcie.",
+   "identify": "Długie, muskularne ciało z ciemnoniebieskozielonym grzbietem i srebrnobiałym brzuchem, rozdzielone żółtym do brązowego pasem od oka do ogona. Jaskrawożółty, głęboko rozwidlony ogon. Drobne łuski.",
+   "where": "Iglice rafowe, cyple, pomosty, znaki kanałów, wyspy i podwodne góry na otwartym morzu, od płytkiego przyboju po 100 m lub więcej. Często krąży w ławicach wokół drobnicy.",
+   "when": "W Australii głównie od późnej wiosny do jesieni (półkula południowa); w Kalifornii od wiosny do jesieni. Żeruje w ciągu dnia, często najlepiej o świcie i przy silnych pływach.",
+   "tactics": "Opuść downriggerem żywą kałamarnicę lub makrelę przy krawędziach raf i palach pomostów. Albo szybko prowadź knife jigi przez ławice widoczne na echosondzie. Zablokuj hamulec i zawróć rybę, zanim dopłynie do struktury.",
+   "eating": "Dobre zwarte mięso, najlepsze ze średnich ryb; bardzo duże są twardsze. Wykrwaw i włóż do lodu.",
+   "care": "W większości miejsc obowiązują limity wymiaru i połowów. Ryby nurkują mocno w stronę struktury, więc używaj mocnej żyłki i przyponu.",
+   "baits": [
+    "Żywa kałamarnica",
+    "Makrela slimy lub niebieska",
+    "Yellowtail scad",
+    "Sardynka",
+    "Belona"
+   ],
+   "lures": [
+    "Knife jig",
+    "Stickbait",
+    "Popper",
+    "Duża guma",
+    "Jig slow-pitch"
+   ],
+   "lookAlikes": {}
+  }
+ }
+}

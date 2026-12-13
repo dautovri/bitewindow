@@ -22,6 +22,8 @@ extension Species {
         case .flounder: return String(localized: "Flounder")
         case .stripedBass: return String(localized: "Striped bass")
         case .redDrum: return String(localized: "Red drum")
+        // Species added with the fish guide take their names from its language files.
+        default: return FishGuide.shared.entry(self)?.name ?? displayName
         }
     }
 
@@ -402,6 +404,19 @@ struct AppleWeatherAttribution: View {
 
 
 /// Opens Settings, which sit behind this button on every tab instead of in the tab bar.
+/// Opens the fish guide.
+struct GuideButton: View {
+    @Environment(AppRouter.self) private var router
+
+    var body: some View {
+        Button {
+            router.guide = GuideRequest()
+        } label: {
+            Label("Fish guide", systemImage: "fish")
+        }
+    }
+}
+
 struct SettingsButton: View {
     @Environment(AppRouter.self) private var router
 

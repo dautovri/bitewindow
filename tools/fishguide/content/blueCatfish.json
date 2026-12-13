@@ -1,0 +1,39 @@
+{
+  "id": "blueCatfish",
+  "summary": "The largest catfish in North America. Lives in big rivers and reservoirs and is targeted for trophy size.",
+  "identify": "Bulky, scaleless body, slate blue to grey above, white below, no dark spots. Deeply forked tail. Long anal fin with a straight edge. Eight barbels around the mouth. Humped back in big fish.",
+  "lookAlikes": [
+    {
+      "id": "channelCatfish",
+      "tell": "Channel cat often has dark spots and a rounded anal fin; blue cat has no spots and a straight anal fin."
+    },
+    {
+      "id": "flatheadCatfish",
+      "tell": "Flathead is mottled yellow-brown with a square tail; blue cat is grey-blue with a forked tail."
+    }
+  ],
+  "where": "Large rivers, reservoirs and tidal rivers. Deep channels, ledges, scour holes below dams and current seams. Follows schools of shad, often in open water.",
+  "when": "Spawns in late spring to early summer in cavities. Active year round, with good winter fishing for big fish. Feeds day and night, often best in moving current below dams.",
+  "baits": [
+    "Cut shad",
+    "Cut skipjack",
+    "Live shad",
+    "Chicken breast",
+    "Cut bluegill"
+  ],
+  "lures": [
+    "Large jigs",
+    "Spoons",
+    "Blade baits"
+  ],
+  "tactics": "Anchor upstream of a deep hole or ledge and fish fresh cut shad on the bottom with a circle hook. Drift baits slowly along channel breaks in winter.",
+  "lengthCm": {
+    "typical": [
+      50,
+      90
+    ],
+    "max": 165
+  },
+  "eating": "Smaller fish are good eating. Large old fish hold more contaminants; follow local advisories.",
+  "care": "Sharp fin spines. Introduced and invasive in some waters outside its native range, where keeping may be encouraged. Trophy limits apply in some places."
+}

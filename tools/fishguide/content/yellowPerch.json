@@ -1,0 +1,40 @@
+{
+  "id": "yellowPerch",
+  "summary": "A small, schooling North American perch. Easy to catch, abundant and one of the best eating panfish, especially through the ice.",
+  "identify": "Yellow to gold body with six to eight dark vertical bars. Two separate dorsal fins, the first spiny. Yellowish to orange lower fins. Small mouth, no large teeth.",
+  "lookAlikes": [
+    {
+      "id": "europeanPerch",
+      "tell": "Near twins; European perch has red-orange lower fins and lives in Europe and Australia."
+    },
+    {
+      "id": "walleye",
+      "tell": "Young walleye have glassy eyes, sharp teeth and saddles, not bold bars."
+    }
+  ],
+  "where": "Lakes, ponds, reservoirs and slow rivers. Near weed edges, sandy flats, rocky humps and soft bottom just off drop-offs. Schools move deeper in summer and winter.",
+  "when": "Spawns in early spring, laying gelatinous egg ribbons on weeds and brush. Bites year round and is a top ice-fishing species. Feeds mainly by day, best in morning and evening.",
+  "baits": [
+    "Live minnows",
+    "Worms",
+    "Waxworms",
+    "Perch eyes",
+    "Maggots"
+  ],
+  "lures": [
+    "Small jigs",
+    "Jigging spoons",
+    "Small spinners",
+    "Drop-shot plastics"
+  ],
+  "tactics": "Find a school with electronics and jig a small spoon or tipped jig right on the bottom. When one bites, stay put. In summer, float-fish minnows along weed edges.",
+  "lengthCm": {
+    "typical": [
+      15,
+      30
+    ],
+    "max": 50
+  },
+  "eating": "Excellent mild white fillets. Spiny fins; fillet or scale carefully.",
+  "care": "Spiny fins and gill covers. Bag limits on panfish are common."
+}

@@ -359,7 +359,12 @@ struct CatchEditor: View {
 
     private var water: WaterType? { trip.spot?.water }
     private var speciesChoices: [Species] {
-        (water.map { Species.choices(for: $0) } ?? Array(Species.allCases)).filter { $0 != .general }
+        var list = (trip.spot?.speciesChoices ?? Species.allCases.sorted {
+            $0.localizedName.localizedStandardCompare($1.localizedName) == .orderedAscending
+        }).filter { $0 != .general }
+        // A catch logged before the region filter keeps its fish, so the picker never shows blank.
+        if let species, species != .general, !list.contains(species) { list.insert(species, at: 0) }
+        return list
     }
 
     private var hasPhoto: Bool { newPhoto != nil || (existing?.hasPhoto == true && !removesPhoto) }

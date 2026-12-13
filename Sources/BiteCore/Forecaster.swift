@@ -217,7 +217,8 @@ public enum Forecaster {
     /// how well the water temperature suits it (then by index). Ordered by temperature, not
     /// index: the other species difference, the solunar weight, says how much evidence there is
     /// for the moon, not how active the fish are. Without a water temperature there is no
-    /// ranking and this is empty. Says which species the conditions suit, not which live there.
+    /// ranking and this is empty. Only species found in the spot's region (native or introduced) take
+    /// part; says which of those the conditions suit, not which live in this water.
     public static func speciesNow(context: SpotContext, hours: [HourConditions], now: Date,
                                   waterTempC: Double?) -> [SpeciesOutlook] {
         guard let waterTempC else { return [] }
@@ -232,7 +233,8 @@ public enum Forecaster {
         let baseSolunarWeight = Weights.prior(water: context.water, species: context.species).solunar
         let solunarZ = baseSolunarWeight > 0 ? c.solunar / baseSolunarWeight : 0
         var scored: [(outlook: SpeciesOutlook, fit: Double)] = []
-        for species in Species.allCases where species != .general && species.lives(in: context.water) {
+        let region = FishRegion.of(latitude: context.latitude, longitude: context.longitude)
+        for species in Species.allCases where species != .general && species.lives(in: context.water, region: region) {
             let w = Weights.prior(water: context.water, species: species)
             let fit = Terms.thermal(waterTempC: waterTempC, species: species)
             var sc = c

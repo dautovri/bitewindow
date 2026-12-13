@@ -1,0 +1,40 @@
+{
+  "id": "commonBream",
+  "summary": "A deep-bodied European shoal fish of lakes, canals and slow rivers. Caught in numbers on feeder and float tackle, a staple of match fishing.",
+  "identify": "Tall, thin, slab-sided body, bronze in adults and silvery in young (skimmers). Long anal fin. Small head with a mouth that extends down into a tube. Dark grey fins. Very slimy.",
+  "lookAlikes": [
+    {
+      "id": "roach",
+      "tell": "Roach has a red eye, a short anal fin and a rounder body; bream has a long anal fin and a slimy, flat body."
+    },
+    {
+      "id": "crucianCarp",
+      "tell": "Crucian has a long dorsal fin and short anal fin; bream has a short dorsal fin and long anal fin."
+    }
+  ],
+  "where": "Large lakes, reservoirs, canals and slow, deep rivers. Feeds over soft mud and silt in open water, often in the deeper middle sections. Shoals roam, so look for bubbles and coloured water.",
+  "when": "Spawns in late spring to early summer in weedy shallows. Best from late spring to autumn. Feeds strongly at dusk, at night and on warm, overcast days with a ripple.",
+  "baits": [
+    "Maggots",
+    "Worms",
+    "Sweetcorn",
+    "Casters",
+    "Bread",
+    "Pellets"
+  ],
+  "lures": [
+    "Small nymphs",
+    "Bloodworm flies",
+    "Small buzzer flies"
+  ],
+  "tactics": "Feeder fish with a cage or method feeder over a bed of groundbait packed with maggots and corn, casting accurately to the same spot. Shoals feed in bursts, so keep the swim topped up.",
+  "lengthCm": {
+    "typical": [
+      30,
+      50
+    ],
+    "max": 80
+  },
+  "eating": "Bony and rarely eaten in Western Europe; usually returned. Keep in a roomy net only briefly.",
+  "care": "River coarse fish in some countries have spring closed seasons. Handle gently; their thick slime protects the skin."
+}

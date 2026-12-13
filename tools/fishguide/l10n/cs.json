@@ -1,0 +1,1797 @@
+{
+ "species": {
+  "largemouthBass": {
+   "name": "Okounek pstruhový",
+   "summary": "Nejoblíbenější sportovní sladkovodní ryba Severní Ameriky, vysazená i v některých částech Evropy. Silně útočí na nástrahy, drží se krytu a dobře bojuje.",
+   "identify": "Hřbet zelený až olivový, břicho světlé, po boku přerušovaný tmavý pruh. Velká tlama: horní čelist sahá za zadní okraj oka. Hluboký zářez téměř rozděluje ostnitou a měkkou hřbetní ploutev.",
+   "where": "Teplá jezera s vodní vegetací, rybníky a pomalé řeky. Hledejte podél okrajů vegetace, listů leknínů, spadlých stromů, mol a hran svahů. Na jaře mělko, uprostřed léta na hlubších hranách a ve stínu, na podzim zpět na mělčinách.",
+   "when": "Třou se na jaře, když voda dosáhne asi 15 až 20 °C, hnízda hlídají v mělké vodě. Nejaktivnější v teplých měsících; v létě jsou nejlepší svítání, soumrak a zataženo. Pod asi 10 °C zpomaluje.",
+   "tactics": "Zaházejte zatíženou gumovou nástrahu nebo jig do mezer v krytu a nechte ji klesnout, přitom sledujte vlasec, zda neškubne. Při slabém světle vodte pomalu povrchovou nástrahu nad porosty vegetace s pauzami.",
+   "eating": "Dobré jemné bílé maso z menších ryb. Větší okounky je lepší pustit. Řiďte se místními varováními před rtutí u jezerních ryb.",
+   "care": "Někde je lov nebo ponechání okounků v době tření omezen. Tam, kde je druh nepůvodní, mohou platit pravidla o přenášení či vypouštění.",
+   "baits": [
+    "Živé střevle",
+    "Žížaly",
+    "Raci",
+    "Žáby",
+    "Malé slunečnice"
+   ],
+   "lures": [
+    "Gumoví červi",
+    "Spinnerbaity",
+    "Crankbaity",
+    "Povrchové žáby",
+    "Jigy",
+    "Poppery"
+   ],
+   "lookAlikes": {
+    "smallmouthBass": "Okounek černý je bronzový se svislými pruhy a jeho čelist končí pod okem; okounek pstruhový má pruh na boku a čelist za okem."
+   }
+  },
+  "walleye": {
+   "name": "Candát americký",
+   "summary": "Velký severoamerický okoun, ceněný pro chuť. Žere hlavně za slabého světla, takže se vyplatí večerní a noční rybaření.",
+   "identify": "Dlouhé oblé tělo, olivové až zlaté s tmavými skvrnami na hřbetě. Velké sklovité oči odrážející světlo. Ostré zuby. Tmavá skvrna vzadu na ostnité hřbetní ploutvi a bílý okraj dolního laloku ocasu.",
+   "where": "Velká jezera, nádrže a řeky. Štěrkové a skalnaté útesy, výběžky, okraje vegetace a proudové zlomy pod hrázemi. Mělko za soumraku a v noci, hlouběji za jasných dnů a uprostřed léta.",
+   "when": "Třou se brzy na jaře těsně po tání ledu na štěrku a kamenech v mělké vodě nebo v řekách. Nejlepší na jaře a na podzim. Nejvíc žerou za svítání, soumraku, v noci a za větrných nebo zatažených dnů, kdy je málo světla.",
+   "tactics": "Pomalu táhněte po dně jig s rybkou na skalnatých výběžcích. Večer vlečte nebo házejte mělce běžící crankbaity podél okrajů útesů a větrem ošlehaných břehů.",
+   "eating": "Mezi nejlepšími sladkovodními rybami na stůl: pevné, bílé a jemné maso. U velkých ryb zkontrolujte místní varování před rtutí.",
+   "care": "Běžná jsou hájení v době tření a míry. Při vyndávání háčku dávejte pozor na ostré zuby a skřele.",
+   "baits": [
+    "Žížaly",
+    "Živé rybky",
+    "Pijavice",
+    "Proužky nástrahové ryby"
+   ],
+   "lures": [
+    "Jig s rybkou",
+    "Jig s gumou",
+    "Crankbaity",
+    "Blade baity",
+    "Montáže se spinnerem"
+   ],
+   "lookAlikes": {
+    "zander": "Candát obecný je jeho evropský příbuzný: nemá bílý okraj dolního laloku ocasu ani tmavou skvrnu vzadu na první hřbetní ploutvi.",
+    "yellowPerch": "Okoun žlutý má vyšší tělo s výraznými svislými pruhy, malou tlamu a žádné tesáky."
+   }
+  },
+  "northernPike": {
+   "name": "Štika",
+   "summary": "Dlouhý dravec severní části Severní Ameriky a Evropy. Agresivní záběry a velikost z ní dělají přední cíl rybářů na umělé nástrahy.",
+   "identify": "Dlouhé tělo s hřbetní ploutví posazenou daleko vzadu. Tlama jako kachní zobák plná ostrých zubů. Zelená až olivová s řadami světlých skvrn tvaru fazole. Tvář zcela pokrytá šupinami, skřelový kryt šupinatý jen v horní polovině.",
+   "where": "Zarostlé zátoky, okraje rákosí, pomalé úseky řek a hrany svahů v jezerech. Malé štiky se drží v porostech; velké se v létě stahují do hlubší, chladnější vody a hlídají okraje u hejn nástrahových ryb.",
+   "when": "Třou se brzy na jaře v zaplavených mělčinách těsně po tání ledu. V chladné vodě dobře žerou, takže jaro, podzim a zima jsou hlavní doba; v létě chytejte brzy ráno nebo hluboko. Aktivní přes den, často nejlépe za slabého světla.",
+   "tactics": "Házejte třpytky nebo jerkbaity podél okrajů vegetace a nad vrcholky potopených porostů, měňte rychlost. V zimě položte mrtvou rybku na dno u hran svahů. Vždy používejte ocelové nebo silné lanko.",
+   "eating": "Chutné bílé maso s mnoha Y-kostmi; na stůl jsou nejlepší menší štiky. Velké jikernačky pusťte.",
+   "care": "Jarní hájení jsou běžná, zejména v Evropě. Používejte ocelové lanko, dlouhé kleště a velký podběrák; háček vyndejte rychle a podepřete tělo.",
+   "baits": [
+    "Mrtvá plotice nebo sleď",
+    "Slávka",
+    "Živé nástrahové rybky",
+    "Sardinka"
+   ],
+   "lures": [
+    "Třpytky",
+    "Spinnerbaity",
+    "Velké gumové swimbaity",
+    "Jerkbaity",
+    "Rotavky",
+    "Streamery na štiku"
+   ],
+   "lookAlikes": {
+    "muskellunge": "Štika muskalunga má tmavé znaky na světlém těle a dolní polovinu tváře bez šupin; štika obecná má světlé skvrny na tmavém těle."
+   }
+  },
+  "rainbowTrout": {
+   "name": "Pstruh duhový",
+   "summary": "Původem ze západu Severní Ameriky, hojně vysazovaný v Evropě a Austrálii. Silně bojuje, skáče a bere nástrahy přírodní, umělé i mušky.",
+   "identify": "Štíhlé, stříbřité až olivové tělo s růžovým nebo červeným pruhem po boku. Drobné černé skvrnky na hřbetě, hřbetní ploutvi a celém ocasu. Malá tuková ploutev. Tlama končí poblíž zadního okraje oka.",
+   "where": "Chladné řeky, potoky, jezera a nádrže. V řekách na peřejích, na začátku tůní a na proudových hranách. V jezerech u přítoků, na výběžcích a v chladnějších hloubkách v létě. Vysazené ryby často křižují u hladiny.",
+   "when": "Divoké ryby se třou od konce zimy do jara v potocích se štěrkem (v Austrálii zhruba od června do října). Nejlepší, když má voda asi 10 až 18 °C. Žere za svítání, soumraku a při líhnutí hmyzu; teplé vodě se vyhýbá.",
+   "tactics": "V řekách nechte nymfu nebo červa přirozeně unášet přes peřeje a proudové hrany. V jezerech házejte a pomalu navíjejte malý spinner nebo třpytku, nebo zavěste nástrahu pod splávek u přítoků.",
+   "eating": "Velmi dobrý na stůl, maso růžové až bílé. Uchovejte v chladu a jezte čerstvé. V některých vodách jsou divoké ryby jen na pustit.",
+   "care": "U pstruhů jsou běžná hájení, pravidla pro náčiní a revíry chyť a pusť. Před manipulací si namočte ruce a při vypouštění držte rybu ve vodě.",
+   "baits": [
+    "Červi",
+    "Patentky",
+    "Jikry lososa",
+    "Kukuřice",
+    "Těsto",
+    "Moučný červ"
+   ],
+   "lures": [
+    "Malé rotavky",
+    "Třpytky",
+    "Nymfy",
+    "Suché mušky",
+    "Woolly buggery",
+    "Malé wobblery"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Pstruh obecný má červené nebo oranžové skvrny se světlými lemy a málo skvrn na ocasu; duhový má růžový pruh a skvrnitý ocas.",
+    "cohoSalmon": "Losos kisuč má bílé dásně v tmavé tlamě a skvrny jen na horním laloku ocasu; duhový má světlou tlamu a zcela skvrnitý ocas."
+   }
+  },
+  "crucianCarp": {
+   "name": "Karas",
+   "summary": "Malý vysokotělý evropský kapr rybníků a jezer. Plachý, s jemnými záběry, odmění lehké splávkové náčiní.",
+   "identify": "Velmi vysoké, zaoblené tělo, bronzové až zlaté. Bez vousků. Dlouhá hřbetní ploutev s vypouklým okrajem (zakřiveným ven). Zaoblené ploutve a ocas. Mladé ryby mívají tmavou skvrnu u kořene ocasu.",
+   "where": "Malé, stojaté, zarostlé rybníky, staré pískovny a okraje jezer. Hledejte u leknínů, rákosin a na měkkém bahnitém dně, obvykle v hloubce do 2 m.",
+   "when": "Třou se na konci jara až na počátku léta v teplé vodě. Nejlépe žerou od konce jara do začátku podzimu, nejvíc za svítání a soumraku. V chladné vodě velmi netečný.",
+   "tactics": "Používejte citlivý splávek zatížený tak, aby vyčníval jen malý špičák, tenký vlasec a malý háček. Chytejte nad troškou volného krmení blízko leknínů a seknete při nejmenším ponoru nebo zvednutí.",
+   "eating": "Jedlý, ale kostnatý; rybáři ho většinou vracejí.",
+   "care": "Praví karasi na některých místech ubývají, částečně křížením se zlatými rybkami a kapry. Mnoho revírů žádá, aby se vraceli všichni.",
+   "baits": [
+    "Patentky",
+    "Cukrová kukuřice",
+    "Chlebové kuličky",
+    "Malé pelety",
+    "Žížaly",
+    "Kukly much"
+   ],
+   "lures": [
+    "Malé nymfy",
+    "Drobné mušky z chleba",
+    "Malé mušky s patentkami"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Kapr má čtyři vousky kolem tlamy a delší tělo; karas vousky nemá.",
+    "commonBream": "Cejn je plošší s dlouhou řitní ploutví a výsuvnou tlamou jako trubice; karas je kulatější s krátkou řitní ploutví."
+   }
+  },
+  "commonCarp": {
+   "name": "Kapr",
+   "summary": "Silná, těžká ryba žijící u dna, původem z Evropy a Asie, zavlečená do Severní Ameriky a Austrálie. Hledaná pro velikost a dlouhé, mocné zdolávání.",
+   "identify": "Tlusté tělo, bronzové až zlaté, s velkými šupinami (zrcadlový kapr má roztroušené velké šupiny, lysec téměř žádné). Čtyři vousky u tlamy. Dlouhá hřbetní ploutev s pilovitým trnem vpředu.",
+   "where": "Jezera, rybníky, pomalé řeky a kanály. Podél rákosí, leknínů, převislých stromů, štěrkových lavic a bahnitých zátok. Teplé, mělké okraje na jaře a v létě; hlubší místa v zimě.",
+   "when": "Třou se od konce jara do začátku léta v zarostlých mělčinách, když voda dosáhne asi 18 °C. Nejvíc žerou od jara do podzimu, často za svítání, soumraku a v noci. V zimě se také chytají, ale pomaleji.",
+   "tactics": "Chytejte na boilie nebo kukuřici na vlásku s montáží bolt rig nad malým ložem návnady a čekejte. V létě se plížte podél okrajů a pouštějte na hladinu chleba nebo granule pro psy pro ryby žerující na hladině.",
+   "eating": "Hojně se jí v Evropě a Asii; v některých vodách může chutnat po bahně. Používejte měkkou podložku a opatrně vyndávejte háček u ryb, které vracíte.",
+   "care": "V Austrálii a části Severní Ameriky je to škůdce a často se nesmí pouštět zpět živý. Mnoho evropských revírů vyžaduje vracet všechny kapry.",
+   "baits": [
+    "Boilies",
+    "Cukrová kukuřice",
+    "Chléb",
+    "Pelety",
+    "Žížaly",
+    "Tygří ořechy"
+   ],
+   "lures": [
+    "Mušky z chleba nebo psích granulí",
+    "Malé nymfy",
+    "Mušky napodobující jikry kapra"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Karas nemá vousky a má vyšší, kulatější tělo; kapr má čtyři vousky.",
+    "tench": "Lín je olivově zelený s drobnými šupinami, červenýma očima a jen dvěma malými vousky."
+   }
+  },
+  "europeanPerch": {
+   "name": "Okoun",
+   "summary": "Pruhovaný okoun evropských jezer a řek, zavlečený i do Austrálie jako redfin. Odvážný, snadno se chytá a je dobrý k jídlu.",
+   "identify": "Horbatý hřbet, nazelenalé tělo s pěti až devíti tmavými svislými pruhy. Dvě oddělené hřbetní ploutve, první ostnitá s tmavou skvrnou vzadu. Břišní a řitní ploutve oranžové až červené. Drsné šupiny.",
+   "where": "Jezera, pomalé řeky, kanály a nádrže. Kolem porostů vegetace, rákosí, mol, kotvících lodí, potopených stromů a hran svahů. Malí okouni tvoří hejna v mělčinách; větší se drží hlouběji a u překážek.",
+   "when": "Třou se na jaře, jikry ukládají ve stuhách na rostliny a větve. Berou po celý rok; podzim a zima dávají největší ryby. Nejaktivnější za svítání, soumraku a za zatažených dnů.",
+   "tactics": "Chytejte drop-shotem malou gumu u mol, lodí a hran svahů, nástrahu téměř nepohybujte. Nebo chytejte červa na splávek blízko krytu; okouni často stojí pod kotvícími loděmi.",
+   "eating": "Výborné pevné bílé filety. Ostnaté ploutve a tuhé šupiny; stáhněte kůži nebo filetujte.",
+   "care": "Ostré trny na hřbetní ploutvi a skřelovém krytu. V části Austrálie je redfin vyhlášený škůdce a nesmí se vypouštět živý ani přenášet.",
+   "baits": [
+    "Červi",
+    "Patentky",
+    "Malé živé rybky",
+    "Krevety",
+    "Kukly much"
+   ],
+   "lures": [
+    "Malé rotavky",
+    "Gumy na drop-shot",
+    "Malé jigy",
+    "Malé crankbaity",
+    "Streamery"
+   ],
+   "lookAlikes": {
+    "yellowPerch": "Okoun žlutý vypadá velmi podobně, ale má nažloutlé spodní ploutve; žije v Severní Americe, ne v Evropě.",
+    "zander": "Candát je štíhlejší, má sklovité oči, tesáky a nevýrazné znaky; okoun je horbatý s výraznými pruhy."
+   }
+  },
+  "commonBream": {
+   "name": "Cejn",
+   "summary": "Vysokotělá evropská hejnová ryba jezer, kanálů a pomalých řek. Chytá se ve velkém na feeder a splávek, základ závodního rybaření.",
+   "identify": "Vysoké, tenké, ze stran zploštělé tělo, u dospělých bronzové a u mladých stříbřité (cejnek). Dlouhá řitní ploutev. Malá hlava s tlamou, která se vysouvá dolů jako trubice. Tmavě šedé ploutve. Velmi slizký.",
+   "where": "Velká jezera, nádrže, kanály a pomalé hluboké řeky. Žere nad měkkým bahnem a kalem na otevřené vodě, často v hlubších středních částech. Hejna putují, hledejte bubliny a zakalenou vodu.",
+   "when": "Třou se od konce jara do začátku léta v zarostlých mělčinách. Nejlepší od konce jara do podzimu. Silně žere za soumraku, v noci a za teplých zatažených dnů s vlnkami.",
+   "tactics": "Chytejte feederem s košíčkem nebo method feederem nad ložem návnady s patentkami a kukuřicí, přesně házejte na stejné místo. Hejna žerou ve vlnách, proto místo doplňujte.",
+   "eating": "Kostnatý a v západní Evropě se málokdy jí; obvykle se vrací. Ve velkém vezírku držte jen krátce.",
+   "care": "V některých zemích mají říční ryby jarní hájení. Manipulujte jemně; hustý sliz chrání kůži.",
+   "baits": [
+    "Patentky",
+    "Červi",
+    "Cukrová kukuřice",
+    "Kukly much",
+    "Chléb",
+    "Pelety"
+   ],
+   "lures": [
+    "Malé nymfy",
+    "Mušky s patentkami červenými",
+    "Malé buzzery"
+   ],
+   "lookAlikes": {
+    "roach": "Plotice má červené oko, krátkou řitní ploutev a kulatější tělo; cejn má dlouhou řitní ploutev a ploché slizké tělo.",
+    "crucianCarp": "Karas má dlouhou hřbetní a krátkou řitní ploutev; cejn má krátkou hřbetní a dlouhou řitní."
+   }
+  },
+  "europeanSeaBass": {
+   "name": "Mořský vlk",
+   "summary": "Stříbřitý, bojovný dravec evropských pobřeží. Loví v příboji, mezi skalami a v ústích řek a bere nástrahy blízko břehu.",
+   "identify": "Štíhlé stříbrné tělo s tmavě šedým hřbetem a bílým břichem. Dvě oddělené hřbetní ploutve, první se silnými trny. Ostré trny na skřelovém krytu. Velké šupiny. Mladé ryby mohou mít černé skvrnky.",
+   "where": "Příbojové pláže, skalní útesy, přístavní hráze, ústí řek a estuáře. Loví v bílé vodě, kolem skal a podél přílivových linií. V teplých měsících převážně v mělké vodě blízko břehu.",
+   "when": "U břehu hlavně od jara do pozdního podzimu, vrchol v létě a na podzim. Třou se na otevřeném moři v zimě až na začátku jara. Nejlepší za přílivu, za svítání, soumraku a v noci a v příboji po bouři.",
+   "tactics": "Za svítání hoďte mělce běžící wobbler nebo povrchovou nástrahu přes skalnaté dno nebo do příboje a rovnoměrně navíjejte. Nebo chytejte na kraba po svlékání na dně v kanálech ústí za přílivu.",
+   "eating": "Výborný k jídlu, pevné bílé maso. Při manipulaci a filetování dávejte pozor na trny.",
+   "care": "Ve Velké Británii a EU jsou běžná přísná pravidla: minimální míry, limity úlovků a období chyť a pusť, která se rok od roku mění. Trny ploutví a skřelových krytů řežou.",
+   "baits": [
+    "Krab po svlékání",
+    "Mnohoštětinatci (ragworm)",
+    "Rypohlavec (sandeel)",
+    "Oliheň",
+    "Proužek makrely",
+    "Mnohoštětinatci (lugworm)"
+   ],
+   "lures": [
+    "Povrchové nástrahy",
+    "Gumoví rypohlavci",
+    "Wobblery minnow",
+    "Kovové jigy",
+    "Mušky Clouser"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticCod": {
+   "name": "Treska",
+   "summary": "Velká ryba studených vod severního Atlantiku, chytaná z lodí i z břehu. Slavná kvalitou masa a zimním rybařením.",
+   "identify": "Mohutné tělo se třemi hřbetními a dvěma řitními ploutvemi. Jediný vous pod bradou. Horní čelist delší než dolní. Hnědá, zelená nebo načervenalá se skvrnami a světlou, zakřivenou postranní čarou.",
+   "where": "Skalnaté dno, vraky, útesy a písčiny na moři; také příkré pláže, mola a skalnaté břehy ve studených měsících. Velké ryby často hlouběji, u struktur a podél štěrkového dna nebo mušlových lavic.",
+   "when": "Rybaření z břehu je nejlepší koncem podzimu a v zimě, zvlášť po bouřích a při velkých přílivech. Z lodi nad vraky funguje většinu roku. Třou se od konce zimy do jara. Žerou ve dne i v noci.",
+   "tactics": "Z lodí vodte pirk nebo gumového shada u dna nad vraky a útesy. Z břehu chytejte koktejly z mnohoštětinatců a olihně na montáži pulley na drsném dně po větru od moře.",
+   "eating": "Výborné vločkovité bílé maso. Po ulovení vykrvte a zchlaďte. Stavy jsou na mnoha místech vyčerpané, berte jen to, co potřebujete.",
+   "care": "Stavy tresek jsou v mnoha oblastech pod tlakem; míry, limity úlovků a uzávěry jsou běžné a často se mění.",
+   "baits": [
+    "Mnohoštětinatci (lugworm)",
+    "Krab po svlékání",
+    "Oliheň",
+    "Slávky",
+    "Makrela",
+    "Nožovka (razor clam)"
+   ],
+   "lures": [
+    "Pirky",
+    "Gumoví shadi",
+    "Peříčka nebo muppety",
+    "Kovové jigy"
+   ],
+   "lookAlikes": {
+    "pollack": "Treska polak má vystouplou dolní čelist, tmavou zakřivenou postranní čáru a žádný vous na bradě.",
+    "saithe": "Treska tmavá má rovnou světlou postranní čáru, o něco delší dolní čelist a jen drobný vous nebo žádný.",
+    "whiting": "Treska bezvousá je štíhlá s tmavou skvrnou u kořene prsní ploutve a bez vousu nebo s velmi malým."
+   }
+  },
+  "atlanticMackerel": {
+   "name": "Makrela",
+   "summary": "Rychlá hejnová ryba severního Atlantiku. V létě připlouvá blízko břehu a chytá se ve velkém na peříčka a malé nástrahy, na jídlo i jako nástraha.",
+   "identify": "Tělo tvaru torpéda. Duhově modrozelený hřbet s tmavými vlnitými pruhy, stříbrobílé břicho. Dvě dobře oddělené hřbetní ploutve a řada malých ploutviček směrem k hluboce vykrojenému ocasu.",
+   "where": "Otevřené pobřeží, mola, přístavní hráze, skály a lodě. Honí malé ryby v polovině vody i u hladiny. Přichází k břehu s teplou vodou a na zimu odchází do hlubší.",
+   "when": "U břehu hlavně od konce jara do začátku podzimu v severním Atlantiku. Třou se na jaře a na počátku léta. Nejlepší za svítání, soumraku a za přílivu, často tam, kde ptáci střemhlav útočící prozradí nástrahové ryby.",
+   "tactics": "Hoďte šňůru peříček nebo malou kovovou nástrahu z mola nebo lodi, nechte klesnout, pak rychle navíjejte s trhnutími. Jakmile jedna ryba přijde, hejno bývá nablízku.",
+   "eating": "Tučná, bohatá a velmi dobrá čerstvá. Rychle se kazí: držte v chladu a snězte nebo zmrazte týž den.",
+   "care": "Berte jen to, co spotřebujete. Některé oblasti mají limity úlovků makrel.",
+   "baits": [
+    "Proužek makrely",
+    "Rypohlavec (sandeel)",
+    "Proužek ryby pod splávkem",
+    "Mnohoštětinatci (ragworm)"
+   ],
+   "lures": [
+    "Peříčka",
+    "Malé kovové rotavky",
+    "Sabiki",
+    "Malé kovové jigy"
+   ],
+   "lookAlikes": {}
+  },
+  "seaTrout": {
+   "name": "Mořský pstruh",
+   "summary": "Mořská forma pstruha obecného (Salmo trutta, stejný druh jako pstruh obecný). Vrací se z moře do řek na tření a chytá se hlavně v noci.",
+   "identify": "Stříbrné tělo jako losos s černými skvrnami, často ve tvaru X, většinou nad postranní čárou. Tlustý ocasní násadec a rovný ocas. Horní čelist sahá za zadní okraj oka. Stejný druh jako pstruh obecný.",
+   "where": "Ústí řek, fjordy, chráněná pobřeží a řeky. V řekách přes den odpočívají v hlubokých tůních a pod kryty, v noci vycházejí na konce tůní a hladké úseky. V moři u řas, skal a ústí řek.",
+   "when": "Do řek stoupá hlavně od konce jara do podzimu, vrchol v létě. Třou se na konci podzimu až v zimě. V řekách chytejte v noci, ideálně po setmění za teplých letních nocí. V slané vodě za svítání a soumraku.",
+   "tactics": "V noci nechte mokrou mušku přejíždět šikmo po proudu přes konce tůní na pomalu klesající šňůře. V ústích a na pobřeží házejte štíhlé třpytky nebo malé wobblery přes řasy a skály za svítání.",
+   "eating": "Výborné růžové maso. Mnoho řek doporučuje velké nebo zbarvené ryby pouštět.",
+   "care": "Běžné jsou licence, sezóny, pravidla pro metody a chyť a pusť. Při vyndávání háčku držte rybu mokrou a ve vodě.",
+   "baits": [
+    "Červi",
+    "Rypohlavec (sandeel)",
+    "Malé rybky",
+    "Krevety",
+    "Mnohoštětinatci (ragworm)"
+   ],
+   "lures": [
+    "Mokré mušky",
+    "Tube fly",
+    "Malé rotavky",
+    "Štíhlé třpytky",
+    "Malé wobblery",
+    "Povrchové nástrahy"
+   ],
+   "lookAlikes": {
+    "atlanticSalmon": "Losos má štíhlý ocasní násadec, vykrojený ocas a čelist končící pod okem; čelist mořského pstruha sahá za oko.",
+    "brownTrout": "Stejný druh. Říční pstruzi obecní jsou zlatí s červenými skvrnami; mořští pstruzi jsou stříbrní s černými skvrnami."
+   }
+  },
+  "flounder": {
+   "name": "Platýs bradavičnatý",
+   "summary": "Malá plochá ryba evropských pobřeží, která plave i do sladké vody. Chytá se z pláží, z ústí a z řek, často v zimě.",
+   "identify": "Plochá oválná ryba, oči obvykle na pravé straně. Horní strana hnědá až nazelenalá, někdy s matnými oranžovými skvrnami. Drsné, pichlavé šupiny podél postranní čáry a u kořenů ploutví. Spodní strana bílá.",
+   "where": "Bahnitá a písčitá ústí, přístavy, přílivové řeky a chráněné pláže. S přílivem vplouvá do kanálů a potůčků krmit se na bahnitých mělčinách. Může putovat daleko proti proudu řek do sladké vody.",
+   "when": "Nejlepší v ústích od konce léta do zimy. Na tření odchází na moře od konce zimy do jara. Žere za přílivu a v první části odlivu, ve dne i v noci.",
+   "tactics": "Chytejte na mnohoštětinatce nebo kraba po svlékání na montáži flapper se dvěma háčky v kanálech ústí za přílivu. Malé zářivé korálky nad háčkem pomáhají. Každých pár minut pomalu přitáhněte, abyste pohnuli nástrahou.",
+   "eating": "Průměrný až dobrý, nejlepší čerstvý z čisté vody. Filetujte nebo připravte celý.",
+   "care": "V některých oblastech platí minimální míry pro vylodění.",
+   "baits": [
+    "Mnohoštětinatci (ragworm)",
+    "Krab po svlékání",
+    "Mnohoštětinatci (lugworm)",
+    "Slávky",
+    "Krevety"
+   ],
+   "lures": [
+    "Třpytky na platýsy s nástrahou",
+    "Malí gumoví červi",
+    "Montáže s korálky lákadly"
+   ],
+   "lookAlikes": {
+    "plaice": "Platýs velký má jasně oranžové skvrny, hladkou kůži a kostěné hrbolky za očima; platýs bradavičnatý je drsný u kořenů ploutví."
+   }
+  },
+  "stripedBass": {
+   "name": "Mořčák pruhovaný",
+   "summary": "Velký pruhovaný okoun z atlantského pobřeží USA, který na tření stoupá do řek; vysazovaný i v jezerech. Špičkový cíl v příboji a v ústích řek.",
+   "identify": "Dlouhé stříbrné tělo se sedmi nebo osmi nepřerušovanými tmavými pruhy po bocích. Dvě oddělené hřbetní ploutve, první ostnitá. Hřbet tmavě olivový až modrý, břicho bílé. Dolní čelist o něco delší.",
+   "where": "Příbojové pláže, skalnatá pobřeží, hráze, průlivy, ústí řek a přílivové řeky; v jezerech otevřená voda nad výběžky a kanály. Drží se na proudových zlomech, hranách proudu a u hejn nástrahových ryb. Na jaře putuje na sever, na podzim na jih.",
+   "when": "Třou se na jaře v řekách. Na atlantském pobřeží jsou vrcholem jarní a podzimní tahy. Nejlépe žerou za slabého světla, v noci a při pohybu přílivu; v létě ryby často odcházejí hluboko nebo žerou v noci.",
+   "tactics": "Za svítání a soumraku házejte plavoucí wobblery nebo bucktaily do příboje, na proudové zlomy a do průlivů a rovnoměrně navíjejte. Nebo chytejte kusy bunkeru na dně na kruhový háček za odlivu.",
+   "eating": "Dobré bílé maso. Velké ryby kumulují více škodlivin; řiďte se státními varováními a dodržujte limity.",
+   "care": "Běžné jsou limity velikostního okna, míry, sezóny a pravidla pro kruhové háčky a často se mění. Velké plodné ryby pouštějte opatrně.",
+   "baits": [
+    "Bunker",
+    "Mušle",
+    "Úhoři",
+    "Krvavé červi",
+    "Písečné červy",
+    "Oliheň"
+   ],
+   "lures": [
+    "Bucktail jigy",
+    "Gumoví shadi",
+    "Plavající wobblery",
+    "Povrchové pencily",
+    "Mušky Clouser"
+   ],
+   "lookAlikes": {
+    "whiteBass": "Bass bílý je kratší a vyšší s nevýraznými, přerušovanými pruhy; mořčák pruhovaný je delší s ostrými, nepřerušovanými pruhy."
+   }
+  },
+  "redDrum": {
+   "name": "Smuha červená",
+   "summary": "Měděně zbarvená smuha z atlantských a mexických pobřeží USA. Žere v mělké vodě bažin a plání, oblíbená při chytání na dohled.",
+   "identify": "Dlouhé tělo, hřbet od měděného po bronzový přecházející do bílého břicha. Jedna nebo více černých skvrn u kořene ocasu. Tlama obrácená dolů, bez vousků na bradě. Ocas s rovným okrajem.",
+   "where": "Mělké pláně, okraje bažin, ústřicové lavice, ústí potoků, mola a příboj. Menší ryby v ústích a bažinách, často s ocasem nad vodou v mělčině. Velké plodné ryby se drží v příboji a u průlivů.",
+   "when": "Vyskytuje se po celý rok ve velké části areálu. Velké ryby se třou od konce léta do podzimu u průlivů a průplavů. Nejlepší při pohybu přílivu; příliv vytlačuje ryby na pláně. Žere ve dne i v noci.",
+   "tactics": "Hoďte na dohled zlatou třpytku nebo gumu před ryby s ocasem nad vodou na plání. V příboji a průlivech chytejte kousky parmy nebo kraba na dně na kruhový háček.",
+   "eating": "Středně velké ryby jsou velmi dobré; velké bull redy jsou hrubé a obvykle se pouštějí.",
+   "care": "Běžné jsou limity velikostního okna a limity úlovků; velké plodné ryby se obvykle musí pustit. S přírodní nástrahou používejte kruhové háčky.",
+   "baits": [
+    "Krevety",
+    "Kousky parmy",
+    "Krab",
+    "Menhaden",
+    "Nástrahová ryba"
+   ],
+   "lures": [
+    "Zlaté třpytky",
+    "Gumové paddletaily",
+    "Jigy",
+    "Povrchové walkery",
+    "Mušky na kraby a krevety"
+   ],
+   "lookAlikes": {
+    "spottedSeatrout": "Smuha skvrnitá má mnoho malých skvrn na hřbetě a ploutvích a dva velké tesáky; smuha červená má pár skvrn u ocasu."
+   }
+  },
+  "smallmouthBass": {
+   "name": "Okounek černý",
+   "summary": "Bojovný okounek chladných čistých jezer a řek Severní Ameriky. Známý skoky a silnými úprky na lehkém náčiní.",
+   "identify": "Tělo bronzové až hnědé s tmavými svislými pruhy nebo skvrnami. U mnoha ryb červené oko. Horní čelist končí pod okem, ne za ním. Mělký zářez mezi ostnitou a měkkou hřbetní ploutví.",
+   "where": "Skalnatá a štěrková jezera a čisté řeky s proudem. Výběžky, balvany, štěrkové pláně, stupně a proudové zlomy. Na jaře mělko, v létě na hlubších skalnatých strukturách.",
+   "when": "Třou se na jaře při asi 15 až 18 °C na štěrkových hnízdech. Aktivní od jara do podzimu, na podzim dobře žerou. V čisté vodě pomáhá slabé světlo a větrné dny.",
+   "tactics": "Pomalu táhněte tube nebo Ned rig přes kameny a štěrk, napodobujte raka. V řekách házejte malý crankbait přes proudové zlomy za balvany.",
+   "eating": "Dobré pevné bílé maso. Mnoho rybářů okounky černé pouští, zejména velké.",
+   "care": "Některé vody omezují odlov v době tření nebo jsou jen na pustit. Rybu hlídající hnízdo pusťte poblíž jejího hnízda.",
+   "baits": [
+    "Raci",
+    "Hellgrammity",
+    "Živé rybky",
+    "Pijavice",
+    "Žížaly"
+   ],
+   "lures": [
+    "Tube jigy",
+    "Ned rigy",
+    "Gumy na drop-shot",
+    "Jerkbaity",
+    "Crankbaity",
+    "Jigy z chlupů"
+   ],
+   "lookAlikes": {
+    "largemouthBass": "Okounek pstruhový má tmavý pruh na boku a čelist za okem; okounek černý je bronzový s pruhy a čelist končí pod okem."
+   }
+  },
+  "muskellunge": {
+   "name": "Štika muskalunga",
+   "summary": "Největší štika Severní Ameriky, vzácná a mocná trofej. Známá jako ryba deseti tisíc hodů.",
+   "identify": "Velmi dlouhé tělo s hřbetní ploutví posazenou daleko vzadu. Čelisti jako kachní zobák s velkými zuby. Světle zelená, stříbrná nebo bronzová s tmavými pruhy nebo skvrnami, nebo bez znaků. Dolní polovina tváře a skřelového krytu bez šupin.",
+   "where": "Čistá jezera a velké řeky. Okraje vegetace, skalní útesy, výběžky a v létě otevřená voda u nástrahových ryb. Velké ryby často u nejhlubších okrajů vegetace a mělčin.",
+   "when": "Třou se na jaře, obvykle po štice, v mělkých zátokách. Pozdní léto a podzim jsou nejlepší, s největšími rybami ve studené vodě před zamrznutím. Zatažené dny a východ nebo západ měsíce mohou spustit žír.",
+   "tactics": "Házejte velké bucktaily nebo jerkbaity přes okraje vegetace a každé navíjení zakončete osmičkou u lodi. Na podzim vlečte velké crankbaity podél hran svahů.",
+   "eating": "Jedlá, ale téměř vždy se pouští; roste pomalu a je jí málo.",
+   "care": "Běžné jsou vysoké míry a chyť a pusť. Používejte těžké náčiní, velký podběrák, dlouhé kleště a ocelová lanka; držte rybu ve vodě.",
+   "baits": [
+    "Velcí živí sukři",
+    "Velké živé střevle",
+    "Velké mrtvé nástrahové ryby"
+   ],
+   "lures": [
+    "Velké bucktail spinnery",
+    "Jerkbaity",
+    "Glide baity",
+    "Velké gumové swimbaity",
+    "Povrchové nástrahy"
+   ],
+   "lookAlikes": {
+    "northernPike": "Štika obecná má světlé skvrny na tmavém těle a plně šupinatou tvář; muskalunga má tmavé znaky na světlém těle."
+   }
+  },
+  "yellowPerch": {
+   "name": "Okoun žlutý",
+   "summary": "Malý hejnový severoamerický okoun. Snadno se chytá, je hojný a patří mezi nejlepší pánvové rybky, zvlášť z ledu.",
+   "identify": "Tělo žluté až zlaté se šesti až osmi tmavými svislými pruhy. Dvě oddělené hřbetní ploutve, první ostnitá. Spodní ploutve nažloutlé až oranžové. Malá tlama, žádné velké zuby.",
+   "where": "Jezera, rybníky, nádrže a pomalé řeky. U okrajů vegetace, písčitých pláních, skalnatých vyvýšenin a na měkkém dně těsně za hranami svahů. Hejna v létě a v zimě odcházejí hlouběji.",
+   "when": "Třou se brzy na jaře, rosolovité stuhy jiker ukládají na rostliny a větve. Berou po celý rok a patří mezi hlavní druhy rybaření na ledě. Žerou hlavně ve dne, nejlépe ráno a večer.",
+   "tactics": "Najděte hejno sonarem a vodte malou třpytku nebo jig s nástrahou těsně u dna. Když jeden bere, zůstaňte na místě. V létě chytejte rybky na splávek podél okrajů vegetace.",
+   "eating": "Výborné jemné bílé filety. Ostnaté ploutve; filetujte nebo šupinujte opatrně.",
+   "care": "Ostnaté ploutve a skřelové kryty. Limity úlovků pánvových ryb jsou běžné.",
+   "baits": [
+    "Živé rybky",
+    "Červi",
+    "Larvy zavíječe",
+    "Oči okouna",
+    "Patentky"
+   ],
+   "lures": [
+    "Malé jigy",
+    "Jigovací třpytky",
+    "Malé rotavky",
+    "Gumy na drop-shot"
+   ],
+   "lookAlikes": {
+    "europeanPerch": "Téměř dvojčata; okoun říční má červenooranžové spodní ploutve a žije v Evropě a Austrálii.",
+    "walleye": "Mladý candát americký má sklovité oči, ostré zuby a sedla, ne výrazné pruhy."
+   }
+  },
+  "bluegill": {
+   "name": "Slunečnice velkoploutvá",
+   "summary": "Malá slunečnice nalézaná téměř v každém rybníku a jezeře Severní Ameriky. Snadno se chytá a je skvělá pro začátečníky a muškaře.",
+   "identify": "Kulaté, ploché tělo, olivové až modrofialové se slabými svislými pruhy. Černý lalok u skřelového krytu (ucho) a tmavá skvrna vzadu na měkké hřbetní ploutvi. Velmi malá tlama. Rozmnožující se samci mají oranžovou hruď.",
+   "where": "Rybníky, jezera a pomalé řeky. Mělká vegetace, mola, listy leknínů a spadlé stromy. Hnízdní kolonie dělají kulatá hnízda na písku nebo štěrku v mělké vodě. Větší ryby v létě hlouběji.",
+   "when": "Třou se od konce jara přes léto ve vodě nad asi 20 °C, často ve vlnách. Nejaktivnější v teplých měsících, ve dne. V chladné vodě zpomaluje, ale bere i z ledu.",
+   "tactics": "Zavěste kousek červa pod malý splávek u mol nebo okrajů vegetace. Na muškařský prut chytejte malým popperem nebo nymfou s gumovýma nohama nad hnízdy.",
+   "eating": "Sladké bílé maso, dobré smažené celé nebo jako malé filety.",
+   "care": "Odlov pánvových ryb je obvykle povolen, ale často omezen. V přemnožených rybnících udržujte rovnováhu ponecháváním menších ryb.",
+   "baits": [
+    "Červi",
+    "Cvrčci",
+    "Larvy zavíječe",
+    "Moučný červ",
+    "Chléb"
+   ],
+   "lures": [
+    "Malé jigy",
+    "Malé poppery",
+    "Nymfy",
+    "Malé rotavky",
+    "Drobné gumy"
+   ],
+   "lookAlikes": {
+    "blackCrappie": "Crappie má černé tečky, velkou tlamu a dlouhou řitní ploutev; slunečnice má drobnou tlamu a tmavý lalok na uchu."
+   }
+  },
+  "blackCrappie": {
+   "name": "Crappie černý",
+   "summary": "Hejnová severoamerická pánvová ryba známá výbornou chutí. Chytá se u větví, mol a kmenů a z ledu.",
+   "identify": "Vysoké ploché stříbrné tělo s nepravidelnými černými tečkami. Velká tlama. Dlouhá řitní a hřbetní ploutev téměř stejné velikosti, hřbetní se sedmi nebo osmi trny. Zátylek tvoří prohlubeň.",
+   "where": "Čistá jezera, nádrže, rybníky a pomalé řeky. Hromady větví, stojící stromy, mola, pilíře mostů a okraje vegetace. V létě a v zimě často zavěšený na otevřené vodě nad hlubšími pánvemi.",
+   "when": "Třou se na jaře, když voda dosáhne asi 15 až 18 °C, v mělkém krytu. Jaro je nejsnazší čas. Nejvíc žerou za svítání, soumraku a v noci pod světly. Dobře berou z ledu.",
+   "tactics": "Spouštějte svisle malý jig nebo rybku do hromad větví a mezi stromy, zkoušejte hloubku po hloubce. Na jaře držte jig na splávku v mělké vodě podél krytů poblíž tření.",
+   "eating": "Výborné jemné, vločkovité bílé maso. Tenká tlama se snadno trhá; rybu vytahujte jemně.",
+   "care": "Limity úlovků a míry crappie jsou běžné.",
+   "baits": [
+    "Živé rybky",
+    "Malé střevle",
+    "Larvy zavíječe"
+   ],
+   "lures": [
+    "Malé tube jigy",
+    "Gumové grubby s kroucenou ocasem",
+    "Jigy z chlupů",
+    "Malé třpytky",
+    "Malé rotavky"
+   ],
+   "lookAlikes": {
+    "bluegill": "Slunečnice má drobnou tlamu a tmavý lalok na uchu; crappie je tečkovaný s velkou tlamou a tenkými rty."
+   }
+  },
+  "channelCatfish": {
+   "name": "Sumeček tečkovaný",
+   "summary": "Nejrozšířenější sumeček Severní Ameriky, v řekách, jezerech a rybnících. Silný bojovník a dobrý k jídlu.",
+   "identify": "Hladké tělo bez šupin, šedé až olivové se světlým břichem. Mladé a středně velké ryby mají roztroušené tmavé skvrny. Hluboce vykrojený ocas. Zaoblená řitní ploutev. Osm vousků kolem tlamy.",
+   "where": "Řeky, nádrže, jezera a rybníky. Jámy, okraje koryt, podemleté břehy, zácpy kmenů a kamenné záhozy. V řekách hluboké tůně a závětrná strana proudových zlomů.",
+   "when": "Třou se od konce jara do začátku léta v teplé vodě, v dutinách. Nejlepší v teplých měsících. Nejvíc žerou za soumraku a v noci a po dešti, který zvedne a zakalí vodu.",
+   "tactics": "V noci chytejte kousky ryby nebo játra na montáži s posuvným olůvkem na dně jam a okrajů koryt. Používejte kruhový háček a nechte prut zatížit, než začnete navíjet.",
+   "eating": "Velmi dobrý k jídlu, zvláště menší ryby z čisté vody. Před přípravou stáhněte kůži.",
+   "care": "Ostré trny na hřbetní a prsních ploutvích mohou způsobit bolestivá zranění. Držte za prsními ploutvemi.",
+   "baits": [
+    "Kuřecí játra",
+    "Nakrájený shad",
+    "Žížaly",
+    "Stink bait",
+    "Krevety",
+    "Těsto"
+   ],
+   "lures": [
+    "Jigy s nástrahou",
+    "Malé crankbaity",
+    "Malé třpytky"
+   ],
+   "lookAlikes": {
+    "blueCatfish": "Sumeček velký nemá skvrny a řitní ploutev má s rovným okrajem; řitní ploutev sumečka tečkovaného je zaoblená.",
+    "flatheadCatfish": "Sumec plochohlavý má plochou hlavu, vystouplou dolní čelist a rovný ocas; sumeček tečkovaný má ocas vykrojený."
+   }
+  },
+  "blueCatfish": {
+   "name": "Sumeček velký",
+   "summary": "Největší sumeček Severní Ameriky. Žije ve velkých řekách a nádržích a je hledaný pro trofejní velikost.",
+   "identify": "Mohutné tělo bez šupin, břidlicově modré až šedé shora, bílé zespodu, bez tmavých skvrn. Hluboce vykrojený ocas. Dlouhá řitní ploutev s rovným okrajem. Osm vousků kolem tlamy. U velkých ryb hrbatý hřbet.",
+   "where": "Velké řeky, nádrže a přílivové řeky. Hluboká koryta, stupně, výmoly pod hrázemi a proudové zlomy. Sleduje hejna shadů, často na otevřené vodě.",
+   "when": "Třou se od konce jara do začátku léta, v dutinách. Aktivní po celý rok, s dobrým zimním rybařením na velké ryby. Žere ve dne i v noci, často nejlépe v proudu pod hrázemi.",
+   "tactics": "Zakotvěte proti proudu nad hlubokou jámou nebo stupněm a chytejte čerstvě nakrájeného shada na dně na kruhový háček. V zimě pomalu unášejte nástrahy podél zlomů koryta.",
+   "eating": "Menší ryby jsou dobré k jídlu. Velké staré ryby kumulují více škodlivin; řiďte se místními varováními.",
+   "care": "Ostré trny ploutví. V některých vodách mimo původní areál je nepůvodní a invazní, kde může být odlov podporován. Někde platí limity pro trofeje.",
+   "baits": [
+    "Nakrájený shad",
+    "Nakrájený skipjack",
+    "Živý shad",
+    "Kuřecí prso",
+    "Nakrájená slunečnice"
+   ],
+   "lures": [
+    "Velké jigy",
+    "Třpytky",
+    "Blade baity"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Sumeček tečkovaný má často tmavé skvrny a zaoblenou řitní ploutev; sumeček velký nemá skvrny a řitní ploutev je rovná.",
+    "flatheadCatfish": "Sumec plochohlavý je mramorovaně žlutohnědý s rovným ocasem; sumeček velký je šedomodrý s vykrojeným ocasem."
+   }
+  },
+  "flatheadCatfish": {
+   "name": "Sumec plochohlavý",
+   "summary": "Velký dravý sumec severoamerických řek a nádrží. Žere živé ryby a chytá se hlavně v noci u husté struktury.",
+   "identify": "Velmi plochá, široká hlava s vystouplou dolní čelistí. Mramorovaně žlutý, olivový a hnědý. Ocas rovný až mírně zářezovitý, ne vykrojený. Malé oči. Osm vousků kolem tlamy.",
+   "where": "Řeky a nádrže se zácpami kmenů, potopenými stromy, podemletými břehy, hromadami kamení a hlubokými jámami. Přes den odpočívá v husté skrýši, v noci se přesouvá na mělčí pláně a okraje lovit.",
+   "when": "Třou se na počátku léta v dutinách a jámách. Nejlepší od konce jara do začátku podzimu v teplé vodě. Žere hlavně v noci; od soumraku do po půlnoci je vrchol.",
+   "tactics": "V noci chytejte živou čilou rybku na těžké montáži u zácp kmenů nebo okraje hluboké jámy. Používejte pevný vlasec a velký kruhový háček a dejte rybě čas obrátit nástrahu.",
+   "eating": "Považován za nejchutnějšího velkého sumce: pevné bílé maso. Velmi velké plodné ryby pusťte.",
+   "care": "Pravidla pro používání živých nástrahových ryb se liší podle oblasti. Ostré trny ploutví. V některých řekách mimo původní areál invazní.",
+   "baits": [
+    "Živé slunečnice",
+    "Živí sumečci",
+    "Živé shady",
+    "Živí sukři"
+   ],
+   "lures": [
+    "Velké jigy",
+    "Velké crankbaity",
+    "Velké swimbaity"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Sumeček tečkovaný má vykrojený ocas a převislou horní čelist; sumec plochohlavý má rovný ocas a delší dolní čelist.",
+    "blueCatfish": "Sumeček velký je šedomodrý s vykrojeným ocasem; sumec plochohlavý je mramorovaně žlutohnědý s rovným ocasem."
+   }
+  },
+  "brownTrout": {
+   "name": "Pstruh obecný",
+   "summary": "Říční a jezerní forma Salmo trutta, stejný druh jako pstruh mořský. Ostražitý, bojovný pstruh ceněný muškaři i rybáři na umělé nástrahy v chladné čisté vodě.",
+   "identify": "Hřbet zlatohnědý až olivový, boky máslové s černými a červenými skvrnami, často se světlým lemem. Ocas rovný nebo mírně vykrojený, s malým počtem skvrn nebo bez nich. Tuková ploutev často s oranžovým nádechem. Stejný druh jako stříbřitý mořský pstruh.",
+   "where": "Drží se u krytu: podemleté břehy, balvany, vegetační porosty a konce tůní. V řekách sledujte rozhraní mezi rychlou a pomalou vodou. V jezerech křižuje okraje a hrany svahů, v letním vedru hlouběji.",
+   "when": "Třou se na podzim a počátkem zimy na čistém štěrku. Nejaktivnější ve vodě asi 8 až 16 °C. Nejlepší na jaře a na podzim; v létě chytejte za svítání, soumraku a v noci. Silně žere při líhnutí hmyzu a když déšť zakalí vodu.",
+   "tactics": "Házejte proti proudu a nechte nymfu nebo suchou mušku přirozeně unášet do proudových hran a začátků tůní. V kalné vodě nechte spinner nebo streamer přejet šikmo po proudu kolem krytu a pak navíjejte blízko břehu.",
+   "eating": "Dobrý k jídlu, maso růžové až bílé. Ponechte si jen malé ryby, kde je to povoleno, a velké divoké ryby, což jsou plodné ryby, pusťte.",
+   "care": "Běžná jsou hájení, míry a revíry jen na mušku nebo chyť a pusť. Mnoho vod vyžaduje povolenku i permit. Před manipulací si namočte ruce.",
+   "baits": [
+    "Žížala",
+    "Patentky",
+    "Larvy chrostíků",
+    "Malá rybka",
+    "Kobylka"
+   ],
+   "lures": [
+    "Rotavka",
+    "Malá třpytka",
+    "Wobbler minnow",
+    "Suchá mucha",
+    "Nymfa",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Stejný druh. Mořští pstruzi jsou po čase v moři stříbřití s méně skvrnami tvaru x; pstruzi obecní zůstávají zlatí s červenými skvrnami.",
+    "rainbowTrout": "Duhoví mají růžový pruh po boku a mnoho malých skvrn na ocasu; obecní pruh nemají a ocas mají téměř bez skvrn.",
+    "atlanticSalmon": "Losos má vykrojený ocas, štíhlý ocasní násadec a čelist končící pod okem; u pstruhů čelist sahá za oko."
+   }
+  },
+  "brookTrout": {
+   "name": "Siven americký",
+   "summary": "Malý, jasně zbarvený siven původem z východu Severní Ameriky, vysazený v části Evropy. Žije v chladných čistých potocích a rybnících a je milován pro svůj vzhled.",
+   "identify": "Tmavě olivový hřbet se světlými vlnitými znaky jako červi, světlými skvrnami a malými červenými skvrnami s modrými lemy na bocích. Spodní ploutve mají jasně bílý přední okraj následovaný černou. Ocas téměř rovný.",
+   "where": "Chladné horní toky potoků, potoky napájené prameny, bobří rybníky a čistá jezera. Drží se pod kmeny, podemletými břehy a v hlubokých tůních pod stupni. Vyhýbá se vodě výrazně nad 20 °C, v létě tedy hledejte u pramenů a přítoků.",
+   "when": "Třou se na podzim na štěrku, často tam, kde vyvěrá podzemní voda. Dobře žerou od jara do podzimu, kdykoli voda zůstává chladná. Na malých potocích je nejlepší slabé světlo za svítání a soumraku. V zimě z ledu v některých jezerech.",
+   "tactics": "K malým potokům se přibližujte nízko a pomalu, zespodu. Spusťte červa nebo nymfu do každé kapsy a pod každý kmen. Na rybnících funguje pomalu navíjený malý streamer nebo spinner u okrajů vegetace.",
+   "eating": "Výborné, jemné maso. Ryby jsou malé, ponechte si jen několik tam, kde je to legální. Divoké ryby v malých potocích se snadno přelovují.",
+   "care": "Divoké původní populace jsou někde chráněné, jinde je druh nepůvodní a odlov je podporován. Zkontrolujte místní pravidla a sezóny.",
+   "baits": [
+    "Žížala",
+    "Malé larvy",
+    "Moučný červ",
+    "Kobylka",
+    "Cvrček"
+   ],
+   "lures": [
+    "Malá rotavka",
+    "Mikro třpytka",
+    "Suchá mucha",
+    "Nymfa",
+    "Malý streamer"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Siven americký má světlé skvrny na tmavém těle a červí znaky na hřbetě; pstruh obecný má tmavé skvrny na světlém těle.",
+    "lakeTrout": "Siven obrovský má hluboce vykrojený ocas, žádné červené skvrny a šedé zbarvení; siven americký má rovnější ocas a červené skvrny.",
+    "arcticChar": "Siven severní nemá červí znaky na hřbetě a hřbetní ploutvi, které siven americký vždy ukazuje."
+   }
+  },
+  "lakeTrout": {
+   "name": "Siven obrovský",
+   "summary": "Velký, dlouhověký siven hlubokých studených jezer Severní Ameriky. V létě ho chytají trolinkaři, v zimě rybáři z ledu, roste pomalu a může dosáhnout velkých rozměrů.",
+   "identify": "Tělo šedé až zelené pokryté světlými skvrnami, žádné červené ani růžové skvrny. Hluboce vykrojený ocas. Velká hlava a tlama s ostrými zuby. Spodní ploutve mohou mít tenký bílý okraj.",
+   "where": "Hluboká, čirá, studená jezera. Blízko hladiny a břehu na jaře po tání ledu a znovu na podzim. V létě jde hluboko, často 15 až 40 m, pod termoklinu, u útesů, vyvýšenin a hejn nástrahových ryb.",
+   "when": "Třou se na podzim na skalnatých mělčinách, často v noci. Mělko na jaře a na konci podzimu, hluboko po celé léto. Preferuje vodu asi 8 až 12 °C. V zimě velmi oblíbený z ledu. V hluboké vodě záleží na světle méně.",
+   "tactics": "Vlečte třpytky nebo plugy s downriggery nebo olověnou šňůrou v hloubce, kde sonar ukazuje nástrahové ryby. Z ledu vodte tube nebo těžkou třpytku u dna a pak pomalu zvedejte, abyste přilákali ryby nahoru.",
+   "eating": "Bohaté, tučné maso. Velké ryby mají v některých jezerech vyšší hladiny škodlivin, proto zkontrolujte místní varování a na stůl dávejte přednost menším rybám.",
+   "care": "Pomalý růst činí populace snadno přelovitelné, proto mnoho vod má limity a sezóny. Ryby vytažené z hluboké vody mohou potřebovat rychlé, opatrné vypuštění.",
+   "baits": [
+    "Mrtvé slávky",
+    "Proužky ciso",
+    "Maso sukra",
+    "Rybka"
+   ],
+   "lures": [
+    "Těžký jig",
+    "Tube jig",
+    "Trolingová třpytka",
+    "Flutter třpytka",
+    "Velký swimbait"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Siven americký má červené skvrny, červí znaky na hřbetě a téměř rovný ocas; siven obrovský má hluboce vykrojený ocas.",
+    "arcticChar": "Siven severní má často růžové nebo červené skvrny na břiše a mělčeji vykrojený ocas; skvrny sivena obrovského jsou všechny světlé."
+   }
+  },
+  "chinookSalmon": {
+   "name": "Losos čavyča",
+   "summary": "Největší tichomořský losos, také zvaný king salmon. Tažný, s vysazenými sladkovodními populacemi na místech jako Velká jezera. Hledaný pro velikost a sílu.",
+   "identify": "Modrozelený hřbet, stříbrné boky, černé skvrny na hřbetě a na obou lalocích ocasu. Černé dásně u kořene zubů. Tříci se ryby tmavnou, červenají nebo olivovějí. Velké, robustní tělo.",
+   "where": "Na moři podél proudových hran, mysů a hejn nástrahových ryb, často hluboko. Ve velkých jezerech sleduje studenou vodu a nástrahové ryby, v létě hluboko. V řekách stojí v hlubokých tůních a stoupá při tření.",
+   "when": "Tahy vstupují do řek od jara do podzimu podle stáda a třou se od konce léta do podzimu, pak hynou. Jezerní ryby se shromažďují u ústí řek na konci léta. Nejlepší za svítání a za zatažených dnů.",
+   "tactics": "Vlečte flasher s hoochie nebo nakrájeným sleděm v hloubce, kde sonar ukazuje nástrahové ryby. V řekách couvejte s plugy nebo nechte unášet jikry hlubokou vodou, kde ryba stojí.",
+   "eating": "Výborné bohaté maso. Rychle vykrvte a dejte do ledu. Některá jezera mají varování před konzumací velkých ryb.",
+   "care": "Některé tahy jsou ohrožené, proto se sezóny, pravidla pro ponechání a limity náčiní často mění a mohou být uzavřeny z krátkého termínu. Před každým výletem zkontrolujte aktuální pravidla.",
+   "baits": [
+    "Konzervované jikry lososa",
+    "Sleď",
+    "Ančovička",
+    "Proužky sardinky"
+   ],
+   "lures": [
+    "Trolingová třpytka",
+    "Flasher a hoochie",
+    "Plug",
+    "Velký spinner",
+    "Drift bobber"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Čavyča má černé dásně a skvrny na obou lalocích ocasu; kisuč má bílé dásně a skvrny jen na horním laloku ocasu.",
+    "rainbowTrout": "Tažní duhoví (steelhead) mají bílou tlamu, méně paprsků řitní ploutve a růžový pruh; tlama čavyči je uvnitř černá."
+   }
+  },
+  "cohoSalmon": {
+   "name": "Losos kisuč",
+   "summary": "Tichomořský losos zvaný také silver salmon. Tažný, s vysazenými populacemi ve Velkých jezerech. Známý vzdušnými boji a ochotou brát umělé nástrahy.",
+   "identify": "Kovově modrý hřbet, jasně stříbrné boky, malé černé skvrny na hřbetě a jen na horním laloku ocasu. Bílé dásně u kořene zubů. Tříci se samci červenají a mají zahnutou čelist.",
+   "where": "Blízko hladiny nad hlubší vodou na moři, podél přílivových linií a kolem hejn nástrahových ryb. V jezerech putuje otevřenou vodou za teplotními hranicemi. V řekách stojí v pomalých tůních, slepých ramenech a u dřevěných krytů.",
+   "when": "Do řek vstupuje od konce léta do zimy a třou se na podzim a počátkem zimy, pak hynou. Ráno jsou ryby blízko hladiny. Déšť zvedající řeky často přivede čerstvé ryby.",
+   "tactics": "Vlečte rychle blízko hladiny s třpytkami nebo nástrahou za flasherem. V řekách házejte spinnery nebo jigy s trhnutím přes pomalé tůně a rovnoměrně navíjejte.",
+   "eating": "Velmi dobré, jemné červené maso. Rychle vykrvte a zchlaďte. U ryb z Velkých jezer zkontrolujte místní rady o škodlivinách.",
+   "care": "Divoké a líhňové ryby mohou mít odlišná pravidla, často podle toho, zda je tuková ploutev odstřižena. Sezóny a ponechání se mění rok od roku.",
+   "baits": [
+    "Konzervované jikry lososa",
+    "Proužek sleďe",
+    "Ančovička",
+    "Krevety"
+   ],
+   "lures": [
+    "Rotavka",
+    "Třpytka",
+    "Flasher a hoochie",
+    "Jig s trhnutím",
+    "Streamerová mucha"
+   ],
+   "lookAlikes": {
+    "chinookSalmon": "Kisuč má bílé dásně a skvrny jen na horním laloku ocasu; čavyča má černé dásně a skvrny na celém ocasu.",
+    "rainbowTrout": "Duhoví mají růžový pruh a skvrny po celém ocasu; stříbrný kisuč růžový pruh nemá."
+   }
+  },
+  "whiteBass": {
+   "name": "Bass bílý",
+   "summary": "Malý hejnový bass mírného pásu severoamerických řek a nádrží. Často se vyskytuje ve velkém počtu a chytá se rychle, když hejna honí nástrahové ryby u hladiny.",
+   "identify": "Stříbřité, vysoké a ze stran zploštělé tělo s tenkými tmavými vodorovnými pruhy, často nevýraznými nebo přerušovanými. Dvě hřbetní ploutve, téměř oddělené. Malá hlava s mírně vystouplou dolní čelistí.",
+   "where": "Otevřená voda nádrží a velkých řek u výběžků, plání a okrajů koryt. Na jaře se shromažďuje pod hrázemi a v přítocích. V létě sleduje hejna shadů a je vidět, jak protrhává hladinu.",
+   "when": "Třou se na jaře v přítocích a pod hrázemi, když voda dosáhne asi 12 až 18 °C. Léto a počátek podzimu přinášejí žír u hladiny za svítání a soumraku. Hejna se pohybují, sledujte ptáky a víry.",
+   "tactics": "Když ryby protrhávají hladinu, hoďte malou třpytku nebo jig do víru a rychle navíjejte. Na jaře chytejte jigy nebo rybky v proudu pod hrázemi a v přítocích.",
+   "eating": "Čerstvé dobré k jídlu. Odstraňte tmavě červený pruh z filetu pro jemnější chuť. Obvykle hojný.",
+   "care": "Často mají štědré limity, ale některé vody stanoví pravidla tam, kde se bass bílý míchá s hybridy nebo mořčákem pruhovaným. Trny hřbetní ploutve jsou ostré.",
+   "baits": [
+    "Živá rybka",
+    "Shad",
+    "Malý rak",
+    "Nakrájená nástraha"
+   ],
+   "lures": [
+    "Malá třpytka",
+    "Rotavka",
+    "Grub na jigové hlavičce",
+    "Povrchový popper",
+    "Blade bait"
+   ],
+   "lookAlikes": {
+    "stripedBass": "Mořčáci jsou delší a štíhlejší s výraznými nepřerušovanými pruhy a dvěma zubatými plochami na jazyku; bass bílý má jednu."
+   }
+  },
+  "zander": {
+   "name": "Candát obecný",
+   "summary": "Velký evropský dravec příbuzný okouna a candáta amerického. Díky velkým očím žere za slabého světla a je hledaný pro boj a výborné bílé maso.",
+   "identify": "Dlouhé, štíhlé tělo, šedozelený hřbet, stříbrné boky s tmavšími svislými pruhy. Dvě oddělené hřbetní ploutve, první ostnitá, s řadami tmavých skvrn. Velké sklovité oči. Nápadné tesákovité zuby.",
+   "where": "Zakalená jezera, pomalé řeky, kanály a nádrže. Drží se u dnových struktur: hran svahů, okrajů koryt, pilířů mostů, přístavních hrází a překážek. Za slabého světla a v kalné vodě vystupuje mělčeji.",
+   "when": "Třou se na jaře, když voda dosáhne asi 10 až 14 °C, a samci hlídají hnízda. Nejlepší od konce léta přes podzim a zimu. Nejvíc žerou za soumraku, svítání, v noci a za zatažených dnů nebo v kalné vodě.",
+   "tactics": "Odrážejte gumového shada od dna krátkými zdvihy, při pádu udržujte kontakt. Z lodi vodte jig svisle přes okraje. Statické mrtvé rybky na lehkých montážích fungují za soumraku, protože candát pouští nástrahu, když cítí odpor.",
+   "eating": "Výborné pevné bílé maso s několika kostmi. Berte jen to, co potřebujete, a velké plodné ryby vraťte.",
+   "care": "V kontinentální Evropě jsou běžná jarní hájení a míry. V částech Británie je nepůvodní a pravidla pro vracení nebo přenášení se liší. Dejte pozor na zuby a trny hřbetní ploutve.",
+   "baits": [
+    "Malé mrtvé rybky",
+    "Živá plotice",
+    "Proužek ryby",
+    "Roháč"
+   ],
+   "lures": [
+    "Gumový shad na jigové hlavičce",
+    "Drop shot červ",
+    "Štíhlý crankbait",
+    "Blade bait",
+    "Vertikální jig"
+   ],
+   "lookAlikes": {
+    "walleye": "Candát americký má bílý okraj dolního laloku ocasu a tmavou skvrnu vzadu na první hřbetní ploutvi; candát obecný nemá ani jedno.",
+    "europeanPerch": "Okoun je vysokotělý s výraznými tmavými pruhy, červenými spodními ploutvemi a bez tesáků; candát je štíhlý a má velké špičáky."
+   }
+  },
+  "tench": {
+   "name": "Lín obecný",
+   "summary": "Statná olivově zelená ryba stojatých a pomalých vod Evropy, zavlečená i do Austrálie. U rybářů na bílé ryby oblíbená pro silné zdolávání v zarostlých místech.",
+   "identify": "Tlusté tělo s drobnými šupinami pod slizem, olivové až zlatozelené. Malé červenooranžové oko. Jeden malý vous v každém koutku tlamy. Zaoblené ploutve, samci mají větší břišní ploutve.",
+   "where": "Zarostlá jezera, rybníky, pískovny a pomalé řeky s měkkým dnem. Žere u leknínů, rákosin a okrajů vegetace, obvykle při dně. Bublinky vystupující v hustých shlucích často prozradí žerující ryby.",
+   "when": "Třou se na konci jara a v létě, když voda překročí asi 18 °C. Nejlepší rybaření od konce jara do začátku podzimu. Nejvíc žerou za svítání a v prvních hodinách světla. Ve studené vodě jsou netečné.",
+   "tactics": "Místo prohrabte nebo předkrmte u vegetace, pak chytejte na položený splávek s kukuřicí nebo červem. Method nebo open-end feeder s návnadou a patentkami také dobře funguje nad čistým místem.",
+   "eating": "Jedlý, ale často chutná po bahně a málokdy se odnáší. Většina rybářů vrací všechny líny rychle zpět.",
+   "care": "Mnoho vod má hájení bílých ryb nebo pravidla pro ponechání a přenášení ryb. S ochranným slizem zacházejte opatrně: mokré ruce a měkká podložka.",
+   "baits": [
+    "Cukrová kukuřice",
+    "Patentky",
+    "Kukly",
+    "Červený červ",
+    "Chlebové vločky",
+    "Malé pelety"
+   ],
+   "lures": [
+    "Malá zatížená nymfa",
+    "Mouška larva pakomára",
+    "Malá mouška buzzer"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Karasi jsou vysocí, bronzoví a bez vousků; lín je olivově zelený s drobnými šupinami, červenýma očima a dvěma vousky."
+   }
+  },
+  "roach": {
+   "name": "Plotice obecná",
+   "summary": "Jedna z nejběžnějších bílých ryb Evropy. Stříbřitý hejnový druh, který žere celý rok a je základem závodního i rekreačního rybaření.",
+   "identify": "Stříbrné tělo s modrozeleným hřbetem, červeným okem a oranžovými až červenými spodními ploutvemi. Začátek hřbetní ploutve leží přímo nad kořenem břišních ploutví. Tlama v úrovni rypce nebo mírně pod ním.",
+   "where": "Jezera, kanály a pomalejší řeky. V létě na okrajích vegetace a nad štěrkem, v zimě v hlubší, pomalejší vodě, například v přístavech, zákrutech a prohlubních. V čisté vodě často v polovině hloubky, ve studené blízko dna.",
+   "when": "Třou se na jaře ve vegetaci, když se voda ohřeje asi na 12 °C. Žerou celý rok a patří k nejlepším zimním druhům. Nejlepší za slabého světla a v mírně zabarvené vodě. Jasné, slunečné dny je zahánějí hlouběji.",
+   "tactics": "Přikrmujte stálým praménkem patentek nebo konopí a chytejte na lehký splávek nad nimi, hloubku upravujte, dokud nepřijdou záběry. Na řekách nechte splávek stick unášet po proudu rychlostí proudu.",
+   "eating": "Jedlá, ale velmi kostnatá, proto se málokdy jí. Tam, kde je to dovoleno, se často používá jako živá nebo mrtvá nástraha.",
+   "care": "Na mnoha řekách platí hájení bílých ryb. Pravidla pro použití plotic jako nástrahy a přenášení ryb mezi vodami se liší, proto před odnesením jakékoli ryby zkontrolujte.",
+   "baits": [
+    "Patentky",
+    "Kukly",
+    "Semena konopí",
+    "Chlebová kulička",
+    "Cukrová kukuřice",
+    "Larvy pakomárů"
+   ],
+   "lures": [
+    "Malá nymfa",
+    "Malá mokrá mucha",
+    "Drobná suchá mucha"
+   ],
+   "lookAlikes": {
+    "rudd": "Perlín má tlamu obrácenou nahoru, zlaté boky a hřbetní ploutev za břišními; plotice má červené oko a hřbetní ploutev nad břišními.",
+    "commonBream": "Mladí cejni jsou vyšší a plošší s dlouhou řitní ploutví a matnými ploutvemi; plotice je kulatější s červenými ploutvemi.",
+    "ide": "Jelec jesen má menší hlavu s početnějšími a jemnějšími šupinami, žluté oko a mírně prohnutou řitní ploutev."
+   }
+  },
+  "rudd": {
+   "name": "Perlín ostrobřichý",
+   "summary": "Zlatá bílá ryba zarostlých stojatých vod Evropy, která žere u hladiny. Jasné ploutve a ochota brát nástrahy blízko hladiny z něj dělají letní oblíbence.",
+   "identify": "Vysoké zlatobronzové tělo s jasně šarlatovými ploutvemi. Tlama obrácená nahoru, uzpůsobená k žeru u hladiny. Hřbetní ploutev jasně za linií břišních ploutví. Ostrá hrana na břiše mezi břišními a řitní ploutví.",
+   "where": "Mělká zarostlá jezera, rybníky, meliorační příkopy a pomalé řeky. Žere u hladiny podél rákosin a leknínů. V teplém počasí křižuje v horních vrstvách; ve studeném klesá k dnu.",
+   "when": "Třou se na konci jara a na počátku léta ve vegetaci. Nejlepší od konce jara do začátku podzimu v teplém, klidném počasí. Večer žere hmyz u hladiny. V zimě je klidnější než plotice.",
+   "tactics": "Přikrmujte plovoucí chléb nebo patentky u rákosí a chytejte na lehký splávek nastavený mělce nebo na pomalu klesající nástrahu. Malá suchá mucha na lehkém muškařském prutu chytá v létě křižující ryby.",
+   "eating": "Kostnatý a málokdy se jí. Ryby opatrně vracejte.",
+   "care": "Na mnoha vodách platí hájení bílých ryb a pravidla pro přenášení ryb.",
+   "baits": [
+    "Plovoucí chléb",
+    "Patentky",
+    "Kukly",
+    "Cukrová kukuřice",
+    "Drobný hmyz"
+   ],
+   "lures": [
+    "Malá suchá mucha",
+    "Malá nymfa",
+    "Malá mokrá mucha",
+    "Drobný spinner"
+   ],
+   "lookAlikes": {
+    "roach": "Plotice má rovnou tlamu, červené oko a hřbetní ploutev přímo nad břišními; perlín má tlamu obrácenou nahoru a červenější ploutve."
+   }
+  },
+  "chub": {
+   "name": "Jelec tloušť",
+   "summary": "Smělá, odolná říční ryba Evropy, která žere téměř cokoli. Tloušťi se dají chytat celý rok a jsou klasickým cílem na malých řekách.",
+   "identify": "Dlouhé, oblé tělo se širokou hlavou a velkou tlamou. Velké šupiny s tmavými okraji vytvářející síťový vzor. Tmavě šedozelený hřbet, mosazné boky. Hřbetní ploutev šedá, řitní a břišní oranžovočervené. Zaoblená, vypouklá řitní ploutev.",
+   "where": "Řeky a potoky, někdy jezera. Drží se pod převislými stromy, u překážek, podemletých břehů, nánosů naplaveného materiálu a pilířů mostů. V létě stojí na rychlejších hladkých úsecích; v zimě v pomalých, hlubokých místech u krytu.",
+   "when": "Třou se na konci jara na štěrkových mělčinách. Žerou celý rok, i ve studené vodě, kdy žere málo jiných ryb. Soumrak a zatažené dny jsou úspěšné. Stoupající zabarvená voda po dešti je často výborná.",
+   "tactics": "Chytejte na volný vlasec nebo touch-legering velký kus chleba nebo sýrové těsto blízko překážky a držte prut. V létě házejte malý crankbait nebo povrchovou mušku pod převislé stromy.",
+   "eating": "Kostnatý s měkkým masem a málokdy se jí. Ryby vracejte.",
+   "care": "Řeky mají často jarní hájení bílých ryb. Tloušťi jsou plaší, proto se u břehu držte nízko a tiše.",
+   "baits": [
+    "Chlebové vločky",
+    "Sýrové těsto",
+    "Velký červ",
+    "Slimáci",
+    "Patentky",
+    "Luncheon meat"
+   ],
+   "lures": [
+    "Malý crankbait",
+    "Rotavka",
+    "Povrchová mucha",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "ide": "Jelec jesen má menší hlavu, více menších šupin a prohnutý okraj řitní ploutve; tloušť má velkou hlavu a vypouklou řitní ploutev.",
+    "asp": "Bolen má obrovskou tlamu sahající pod oko a vystouplou dolní čelist; tloušť má kulatější, tupější hlavu."
+   }
+  },
+  "barbel": {
+   "name": "Parma obecná",
+   "summary": "Mohutná říční ryba Evropy žijící u dna, stvořená pro silný proud. Slavná svými úprky, při kterých křičí navijáky, je hlavním cílem říčních rybářů na trofeje.",
+   "identify": "Dlouhé tělo s plochým břichem, hřbet a boky bronzové až zlatohnědé. Spodní tlama s tlustými rty a čtyřmi vousky. Spodní ploutve korálové až oranžové. Vysoká hřbetní ploutev s tuhým, zoubkovaným předním paprskem.",
+   "where": "Řeky s rychlým až středním proudem a štěrkovým nebo kamenitým dnem. Drží se pod porosty vegetace, u překážek, v hlubších korytech a na rozhraní rychlé a pomalé vody. Žere při dně, často v silném proudu.",
+   "when": "Třou se na konci jara na čistých štěrkových mělčinách. Nejlepší od léta do podzimu. Nejvíc žerou za soumraku a do tmy. Oteplení nebo stoupající zabarvená voda mohou ryby v zimě probudit.",
+   "tactics": "Zakrmte štěrkový úsek konopím a pelety, pak chytejte na těžký feeder nebo olovo s peletou na vlásku. Držte náčiní pevně, protože záběr obvykle přichází jako náhlé škubnutí.",
+   "eating": "Jikry parmy jsou jedovaté a nikdy se nesmí jíst. Ryba je kostnatá a téměř vždy se pouští.",
+   "care": "Parmu po úplném zotavení vypusťte hlavou proti proudu, protože po dlouhém zdolávání je unavená. Hájení na řekách jsou běžná.",
+   "baits": [
+    "Pelety z halibuta",
+    "Boilies",
+    "Luncheon meat",
+    "Semena konopí",
+    "Patentky",
+    "Velký červ"
+   ],
+   "lures": [
+    "Těžká nymfa",
+    "Malý jig",
+    "Malá guma"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Kapr má vysoké tělo s dlouhou hřbetní ploutví podél hřbetu; parma je štíhlá s plochým břichem a krátkou hřbetní ploutví."
+   }
+  },
+  "ide": {
+   "name": "Jelec jesen",
+   "summary": "Hejnový zástupce kaprovitých ve větších evropských řekách a jezerech. Chová se i jako zlatá orfa. Bere přírodní nástrahy, umělé nástrahy i mušky.",
+   "identify": "Zavalité tělo, stříbrné až mosazné, tmavší hřbet. Hlava malá ve srovnání s tloušťem. Ploutve narůžovělé až načervenalé. Oko nažloutlé. Okraj řitní ploutve mírně prohnutý. Šupiny menší než u tlouště.",
+   "where": "Velké nížinné řeky, slepá ramena, kanály a jezera, také brakické části Baltského moře. Drží se u vegetace, mostů a změn hloubky, často v polovině hloubky. Na jaře putuje proti proudu na štěrk.",
+   "when": "Třou se brzy na jaře na štěrku nebo zaplavené vegetaci, často za ještě studené vody. Žerou od jara do podzimu, často u hladiny na hmyzu. Večer bývá obvykle nejlepší.",
+   "tactics": "Chytejte na splávek s patentkami nebo červem nad volnou návnadou v klidné vodě. V létě házejte malé spinnery nebo suché mušky na ryby vystupující u hladiny.",
+   "eating": "Jedlý, ale kostnatý. Obvykle se pouští.",
+   "care": "V mnoha regionech platí jarní hájení. Platí pravidla pro přenášení ryb, zejména pro okrasnou zlatou orfu v některých zemích.",
+   "baits": [
+    "Patentky",
+    "Kukly",
+    "Chléb",
+    "Červi",
+    "Cukrová kukuřice"
+   ],
+   "lures": [
+    "Malý spinner",
+    "Malá třpytka",
+    "Nymfa",
+    "Suchá mucha"
+   ],
+   "lookAlikes": {
+    "chub": "Tloušť má širokou hlavu, větší šupiny a vypouklou řitní ploutev; jelec jesen má menší hlavu a mírně prohnutou řitní ploutev.",
+    "roach": "Plotice má červené oko, menší, vyšší tělo a větší šupiny; jelec jesen má žluté oko a delší tělo."
+   }
+  },
+  "asp": {
+   "name": "Bolen dravý",
+   "summary": "Rychlý dravý zástupce kaprovitých ze střední a východní Evropy. Loví drobné ryby u hladiny a je vzrušujícím cílem na umělé nástrahy ve velkých řekách.",
+   "identify": "Dlouhé, aerodynamické stříbrné tělo s tmavým hřbetem. Velmi velká tlama sahající pod oko, s vystouplou dolní čelistí zapadající do zářezu v horní. Žádné zuby v čelistech. Šedá hřbetní a ocasní ploutev.",
+   "where": "Velké řeky, nádrže a jezera s otevřenou vodou. Loví u jezů, hlav kribů, ústí řek a proudových zlomů. Často honí nástrahové ryby u hladiny a zanechává viditelné šplouchance.",
+   "when": "Třou se brzy na jaře na štěrku v proudu. Nejlepší od konce jara do podzimu. Žír u hladiny je nejsilnější za svítání a soumraku a za teplých letních dnů. V zimě je klidnější a žere hlouběji.",
+   "tactics": "Sledujte útoky u hladiny, pak hoďte daleko za ně štíhlou, těžkou nástrahu a rychle navíjejte. U jezů házejte napříč proudem a rychle navíjejte těsně pod hladinou.",
+   "eating": "Jedlý, ale s mnoha jemnými kostmi. Většinou se pouští.",
+   "care": "V části areálu chráněn nebo s hájením. Zkontrolujte místní pravidla.",
+   "baits": [
+    "Malé nástrahové rybky",
+    "Ouklej",
+    "Velký hmyz"
+   ],
+   "lures": [
+    "Jig na házení",
+    "Štíhlá třpytka",
+    "Povrchový stickbait",
+    "Pencil popper",
+    "Malý wobler minnow",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "chub": "Tloušť má kulatou, tupou hlavu a menší tlamu; bolen má dlouhou, širokou tlamu a podsazenou dolní čelist.",
+    "ide": "Jelec jesen má malou tlamu a vyšší tělo; bolen je štíhlý s tlamou sahající k oku."
+   }
+  },
+  "welsCatfish": {
+   "name": "Sumec velký",
+   "summary": "Největší sladkovodní ryba Evropy, obrovský sumec velkých řek a jezer. Specializovaní rybáři ho loví pro jeho velikost a sílu.",
+   "identify": "Dlouhé tělo bez šupin se širokou, plochou hlavou a velmi širokou tlamou. Dva dlouhé vousy na horní čelisti a čtyři krátké pod bradou. Drobná hřbetní ploutev a velmi dlouhá řitní ploutev sahající k ocasu. Tmavé mramorované zbarvení.",
+   "where": "Velké pomalé řeky, hluboká jezera a nádrže. Leží v hlubokých jámách, pod podemletými břehy, u spadlých stromů a na místech plných překážek. V noci se přesouvá na mělčí žírová místa.",
+   "when": "Třou se na konci jara a na počátku léta, když voda dosáhne asi 20 °C. Nejaktivnější od konce jara do podzimu v teplé vodě. Žerou hlavně v noci a za slabého světla. V studené zimní vodě neaktivní.",
+   "tactics": "V noci chytejte živou nebo mrtvou rybku pod splávkem nebo na silné dnové montáži blízko překážek. Z lodi použijte klonk, abyste přivolali ryby, a nástrahu podávejte na vertikální montáži.",
+   "eating": "Malé ryby jsou dobré k jídlu. Velké mohou mít vyšší hladiny škodlivin, proto je pouštějte.",
+   "care": "V některých zemích zavlečen a pravidla omezující přenášení nebo ponechání se liší. Používejte silné náčiní a s velkými rybami zacházejte opatrně, na mokré podložce nebo ve vodě.",
+   "baits": [
+    "Živé ryby",
+    "Oliheň",
+    "Svazek červů",
+    "Pijavice",
+    "Pelety z halibuta"
+   ],
+   "lures": [
+    "Velký gumový shad",
+    "Velký spinnerbait",
+    "Velký wobler",
+    "Lipless crankbait"
+   ],
+   "lookAlikes": {
+    "burbot": "Mník má jeden vous na bradě, dvě hřbetní ploutve a mramorované žlutohnědé zbarvení; sumec má šest vousů a drobnou hřbetní ploutev."
+   }
+  },
+  "grayling": {
+   "name": "Lipan podhorní",
+   "summary": "Štíhlá stříbřitá ryba studených čistých evropských řek s velkou, plachtovitou hřbetní ploutví. Oblíbená u muškařů, zejména na podzim a v zimě.",
+   "identify": "Stříbrošedé tělo s roztroušenými černými skvrnami. Velmi velká hřbetní ploutev s červenými a fialovými znaky, větší u samců. Malá tlama, zornice ve tvaru hrušky. Má malou tukovou ploutev jako pstruzi.",
+   "where": "Chladné řeky s rychlým až středním proudem a štěrkovým dnem. Drží se v hejnech na hladkých úsecích, hlubších peřejích a koncích tůní, obvykle při dně. Čistá, dobře okysličená voda je nezbytná.",
+   "when": "Třou se na jaře na štěrku. Nejlepší od konce léta do zimy, kdy lipani ve studené vodě dobře žerou. V zimě bývá často nejlepší poledne. Velmi citlivý na teplou vodu a znečištění.",
+   "tactics": "Chytejte malými zatíženými nymfami blízko dna na krátkém vlasci, českým nebo euro stylem, přes peřeje a hladké úseky. Unášení patentek na splávku stick také funguje.",
+   "eating": "Jemné maso, které prý voní po tymiánu. Nejlepší čerstvé, ale mnoho rybářů lipany pouští.",
+   "care": "Na mnoha řekách chráněný nebo jen chyť a pusť. Zacházejte jemně a rychle vypouštějte, lipan je citlivý na stres.",
+   "baits": [
+    "Patentky",
+    "Červený červ",
+    "Larvy chrostíků",
+    "Cukrová kukuřice"
+   ],
+   "lures": [
+    "Malá nymfa",
+    "Suchá mucha",
+    "Montáž pro euro nymphing",
+    "Malý spinner"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Pstruh obecný má červené skvrny a malou hřbetní ploutev; lipan má vysokou, plachtovitou hřbetní ploutev a malou tlamu."
+   }
+  },
+  "atlanticSalmon": {
+   "name": "Losos obecný",
+   "summary": "Losos severního Atlantiku, rodící se v řekách a dospívající v moři, než se vrátí na tření. Tradiční cíl muškařů v Evropě a severovýchodní Severní Americe.",
+   "identify": "Stříbrné tělo s tmavým hřbetem a drobnými černými skvrnami ve tvaru x, málo pod postranní čárou. Štíhlý ocasní násadec a mírně vykrojený ocas. Horní čelist končí pod okem. Třoucí se samci jsou bronzoví a červení se zahnutou čelistí.",
+   "where": "Řeky na cestě na tahoviště. Leží v tůních a peřejích, na koncích tůní, nad a pod peřejemi a u balvanů. Táhne při stoupající vodě a odpočívá v hlubších tůních, když jsou řeky nízké.",
+   "when": "Do řek vstupuje od jara do podzimu podle řeky a třou se na konci podzimu a v zimě. Čerstvé ryby po dešti a při stoupající vodě nejspíš berou. Slabé světlo a chladná voda pomáhají.",
+   "tactics": "Veďte mokrou nebo tube fly napříč a po proudu tůní a nechte ji pomalu projít. Po každém hodu udělejte krok, abyste pokryli celou vodu. Přívlač funguje tam, kde je povolena.",
+   "eating": "Výborné maso, ale divocí lososi se většinou pouštějí. To, co obvykle kupujete, je chovaný losos.",
+   "care": "Divoké populace v mnoha oblastech ubývají a povinné pouštění, pravidla jen na mušku a sezóny jsou běžné. Mnoho vod vyžaduje licenci a povolenku na úsek.",
+   "baits": [
+    "Velká kreveta",
+    "Kreveta",
+    "Červ"
+   ],
+   "lures": [
+    "Mokrá mucha",
+    "Tube fly",
+    "Třpytka",
+    "Rotavka",
+    "Plug"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Mořský pstruh má rovný ocas, tlustší ocasní násadec a čelist končící za okem; losos má vykrojený ocas a štíhlý násadec.",
+    "brownTrout": "Pstruh obecný je zlatohnědý s červenými skvrnami a mnoha skvrnami pod postranní čarou; losos je stříbřitý s málem."
+   }
+  },
+  "arcticChar": {
+   "name": "Siven severní",
+   "summary": "Siven studených vod severních jezer a řek a nejsevernější sladkovodní ryba. Existují stálé i mořské formy. Barevný, zejména při tření.",
+   "identify": "Štíhlé tělo, tmavý hřbet, boky stříbrné až oranžové s bledě růžovými, červenými nebo krémovými skvrnami. Břicho oranžové až červené u třoucích se ryb. Spodní ploutve s bílou náběžnou hranou. Ocas mírně vykrojený.",
+   "where": "Hluboká, studená, čistá jezera, v létě často v hluboké vodě; také horské potoky, severní řeky a pobřeží. Mělko po odchodu ledu a na podzim na štěrku. Mořské formy se shromažďují u ústí řek.",
+   "when": "Třou se na podzim na štěrkovém nebo skalnatém dně v jezerech a řekách. Nejlepší na počátku léta u břehu a v zimě přes led. V čistých jezerech je nejlepší slabé světlo.",
+   "tactics": "Z ledu veďte malou třpytku nebo jig s patentkou blízko dna. Na otevřené vodě vlečte nebo házejte malé třpytky na počátku léta podél břehů a přítoků.",
+   "eating": "Výborné růžové maso. Ponechte jen několik tam, kde je to povoleno.",
+   "care": "Izolované populace jsou zranitelné a v některých oblastech chráněné. Sezóny a limity se velmi liší. Ryby vytažené z hluboké vody potřebují rychlé vypuštění.",
+   "baits": [
+    "Červ",
+    "Patentka",
+    "Proužek malé rybky",
+    "Kreveta"
+   ],
+   "lures": [
+    "Malá třpytka",
+    "Malý jig",
+    "Rotavka",
+    "Nymfa",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Siven americký má červí znaky na hřbetě a hřbetní ploutvi; siven severní je nemá.",
+    "lakeTrout": "Siven obrovský má hluboce vykrojený ocas a jen světlé skvrny; siven severní má mělčí vykrojení a červené nebo růžové skvrny.",
+    "brownTrout": "Pstruh obecný má černé skvrny; siven severní jen světlé, žádné černé."
+   }
+  },
+  "burbot": {
+   "name": "Mník jednovousý",
+   "summary": "Jediný sladkovodní zástupce čeledi tresek. Chladnomilná dnová ryba severních jezer a řek, chytaná hlavně z ledu v zimě.",
+   "identify": "Dlouhé, úhořovité tělo, mramorované žlutohnědé s tmavými znaky. Jeden výrazný vous pod bradou. Dvě hřbetní ploutve, druhá velmi dlouhá, a dlouhá řitní ploutev. Drobné šupiny a slizká kůže.",
+   "where": "Hluboká, studená jezera a řeky se skalnatým nebo měkkým dnem. V zimě se přesouvá mělčeji na tření nad štěrkem a pískem. V létě jde hluboko, pod kameny a do studené vody.",
+   "when": "Třou se uprostřed zimy, často pod ledem. Nejlepší od konce podzimu do začátku jara. Žerou hlavně v noci, při dně. V teplé letní vodě neaktivní.",
+   "tactics": "Chytejte při dně mrtvou rybkou nebo svítícím jigem s kouskem ryby, v noci, z ledu nebo z břehu. Nástrahy pokládejte nad písek nebo štěrk u skalnatých svahů.",
+   "eating": "Velmi dobré pevné bílé maso. V některých zemích se jí játra. Před vařením stáhněte kůži.",
+   "care": "V části areálu vyhynul, včetně Británie, a v některých oblastech je chráněný. Zkontrolujte místní pravidla.",
+   "baits": [
+    "Mrtvá střevle",
+    "Proužek ryby",
+    "Žížala",
+    "Stinta"
+   ],
+   "lures": [
+    "Svítící jig",
+    "Jigovací třpytka",
+    "Třpytka s chrastítkem"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Sumec má šest vousů a drobnou hřbetní ploutev; mník má jeden vous na bradě a dvě hřbetní ploutve."
+   }
+  },
+  "murrayCod": {
+   "name": "Murray cod",
+   "summary": "Největší sladkovodní ryba Austrálie, původem z povodí Murray-Darling. Dlouhověký, silný dravec a ikonický cíl rybářů na umělé nástrahy.",
+   "identify": "Tlusté tělo, mramorovaně zelené až žlutozelené s tmavšími skvrnami a krémovým břichem. Velká, široká hlava se širokou tlamou. Zaoblený ocas a ploutve. Ploutve mají často bílé okraje.",
+   "where": "Řeky, billabongy a nádrže v povodí Murray-Darling. Drží se u překážek, jako jsou spadlé stromy, skalní prahy a podemleté břehy. Často v hlubších jámách, odkud z krytu číhá na kořist.",
+   "when": "Třou se na jaře až na počátku léta (jižní polokoule, zhruba od října do prosince). Nejlepší rybaření od konce léta do začátku zimy. Aktivní za svítání, soumraku, v noci a při stoupajících řekách.",
+   "tactics": "Házejte spinnerbaity nebo hluboké crankbaity těsně k překážkám a navíjejte blízko struktury. Povrchové nástrahy v noci nad překážkami mohou vyprovokovat velké ryby.",
+   "eating": "Dobré k jídlu, ale velké ryby je lepší pustit, protože jsou prvotřídními tahouny.",
+   "care": "Na většině areálu platí jarní hájení a pásmové míry. Původní ryby jsou přísně spravovány. S velkými rybami zacházejte opatrně.",
+   "baits": [
+    "Yabbies",
+    "Krevety",
+    "Larvy bardi",
+    "Červi"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Hluboký crankbait",
+    "Povrchová nástraha",
+    "Velký swimbait",
+    "Chatterbait"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenPerch": {
+   "name": "Okoun zlatý",
+   "summary": "Původní australská sladkovodní ryba, známá také jako yellowbelly nebo callop. Žije ve vnitrozemských řekách a jezerech a je vysazována do nádrží.",
+   "identify": "Vysoké, ze stran zploštělé tělo, hřbet olivově zelený až bronzový se žlutým břichem. Malá hlava s vkleslým profilem čela. Zaoblený ocas. Přední část hřbetní ploutve ostnitá.",
+   "where": "Vnitrozemské řeky, jezera a nádrže povodí Murray-Darling a dále. Drží se u překážek, skalních prahů a dřeva v nádržích. V teple se pohybuje podél břehů a v mělčinách.",
+   "when": "Třou se na jaře a v létě (jižní polokoule) po stoupání řek. Nejlepší od jara do podzimu v teplejší vodě. Žerou ve dne i v noci, zejména po dešti.",
+   "tactics": "Házejte malé crankbaity nebo spinnerbaity poblíž dřeva a pomalu navíjejte. V nádržích vlečte malé hluboce se potápějící wobblery podél okrajů utopeného dřeva.",
+   "eating": "Dobré pevné bílé maso. Ponechte jen ryby legální míry.",
+   "care": "V mnoha oblastech platí míry a limity úlovků. Vysazované nádrže mohou mít vlastní pravidla.",
+   "baits": [
+    "Yabbies",
+    "Krevety",
+    "Červi",
+    "Larvy bardi"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Malý crankbait",
+    "Guma",
+    "Lipless crankbait"
+   ],
+   "lookAlikes": {
+    "australianBass": "Okoun australský je štíhlejší, stříbrobronzový s rovným profilem hlavy; okoun zlatý má vkleslé čelo a žluté břicho."
+   }
+  },
+  "australianBass": {
+   "name": "Okoun australský",
+   "summary": "Původní australská ryba řek a estuárií východního pobřeží, často zvaná prostě bass. Známá silným zdoláváním a braním umělých nástrah i mušek.",
+   "identify": "Stříbrobronzové až tmavohnědé tělo, vysoké a ze stran zploštělé. Velké oči a rovné čelo. Dvě hřbetní ploutve spojené u báze, první ostnitá. Vykrojený ocas.",
+   "where": "Pobřežní řeky, estuária a nádrže východní Austrálie. Drží se u překážek, podemletých břehů a převislých stromů. V zimě se stěhuje do estuárií na tření.",
+   "when": "Třou se v zimě v estuáriích (jižní polokoule, zhruba od června do srpna). Nejlepší od jara do podzimu v řekách a nádržích. Soumrak a svítání jsou nejproduktivnější.",
+   "tactics": "Házejte povrchové nástrahy poblíž převislých stromů za soumraku. V nádržích chytejte hluboké crankbaity nebo gumy kolem dřeva a výběžků.",
+   "eating": "Jedlý, ale většinou se pouští. Lepší na sport než na stůl.",
+   "care": "V některých oblastech platí sezónní uzávěry estuárií během zimního tření. Ryby vypouštějte opatrně.",
+   "baits": [
+    "Krevety",
+    "Cvrčci",
+    "Červi",
+    "Malé rybky"
+   ],
+   "lures": [
+    "Povrchová nástraha",
+    "Spinnerbait",
+    "Malý crankbait",
+    "Guma",
+    "Mucha"
+   ],
+   "lookAlikes": {
+    "goldenPerch": "Okoun zlatý má vkleslé čelo a žluté břicho; okoun australský má rovné čelo a stříbrobronzové tělo."
+   }
+  },
+  "barramundi": {
+   "name": "Lates stříbřitý",
+   "summary": "Velký, silný dravec řek a estuárií severní Austrálie. Známý zdoláváním se skoky a výbornou kvalitou na stůl.",
+   "identify": "Protáhlé stříbrné tělo s tmavým hřbetem. Velká tlama sahající za oko. Dvě hřbetní ploutve, první ostnitá. Zaoblený ocas. Vkleslý profil hlavy. V určitém světle září oči červenooranžově.",
+   "where": "Tropické řeky, estuária, mangrovy a pobřežní vody severní Austrálie. Drží se u překážek, skalních prahů, ústí potoků, odtokových stok a výtoků záplavových rovin. V období dešťů při povodních putuje proti proudu.",
+   "when": "Třou se v estuáriích a ústích řek kolem období dešťů (jižní polokoule, zhruba od října do února). Nejlepší před obdobím dešťů a po něm při odtoku vody. Silně žerou při přílivu, za svítání a soumraku.",
+   "tactics": "Házejte tvrdé wobblery minnow nebo gumy do překážek a stok za odlivu. Vlečte hluboce se potápějící wobblery podél skalních prahů a okrajů překážek v řekách.",
+   "eating": "Výborné bílé maso. Ponechte jen ryby legální míry a velké plodné samice pouštějte.",
+   "care": "V částech severní Austrálie platí hájení kolem tření, plus míry a limity úlovků. Skřelové kryty jsou ostré, proto zacházejte opatrně.",
+   "baits": [
+    "Živý cípal",
+    "Živé krevety",
+    "Cherabin",
+    "Proužek ryby"
+   ],
+   "lures": [
+    "Tvrdý wobler minnow",
+    "Guma paddle tail",
+    "Povrchový walker",
+    "Mucha",
+    "Vibrační nástraha"
+   ],
+   "lookAlikes": {}
+  },
+  "pollack": {
+   "name": "Treska polak",
+   "summary": "Bronzově olivový zástupce tresek, který se vyskytuje nad skalnatým dnem a vraky ve východním Atlantiku. Rybáři oceňují jeho prudký první úprk dolů na lehkém náčiní na umělé nástrahy.",
+   "identify": "Aerodynamické tělo, hřbet olivový až bronzový, bledé břicho. Tři hřbetní ploutve, dvě řitní. Dolní čelist zřetelně vyčnívá před horní a chybí vous na bradě. Tmavá postranní čára se zahýbá nahoru nad prsní ploutví.",
+   "where": "Porosty řas, skalnaté výběžky, útesy a přístavní hráze od břehu; větší ryby na vracích a pinaklech na moři. Drží se blízko struktury a stoupá od ní žrát, zejména v přílivovém proudu.",
+   "when": "U břehu od konce jara do podzimu, větší ryby na vracích v zimě a na počátku jara, kdy se třou. Nejlepší za svítání, soumraku a do tmy ze skal; jasné polední slunce zahání ryby hlouběji.",
+   "tactics": "Ze skal házejte gumovou nástrahu bez zavadění a pomalu ji navíjejte nad řasami za soumraku. Nad vraky spusťte shada ke dnu a rovnoměrně navíjejte nahoru; když udeří, navíjejte dál a nedovolte rybě zanořit se zpět do krytu.",
+   "eating": "Dobrá bílá ryba, o něco měkčí než treska. Rychle vykrvte a zchlaďte a jezte čerstvou.",
+   "care": "Místní populace jsou někde vyčerpané a minimální míry jsou běžné. Ryby z hlubokých vraků se často nepodaří úspěšně vypustit, proto berte jen, co potřebujete.",
+   "baits": [
+    "Živý nebo mrtvý rypohlavec (sandeel)",
+    "Mnohoštětinatci (ragworm)",
+    "Proužek makrely",
+    "Kreveta",
+    "Živá malá treska nebo rybka"
+   ],
+   "lures": [
+    "Gumový rypohlavec",
+    "Gumový shad bez zavadění",
+    "Kovový jig",
+    "Mělce se potápějící plug",
+    "Potápivý stickbait"
+   ],
+   "lookAlikes": {
+    "saithe": "Tmavá postranní čára poláka se zahýbá nad prsní ploutví; treska tmavá má rovnou světlou čáru a tmavší, zelenější hřbet.",
+    "whiting": "Treska bezvousá má tmavou skvrnu u kořene prsní ploutve a horní čelist přesahující dolní; u poláka vyčnívá dolní čelist."
+   }
+  },
+  "saithe": {
+   "name": "Treska tmavá",
+   "summary": "Tmavý, rychlý příbuzný tresky ze severního Atlantiku, ve Velké Británii zvaný coley a v Severní Americe pollock. Hejna silně útočí na nástrahy nad vraky a severními skalnatými pobřežími.",
+   "identify": "Tělo tvaru torpéda, hřbet tmavozelený až téměř černý, boky stříbrošedé, břicho bledé. Tři hřbetní ploutve. Rovná, světlá postranní čára. Dolní čelist o něco delší než horní, vous na bradě drobný nebo chybí. Mírně vykrojený ocas.",
+   "where": "Mladé ryby kolem přístavů, mol a skalnatých břehů; dospělé nad vraky, útesy a příkrými stupni na moři, často v polovině vody, ne při dně. Běžná podél Norska, Skotska, Islandu a Nové Anglie.",
+   "when": "Třou se v hluboké vodě na konci zimy a na počátku jara. Rybaření u břehu je nejlepší od léta do podzimu; hejna žerou celý den a u břehu aktivita vrcholí za svítání, soumraku a při proudění přílivu.",
+   "tactics": "Nad vraky nebo stupni spusťte pirk nebo shada ke dnu a rychle navíjejte nahoru vodním sloupcem, protože treska tmavá často stojí vysoko nad strukturou. Ze severních břehů házejte kovové jigy do proudu za soumraku.",
+   "eating": "Dobrá k jídlu, s mírně šedým masem, které se po uvaření zbělá. Rychle vykrvte a zchlaďte; hodí se na rybí karbanátky a smažené filety.",
+   "care": "Pravidla o velikosti a úlovcích se liší podle země a oblasti, proto před ponecháním ryb zkontrolujte.",
+   "baits": [
+    "Proužek makrely",
+    "Sleď",
+    "Rypohlavec (sandeel)",
+    "Oliheň",
+    "Mnohoštětinatci (ragworm)"
+   ],
+   "lures": [
+    "Pirk",
+    "Gumový shad",
+    "Peříčka nebo montáže s krevetami",
+    "Kovový jig",
+    "Třpytka"
+   ],
+   "lookAlikes": {
+    "pollack": "Treska tmavá má rovnou světlou postranní čáru; tmavá čára poláka se zahýbá nad prsní ploutví a jeho hřbet je bronzový.",
+    "atlanticCod": "Treska je skvrnitá s výrazným vousem na bradě a obloukovitou světlou postranní čárou; treska tmavá je jednotná a tmavá s drobným vousem nebo bez něj."
+   }
+  },
+  "plaice": {
+   "name": "Platýs velký",
+   "summary": "Pravooká plochá ryba evropského písčitého a štěrkového dna, snadno poznatelná podle oranžových skvrn. Oblíbená u rybářů z lodí a z pláže pro kvalitu masa.",
+   "identify": "Plochý, oválný trup ležící na levém boku s oběma očima na pravé straně. Horní strana hnědá s jasně oranžovými až červenými skvrnami, spodní strana bílá. Hladká kůže, řada 4 až 7 kostěných hrbolků za očima, malá tlama.",
+   "where": "Písek, jemný štěrk a lavice slávek od mělkých zálivů do asi 50 m. Často se vyskytuje podél lavic a písčitých hřbetů, kde příliv vyplavuje potravu, a kolem lavic měkkýšů na jaře.",
+   "when": "Třou se na moři v zimě a na počátku jara. K břehu přichází žrát od jara do podzimu, po tření často hubená a v nejlepší kondici od poloviny léta. Žere hlavně za denního světla při pohybu vody.",
+   "tactics": "Driftujte nebo zakotvěte nad pískem s dlouhým návazcem, nad háčkem s nástrahou přidejte barevné korálky nebo třpytku. Nechte olovo pomalu poskakovat po dně a dejte záběrům čas, než zasadíte.",
+   "eating": "Výborné sladké bílé maso. Jezte čerstvé; filetujte z obou stran nebo připravte celé na kosti.",
+   "care": "V mnoha oblastech platí minimální míry pro vylodění. Malé ryby rychle vracejte a před manipulací si namočte ruce.",
+   "baits": [
+    "Mnohoštětinatci (ragworm)",
+    "Mnohoštětinatci (lugworm)",
+    "Krab po svlékání",
+    "Slávky",
+    "Nožovka (razor clam)",
+    "Proužek olihně"
+   ],
+   "lures": [
+    "Třpytka na platýsy před nástrahou",
+    "Barevné korálky a flitry",
+    "Malý spinner s nástrahou"
+   ],
+   "lookAlikes": {
+    "flounder": "Platýs bradavičnatý má drsnou, pichlavou kůži u kořenů ploutví a postranní čáry a matné skvrny; platýs velký je hladký s jasně oranžovými skvrnami."
+   }
+  },
+  "giltheadBream": {
+   "name": "Mořan zlatý",
+   "summary": "Vysokotělý mořan Středozemního moře a východního Atlantiku, který se nyní šíří na sever do Británie. Silně bojuje a je jednou z nejceněnějších ryb na stůl.",
+   "identify": "Vysoké, oválné stříbrošedé tělo se zlatým pruhem mezi očima a tmavou skvrnou na horní části skřelového krytu. Tenké tmavé linie po bocích. Strmá hlava, silné čelisti se zuby jako stoličky, jedna ostnitá hřbetní ploutev.",
+   "where": "Estuária, laguny, přístavy a chráněné zátoky nad pískem, bahnem a skalami pokrytými mušlemi, obvykle 1 až 30 m. Má rád teplou, mělkou vodu; za chladného počasí se přesouvá hlouběji.",
+   "when": "Ve Středozemním moři se třou v hlubší vodě od konce podzimu do zimy. Nejlepší rybaření od konce jara do podzimu, kdy je voda teplá, s vrcholy za svítání, soumraku a při stoupajícím přílivu nad lavicemi měkkýšů.",
+   "tactics": "Pokládejte nástrahu z kraba nebo slávky na silný háček s krátkým dříkem nad lavicemi slávek a čekejte; ryba často nástrahu nejprve ohmatává, než ji pevně vezme. Zasaďte, až když prut stabilně táhne dolů.",
+   "eating": "Výborné pevné bílé maso, často grilované nebo pečené vcelku. Dobře oškrábejte šupiny.",
+   "care": "Silné čelisti mohou rozdrtit lehké háčky a nástrahy z měkkýšů. V mnoha zemích platí minimální míry; velké ryby vypouštějte, kde můžete.",
+   "baits": [
+    "Tvrdý krab nebo krab po svlékání",
+    "Slávky",
+    "Nožovka (razor clam)",
+    "Mnohoštětinatci (ragworm)",
+    "Kreveta"
+   ],
+   "lures": [
+    "Malá gumová imitace kraba",
+    "Malá gumová kreveta",
+    "Lehká jigová hlavička s grubem"
+   ],
+   "lookAlikes": {}
+  },
+  "garfish": {
+   "name": "Jehlice rohozobá",
+   "summary": "Štíhlá, zobatá ryba žijící u hladiny, která v létě připlouvá k pobřeží, často spolu s makrelami. Na lehkém náčiní skáče a chodí po vodě na ocase a je častým úlovkem z mol a skal.",
+   "identify": "Velmi dlouhé, tenké tělo s dlouhým zobákem z úzkých čelistí lemovaných drobnými ostrými zuby. Hřbet zelenomodrý, boky a břicho jasně stříbrné. Hřbetní a řitní ploutev posazené daleko vzadu u vykrojeného ocasu. Kosti jsou zelené.",
+   "where": "U hladiny podél skalnatých břehů, mol, ústí přístavů a otevřených pláží a kolem plovoucích řas. Sleduje hejna drobných ryb do čisté vody nad útesy a pískem.",
+   "when": "V severní Evropě připlouvají jehlice k pobřeží na konci jara, třou se na řasách na počátku léta a zůstávají do podzimu. Žerou za denního světla blízko hladiny a jsou nejaktivnější v teplé, klidné a čisté vodě.",
+   "tactics": "Chytejte na splávek tenký proužek makrely 1 až 2 m pod hladinou a nechte splávek odplout, než zasadíte, protože kostnatý zobák se těžko zasekává. Lehká přívlač s malými třpytkami také dobře funguje.",
+   "eating": "Dobrá k jídlu. Zelené kosti jsou neškodné a zelené jsou kvůli přirozenému barvivu.",
+   "care": "Drobné zuby na zobáku mohou prsty poškrábat. Háček rychle vyndejte a při vypouštění ryby jemně vraťte.",
+   "baits": [
+    "Tenký proužek makrely",
+    "Rypohlavec (sandeel)",
+    "Proužek malé rybky",
+    "Mnohoštětinatci (ragworm)"
+   ],
+   "lures": [
+    "Malý spinner",
+    "Tenká kovová třpytka",
+    "Malá povrchová nástraha",
+    "Streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "ballanWrasse": {
+   "name": "Pyskoun skvrnitý",
+   "summary": "Největší běžný pyskoun skalnatých pobřeží Evropy. S tlustými rty a silný, po zásahu se ponoří rovnou zpět do řas, což z něj dělá oblíbence rybářů na lehké umělé nástrahy a splávek.",
+   "identify": "Tlusté, vysoké tělo s velkými šupinami a velkými gumovitými rty. Zbarvení různé: zelené, hnědé nebo načervenalé, skvrnité se světlými skvrnami. Dlouhá jednoduchá hřbetní ploutev s ostrými trny vpředu. Zaoblený ocas.",
+   "where": "Skalnaté útesy, porosty řas, rozsedliny a přístavní hráze, od břehu do asi 20 m. Drží se těsně u skály a vegetace, často v okruhu několika metrů od krytu.",
+   "when": "Nejaktivnější od konce jara do podzimu, když se voda ohřeje; v zimě se stěhuje hlouběji. Staví hnízda z řas a třou se na konci jara a na počátku léta. Žerou jen ve dne a v noci odpočívají mezi skalami.",
+   "tactics": "Chytejte nástrahu z kraba nebo červa blízko skal pod splávkem nebo na lehké dnové montáži, nebo pomalu veďte gumovou nástrahu bez zavadění přes řasy. Při záběru držte pevně a nedovolte rybě zanořit se zpět do krytu.",
+   "eating": "Jedlý, ale kostnatý a měkký; většina rybářů je vrací.",
+   "care": "Rostou pomalu a žijí dlouho, proto je většina rybářů pouští. Dávejte pozor na ostré trny hřbetní ploutve. V některých oblastech platí minimální míry.",
+   "baits": [
+    "Tvrdý krab nebo krab po svlékání",
+    "Mnohoštětinatci (ragworm)",
+    "Kreveta",
+    "Slávky",
+    "Patella (limpet)"
+   ],
+   "lures": [
+    "Guma bez zavadění",
+    "Creature nástraha v texas montáži",
+    "Červ na drop-shot",
+    "Malá jigová hlavička s grubem"
+   ],
+   "lookAlikes": {}
+  },
+  "whiting": {
+   "name": "Treska bezvousá",
+   "summary": "Malý, štíhlý příbuzný tresky, běžný podél evropských pobřeží na podzim a v zimě. Spolehlivý úlovek pro rybáře z pláže i z lodi po setmění.",
+   "identify": "Štíhlé tělo s pískovým až modrošedým hřbetem, stříbrnými boky a bledým břichem. Tři hřbetní ploutve, dvě řitní. Malá tmavá skvrna u kořene prsní ploutve. Horní čelist přesahuje dolní; vous na bradě drobný nebo chybí.",
+   "where": "Písčité a bahnité dno před plážemi, u ústí estuárií, mol a v přístavech, od mělkého příboje po hlubší vodu na moři. Ve studených měsících se v hojném počtu přibližuje ke břehu.",
+   "when": "Třou se na jaře. Ve Velké Británii a Irsku je nejlepší rybaření z břehu od podzimu do zimy, s většinou záběrů po setmění a při stoupajícím přílivu.",
+   "tactics": "V noci z pláže nebo mola házejte montáž flapper se dvěma nebo třemi háčky s malými proužky ryby nebo červa. Z lodi driftujte nad pískem s peříčky s nástrahou těsně nad dnem.",
+   "eating": "Měkké, jemné bílé maso. Jezte velmi čerstvé; nejlepší smažené nebo v rybích karbanátcích.",
+   "care": "V mnoha oblastech platí minimální míry. Malé ryby rychle vracejte.",
+   "baits": [
+    "Proužek makrely",
+    "Proužek olihně",
+    "Mnohoštětinatci (lugworm)",
+    "Mnohoštětinatci (ragworm)",
+    "Rypohlavec (sandeel)"
+   ],
+   "lures": [
+    "Peříčka nebo montáže s krevetami",
+    "Malý kovový jig",
+    "Flapper s nástrahou a korálky"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Treska je skvrnitá s výrazným vousem na bradě; treska bezvousá je jednotně stříbrná s drobným vousem nebo bez něj a tmavou skvrnou u kořene prsní ploutve.",
+    "pollack": "U poláka vyčnívá dolní čelist a postranní čára je zakřivená; u tresky bezvousé přesahuje horní čelist a čára je rovná."
+   }
+  },
+  "spottedSeatrout": {
+   "name": "Smuha skvrnitá",
+   "summary": "Stříbřitý, skvrnitý zástupce smuh v estuáriích Mexického zálivu a jihovýchodu USA, zvaný také speckled trout. Jedna z nejoblíbenějších pobřežních ryb pro rybáře na umělé i přírodní nástrahy.",
+   "identify": "Protáhlé stříbrné tělo s tmavě šedozeleným hřbetem a mnoha kulatými černými skvrnami na hřbetě, hřbetních ploutvích a ocasu. Tlama uvnitř oranžová, s jedním nebo dvěma výraznými tesáky na špičce horní čelisti. Dvě hřbetní ploutve.",
+   "where": "Mělké pláně s trávou, písčité jámy, ústřicové lavice a okraje bažin, obvykle 1 až 3 m. Za chladného počasí nebo letního horka se přesouvá do hlubších kanálů, průplavů a jam.",
+   "when": "Třou se v noci od jara do léta. Nejvíc žerou za svítání, soumraku a při pohybu přílivu. Nejlepší měsíce se liší podle regionu; zimní fronty chladu zahánějí ryby do hluboké, teplejší vody.",
+   "tactics": "Driftujte nad pláněmi s trávou se živou krevetou nebo gumou pod popping splávkem a každých pár sekund s ním lupněte. Za prvního světla veďte povrchový walker nad mělkou trávou a jámami.",
+   "eating": "Mírné, měkké bílé maso. Rychle zchlaďte ledem a jezte čerstvé, protože mrazení špatně snáší.",
+   "care": "Měkká tlama se snadno trhá, proto používejte lehkou brzdu a podběrák. Míry, limity úlovků a pásmové míry jsou běžné; s velkými rybami zacházejte jemně.",
+   "baits": [
+    "Živé krevety",
+    "Malý cípal",
+    "Pinfish",
+    "Croaker",
+    "Menhaden"
+   ],
+   "lures": [
+    "Guma paddle tail",
+    "Montáž s popping splávkem",
+    "Povrchová nástraha walk-the-dog",
+    "Potápivý twitchbait",
+    "Zlatá třpytka"
+   ],
+   "lookAlikes": {
+    "redDrum": "Smuha červená je bronzová s jednou nebo více černými skvrnami u kořene ocasu a bez skvrn na hřbetě; smuha skvrnitá je stříbrná s mnoha skvrnami."
+   }
+  },
+  "snook": {
+   "name": "Robalo jednopruhý",
+   "summary": "Dlouhý stříbrný dravec ze zálohy z Floridy a Mexického zálivu, vyskytující se kolem mangrovů, mol a vtoků. Známý silnými úprky a skoky a přetínáním vlasce na strukturách.",
+   "identify": "Dlouhé stříbrné tělo s ostře ohraničenou černou postranní čárou běžící až do ocasu. Šikmé čelo, velká tlama s vystouplou dolní čelistí. Dvě oddělené hřbetní ploutve. Okraj skřelového krytu je velmi ostrý.",
+   "where": "Břehy mangrovů, mola, mosty, nábřežní zdi, vtoky a průlivy a v létě podél pláží. Za chladného počasí táhne proti proudu řek, do kanálů a do hlubokých obytných pánví.",
+   "when": "Třou se v létě kolem průlivů, vtoků a pláží. Citlivý na chlad a v chladné vodě přestává žrát. Nejlépe bere při pohybu přílivu a v noci pod světly mol a mostů.",
+   "tactics": "Pusťte živou sardinku volně k okrajům mangrovů za odlivu. V noci házejte jigy nebo mušky proti proudu od stínové linie pod světly mol a nechte je driftovat do světla.",
+   "eating": "Dobré bílé maso. Před vařením odstraňte kůži, protože dává mýdlovou chuť.",
+   "care": "Obvykle přísně regulován hájeními a pásmovými mírami. Ostrý skřelový kryt může přeříznout vlasec i ruce. Při manipulaci podepřete tělo a velké ryby rychle vypouštějte.",
+   "baits": [
+    "Živá sardinka",
+    "Pinfish",
+    "Cípal",
+    "Živé krevety",
+    "Kus ladyfish"
+   ],
+   "lures": [
+    "Guma paddle tail",
+    "Jig bucktail",
+    "Povrchový plug",
+    "Potápivý twitchbait",
+    "Bílý streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "tarpon": {
+   "name": "Tarpon atlantský",
+   "summary": "Obří stříbrná sportovní ryba teplých pobřeží Atlantiku a Zálivu, zvaná silver king. Hledaná pro velkolepé skoky a dlouhé zdolávání, téměř vždy v systému chyť a pusť.",
+   "identify": "Velké, vysoké stříbrné tělo pokryté velmi velkými, destičkovitými šupinami. Tlama obrácená nahoru s kostěnou, vystouplou čelistí. Jedna hřbetní ploutev s dlouhým, vlajícím posledním paprskem. Hluboce vykrojený ocas. Často se obrací u hladiny, aby polkl vzduch.",
+   "where": "Vtoky, průlivy, mosty, pláže, zázemí mangrovů a řeky. Mladé ryby žijí v brakických kanálech a rybnících. Velké ryby sledují pláže a proplouvají průlivy s přílivem.",
+   "when": "Na Floridě trvá hlavní tah od jara do poloviny léta, s třením na moři v létě. Potřebuje teplou vodu a za chladných období utichá. Nejlépe bere za svítání, soumraku, v noci a při silných přílivech.",
+   "tactics": "Pusťte živého kraba na kruhovém háčku s odlivem průlivem. Na plážích chytejte na dohled mouchou ryby obracející se u hladiny. Když ryba skočí, sklopte špičku prutu k ní, abyste nepřetrhli.",
+   "eating": "Nejí se; kostnatá a špatná na stůl. Pouštějte všechny ryby.",
+   "care": "Chyť a pusť je norma a ponechání ryb je v mnoha oblastech omezeno. Velké ryby držte pro fotografie ve vodě a před vypuštěním je oživte.",
+   "baits": [
+    "Živý krab",
+    "Cípal",
+    "Pinfish",
+    "Threadfin herring",
+    "Živé krevety"
+   ],
+   "lures": [
+    "Mucha na tarpona",
+    "Velký gumový swimbait",
+    "Jig bucktail",
+    "Plavající plug"
+   ],
+   "lookAlikes": {}
+  },
+  "bluefish": {
+   "name": "Lufara dravá",
+   "summary": "Rychlý, zubatý hejnový dravec rozšířený po celém světě, v Austrálii zvaný tailor. Známý prudkými útoky u hladiny a silným zdoláváním na umělé i přírodní nástrahy z pláží a lodí.",
+   "identify": "Aerodynamické tělo s modrozeleným hřbetem a stříbrnými boky. Velká tlama s vystouplou dolní čelistí a řadami zubů ostrých jako břitva. Dvě hřbetní ploutve, vykrojený ocas a tmavá skvrna u kořene prsní ploutve.",
+   "where": "Příbojové pláže, vtoky, ústí řek, mysy, mola a otevřená voda, všude, kde se shromažďují hejna nástrahových ryb. Putuje podél pobřeží ve velkých hejnech a často vhání kořist do mělčin.",
+   "when": "V severovýchodních USA trvá sezóna od konce jara do podzimu; ve Středozemním moři hlavně od léta do podzimu. Ve východní Austrálii tailor táhne od podzimu do zimy (jižní polokoule). Nejintenzivněji žere za svítání a soumraku.",
+   "tactics": "Za prvního světla házejte kovové slugy nebo poppery do žírových hejn a rychle navíjejte. V australském příboji házejte sardinku na spojených háčcích do rýh. Použijte krátký ocelový nebo silný návazec, abyste zabránili překousnutí.",
+   "eating": "Tučný a výrazné chuti; ihned vykrvte, dejte do ledu a jezte čerstvý. V některých oblastech jsou vydávána doporučení ke konzumaci velkých ryb.",
+   "care": "Zuby způsobují hluboké rány: háček vyndejte dlouhými kleštěmi a držte prsty mimo tlamu. Míry a limity úlovků jsou běžné.",
+   "baits": [
+    "Menhaden nebo bunker",
+    "Cípal",
+    "Sardinka na spojených háčcích",
+    "Oliheň",
+    "Rypohlavec (sandeel)"
+   ],
+   "lures": [
+    "Kovový slug nebo třpytka",
+    "Popper",
+    "Potápivý plug",
+    "Guma na těžkém jigu",
+    "Spinner s ocelovým návazcem"
+   ],
+   "lookAlikes": {}
+  },
+  "summerFlounder": {
+   "name": "Platýs letní",
+   "summary": "Velká levooká plochá ryba atlantského pobřeží USA, zvaná též fluke. Ceněná pro chuť a pro zubaté, agresivní žraní.",
+   "identify": "Plochý trup ležící na pravém boku s oběma očima na levé straně. Horní strana hnědá s roztroušenými skvrnami, včetně několika výrazných očních skvrn s bledým lemem. Spodní strana bílá. Velká tlama s ostrými zuby.",
+   "where": "Písčité a bahnité dno v zátokách, vtocích a na okrajích kanálů, často ležící na svahu spádu. Větší ryby se koncem léta přesouvají k pobřežním vrakům, útesům a vyvýšeninám.",
+   "when": "Do zátok vstupuje od konce jara a zůstává přes léto, pak na podzim odchází na moře na tření. Nejlépe žere při pohybu vody v čisté vodě, hlavně ve dne.",
+   "tactics": "Driftujte s bucktailem s proužkem olihně nebo gumovým ocáskem, držte jej klepající o dno podél okrajů kanálů. Když ucítíte váhu, chvilku počkejte, pak zasaďte pevně.",
+   "eating": "Výborné jemné bílé maso. Filetujte z obou stran.",
+   "care": "Sezóny a míry jsou obvykle přísné. Používejte podběrák, protože ryby se u hladiny často sundají, a dejte pozor na zuby.",
+   "baits": [
+    "Proužek olihně",
+    "Živý killifish",
+    "Rypohlavec (sand eel)",
+    "Shiner nebo spearing",
+    "Proužek z břicha fluke"
+   ],
+   "lures": [
+    "Jig bucktail s měkkým ocáskem",
+    "Guma na jigové hlavičce",
+    "Montáž se spinnerem a nástrahou"
+   ],
+   "lookAlikes": {}
+  },
+  "blackSeaBass": {
+   "name": "Kanic žíhaný",
+   "summary": "Statná dnová ryba skalnatého dna podél atlantského pobřeží USA. Hojná nad vraky a útesy a jedna z nejchutnějších ryb ve svém areálu.",
+   "identify": "Statné tělo, tmavě šedé až černé se světlými středy šupin vytvářejícími síťový vzhled. Dlouhá ostnitá hřbetní ploutev s bílým lemem. Ocas má často nahoře dlouhý paprsek. Samci v době tření mají modrý hrb na hlavě.",
+   "where": "Skalnaté dno, vraky, útesy, hráze a lavice slávek, obvykle 5 až 40 m. Drží se těsně u struktury, často ve skupinách. V zimě se přesouvá hlouběji na moře.",
+   "when": "Ve středním Atlantiku a Nové Anglii je blízko břehu od konce jara do podzimu a třou se na konci jara a v létě. Bere přes den; pohyb přílivu pomáhá.",
+   "tactics": "Chytejte na dnovou montáž high-low s proužky olihně přímo nad vraky a útesem. Držte vlasec svisle, zasaďte při prvním zachvění a často měňte místo, když záběry ustanou.",
+   "eating": "Výborné pevné bílé maso, dobré celé i filetované.",
+   "care": "Ostré trny hřbetní ploutve a skřelových krytů; zacházejte opatrně. Sezóny a minimální míry jsou běžné. Ryby z hluboké vody mohou trpět změnami tlaku.",
+   "baits": [
+    "Proužek olihně",
+    "Škeble",
+    "Krab",
+    "Nakrájená ryba",
+    "Písečný červ"
+   ],
+   "lures": [
+    "Malý jig bucktail",
+    "Diamond jig",
+    "Slow-pitch jig",
+    "Montáž high-low s teaserem"
+   ],
+   "lookAlikes": {}
+  },
+  "sheepshead": {
+   "name": "Sheepshead",
+   "summary": "Pruhovaná, vysokotělá ryba atlantských a zálivových pobřeží USA, žijící z měkkýšů kolem pilotů a skal. Známá jako zdatný zloděj nástrah a dobrá k jídlu.",
+   "identify": "Vysoké, zploštělé tělo, stříbrošedé s pěti nebo šesti výraznými černými svislými pruhy. Silné trny hřbetní a řitní ploutve. Tupý rypec a tlama plná širokých zubů podobných lidským.",
+   "where": "Piloty mostů a mol, hráze, nábřežní zdi, hromady kamení a ústřicové lavice, blízko všeho, co je porostlé mořskými žaludy. Na tření se přesouvá k pobřežním útesům a vrakům.",
+   "when": "Třou se na konci zimy a na počátku jara, kdy se ryby shromažďují ve velkém počtu. Nejlepší rybaření je na Floridě a v Zálivu od zimy do jara. Nejlépe bere při pohybu přílivu; žere ve dne.",
+   "tactics": "Spusťte kraba skřipce na malém silném háčku svisle dolů vedle pilotů. Vnímejte slabé klepnutí a ihned pevně zasaďte. Oškrabávání mořských žaludů z pilotů ryby přivábí.",
+   "eating": "Dobré, mírné bílé maso, i když tlusté šupiny a trny čištění zpomalují.",
+   "care": "Trny ploutví jsou ostré. Míry a limity úlovků jsou běžné.",
+   "baits": [
+    "Krab skřipec",
+    "Písečná blecha",
+    "Mořský žalud nebo ústřice",
+    "Živé krevety",
+    "Slávky"
+   ],
+   "lures": [
+    "Malý jig s nástrahou",
+    "Malá mucha imitující kraba",
+    "Malá gumová imitace kraba"
+   ],
+   "lookAlikes": {}
+  },
+  "redSnapper": {
+   "name": "Chňapal červený",
+   "summary": "Růžovočervená útesová ryba Mexického zálivu a jihovýchodu USA. Ceněná ryba na stůl, chytaná nad útesy, vraky a plošinami na moři, obvykle v přísně regulovaných sezónách.",
+   "identify": "Růžovočervené tělo bledne do růžova na břiše, s červeným okem a špičatým rypcem. Jedna hřbetní ploutev s trny vpředu. Mladé ryby mají tmavou skvrnu na horní straně pod měkkou hřbetní ploutví.",
+   "where": "Útesy na moři, vraky, stupně, umělé útesy a ropné a plynové plošiny, většinou 20 až 100 m. Velké ryby se drží u dna; menší často stoupají nad strukturu.",
+   "when": "Třou se v létě. Dají se chytat po celý rok tam, kde je otevřeno, ale rekreační sezóny jsou často krátké. Berou ve dne i v noci; pohyb přílivu pomáhá.",
+   "tactics": "Spusťte dnovou montáž s kruhovými háčky a nakrájenou nástrahou nad strukturu; navíjejte, jakmile se prut zatíží. Když jsou velké ryby plaché, pusťte volně lehce zatíženou nástrahu po stopě návnady.",
+   "eating": "Výborné pevné bílé maso.",
+   "care": "Obvykle krátké otevřené sezóny a přísné limity. Kruhové háčky a pomůcka pro spouštění pomáhají vypuštěným rybám přežít.",
+   "baits": [
+    "Nakrájená oliheň",
+    "Menhaden",
+    "Sardinka",
+    "Cigar minnow",
+    "Živý pinfish"
+   ],
+   "lures": [
+    "Vertikální jig",
+    "Jig bucktail",
+    "Slow-pitch jig",
+    "Butterfly jig"
+   ],
+   "lookAlikes": {}
+  },
+  "kingMackerel": {
+   "name": "Makrela královská",
+   "summary": "Dlouhý, zubatý pelagický dravec jihovýchodu USA a Zálivu, zvaný kingfish. Známý rychlým prvním úprkem a chytaný vlečením i na živou nástrahu u útesů a mol.",
+   "identify": "Dlouhé, štíhlé stříbrné tělo s olivově modrým hřbetem. Postranní čára prudce klesá pod druhou hřbetní ploutví. Přední hřbetní ploutev je jednotně šedá, bez černé skvrny. Tlama plná ostrých zubů. Hluboce vykrojený ocas.",
+   "where": "Pobřežní útesy, vraky, stupně, přílivové linie, vtoky a konce rybářských mol, obvykle v čisté teplé vodě. Sleduje hejna menhadenů a jiných nástrahových ryb.",
+   "when": "Na jaře táhne na sever a na podzim na jih, s vrcholy rybaření během těchto tahů. Třou se v létě. Preferuje teplou vodu a nejlépe bere brzy ráno.",
+   "tactics": "Pomalu vlečte živou nástrahu na montáži s ocelovým stingerem podél okrajů útesů a přílivových linií. Nastavte brzdu lehce a nechte první úprk proběhnout, protože silný tlak vytrhává háčky.",
+   "eating": "Tučná, nejlepší uzená nebo grilovaná čerstvá. Velké ryby mají mnoho rtuti, proto omezte množství, zejména v těhotenství.",
+   "care": "Zuby přetínají vlasec a prsty; používejte ocel a kleště. Míry a limity úlovků jsou běžné.",
+   "baits": [
+    "Živý menhaden",
+    "Blue runner",
+    "Ribbonfish",
+    "Cigar minnow",
+    "Cípal"
+   ],
+   "lures": [
+    "Trolingová třpytka",
+    "Potápivý plug",
+    "Montáž ballyhoo se sukénkou",
+    "Jig s peřím"
+   ],
+   "lookAlikes": {}
+  },
+  "mahiMahi": {
+   "name": "Zlak nachový",
+   "summary": "Rychle rostoucí, jasně zbarvená ryba modrých vod nalézaná v teplých mořích celého světa, zvaná též dolphinfish nebo dorado. Skvělá k lovu a výborná na stůl.",
+   "identify": "Dlouhé tělo zužující se k vykrojenému ocasu, s hřbetní ploutví probíhající téměř celou délkou hřbetu. Živá zeleň, modř a zlato za života, po smrti blednoucí. Dospělí samci mají strmé, hranaté čelo.",
+   "where": "Na moři v teplé modré vodě, podél linií plovoucích řas, trosek, bójí a teplotních hranic. Hejna se shromažďují pod čímkoli plovoucím.",
+   "when": "U východního pobřeží USA a v Zálivu hlavně od konce jara do léta; ve Středozemním moři od konce léta do podzimu; v Austrálii hlavně v létě, od prosince do dubna (jižní polokoule). Žere za dne v teplé vodě.",
+   "tactics": "Vlečte malé nástrahy se sukénkou nebo připravené ballyhoo podél linií řas. První chycenou rybu držte ve vodě u lodi, protože zbytek hejna často zůstává poblíž; pak k nim házejte nástrahy nebo jigy.",
+   "eating": "Výborné jemné maso. Okamžitě zchlaďte: špatně zchlazené ryby mohou způsobit skombroidní otravu.",
+   "care": "Roste rychle, ale je oblíbená; limity úlovků jsou běžné. Zmítající se ryby na palubě mohou zranit lidi, proto je rychle zkrotte.",
+   "baits": [
+    "Ballyhoo",
+    "Oliheň",
+    "Kus nakrájené ryby",
+    "Živá sardinka"
+   ],
+   "lures": [
+    "Trolingová nástraha se sukénkou",
+    "Trolingová peříčka",
+    "Popper",
+    "Jig bucktail",
+    "Mucha imitující nástrahovou rybu"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinTuna": {
+   "name": "Tuňák žlutoploutvý",
+   "summary": "Silný tuňák teplých vod chytaný na moři v Severní Americe a Austrálii. Hledaný pro dlouhé, hluboké zdolávání a kvalitní maso.",
+   "identify": "Tělo tvaru torpéda s tmavým, kovově modrým hřbetem a stříbrobílým břichem. Zlatožlutý pruh podél boku. Jasně žluté ploutvičky. Dospělí mají dlouhou, srpovitou, žlutou druhou hřbetní a řitní ploutev.",
+   "where": "Modrá voda na moři nad kaňony, hranami šelfu, podmořskými horami a teplotními hranicemi, často pod ptáky, kolem delfínů, plovoucích předmětů a zařízení přitahujících ryby.",
+   "when": "V Mexickém zálivu často po celý rok; u severovýchodu USA v létě a na podzim; v jihovýchodní Austrálii často od konce podzimu do zimy (jižní polokoule). Nejaktivnější za svítání a soumraku.",
+   "tactics": "Vlečte nástrahy se sukénkou kolem pracujících ptáků a teplotních hranic. Nebo zakotvěte či driftujte a podávejte stálou stopu nakrájených kousků, přičemž kousek s háčkem pouštějte po stopě na fluorokarbonovém návazci.",
+   "eating": "Výborný. Vykrvte, vypitvejte a okamžitě dejte do ledu. Velký tuňák má mírné množství rtuti, proto ho nejezte každý den.",
+   "care": "Limity úlovků a míry platí ve většině vod. Dlouhé zdolávání ryby unavuje; ty, které pouštíte, oživte tím, že je držíte ve vodě při pomalu jedoucí lodi.",
+   "baits": [
+    "Živá sardinka nebo makrela",
+    "Kousky nakrájené nástrahy",
+    "Oliheň",
+    "Létající ryba"
+   ],
+   "lures": [
+    "Trolingová nástraha se sukénkou",
+    "Cedar plug",
+    "Stickbait",
+    "Popper",
+    "Kovový jig"
+   ],
+   "lookAlikes": {}
+  },
+  "australasianSnapper": {
+   "name": "Chňapal australský",
+   "summary": "Růžová útesová ryba jižní Austrálie a Nového Zélandu, často zvaná prostě snapper. Hlavní cíl rybářů z lodí i z pevniny a velmi ceněná na stůl.",
+   "identify": "Tělo od hlubokého růžového po měděné s mnoha malými jasně modrými skvrnkami na horní polovině, které s velikostí bledou. Velké staré ryby si vyvinou hrb na čele a masitý nos. Silné špičáky, jedna ostnitá hřbetní ploutev.",
+   "where": "Pobřežní útesy, plochy štěrku a suti, okraje písku u útesu a velké zálivy, například Port Phillip, obvykle 5 až 80 m. Menší ryby v estuáriích a přístavech; velké kolem skalních stěn a hlubokých útesů.",
+   "when": "Třou se hlavně na jaře a v létě (jižní polokoule), čímž přitahují velké ryby do zálivů. Nejlépe žerou kolem svítání, soumraku, v noci a při změně přílivu, zejména po větru, který zakalí vodu.",
+   "tactics": "Zakotvěte proti proudu od útesu, zanaďte a pusťte nezatíženou sardinku po stopě zpět. Nebo poskakujte gumami na lehkých jigových hlavičkách nad útesem a okraji písku a nechte je pomalu klesat.",
+   "eating": "Výborné bílé maso, nejlepší z ryb střední velikosti. Vykrvte a dejte do ledu.",
+   "care": "Platí míry a limity úlovků a některé oblasti uzavírají rybaření během tření. Velké ryby jsou staří tahouni a dobře snášejí vypuštění z mělké vody.",
+   "baits": [
+    "Sardinka",
+    "Oliheň",
+    "Solený tuňák",
+    "Velká kreveta",
+    "Filet z ryby",
+    "Krab"
+   ],
+   "lures": [
+    "Gumový jerk shad",
+    "Mikro jig",
+    "Blade nebo vibe",
+    "Slow-pitch jig"
+   ],
+   "lookAlikes": {}
+  },
+  "duskyFlathead": {
+   "name": "Ploskohlavec tmavý",
+   "summary": "Největší z ploskohlavců, dravec ze zálohy východoaustralských estuárií. Častý úlovek na gumy a přírodní nástrahy a velmi ceněný na talíři.",
+   "identify": "Dlouhé, zploštělé tělo se širokou, plochou hlavou a očima nahoře. Pískově hnědé až tmavě šedé, mramorované, bledé břicho. Velká tlama s drobnými zuby. Ostré trny na skřelových krytech a hřbetní ploutvi.",
+   "where": "Písčité a bahnité pláně, spády kanálů, okraje vegetace a ústí potoků v estuáriích, leží zahrabaný s viditelnýma jen očima. Staví se čelem do proudu a čeká, až voda přinese potravu.",
+   "when": "Třou se na jaře a v létě poblíž ústí estuárií (jižní polokoule). Rybaření je nejlepší od jara do podzimu; v zimě pomalejší. Odliv z plání bývá často nejproduktivnější.",
+   "tactics": "Pomalu poskakujte gumou po dně dolů po spádech, jak voda klesá, s pauzami, aby nástraha spočinula na písku. Nebo driftujte s krevetou či sardinkou přes pláně a okraje kanálů.",
+   "eating": "Výborné bílé maso. Filetujte opatrně kolem trnů.",
+   "care": "Trny skřelových krytů způsobují bolestivé řezné rány; chytejte za hlavou nebo použijte lip grip. Velké ryby jsou plodné samice a mnoho oblastí je chrání maximální mírou.",
+   "baits": [
+    "Živá nebo čerstvá kreveta",
+    "Sardinka",
+    "Malý cípal (poddy)",
+    "Whitebait",
+    "Pláž nebo krvavý červ"
+   ],
+   "lures": [
+    "Guma paddletail",
+    "Blade nebo vibe",
+    "Mělce se potápějící tvrdá nástraha",
+    "Gumový grub"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinBream": {
+   "name": "Pagr žlutoploutvý",
+   "summary": "Stříbřitý pagr estuárií a pláží východní Austrálie. Ostražitý, bojovný a vyskytující se kolem téměř každé struktury, je základem rybaření s lehkým náčiním a na umělé nástrahy.",
+   "identify": "Vysoké, oválné stříbrné tělo se zelenavým až bronzovým hřbetem. Žluté břišní a řitní ploutve a žlutý nádech spodní části ocasu. Malá tlama se silnými zuby, jedna ostnitá hřbetní ploutev.",
+   "where": "Ústřicové stojany, kamenné zdi, okraje mangrovů, mola, mosty, překážky a příbojové pláže, od mělkých plání po hlubší kanály. Často žere těsně u struktury.",
+   "when": "V zimě se stěhuje k ústím estuárií a na pláže na tření (jižní polokoule). Chytá se po celý rok; nejlepší za slabého světla, po dešti a při stoupajícím přílivu v čisté vodě.",
+   "tactics": "Spusťte lehce zatíženou krevetu vedle ústřicových stojanů nebo překážek na tenkém vlasci. Házejte malé crankbaity těsně ke kamenným zdem a nechte je narážet do kamenů.",
+   "eating": "Dobré, sladké bílé maso, nejlepší ze středních ryb. Oškrábejte šupiny a vykrvte.",
+   "care": "Ostré trny hřbetní ploutve. Ve většině států platí míry a limity úlovků.",
+   "baits": [
+    "Kreveta",
+    "Nipper nebo yabby",
+    "Plážový červ",
+    "Proužek cípala",
+    "Pipi"
+   ],
+   "lures": [
+    "Gumový grub",
+    "Malý crankbait",
+    "Blade",
+    "Malý povrchový walker"
+   ],
+   "lookAlikes": {}
+  },
+  "kingGeorgeWhiting": {
+   "name": "King George whiting",
+   "summary": "Skvrnitý whiting zálivů a plání s mořskou trávou jižní Austrálie. Ceněný jako jedna z nejchutnějších ryb v zemi a oblíbenec rybářů z malých lodí.",
+   "identify": "Dlouhé, štíhlé tělo se špičatým rypcem a malou tlamou. Krémové až stříbrné s řadami bronzovohnědých skvrn a přerušovaných čar na horní části těla. Dvě hřbetní ploutve, mírně vykrojený ocas.",
+   "where": "Písčité plochy mezi porosty mořské trávy v mělkých zátokách a zálivech, například Port Phillip, Western Port a Spencer Gulf, obvykle 2 až 10 m. Větší ryby nad hlubším pískem a okraji útesů.",
+   "when": "Nejlepší rybaření v létě a na podzim v jižní Austrálii (jižní polokoule). Dospělé ryby se na tření přesouvají na otevřené pobřeží na konci podzimu a v zimě. Nejlépe berou při změnách přílivu a za slabého světla.",
+   "tactics": "Zakotvěte nad písčitými plochami vedle mořské trávy a zanaďte. Použijte posuvné olůvko a dlouhý návazec k malému háčku s dlouhým dříkem s pipi nebo olihní. Čekejte na rovnoměrné zatažení místo zasekávání při klepnutích.",
+   "eating": "Výborné jemné bílé maso. Filetujte a připravte jednoduše.",
+   "care": "Platí míry a limity úlovků. S malými rybami zacházejte jemně a rychle je vracejte.",
+   "baits": [
+    "Pipi",
+    "Proužek olihně",
+    "Slávky",
+    "Bass yabby",
+    "Koktejl z pipi a olihně"
+   ],
+   "lures": [
+    "Malý gumový červ",
+    "Blade s nástrahou",
+    "Malá třpytka"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowtailKingfish": {
+   "name": "Kranas americký",
+   "summary": "Silný jack mírných vod Pacifiku, v Austrálii zvaný kingfish a v Kalifornii yellowtail. Známý brutálními úprky zpět k útesu a molům na těžkém náčiní.",
+   "identify": "Dlouhé, svalnaté tělo s tmavě modrozeleným hřbetem a stříbrobílým břichem, rozdělené žlutým až bronzovým pruhem od oka k ocasu. Jasně žlutý, hluboce vykrojený ocas. Drobné šupiny.",
+   "where": "Útesové pinakly, mysy, mola, značky kanálů, ostrovy a podmořské hory na moři, od mělkého příboje po 100 m i více. Často se toulá v hejnech kolem nástrahových ryb.",
+   "when": "V Austrálii hlavně od konce jara do podzimu (jižní polokoule); v Kalifornii od jara do podzimu. Žere přes den, často nejlépe za svítání a při silných přílivech.",
+   "tactics": "Spusťte downriggerem živou olihni nebo makrelu k okrajům útesů a pilířům mol. Nebo rychle veďte knife jigy skrz hejna zobrazená na sonaru. Zablokujte brzdu a otočte rybu, než dosáhne struktury.",
+   "eating": "Dobré pevné maso, nejlepší ze středních ryb; velmi velké jsou hrubší. Vykrvte a dejte do ledu.",
+   "care": "Ve většině oblastí platí míry a limity úlovků. Ryby se silně potápějí ke struktuře, proto používejte pevný vlasec a návazec.",
+   "baits": [
+    "Živá oliheň",
+    "Makrela slimy nebo modrá",
+    "Yellowtail scad",
+    "Sardinka",
+    "Jehlice"
+   ],
+   "lures": [
+    "Knife jig",
+    "Stickbait",
+    "Popper",
+    "Velká guma",
+    "Slow-pitch jig"
+   ],
+   "lookAlikes": {}
+  }
+ }
+}

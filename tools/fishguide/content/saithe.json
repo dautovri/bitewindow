@@ -1,0 +1,41 @@
+{
+  "id": "saithe",
+  "summary": "A dark, fast cod relative of the North Atlantic, called coley in the UK and pollock in North America. Shoals hit lures and baits hard over wrecks and northern rocky coasts.",
+  "identify": "Torpedo-shaped, dark green to almost black back, silver-grey sides, pale belly. Three dorsal fins. Straight, pale lateral line. Lower jaw slightly longer than upper, chin barbel tiny or absent. Tail slightly forked.",
+  "lookAlikes": [
+    {
+      "id": "pollack",
+      "tell": "Saithe has a straight pale lateral line; pollack's dark line curves over the pectoral fin and its back is bronze."
+    },
+    {
+      "id": "atlanticCod",
+      "tell": "Cod is mottled with a clear chin barbel and a pale lateral line that arches; saithe is plain and dark with a tiny or no barbel."
+    }
+  ],
+  "where": "Young fish around harbours, piers and rocky shores; adults over wrecks, reefs and steep ledges offshore, often in mid-water rather than on the bottom. Common along Norway, Scotland, Iceland and New England.",
+  "when": "Spawns in deep water in late winter and early spring. Inshore fishing is best from summer to autumn; shoals feed through the day, and near the shore activity peaks at dawn, dusk and on a running tide.",
+  "baits": [
+    "Mackerel strip",
+    "Herring",
+    "Sandeel",
+    "Squid",
+    "Ragworm"
+  ],
+  "lures": [
+    "Pirk",
+    "Soft plastic shad",
+    "Feathers or shrimp rigs",
+    "Metal jig",
+    "Spoon"
+  ],
+  "tactics": "Over wrecks or ledges, drop a pirk or shad to the bottom and wind up fast through the water column, as saithe often hold well above structure. From northern shores, cast metal jigs into the tide at dusk.",
+  "lengthCm": {
+    "typical": [
+      40,
+      80
+    ],
+    "max": 130
+  },
+  "eating": "Good to eat, with slightly grey flesh that turns white when cooked. Bleed and chill quickly; well suited to fish cakes and fried fillets.",
+  "care": "Size and catch rules vary by country and area, so check before keeping fish."
+}

@@ -20,7 +20,7 @@ The thermal term uses the angler's own reading when there is one. Otherwise the 
 - Sea: NOAA OISST near-real-time sea-surface analysis (0.25°, daily), nearest sea cell within 0.75°.
 - Lakes and rivers, and sea cells out of reach: first-order lag of the last 30 days of daily mean air temperature, `T ← T + (air − T)/8` per day, kept to 1–32 °C. No ice, no depth, no inflow: a rough figure, a few degrees off in spring and autumn.
 
-"Any fish" has no thermal term. Saltwater species (sea bass, cod, mackerel, sea trout, flounder, striped bass, red drum) carry placeholder thermal curves like the freshwater ones.
+"Any fish" has no thermal term. Every other species (69 since the fish guide, listed in `tools/fishguide/catalog.tsv`) carries a heuristic thermal curve set from published preferred and optimum-growth temperatures.
 
 ## Tide engine check
 
@@ -28,12 +28,12 @@ The thermal term uses the angler's own reading when there is one. Otherwise the 
 
 ## Fish for the conditions (map)
 
-Species differ only in the thermal term, so the map ranks them by thermal fit at the measured water temperature, or at an estimate (mean air temperature of the last 72 h, 1–30 °C) labelled as such. Fresh and salt water each rank their own species. It says which fish the conditions suit, not which live in the water.
+Species differ only in the thermal term, so the map ranks them by thermal fit at the measured water temperature, or at an estimate (mean air temperature of the last 72 h, 1–30 °C) labelled as such. Fresh and salt water each rank their own species, and only species found in the spot's region take part (North America, Europe or Australia, by coarse coordinate boxes; native or introduced, from `catalog.tsv`). A spot outside the three regions ranks every species of its water. It says which fish the conditions suit, not which live in that particular water.
 
 ## Heuristic, to be replaced
 
 - All numeric weights in `Profiles.swift`. Only the ordering of factors is evidence-informed.
-- Species thermal parameters (optimum, low-side width, critical maximum), including crucian carp, common carp, perch and bream.
+- Species thermal parameters (optimum, low-side width, critical maximum) for all 69 species in `tools/fishguide/catalog.tsv`.
 - The air-mean water estimate and the 0.3 spring-neap share of the tide term.
 - Kernel widths and the logistic gain.
 

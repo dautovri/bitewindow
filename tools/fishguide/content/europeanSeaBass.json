@@ -1,0 +1,33 @@
+{
+  "id": "europeanSeaBass",
+  "summary": "A silver, hard-fighting predator of European coasts. Hunts in surf, rocks and estuaries and takes lures and baits close to shore.",
+  "identify": "Streamlined silver body with a dark grey back and white belly. Two separate dorsal fins, the first with strong spines. Sharp spines on the gill cover. Large scales. Young fish may show black spots.",
+  "lookAlikes": [],
+  "where": "Surf beaches, rocky reefs, harbour walls, estuaries and river mouths. Hunts in white water, around rocks and along tide lines. Mostly in shallow water close to shore in warmer months.",
+  "when": "Inshore mainly from spring to late autumn, peaking in summer and autumn. Spawns offshore in winter to early spring. Best on a rising tide, at dawn, dusk and night, and in surf after a blow.",
+  "baits": [
+    "Peeler crab",
+    "Ragworm",
+    "Sandeel",
+    "Squid",
+    "Mackerel strip",
+    "Lugworm"
+  ],
+  "lures": [
+    "Surface lures",
+    "Soft plastic sandeels",
+    "Minnow lures",
+    "Metal jigs",
+    "Clouser flies"
+  ],
+  "tactics": "At dawn, cast a shallow-running minnow or surface lure over rocky ground or into surf and retrieve steadily. Or fish peeler crab on the bottom in estuary channels on the flood tide.",
+  "lengthCm": {
+    "typical": [
+      35,
+      60
+    ],
+    "max": 100
+  },
+  "eating": "Excellent eating, firm and white. Watch the spines when handling and filleting.",
+  "care": "Strict rules are common in the UK and EU: minimum sizes, bag limits and catch-and-release periods that change from year to year. Spines on fins and gill covers cut."
+}

@@ -1,0 +1,46 @@
+{
+  "id": "brownTrout",
+  "summary": "The river and lake form of Salmo trutta, the same species as sea trout. A wary, hard-fighting trout prized by fly and lure anglers in cool, clean water.",
+  "identify": "Golden brown to olive back, buttery flanks with black and red spots, often haloed pale. Square or slightly forked tail with few or no spots. Adipose fin often orange tinged. Same species as the silvery sea trout.",
+  "lookAlikes": [
+    {
+      "id": "seaTrout",
+      "tell": "Same species. Sea trout are silvery with fewer, x-shaped spots after time at sea; brown trout stay golden and red spotted."
+    },
+    {
+      "id": "rainbowTrout",
+      "tell": "Rainbows have a pink lateral band and many small spots across the tail; browns lack the band and have a near spotless tail."
+    },
+    {
+      "id": "atlanticSalmon",
+      "tell": "Salmon have a forked tail, a slim tail wrist and a jaw ending below the eye; in trout the jaw reaches past the eye."
+    }
+  ],
+  "where": "Holds near cover: undercut banks, boulders, weed beds and the tails of pools. In rivers look at seams between fast and slow water. In lakes it patrols margins and drop offs, going deeper in summer heat.",
+  "when": "Spawns in autumn and early winter on clean gravel. Most active in water around 8 to 16 C. Best spring and autumn; in summer fish dawn, dusk and night. Feeds hard during insect hatches and after rain colours the water.",
+  "baits": [
+    "Earthworm",
+    "Maggots",
+    "Caddis larvae",
+    "Small minnow",
+    "Grasshopper"
+  ],
+  "lures": [
+    "Inline spinner",
+    "Small spoon",
+    "Minnow plug",
+    "Dry fly",
+    "Nymph",
+    "Streamer"
+  ],
+  "tactics": "Cast upstream and let a nymph or dry fly drift naturally into seams and pool heads. In coloured water swing a spinner or streamer across and down past cover, then retrieve close to the bank.",
+  "lengthCm": {
+    "typical": [
+      25,
+      50
+    ],
+    "max": 140
+  },
+  "eating": "Good eating with pink to white flesh. Keep only small fish where allowed and release big wild fish, which are the breeding stock.",
+  "care": "Closed seasons, size limits and fly only or catch and release waters are common. Many waters need a licence plus a permit. Wet hands before handling."
+}

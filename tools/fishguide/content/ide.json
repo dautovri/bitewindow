@@ -1,0 +1,40 @@
+{
+  "id": "ide",
+  "summary": "A shoaling member of the carp family found in larger European rivers and lakes. Also bred as the golden orfe. Takes baits, lures and flies.",
+  "identify": "Thick-set body, silver to brassy, darker back. Head small compared with the chub. Fins pinkish to reddish. Eye yellowish. Anal fin edge slightly concave. Scales smaller than a chub's.",
+  "lookAlikes": [
+    {
+      "id": "chub",
+      "tell": "Chub have a broad head, larger scales and a convex anal fin; ide have a smaller head and a slightly concave anal fin."
+    },
+    {
+      "id": "roach",
+      "tell": "Roach have a red eye, a smaller deeper body and larger scales; ide have a yellow eye and longer body."
+    }
+  ],
+  "where": "Large lowland rivers, backwaters, canals and lakes, also brackish parts of the Baltic. Holds near weed, bridges and depth changes, often in mid water. Moves upstream to gravel in spring.",
+  "when": "Spawns early in spring on gravel or flooded vegetation, often while the water is still cold. Feeds from spring to autumn, often near the surface on insects. Evening is usually best.",
+  "baits": [
+    "Maggots",
+    "Casters",
+    "Bread",
+    "Worms",
+    "Sweetcorn"
+  ],
+  "lures": [
+    "Small spinner",
+    "Small spoon",
+    "Nymph",
+    "Dry fly"
+  ],
+  "tactics": "Fish a float with maggots or worm over loose feed in steady water. In summer cast small spinners or dry flies to fish rising near the surface.",
+  "lengthCm": {
+    "typical": [
+      30,
+      50
+    ],
+    "max": 100
+  },
+  "eating": "Edible but bony. Usually released.",
+  "care": "Spring closed seasons apply in many regions. Rules on moving fish apply, especially for ornamental golden orfe in some countries."
+}

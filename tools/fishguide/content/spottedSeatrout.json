@@ -1,0 +1,37 @@
+{
+  "id": "spottedSeatrout",
+  "summary": "A silver, spotted member of the drum family in Gulf and southeast US estuaries, also called speckled trout. One of the most popular inshore fish for lure and bait anglers.",
+  "identify": "Elongated silver body with a dark grey-green back and many round black spots on the back, dorsal fins and tail. Mouth orange inside, with one or two prominent fangs at the tip of the upper jaw. Two dorsal fins.",
+  "lookAlikes": [
+    {
+      "id": "redDrum",
+      "tell": "Red drum is bronze with one or more black eyespots at the tail base and no spots on the back; seatrout is silver with many spots."
+    }
+  ],
+  "where": "Shallow grass flats, sand potholes, oyster bars and marsh edges, usually 1 to 3 m. Moves to deeper channels, canals and holes in cold weather or summer heat.",
+  "when": "Spawns at night from spring through summer. Feeds most at dawn, dusk and on moving tides. Best months vary by region; cold fronts in winter push fish into deep, warmer water.",
+  "baits": [
+    "Live shrimp",
+    "Finger mullet",
+    "Pinfish",
+    "Croaker",
+    "Menhaden"
+  ],
+  "lures": [
+    "Soft plastic paddle tail",
+    "Popping cork rig",
+    "Walk-the-dog topwater",
+    "Suspending twitchbait",
+    "Gold spoon"
+  ],
+  "tactics": "Drift grass flats with a live shrimp or soft plastic under a popping cork, popping it every few seconds. At first light, work a walking topwater over shallow grass and potholes.",
+  "lengthCm": {
+    "typical": [
+      35,
+      55
+    ],
+    "max": 100
+  },
+  "eating": "Mild, soft white flesh. Ice quickly and eat fresh, as it does not freeze well.",
+  "care": "Soft mouth tears easily, so use a light drag and a net. Size, bag and slot limits are common; handle large fish gently."
+}

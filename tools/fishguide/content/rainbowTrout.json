@@ -1,0 +1,43 @@
+{
+  "id": "rainbowTrout",
+  "summary": "A native of western North America, stocked widely in Europe and Australia. Fights hard, jumps, and takes baits, lures and flies.",
+  "identify": "Streamlined, silvery to olive body with a pink or red band along the side. Small black spots over the back, dorsal fin and the whole tail. Small adipose fin. Mouth ends near the rear of the eye.",
+  "lookAlikes": [
+    {
+      "id": "brownTrout",
+      "tell": "Brown trout has red or orange spots with pale halos and few spots on the tail; rainbow has a pink band and spotted tail."
+    },
+    {
+      "id": "cohoSalmon",
+      "tell": "Coho has white gums in a dark mouth and spots only on the upper tail lobe; rainbow has a pale mouth and a fully spotted tail."
+    }
+  ],
+  "where": "Cool rivers, streams, lakes and reservoirs. In rivers, riffles, the heads of pools and current seams. In lakes, inflows, points and the cooler depths in summer. Stocked fish often cruise near the surface.",
+  "when": "Wild fish spawn in late winter to spring in gravel streams (in Australia that is roughly June to October). Best when water is about 10 to 18 C. Feeds at dawn, dusk and during insect hatches; avoids warm water.",
+  "baits": [
+    "Worms",
+    "Maggots",
+    "Salmon eggs",
+    "Corn",
+    "Dough bait",
+    "Mealworms"
+  ],
+  "lures": [
+    "Small spinners",
+    "Spoons",
+    "Nymphs",
+    "Dry flies",
+    "Woolly buggers",
+    "Small minnow lures"
+  ],
+  "tactics": "In rivers, drift a nymph or a worm naturally through riffles and seams. In lakes, cast and slowly retrieve a small spinner or spoon, or suspend bait under a float near inflows.",
+  "lengthCm": {
+    "typical": [
+      25,
+      50
+    ],
+    "max": 120
+  },
+  "eating": "Very good eating, pink to white flesh. Keep cold and eat fresh. Wild fish in some waters are catch and release only.",
+  "care": "Closed seasons, gear rules and catch-and-release waters are common for trout. Wet your hands before handling and keep fish in the water when releasing."
+}

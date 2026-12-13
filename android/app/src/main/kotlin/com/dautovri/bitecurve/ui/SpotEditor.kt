@@ -165,7 +165,7 @@ private fun SpotEditor(spot: Spot) {
             }
             Hairline()
             EditorRow(stringResource(R.string.target_species)) {
-                MenuPicker(stringResource(R.string.target_species), spot.species.label(context), Species.choices(spot.water).map { it to it.label(context) }) { picked ->
+                MenuPicker(stringResource(R.string.target_species), spot.species.label(context), speciesChoices(context, spot.water, com.dautovri.bitecurve.core.FishRegion.of(spot.latitude, spot.longitude), spot.species)) { picked ->
                     app.store.updateSpot(spot.id) { it.copy(speciesRaw = picked.raw) }
                 }
             }

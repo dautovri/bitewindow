@@ -1,0 +1,30 @@
+{
+  "id": "atlanticMackerel",
+  "summary": "A fast, shoaling fish of the North Atlantic. Arrives inshore in summer and is caught in numbers on feathers and small lures, for food and bait.",
+  "identify": "Torpedo-shaped body. Iridescent blue-green back with dark wavy bars, silver-white belly. Two well-separated dorsal fins and a row of small finlets toward the deeply forked tail.",
+  "lookAlikes": [],
+  "where": "Open coast, piers, harbour walls, rock marks and boats. Chases small fish in mid-water and at the surface. Comes inshore with warm water and moves into deeper water for winter.",
+  "when": "Inshore mainly from late spring to early autumn in the North Atlantic. Spawns in spring and early summer. Best at dawn, dusk and on a flooding tide, often where diving birds show bait fish.",
+  "baits": [
+    "Mackerel strip",
+    "Sandeel",
+    "Fish strip under float",
+    "Ragworm"
+  ],
+  "lures": [
+    "Feathers",
+    "Small metal spinners",
+    "Sabiki rigs",
+    "Small metal jigs"
+  ],
+  "tactics": "Cast a string of feathers or a small metal lure from a pier or boat, let it sink, then retrieve fast with lifts. Once one fish comes in, the shoal is usually close.",
+  "lengthCm": {
+    "typical": [
+      25,
+      40
+    ],
+    "max": 60
+  },
+  "eating": "Rich, oily and very good fresh. Spoils fast: keep cool and eat or freeze the same day.",
+  "care": "Take only what you will use. Some areas have bag limits for mackerel."
+}

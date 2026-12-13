@@ -1,0 +1,40 @@
+{
+  "id": "asp",
+  "summary": "A fast, predatory member of the carp family from central and eastern Europe. Hunts small fish at the surface and is a thrilling lure target in big rivers.",
+  "identify": "Long, streamlined silver body with a dark back. Very large mouth that reaches below the eye, with a protruding lower jaw that fits a notch in the upper. No teeth in the jaws. Grey dorsal and tail fins.",
+  "lookAlikes": [
+    {
+      "id": "chub",
+      "tell": "Chub have a round, blunt head and smaller mouth; asp have a long, wide mouth and an undershot lower jaw."
+    },
+    {
+      "id": "ide",
+      "tell": "Ide have a small mouth and deeper body; asp are slim with a mouth reaching back to the eye."
+    }
+  ],
+  "where": "Large rivers, reservoirs and lakes with open water. Hunts near weirs, groyne tips, river mouths and current breaks. Often chases bait fish at the surface, leaving visible splashes.",
+  "when": "Spawns early in spring on gravel in current. Best from late spring to autumn. Surface feeding is strongest at dawn and dusk and on warm summer days. Quieter in winter, feeding deeper.",
+  "baits": [
+    "Small bait fish",
+    "Bleak",
+    "Large insects"
+  ],
+  "lures": [
+    "Casting jig",
+    "Slim spoon",
+    "Surface stickbait",
+    "Pencil popper",
+    "Small minnow plug",
+    "Streamer"
+  ],
+  "tactics": "Watch for surface attacks, then cast a long way past them with a slim, heavy lure and retrieve fast. Near weirs, cast across the current and retrieve quickly near the top.",
+  "lengthCm": {
+    "typical": [
+      50,
+      70
+    ],
+    "max": 120
+  },
+  "eating": "Edible but with many fine bones. Mostly released.",
+  "care": "Protected or under closed seasons in parts of its range. Check local rules."
+}

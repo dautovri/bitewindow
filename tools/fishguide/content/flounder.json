@@ -1,0 +1,35 @@
+{
+  "id": "flounder",
+  "summary": "A small flatfish of European coasts that also swims up into fresh water. Caught from beaches, estuaries and rivers, often in winter.",
+  "identify": "Flat oval fish, eyes usually on the right side. Brown to greenish upper side, sometimes with dull orange spots. Rough, prickly scales along the lateral line and fin bases. White underside.",
+  "lookAlikes": [
+    {
+      "id": "plaice",
+      "tell": "Plaice has bright orange spots, smooth skin and bony knobs behind the eyes; flounder is rough along the fin bases."
+    }
+  ],
+  "where": "Muddy and sandy estuaries, harbours, tidal rivers and sheltered beaches. Moves up channels and creeks on the flood tide to feed on mud flats. Can travel far up rivers into fresh water.",
+  "when": "Best in estuaries from late summer to winter. Moves to sea to spawn in late winter to spring. Feeds on the flood tide and through the first part of the ebb, day and night.",
+  "baits": [
+    "Ragworm",
+    "Peeler crab",
+    "Lugworm",
+    "Mussel",
+    "Shrimp"
+  ],
+  "lures": [
+    "Flounder spoons with bait",
+    "Small soft plastic worms",
+    "Bead attractor rigs"
+  ],
+  "tactics": "Fish ragworm or peeler crab on a two-hook flapper rig in estuary channels on the flood tide. Small bright beads above the hook help. Retrieve slowly every few minutes to move the bait.",
+  "lengthCm": {
+    "typical": [
+      20,
+      35
+    ],
+    "max": 60
+  },
+  "eating": "Fair to good eating, best fresh from clean water. Fillet or cook whole.",
+  "care": "Minimum landing sizes apply in some areas."
+}

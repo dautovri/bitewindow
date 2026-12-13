@@ -1,0 +1,37 @@
+{
+  "id": "redDrum",
+  "summary": "A copper-coloured drum of US Atlantic and Gulf coasts. Feeds in shallow marsh and flats water, a favourite for sight fishing.",
+  "identify": "Long body, copper to bronze back fading to white belly. One or more black spots near the base of the tail. Down-turned mouth with no chin barbels. Square-edged tail.",
+  "lookAlikes": [
+    {
+      "id": "spottedSeatrout",
+      "tell": "Spotted seatrout has many small spots on the back and fins and two big fangs; red drum has a few spots near the tail."
+    }
+  ],
+  "where": "Shallow flats, marsh edges, oyster bars, creek mouths, docks and surf. Smaller fish in estuaries and marshes, often tailing in shallow water. Big breeders hold in surf and near inlets.",
+  "when": "Present year round in much of its range. Large fish spawn in late summer to autumn near inlets and passes. Best on moving tides; flood tides push fish onto flats. Feeds day and night.",
+  "baits": [
+    "Shrimp",
+    "Mullet chunks",
+    "Crab",
+    "Menhaden",
+    "Cut bait"
+  ],
+  "lures": [
+    "Gold spoons",
+    "Soft plastic paddletails",
+    "Jigs",
+    "Topwater walkers",
+    "Crab and shrimp flies"
+  ],
+  "tactics": "Sight cast a gold spoon or soft plastic ahead of tailing fish on the flats. In surf and passes, fish cut mullet or crab on the bottom with a circle hook.",
+  "lengthCm": {
+    "typical": [
+      45,
+      90
+    ],
+    "max": 155
+  },
+  "eating": "Mid-size fish are very good; large bull reds are coarse and usually released.",
+  "care": "Slot limits and bag limits are common; large breeding fish usually must be released. Use circle hooks with bait."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "plaice",
+  "summary": "A right-eyed flatfish of European sand and gravel bottoms, easily known by its orange spots. Popular with boat and beach anglers for its eating quality.",
+  "identify": "Flat, oval body lying on its left side with both eyes on the right. Upper side brown with bright orange to red spots, underside white. Smooth skin, a row of 4 to 7 bony knobs behind the eyes, small mouth.",
+  "lookAlikes": [
+    {
+      "id": "flounder",
+      "tell": "Flounder has rough prickly skin along the fin bases and lateral line and dull spots; plaice is smooth with bright orange spots."
+    }
+  ],
+  "where": "Sand, fine gravel and mussel beds from shallow bays to about 50 m. Often found along banks and sand ridges where the tide washes food out, and around shellfish beds in spring.",
+  "when": "Spawns offshore in winter and early spring. Moves inshore to feed from spring through autumn, often thin after spawning and in best condition from mid-summer. Feeds mainly in daylight on a moving tide.",
+  "baits": [
+    "Ragworm",
+    "Lugworm",
+    "Peeler crab",
+    "Mussel",
+    "Razor clam",
+    "Squid strip"
+  ],
+  "lures": [
+    "Flatfish spoon ahead of bait",
+    "Coloured beads and sequins",
+    "Small baited spinner"
+  ],
+  "tactics": "Drift or anchor over sand with a long trace, adding coloured beads or a spoon above a baited hook. Let the lead bounce slowly along the bottom and give bites time before lifting into the fish.",
+  "lengthCm": {
+    "typical": [
+      25,
+      40
+    ],
+    "max": 100
+  },
+  "eating": "Excellent sweet white flesh. Eat fresh; fillet both sides or cook whole on the bone.",
+  "care": "Minimum landing sizes apply in many areas. Return small fish quickly and wet your hands before handling."
+}

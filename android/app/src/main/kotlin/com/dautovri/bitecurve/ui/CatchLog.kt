@@ -453,7 +453,8 @@ private fun CatchEditor(trip: Trip, spot: Spot?, existing: CatchDetail?, onDismi
 
                     // Species
                     Box {
-                        val choices = Species.entries.filter { spot == null || it.livesIn(spot.water) }.sortedBy { it.label(context) }
+                        val choices = if (spot == null) Species.entries.filter { it != Species.GENERAL }.sortedBy { it.label(context) }
+                            else speciesChoices(context, spot.water, com.dautovri.bitecurve.core.FishRegion.of(spot.latitude, spot.longitude), Species.fromRaw(species)).map { it.first }.filter { it != Species.GENERAL }
                         OutlinedTextField(
                             species?.let { Species.fromRaw(it)?.label(context) } ?: stringResource(R.string.catch_not_set), {},
                             Modifier.fillMaxWidth(), readOnly = true, label = { Text(stringResource(R.string.catch_species)) },

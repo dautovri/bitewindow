@@ -1,0 +1,31 @@
+{
+  "id": "mahiMahi",
+  "summary": "A fast-growing, brightly coloured blue-water fish found in warm seas worldwide, also called dolphinfish or dorado. Great sport and excellent eating.",
+  "identify": "Long body tapering to a forked tail, with a dorsal fin running nearly the full length of the back. Vivid green, blue and gold in life, fading after death. Adult males have a steep, square forehead.",
+  "lookAlikes": [],
+  "where": "Offshore in warm blue water, along floating weed lines, debris, buoys and temperature breaks. Schools gather under anything floating.",
+  "when": "Off the US east coast and in the Gulf mostly late spring to summer; in the Mediterranean late summer to autumn; in Australia mainly summer, December to April (southern hemisphere). Feeds in daylight in warm water.",
+  "baits": [
+    "Ballyhoo",
+    "Squid",
+    "Cut fish chunk",
+    "Live pilchard"
+  ],
+  "lures": [
+    "Skirted trolling lure",
+    "Trolling feather",
+    "Popper",
+    "Bucktail jig",
+    "Baitfish fly"
+  ],
+  "tactics": "Troll small skirted lures or rigged ballyhoo along weed lines. Keep the first hooked fish in the water beside the boat, as the rest of the school often stays close; then cast baits or jigs to them.",
+  "lengthCm": {
+    "typical": [
+      60,
+      110
+    ],
+    "max": 210
+  },
+  "eating": "Excellent mild flesh. Chill right away: poorly chilled fish can cause scombroid poisoning.",
+  "care": "Fast-growing but popular; bag limits are common. Thrashing fish on deck can injure people, so control them quickly."
+}

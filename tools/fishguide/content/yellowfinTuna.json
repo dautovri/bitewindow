@@ -1,0 +1,31 @@
+{
+  "id": "yellowfinTuna",
+  "summary": "A powerful, warm-water tuna caught offshore in North America and Australia. Sought for long, deep fights and high-quality meat.",
+  "identify": "Torpedo-shaped body with dark metallic blue back and silver-white belly. Gold-yellow stripe along the side. Bright yellow finlets. Adults grow long, sickle-shaped yellow second dorsal and anal fins.",
+  "lookAlikes": [],
+  "where": "Offshore blue water over canyons, shelf edges, seamounts and temperature breaks, often under birds, around dolphins, floating objects and fish aggregating devices.",
+  "when": "In the Gulf of Mexico often year-round; off the northeastern US in summer and autumn; in south-eastern Australia often late autumn to winter (southern hemisphere). Most active at dawn and dusk.",
+  "baits": [
+    "Live pilchard or mackerel",
+    "Cut bait chunks",
+    "Squid",
+    "Flying fish"
+  ],
+  "lures": [
+    "Skirted trolling lure",
+    "Cedar plug",
+    "Stickbait",
+    "Popper",
+    "Metal jig"
+  ],
+  "tactics": "Troll skirted lures around working birds and temperature breaks. Or anchor or drift and feed a steady trail of cut chunks, sending a hooked chunk down the trail on a fluorocarbon leader.",
+  "lengthCm": {
+    "typical": [
+      70,
+      150
+    ],
+    "max": 240
+  },
+  "eating": "Excellent. Bleed, gut and ice immediately. Large tuna carry moderate mercury, so do not eat it every day.",
+  "care": "Bag and size limits apply in most waters. Long fights tire fish; revive any you release by holding them in the water with the boat moving slowly."
+}

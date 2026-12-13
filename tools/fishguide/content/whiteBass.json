@@ -1,0 +1,36 @@
+{
+  "id": "whiteBass",
+  "summary": "A small, schooling temperate bass of North American rivers and reservoirs. Often found in large numbers and caught fast when schools chase baitfish at the surface.",
+  "identify": "Silvery, deep and laterally flattened body with thin dark horizontal stripes, often faint or broken. Two dorsal fins, nearly separate. Small head with a slightly projecting lower jaw.",
+  "lookAlikes": [
+    {
+      "id": "stripedBass",
+      "tell": "Stripers are longer and slimmer with bold, unbroken stripes and two tooth patches on the tongue; white bass have one patch."
+    }
+  ],
+  "where": "Open water of reservoirs and large rivers near points, flats and channel edges. In spring it gathers below dams and in tributaries. In summer it follows schools of shad and can be seen breaking the surface.",
+  "when": "Spawns in spring in tributaries and below dams when water reaches around 12 to 18 C. Summer and early autumn bring surface feeding at dawn and dusk. Schools stay on the move, so watch for birds and boils.",
+  "baits": [
+    "Live minnow",
+    "Shad",
+    "Small crayfish",
+    "Cut bait"
+  ],
+  "lures": [
+    "Small spoon",
+    "Inline spinner",
+    "Grub on jig head",
+    "Topwater popper",
+    "Blade bait"
+  ],
+  "tactics": "When fish break the surface, cast a small spoon or jig into the boil and retrieve fast. In spring, fish jigs or minnows in current below dams and in feeder creeks.",
+  "lengthCm": {
+    "typical": [
+      25,
+      38
+    ],
+    "max": 45
+  },
+  "eating": "Good to eat when fresh. Remove the dark red line along the fillet for a milder taste. Usually plentiful.",
+  "care": "Often has generous limits, but some waters set rules where white bass and hybrids or striped bass mix. Spines on the dorsal fin are sharp."
+}

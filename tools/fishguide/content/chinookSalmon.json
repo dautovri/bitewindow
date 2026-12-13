@@ -1,0 +1,40 @@
+{
+  "id": "chinookSalmon",
+  "summary": "The largest Pacific salmon, also called king salmon. Anadromous, with stocked freshwater populations in places such as the Great Lakes. Targeted for its size and power.",
+  "identify": "Blue-green back, silver sides, black spots on back and on both lobes of the tail. Black gums at the base of the teeth. Spawning fish turn dark, reddish or olive. Large, robust body.",
+  "lookAlikes": [
+    {
+      "id": "cohoSalmon",
+      "tell": "Chinook have black gums and spots on both tail lobes; coho have white gums and spots only on the upper tail lobe."
+    },
+    {
+      "id": "rainbowTrout",
+      "tell": "Sea-run rainbows (steelhead) have a white mouth, fewer anal fin rays and a pink band; chinook mouths are black inside."
+    }
+  ],
+  "where": "At sea along current edges, headlands and baitfish schools, often deep. In big lakes it follows cold water and bait, deep in summer. In rivers it holds in deep pools and runs during its spawning migration.",
+  "when": "Runs enter rivers from spring to autumn depending on the stock, and spawn in late summer to autumn, then die. Lake fish stage near river mouths in late summer. Best at dawn and on overcast days.",
+  "baits": [
+    "Cured salmon roe",
+    "Herring",
+    "Anchovy",
+    "Sardine strips"
+  ],
+  "lures": [
+    "Trolling spoon",
+    "Flasher and hoochie",
+    "Plug",
+    "Large spinner",
+    "Drift bobber"
+  ],
+  "tactics": "Troll a flasher with a hoochie or cut herring at the depth where bait shows on the sonar. In rivers, back-troll plugs or drift roe through deep holding water.",
+  "lengthCm": {
+    "typical": [
+      70,
+      100
+    ],
+    "max": 150
+  },
+  "eating": "Excellent rich flesh. Bleed and ice fish quickly. Some lakes have consumption advisories for large fish.",
+  "care": "Some runs are threatened, so seasons, retention rules and gear limits change often and can close at short notice. Check current rules before each trip."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "bluegill",
+  "summary": "A small sunfish found in almost every North American pond and lake. Easy to catch and great for beginners and fly anglers.",
+  "identify": "Round, flat body, olive to blue-purple with faint vertical bars. Black ear flap at the gill cover and a dark spot at the rear of the soft dorsal fin. Very small mouth. Breeding males have orange breasts.",
+  "lookAlikes": [
+    {
+      "id": "blackCrappie",
+      "tell": "Crappie has black speckles, a large mouth and a long anal fin; bluegill has a tiny mouth and dark ear flap."
+    }
+  ],
+  "where": "Ponds, lakes and slow rivers. Shallow weeds, docks, lily pads and fallen trees. Spawning colonies make round nests on sand or gravel in shallow water. Bigger fish deeper in summer.",
+  "when": "Spawns from late spring through summer in water over about 20 C, often in waves. Most active in warm months during the day. Slows in cold water but bites through the ice.",
+  "baits": [
+    "Worms",
+    "Crickets",
+    "Waxworms",
+    "Mealworms",
+    "Bread"
+  ],
+  "lures": [
+    "Small jigs",
+    "Small poppers",
+    "Nymphs",
+    "Small spinners",
+    "Tiny soft plastics"
+  ],
+  "tactics": "Suspend a piece of worm under a small float near docks or weed edges. On a fly rod, fish a small popper or rubber-legged nymph over spawning beds.",
+  "lengthCm": {
+    "typical": [
+      12,
+      22
+    ],
+    "max": 41
+  },
+  "eating": "Sweet white meat, good fried whole or as small fillets.",
+  "care": "Harvest of panfish is usually allowed but often limited. Keep stunted ponds balanced by keeping smaller fish."
+}

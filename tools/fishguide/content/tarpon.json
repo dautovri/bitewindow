@@ -1,0 +1,31 @@
+{
+  "id": "tarpon",
+  "summary": "A giant silver gamefish of warm Atlantic and Gulf coasts, known as the silver king. Sought for its spectacular jumps and long fights, almost always as catch and release.",
+  "identify": "Large, deep silver body covered in very large, plate-like scales. Upturned mouth with a bony jaw that juts out. Single dorsal fin with a long trailing last ray. Deeply forked tail. Often rolls at the surface to gulp air.",
+  "lookAlikes": [],
+  "where": "Inlets, passes, bridges, beaches, mangrove backcountry and rivers. Juveniles live in brackish canals and ponds. Large fish follow beaches and travel through passes on the tide.",
+  "when": "In Florida the main migration runs from spring to mid-summer, with spawning offshore in summer. Needs warm water and goes quiet in cold spells. Bites best at dawn, dusk, at night and on strong tides.",
+  "baits": [
+    "Live crab",
+    "Mullet",
+    "Pinfish",
+    "Threadfin herring",
+    "Live shrimp"
+  ],
+  "lures": [
+    "Tarpon fly",
+    "Large soft swimbait",
+    "Bucktail jig",
+    "Swimming plug"
+  ],
+  "tactics": "Drift a live crab on a circle hook with the outgoing tide through a pass. On beaches, sight fish rolling fish with a fly. Lower the rod tip toward the fish when it jumps to avoid breaking off.",
+  "lengthCm": {
+    "typical": [
+      100,
+      180
+    ],
+    "max": 250
+  },
+  "eating": "Not eaten; bony and poor table fish. Release all fish.",
+  "care": "Catch and release is the norm and keeping fish is restricted in many areas. Keep large fish in the water for photos and revive them before release."
+}

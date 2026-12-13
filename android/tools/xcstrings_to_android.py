@@ -33,11 +33,23 @@ DROP_SENTENCE_WITH = "iPhone"
 ANDROID_ONLY = {"app_name": "BiteCurve", "bitecurve_pro": "BiteCurve Pro"}
 
 
+# Java and Kotlin keywords: not valid as R field names.
+RESERVED = {"abstract", "assert", "boolean", "break", "byte", "case", "catch", "char", "class", "const",
+            "continue", "default", "do", "double", "else", "enum", "extends", "final", "finally", "float",
+            "for", "goto", "if", "implements", "import", "instanceof", "int", "interface", "long", "native",
+            "new", "package", "private", "protected", "public", "return", "short", "static", "strictfp",
+            "super", "switch", "synchronized", "this", "throw", "throws", "transient", "try", "void",
+            "volatile", "while", "true", "false", "null", "fun", "val", "var", "object", "is", "in", "as",
+            "when", "typealias", "typeof"}
+
+
 def name_for(key, taken):
     slug = re.sub(r"%(\d+\$)?(@|lld|d)", "x", key.lower())
     slug = re.sub(r"[^a-z0-9]+", "_", slug).strip("_")[:48].strip("_")
     if not slug or slug[0].isdigit():
         slug = "s_" + slug
+    if slug in RESERVED:
+        slug += "_"  # R.string.native would not compile
     base, n = slug, 2
     while slug in taken:
         slug = f"{base}_{n}"

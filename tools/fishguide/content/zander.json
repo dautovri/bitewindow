@@ -1,0 +1,40 @@
+{
+  "id": "zander",
+  "summary": "A large European predator related to perch and the walleye. Feeds in low light with its big eyes, and is targeted for its fight and excellent white flesh.",
+  "identify": "Long, slim body, grey-green back, silvery sides with darker vertical bars. Two separate dorsal fins, the first spiny, with rows of dark spots. Large glassy eyes. Prominent fang-like teeth.",
+  "lookAlikes": [
+    {
+      "id": "walleye",
+      "tell": "Walleye have a white tip on the lower tail lobe and a dark blotch at the back of the first dorsal; zander lack both."
+    },
+    {
+      "id": "europeanPerch",
+      "tell": "Perch are deep bodied with bold dark bars, red lower fins and no fangs; zander are slim with large canine teeth."
+    }
+  ],
+  "where": "Turbid lakes, slow rivers, canals and reservoirs. Hangs near bottom structure: drop offs, channel edges, bridge pillars, harbour walls and snags. Moves shallower in low light and coloured water.",
+  "when": "Spawns in spring when water reaches about 10 to 14 C, and males guard nests. Best from late summer through autumn and winter. Feeds most at dusk, dawn, at night and on overcast days or in coloured water.",
+  "baits": [
+    "Small deadbait fish",
+    "Live roach",
+    "Fish strip",
+    "Lobworm"
+  ],
+  "lures": [
+    "Soft shad on jig head",
+    "Drop shot worm",
+    "Slim crankbait",
+    "Blade bait",
+    "Vertical jig"
+  ],
+  "tactics": "Bounce a soft shad along the bottom with short lifts, keeping in contact on the drop. From a boat, vertical jig over edges. Static deadbaits on light rigs work at dusk because zander drop baits with resistance.",
+  "lengthCm": {
+    "typical": [
+      40,
+      70
+    ],
+    "max": 120
+  },
+  "eating": "Excellent firm white flesh with few bones. Take only what you need and return big breeding fish.",
+  "care": "Closed seasons in spring and size limits are common in mainland Europe. In parts of Britain it is non-native and rules on returning or moving it differ. Mind the teeth and dorsal spines."
+}

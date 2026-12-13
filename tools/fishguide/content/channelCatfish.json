@@ -1,0 +1,40 @@
+{
+  "id": "channelCatfish",
+  "summary": "The most widespread catfish in North America, in rivers, lakes and ponds. Strong fighter and good to eat.",
+  "identify": "Smooth scaleless body, grey to olive with a pale belly. Young and mid-size fish have scattered dark spots. Deeply forked tail. Rounded anal fin. Eight barbels around the mouth.",
+  "lookAlikes": [
+    {
+      "id": "blueCatfish",
+      "tell": "Blue catfish has no spots and a straight-edged anal fin; channel cat's anal fin is rounded."
+    },
+    {
+      "id": "flatheadCatfish",
+      "tell": "Flathead has a flat head, a protruding lower jaw and a square tail; channel cat has a forked tail."
+    }
+  ],
+  "where": "Rivers, reservoirs, lakes and ponds. Holes, channel edges, undercut banks, logjams and riprap. In rivers, deep pools and the downstream side of current breaks.",
+  "when": "Spawns in late spring to early summer in warm water, using cavities. Best in warm months. Feeds most at dusk and night and after rain raises and colours the water.",
+  "baits": [
+    "Chicken liver",
+    "Cut shad",
+    "Nightcrawlers",
+    "Stink bait",
+    "Shrimp",
+    "Dough bait"
+  ],
+  "lures": [
+    "Jigs tipped with bait",
+    "Small crankbaits",
+    "Small spoons"
+  ],
+  "tactics": "Fish cut bait or liver on a sliding sinker rig on the bottom of holes and channel edges at night. Use a circle hook and let the rod load before reeling.",
+  "lengthCm": {
+    "typical": [
+      40,
+      70
+    ],
+    "max": 132
+  },
+  "eating": "Very good eating, especially smaller fish from clean water. Skin before cooking.",
+  "care": "Sharp spines on the dorsal and pectoral fins can cause painful wounds. Hold behind the pectorals."
+}

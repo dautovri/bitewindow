@@ -1,0 +1,32 @@
+{
+  "id": "bluefish",
+  "summary": "A fast, toothy schooling predator found worldwide, called tailor in Australia. Known for violent surface blitzes and hard fights on lures and bait from beaches and boats.",
+  "identify": "Streamlined body with blue-green back and silver sides. Large mouth with a projecting lower jaw and rows of razor-sharp teeth. Two dorsal fins, forked tail, and a dark blotch at the base of the pectoral fin.",
+  "lookAlikes": [],
+  "where": "Surf beaches, inlets, river mouths, headlands, piers and open water, wherever schools of baitfish gather. Moves along coasts in large schools, often chasing bait into the shallows.",
+  "when": "In the northeastern US the season runs from late spring to autumn; in the Mediterranean mostly summer to autumn. In eastern Australia tailor run from autumn into winter (southern hemisphere). Feeds hardest at dawn and dusk.",
+  "baits": [
+    "Menhaden or bunker",
+    "Mullet",
+    "Pilchard on ganged hooks",
+    "Squid",
+    "Sandeel"
+  ],
+  "lures": [
+    "Metal slug or spoon",
+    "Popper",
+    "Diving plug",
+    "Soft plastic on heavy jig",
+    "Wire-leader spinner"
+  ],
+  "tactics": "Cast metal slugs or poppers into feeding schools at first light and wind fast. In Australian surf, cast a pilchard on ganged hooks into gutters. Use a short wire or heavy leader to stop bite-offs.",
+  "lengthCm": {
+    "typical": [
+      35,
+      70
+    ],
+    "max": 130
+  },
+  "eating": "Oily and strongly flavoured; bleed and ice at once and eat fresh. Some areas issue consumption advice for large fish.",
+  "care": "Teeth cause deep cuts: unhook with long pliers and keep fingers clear of the mouth. Size and bag limits are common."
+}

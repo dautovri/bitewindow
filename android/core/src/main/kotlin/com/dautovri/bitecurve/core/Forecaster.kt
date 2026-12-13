@@ -214,8 +214,9 @@ object Forecaster {
         val baseSolunarWeight = Weights.prior(context.water, context.species).solunar
         val solunarZ = if (baseSolunarWeight > 0) c.solunar / baseSolunarWeight else 0.0
         val scored = ArrayList<Pair<SpeciesOutlook, Double>>()
+        val region = FishRegion.of(context.latitude, context.longitude)
         for (species in Species.entries) {
-            if (species == Species.GENERAL || !species.livesIn(context.water)) continue
+            if (species == Species.GENERAL || !species.livesIn(context.water, region)) continue
             val w = Weights.prior(context.water, species)
             val fit = Terms.thermal(waterTempC, species)
             val sc = c.copy(thermal = w.thermal * fit, solunar = w.solunar * solunarZ)

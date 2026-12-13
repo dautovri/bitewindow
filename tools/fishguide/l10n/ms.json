@@ -1,0 +1,1797 @@
+{
+ "species": {
+  "largemouthBass": {
+   "name": "Largemouth bass",
+   "summary": "Ikan sukan air tawar paling popular di Amerika Utara, turut diperkenalkan ke beberapa bahagian Eropah. Menyambar umpan tiruan dengan kuat, berlindung rapat pada kawasan berlindung dan melawan dengan baik.",
+   "identify": "Belakang hijau hingga zaitun, perut pucat, jalur gelap terputus-putus di sepanjang sisi. Mulut besar: rahang atas melepasi hujung belakang mata. Takuk dalam hampir memisahkan sirip belakang berduri dan sirip belakang lembut.",
+   "where": "Tasik, kolam dan sungai arus perlahan yang hangat dan berumpai. Cari di tepi rumpai, daun teratai, pokok tumbang, jeti dan cerun curam. Cetek pada musim bunga, tepi lebih dalam dan teduhan pada pertengahan musim panas, kembali ke dataran cetek pada musim luruh.",
+   "when": "Bertelur pada musim bunga apabila air mencecah kira-kira 15 hingga 20 C, menjaga sarang di air cetek. Paling aktif pada bulan-bulan panas; waktu subuh, senja dan hari mendung paling baik pada musim panas. Menjadi perlahan di bawah kira-kira 10 C.",
+   "tactics": "Lontarkan soft plastic atau jig berbeban ke celah-celah kawasan berlindung dan biarkan ia jatuh, sambil memerhati tali untuk sebarang kedutan. Pada cahaya malap, tarik umpan tiruan permukaan perlahan-lahan di atas hamparan rumpai dengan jeda.",
+   "eating": "Isi putih lembut yang sedap daripada ikan yang lebih kecil. Bass yang lebih besar lebih baik dilepaskan. Ikuti nasihat merkuri tempatan untuk ikan tasik.",
+   "care": "Sesetengah kawasan menyekat memancing atau menyimpan bass semasa musim bertelur. Di tempat ia diperkenalkan, peraturan tentang memindah atau melepaskannya mungkin terpakai.",
+   "baits": [
+    "Shiner hidup",
+    "Cacing nightcrawler",
+    "Udang kara air tawar",
+    "Katak",
+    "Sunfish kecil"
+   ],
+   "lures": [
+    "Cacing soft plastic",
+    "Spinnerbait",
+    "Crankbait",
+    "Katak permukaan",
+    "Jig",
+    "Popper"
+   ],
+   "lookAlikes": {
+    "smallmouthBass": "Smallmouth berwarna gangsa dengan palang menegak dan rahangnya berhenti di bawah mata; largemouth mempunyai jalur sisi dan rahang melepasi mata."
+   }
+  },
+  "walleye": {
+   "name": "Walleye",
+   "summary": "Perch besar Amerika Utara yang digemari kerana rasanya. Makan terutamanya pada cahaya malap, jadi memancing waktu petang dan malam membuahkan hasil.",
+   "identify": "Badan panjang dan bulat, zaitun hingga keemasan dengan belang gelap. Mata besar berkaca yang memantulkan cahaya. Gigi tajam. Tompok gelap di hujung belakang sirip belakang berduri dan hujung putih pada cuping bawah ekor.",
+   "where": "Tasik besar, takungan dan sungai. Terumbu kerikil dan batu, tanjung, tepi rumpai dan pemecah arus di bawah empangan. Cetek pada senja dan malam, lebih dalam pada hari terik dan pertengahan musim panas.",
+   "when": "Bertelur pada awal musim bunga sejurus ais cair di atas kerikil dan batu di air cetek atau sungai. Terbaik pada musim bunga dan luruh. Makan paling banyak pada subuh, senja, waktu malam dan hari berangin atau mendung apabila cahaya malap.",
+   "tactics": "Seret jig yang dihiasi minnow perlahan-lahan di dasar pada tanjung berbatu. Pada waktu petang, tarik dengan bot atau lontar crankbait yang berenang cetek di sepanjang tepi terumbu dan pantai yang ditiup angin.",
+   "eating": "Antara ikan air tawar paling sedap: isi tegap, putih dan lembut. Semak nasihat tempatan tentang merkuri pada ikan besar.",
+   "care": "Penutupan musim bertelur dan had saiz adalah perkara biasa. Awasi gigi tajam dan penutup insang semasa mencabut mata kail.",
+   "baits": [
+    "Cacing nightcrawler",
+    "Minnow hidup",
+    "Lintah",
+    "Hirisan umpan ikan"
+   ],
+   "lures": [
+    "Jig dan minnow",
+    "Jig dengan soft plastic",
+    "Crankbait",
+    "Blade bait",
+    "Spinner rig"
+   ],
+   "lookAlikes": {
+    "zander": "Zander ialah saudaranya di Eropah: tiada hujung putih pada cuping bawah ekor dan tiada tompok gelap di hujung belakang sirip belakang pertama.",
+    "yellowPerch": "Yellow perch lebih tinggi badannya dengan palang menegak jelas, mulut kecil dan tiada gigi taring."
+   }
+  },
+  "northernPike": {
+   "name": "Northern pike",
+   "summary": "Pemangsa berbadan panjang yang terdapat di seluruh utara Amerika Utara dan Eropah. Sambaran agresif dan saiznya menjadikannya sasaran utama pemancing umpan tiruan.",
+   "identify": "Badan panjang dengan sirip belakang terletak jauh ke belakang. Muncung seperti paruh itik penuh gigi tajam. Hijau hingga zaitun dengan baris tompok cerah berbentuk kacang. Pipi bersisik penuh, penutup insang bersisik hanya pada separuh atas.",
+   "where": "Teluk berumpai, tepi gelagah, bahagian sungai arus perlahan dan cerun curam di tasik. Pike kecil berada dalam rumpai; pike besar berpindah ke air yang lebih dalam dan sejuk pada musim panas dan meronda tepi berhampiran kawanan ikan umpan.",
+   "when": "Bertelur pada awal musim bunga di kawasan cetek yang banjir sejurus ais cair. Makan dengan baik dalam air sejuk, maka musim bunga, luruh dan sejuk adalah terbaik; pada musim panas memancing awal atau di tempat dalam. Aktif sepanjang hari, selalunya terbaik pada cahaya malap.",
+   "tactics": "Lontar spoon atau jerkbait di tepi rumpai dan atas puncak rumpai tenggelam, ubah kelajuan. Pada musim sejuk, pancing umpan ikan mati di dasar berhampiran cerun curam. Sentiasa gunakan pemimpin dawai atau yang berat.",
+   "eating": "Isi putih sedap dengan banyak tulang berbentuk Y; pike yang lebih kecil terbaik untuk dimakan. Lepaskan betina besar.",
+   "care": "Musim tutup pada musim bunga adalah biasa, terutamanya di Eropah. Gunakan pemimpin dawai, playar panjang dan jaring besar; cabut kail dengan cepat dan sokong badan ikan.",
+   "baits": [
+    "Roach atau herring mati",
+    "Smelt",
+    "Ikan umpan hidup",
+    "Sardin"
+   ],
+   "lures": [
+    "Spoon",
+    "Spinnerbait",
+    "Swimbait lembut besar",
+    "Jerkbait",
+    "Inline spinner",
+    "Streamer pike"
+   ],
+   "lookAlikes": {
+    "muskellunge": "Muskie mempunyai tanda gelap pada badan cerah dan tiada sisik pada pipi bawah; pike mempunyai tompok cerah pada badan gelap."
+   }
+  },
+  "rainbowTrout": {
+   "name": "Trout pelangi",
+   "summary": "Asalnya dari barat Amerika Utara, ditebar secara meluas di Eropah dan Australia. Melawan dengan kuat, melompat, dan menyambar umpan, umpan tiruan dan lalat.",
+   "identify": "Badan ramping, perak hingga zaitun dengan jalur merah jambu atau merah di sepanjang sisi. Tompok hitam kecil di belakang, sirip belakang dan seluruh ekor. Sirip adipos kecil. Mulut berakhir berhampiran hujung belakang mata.",
+   "where": "Sungai, anak sungai, tasik dan takungan yang sejuk. Di sungai, riak, kepala lubuk dan pertemuan arus. Di tasik, saluran masuk, tanjung dan kedalaman lebih sejuk pada musim panas. Ikan tebar sering meronda berhampiran permukaan.",
+   "when": "Ikan liar bertelur dari penghujung musim sejuk hingga musim bunga di anak sungai berkerikil (di Australia kira-kira Jun hingga Oktober). Terbaik apabila air kira-kira 10 hingga 18 C. Makan pada subuh, senja dan semasa serangga menetas; mengelak air panas.",
+   "tactics": "Di sungai, hanyutkan nimfa atau cacing secara semula jadi melalui riak dan pertemuan arus. Di tasik, lontar dan tarik perlahan spinner atau spoon kecil, atau gantung umpan di bawah pelampung berhampiran saluran masuk.",
+   "eating": "Sangat sedap, isi merah jambu hingga putih. Simpan sejuk dan makan segar. Ikan liar di sesetengah perairan hanya tangkap dan lepas.",
+   "care": "Musim tutup, peraturan peralatan dan perairan tangkap dan lepas adalah biasa untuk trout. Basahkan tangan sebelum memegang dan biarkan ikan dalam air semasa melepaskan.",
+   "baits": [
+    "Cacing",
+    "Ulat lalat",
+    "Telur salmon",
+    "Jagung",
+    "Umpan doh",
+    "Ulat mealworm"
+   ],
+   "lures": [
+    "Spinner kecil",
+    "Spoon",
+    "Nimfa",
+    "Lalat kering",
+    "Woolly bugger",
+    "Umpan minnow kecil"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Trout coklat mempunyai tompok merah atau jingga berlingkar pucat dan sedikit tompok pada ekor; trout pelangi mempunyai jalur merah jambu dan ekor bertompok.",
+    "cohoSalmon": "Coho mempunyai gusi putih dalam mulut gelap dan tompok hanya pada cuping atas ekor; trout pelangi mempunyai mulut pucat dan ekor bertompok sepenuhnya."
+   }
+  },
+  "crucianCarp": {
+   "name": "Kap crucian",
+   "summary": "Kap Eropah kecil berbadan tinggi di kolam dan tasik. Pemalu, menyambar dengan lembut dan menghargai peralatan pelampung ringan.",
+   "identify": "Badan sangat tinggi dan bulat, gangsa hingga keemasan. Tiada sesungut. Sirip belakang panjang dengan tepi cembung (melengkung ke luar). Sirip dan ekor bulat. Ikan muda sering menunjukkan tompok gelap di pangkal ekor.",
+   "where": "Kolam kecil yang tenang dan berumpai, lombong lama dan tepi tasik. Cari berhampiran daun teratai, rumpun gelagah dan dasar berlumpur lembut, biasanya di air kurang 2 m dalam.",
+   "when": "Bertelur dari penghujung musim bunga hingga awal musim panas dalam air hangat. Makan terbaik dari penghujung musim bunga hingga awal musim luruh, paling banyak pada subuh dan senja. Sangat senyap dalam air sejuk.",
+   "tactics": "Gunakan pelampung peka yang diberi pemberat supaya hanya hujung kecil kelihatan, tali halus dan mata kail kecil. Pancing di atas sedikit makanan longgar dekat teratai dan sentap pada celupan atau angkatan terkecil.",
+   "eating": "Boleh dimakan tetapi banyak tulang; kebanyakannya dilepaskan semula oleh pemancing.",
+   "care": "Crucian tulen semakin berkurangan di sesetengah kawasan, sebahagiannya kerana kacukan dengan ikan emas dan kap. Banyak tempat pancing meminta semua dilepaskan semula.",
+   "baits": [
+    "Ulat lalat",
+    "Jagung manis",
+    "Bread punch",
+    "Pelet kecil",
+    "Cacing",
+    "Caster"
+   ],
+   "lures": [
+    "Nimfa kecil",
+    "Lalat roti kecil",
+    "Lalat ulat kecil"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Kap biasa mempunyai empat sesungut di sekeliling mulut dan badan lebih panjang; crucian tiada sesungut.",
+    "commonBream": "Bream lebih pipih dengan sirip dubur panjang dan mulut tiub yang menonjol; crucian lebih bulat dengan sirip dubur pendek."
+   }
+  },
+  "commonCarp": {
+   "name": "Kap biasa",
+   "summary": "Pemakan dasar yang kuat dan berat, asal Eropah dan Asia, diperkenalkan ke Amerika Utara dan Australia. Disasarkan kerana saiz dan perlawanan yang panjang dan bertenaga.",
+   "identify": "Badan tebal, gangsa hingga keemasan, dengan sisik besar (kap cermin mempunyai sisik besar berselerak, kap kulit hampir tiada). Empat sesungut di mulut. Sirip belakang panjang dengan duri bergerigi di hadapan.",
+   "where": "Tasik, kolam, sungai arus perlahan dan terusan. Di sepanjang rumpun gelagah, daun teratai, pokok menjulur, tebing kerikil dan teluk berlumpur. Tepi hangat dan cetek pada musim bunga dan panas; kawasan lebih dalam pada musim sejuk.",
+   "when": "Bertelur dari penghujung musim bunga hingga awal musim panas di kawasan cetek berumpai apabila air sekitar 18 C. Makan paling banyak dari musim bunga hingga luruh, sering pada subuh, senja dan malam. Masih boleh dipancing pada musim sejuk tetapi lebih perlahan.",
+   "tactics": "Pancing boilie atau jagung dengan hair rig pada bolt rig di atas hamparan kecil umpan dan tunggu. Pada musim panas, intai tepi dan apungkan roti atau biskut anjing untuk ikan yang makan di permukaan.",
+   "eating": "Dimakan secara meluas di Eropah dan Asia; boleh berbau lumpur dari sesetengah perairan. Gunakan tilam berlapik dan berhati-hati semasa mencabut kail untuk ikan yang dilepaskan.",
+   "care": "Di Australia dan sebahagian Amerika Utara ia perosak dan selalunya tidak boleh dilepaskan hidup-hidup. Banyak tempat pancing Eropah memerlukan semua kap dilepaskan semula.",
+   "baits": [
+    "Boilie",
+    "Jagung manis",
+    "Roti",
+    "Pelet",
+    "Cacing",
+    "Tiger nut"
+   ],
+   "lures": [
+    "Lalat roti atau biskut anjing",
+    "Nimfa kecil",
+    "Lalat telur kap"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Crucian tiada sesungut dan badan lebih tinggi dan bulat; kap biasa mempunyai empat sesungut.",
+    "tench": "Tench berwarna hijau zaitun dengan sisik kecil, mata merah dan hanya dua sesungut kecil."
+   }
+  },
+  "europeanPerch": {
+   "name": "Perch",
+   "summary": "Perch belang di tasik dan sungai Eropah, turut diperkenalkan ke Australia sebagai redfin. Berani, mudah ditangkap dan sedap dimakan.",
+   "identify": "Belakang bongkok, badan kehijauan dengan lima hingga sembilan palang menegak gelap. Dua sirip belakang berasingan, yang pertama berduri dengan tompok gelap di hujung belakang. Sirip pelvis dan dubur jingga hingga merah. Sisik kasar.",
+   "where": "Tasik, sungai arus perlahan, terusan dan takungan. Sekitar hamparan rumpai, gelagah, jeti, tambatan bot, pokok tenggelam dan cerun curam. Perch kecil berkawan di air cetek; ikan lebih besar berada lebih dalam dan dekat struktur.",
+   "when": "Bertelur pada musim bunga, meletakkan untaian telur seperti reben pada rumpai dan dahan. Menyambar sepanjang tahun; musim luruh dan sejuk menghasilkan ikan terbesar. Paling aktif pada subuh, senja dan hari mendung.",
+   "tactics": "Drop-shot soft plastic kecil berhampiran jeti, bot dan cerun curam, dengan gerakan yang hampir tiada. Atau pancing dengan pelampung menggunakan cacing dekat tempat berlindung; perch sering berada di bawah bot yang ditambat.",
+   "eating": "Fillet putih tegap yang sangat sedap. Sirip berduri dan sisik keras; buang kulit atau fillet.",
+   "care": "Duri tajam pada sirip belakang dan penutup insang. Di sesetengah bahagian Australia redfin ialah perosak yang diisytiharkan dan tidak boleh dilepaskan hidup atau dipindahkan.",
+   "baits": [
+    "Cacing",
+    "Ulat lalat",
+    "Ikan hidup kecil",
+    "Udang",
+    "Caster"
+   ],
+   "lures": [
+    "Spinner kecil",
+    "Soft plastic drop-shot",
+    "Jig kecil",
+    "Crankbait kecil",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "yellowPerch": "Yellow perch sangat serupa tetapi sirip bawahnya kekuningan; ia hidup di Amerika Utara, bukan Eropah.",
+    "zander": "Zander lebih langsing dengan mata berkaca, gigi taring dan tanda samar; perch bongkok dengan palang jelas."
+   }
+  },
+  "commonBream": {
+   "name": "Bream",
+   "summary": "Ikan berkawan berbadan tinggi di tasik, terusan dan sungai arus perlahan Eropah. Ditangkap beramai-ramai dengan feeder dan pelampung, ikan utama pertandingan memancing.",
+   "identify": "Badan tinggi, nipis dan pipih, gangsa pada dewasa dan perak pada yang muda (skimmer). Sirip dubur panjang. Kepala kecil dengan mulut yang memanjang ke bawah seperti tiub. Sirip kelabu gelap. Sangat berlendir.",
+   "where": "Tasik besar, takungan, terusan dan sungai dalam arus perlahan. Makan di atas lumpur lembut di air terbuka, selalunya di bahagian tengah yang lebih dalam. Kawanan berkeliaran, jadi cari gelembung dan air berwarna.",
+   "when": "Bertelur dari penghujung musim bunga hingga awal musim panas di kawasan cetek berumpai. Terbaik dari penghujung musim bunga hingga luruh. Makan kuat pada senja, waktu malam dan hari hangat mendung dengan riak.",
+   "tactics": "Pancing feeder dengan cage atau method feeder di atas hamparan groundbait yang dipadatkan dengan ulat lalat dan jagung, lontar tepat ke tempat yang sama. Kawanan makan berselang-seli, jadi sentiasa tambah umpan.",
+   "eating": "Banyak tulang dan jarang dimakan di Eropah Barat; biasanya dilepaskan. Simpan dalam jaring luas hanya sebentar.",
+   "care": "Ikan coarse sungai di sesetengah negara mempunyai musim tutup pada musim bunga. Kendalikan dengan lembut; lendir tebalnya melindungi kulit.",
+   "baits": [
+    "Ulat lalat",
+    "Cacing",
+    "Jagung manis",
+    "Caster",
+    "Roti",
+    "Pelet"
+   ],
+   "lures": [
+    "Nimfa kecil",
+    "Lalat bloodworm",
+    "Lalat buzzer kecil"
+   ],
+   "lookAlikes": {
+    "roach": "Roach mempunyai mata merah, sirip dubur pendek dan badan lebih bulat; bream mempunyai sirip dubur panjang dan badan pipih berlendir.",
+    "crucianCarp": "Crucian mempunyai sirip belakang panjang dan sirip dubur pendek; bream mempunyai sirip belakang pendek dan sirip dubur panjang."
+   }
+  },
+  "europeanSeaBass": {
+   "name": "Siakap Eropah",
+   "summary": "Pemangsa perak yang kuat melawan di pantai Eropah. Memburu di ombak, batu dan muara, menyambar umpan tiruan dan umpan dekat pantai.",
+   "identify": "Badan perak ramping dengan belakang kelabu gelap dan perut putih. Dua sirip belakang berasingan, yang pertama dengan duri kuat. Duri tajam pada penutup insang. Sisik besar. Ikan muda mungkin menunjukkan tompok hitam.",
+   "where": "Pantai berombak, terumbu berbatu, dinding pelabuhan, muara dan kuala sungai. Memburu di air putih, sekitar batu dan di sepanjang garisan pasang. Kebanyakannya di air cetek dekat pantai pada bulan-bulan hangat.",
+   "when": "Dekat pantai terutamanya dari musim bunga hingga penghujung musim luruh, memuncak pada musim panas dan luruh. Bertelur di luar pesisir pada musim sejuk hingga awal musim bunga. Terbaik semasa air pasang naik, pada subuh, senja dan malam, serta di ombak selepas ribut.",
+   "tactics": "Pada waktu subuh, lontar minnow berenang cetek atau umpan permukaan di atas kawasan berbatu atau ke dalam ombak dan tarik dengan stabil. Atau pancing ketam peeler di dasar dalam alur muara semasa air pasang.",
+   "eating": "Sangat sedap, tegap dan putih. Awasi duri semasa mengendalikan dan memfillet.",
+   "care": "Peraturan ketat adalah biasa di UK dan EU: saiz minimum, had tangkapan dan tempoh tangkap dan lepas yang berubah dari tahun ke tahun. Duri pada sirip dan penutup insang boleh melukakan.",
+   "baits": [
+    "Ketam peeler",
+    "Ragworm",
+    "Sandeel",
+    "Sotong",
+    "Hirisan makerel",
+    "Lugworm"
+   ],
+   "lures": [
+    "Umpan permukaan",
+    "Sandeel soft plastic",
+    "Umpan minnow",
+    "Jig logam",
+    "Lalat Clouser"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticCod": {
+   "name": "Kod",
+   "summary": "Ikan besar air sejuk Atlantik Utara, dicari dari bot dan pantai. Terkenal kerana kualiti rasanya dan memancing musim sejuk.",
+   "identify": "Badan berat dengan tiga sirip belakang dan dua sirip dubur. Satu sesungut di bawah dagu. Rahang atas lebih panjang daripada rahang bawah. Coklat, hijau atau kemerahan dengan tompok berbintik dan garis sisi pucat yang melengkung.",
+   "where": "Dasar berbatu, bangkai kapal, terumbu dan beting pasir di luar pesisir; juga pantai curam, jeti dan pantai berbatu pada bulan-bulan sejuk. Ikan besar sering lebih dalam, dekat struktur dan di sepanjang dasar kerikil atau kerang.",
+   "when": "Memancing dari pantai terbaik pada penghujung musim luruh dan sejuk, terutamanya selepas ribut dan semasa pasang besar. Memancing dari bot di atas bangkai kapal berhasil hampir sepanjang tahun. Bertelur pada penghujung musim sejuk hingga musim bunga. Makan siang dan malam.",
+   "tactics": "Dari bot, jig pirk atau shad lembut dekat dasar di atas bangkai kapal dan terumbu. Dari pantai, pancing campuran lugworm dan sotong pada pulley rig di dasar kasar selepas angin dari laut.",
+   "eating": "Isi putih berkeping yang sangat sedap. Keluarkan darah dan sejukkan sebaik ditangkap. Stok telah susut di banyak kawasan, jadi ambil sekadar yang perlu.",
+   "care": "Stok kod berada di bawah tekanan di banyak wilayah; had saiz, had tangkapan dan penutupan adalah biasa dan kerap berubah.",
+   "baits": [
+    "Lugworm",
+    "Ketam peeler",
+    "Sotong",
+    "Kupang",
+    "Makerel",
+    "Kerang pisau"
+   ],
+   "lures": [
+    "Pirk",
+    "Shad soft plastic",
+    "Bulu atau muppet",
+    "Jig logam"
+   ],
+   "lookAlikes": {
+    "pollack": "Pollack mempunyai rahang bawah yang menonjol, garis sisi gelap melengkung dan tiada sesungut dagu.",
+    "saithe": "Saithe mempunyai garis sisi pucat yang lurus, rahang bawah sedikit lebih panjang dan hanya sesungut sangat kecil atau tiada.",
+    "whiting": "Whiting ramping dengan tompok gelap di pangkal sirip dada dan tiada atau mempunyai sesungut yang sangat kecil."
+   }
+  },
+  "atlanticMackerel": {
+   "name": "Makerel",
+   "summary": "Ikan berkawan yang laju di Atlantik Utara. Tiba dekat pantai pada musim panas dan ditangkap beramai-ramai dengan bulu dan umpan tiruan kecil, untuk makanan dan umpan.",
+   "identify": "Badan berbentuk torpedo. Belakang hijau kebiruan berkilau dengan palang beralun gelap, perut putih perak. Dua sirip belakang yang terpisah jelas dan sebaris finlet kecil menuju ekor bercabang dalam.",
+   "where": "Pantai terbuka, jeti, dinding pelabuhan, tanda batu dan bot. Mengejar ikan kecil di pertengahan air dan di permukaan. Datang dekat pantai bersama air hangat dan berpindah ke air lebih dalam pada musim sejuk.",
+   "when": "Dekat pantai terutamanya dari penghujung musim bunga hingga awal musim luruh di Atlantik Utara. Bertelur pada musim bunga dan awal musim panas. Terbaik pada subuh, senja dan semasa air pasang naik, selalunya di tempat burung menyelam menunjukkan ikan umpan.",
+   "tactics": "Lontar seutas bulu atau umpan logam kecil dari jeti atau bot, biarkan tenggelam, kemudian tarik laju dengan angkatan. Setelah seekor naik, kawanan biasanya dekat.",
+   "eating": "Berlemak dan sangat sedap segar. Cepat rosak: simpan sejuk dan makan atau bekukan pada hari yang sama.",
+   "care": "Ambil hanya yang akan digunakan. Sesetengah kawasan mempunyai had tangkapan untuk makerel.",
+   "baits": [
+    "Hirisan makerel",
+    "Sandeel",
+    "Hirisan ikan di bawah pelampung",
+    "Ragworm"
+   ],
+   "lures": [
+    "Bulu",
+    "Spinner logam kecil",
+    "Sabiki rig",
+    "Jig logam kecil"
+   ],
+   "lookAlikes": {}
+  },
+  "seaTrout": {
+   "name": "Sea trout",
+   "summary": "Bentuk trout coklat yang ke laut (Salmo trutta, spesies sama dengan trout coklat). Kembali dari laut ke sungai untuk bertelur dan kebanyakannya dipancing pada waktu malam.",
+   "identify": "Badan perak seperti salmon, dengan tompok hitam, selalunya berbentuk X, kebanyakannya di atas garis sisi. Pangkal ekor tebal dan ekor sama rata. Rahang atas melepasi hujung belakang mata. Spesies sama dengan trout coklat.",
+   "where": "Muara, loch laut, pantai terlindung dan sungai. Di sungai ia berehat pada siang hari di lubuk dalam dan di bawah tempat berlindung, bergerak ke hujung lubuk dan alur arus pada waktu malam. Di laut, dekat rumpai, batu dan kuala sungai.",
+   "when": "Menaiki sungai terutamanya dari penghujung musim bunga hingga luruh, memuncak pada musim panas. Bertelur pada penghujung musim luruh hingga sejuk. Di sungai memancing pada waktu malam, sebaiknya selepas gelap pada malam musim panas yang hangat. Di air masin, subuh dan senja.",
+   "tactics": "Pada waktu malam, ayun lalat basah melintang dan ke bawah melalui hujung lubuk dengan tali tenggelam perlahan. Di muara dan pantai, lontar spoon langsing atau umpan minnow kecil di atas rumpai dan batu pada waktu subuh.",
+   "eating": "Isi merah jambu yang sangat sedap. Banyak sungai menggalakkan pelepasan ikan besar atau berwarna.",
+   "care": "Lesen, musim, peraturan kaedah dan tangkap dan lepas adalah biasa. Pastikan ikan sentiasa basah dan dalam air semasa mencabut kail.",
+   "baits": [
+    "Cacing",
+    "Sandeel",
+    "Ikan kecil",
+    "Udang kecil",
+    "Ragworm"
+   ],
+   "lures": [
+    "Lalat basah",
+    "Lalat tiub",
+    "Spinner kecil",
+    "Spoon langsing",
+    "Umpan minnow kecil",
+    "Umpan permukaan"
+   ],
+   "lookAlikes": {
+    "atlanticSalmon": "Salmon mempunyai pangkal ekor langsing, ekor bercabang dan rahang berakhir di bawah mata; rahang sea trout melepasi mata.",
+    "brownTrout": "Spesies sama. Trout coklat yang menetap di sungai berwarna keemasan dengan tompok merah; sea trout berwarna perak dengan tompok hitam."
+   }
+  },
+  "flounder": {
+   "name": "Flounder",
+   "summary": "Ikan pipih kecil di pantai Eropah yang turut berenang ke air tawar. Ditangkap dari pantai, muara dan sungai, selalunya pada musim sejuk.",
+   "identify": "Ikan pipih bujur, mata biasanya di sebelah kanan. Bahagian atas coklat hingga kehijauan, kadangkala dengan tompok jingga pudar. Sisik kasar dan berduri di sepanjang garis sisi dan pangkal sirip. Bahagian bawah putih.",
+   "where": "Muara berlumpur dan berpasir, pelabuhan, sungai pasang surut dan pantai terlindung. Bergerak naik alur dan anak sungai semasa air pasang untuk makan di dataran lumpur. Boleh mengembara jauh ke hulu sungai hingga air tawar.",
+   "when": "Terbaik di muara dari penghujung musim panas hingga sejuk. Berpindah ke laut untuk bertelur pada penghujung musim sejuk hingga musim bunga. Makan semasa air pasang naik dan sepanjang bahagian awal air surut, siang dan malam.",
+   "tactics": "Pancing ragworm atau ketam peeler pada flapper rig dua mata kail di alur muara semasa air pasang naik. Manik kecil berkilat di atas mata kail membantu. Tarik perlahan setiap beberapa minit untuk menggerakkan umpan.",
+   "eating": "Sederhana hingga sedap, terbaik segar dari air bersih. Fillet atau masak keseluruhan.",
+   "care": "Saiz pendaratan minimum terpakai di sesetengah kawasan.",
+   "baits": [
+    "Ragworm",
+    "Ketam peeler",
+    "Lugworm",
+    "Kupang",
+    "Udang kecil"
+   ],
+   "lures": [
+    "Spoon flounder dengan umpan",
+    "Cacing soft plastic kecil",
+    "Rig penarik manik"
+   ],
+   "lookAlikes": {
+    "plaice": "Plaice mempunyai tompok jingga terang, kulit licin dan benjolan bertulang di belakang mata; flounder kasar di sepanjang pangkal sirip."
+   }
+  },
+  "stripedBass": {
+   "name": "Striped bass",
+   "summary": "Bass belang besar di pantai Atlantik AS yang menaiki sungai untuk bertelur; turut ditebar di tasik. Sasaran utama di ombak dan muara.",
+   "identify": "Badan perak panjang dengan tujuh atau lapan jalur gelap tidak terputus di sepanjang sisi. Dua sirip belakang berasingan, yang pertama berduri. Belakang zaitun gelap hingga biru, perut putih. Rahang bawah sedikit lebih panjang.",
+   "where": "Pantai berombak, pantai berbatu, jeti, teluk masuk, muara dan sungai pasang surut; di tasik, air terbuka di atas tanjung dan alur. Berada di arus deras, pertemuan arus dan kawanan ikan umpan. Bergerak ke utara pada musim bunga, ke selatan pada musim luruh.",
+   "when": "Bertelur pada musim bunga di sungai. Di pantai Atlantik, penghijrahan musim bunga dan luruh ialah waktu puncak. Makan terbaik pada cahaya malap, waktu malam dan semasa air bergerak; ikan musim panas sering pergi dalam atau makan pada waktu malam.",
+   "tactics": "Pada subuh dan senja, lontar plug berenang atau bucktail ke ombak, arus deras dan teluk masuk dan tarik dengan stabil. Atau pancing potongan bunker di dasar dengan circle hook semasa air surut.",
+   "eating": "Isi putih sedap. Ikan besar membawa lebih banyak bahan cemar; ikut nasihat negeri dan patuhi had.",
+   "care": "Had slot, peraturan saiz, musim dan peraturan circle hook adalah biasa dan kerap berubah. Lepaskan ikan pembiak yang besar dengan berhati-hati.",
+   "baits": [
+    "Bunker",
+    "Kerang",
+    "Belut",
+    "Bloodworm",
+    "Sand worm",
+    "Sotong"
+   ],
+   "lures": [
+    "Jig bucktail",
+    "Shad soft plastic",
+    "Plug berenang",
+    "Pencil permukaan",
+    "Lalat Clouser"
+   ],
+   "lookAlikes": {
+    "whiteBass": "White bass lebih pendek dan tinggi dengan jalur samar dan terputus; striped bass lebih panjang dengan jalur tajam tidak terputus."
+   }
+  },
+  "redDrum": {
+   "name": "Red drum",
+   "summary": "Ikan drum berwarna tembaga di pantai Atlantik dan Teluk AS. Makan di paya cetek dan dataran, kegemaran untuk memancing dengan melihat ikan.",
+   "identify": "Badan panjang, belakang tembaga hingga gangsa pudar kepada perut putih. Satu atau lebih tompok hitam berhampiran pangkal ekor. Mulut menghadap ke bawah tanpa sesungut dagu. Ekor bertepi sama rata.",
+   "where": "Dataran cetek, tepi paya, beting tiram, kuala anak sungai, jeti dan ombak. Ikan kecil di muara dan paya, sering makan di air cetek dengan ekor timbul. Pembiak besar berada di ombak dan dekat teluk masuk.",
+   "when": "Ada sepanjang tahun di sebahagian besar julatnya. Ikan besar bertelur pada penghujung musim panas hingga luruh berhampiran teluk masuk dan laluan. Terbaik semasa air bergerak; air pasang naik menolak ikan ke dataran. Makan siang dan malam.",
+   "tactics": "Lontar spoon emas atau soft plastic dengan melihat ikan, di hadapan ikan yang makan dengan ekor timbul di dataran. Di ombak dan laluan, pancing mullet potong atau ketam di dasar dengan circle hook.",
+   "eating": "Ikan bersaiz sederhana sangat sedap; bull red yang besar kasar dan biasanya dilepaskan.",
+   "care": "Had slot dan had tangkapan adalah biasa; ikan pembiak besar biasanya mesti dilepaskan. Gunakan circle hook dengan umpan.",
+   "baits": [
+    "Udang",
+    "Potongan mullet",
+    "Ketam",
+    "Menhaden",
+    "Umpan potong"
+   ],
+   "lures": [
+    "Spoon emas",
+    "Paddletail soft plastic",
+    "Jig",
+    "Walker permukaan",
+    "Lalat ketam dan udang"
+   ],
+   "lookAlikes": {
+    "spottedSeatrout": "Spotted seatrout mempunyai banyak tompok kecil di belakang dan sirip serta dua taring besar; red drum mempunyai beberapa tompok berhampiran ekor."
+   }
+  },
+  "smallmouthBass": {
+   "name": "Smallmouth bass",
+   "summary": "Bass yang kuat melawan di tasik dan sungai Amerika Utara yang sejuk dan jernih. Dikenali kerana lompatan dan larian kuat pada peralatan ringan.",
+   "identify": "Badan gangsa hingga coklat dengan palang atau tompok menegak gelap. Mata merah pada banyak ikan. Rahang atas berakhir di bawah mata, tidak melepasinya. Takuk cetek antara sirip belakang berduri dan lembut.",
+   "where": "Tasik berbatu dan berkerikil serta sungai jernih beraliran. Tanjung, batu besar, dataran kerikil, tebing dan pemecah arus. Bergerak ke air cetek pada musim bunga dan struktur batu lebih dalam pada musim panas.",
+   "when": "Bertelur pada musim bunga pada kira-kira 15 hingga 18 C di sarang kerikil. Aktif dari musim bunga hingga luruh, dengan makan yang baik pada musim luruh. Cahaya malap dan hari berangin membantu di air jernih.",
+   "tactics": "Seret tube atau Ned rig perlahan-lahan di atas batu dan kerikil, meniru udang kara air tawar. Di sungai, lontar crankbait kecil melintasi pemecah arus di belakang batu besar.",
+   "eating": "Isi putih tegap yang sedap. Ramai pemancing melepaskan smallmouth, terutamanya ikan besar.",
+   "care": "Sesetengah perairan menyekat tangkapan semasa bertelur atau hanya tangkap dan lepas. Lepaskan ikan penjaga sarang dekat sarangnya.",
+   "baits": [
+    "Udang kara air tawar",
+    "Hellgrammite",
+    "Minnow hidup",
+    "Lintah",
+    "Cacing nightcrawler"
+   ],
+   "lures": [
+    "Tube jig",
+    "Ned rig",
+    "Plastik drop-shot",
+    "Jerkbait",
+    "Crankbait",
+    "Hair jig"
+   ],
+   "lookAlikes": {
+    "largemouthBass": "Largemouth mempunyai jalur sisi gelap dan rahang melepasi mata; smallmouth berwarna gangsa dengan palang dan rahang berakhir di bawah mata."
+   }
+  },
+  "muskellunge": {
+   "name": "Muskellunge",
+   "summary": "Pike terbesar di Amerika Utara, trofi yang jarang dan berkuasa. Dikenali sebagai ikan sepuluh ribu lontaran.",
+   "identify": "Badan sangat panjang dengan sirip belakang terletak jauh ke belakang. Rahang seperti paruh itik dengan gigi besar. Hijau cerah, perak atau gangsa dengan palang atau tompok gelap, atau tanpa tanda. Separuh bawah pipi dan penutup insang tiada sisik.",
+   "where": "Tasik jernih dan sungai besar. Tepi rumpai, terumbu batu, tanjung, dan air terbuka berhampiran ikan umpan pada musim panas. Ikan besar sering berhampiran tepi rumpai paling dalam dan beting.",
+   "when": "Bertelur pada musim bunga, biasanya selepas pike, di teluk cetek. Penghujung musim panas dan luruh ialah waktu puncak, dengan ikan terbesar di air sejuk sebelum beku. Hari mendung dan bulan naik atau terbenam boleh mencetuskan makan.",
+   "tactics": "Lontar bucktail besar atau jerkbait di atas tepi rumpai dan akhiri setiap tarikan dengan gerakan angka lapan di sisi bot. Pada musim luruh, tarik crankbait besar di sepanjang cerun curam.",
+   "eating": "Boleh dimakan tetapi hampir selalu dilepaskan; membesar perlahan dan bilangannya sedikit.",
+   "care": "Had saiz tinggi dan tangkap dan lepas adalah biasa. Gunakan peralatan berat, jaring besar, playar panjang dan pemimpin dawai; pastikan ikan dalam air.",
+   "baits": [
+    "Sucker hidup besar",
+    "Shiner hidup besar",
+    "Ikan umpan mati besar"
+   ],
+   "lures": [
+    "Spinner bucktail besar",
+    "Jerkbait",
+    "Glide bait",
+    "Swimbait lembut besar",
+    "Umpan permukaan"
+   ],
+   "lookAlikes": {
+    "northernPike": "Pike mempunyai tompok cerah pada badan gelap dan pipi bersisik penuh; muskie mempunyai tanda gelap pada badan cerah."
+   }
+  },
+  "yellowPerch": {
+   "name": "Yellow perch",
+   "summary": "Perch kecil berkawan di Amerika Utara. Mudah ditangkap, banyak dan salah satu panfish paling sedap, terutamanya melalui ais.",
+   "identify": "Badan kuning hingga keemasan dengan enam hingga lapan palang menegak gelap. Dua sirip belakang berasingan, yang pertama berduri. Sirip bawah kekuningan hingga jingga. Mulut kecil, tiada gigi besar.",
+   "where": "Tasik, kolam, takungan dan sungai arus perlahan. Berhampiran tepi rumpai, dataran berpasir, bonggol berbatu dan dasar lembut sejurus di luar cerun curam. Kawanan bergerak lebih dalam pada musim panas dan sejuk.",
+   "when": "Bertelur pada awal musim bunga, meletakkan reben telur berjeli pada rumpai dan semak. Menyambar sepanjang tahun dan spesies utama memancing di atas ais. Makan terutamanya pada siang hari, terbaik pagi dan petang.",
+   "tactics": "Cari kawanan dengan peralatan elektronik dan jig spoon kecil atau jig berhias terus di dasar. Apabila seekor menyambar, kekal di situ. Pada musim panas, pancing minnow dengan pelampung di tepi rumpai.",
+   "eating": "Fillet putih lembut yang sangat sedap. Sirip berduri; fillet atau buang sisik dengan berhati-hati.",
+   "care": "Sirip berduri dan penutup insang. Had tangkapan panfish adalah biasa.",
+   "baits": [
+    "Minnow hidup",
+    "Cacing",
+    "Waxworm",
+    "Mata perch",
+    "Ulat lalat"
+   ],
+   "lures": [
+    "Jig kecil",
+    "Jigging spoon",
+    "Spinner kecil",
+    "Plastik drop-shot"
+   ],
+   "lookAlikes": {
+    "europeanPerch": "Hampir kembar; perch Eropah mempunyai sirip bawah jingga kemerahan dan hidup di Eropah dan Australia.",
+    "walleye": "Walleye muda mempunyai mata berkaca, gigi tajam dan belang, bukan palang jelas."
+   }
+  },
+  "bluegill": {
+   "name": "Bluegill",
+   "summary": "Sunfish kecil yang terdapat di hampir setiap kolam dan tasik Amerika Utara. Mudah ditangkap dan hebat untuk pemula dan pemancing lalat.",
+   "identify": "Badan bulat dan pipih, zaitun hingga biru ungu dengan palang menegak samar. Cuping telinga hitam pada penutup insang dan tompok gelap di hujung belakang sirip belakang lembut. Mulut sangat kecil. Jantan membiak mempunyai dada jingga.",
+   "where": "Kolam, tasik dan sungai arus perlahan. Rumpai cetek, jeti, daun teratai dan pokok tumbang. Koloni bertelur membuat sarang bulat di pasir atau kerikil di air cetek. Ikan lebih besar lebih dalam pada musim panas.",
+   "when": "Bertelur dari penghujung musim bunga hingga musim panas dalam air melebihi kira-kira 20 C, selalunya berperingkat. Paling aktif pada bulan-bulan panas pada siang hari. Perlahan dalam air sejuk tetapi menyambar melalui ais.",
+   "tactics": "Gantung sekeping cacing di bawah pelampung kecil berhampiran jeti atau tepi rumpai. Dengan joran lalat, pancing popper kecil atau nimfa berkaki getah di atas sarang bertelur.",
+   "eating": "Isi putih manis, sedap digoreng utuh atau sebagai fillet kecil.",
+   "care": "Tangkapan panfish biasanya dibenarkan tetapi sering dihadkan. Pastikan kolam yang terbantut seimbang dengan menyimpan ikan lebih kecil.",
+   "baits": [
+    "Cacing",
+    "Cengkerik",
+    "Waxworm",
+    "Ulat mealworm",
+    "Roti"
+   ],
+   "lures": [
+    "Jig kecil",
+    "Popper kecil",
+    "Nimfa",
+    "Spinner kecil",
+    "Soft plastic sangat kecil"
+   ],
+   "lookAlikes": {
+    "blackCrappie": "Crappie mempunyai bintik hitam, mulut besar dan sirip dubur panjang; bluegill mempunyai mulut sangat kecil dan cuping telinga gelap."
+   }
+  },
+  "blackCrappie": {
+   "name": "Black crappie",
+   "summary": "Panfish berkawan Amerika Utara yang terkenal sangat sedap. Disasarkan di sekitar semak, jeti dan kayu balak, dan melalui ais.",
+   "identify": "Badan perak tinggi dan pipih dengan bintik hitam tidak sekata. Mulut besar. Sirip dubur dan belakang panjang hampir sama saiz, sirip belakang dengan tujuh atau lapan duri. Bahagian belakang kepala membentuk lekukan.",
+   "where": "Tasik jernih, takungan, kolam dan sungai arus perlahan. Timbunan semak, kayu balak tegak, jeti, tiang jambatan dan tepi rumpai. Sering tergantung di air terbuka di atas lembangan lebih dalam pada musim panas dan sejuk.",
+   "when": "Bertelur pada musim bunga apabila air mencecah kira-kira 15 hingga 18 C, di tempat berlindung cetek. Musim bunga ialah waktu paling mudah. Makan paling banyak pada subuh, senja dan waktu malam di bawah lampu. Menyambar dengan baik melalui ais.",
+   "tactics": "Celup jig kecil atau minnow secara menegak ke timbunan semak dan kayu balak, mencuba kedalaman demi kedalaman. Pada musim bunga, apungkan jig pada kedalaman cetek di sepanjang tempat berlindung berhampiran kawasan bertelur.",
+   "eating": "Isi putih berkeping lembut yang sangat sedap. Mulut nipis mudah koyak; naikkan ikan dengan lembut.",
+   "care": "Had tangkapan dan had saiz crappie adalah biasa.",
+   "baits": [
+    "Minnow hidup",
+    "Shiner kecil",
+    "Waxworm"
+   ],
+   "lures": [
+    "Tube jig kecil",
+    "Grub ekor kerinting",
+    "Hair jig",
+    "Spoon kecil",
+    "Spinner kecil"
+   ],
+   "lookAlikes": {
+    "bluegill": "Bluegill mempunyai mulut sangat kecil dan cuping telinga gelap; crappie berbintik dengan mulut besar berbibir nipis."
+   }
+  },
+  "channelCatfish": {
+   "name": "Keli saluran",
+   "summary": "Ikan keli paling meluas di Amerika Utara, di sungai, tasik dan kolam. Pelawan yang kuat dan sedap dimakan.",
+   "identify": "Badan licin tanpa sisik, kelabu hingga zaitun dengan perut pucat. Ikan muda dan sederhana mempunyai tompok gelap berselerak. Ekor bercabang dalam. Sirip dubur bulat. Lapan sesungut di sekeliling mulut.",
+   "where": "Sungai, takungan, tasik dan kolam. Lubuk, tepi alur, tebing terhakis, timbunan kayu dan batu tebing. Di sungai, lubuk dalam dan sisi hilir pemecah arus.",
+   "when": "Bertelur dari penghujung musim bunga hingga awal musim panas dalam air hangat, menggunakan rongga. Terbaik pada bulan-bulan panas. Makan paling banyak pada senja dan malam serta selepas hujan menaikkan dan mewarnakan air.",
+   "tactics": "Pancing umpan potong atau hati pada sliding sinker rig di dasar lubuk dan tepi alur pada waktu malam. Gunakan circle hook dan biarkan joran melentur sebelum menggulung.",
+   "eating": "Sangat sedap, terutamanya ikan lebih kecil dari air bersih. Buang kulit sebelum memasak.",
+   "care": "Duri tajam pada sirip belakang dan dada boleh menyebabkan luka yang menyakitkan. Pegang di belakang sirip dada.",
+   "baits": [
+    "Hati ayam",
+    "Shad potong",
+    "Cacing nightcrawler",
+    "Umpan busuk",
+    "Udang",
+    "Umpan doh"
+   ],
+   "lures": [
+    "Jig dihias umpan",
+    "Crankbait kecil",
+    "Spoon kecil"
+   ],
+   "lookAlikes": {
+    "blueCatfish": "Keli biru tiada tompok dan sirip duburnya bertepi lurus; sirip dubur keli saluran bulat.",
+    "flatheadCatfish": "Flathead mempunyai kepala pipih, rahang bawah menonjol dan ekor sama rata; keli saluran mempunyai ekor bercabang."
+   }
+  },
+  "blueCatfish": {
+   "name": "Keli biru",
+   "summary": "Ikan keli terbesar di Amerika Utara. Hidup di sungai besar dan takungan dan disasarkan kerana saiz trofi.",
+   "identify": "Badan besar tanpa sisik, biru batu tulis hingga kelabu di atas, putih di bawah, tiada tompok gelap. Ekor bercabang dalam. Sirip dubur panjang dengan tepi lurus. Lapan sesungut di sekeliling mulut. Belakang bongkok pada ikan besar.",
+   "where": "Sungai besar, takungan dan sungai pasang surut. Alur dalam, tebing, lubang hakisan di bawah empangan dan pertemuan arus. Mengikuti kawanan shad, selalunya di air terbuka.",
+   "when": "Bertelur dari penghujung musim bunga hingga awal musim panas dalam rongga. Aktif sepanjang tahun, dengan pancingan musim sejuk yang baik untuk ikan besar. Makan siang dan malam, selalunya terbaik dalam arus bergerak di bawah empangan.",
+   "tactics": "Sauh di hulu lubang dalam atau tebing dan pancing shad potong segar di dasar dengan circle hook. Hanyutkan umpan perlahan di sepanjang pemecah alur pada musim sejuk.",
+   "eating": "Ikan lebih kecil sedap dimakan. Ikan besar yang tua mengandungi lebih banyak bahan cemar; ikut nasihat tempatan.",
+   "care": "Duri sirip tajam. Diperkenalkan dan invasif di sesetengah perairan di luar julat asalnya, di mana menyimpannya mungkin digalakkan. Had trofi terpakai di sesetengah tempat.",
+   "baits": [
+    "Shad potong",
+    "Skipjack potong",
+    "Shad hidup",
+    "Dada ayam",
+    "Bluegill potong"
+   ],
+   "lures": [
+    "Jig besar",
+    "Spoon",
+    "Blade bait"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Keli saluran sering mempunyai tompok gelap dan sirip dubur bulat; keli biru tiada tompok dan sirip dubur lurus.",
+    "flatheadCatfish": "Flathead berbintik kuning kecoklatan dengan ekor sama rata; keli biru berwarna kelabu kebiruan dengan ekor bercabang."
+   }
+  },
+  "flatheadCatfish": {
+   "name": "Keli kepala pipih",
+   "summary": "Ikan keli pemangsa besar di sungai dan takungan Amerika Utara. Memakan ikan hidup dan kebanyakannya ditangkap pada waktu malam berhampiran tempat berlindung tebal.",
+   "identify": "Kepala sangat pipih dan lebar dengan rahang bawah menonjol. Berbintik kuning, zaitun dan coklat. Ekor sama rata hingga sedikit bertakuk, tidak bercabang. Mata kecil. Lapan sesungut di sekeliling mulut.",
+   "where": "Sungai dan takungan dengan timbunan kayu, pokok tenggelam, tebing terhakis, timbunan batu dan lubuk dalam. Berehat dalam tempat berlindung tebal pada siang hari dan bergerak ke dataran dan tepi lebih cetek untuk memburu pada waktu malam.",
+   "when": "Bertelur pada awal musim panas dalam rongga dan lubang. Terbaik dari penghujung musim bunga hingga awal musim luruh dalam air hangat. Makan kebanyakannya pada waktu malam; senja hingga lepas tengah malam ialah puncak.",
+   "tactics": "Pada waktu malam, pancing ikan umpan yang cergas pada rig berat berhampiran timbunan kayu atau tepi lubuk dalam. Gunakan tali kuat dan circle hook besar, dan beri masa kepada ikan memusingkan umpan.",
+   "eating": "Dianggap ikan keli besar paling sedap: isi putih tegap. Lepaskan ikan pembiak yang sangat besar.",
+   "care": "Peraturan menggunakan ikan umpan hidup berbeza mengikut kawasan. Duri sirip tajam. Invasif di sesetengah sungai di luar julat asalnya.",
+   "baits": [
+    "Sunfish hidup",
+    "Bullhead hidup",
+    "Shad hidup",
+    "Sucker hidup"
+   ],
+   "lures": [
+    "Jig besar",
+    "Crankbait besar",
+    "Swimbait besar"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Keli saluran mempunyai ekor bercabang dan rahang atas yang menjulur; flathead mempunyai ekor sama rata dan rahang bawah lebih panjang.",
+    "blueCatfish": "Keli biru berwarna kelabu kebiruan dengan ekor bercabang; flathead berbintik kuning kecoklatan dengan ekor sama rata."
+   }
+  },
+  "brownTrout": {
+   "name": "Trout coklat",
+   "summary": "Bentuk sungai dan tasik Salmo trutta, spesies sama dengan sea trout. Trout yang berhati-hati dan kuat melawan, digemari pemancing lalat dan umpan tiruan di air sejuk dan bersih.",
+   "identify": "Belakang coklat keemasan hingga zaitun, sisi berwarna mentega dengan tompok hitam dan merah, selalunya berlingkar pucat. Ekor sama rata atau sedikit bercabang dengan sedikit atau tiada tompok. Sirip adipos sering bersemu jingga. Spesies sama dengan sea trout yang keperakan.",
+   "where": "Berada berhampiran tempat berlindung: tebing terhakis, batu besar, hamparan rumpai dan hujung lubuk. Di sungai cari pertemuan antara air deras dan perlahan. Di tasik ia meronda tepi dan cerun curam, pergi lebih dalam pada cuaca panas musim panas.",
+   "when": "Bertelur pada musim luruh dan awal musim sejuk di atas kerikil bersih. Paling aktif dalam air sekitar 8 hingga 16 C. Terbaik pada musim bunga dan luruh; pada musim panas memancing waktu subuh, senja dan malam. Makan dengan rakus semasa serangga menetas dan selepas hujan mewarnakan air.",
+   "tactics": "Lontar ke hulu dan biarkan nimfa atau lalat kering hanyut secara semula jadi ke pertemuan arus dan kepala lubuk. Di air berwarna, ayun spinner atau streamer melintang dan ke bawah melepasi tempat berlindung, kemudian tarik dekat tebing.",
+   "eating": "Sedap dengan isi merah jambu hingga putih. Simpan hanya ikan kecil di tempat yang dibenarkan dan lepaskan ikan liar besar, yang merupakan stok pembiak.",
+   "care": "Musim tutup, had saiz dan perairan lalat sahaja atau tangkap dan lepas adalah biasa. Banyak perairan memerlukan lesen serta permit. Basahkan tangan sebelum memegang.",
+   "baits": [
+    "Cacing tanah",
+    "Ulat lalat",
+    "Larva caddis",
+    "Minnow kecil",
+    "Belalang"
+   ],
+   "lures": [
+    "Inline spinner",
+    "Spoon kecil",
+    "Plug minnow",
+    "Lalat kering",
+    "Nimfa",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Spesies sama. Sea trout keperakan dengan tompok berbentuk x yang lebih sedikit selepas berada di laut; trout coklat kekal keemasan dan bertompok merah.",
+    "rainbowTrout": "Trout pelangi mempunyai jalur sisi merah jambu dan banyak tompok kecil di seluruh ekor; trout coklat tiada jalur dan ekornya hampir tanpa tompok.",
+    "atlanticSalmon": "Salmon mempunyai ekor bercabang, pangkal ekor langsing dan rahang berakhir di bawah mata; pada trout rahang melepasi mata."
+   }
+  },
+  "brookTrout": {
+   "name": "Trout brook",
+   "summary": "Char kecil berwarna terang asal timur Amerika Utara, diperkenalkan di sebahagian Eropah. Terdapat di anak sungai dan kolam yang sejuk dan bersih dan digemari kerana rupanya.",
+   "identify": "Belakang zaitun gelap dengan corak beralun pucat seperti cacing, tompok cerah dan tompok merah kecil berlingkar biru di sisi. Sirip bawah mempunyai tepi depan putih terang diikuti hitam. Ekor hampir sama rata.",
+   "where": "Anak sungai hulu yang sejuk, sungai kecil bermata air, kolam memerang dan tasik jernih. Berada di bawah kayu balak, tebing terhakis dan lubuk air terjun. Mengelak air yang jauh melebihi 20 C, jadi cari berhampiran mata air dan saluran masuk pada musim panas.",
+   "when": "Bertelur pada musim luruh di atas kerikil, selalunya di tempat air bawah tanah memancut naik. Makan dengan baik dari musim bunga hingga luruh selagi air kekal sejuk. Cahaya malap pada subuh dan senja terbaik di anak sungai kecil. Melalui ais pada musim sejuk di sesetengah tasik.",
+   "tactics": "Dekati anak sungai kecil dengan rendah dan perlahan dari arah hilir. Jatuhkan cacing atau nimfa ke setiap ceruk dan di bawah setiap kayu balak. Di kolam, streamer atau spinner kecil yang ditarik perlahan berhampiran tepi rumpai berhasil dengan baik.",
+   "eating": "Isi yang sangat sedap dan lembut. Ikan kecil, jadi simpan hanya beberapa ekor di tempat yang sah. Ikan liar di anak sungai kecil mudah ditangkap berlebihan.",
+   "care": "Populasi asli liar dilindungi di sesetengah kawasan, manakala di tempat lain ia bukan asli dan tangkapan digalakkan. Semak peraturan dan musim tempatan.",
+   "baits": [
+    "Cacing tanah",
+    "Ulat kecil",
+    "Ulat mealworm",
+    "Belalang",
+    "Cengkerik"
+   ],
+   "lures": [
+    "Inline spinner kecil",
+    "Spoon mikro",
+    "Lalat kering",
+    "Nimfa",
+    "Streamer kecil"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Trout brook mempunyai tompok cerah pada badan gelap dan tanda cacing di belakang; trout coklat mempunyai tompok gelap pada badan cerah.",
+    "lakeTrout": "Trout tasik mempunyai ekor bercabang dalam, tiada tompok merah dan warna kelabu; trout brook mempunyai ekor lebih sama rata dan tompok merah.",
+    "arcticChar": "Char artik tiada tanda cacing di belakang dan sirip belakang yang sentiasa ada pada trout brook."
+   }
+  },
+  "lakeTrout": {
+   "name": "Trout tasik",
+   "summary": "Char besar yang berumur panjang di tasik dalam dan sejuk Amerika Utara. Disasarkan oleh penarik bot pada musim panas dan pemancing ais pada musim sejuk, ia membesar perlahan dan boleh mencapai saiz yang sangat besar.",
+   "identify": "Badan kelabu hingga hijau dipenuhi tompok pucat, tiada tompok merah atau merah jambu. Ekor bercabang dalam. Kepala dan mulut besar dengan gigi tajam. Sirip bawah mungkin mempunyai tepi putih nipis.",
+   "where": "Tasik dalam, jernih dan sejuk. Dekat permukaan dan pantai pada musim bunga selepas ais cair dan sekali lagi pada musim luruh. Pada musim panas ia pergi dalam, selalunya 15 hingga 40 m, di bawah termoklin berhampiran terumbu, bonggol dan kawanan ikan umpan.",
+   "when": "Bertelur pada musim luruh di beting berbatu, selalunya pada waktu malam. Cetek pada musim bunga dan penghujung musim luruh, dalam sepanjang musim panas. Menyukai air sekitar 8 hingga 12 C. Sangat popular melalui ais pada musim sejuk. Cahaya kurang penting di air dalam.",
+   "tactics": "Tarik spoon atau plug dengan downrigger atau tali teras plumbum pada kedalaman yang ditunjukkan sonar ada ikan umpan. Melalui ais, jig tube atau spoon berat dekat dasar, kemudian angkat perlahan-lahan untuk menarik ikan ke atas.",
+   "eating": "Isi berlemak dan kaya. Ikan besar membawa tahap bahan cemar lebih tinggi di sesetengah tasik, jadi semak nasihat tempatan dan pilih ikan lebih kecil untuk dimakan.",
+   "care": "Pertumbuhan perlahan menjadikan populasi mudah ditangkap berlebihan, jadi banyak perairan mempunyai had dan musim. Ikan yang dinaikkan dari air dalam mungkin perlu dilepaskan dengan berhati-hati dan cepat.",
+   "baits": [
+    "Smelt mati",
+    "Hirisan cisco",
+    "Isi sucker",
+    "Minnow"
+   ],
+   "lures": [
+    "Jig berat",
+    "Tube jig",
+    "Spoon tarikan",
+    "Spoon flutter",
+    "Swimbait besar"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Trout brook mempunyai tompok merah, tanda cacing di belakang dan ekor hampir sama rata; trout tasik mempunyai ekor bercabang dalam.",
+    "arcticChar": "Char artik sering menunjukkan tompok merah jambu atau merah di perut dan ekor bercabang lebih cetek; semua tompok trout tasik berwarna pucat."
+   }
+  },
+  "chinookSalmon": {
+   "name": "Salmon chinook",
+   "summary": "Salmon Pasifik terbesar, juga dipanggil salmon raja. Anadromus, dengan populasi air tawar yang ditebar di tempat seperti Great Lakes. Disasarkan kerana saiz dan kekuatannya.",
+   "identify": "Belakang hijau kebiruan, sisi perak, tompok hitam di belakang dan pada kedua-dua cuping ekor. Gusi hitam di pangkal gigi. Ikan bertelur bertukar gelap, kemerahan atau zaitun. Badan besar dan kukuh.",
+   "where": "Di laut sepanjang tepi arus, tanjung dan kawanan ikan umpan, selalunya dalam. Di tasik besar ia mengikuti air sejuk dan ikan umpan, dalam pada musim panas. Di sungai ia berada di lubuk dalam dan laluan semasa penghijrahan bertelur.",
+   "when": "Kawanan memasuki sungai dari musim bunga hingga luruh bergantung pada stok, dan bertelur pada penghujung musim panas hingga luruh, kemudian mati. Ikan tasik berkumpul berhampiran kuala sungai pada penghujung musim panas. Terbaik pada subuh dan hari mendung.",
+   "tactics": "Tarik flasher dengan hoochie atau herring potong pada kedalaman tempat ikan umpan kelihatan pada sonar. Di sungai, tarik plug ke belakang atau hanyutkan telur ikan melalui air dalam tempat ikan berehat.",
+   "eating": "Isi kaya yang sangat sedap. Keluarkan darah dan ais ikan dengan cepat. Sesetengah tasik mempunyai nasihat pengambilan untuk ikan besar.",
+   "care": "Sesetengah kawanan terancam, jadi musim, peraturan penyimpanan dan had peralatan kerap berubah dan boleh ditutup tanpa notis. Semak peraturan semasa sebelum setiap perjalanan.",
+   "baits": [
+    "Telur salmon diawet",
+    "Herring",
+    "Ikan bilis",
+    "Hirisan sardin"
+   ],
+   "lures": [
+    "Spoon tarikan",
+    "Flasher dan hoochie",
+    "Plug",
+    "Spinner besar",
+    "Drift bobber"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Chinook mempunyai gusi hitam dan tompok pada kedua-dua cuping ekor; coho mempunyai gusi putih dan tompok hanya pada cuping atas ekor.",
+    "rainbowTrout": "Trout pelangi ke laut (steelhead) mempunyai mulut putih, lebih sedikit jejari sirip dubur dan jalur merah jambu; bahagian dalam mulut chinook berwarna hitam."
+   }
+  },
+  "cohoSalmon": {
+   "name": "Salmon coho",
+   "summary": "Salmon Pasifik yang juga dipanggil salmon perak. Anadromus, dengan populasi ditebar di Great Lakes. Dikenali kerana perlawanan di udara dan mudah menyambar umpan tiruan.",
+   "identify": "Belakang biru berkilat, sisi perak terang, tompok hitam kecil di belakang dan hanya pada cuping atas ekor. Gusi putih di pangkal gigi. Jantan bertelur bertukar merah dengan rahang bengkok.",
+   "where": "Dekat permukaan di atas air lebih dalam di laut, di sepanjang garisan pasang dan sekitar kawanan ikan umpan. Di tasik ia berkeliaran di air terbuka mengikut perubahan suhu. Di sungai ia berada di lubuk perlahan, paya dan berhampiran tempat berlindung berkayu.",
+   "when": "Memasuki sungai dari penghujung musim panas hingga sejuk dan bertelur pada musim luruh dan awal sejuk, kemudian mati. Ikan berada dekat permukaan pada awal hari. Hujan yang menaikkan sungai sering membawa ikan segar masuk.",
+   "tactics": "Tarik laju dekat permukaan dengan spoon atau umpan di belakang flasher. Di sungai, lontar spinner atau jig dengan sentakan melalui lubuk perlahan dan tarik dengan stabil.",
+   "eating": "Isi merah lembut yang sangat sedap. Keluarkan darah dan sejukkan dengan cepat. Semak nasihat bahan cemar tempatan untuk ikan Great Lakes.",
+   "care": "Ikan liar dan ikan tetas mungkin mempunyai peraturan berbeza, selalunya bergantung pada sama ada sirip adipos dipotong. Musim dan penyimpanan berubah dari tahun ke tahun.",
+   "baits": [
+    "Telur salmon diawet",
+    "Hirisan herring",
+    "Ikan bilis",
+    "Udang"
+   ],
+   "lures": [
+    "Inline spinner",
+    "Spoon",
+    "Flasher dan hoochie",
+    "Jig sentak",
+    "Lalat streamer"
+   ],
+   "lookAlikes": {
+    "chinookSalmon": "Coho mempunyai gusi putih dan tompok hanya pada cuping atas ekor; chinook mempunyai gusi hitam dan tompok pada seluruh ekor.",
+    "rainbowTrout": "Trout pelangi mempunyai jalur merah jambu dan tompok merentasi ekor; coho perak tiada jalur merah jambu."
+   }
+  },
+  "whiteBass": {
+   "name": "White bass",
+   "summary": "Bass sederhana kecil berkawan di sungai dan takungan Amerika Utara. Sering terdapat dalam jumlah besar dan ditangkap pantas apabila kawanan mengejar ikan umpan di permukaan.",
+   "identify": "Badan keperakan, tinggi dan pipih sisi dengan jalur mendatar gelap nipis, selalunya samar atau terputus. Dua sirip belakang, hampir terpisah. Kepala kecil dengan rahang bawah sedikit menonjol.",
+   "where": "Air terbuka takungan dan sungai besar berhampiran tanjung, dataran dan tepi alur. Pada musim bunga ia berkumpul di bawah empangan dan di anak sungai. Pada musim panas ia mengikuti kawanan shad dan boleh dilihat memecah permukaan.",
+   "when": "Bertelur pada musim bunga di anak sungai dan di bawah empangan apabila air mencecah sekitar 12 hingga 18 C. Musim panas dan awal luruh membawa makan di permukaan pada subuh dan senja. Kawanan sentiasa bergerak, jadi perhatikan burung dan pusaran.",
+   "tactics": "Apabila ikan memecah permukaan, lontar spoon atau jig kecil ke dalam pusaran dan tarik laju. Pada musim bunga, pancing jig atau minnow dalam arus di bawah empangan dan di anak sungai pemakan.",
+   "eating": "Sedap dimakan segar. Buang garis merah gelap di sepanjang fillet untuk rasa lebih lembut. Biasanya banyak.",
+   "care": "Sering mempunyai had yang murah, tetapi sesetengah perairan menetapkan peraturan di tempat white bass dan hibrid atau striped bass bercampur. Duri pada sirip belakang tajam.",
+   "baits": [
+    "Minnow hidup",
+    "Shad",
+    "Udang kara kecil",
+    "Umpan potong"
+   ],
+   "lures": [
+    "Spoon kecil",
+    "Inline spinner",
+    "Grub pada kepala jig",
+    "Popper permukaan",
+    "Blade bait"
+   ],
+   "lookAlikes": {
+    "stripedBass": "Striper lebih panjang dan langsing dengan jalur jelas tidak terputus dan dua tompok gigi pada lidah; white bass mempunyai satu tompok."
+   }
+  },
+  "zander": {
+   "name": "Zander",
+   "summary": "Pemangsa besar Eropah yang berkait dengan perch dan walleye. Makan pada cahaya malap dengan matanya yang besar, dan disasarkan kerana perlawanan dan isi putihnya yang sangat sedap.",
+   "identify": "Badan panjang dan langsing, belakang kelabu kehijauan, sisi keperakan dengan palang menegak lebih gelap. Dua sirip belakang berasingan, yang pertama berduri, dengan baris tompok gelap. Mata besar berkaca. Gigi seperti taring yang menonjol.",
+   "where": "Tasik keruh, sungai arus perlahan, terusan dan takungan. Berada berhampiran struktur dasar: cerun curam, tepi alur, tiang jambatan, dinding pelabuhan dan tunggul. Bergerak lebih cetek pada cahaya malap dan air berwarna.",
+   "when": "Bertelur pada musim bunga apabila air mencecah kira-kira 10 hingga 14 C, dan jantan menjaga sarang. Terbaik dari penghujung musim panas hingga luruh dan sejuk. Makan paling banyak pada senja, subuh, waktu malam dan hari mendung atau dalam air berwarna.",
+   "tactics": "Lantunkan shad lembut di dasar dengan angkatan pendek, kekal berhubung semasa jatuh. Dari bot, jig menegak di atas tepi. Umpan mati statik pada rig ringan berhasil pada senja kerana zander melepaskan umpan apabila ada rintangan.",
+   "eating": "Isi putih tegap yang sangat sedap dengan sedikit tulang. Ambil sekadar yang perlu dan lepaskan ikan pembiak besar.",
+   "care": "Musim tutup pada musim bunga dan had saiz adalah biasa di daratan Eropah. Di sebahagian Britain ia bukan asli dan peraturan tentang melepaskan atau memindahkannya berbeza. Awasi gigi dan duri sirip belakang.",
+   "baits": [
+    "Ikan mati kecil",
+    "Roach hidup",
+    "Hirisan ikan",
+    "Cacing lobworm"
+   ],
+   "lures": [
+    "Shad lembut pada kepala jig",
+    "Cacing drop shot",
+    "Crankbait langsing",
+    "Blade bait",
+    "Jig menegak"
+   ],
+   "lookAlikes": {
+    "walleye": "Walleye mempunyai hujung putih pada cuping bawah ekor dan tompok gelap di belakang sirip belakang pertama; zander tiada kedua-duanya.",
+    "europeanPerch": "Perch berbadan tinggi dengan palang gelap jelas, sirip bawah merah dan tiada taring; zander langsing dengan gigi taring besar."
+   }
+  },
+  "tench": {
+   "name": "Tench",
+   "summary": "Ikan zaitun kukuh di air tenang dan perlahan di Eropah, turut diperkenalkan di Australia. Popular dengan pemancing coarse kerana perlawanan kuatnya di kawasan berumpai.",
+   "identify": "Badan tebal dengan sisik sangat kecil di bawah lapisan berlendir, hijau zaitun hingga keemasan. Mata jingga kemerahan kecil. Satu sesungut kecil di setiap sudut mulut. Sirip bulat, jantan dengan sirip pelvis lebih besar.",
+   "where": "Tasik berumpai, kolam, lombong kerikil dan sungai arus perlahan dengan dasar lembut. Makan dekat daun teratai, rumpun gelagah dan tepi rumpai, biasanya di dasar. Gelembung naik dalam petak rapat sering menandakan ikan sedang makan.",
+   "when": "Bertelur dari penghujung musim bunga dan musim panas apabila air melepasi kira-kira 18 C. Pancingan terbaik dari penghujung musim bunga hingga awal luruh. Makan paling banyak pada subuh dan beberapa jam pertama cahaya. Menjadi lembap apabila air sejuk.",
+   "tactics": "Garu atau beri umpan awal di kawasan dekat rumpai, kemudian pancing pelampung dengan jagung atau cacing. Method feeder atau open-end feeder dengan groundbait dan ulat lalat juga berhasil di atas petak yang bersih.",
+   "eating": "Boleh dimakan tetapi sering berbau lumpur dan jarang disimpan. Kebanyakan pemancing melepaskan semua tench dengan cepat.",
+   "care": "Banyak perairan mempunyai musim tutup ikan coarse atau peraturan penyimpanan dan pemindahan ikan. Layan lendir pelindung dengan berhati-hati: tangan basah dan tilam lembut.",
+   "baits": [
+    "Jagung manis",
+    "Ulat lalat",
+    "Caster",
+    "Cacing merah",
+    "Serpihan roti",
+    "Pelet kecil"
+   ],
+   "lures": [
+    "Nimfa kecil berbeban",
+    "Lalat bloodworm",
+    "Lalat buzzer kecil"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Kap crucian tinggi, gangsa dan tiada sesungut; tench berwarna hijau zaitun dengan sisik kecil, mata merah dan dua sesungut."
+   }
+  },
+  "roach": {
+   "name": "Roach",
+   "summary": "Salah satu ikan coarse paling biasa di Eropah. Spesies perak berkawan yang makan sepanjang tahun dan ikan utama untuk pemancing pertandingan dan riadah.",
+   "identify": "Badan perak dengan belakang hijau kebiruan, mata merah dan sirip bawah jingga hingga merah. Bahagian depan sirip belakang terletak tepat di atas pangkal sirip pelvis. Mulut sama paras atau sedikit di bawah muncung.",
+   "where": "Tasik, terusan dan sungai lebih perlahan. Pada musim panas di tepi rumpai dan di atas kerikil, pada musim sejuk di air lebih dalam dan perlahan seperti marina, selekoh dan lekukan. Selalunya di pertengahan air dalam air jernih dan dekat dasar apabila sejuk.",
+   "when": "Bertelur pada musim bunga di celah rumpai apabila air menghangat kepada kira-kira 12 C. Makan sepanjang tahun, dan salah satu spesies musim sejuk terbaik. Terbaik pada cahaya malap dan air sedikit berwarna. Hari jernih dan cerah menolak ikan lebih dalam.",
+   "tactics": "Beri aliran ulat lalat atau hemp yang stabil dan pancing pelampung ringan di atasnya, laraskan kedalaman sehingga ada sambaran. Di sungai, hanyutkan stick float di sepanjang kawasan pada kelajuan arus.",
+   "eating": "Boleh dimakan tetapi sangat banyak tulang, jadi jarang dimakan. Sering digunakan sebagai umpan hidup atau mati di tempat yang dibenarkan.",
+   "care": "Musim tutup coarse terpakai di banyak sungai. Peraturan menggunakan roach sebagai umpan dan memindahkan ikan antara perairan berbeza, jadi semak sebelum membawa mana-mana.",
+   "baits": [
+    "Ulat lalat",
+    "Caster",
+    "Biji hemp",
+    "Bread punch",
+    "Jagung manis",
+    "Bloodworm"
+   ],
+   "lures": [
+    "Nimfa kecil",
+    "Lalat basah kecil",
+    "Lalat kering sangat kecil"
+   ],
+   "lookAlikes": {
+    "rudd": "Rudd mempunyai mulut mendongak, sisi keemasan dan sirip belakang terletak di belakang sirip pelvis; roach mempunyai mata merah dan sirip belakang di atas sirip pelvis.",
+    "commonBream": "Bream muda lebih tinggi dan pipih dengan sirip dubur panjang dan sirip pudar; roach lebih bulat dengan sirip merah.",
+    "ide": "Ide mempunyai kepala lebih kecil dengan sisik lebih banyak dan halus, mata kuning dan sirip dubur sedikit cekung."
+   }
+  },
+  "rudd": {
+   "name": "Rudd",
+   "summary": "Ikan coarse keemasan yang makan di permukaan di air tenang berumpai Eropah. Sirip terang dan kesediaan mengambil umpan dekat permukaan menjadikannya kegemaran musim panas.",
+   "identify": "Badan tinggi gangsa keemasan dengan sirip merah menyala. Mulut mendongak sesuai untuk makan di permukaan. Sirip belakang terletak jelas di belakang garisan sirip pelvis. Lunas tajam pada perut antara sirip pelvis dan dubur.",
+   "where": "Tasik, kolam, parit dan sungai arus perlahan yang cetek dan berumpai. Makan dekat permukaan di sepanjang rumpun gelagah dan daun teratai. Pada cuaca panas ia meronda di lapisan atas; pada cuaca sejuk ia turun dekat dasar.",
+   "when": "Bertelur pada penghujung musim bunga dan awal musim panas di atas rumpai. Terbaik dari penghujung musim bunga hingga awal luruh pada cuaca hangat dan tenang. Memakan serangga di permukaan pada waktu petang. Lebih senyap pada musim sejuk berbanding roach.",
+   "tactics": "Taburkan roti terapung atau ulat lalat dekat gelagah dan pancing pelampung ringan yang ditetapkan cetek, atau umpan yang tenggelam perlahan. Lalat kering kecil pada joran lalat ringan menangkap ikan yang meronda pada musim panas.",
+   "eating": "Banyak tulang dan jarang dimakan. Lepaskan ikan dengan berhati-hati.",
+   "care": "Musim tutup ikan coarse dan peraturan memindahkan ikan terpakai di banyak perairan.",
+   "baits": [
+    "Roti terapung",
+    "Ulat lalat",
+    "Caster",
+    "Jagung manis",
+    "Serangga kecil"
+   ],
+   "lures": [
+    "Lalat kering kecil",
+    "Nimfa kecil",
+    "Lalat basah kecil",
+    "Spinner sangat kecil"
+   ],
+   "lookAlikes": {
+    "roach": "Roach mempunyai mulut sama paras, mata merah dan sirip belakang tepat di atas sirip pelvis; rudd mempunyai mulut mendongak dan sirip lebih merah."
+   }
+  },
+  "chub": {
+   "name": "Chub",
+   "summary": "Ikan sungai Eropah yang berani dan tabah, memakan hampir apa sahaja. Chub boleh ditangkap sepanjang tahun dan sasaran klasik di sungai kecil.",
+   "identify": "Badan panjang dan bulat dengan kepala lebar dan mulut besar. Sisik besar bertepi gelap membentuk corak jaring. Belakang kelabu kehijauan gelap, sisi seperti loyang. Sirip belakang kelabu, sirip dubur dan pelvis jingga kemerahan. Sirip dubur bulat dan cembung.",
+   "where": "Sungai dan anak sungai, kadangkala tasik. Berada di bawah pokok menjulur, dekat tunggul, tebing terhakis, longgokan serpihan dan tiang jambatan. Pada musim panas ia berada di alur lebih deras; pada musim sejuk di kawasan perlahan dan dalam dekat tempat berlindung.",
+   "when": "Bertelur pada penghujung musim bunga di kawasan cetek berkerikil. Makan sepanjang tahun, termasuk dalam air sejuk apabila sedikit ikan lain makan. Senja dan hari mendung menghasilkan. Air naik dan berwarna selepas hujan sering sangat baik.",
+   "tactics": "Pancing bebas atau touch-leger seketul besar roti atau pes keju dekat tunggul dan pegang joran. Pada musim panas, lontar crankbait kecil atau lalat permukaan di bawah pokok menjulur.",
+   "eating": "Banyak tulang dengan isi lembut dan jarang dimakan. Lepaskan ikan.",
+   "care": "Sungai sering mempunyai musim tutup ikan coarse pada musim bunga. Chub berhati-hati, jadi kekal rendah dan senyap dekat tebing.",
+   "baits": [
+    "Serpihan roti",
+    "Pes keju",
+    "Cacing lobworm",
+    "Siput tanpa cangkerang",
+    "Ulat lalat",
+    "Daging luncheon"
+   ],
+   "lures": [
+    "Crankbait kecil",
+    "Inline spinner",
+    "Lalat permukaan",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "ide": "Ide mempunyai kepala lebih kecil, sisik lebih banyak dan lebih kecil serta tepi sirip dubur cekung; chub mempunyai kepala besar dan sirip dubur cembung.",
+    "asp": "Asp mempunyai mulut sangat besar yang melepasi bawah mata dan rahang bawah menonjol; chub mempunyai kepala lebih bulat dan tumpul."
+   }
+  },
+  "barbel": {
+   "name": "Barbel",
+   "summary": "Ikan sungai pemakan dasar yang berkuasa di Eropah, dibina untuk arus deras. Terkenal dengan larian yang menjerit, sasaran utama pemancing sungai spesimen.",
+   "identify": "Badan panjang dengan perut rata, belakang dan sisi coklat gangsa hingga keemasan. Mulut menghadap ke bawah dengan bibir tebal dan empat sesungut. Sirip bawah merah karang hingga jingga. Sirip belakang tinggi dengan jejari depan kaku bergerigi.",
+   "where": "Sungai beraliran deras hingga sederhana dengan dasar berkerikil atau berbatu. Berada di bawah hamparan rumpai, dekat tunggul, di alur lebih dalam dan di lipatan antara air deras dan perlahan. Makan di dasar, selalunya dalam arus kuat.",
+   "when": "Bertelur pada penghujung musim bunga di kawasan cetek berkerikil bersih. Terbaik dari musim panas hingga luruh. Makan paling banyak pada senja hingga gelap. Cuaca hangat atau air naik dan berwarna boleh menghidupkan ikan pada musim sejuk.",
+   "tactics": "Beri umpan awal pada alur berkerikil dengan hemp dan pelet, kemudian pancing feeder berat atau pemberat dengan pelet hair rig. Pegang peralatan dengan kukuh, kerana sambaran biasanya datang sebagai tarikan mengejut.",
+   "eating": "Telur barbel beracun dan jangan sekali-kali dimakan. Ikan ini banyak tulang dan hampir selalu dilepaskan.",
+   "care": "Lepaskan barbel selepas pulih sepenuhnya menghadap hulu dalam arus, kerana ia letih selepas perlawanan panjang. Musim tutup sungai adalah biasa.",
+   "baits": [
+    "Pelet halibut",
+    "Boilie",
+    "Daging luncheon",
+    "Biji hemp",
+    "Ulat lalat",
+    "Cacing lobworm"
+   ],
+   "lures": [
+    "Nimfa berat",
+    "Jig kecil",
+    "Soft plastic kecil"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Kap berbadan tinggi dengan sirip belakang panjang di sepanjang belakang; barbel langsing dengan perut rata dan sirip belakang pendek."
+   }
+  },
+  "ide": {
+   "name": "Ide",
+   "summary": "Ahli keluarga kap yang berkawan di sungai dan tasik besar Eropah. Turut diternak sebagai golden orfe. Menyambar umpan, umpan tiruan dan lalat.",
+   "identify": "Badan kukuh, perak hingga seperti loyang, belakang lebih gelap. Kepala kecil berbanding chub. Sirip kemerah jambuan hingga kemerahan. Mata kekuningan. Tepi sirip dubur sedikit cekung. Sisik lebih kecil daripada chub.",
+   "where": "Sungai tanah rendah besar, air bertakung, terusan dan tasik, juga bahagian payau Baltik. Berada dekat rumpai, jambatan dan perubahan kedalaman, selalunya di pertengahan air. Bergerak ke hulu ke kerikil pada musim bunga.",
+   "when": "Bertelur awal pada musim bunga di atas kerikil atau tumbuhan banjir, selalunya semasa air masih sejuk. Makan dari musim bunga hingga luruh, selalunya dekat permukaan memakan serangga. Petang biasanya terbaik.",
+   "tactics": "Pancing pelampung dengan ulat lalat atau cacing di atas umpan longgar di air stabil. Pada musim panas lontar spinner kecil atau lalat kering kepada ikan yang naik dekat permukaan.",
+   "eating": "Boleh dimakan tetapi banyak tulang. Biasanya dilepaskan.",
+   "care": "Musim tutup musim bunga terpakai di banyak wilayah. Peraturan memindahkan ikan terpakai, terutamanya untuk golden orfe hiasan di sesetengah negara.",
+   "baits": [
+    "Ulat lalat",
+    "Caster",
+    "Roti",
+    "Cacing",
+    "Jagung manis"
+   ],
+   "lures": [
+    "Spinner kecil",
+    "Spoon kecil",
+    "Nimfa",
+    "Lalat kering"
+   ],
+   "lookAlikes": {
+    "chub": "Chub mempunyai kepala lebar, sisik lebih besar dan sirip dubur cembung; ide mempunyai kepala lebih kecil dan sirip dubur sedikit cekung.",
+    "roach": "Roach mempunyai mata merah, badan lebih kecil dan tinggi serta sisik lebih besar; ide mempunyai mata kuning dan badan lebih panjang."
+   }
+  },
+  "asp": {
+   "name": "Asp",
+   "summary": "Ahli keluarga kap yang pantas dan pemangsa dari tengah dan timur Eropah. Memburu ikan kecil di permukaan dan sasaran umpan tiruan yang mendebarkan di sungai besar.",
+   "identify": "Badan perak panjang dan ramping dengan belakang gelap. Mulut sangat besar yang melepasi bawah mata, dengan rahang bawah menonjol yang muat dalam takuk di rahang atas. Tiada gigi di rahang. Sirip belakang dan ekor kelabu.",
+   "where": "Sungai besar, takungan dan tasik dengan air terbuka. Memburu berhampiran empangan, hujung groyne, kuala sungai dan pemecah arus. Sering mengejar ikan umpan di permukaan, meninggalkan percikan yang kelihatan.",
+   "when": "Bertelur awal pada musim bunga di atas kerikil dalam arus. Terbaik dari penghujung musim bunga hingga luruh. Makan di permukaan paling kuat pada subuh dan senja serta hari panas musim panas. Lebih senyap pada musim sejuk, makan lebih dalam.",
+   "tactics": "Perhatikan serangan di permukaan, kemudian lontar jauh melepasinya dengan umpan tiruan langsing dan berat dan tarik laju. Berhampiran empangan, lontar melintang arus dan tarik pantas dekat permukaan.",
+   "eating": "Boleh dimakan tetapi dengan banyak tulang halus. Kebanyakannya dilepaskan.",
+   "care": "Dilindungi atau di bawah musim tutup di sebahagian julatnya. Semak peraturan tempatan.",
+   "baits": [
+    "Ikan umpan kecil",
+    "Bleak",
+    "Serangga besar"
+   ],
+   "lures": [
+    "Casting jig",
+    "Spoon langsing",
+    "Stickbait permukaan",
+    "Pencil popper",
+    "Plug minnow kecil",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "chub": "Chub mempunyai kepala bulat dan tumpul serta mulut lebih kecil; asp mempunyai mulut panjang dan lebar serta rahang bawah menonjol.",
+    "ide": "Ide mempunyai mulut kecil dan badan lebih tinggi; asp langsing dengan mulut yang mencapai ke mata."
+   }
+  },
+  "welsCatfish": {
+   "name": "Tapah wels",
+   "summary": "Ikan air tawar terbesar Eropah, ikan keli gergasi di sungai dan tasik besar. Disasarkan oleh pemancing pakar kerana saiz dan kekuatannya.",
+   "identify": "Badan panjang tanpa sisik dengan kepala lebar dan pipih serta mulut sangat luas. Dua sesungut panjang di rahang atas dan empat yang pendek di bawah dagu. Sirip belakang kecil dan sirip dubur sangat panjang hingga ke ekor. Warna gelap berbintik.",
+   "where": "Sungai besar arus perlahan, tasik dalam dan takungan. Berbaring di lubuk dalam, di bawah tebing terhakis, dekat pokok tumbang dan kawasan penuh tunggul. Bergerak ke kawasan makan lebih cetek pada waktu malam.",
+   "when": "Bertelur pada penghujung musim bunga dan awal musim panas apabila air mencecah kira-kira 20 C. Paling aktif dari penghujung musim bunga hingga luruh dalam air hangat. Makan kebanyakannya pada waktu malam dan cahaya malap. Tidak aktif dalam air sejuk musim sejuk.",
+   "tactics": "Pancing umpan hidup atau mati di bawah pelampung atau pada rig dasar kuat dekat tunggul pada waktu malam. Dari bot, gunakan clonk untuk memanggil ikan dan sajikan umpan pada rig menegak.",
+   "eating": "Ikan kecil sedap dimakan. Ikan besar boleh mengandungi tahap bahan cemar lebih tinggi, jadi lepaskannya.",
+   "care": "Diperkenalkan di sesetengah negara dan peraturan yang menyekat pemindahan atau penyimpanannya berbeza. Gunakan peralatan kuat dan kendalikan ikan besar dengan berhati-hati di atas tilam basah atau dalam air.",
+   "baits": [
+    "Ikan hidup",
+    "Sotong",
+    "Ikatan cacing",
+    "Lintah",
+    "Pelet halibut"
+   ],
+   "lures": [
+    "Shad lembut besar",
+    "Spinnerbait besar",
+    "Wobbler besar",
+    "Crankbait tanpa bibir"
+   ],
+   "lookAlikes": {
+    "burbot": "Burbot mempunyai satu sesungut dagu, dua sirip belakang dan warna perang berbintik; wels mempunyai enam sesungut dan sirip belakang kecil."
+   }
+  },
+  "grayling": {
+   "name": "Grayling",
+   "summary": "Ikan ramping keperakan di sungai Eropah yang sejuk dan bersih dengan sirip belakang besar seperti layar. Popular dengan pemancing lalat, terutamanya pada musim luruh dan sejuk.",
+   "identify": "Badan kelabu perak dengan tompok hitam berselerak. Sirip belakang sangat besar dengan tanda merah dan ungu, lebih besar pada jantan. Mulut kecil, anak mata berbentuk buah pir. Mempunyai sirip adipos kecil seperti trout.",
+   "where": "Sungai sejuk beraliran deras hingga sederhana dengan dasar berkerikil. Berada dalam kawanan di alur licin, alur lebih dalam dan hujung lubuk, biasanya dekat dasar. Air bersih dan kaya oksigen adalah penting.",
+   "when": "Bertelur pada musim bunga di atas kerikil. Terbaik dari penghujung musim panas hingga sejuk, apabila grayling makan dengan baik dalam air sejuk. Tengah hari selalunya terbaik pada musim sejuk. Sangat peka terhadap air panas dan pencemaran.",
+   "tactics": "Pancing nimfa kecil berbeban dekat dasar menggunakan tali pendek, gaya Czech atau Euro, melalui alur dan alur licin. Menghanyutkan ulat lalat dengan stick float juga berhasil.",
+   "eating": "Isi halus yang dikatakan berbau thyme. Terbaik dimakan segar, tetapi ramai pemancing melepaskan semua grayling.",
+   "care": "Dilindungi atau hanya tangkap dan lepas di banyak sungai. Kendalikan dengan lembut dan lepaskan dengan cepat, kerana grayling peka terhadap tekanan.",
+   "baits": [
+    "Ulat lalat",
+    "Cacing merah",
+    "Larva caddis",
+    "Jagung manis"
+   ],
+   "lures": [
+    "Nimfa kecil",
+    "Lalat kering",
+    "Rig Euro nymphing",
+    "Spinner kecil"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Trout coklat mempunyai tompok merah dan sirip belakang kecil; grayling mempunyai sirip belakang tinggi seperti layar dan mulut kecil."
+   }
+  },
+  "atlanticSalmon": {
+   "name": "Salmon Atlantik",
+   "summary": "Salmon Atlantik Utara, lahir di sungai dan matang di laut sebelum kembali untuk bertelur. Sasaran memancing lalat tradisional di Eropah dan timur laut Amerika Utara.",
+   "identify": "Badan perak dengan belakang gelap dan tompok hitam kecil berbentuk x, sedikit di bawah garis sisi. Pangkal ekor langsing dan ekor sedikit bercabang. Rahang atas berakhir di bawah mata. Jantan bertelur bertukar gangsa dan merah dengan rahang bengkok.",
+   "where": "Sungai dalam perjalanan ke tempat bertelur. Berbaring di lubuk dan alur, di hujung lubuk, di atas dan di bawah jeram dan dekat batu besar. Bergerak apabila air naik dan berehat di lubuk lebih dalam apabila sungai cetek.",
+   "when": "Memasuki sungai dari musim bunga hingga luruh bergantung pada sungai, dan bertelur pada penghujung musim luruh dan sejuk. Ikan segar selepas hujan dan air naik paling mungkin menyambar. Cahaya malap dan air sejuk membantu.",
+   "tactics": "Ayun lalat basah atau lalat tiub melintang dan ke bawah melalui lubuk, biarkan ia berpusing perlahan. Ambil satu langkah selepas setiap lontaran untuk meliputi semua air. Memancing dengan spinning berhasil di tempat yang dibenarkan.",
+   "eating": "Isi yang sangat sedap, tetapi salmon liar kebanyakannya dilepaskan. Salmon ternakan yang biasanya dibeli.",
+   "care": "Stok liar merosot di banyak wilayah, dan tangkap dan lepas wajib, peraturan lalat sahaja dan musim adalah biasa. Banyak perairan memerlukan lesen dan permit beat.",
+   "baits": [
+    "Udang besar",
+    "Udang kecil",
+    "Cacing"
+   ],
+   "lures": [
+    "Lalat basah",
+    "Lalat tiub",
+    "Spoon",
+    "Spinner",
+    "Plug"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Sea trout mempunyai ekor sama rata, pangkal ekor lebih tebal dan rahang berakhir melepasi mata; salmon mempunyai ekor bercabang dan pangkal ekor langsing.",
+    "brownTrout": "Trout coklat berwarna coklat keemasan dengan tompok merah dan banyak tompok di bawah garis sisi; salmon keperakan dengan sedikit."
+   }
+  },
+  "arcticChar": {
+   "name": "Char artik",
+   "summary": "Char air sejuk di tasik dan sungai utara, dan ikan air tawar paling utara. Wujud bentuk penetap dan ke laut. Berwarna-warni, terutamanya semasa bertelur.",
+   "identify": "Badan ramping, belakang gelap, sisi keperakan hingga jingga dengan tompok merah jambu pucat, merah atau krim. Perut jingga hingga merah pada ikan bertelur. Sirip bawah dengan tepi depan putih. Ekor sedikit bercabang.",
+   "where": "Tasik dalam, sejuk dan jernih, selalunya di air dalam pada musim panas; juga anak sungai gunung, sungai utara dan pantai. Cetek berhampiran ais cair dan pada musim luruh di atas kerikil. Bentuk ke laut berkumpul berhampiran kuala sungai.",
+   "when": "Bertelur pada musim luruh di dasar berkerikil atau berbatu di tasik dan sungai. Terbaik pada awal musim panas berhampiran pantai dan melalui ais pada musim sejuk. Cahaya malap terbaik di tasik jernih.",
+   "tactics": "Melalui ais, jig spoon kecil atau jig dihias ulat lalat dekat dasar. Di air terbuka, tarik atau lontar spoon kecil pada awal musim panas di sepanjang pantai dan saluran masuk.",
+   "eating": "Isi merah jambu yang sangat sedap. Simpan hanya beberapa ekor di tempat yang dibenarkan.",
+   "care": "Populasi terasing terdedah dan dilindungi di sesetengah kawasan. Musim dan had sangat berbeza. Ikan yang dinaikkan dari air dalam perlu dilepaskan dengan cepat.",
+   "baits": [
+    "Cacing",
+    "Ulat lalat",
+    "Hirisan ikan kecil",
+    "Udang kecil"
+   ],
+   "lures": [
+    "Spoon kecil",
+    "Jig kecil",
+    "Spinner",
+    "Nimfa",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Trout brook mempunyai tanda seperti cacing di belakang dan sirip belakang; char artik tiada tanda ini.",
+    "lakeTrout": "Trout tasik mempunyai ekor bercabang dalam dan hanya tompok pucat; char mempunyai cabang lebih cetek dan tompok merah atau merah jambu.",
+    "brownTrout": "Trout coklat mempunyai tompok hitam; char artik hanya mempunyai tompok cerah, tiada yang hitam."
+   }
+  },
+  "burbot": {
+   "name": "Burbot",
+   "summary": "Satu-satunya ahli keluarga kod di air tawar. Ikan air sejuk yang tinggal di dasar di tasik dan sungai utara, kebanyakannya ditangkap melalui ais pada musim sejuk.",
+   "identify": "Badan panjang seperti belut dengan tanda kuning kecoklatan dan gelap berbintik. Satu sesungut menonjol di bawah dagu. Dua sirip belakang, yang kedua sangat panjang, dan sirip dubur panjang. Sisik kecil dan kulit berlendir.",
+   "where": "Tasik dan sungai dalam dan sejuk dengan dasar berbatu atau lembut. Pada musim sejuk ia bergerak lebih cetek untuk bertelur di atas kerikil dan pasir. Pada musim panas ia pergi dalam, di bawah batu dan dalam air sejuk.",
+   "when": "Bertelur pada pertengahan musim sejuk, selalunya di bawah ais. Terbaik dari penghujung musim luruh hingga awal musim bunga. Makan kebanyakannya pada waktu malam, dekat dasar. Tidak aktif dalam air hangat musim panas.",
+   "tactics": "Pancing umpan mati atau glow jig dihias ikan di dasar pada waktu malam, melalui ais atau dari tebing. Letakkan umpan di atas pasir atau kerikil berhampiran cerun berbatu.",
+   "eating": "Isi putih tegap yang sangat sedap. Hati dimakan di sesetengah negara. Buang kulit sebelum memasak.",
+   "care": "Pupus di sebahagian julatnya, termasuk Britain, dan dilindungi di sesetengah kawasan. Semak peraturan tempatan.",
+   "baits": [
+    "Minnow mati",
+    "Hirisan ikan",
+    "Cacing nightcrawler",
+    "Smelt"
+   ],
+   "lures": [
+    "Glow jig",
+    "Jigging spoon",
+    "Spoon berbunyi"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Tapah wels mempunyai enam sesungut dan sirip belakang kecil; burbot mempunyai satu sesungut dagu dan dua sirip belakang."
+   }
+  },
+  "murrayCod": {
+   "name": "Murray cod",
+   "summary": "Ikan air tawar terbesar Australia, asli di Lembangan Murray-Darling. Pemangsa berumur panjang dan berkuasa serta sasaran ikonik pemancing umpan tiruan.",
+   "identify": "Badan tebal, hijau berbintik hingga hijau kekuningan dengan tompok lebih gelap dan perut krim. Kepala besar dan lebar dengan mulut luas. Ekor dan sirip bulat. Sirip sering mempunyai tepi putih.",
+   "where": "Sungai, billabong dan takungan di Lembangan Murray-Darling. Berada dekat tunggul seperti pokok tumbang, bar batu dan tebing terhakis. Selalunya di lubuk lebih dalam, menyergah mangsa dari tempat berlindung.",
+   "when": "Bertelur dari musim bunga hingga awal musim panas (hemisfera selatan, kira-kira Oktober hingga Disember). Pancingan terbaik dari penghujung musim panas hingga awal musim sejuk. Aktif pada subuh, senja dan malam serta semasa sungai naik.",
+   "tactics": "Lontar spinnerbait atau crankbait dalam rapat pada tunggul dan tarik dekat struktur. Umpan permukaan pada waktu malam di atas tunggul boleh mencetuskan ikan besar.",
+   "eating": "Sedap dimakan tetapi ikan besar lebih baik dilepaskan, kerana ia pembiak utama.",
+   "care": "Musim tutup musim bunga dan had slot terpakai di sebahagian besar julatnya. Ikan asli diurus dengan ketat. Kendalikan ikan besar dengan berhati-hati.",
+   "baits": [
+    "Yabby",
+    "Udang kecil",
+    "Ulat bardi",
+    "Cacing"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Crankbait dalam",
+    "Umpan permukaan",
+    "Swimbait besar",
+    "Chatterbait"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenPerch": {
+   "name": "Perch emas",
+   "summary": "Ikan air tawar asli Australia yang juga dikenali sebagai yellowbelly atau callop. Terdapat di sungai dan tasik pedalaman dan ditebar di takungan.",
+   "identify": "Badan tinggi dan termampat, belakang hijau zaitun hingga gangsa dengan perut kuning. Kepala kecil dengan profil dahi cekung. Ekor bulat. Bahagian depan sirip belakang berduri.",
+   "where": "Sungai pedalaman, tasik dan takungan Lembangan Murray-Darling dan lebih jauh. Berada dekat tunggul, bar batu, dan kayu di takungan. Bergerak di sepanjang tebing dan di air cetek apabila hangat.",
+   "when": "Bertelur pada musim bunga dan panas (hemisfera selatan) selepas sungai naik. Terbaik dari musim bunga hingga luruh dalam air lebih hangat. Makan siang dan malam, terutamanya selepas hujan.",
+   "tactics": "Lontar crankbait kecil atau spinnerbait dekat kayu dan tarik perlahan. Di takungan, tarik diver dalam kecil di sepanjang tepi kayu tenggelam.",
+   "eating": "Isi putih tegap yang sedap. Simpan hanya ikan yang sah.",
+   "care": "Had saiz dan tangkapan terpakai di banyak kawasan. Takungan yang ditebar mungkin mempunyai peraturan sendiri.",
+   "baits": [
+    "Yabby",
+    "Udang kecil",
+    "Cacing",
+    "Ulat bardi"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Crankbait kecil",
+    "Soft plastic",
+    "Crankbait tanpa bibir"
+   ],
+   "lookAlikes": {
+    "australianBass": "Bass Australia lebih langsing, perak gangsa dengan profil kepala lurus; perch emas mempunyai dahi cekung dan perut kuning."
+   }
+  },
+  "australianBass": {
+   "name": "Bass Australia",
+   "summary": "Ikan asli Australia di sungai dan muara pantai timur, sering dipanggil bass. Dikenali kerana perlawanan kuat dan menyambar umpan tiruan dan lalat.",
+   "identify": "Badan perak gangsa hingga coklat gelap, tinggi dan termampat sisi. Mata besar dan dahi lurus. Dua sirip belakang bercantum di pangkal, yang pertama berduri. Ekor bercabang.",
+   "where": "Sungai pantai, muara dan takungan di timur Australia. Berada dekat tunggul, tebing terhakis dan pokok menjulur. Berpindah ke muara pada musim sejuk untuk bertelur.",
+   "when": "Bertelur pada musim sejuk di muara (hemisfera selatan, sekitar Jun hingga Ogos). Terbaik dari musim bunga hingga luruh di sungai dan takungan. Senja dan subuh paling berhasil.",
+   "tactics": "Lontar umpan permukaan dekat pokok menjulur pada senja. Di takungan, pancing crankbait dalam atau soft plastic di sekitar kayu dan tanjung.",
+   "eating": "Boleh dimakan tetapi kebanyakannya dilepaskan. Lebih baik untuk sukan daripada hidangan.",
+   "care": "Penutupan bermusim di muara semasa bertelur musim sejuk terpakai di sesetengah kawasan. Lepaskan ikan dengan berhati-hati.",
+   "baits": [
+    "Udang kecil",
+    "Cengkerik",
+    "Cacing",
+    "Ikan kecil"
+   ],
+   "lures": [
+    "Umpan permukaan",
+    "Spinnerbait",
+    "Crankbait kecil",
+    "Soft plastic",
+    "Lalat"
+   ],
+   "lookAlikes": {
+    "goldenPerch": "Perch emas mempunyai dahi cekung dan perut kuning; bass Australia mempunyai dahi lurus dan badan perak gangsa."
+   }
+  },
+  "barramundi": {
+   "name": "Siakap putih",
+   "summary": "Pemangsa besar dan berkuasa di sungai dan muara utara Australia. Dikenali kerana lompatan semasa melawan dan kualiti hidangan yang hebat.",
+   "identify": "Badan perak memanjang dengan belakang gelap. Mulut besar yang melepasi mata. Dua sirip belakang, yang pertama berduri. Ekor bulat. Profil kepala cekung. Mata merah jingga bercahaya pada sesetengah cahaya.",
+   "where": "Sungai tropika, muara, hutan bakau dan perairan pantai utara Australia. Berada dekat tunggul, bar batu, kuala anak sungai, parit dan saluran keluar dataran banjir. Bergerak ke hulu semasa banjir musim hujan.",
+   "when": "Bertelur di muara dan kuala sungai sekitar musim hujan (hemisfera selatan, kira-kira Oktober hingga Februari). Terbaik dari fasa sebelum hujan dan air larian selepas hujan. Makan kuat semasa pasang surut, pada subuh dan senja.",
+   "tactics": "Lontar minnow badan keras atau soft plastic ke tunggul dan parit semasa air surut. Tarik diver dalam di sepanjang bar batu dan tepi tunggul di sungai.",
+   "eating": "Isi putih yang sangat sedap. Simpan hanya ikan yang sah dan lepaskan betina pembiak besar.",
+   "care": "Musim tutup sekitar bertelur terpakai di sebahagian utara Australia, serta had saiz dan tangkapan. Penutup insang tajam, jadi kendalikan dengan berhati-hati.",
+   "baits": [
+    "Mullet hidup",
+    "Udang hidup",
+    "Cherabin",
+    "Hirisan ikan"
+   ],
+   "lures": [
+    "Minnow badan keras",
+    "Soft plastic ekor dayung",
+    "Walker permukaan",
+    "Lalat",
+    "Umpan getar"
+   ],
+   "lookAlikes": {}
+  },
+  "pollack": {
+   "name": "Pollack",
+   "summary": "Ahli keluarga kod berwarna gangsa hingga zaitun yang terdapat di atas dasar berbatu dan bangkai kapal di Atlantik timur. Pemancing menghargai terjunan pertamanya yang kuat pada peralatan umpan tiruan ringan.",
+   "identify": "Badan ramping, belakang zaitun hingga gangsa, perut pucat. Tiga sirip belakang, dua sirip dubur. Rahang bawah jelas menonjol melepasi rahang atas dan tiada sesungut dagu. Garis sisi gelap melengkung ke atas sirip dada.",
+   "where": "Hamparan kelp, tanjung berbatu, terumbu dan dinding pelabuhan dari pantai; ikan lebih besar di bangkai kapal dan puncak di luar pesisir. Berada dekat struktur dan naik darinya untuk makan, terutamanya dalam arus pasang.",
+   "when": "Dekat pantai dari penghujung musim bunga hingga luruh, dengan ikan lebih besar di bangkai kapal pada musim sejuk dan awal musim bunga apabila ia bertelur. Terbaik pada subuh, senja dan hingga gelap dari batu; matahari tengah hari terik menolak ikan lebih dalam.",
+   "tactics": "Dari batu, lontar soft plastic tanpa rumpai dan gulung perlahan di atas kelp pada senja. Di atas bangkai kapal, jatuhkan shad ke dasar dan gulung dengan stabil ke atas; apabila ia menyambar, teruskan menggulung dan halang ikan menerjun kembali ke tempat berlindung.",
+   "eating": "Ikan putih yang sedap, sedikit lebih lembut daripada kod. Keluarkan darah dan sejukkan dengan cepat serta makan segar.",
+   "care": "Stok tempatan susut di beberapa tempat dan saiz minimum adalah biasa. Ikan dari bangkai kapal dalam sering tidak dapat dilepaskan dengan berjaya, jadi ambil sekadar yang perlu.",
+   "baits": [
+    "Sandeel hidup atau mati",
+    "Ragworm",
+    "Hirisan makerel",
+    "Udang",
+    "Pouting hidup atau ikan kecil"
+   ],
+   "lures": [
+    "Sandeel soft plastic",
+    "Shad lembut tanpa rumpai",
+    "Jig logam",
+    "Plug menyelam cetek",
+    "Stickbait tenggelam"
+   ],
+   "lookAlikes": {
+    "saithe": "Garis sisi gelap pollack melengkung di atas sirip dada; saithe mempunyai garis pucat lurus dan belakang lebih gelap dan hijau.",
+    "whiting": "Whiting mempunyai tompok gelap di pangkal sirip dada dan rahang atas yang menjulur melepasi rahang bawah; rahang bawah pollack yang menonjol."
+   }
+  },
+  "saithe": {
+   "name": "Saithe",
+   "summary": "Saudara kod yang gelap dan pantas di Atlantik Utara, dipanggil coley di UK dan pollock di Amerika Utara. Kawanan menyambar umpan tiruan dan umpan dengan kuat di atas bangkai kapal dan pantai berbatu utara.",
+   "identify": "Berbentuk torpedo, belakang hijau gelap hingga hampir hitam, sisi kelabu perak, perut pucat. Tiga sirip belakang. Garis sisi pucat yang lurus. Rahang bawah sedikit lebih panjang daripada rahang atas, sesungut dagu sangat kecil atau tiada. Ekor sedikit bercabang.",
+   "where": "Ikan muda di sekitar pelabuhan, jeti dan pantai berbatu; dewasa di atas bangkai kapal, terumbu dan tebing curam di luar pesisir, selalunya di pertengahan air dan bukan di dasar. Biasa di sepanjang Norway, Scotland, Iceland dan New England.",
+   "when": "Bertelur di air dalam pada penghujung musim sejuk dan awal musim bunga. Pancingan dekat pantai terbaik dari musim panas hingga luruh; kawanan makan sepanjang hari, dan dekat pantai aktiviti memuncak pada subuh, senja dan semasa arus pasang.",
+   "tactics": "Di atas bangkai kapal atau tebing, jatuhkan pirk atau shad ke dasar dan gulung laju melalui lajur air, kerana saithe sering berada jauh di atas struktur. Dari pantai utara, lontar jig logam ke dalam arus pasang pada senja.",
+   "eating": "Sedap dimakan, dengan isi kelabu sedikit yang bertukar putih apabila dimasak. Keluarkan darah dan sejukkan dengan cepat; sesuai untuk kek ikan dan fillet goreng.",
+   "care": "Peraturan saiz dan tangkapan berbeza mengikut negara dan kawasan, jadi semak sebelum menyimpan ikan.",
+   "baits": [
+    "Hirisan makerel",
+    "Herring",
+    "Sandeel",
+    "Sotong",
+    "Ragworm"
+   ],
+   "lures": [
+    "Pirk",
+    "Shad soft plastic",
+    "Bulu atau rig udang",
+    "Jig logam",
+    "Spoon"
+   ],
+   "lookAlikes": {
+    "pollack": "Saithe mempunyai garis sisi pucat yang lurus; garis gelap pollack melengkung di atas sirip dada dan belakangnya gangsa.",
+    "atlanticCod": "Kod berbintik dengan sesungut dagu jelas dan garis sisi pucat melengkung; saithe polos dan gelap dengan sesungut kecil atau tiada."
+   }
+  },
+  "plaice": {
+   "name": "Plaice",
+   "summary": "Ikan pipih bermata kanan di dasar berpasir dan berkerikil Eropah, mudah dikenali dengan tompok jingganya. Popular dengan pemancing bot dan pantai kerana kualiti hidangan.",
+   "identify": "Badan pipih bujur terbaring pada sisi kiri dengan kedua-dua mata di sebelah kanan. Bahagian atas coklat dengan tompok jingga hingga merah terang, bahagian bawah putih. Kulit licin, baris 4 hingga 7 benjolan bertulang di belakang mata, mulut kecil.",
+   "where": "Pasir, kerikil halus dan hamparan kupang dari teluk cetek hingga kira-kira 50 m. Sering terdapat di sepanjang beting dan rabung pasir tempat arus menghanyutkan makanan, dan sekitar hamparan kerang pada musim bunga.",
+   "when": "Bertelur di luar pesisir pada musim sejuk dan awal musim bunga. Bergerak dekat pantai untuk makan dari musim bunga hingga luruh, selalunya kurus selepas bertelur dan dalam keadaan terbaik dari pertengahan musim panas. Makan kebanyakannya pada siang hari semasa air bergerak.",
+   "tactics": "Hanyut atau sauh di atas pasir dengan trace panjang, tambah manik berwarna atau spoon di atas mata kail berumpan. Biarkan pemberat melantun perlahan di dasar dan beri masa kepada sambaran sebelum mengangkat ke arah ikan.",
+   "eating": "Isi putih manis yang sangat sedap. Makan segar; fillet kedua-dua sisi atau masak utuh bersama tulang.",
+   "care": "Saiz pendaratan minimum terpakai di banyak kawasan. Lepaskan ikan kecil dengan cepat dan basahkan tangan sebelum memegang.",
+   "baits": [
+    "Ragworm",
+    "Lugworm",
+    "Ketam peeler",
+    "Kupang",
+    "Kerang pisau",
+    "Hirisan sotong"
+   ],
+   "lures": [
+    "Spoon flatfish di hadapan umpan",
+    "Manik dan sekuin berwarna",
+    "Spinner kecil berumpan"
+   ],
+   "lookAlikes": {
+    "flounder": "Flounder mempunyai kulit kasar berduri di sepanjang pangkal sirip dan garis sisi serta tompok pudar; plaice licin dengan tompok jingga terang."
+   }
+  },
+  "giltheadBream": {
+   "name": "Bream gilthead",
+   "summary": "Bream laut berbadan tinggi di Mediterranean dan Atlantik timur, kini merebak ke utara hingga Britain. Melawan dengan kuat dan salah satu ikan paling dihargai untuk hidangan.",
+   "identify": "Badan bujur tinggi perak kelabu dengan jalur emas antara mata dan tompok gelap di atas penutup insang. Garis gelap nipis di sepanjang sisi. Kepala curam, rahang kuat dengan gigi seperti geraham, satu sirip belakang berduri.",
+   "where": "Muara, lagun, pelabuhan dan teluk terlindung di atas pasir, lumpur dan batu berkupang, biasanya 1 hingga 30 m. Menyukai air hangat dan cetek; pada cuaca sejuk berpindah ke air lebih dalam.",
+   "when": "Di Mediterranean ia bertelur di air lebih dalam dari penghujung musim luruh hingga sejuk. Pancingan terbaik dari penghujung musim bunga hingga luruh apabila air hangat, dengan puncak pada subuh, senja dan semasa air pasang naik di atas hamparan kerang.",
+   "tactics": "Pancing leger umpan ketam atau kupang pada mata kail batang pendek yang kuat di atas hamparan kupang dan tunggu; ikan sering mengunyah umpan sebelum mengambilnya dengan kuat. Sentap hanya apabila joran ditarik ke bawah dengan stabil.",
+   "eating": "Isi putih tegap yang sangat sedap, selalunya dibakar atau dipanggang utuh. Buang sisik dengan teliti.",
+   "care": "Rahang kuat boleh memecahkan mata kail ringan dan umpan kerang. Saiz minimum terpakai di banyak negara; lepaskan ikan besar di mana boleh.",
+   "baits": [
+    "Ketam cangkerang keras atau peeler",
+    "Kupang",
+    "Kerang pisau",
+    "Ragworm",
+    "Udang kecil atau besar"
+   ],
+   "lures": [
+    "Tiruan ketam lembut kecil",
+    "Soft plastic udang kecil",
+    "Kepala jig ringan dan grub"
+   ],
+   "lookAlikes": {}
+  },
+  "garfish": {
+   "name": "Garfish",
+   "summary": "Ikan permukaan langsing berparuh yang tiba dekat pantai pada musim panas, selalunya bersama makerel. Melompat dan berjalan atas ekor pada peralatan ringan dan tangkapan biasa dari jeti dan batu.",
+   "identify": "Badan sangat panjang dan nipis dengan paruh panjang berahang sempit berderet gigi tajam kecil. Belakang hijau kebiruan, sisi dan perut perak terang. Sirip belakang dan dubur terletak jauh ke belakang dekat ekor bercabang. Tulang berwarna hijau.",
+   "where": "Dekat permukaan di sepanjang pantai berbatu, jeti, kuala pelabuhan dan pantai terbuka, serta sekitar rumpai terapung. Mengikuti kawanan ikan kecil ke dalam air jernih di atas terumbu dan pasir.",
+   "when": "Di utara Eropah garfish tiba dekat pantai pada penghujung musim bunga, bertelur di atas rumpai pada awal musim panas dan kekal hingga luruh. Ia makan pada siang hari dekat permukaan dan paling aktif dalam air hangat, tenang dan jernih.",
+   "tactics": "Pancing pelampung hirisan makerel nipis 1 hingga 2 m di bawah permukaan dan biarkan pelampung berlari sebelum menyentap, kerana paruh bertulang sukar dikait. Spinning ringan dengan spoon kecil juga berhasil.",
+   "eating": "Sedap dimakan. Tulang hijau tidak berbahaya dan menjadi hijau kerana pigmen semula jadi.",
+   "care": "Gigi kecil pada paruh boleh melukakan jari. Cabut kail dengan cepat dan lepaskan dengan lembut jika melepaskan.",
+   "baits": [
+    "Hirisan makerel nipis",
+    "Sandeel",
+    "Hirisan ikan kecil",
+    "Ragworm"
+   ],
+   "lures": [
+    "Spinner kecil",
+    "Spoon logam nipis",
+    "Umpan permukaan kecil",
+    "Lalat streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "ballanWrasse": {
+   "name": "Ballan wrasse",
+   "summary": "Wrasse biasa terbesar di pantai berbatu Eropah. Berbibir tebal dan kuat, ia menerjun terus kembali ke dalam kelp apabila terkait, menjadikannya kegemaran pemancing umpan tiruan ringan dan pelampung.",
+   "identify": "Badan tebal dan tinggi dengan sisik besar dan bibir getah besar. Warna berbeza: hijau, coklat atau kemerahan, berbintik dengan tompok pucat. Satu sirip belakang panjang dengan duri tajam di hadapan. Ekor bulat.",
+   "where": "Terumbu berbatu, hamparan kelp, alur dan dinding pelabuhan, dari tepi pantai hingga kira-kira 20 m. Kekal rapat dengan batu dan rumpai, selalunya dalam beberapa meter dari tempat berlindung.",
+   "when": "Paling aktif dari penghujung musim bunga hingga luruh apabila air menghangat; berpindah lebih dalam pada musim sejuk. Membina sarang rumpai dan bertelur pada penghujung musim bunga dan awal musim panas. Makan hanya pada siang hari dan berehat di celah batu pada waktu malam.",
+   "tactics": "Pancing umpan ketam atau cacing dekat batu di bawah pelampung atau pada leger ringan, atau gerakkan soft plastic tanpa rumpai perlahan melalui kelp. Apabila menyambar, tahan kuat dan halang ikan menerjun kembali ke tempat berlindung.",
+   "eating": "Boleh dimakan tetapi banyak tulang dan lembut; kebanyakan pemancing melepaskannya.",
+   "care": "Tumbuh perlahan dan berumur panjang, jadi kebanyakan pemancing melepaskannya. Awasi duri sirip belakang yang tajam. Saiz minimum terpakai di sesetengah kawasan.",
+   "baits": [
+    "Ketam cangkerang keras atau peeler",
+    "Ragworm",
+    "Udang",
+    "Kupang",
+    "Limpet"
+   ],
+   "lures": [
+    "Soft plastic tanpa rumpai",
+    "Umpan makhluk gaya Texas",
+    "Cacing drop shot",
+    "Kepala jig kecil dan grub"
+   ],
+   "lookAlikes": {}
+  },
+  "whiting": {
+   "name": "Whiting",
+   "summary": "Saudara kod yang kecil dan ramping, biasa di pantai Eropah pada musim luruh dan sejuk. Tangkapan yang boleh diharap untuk pemancing pantai dan bot yang memancing selepas gelap.",
+   "identify": "Badan ramping dengan belakang berwarna pasir hingga kelabu kebiruan, sisi perak dan perut pucat. Tiga sirip belakang, dua sirip dubur. Tompok gelap kecil di pangkal sirip dada. Rahang atas menjulur melepasi rahang bawah; sesungut dagu sangat kecil atau tiada.",
+   "where": "Dasar berpasir dan berlumpur di luar pantai, kuala muara, jeti dan pelabuhan, dari ombak cetek hingga air lebih dalam di luar pesisir. Bergerak dekat pantai dalam jumlah besar pada bulan-bulan sejuk.",
+   "when": "Bertelur pada musim bunga. Di UK dan Ireland pancingan pantai terbaik dari musim luruh hingga sejuk, dengan kebanyakan sambaran selepas gelap dan semasa air pasang naik.",
+   "tactics": "Lontar flapper rig dua atau tiga mata kail dengan hirisan kecil ikan atau cacing dari pantai atau jeti pada waktu malam. Dari bot, hanyut di atas pasir dengan bulu berumpan sedikit di atas dasar.",
+   "eating": "Isi putih lembut dan halus. Makan sangat segar; terbaik digoreng atau dalam kek ikan.",
+   "care": "Saiz minimum terpakai di banyak kawasan. Lepaskan ikan kecil dengan cepat.",
+   "baits": [
+    "Hirisan makerel",
+    "Hirisan sotong",
+    "Lugworm",
+    "Ragworm",
+    "Sandeel"
+   ],
+   "lures": [
+    "Bulu atau rig udang",
+    "Jig logam kecil",
+    "Flapper berumpan dengan manik"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Kod berbintik dengan sesungut dagu jelas; whiting perak polos dengan sesungut kecil atau tiada dan tompok gelap di pangkal sirip dada.",
+    "pollack": "Rahang bawah pollack menonjol dan garis sisinya melengkung; rahang atas whiting menjulur dan garisnya lurus."
+   }
+  },
+  "spottedSeatrout": {
+   "name": "Spotted seatrout",
+   "summary": "Ahli keluarga drum yang perak dan bertompok di muara Teluk dan tenggara AS, juga dipanggil speckled trout. Salah satu ikan dekat pantai paling popular untuk pemancing umpan tiruan dan umpan.",
+   "identify": "Badan perak memanjang dengan belakang kelabu kehijauan gelap dan banyak tompok hitam bulat di belakang, sirip belakang dan ekor. Bahagian dalam mulut jingga, dengan satu atau dua taring menonjol di hujung rahang atas. Dua sirip belakang.",
+   "where": "Dataran rumput cetek, lubang pasir, beting tiram dan tepi paya, biasanya 1 hingga 3 m. Berpindah ke alur lebih dalam, terusan dan lubang pada cuaca sejuk atau kepanasan musim panas.",
+   "when": "Bertelur pada waktu malam dari musim bunga hingga panas. Makan paling banyak pada subuh, senja dan semasa air bergerak. Bulan terbaik berbeza mengikut wilayah; front sejuk pada musim sejuk menolak ikan ke air dalam yang lebih hangat.",
+   "tactics": "Hanyut di dataran rumput dengan udang hidup atau soft plastic di bawah popping cork, letupkannya setiap beberapa saat. Pada cahaya pertama, gerakkan umpan permukaan walking di atas rumput cetek dan lubang pasir.",
+   "eating": "Isi putih lembut dan halus. Ais dengan cepat dan makan segar, kerana ia tidak tahan beku.",
+   "care": "Mulut lembut mudah koyak, jadi gunakan drag ringan dan jaring. Had saiz, tangkapan dan slot adalah biasa; kendalikan ikan besar dengan lembut.",
+   "baits": [
+    "Udang hidup",
+    "Finger mullet",
+    "Pinfish",
+    "Croaker",
+    "Menhaden"
+   ],
+   "lures": [
+    "Soft plastic ekor dayung",
+    "Rig popping cork",
+    "Umpan permukaan walk-the-dog",
+    "Twitchbait terampai",
+    "Spoon emas"
+   ],
+   "lookAlikes": {
+    "redDrum": "Red drum berwarna gangsa dengan satu atau lebih tompok mata hitam di pangkal ekor dan tiada tompok di belakang; seatrout berwarna perak dengan banyak tompok."
+   }
+  },
+  "snook": {
+   "name": "Snook",
+   "summary": "Pemangsa sergah perak yang panjang di Florida dan Teluk Mexico, terdapat di sekitar bakau, jeti dan teluk masuk. Terkenal dengan larian dan lompatan kuat serta memotong tali pada struktur.",
+   "identify": "Badan perak panjang dengan garis sisi hitam tajam yang bersambung ke ekor. Dahi condong, mulut besar dengan rahang bawah menonjol. Dua sirip belakang berasingan. Tepi penutup insang sangat tajam.",
+   "where": "Pantai bakau, jeti, jambatan, dinding laut, teluk masuk dan laluan, serta di sepanjang pantai pada musim panas. Pada cuaca sejuk berpindah ke atas sungai, terusan dan ke lembangan kediaman yang dalam.",
+   "when": "Bertelur pada musim panas sekitar laluan, teluk masuk dan pantai. Peka terhadap sejuk dan berhenti makan dalam air sejuk. Menyambar terbaik semasa air bergerak dan pada waktu malam di bawah lampu jeti dan jambatan.",
+   "tactics": "Pancing bebas pilchard hidup ke arah tepi bakau semasa air surut. Pada waktu malam, lontar jig atau lalat melawan arus ke garisan bayang di bawah lampu jeti dan biarkan hanyut ke dalam cahaya.",
+   "eating": "Isi putih yang sedap. Buang kulit sebelum memasak, kerana ia memberi rasa seperti sabun.",
+   "care": "Biasanya diurus dengan ketat dengan musim tutup dan had slot. Penutup insang yang tajam boleh memotong tali dan tangan. Sokong badan semasa mengendalikan dan lepaskan ikan besar dengan cepat.",
+   "baits": [
+    "Pilchard atau sardin hidup",
+    "Pinfish",
+    "Mullet",
+    "Udang hidup",
+    "Potongan ladyfish"
+   ],
+   "lures": [
+    "Soft plastic ekor dayung",
+    "Jig bucktail",
+    "Plug permukaan",
+    "Twitchbait terampai",
+    "Lalat streamer putih"
+   ],
+   "lookAlikes": {}
+  },
+  "tarpon": {
+   "name": "Tarpon",
+   "summary": "Ikan sukan perak gergasi di pantai hangat Atlantik dan Teluk, dikenali sebagai raja perak. Dicari kerana lompatan yang menakjubkan dan perlawanan panjang, hampir selalu tangkap dan lepas.",
+   "identify": "Badan perak besar dan tinggi dipenuhi sisik sangat besar seperti plat. Mulut mendongak dengan rahang bertulang yang menonjol. Satu sirip belakang dengan jejari terakhir panjang yang menjuntai. Ekor bercabang dalam. Sering berguling di permukaan untuk menghirup udara.",
+   "where": "Teluk masuk, laluan, jambatan, pantai, kawasan belakang bakau dan sungai. Ikan muda hidup di terusan dan kolam payau. Ikan besar mengikuti pantai dan melalui laluan mengikut pasang surut.",
+   "when": "Di Florida penghijrahan utama berlaku dari musim bunga hingga pertengahan musim panas, dengan bertelur di luar pesisir pada musim panas. Memerlukan air hangat dan menjadi senyap pada cuaca sejuk. Menyambar terbaik pada subuh, senja, waktu malam dan semasa pasang surut kuat.",
+   "tactics": "Hanyutkan ketam hidup pada circle hook dengan air surut melalui laluan. Di pantai, pancing dengan melihat ikan yang berguling menggunakan lalat. Turunkan hujung joran ke arah ikan apabila ia melompat untuk mengelak tali putus.",
+   "eating": "Tidak dimakan; banyak tulang dan ikan hidangan yang buruk. Lepaskan semua ikan.",
+   "care": "Tangkap dan lepas ialah norma dan menyimpan ikan dihadkan di banyak kawasan. Pastikan ikan besar dalam air untuk bergambar dan pulihkannya sebelum dilepaskan.",
+   "baits": [
+    "Ketam hidup",
+    "Mullet",
+    "Pinfish",
+    "Threadfin herring",
+    "Udang hidup"
+   ],
+   "lures": [
+    "Lalat tarpon",
+    "Swimbait lembut besar",
+    "Jig bucktail",
+    "Plug berenang"
+   ],
+   "lookAlikes": {}
+  },
+  "bluefish": {
+   "name": "Bluefish",
+   "summary": "Pemangsa berkawan yang pantas dan bergigi di seluruh dunia, dipanggil tailor di Australia. Dikenali kerana serbuan permukaan yang ganas dan perlawanan kuat pada umpan tiruan dan umpan dari pantai dan bot.",
+   "identify": "Badan ramping dengan belakang hijau kebiruan dan sisi perak. Mulut besar dengan rahang bawah menonjol dan baris gigi setajam pisau cukur. Dua sirip belakang, ekor bercabang, dan tompok gelap di pangkal sirip dada.",
+   "where": "Pantai berombak, teluk masuk, kuala sungai, tanjung, jeti dan air terbuka, di mana sahaja kawanan ikan umpan berkumpul. Bergerak di sepanjang pantai dalam kawanan besar, selalunya mengejar ikan umpan ke air cetek.",
+   "when": "Di timur laut AS musim berlangsung dari penghujung musim bunga hingga luruh; di Mediterranean kebanyakannya musim panas hingga luruh. Di timur Australia tailor berlari dari musim luruh hingga sejuk (hemisfera selatan). Makan paling kuat pada subuh dan senja.",
+   "tactics": "Lontar slug logam atau popper ke dalam kawanan yang makan pada cahaya pertama dan gulung laju. Di ombak Australia, lontar pilchard pada mata kail bergabung ke dalam alur. Gunakan pemimpin dawai pendek atau berat untuk menghalang tali digigit putus.",
+   "eating": "Berlemak dan berperisa kuat; keluarkan darah dan ais serta-merta dan makan segar. Sesetengah kawasan mengeluarkan nasihat pengambilan untuk ikan besar.",
+   "care": "Gigi menyebabkan luka dalam: cabut kail dengan playar panjang dan jauhkan jari dari mulut. Had saiz dan tangkapan adalah biasa.",
+   "baits": [
+    "Menhaden atau bunker",
+    "Mullet",
+    "Pilchard pada mata kail bergabung",
+    "Sotong",
+    "Sandeel"
+   ],
+   "lures": [
+    "Slug atau spoon logam",
+    "Popper",
+    "Plug menyelam",
+    "Soft plastic pada jig berat",
+    "Spinner pemimpin dawai"
+   ],
+   "lookAlikes": {}
+  },
+  "summerFlounder": {
+   "name": "Summer flounder",
+   "summary": "Ikan pipih bermata kiri yang besar di pantai Atlantik AS, juga dipanggil fluke. Dihargai kerana kualiti hidangan dan cara makannya yang bergigi dan agresif.",
+   "identify": "Badan pipih terbaring pada sisi kanan dengan kedua-dua mata di sebelah kiri. Bahagian atas coklat dengan tompok berselerak, termasuk beberapa tompok mata jelas yang dilingkari warna pucat. Bahagian bawah putih. Mulut besar dengan gigi tajam.",
+   "where": "Dasar pasir dan lumpur di teluk, teluk masuk dan tepi alur, selalunya berbaring di cerun curam. Ikan lebih besar berpindah ke bangkai kapal, terumbu dan bonggol dekat pantai pada penghujung musim panas.",
+   "when": "Bergerak dekat pantai ke teluk dari penghujung musim bunga dan kekal sepanjang musim panas, kemudian menuju ke luar pesisir pada musim luruh untuk bertelur. Makan terbaik semasa air bergerak dengan air jernih, kebanyakannya pada siang hari.",
+   "tactics": "Hanyutkan bucktail yang dihias hirisan sotong atau ekor lembut, biarkan ia mengetuk dasar di sepanjang tepi alur. Apabila terasa berat, tunggu seketika, kemudian angkat dengan kuat.",
+   "eating": "Isi putih lembut yang sangat sedap. Fillet kedua-dua sisi.",
+   "care": "Musim dan had saiz biasanya ketat. Gunakan jaring, kerana ikan sering terlepas di permukaan, dan awasi gigi.",
+   "baits": [
+    "Hirisan sotong",
+    "Killifish hidup",
+    "Sand eel",
+    "Shiner atau spearing",
+    "Hirisan perut fluke"
+   ],
+   "lures": [
+    "Jig bucktail dengan ekor lembut",
+    "Soft plastic pada kepala jig",
+    "Rig spinner dan umpan"
+   ],
+   "lookAlikes": {}
+  },
+  "blackSeaBass": {
+   "name": "Black sea bass",
+   "summary": "Ikan dasar yang tegap di dasar berbatu sepanjang pantai Atlantik AS. Banyak di atas bangkai kapal dan terumbu dan salah satu ikan paling sedap dalam julatnya.",
+   "identify": "Badan tegap, kelabu gelap hingga hitam dengan tengah sisik yang pucat memberi rupa seperti jaring. Sirip belakang berduri panjang dengan tepi putih. Ekor sering mempunyai jejari panjang di atas. Jantan membiak menunjukkan bonggol biru di kepala.",
+   "where": "Dasar berbatu, bangkai kapal, terumbu, jeti dan hamparan kupang, biasanya 5 hingga 40 m. Berada rapat dengan struktur, selalunya berkumpulan. Berpindah ke luar pesisir ke air lebih dalam pada musim sejuk.",
+   "when": "Di Atlantik tengah dan New England ia dekat pantai dari penghujung musim bunga hingga luruh dan bertelur pada penghujung musim bunga dan panas. Menyambar sepanjang hari; pergerakan air membantu.",
+   "tactics": "Pancing rig dasar high-low dengan hirisan sotong terus di atas bangkai kapal dan terumbu. Kekalkan tali menegak, angkat pada ketukan pertama dan kerap alih kedudukan jika sambaran berhenti.",
+   "eating": "Isi putih tegap yang sangat sedap, baik utuh atau sebagai fillet.",
+   "care": "Duri sirip belakang dan penutup insang tajam; kendalikan dengan berhati-hati. Musim dan saiz minimum adalah biasa. Ikan dari air dalam mungkin terjejas oleh perubahan tekanan.",
+   "baits": [
+    "Hirisan sotong",
+    "Kerang",
+    "Ketam",
+    "Ikan potong",
+    "Sandworm"
+   ],
+   "lures": [
+    "Jig bucktail kecil",
+    "Jig diamond",
+    "Jig slow-pitch",
+    "Rig high-low dengan teaser"
+   ],
+   "lookAlikes": {}
+  },
+  "sheepshead": {
+   "name": "Sheepshead",
+   "summary": "Ikan berjalur berbadan tinggi di pantai Atlantik dan Teluk AS yang memakan kerang di sekitar tiang dan batu. Dikenali sebagai pencuri umpan yang mahir dan sedap dimakan.",
+   "identify": "Badan tinggi dan pipih, kelabu perak dengan lima atau enam palang menegak hitam jelas. Duri kuat pada sirip belakang dan dubur. Muncung tumpul dan mulut penuh gigi lebar seperti gigi manusia.",
+   "where": "Tiang jambatan dan jeti, jeti batu, dinding laut, timbunan batu dan beting tiram, dekat apa-apa yang ditutup teritip. Berpindah ke terumbu dan bangkai kapal dekat pantai untuk bertelur.",
+   "when": "Bertelur pada penghujung musim sejuk dan awal musim bunga, apabila ikan berkumpul dalam jumlah besar. Pancingan terbaik pada musim sejuk hingga musim bunga di Florida dan Teluk. Menyambar terbaik semasa air bergerak; makan pada siang hari.",
+   "tactics": "Jatuhkan ketam fiddler pada mata kail kecil yang kuat terus ke bawah di sebelah tiang. Rasa ketukan samar dan sentap mata kail dengan kuat serta-merta. Mengikis teritip dari tiang menarik ikan masuk.",
+   "eating": "Isi putih lembut yang sedap, walaupun sisik tebal dan duri menjadikan pembersihan perlahan.",
+   "care": "Duri pada sirip tajam. Had saiz dan tangkapan adalah biasa.",
+   "baits": [
+    "Ketam fiddler",
+    "Sand flea",
+    "Teritip atau tiram",
+    "Udang hidup",
+    "Kupang"
+   ],
+   "lures": [
+    "Jig kecil dihias umpan",
+    "Lalat ketam kecil",
+    "Tiruan ketam lembut kecil"
+   ],
+   "lookAlikes": {}
+  },
+  "redSnapper": {
+   "name": "Red snapper",
+   "summary": "Ikan terumbu merah jambu kemerahan di Teluk Mexico dan tenggara AS. Ikan hidangan yang dihargai, ditangkap di atas terumbu, bangkai kapal dan pelantar di luar pesisir, biasanya dalam musim yang diurus ketat.",
+   "identify": "Badan merah jambu kemerahan pudar menjadi merah jambu di perut, dengan mata merah dan muncung runcing. Satu sirip belakang dengan duri di hadapan. Ikan muda mempunyai tompok gelap di sisi atas di bawah sirip belakang lembut.",
+   "where": "Terumbu di luar pesisir, bangkai kapal, tebing, terumbu buatan dan pelantar minyak dan gas, kebanyakannya 20 hingga 100 m. Ikan besar berada dekat dasar; ikan lebih kecil sering naik di atas struktur.",
+   "when": "Bertelur pada musim panas. Boleh ditangkap sepanjang tahun di tempat yang dibuka, tetapi musim rekreasi sering pendek. Menyambar siang dan malam; pergerakan air membantu.",
+   "tactics": "Jatuhkan rig dasar dengan circle hook dan umpan potong di atas struktur; gulung ke atas sebaik joran melentur. Jika ikan besar malu, pancing bebas umpan berbeban ringan menuruni jejak chum.",
+   "eating": "Isi putih tegap yang sangat sedap.",
+   "care": "Biasanya musim terbuka pendek dan had ketat. Circle hook dan alat penurun membantu ikan yang dilepaskan terus hidup.",
+   "baits": [
+    "Sotong potong",
+    "Menhaden",
+    "Sardin",
+    "Cigar minnow",
+    "Pinfish hidup"
+   ],
+   "lures": [
+    "Jig menegak",
+    "Jig bucktail",
+    "Jig slow-pitch",
+    "Jig butterfly"
+   ],
+   "lookAlikes": {}
+  },
+  "kingMackerel": {
+   "name": "King mackerel",
+   "summary": "Pemangsa pelagik yang panjang dan bergigi di tenggara AS dan Teluk, dipanggil kingfish. Dikenali kerana larian pertama yang pantas dan ditangkap dengan tarikan dan pancingan umpan hidup dekat terumbu dan jeti.",
+   "identify": "Badan perak panjang dan ramping dengan belakang zaitun kebiruan. Garis sisi menurun tajam di bawah sirip belakang kedua. Sirip belakang depan kelabu polos tanpa tompok hitam. Mulut penuh gigi tajam. Ekor bercabang dalam.",
+   "where": "Terumbu dekat pantai, bangkai kapal, tebing, garisan pasang, teluk masuk dan hujung jeti memancing, biasanya dalam air hangat yang bersih. Mengikuti kawanan menhaden dan ikan umpan lain.",
+   "when": "Berhijrah ke utara pada musim bunga dan ke selatan pada musim luruh, dengan puncak pancingan semasa larian tersebut. Bertelur pada musim panas. Menyukai air hangat dan menyambar terbaik awal pagi.",
+   "tactics": "Tarik perlahan umpan hidup pada rig stinger dawai di sepanjang tepi terumbu dan garisan pasang. Tetapkan drag ringan dan biarkan larian pertama pergi, kerana tekanan berat menarik mata kail.",
+   "eating": "Berlemak, terbaik diasap atau dibakar segar. Ikan besar tinggi merkuri, jadi hadkan jumlah yang dimakan, terutamanya jika hamil.",
+   "care": "Gigi memotong tali dan jari; gunakan dawai dan playar. Had saiz dan tangkapan adalah biasa.",
+   "baits": [
+    "Menhaden hidup",
+    "Blue runner",
+    "Ribbonfish",
+    "Cigar minnow",
+    "Mullet"
+   ],
+   "lures": [
+    "Spoon tarikan",
+    "Plug menyelam",
+    "Rig ballyhoo berskirt",
+    "Jig bulu"
+   ],
+   "lookAlikes": {}
+  },
+  "mahiMahi": {
+   "name": "Mahi-mahi",
+   "summary": "Ikan laut biru yang cepat membesar dan berwarna terang di laut hangat seluruh dunia, juga dipanggil dolphinfish atau dorado. Sukan hebat dan sangat sedap dimakan.",
+   "identify": "Badan panjang meruncing ke ekor bercabang, dengan sirip belakang hampir sepanjang belakang. Hijau terang, biru dan emas ketika hidup, pudar selepas mati. Jantan dewasa mempunyai dahi curam dan segi empat.",
+   "where": "Di luar pesisir dalam air biru hangat, di sepanjang garisan rumpai terapung, serpihan, pelampung dan perubahan suhu. Kawanan berkumpul di bawah apa-apa yang terapung.",
+   "when": "Di luar pantai timur AS dan di Teluk kebanyakannya penghujung musim bunga hingga panas; di Mediterranean penghujung musim panas hingga luruh; di Australia terutamanya musim panas, Disember hingga April (hemisfera selatan). Makan pada siang hari dalam air hangat.",
+   "tactics": "Tarik umpan tiruan berskirt kecil atau ballyhoo berrig di sepanjang garisan rumpai. Kekalkan ikan pertama yang terkait dalam air di sebelah bot, kerana kawanan lain sering kekal dekat; kemudian lontar umpan atau jig kepada mereka.",
+   "eating": "Isi lembut yang sangat sedap. Sejukkan serta-merta: ikan yang tidak disejukkan dengan baik boleh menyebabkan keracunan scombroid.",
+   "care": "Cepat membesar tetapi popular; had tangkapan adalah biasa. Ikan yang meronta di geladak boleh mencederakan orang, jadi kawal dengan cepat.",
+   "baits": [
+    "Ballyhoo",
+    "Sotong",
+    "Potongan ikan",
+    "Pilchard hidup"
+   ],
+   "lures": [
+    "Umpan tarikan berskirt",
+    "Bulu tarikan",
+    "Popper",
+    "Jig bucktail",
+    "Lalat ikan umpan"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinTuna": {
+   "name": "Tuna sirip kuning",
+   "summary": "Tuna air hangat yang berkuasa, ditangkap di luar pesisir Amerika Utara dan Australia. Dicari kerana perlawanan panjang dan dalam serta daging berkualiti tinggi.",
+   "identify": "Badan berbentuk torpedo dengan belakang biru logam gelap dan perut putih perak. Jalur kuning keemasan di sepanjang sisi. Finlet kuning terang. Dewasa mempunyai sirip belakang kedua dan sirip dubur kuning panjang berbentuk sabit.",
+   "where": "Air biru di luar pesisir di atas ngarai, tepi pentas benua, gunung laut dan perubahan suhu, selalunya di bawah burung, sekitar ikan lumba-lumba, objek terapung dan alat penarik ikan.",
+   "when": "Di Teluk Mexico sering sepanjang tahun; di luar timur laut AS pada musim panas dan luruh; di tenggara Australia sering penghujung musim luruh hingga sejuk (hemisfera selatan). Paling aktif pada subuh dan senja.",
+   "tactics": "Tarik umpan tiruan berskirt di sekitar burung yang bekerja dan perubahan suhu. Atau sauh atau hanyut dan beri jejak potongan umpan yang stabil, hantar potongan berkait ke bawah jejak pada pemimpin fluorocarbon.",
+   "eating": "Sangat sedap. Keluarkan darah, perut dan ais serta-merta. Tuna besar mengandungi merkuri sederhana, jadi jangan dimakan setiap hari.",
+   "care": "Had saiz dan tangkapan terpakai di kebanyakan perairan. Perlawanan panjang meletihkan ikan; pulihkan yang dilepaskan dengan memegangnya dalam air sementara bot bergerak perlahan.",
+   "baits": [
+    "Pilchard atau makerel hidup",
+    "Potongan umpan",
+    "Sotong",
+    "Ikan terbang"
+   ],
+   "lures": [
+    "Umpan tarikan berskirt",
+    "Plug cedar",
+    "Stickbait",
+    "Popper",
+    "Jig logam"
+   ],
+   "lookAlikes": {}
+  },
+  "australasianSnapper": {
+   "name": "Snapper",
+   "summary": "Ikan terumbu merah jambu di selatan Australia dan New Zealand, sering dipanggil snapper sahaja. Sasaran utama pemancing bot dan darat serta sangat dihargai untuk hidangan.",
+   "identify": "Badan merah jambu tua hingga kuprum dengan banyak tompok biru terang kecil di separuh atas, pudar apabila membesar. Ikan besar dan tua membentuk bonggol di dahi dan hidung berisi. Gigi taring kuat, satu sirip belakang berduri.",
+   "where": "Terumbu pantai, serpihan batu dan kerikil, tepi pasir berhampiran terumbu dan teluk besar seperti Port Phillip, biasanya 5 hingga 80 m. Ikan lebih kecil di muara dan pelabuhan; ikan besar di sekitar dinding batu dan terumbu dalam.",
+   "when": "Bertelur kebanyakannya pada musim bunga dan panas (hemisfera selatan), menarik ikan besar ke teluk. Makan terbaik sekitar subuh, senja, waktu malam dan semasa pertukaran pasang surut, terutamanya selepas angin kencang mengocak air.",
+   "tactics": "Sauh di hulu arus terumbu, berley dan hanyutkan pilchard tanpa pemberat menuruni jejak. Atau lantunkan soft plastic pada kepala jig ringan di atas terumbu dan tepi pasir, biarkan ia tenggelam perlahan.",
+   "eating": "Isi putih yang sangat sedap, terbaik daripada ikan bersaiz sederhana. Keluarkan darah dan ais.",
+   "care": "Had saiz dan tangkapan terpakai dan sesetengah kawasan menutup pancingan semasa bertelur. Ikan besar ialah pembiak tua dan dilepaskan dengan baik dari air cetek.",
+   "baits": [
+    "Pilchard",
+    "Sotong",
+    "Tuna masin",
+    "Udang besar",
+    "Fillet ikan",
+    "Ketam"
+   ],
+   "lures": [
+    "Jerk shad soft plastic",
+    "Jig mikro",
+    "Blade atau umpan getar",
+    "Jig slow-pitch"
+   ],
+   "lookAlikes": {}
+  },
+  "duskyFlathead": {
+   "name": "Dusky flathead",
+   "summary": "Flathead terbesar, pemangsa sergah di muara timur Australia. Tangkapan biasa dengan soft plastic dan umpan serta sangat dihargai di pinggan.",
+   "identify": "Badan panjang dan pipih dengan kepala lebar dan rata serta mata di atas. Coklat berpasir hingga kelabu gelap dengan bintik, perut pucat. Mulut besar dengan gigi kecil. Duri tajam pada penutup insang dan sirip belakang.",
+   "where": "Dataran pasir dan lumpur, cerun alur, tepi rumpai dan kuala anak sungai di muara, berbaring tertimbus dengan hanya mata kelihatan. Menghadap arus menunggu makanan hanyut lalu.",
+   "when": "Bertelur pada musim bunga dan panas berhampiran kuala muara (hemisfera selatan). Pancingan terbaik dari musim bunga hingga luruh; lebih perlahan pada musim sejuk. Air surut dari dataran sering paling berhasil.",
+   "tactics": "Lantunkan soft plastic perlahan di dasar menuruni cerun curam semasa air surut, berhenti supaya ia berehat di atas pasir. Atau hanyutkan udang atau pilchard melintasi dataran dan tepi alur.",
+   "eating": "Isi putih yang sangat sedap. Fillet dengan berhati-hati di sekitar duri.",
+   "care": "Duri penutup insang menyebabkan luka yang menyakitkan; pegang di belakang kepala atau gunakan lip grip. Ikan besar ialah betina pembiak dan banyak kawasan melindunginya dengan had saiz maksimum.",
+   "baits": [
+    "Udang hidup atau segar",
+    "Pilchard",
+    "Poddy mullet",
+    "Whitebait",
+    "Cacing pantai atau darah"
+   ],
+   "lures": [
+    "Soft plastic ekor dayung",
+    "Blade atau umpan getar",
+    "Badan keras menyelam cetek",
+    "Grub soft plastic"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinBream": {
+   "name": "Bream sirip kuning",
+   "summary": "Bream perak di muara dan pantai timur Australia. Berhati-hati, kuat melawan dan terdapat di sekitar hampir setiap struktur, ikan utama memancing peralatan ringan dan umpan tiruan.",
+   "identify": "Badan bujur tinggi perak dengan belakang kehijauan hingga gangsa. Sirip pelvis dan dubur kuning serta ekor bawah bersemu kuning. Mulut kecil dengan gigi kuat, satu sirip belakang berduri.",
+   "where": "Rak tiram, dinding batu, tepi bakau, jeti, jambatan, tunggul dan pantai berombak, dari dataran cetek hingga alur lebih dalam. Sering makan rapat dengan struktur.",
+   "when": "Berpindah ke kuala muara dan pantai untuk bertelur pada musim sejuk (hemisfera selatan). Ditangkap sepanjang tahun; terbaik pada cahaya malap, selepas hujan dan semasa air pasang masuk dalam air jernih.",
+   "tactics": "Hanyutkan udang berbeban ringan di sebelah rak tiram atau tunggul dengan tali halus. Lontar crankbait kecil rapat ke dinding batu dan lantunkan di atas batu.",
+   "eating": "Isi putih manis yang sedap, terbaik daripada ikan sederhana. Buang sisik dan keluarkan darah.",
+   "care": "Duri sirip belakang tajam. Had saiz dan tangkapan terpakai di kebanyakan negeri.",
+   "baits": [
+    "Udang",
+    "Nipper atau yabby",
+    "Cacing pantai",
+    "Hirisan mullet",
+    "Pipi"
+   ],
+   "lures": [
+    "Grub soft plastic",
+    "Crankbait kecil",
+    "Blade",
+    "Walker permukaan kecil"
+   ],
+   "lookAlikes": {}
+  },
+  "kingGeorgeWhiting": {
+   "name": "King George whiting",
+   "summary": "Whiting bertompok di teluk dan dataran rumput laut selatan Australia. Dihargai sebagai salah satu ikan paling sedap di negara ini dan kegemaran pemancing bot kecil.",
+   "identify": "Badan panjang dan ramping dengan muncung runcing dan mulut kecil. Krim hingga perak dengan baris tompok coklat gangsa dan garis terputus di sepanjang badan atas. Dua sirip belakang, ekor sedikit bercabang.",
+   "where": "Petak pasir di celah hamparan rumput laut di teluk dan gulf cetek, seperti Port Phillip, Western Port dan Spencer Gulf, biasanya 2 hingga 10 m. Ikan lebih besar di atas pasir lebih dalam dan tepi terumbu.",
+   "when": "Pancingan terbaik pada musim panas dan luruh di selatan Australia (hemisfera selatan). Dewasa berpindah ke pantai terbuka untuk bertelur pada penghujung musim luruh dan sejuk. Menyambar terbaik sekitar pertukaran pasang surut dan pada cahaya malap.",
+   "tactics": "Sauh di atas petak pasir di sebelah rumput laut dan berley. Gunakan pemberat gelongsor dan trace panjang ke mata kail batang panjang kecil dengan pipi atau sotong. Tunggu tarikan stabil dan bukan menyentap pada ketukan.",
+   "eating": "Isi putih halus yang sangat sedap. Fillet dan masak ringkas.",
+   "care": "Had saiz dan tangkapan terpakai. Kendalikan ikan kecil dengan lembut dan lepaskan dengan cepat.",
+   "baits": [
+    "Pipi",
+    "Hirisan sotong",
+    "Kupang",
+    "Yabby bass",
+    "Koktel pipi dan sotong"
+   ],
+   "lures": [
+    "Cacing soft plastic kecil",
+    "Blade berumpan",
+    "Spoon kecil"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowtailKingfish": {
+   "name": "Yellowtail kingfish",
+   "summary": "Jack berkuasa di perairan sederhana Pasifik, dipanggil kingfish di Australia dan yellowtail di California. Dikenali kerana larian ganas kembali ke terumbu dan jeti pada peralatan berat.",
+   "identify": "Badan panjang dan berotot dengan belakang hijau kebiruan gelap dan perut putih perak, dibelah jalur kuning hingga gangsa dari mata ke ekor. Ekor kuning terang bercabang dalam. Sisik kecil.",
+   "where": "Puncak terumbu, tanjung, jeti, penanda alur, pulau dan gunung laut di luar pesisir, dari ombak cetek hingga 100 m atau lebih. Sering berkeliaran dalam kawanan sekitar ikan umpan.",
+   "when": "Di Australia terutamanya penghujung musim bunga hingga luruh (hemisfera selatan); di California musim bunga hingga luruh. Makan sepanjang hari, selalunya terbaik pada subuh dan semasa pasang surut kuat.",
+   "tactics": "Downrig sotong atau makerel hidup dekat tepi terumbu dan tiang jeti. Atau jig knife jig laju melalui kawanan yang ditandakan pada sounder. Kunci drag dan palingkan ikan sebelum ia sampai ke struktur.",
+   "eating": "Isi tegap yang sedap, terbaik daripada ikan sederhana; ikan sangat besar lebih kasar. Keluarkan darah dan ais.",
+   "care": "Had saiz dan tangkapan terpakai di kebanyakan kawasan. Ikan menerjun kuat ke struktur, jadi gunakan tali dan pemimpin kuat.",
+   "baits": [
+    "Sotong hidup",
+    "Makerel slimy atau biru",
+    "Yellowtail scad",
+    "Sardin",
+    "Garfish"
+   ],
+   "lures": [
+    "Knife jig",
+    "Stickbait",
+    "Popper",
+    "Soft plastic besar",
+    "Jig slow-pitch"
+   ],
+   "lookAlikes": {}
+  }
+ }
+}

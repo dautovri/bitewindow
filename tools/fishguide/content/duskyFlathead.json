@@ -1,0 +1,31 @@
+{
+  "id": "duskyFlathead",
+  "summary": "The largest flathead, an ambush predator of eastern Australian estuaries. A common catch on soft plastics and bait and highly regarded on the plate.",
+  "identify": "Long, flattened body with a broad, flat head and eyes on top. Sandy brown to dark grey with mottling, pale belly. Large mouth with small teeth. Sharp spines on the gill covers and dorsal fin.",
+  "lookAlikes": [],
+  "where": "Sand and mud flats, channel drop-offs, weed edges and creek mouths in estuaries, lying buried with only the eyes showing. Faces into the current waiting for food to wash past.",
+  "when": "Spawns in spring and summer near estuary mouths (southern hemisphere). Fishing is best from spring to autumn; slower in winter. The run-out tide off flats is often most productive.",
+  "baits": [
+    "Live or fresh prawn",
+    "Pilchard",
+    "Poddy mullet",
+    "Whitebait",
+    "Beach or blood worm"
+  ],
+  "lures": [
+    "Soft plastic paddletail",
+    "Blade or vibe",
+    "Shallow diving hardbody",
+    "Soft plastic grub"
+  ],
+  "tactics": "Hop a soft plastic slowly along the bottom down drop-offs as the tide falls, pausing so it rests on the sand. Or drift a prawn or pilchard across flats and channel edges.",
+  "lengthCm": {
+    "typical": [
+      35,
+      60
+    ],
+    "max": 120
+  },
+  "eating": "Excellent white flesh. Fillet with care around the spines.",
+  "care": "Gill cover spines cause painful cuts; grip behind the head or use lip grips. Large fish are breeding females and many areas protect them with a maximum size limit."
+}

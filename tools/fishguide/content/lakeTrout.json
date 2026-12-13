@@ -1,0 +1,40 @@
+{
+  "id": "lakeTrout",
+  "summary": "A large, long-lived char of deep, cold North American lakes. Targeted by trollers in summer and ice anglers in winter, it grows slowly and can reach a great size.",
+  "identify": "Grey to green body covered in pale spots, no red or pink spots. Deeply forked tail. Large head and mouth with sharp teeth. Lower fins may have a thin white edge.",
+  "lookAlikes": [
+    {
+      "id": "brookTrout",
+      "tell": "Brook trout have red spots, worm marks on the back and a nearly square tail; lake trout have a deeply forked tail."
+    },
+    {
+      "id": "arcticChar",
+      "tell": "Arctic char often show pink or red belly spots and a shallower forked tail; lake trout spots are all pale."
+    }
+  ],
+  "where": "Deep, clear, cold lakes. Near the surface and shoreline in spring after ice out and again in autumn. In summer it goes deep, often 15 to 40 m, below the thermocline near reefs, humps and schools of baitfish.",
+  "when": "Spawns in autumn on rocky shoals, often at night. Shallow in spring and late autumn, deep through summer. Prefers water around 8 to 12 C. Very popular through the ice in winter. Light matters less in deep water.",
+  "baits": [
+    "Dead smelt",
+    "Cisco strips",
+    "Sucker meat",
+    "Minnow"
+  ],
+  "lures": [
+    "Heavy jig",
+    "Tube jig",
+    "Trolling spoon",
+    "Flutter spoon",
+    "Large swimbait"
+  ],
+  "tactics": "Troll spoons or plugs with downriggers or lead core at the depth where a sonar shows baitfish. Through the ice, jig a tube or heavy spoon near bottom, then lift it slowly to draw fish up.",
+  "lengthCm": {
+    "typical": [
+      50,
+      80
+    ],
+    "max": 150
+  },
+  "eating": "Rich, oily flesh. Large fish carry higher contaminant levels in some lakes, so check local advisories and favour smaller fish for the table.",
+  "care": "Slow growth makes populations easy to overfish, so many waters have limits and seasons. Fish brought up from deep water may need careful, quick release."
+}

@@ -1,0 +1,1797 @@
+{
+ "species": {
+  "largemouthBass": {
+   "name": "Büyük ağızlı levrek",
+   "summary": "Kuzey Amerika'nın en popüler tatlı su sportif balığı; Avrupa'nın bazı bölgelerine de getirilmiştir. Yapay yemlere sert saldırır, ele sıkı sarılır ve iyi dövüşür.",
+   "identify": "Sırt yeşilden zeytin rengine, karın soluk, yanda kesik kesik koyu bir çizgi var. Ağzı büyük: üst çene gözün arka kenarını geçer. Derin bir çentik dikenli ve yumuşak sırt yüzgeçlerini neredeyse ikiye böler.",
+   "where": "Sıcak, sazlık göller, göletler ve yavaş akan nehirler. Ot kenarlarına, nilüferlere, devrilmiş ağaçlara, iskelelere ve derinlik kırılmalarına bakın. İlkbaharda sığda, yaz ortasında daha derin kenarlarda ve gölgede, sonbaharda yine düz alanlarda olur.",
+   "when": "Su yaklaşık 15 ila 20 °C'ye ulaşınca ilkbaharda ürer ve sığ suda yuvasını korur. Sıcak aylarda en hareketlidir; yazın şafak, alacakaranlık ve kapalı günler en iyisidir. Yaklaşık 10 °C'nin altında yavaşlar.",
+   "tactics": "Ağırlıklı bir silikon yemi veya jig'i örtünün arasındaki boşluklara atıp düşmesine izin verin, misinada bir titreme olup olmadığını izleyin. Işığın az olduğu saatlerde yüzey yemini ot yataklarının üzerinde duraklamalarla yavaşça çalıştırın.",
+   "eating": "Küçük balıkların eti güzel, hafif ve beyazdır. Büyük levrekleri bırakmak daha iyidir. Göl balıkları için yerel cıva uyarılarına uyun.",
+   "care": "Bazı bölgelerde üreme döneminde levrek avı veya tutulması kısıtlıdır. Sonradan getirildiği yerlerde taşıma veya salma kuralları geçerli olabilir.",
+   "baits": [
+    "Canlı küçük balık (shiner)",
+    "Büyük toprak solucanı",
+    "Kerevit",
+    "Kurbağa",
+    "Küçük güneş balığı"
+   ],
+   "lures": [
+    "Silikon solucanlar",
+    "Spinnerbait",
+    "Crankbait",
+    "Yüzey kurbağaları",
+    "Jig'ler",
+    "Popper'lar"
+   ],
+   "lookAlikes": {
+    "smallmouthBass": "Küçük ağızlı levrek bronz renklidir, dikey bantları vardır ve çenesi gözün altında biter; büyük ağızlıda yan çizgi vardır ve çene gözü geçer."
+   }
+  },
+  "walleye": {
+   "name": "Amerikan sudağı",
+   "summary": "Tadıyla meşhur, büyük bir Kuzey Amerika levreği. Çoğunlukla az ışıkta beslenir, bu yüzden akşam ve gece avı verimlidir.",
+   "identify": "Uzun, yuvarlak gövde; zeytin ila altın rengi, koyu eğer şeklinde lekeler. Işığı yansıtan büyük camsı gözler. Keskin dişler. Dikenli sırt yüzgecinin arkasında koyu leke, kuyruğun alt lobunda beyaz uç.",
+   "where": "Büyük göller, barajlar ve nehirler. Çakıllı ve kayalık resifler, burunlar, ot kenarları ve barajların altındaki akıntı kırılmaları. Alacakaranlıkta ve gece sığda, parlak günlerde ve yaz ortasında daha derinde.",
+   "when": "Buzlar çözüldükten hemen sonra, erken ilkbaharda sığ sudaki veya nehirdeki çakıl ve kayalıklarda ürer. İlkbahar ve sonbahar en iyisidir. Işığın az olduğu şafakta, alacakaranlıkta, gece ve rüzgarlı ya da kapalı günlerde en çok beslenir.",
+   "tactics": "Küçük balıkla süslü bir jig'i kayalık burunlarda dipte yavaşça sürükleyin. Akşam, resif kenarlarında ve rüzgar alan kıyılarda sığ dalan crankbait'leri trolling ile veya atarak çalıştırın.",
+   "eating": "En lezzet tatlı su balıklarından biri: sıkı, beyaz ve hafif. Büyük balıklardaki cıva için yerel uyarılara bakın.",
+   "care": "Üreme dönemi yasakları ve boy sınırları yaygındır. Kancayı çıkarırken keskin dişlere ve solungaç kapaklarına dikkat edin.",
+   "baits": [
+    "Toprak solucanı",
+    "Canlı küçük balık",
+    "Sülük",
+    "Kesilmiş balık şeritleri"
+   ],
+   "lures": [
+    "Jig ve küçük balık",
+    "Silikonlu jig",
+    "Crankbait'ler",
+    "Blade bait'ler",
+    "Spinner takımları"
+   ],
+   "lookAlikes": {
+    "zander": "Sudak onun Avrupa akrabasıdır: kuyruğun alt lobunda beyaz uç ve ilk sırt yüzgecinin arkasında koyu leke yoktur.",
+    "yellowPerch": "Sarı levrek daha yüksek gövdelidir, belirgin dikey bantları, küçük ağzı vardır ve sivri köpek dişleri yoktur."
+   }
+  },
+  "northernPike": {
+   "name": "Turna",
+   "summary": "Kuzey Amerika'nın kuzeyinde ve Avrupa'da yaşayan uzun gövdeli bir avcı. Agresif saldırıları ve boyutu onu yapay yem balıkçıları için ilk hedef yapar.",
+   "identify": "Sırt yüzgeci çok geride olan uzun gövde. Keskin dişlerle dolu ördek gagası burun. Yeşilden zeytin rengine, sıralar halinde açık fasulye biçimli benekler. Yanak tamamen pullu, solungaç kapağı yalnızca üst yarıda pullu.",
+   "where": "Otlu koylar, kamış kenarları, yavaş nehir kesimleri ve göllerdeki derinlik kırılmaları. Küçük turnalar otlarda durur; büyükler yazın daha derin, serin suya çekilir ve yem balığı sürülerinin yakınındaki kenarlarda devriye gezer.",
+   "when": "Buzlar çözüldükten kısa süre sonra erken ilkbaharda su basmış sığlıklarda ürer. Serin suda iyi beslenir, bu yüzden ilkbahar, sonbahar ve kış en iyisidir; yazın sabah erken veya derinde avlanın. Gün boyu aktiftir, çoğunlukla az ışıkta daha iyidir.",
+   "tactics": "Kaşık veya jerkbait'leri ot kenarlarında ve batık ot tepelerinin üstünde hızı değiştirerek atın. Kışın, derinlik kırılmalarının yakınında dipte ölü yem kullanın. Her zaman tel veya kalın bir şok misina kullanın.",
+   "eating": "Lezzetli beyaz et, ama çok sayıda Y biçimli kılçığı var; sofra için küçük turnalar daha iyidir. Büyük dişileri bırakın.",
+   "care": "Özellikle Avrupa'da ilkbaharda av yasakları yaygındır. Tel şok misina, uzun pense ve büyük bir kepçe kullanın; kancayı çabuk çıkarın ve gövdeyi destekleyin.",
+   "baits": [
+    "Ölü kızılgöz veya ringa",
+    "Gümüş balığı (smelt)",
+    "Canlı yem balığı",
+    "Sardalya"
+   ],
+   "lures": [
+    "Kaşıklar",
+    "Spinnerbait'ler",
+    "Büyük silikon swimbait'ler",
+    "Jerkbait'ler",
+    "Dönen kaşıklar (inline spinner)",
+    "Turna streamer'ları"
+   ],
+   "lookAlikes": {
+    "muskellunge": "Muskellunge açık gövdede koyu işaretlere ve alt yanakta pula sahip değildir; turnanın koyu gövdesinde açık benekler vardır."
+   }
+  },
+  "rainbowTrout": {
+   "name": "Gökkuşağı alabalığı",
+   "summary": "Kuzey Amerika'nın batısına özgüdür, Avrupa ve Avustralya'da yaygın olarak yetiştirilip salınır. Sert dövüşür, zıplar ve yem, yapay yem ve sinekleri kapar.",
+   "identify": "Hidrodinamik, gümüşten zeytine uzanan gövde ve yanda pembe veya kırmızı bir şerit. Sırtta, sırt yüzgecinde ve tüm kuyrukta küçük siyah benekler. Küçük yağ yüzgeci. Ağız gözün arkasına yakın biter.",
+   "where": "Serin nehirler, dereler, göller ve barajlar. Nehirlerde sığ akıntılar, havuzların başları ve akıntı birleşimleri. Göllerde giriş ağızları, burunlar ve yazın daha serin derinlikler. Salınan balıklar çoğu zaman yüzeye yakın gezer.",
+   "when": "Yabani balıklar geç kıştan ilkbahara kadar çakıllı derelerde ürer (Avustralya'da bu yaklaşık Haziran-Ekim'dir). Su yaklaşık 10 ila 18 °C iken en iyisidir. Şafakta, alacakaranlıkta ve böcek çıkışlarında beslenir; sıcak sudan kaçınır.",
+   "tactics": "Nehirlerde bir nimf veya solucanı sığ akıntılar ve akıntı birleşimlerinden doğal biçimde sürükleyin. Göllerde küçük bir spinner veya kaşığı atıp yavaşça çekin ya da giriş ağızları yakınında şamandıra altında yem bekletin.",
+   "eating": "Çok lezzetli, eti pembeden beyaza. Soğuk tutun ve taze yiyin. Bazı sularda yabani balık yalnızca yakala-bırak olarak avlanır.",
+   "care": "Alabalık için av yasakları, takım kuralları ve yakala-bırak suları yaygındır. Tutmadan önce ellerinizi ıslatın ve bırakırken balığı suda tutun.",
+   "baits": [
+    "Solucanlar",
+    "Kurtçuk (maggot)",
+    "Somon yumurtası",
+    "Mısır",
+    "Hamur yem",
+    "Un kurdu"
+   ],
+   "lures": [
+    "Küçük spinner'lar",
+    "Kaşıklar",
+    "Nimfler",
+    "Kuru sinekler",
+    "Woolly Bugger'lar",
+    "Küçük balık taklidi yemler"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Dere alabalığında etrafı soluk halkalı kırmızı veya turuncu benekler vardır ve kuyrukta az benek bulunur; gökkuşağında pembe şerit ve benekli kuyruk vardır.",
+    "cohoSalmon": "Coho'nun koyu ağzında beyaz diş etleri vardır ve beneklenme yalnızca kuyruğun üst lobundadır; gökkuşağının ağzı açık renklidir ve kuyruğu baştan sona benekli."
+   }
+  },
+  "crucianCarp": {
+   "name": "Havuz balığı",
+   "summary": "Havuz ve göllerde yaşayan, küçük ve yüksek gövdeli bir Avrupa sazanı. Ürkek, hassas vuran bir balıktır; hafif şamandıra takımlarını ödüllendirir.",
+   "identify": "Çok yüksek, yuvarlak gövde, bronzdan altına. Bıyık yok. Dışa doğru kavisli kenarı olan uzun sırt yüzgeci. Yuvarlak yüzgeçler ve kuyruk. Gençlerde çoğu zaman kuyruk kökünde koyu bir leke görülür.",
+   "where": "Küçük, durgun, otlu göletler, eski çukurlar ve göl kenarları. Nilüferlerin, kamış yataklarının ve yumuşak çamurlu diplerin yakınına bakın; genellikle 2 m'den sığ suda.",
+   "when": "Sıcak suda geç ilkbahardan erken yaza kadar ürer. En iyi geç ilkbahardan erken sonbahara kadar beslenir, en çok şafakta ve alacakaranlıkta. Soğuk suda çok sakindir.",
+   "tactics": "Yalnızca küçük bir ucu görünecek şekilde kurşunlanmış hassas bir şamandıra, ince misina ve küçük bir iğne kullanın. Nilüferlerin yakınında az miktarda gevşek yemin üzerinde avlanın ve en küçük batma veya kalkmada iğneyi vurun.",
+   "eating": "Yenir ama kılçıklıdır; olta balıkçıları çoğunu geri bırakır.",
+   "care": "Gerçek havuz balığı, kısmen japon balığı ve sazanla melezleşme yüzünden bazı bölgelerde azalıyor. Birçok balıkçılık alanı hepsinin geri bırakılmasını ister.",
+   "baits": [
+    "Kurtçuk (maggot)",
+    "Tatlı mısır",
+    "Ekmek kesiği (punch)",
+    "Küçük pelet",
+    "Solucanlar",
+    "Caster'lar"
+   ],
+   "lures": [
+    "Küçük nimfler",
+    "Minik ekmek sinekleri",
+    "Küçük maggot sinekleri"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Sazanın ağzının çevresinde dört bıyığı ve daha uzun bir gövdesi vardır; havuz balığında bıyık yoktur.",
+    "commonBream": "Çapak daha yassıdır, uzun bir anal yüzgeci ve öne uzanan borumsu bir ağzı vardır; havuz balığı daha yuvarlak ve kısa anal yüzgeçlidir."
+   }
+  },
+  "commonCarp": {
+   "name": "Sazan",
+   "summary": "Avrupa ve Asya'ya özgü, güçlü ve ağır bir dip balığı; Kuzey Amerika ve Avustralya'ya getirilmiştir. Boyutu ve uzun, güçlü dövüşü için avlanır.",
+   "identify": "Kalın gövde, bronzdan altına, iri pullu (aynalı sazanın dağınık büyük pulları vardır, derisiz sazanda neredeyse hiç yoktur). Ağızda dört bıyık. Ön tarafında tırtıklı dikeni olan uzun sırt yüzgeci.",
+   "where": "Göller, göletler, yavaş nehirler ve kanallar. Kamış yataklarının, nilüferlerin, sarkan ağaçların, çakıl yığınlarının ve çamurlu koyların kenarlarında. İlkbahar ve yazın sıcak, sığ kenarlar; kışın daha derin yerler.",
+   "when": "Su yaklaşık 18 °C olunca geç ilkbahardan erken yaza kadar otlu sığlıklarda ürer. En çok ilkbahardan sonbahara beslenir, çoğunlukla şafakta, alacakaranlıkta ve geceleri. Kışın da tutulur ama daha yavaştır.",
+   "tactics": "Saç sistemli (hair rig) bir boilie veya mısırı, küçük bir yem yatağı üzerinde bolt rig ile atıp bekleyin. Yazın kenarları gezip yüzeyde beslenen balıklara ekmek veya köpek bisküvisi yüzdürün.",
+   "eating": "Avrupa ve Asya'da yaygın olarak yenir; bazı sularda çamur tadı olabilir. Geri bıraktığınız balıklar için yumuşak bir mat kullanın ve kancayı dikkatle çıkarın.",
+   "care": "Avustralya'da ve Kuzey Amerika'nın bazı bölgelerinde zararlı türdür ve çoğu zaman canlı bırakılamaz. Birçok Avrupa balıkçılık alanı tüm sazanların geri bırakılmasını şart koşar.",
+   "baits": [
+    "Boilie'ler",
+    "Tatlı mısır",
+    "Ekmek",
+    "Pelet",
+    "Solucanlar",
+    "Kaplan fıstığı"
+   ],
+   "lures": [
+    "Ekmek veya köpek bisküvisi sinekleri",
+    "Küçük nimfler",
+    "Sazan yumurtası sinekleri"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Havuz balığında bıyık yoktur ve gövdesi daha yüksek ve yuvarlaktır; sazanın dört bıyığı vardır.",
+    "tench": "Kadife balığı zeytin yeşilidir, çok küçük pulları, kırmızı gözleri ve yalnızca iki küçük bıyığı vardır."
+   }
+  },
+  "europeanPerch": {
+   "name": "Tatlı su levreği",
+   "summary": "Avrupa göllerinin ve nehirlerinin çizgili levreği; Avustralya'ya redfin adıyla da getirilmiştir. Gözüpek, kolay tutulur ve yemesi güzeldir.",
+   "identify": "Kambur sırt, yeşilimsi gövde ve beş ila dokuz koyu dikey bant. İki ayrı sırt yüzgeci; ilki dikenli ve arkasında koyu leke var. Turuncudan kırmızıya karın ve anal yüzgeçler. Kaba pullar.",
+   "where": "Göller, yavaş nehirler, kanallar ve barajlar. Ot yatakları, kamışlar, iskeleler, tekne bağlama yerleri, batık ağaçlar ve derinlik kırılmaları çevresinde. Küçük levrekler sığlarda sürü yapar; büyükler daha derinde ve yapıların yanında durur.",
+   "when": "İlkbaharda ürer, yumurtalarını otlara ve dallara şerit halinde bırakır. Tüm yıl vurur; sonbahar ve kış en büyük balıkları verir. Şafakta, alacakaranlıkta ve kapalı günlerde en hareketlidir.",
+   "tactics": "Küçük bir silikon yemi iskelelerin, teknelerin ve derinlik kırılmalarının yanında drop-shot ile, neredeyse hareket ettirmeden bırakın. Ya da örtünün yakınında solucanı şamandıra ile avlayın; levrekler çoğu zaman bağlı teknelerin altında durur.",
+   "eating": "Mükemmel, sıkı, beyaz fileto. Dikenli yüzgeçleri ve sert pulları var; derisini soyun veya fileto yapın.",
+   "care": "Sırt yüzgecinde ve solungaç kapağında keskin dikenler vardır. Avustralya'nın bazı bölgelerinde redfin ilan edilmiş zararlıdır; canlı bırakılamaz ve taşınamaz.",
+   "baits": [
+    "Solucanlar",
+    "Kurtçuk (maggot)",
+    "Küçük canlı balık",
+    "Karides",
+    "Caster'lar"
+   ],
+   "lures": [
+    "Küçük spinner'lar",
+    "Drop-shot silikonlar",
+    "Küçük jig'ler",
+    "Küçük crankbait'ler",
+    "Streamer'lar"
+   ],
+   "lookAlikes": {
+    "yellowPerch": "Sarı levrek çok benzer ama alt yüzgeçleri sarımsıdır; Avrupa'da değil Kuzey Amerika'da yaşar.",
+    "zander": "Sudak daha ince yapılıdır, camsı gözleri, köpek dişleri ve belirsiz işaretleri vardır; levrek kamburdur ve belirgin bantları vardır."
+   }
+  },
+  "commonBream": {
+   "name": "Çapak balığı",
+   "summary": "Göllerde, kanallarda ve yavaş nehirlerde yaşayan, yüksek gövdeli bir Avrupa sürü balığı. Feeder ve şamandıra takımlarıyla çok sayıda tutulur, yarışma balıkçılığının vazgeçilmezidir.",
+   "identify": "Uzun, ince, yanlardan yassı gövde; yetişkinlerde bronz, gençlerde (skimmer) gümüşi. Uzun anal yüzgeç. Aşağı doğru boru gibi uzanan ağızlı küçük kafa. Koyu gri yüzgeçler. Çok kaygan.",
+   "where": "Büyük göller, barajlar, kanallar ve yavaş, derin nehirler. Açık suda yumuşak çamur ve balçık üzerinde beslenir, çoğunlukla derin orta bölümlerde. Sürüler dolaşır, bu yüzden kabarcıklara ve bulanık suya bakın.",
+   "when": "Geç ilkbahardan erken yaza kadar otlu sığlıklarda ürer. Geç ilkbahardan sonbahara kadar en iyisidir. Alacakaranlıkta, geceleri ve hafif dalgalı, sıcak, kapalı günlerde yoğun beslenir.",
+   "tactics": "Kafes veya method feeder ile, maggot ve mısırla doldurulmuş yem karışımı yatağı üzerinde, aynı noktaya isabetli atışlarla avlanın. Sürüler kısa kısa beslenir, bu yüzden noktayı yemle dolu tutun.",
+   "eating": "Kılçıklıdır ve Batı Avrupa'da nadiren yenir; genellikle geri bırakılır. Geniş bir kepçe ağında yalnızca kısa süre tutun.",
+   "care": "Bazı ülkelerde nehir balıklarına ilkbaharda av yasağı uygulanır. Nazikçe tutun; kalın mukusu derisini korur.",
+   "baits": [
+    "Kurtçuk (maggot)",
+    "Solucanlar",
+    "Tatlı mısır",
+    "Caster'lar",
+    "Ekmek",
+    "Pelet"
+   ],
+   "lures": [
+    "Küçük nimfler",
+    "Kan kurdu sinekleri",
+    "Küçük buzzer sinekleri"
+   ],
+   "lookAlikes": {
+    "roach": "Kızılgözün kırmızı gözü, kısa anal yüzgeci ve daha yuvarlak gövdesi vardır; çapağın uzun anal yüzgeci ve kaygan, yassı gövdesi vardır.",
+    "crucianCarp": "Havuz balığının uzun sırt ve kısa anal yüzgeci vardır; çapağın kısa sırt ve uzun anal yüzgeci vardır."
+   }
+  },
+  "europeanSeaBass": {
+   "name": "Levrek",
+   "summary": "Avrupa kıyılarında yaşayan, gümüşi ve sert dövüşen bir avcı. Sörf, kayalık ve haliçlerde avlanır; kıyıya yakın yapay yem ve yemleri kapar.",
+   "identify": "Koyu gri sırtlı, beyaz karınlı hidrodinamik gümüş gövde. İki ayrı sırt yüzgeci; ilkinde güçlü dikenler var. Solungaç kapağında keskin dikenler. İri pullar. Gençlerde siyah benekler olabilir.",
+   "where": "Sörf plajları, kayalık resifler, liman duvarları, haliçler ve nehir ağızları. Köpüklü suda, kayaların çevresinde ve gelgit çizgileri boyunca avlanır. Sıcak aylarda çoğunlukla kıyıya yakın sığ suda.",
+   "when": "Kıyıda çoğunlukla ilkbahardan geç sonbahara kadar, yaz ve sonbaharda zirve yapar. Kışın ve erken ilkbaharda açık denizde ürer. Kabaran gelgitte, şafakta, alacakaranlıkta, geceleri ve fırtına sonrası sörfte en iyisidir.",
+   "tactics": "Şafakta kayalık zemin üzerine veya sörfe sığ dalan bir minnow ya da yüzey yemi atıp düzenli çekin. Ya da kabaran gelgitte haliç kanallarında dipte soyunma yengeci (peeler crab) kullanın.",
+   "eating": "Mükemmel, sıkı ve beyaz. Tutarken ve fileto yaparken dikenlere dikkat edin.",
+   "care": "İngiltere'de ve AB'de katı kurallar yaygındır: asgari boylar, av limitleri ve yıldan yıla değişen yakala-bırak dönemleri. Yüzgeçlerdeki ve solungaç kapaklarındaki dikenler keser.",
+   "baits": [
+    "Soyunma yengeci (peeler crab)",
+    "Deniz solucanı (ragworm)",
+    "Kum yılanbalığı (sandeel)",
+    "Kalamar",
+    "Uskumru şeridi",
+    "Kum solucanı (lugworm)"
+   ],
+   "lures": [
+    "Yüzey yemleri",
+    "Silikon sandeel'ler",
+    "Minnow yemler",
+    "Metal jig'ler",
+    "Clouser sinekleri"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticCod": {
+   "name": "Morina",
+   "summary": "Kuzey Atlantik'in büyük, soğuk su balığı; tekneden ve kıyıdan aranır. Lezzetiyle ve kış avıyla ünlüdür.",
+   "identify": "Üç sırt ve iki anal yüzgeçli ağır gövde. Çenenin altında tek bir bıyık. Üst çene alttan uzun. Kahverengi, yeşil veya kırmızımsı, benekli; soluk, kavisli bir yan çizgi.",
+   "where": "Açıkta kayalık zemin, batıklar, resifler ve kum bankları; soğuk aylarda dik plajlar, iskeleler ve kayalık kıyılar da. Büyük balıklar çoğunlukla daha derinde, yapıların yakınında ve çakıl veya midye yataklarında bulunur.",
+   "when": "Kıyı avı geç sonbahar ve kışın, özellikle fırtınalardan sonra ve büyük gelgitlerde en iyisidir. Batıklarda tekne avı yılın büyük bölümünde işe yarar. Geç kıştan ilkbahara kadar ürer. Gece gündüz beslenir.",
+   "tactics": "Tekneden batıkların ve resiflerin üzerinde dibe yakın bir pirk veya silikon shad ile jig yapın. Kıyıdan, denizden esen rüzgar sonrası sert zeminde kum solucanı ve kalamar karışımını makaralı (pulley) takımla avlayın.",
+   "eating": "Mükemmel, pul pul ayrılan beyaz et. Yakalar yakalamaz kanını akıtın ve soğutun. Birçok bölgede stoklar azaldı, bu yüzden yalnızca ihtiyacınız kadarını alın.",
+   "care": "Morina stokları birçok bölgede baskı altındadır; boy sınırları, av limitleri ve yasaklar yaygındır ve sık değişir.",
+   "baits": [
+    "Kum solucanı (lugworm)",
+    "Soyunma yengeci (peeler crab)",
+    "Kalamar",
+    "Midye",
+    "Uskumru",
+    "Jilet midyesi"
+   ],
+   "lures": [
+    "Pirk'ler",
+    "Silikon shad'ler",
+    "Tüylü takımlar veya muppet'lar",
+    "Metal jig'ler"
+   ],
+   "lookAlikes": {
+    "pollack": "Pollak'ın alt çenesi öne çıkar, yan çizgisi koyu ve kavislidir ve çene bıyığı yoktur.",
+    "saithe": "Saithe'in yan çizgisi düz ve soluktur, alt çenesi biraz daha uzundur ve bıyığı çok küçüktür veya hiç yoktur.",
+    "whiting": "Bakalyaro ince yapılıdır, göğüs yüzgeci dibinde koyu bir leke vardır ve bıyığı yoktur veya çok küçüktür."
+   }
+  },
+  "atlanticMackerel": {
+   "name": "Uskumru",
+   "summary": "Kuzey Atlantik'in hızlı, sürü halinde yaşayan balığı. Yazın kıyıya gelir; yemek ve yem olarak, tüylü takımlar ve küçük yemlerle çok sayıda tutulur.",
+   "identify": "Torpil biçimli gövde. Koyu dalgalı bantlı, yansımalı mavi-yeşil sırt, gümüş-beyaz karın. İki iyice ayrı sırt yüzgeci ve derin çatallı kuyruğa doğru bir sıra küçük yüzgeççik.",
+   "where": "Açık kıyı, iskeleler, liman duvarları, kayalıklar ve tekneler. Orta suda ve yüzeyde küçük balıkları kovalar. Sıcak suyla kıyıya gelir, kış için daha derin suya çekilir.",
+   "when": "Kuzey Atlantik'te kıyıya çoğunlukla geç ilkbahardan erken sonbahara kadar gelir. İlkbahar ve erken yazda ürer. Şafakta, alacakaranlıkta ve kabaran gelgitte, çoğunlukla dalan kuşların yem balığını gösterdiği yerlerde en iyisidir.",
+   "tactics": "İskeleden veya tekneden bir sıra tüylü takımı veya küçük metal yemi atın, batmasına izin verin, sonra kaldırmalarla hızlı çekin. Bir balık geldiğinde sürü genellikle yakındadır.",
+   "eating": "Zengin, yağlı ve taze iken çok güzel. Çabuk bozulur: serin tutun ve aynı gün yiyin ya da dondurun.",
+   "care": "Yalnızca kullanacağınız kadarını alın. Bazı bölgelerde uskumru için av limitleri vardır.",
+   "baits": [
+    "Uskumru şeridi",
+    "Kum yılanbalığı (sandeel)",
+    "Şamandıra altında balık şeridi",
+    "Deniz solucanı (ragworm)"
+   ],
+   "lures": [
+    "Tüylü takımlar",
+    "Küçük metal spinner'lar",
+    "Sabiki takımları",
+    "Küçük metal jig'ler"
+   ],
+   "lookAlikes": {}
+  },
+  "seaTrout": {
+   "name": "Deniz alası",
+   "summary": "Dere alabalığının (Salmo trutta, dere alabalığı ile aynı tür) denize giden biçimi. Üremek için denizden nehirlere döner ve çoğunlukla geceleri avlanır.",
+   "identify": "Somon gibi gümüşi gövde; çoğu yan çizginin üstünde, çoğunlukla X biçimli siyah benekler. Kalın kuyruk sapı ve kare kuyruk. Üst çene gözün arkasını geçer. Dere alabalığıyla aynı tür.",
+   "where": "Haliçler, deniz körfezleri (sea loch), korunaklı kıyılar ve nehirler. Nehirlerde gündüz derin havuzlarda ve örtü altında dinlenir, geceleri havuz kuyruklarına ve akıntılara çıkar. Denizde ot, kaya ve nehir ağızlarının yakınında.",
+   "when": "Nehirlere çoğunlukla geç ilkbahardan sonbahara kadar girer, yazın zirve yapar. Geç sonbahardan kışa kadar ürer. Nehirlerde geceleri, ideal olarak sıcak yaz gecelerinde hava karardıktan sonra avlanın. Tuzlu suda şafak ve alacakaranlık.",
+   "tactics": "Geceleri, yavaş batan bir misina ile ıslak sineği havuz kuyruklarından çaprazlama aşağı doğru salındırın. Haliçlerde ve kıyıda şafakta ot ve kayaların üzerine ince kaşıklar veya küçük minnow yemler atın.",
+   "eating": "Mükemmel pembe et. Birçok nehir büyük veya renklenmiş balıkların bırakılmasını teşvik eder.",
+   "care": "Ruhsat, av dönemleri, yöntem kuralları ve yakala-bırak yaygındır. Kancayı çıkarırken balığı ıslak ve suda tutun.",
+   "baits": [
+    "Solucanlar",
+    "Kum yılanbalığı (sandeel)",
+    "Küçük balık",
+    "Karides",
+    "Deniz solucanı (ragworm)"
+   ],
+   "lures": [
+    "Islak sinekler",
+    "Tüp sinekler",
+    "Küçük spinner'lar",
+    "İnce kaşıklar",
+    "Küçük minnow yemler",
+    "Yüzey yemleri"
+   ],
+   "lookAlikes": {
+    "atlanticSalmon": "Somonun kuyruk sapı incedir, kuyruğu çatallıdır ve çenesi gözün altında biter; deniz alasının çenesi gözü geçer.",
+    "brownTrout": "Aynı tür. Nehirde yaşayan dere alabalıkları altın renkli ve kırmızı benekli, deniz alaları gümüşi ve siyah benekli."
+   }
+  },
+  "flounder": {
+   "name": "Dere pisisi",
+   "summary": "Avrupa kıyılarında yaşayan, tatlı suya da çıkan küçük bir yassı balık. Plajlardan, haliçlerden ve nehirlerden, çoğunlukla kışın tutulur.",
+   "identify": "Yassı oval balık; gözler genellikle sağ tarafta. Kahverengiden yeşilimsiye üst yüz, bazen mat turuncu benekler. Yan çizgi ve yüzgeç diplerinde kaba, dikenli pullar. Beyaz alt yüz.",
+   "where": "Çamurlu ve kumlu haliçler, limanlar, gelgitli nehirler ve korunaklı plajlar. Kabaran gelgitte kanallardan ve derelerden çıkıp çamur sığlıklarında beslenir. Nehirlerde tatlı suya kadar uzun mesafe gidebilir.",
+   "when": "Haliçlerde geç yazdan kışa kadar en iyisidir. Geç kıştan ilkbahara kadar ürmek için denize gider. Kabaran gelgitte ve çekilmenin ilk bölümünde, gece gündüz beslenir.",
+   "tactics": "Kabaran gelgitte haliç kanallarında iki iğneli flapper takımıyla deniz solucanı veya soyunma yengeci kullanın. İğnenin üstündeki küçük parlak boncuklar yardımcı olur. Yemi hareket ettirmek için birkaç dakikada bir yavaşça çekin.",
+   "eating": "Orta ile iyi arası lezzet, temiz sudan taze iken en iyisi. Fileto yapın veya bütün pişirin.",
+   "care": "Bazı bölgelerde asgari karaya çıkarma boyları geçerlidir.",
+   "baits": [
+    "Deniz solucanı (ragworm)",
+    "Soyunma yengeci (peeler crab)",
+    "Kum solucanı (lugworm)",
+    "Midye",
+    "Karides"
+   ],
+   "lures": [
+    "Yemli pisi kaşıkları",
+    "Küçük silikon solucanlar",
+    "Boncuklu çekici takımlar"
+   ],
+   "lookAlikes": {
+    "plaice": "Pisi balığında parlak turuncu benekler, pürüzsüz deri ve gözlerin arkasında kemik kabarcıklar vardır; dere pisisi yüzgeç diplerinde pürüzlüdür."
+   }
+  },
+  "stripedBass": {
+   "name": "Çizgili levrek",
+   "summary": "ABD Atlantik kıyısının büyük çizgili levreği; üremek için nehirlere çıkar, göllere de salınır. Sörf ve haliç avının ilk hedeflerinden biri.",
+   "identify": "Yanlarda yedi veya sekiz kesintisiz koyu çizgisi olan uzun gümüş gövde. İki ayrı sırt yüzgeci, ilki dikenli. Koyu zeytinden maviye sırt, beyaz karın. Alt çene biraz daha uzun.",
+   "where": "Sörf plajları, kayalık kıyılar, mendireğler, ağızlar, haliçler ve gelgitli nehirler; göllerde burunlar ve kanallar üzerinde açık su. Akıntılarda, akıntı birleşimlerinde ve yem sürülerinde durur. İlkbaharda kuzeye, sonbaharda güneye göç eder.",
+   "when": "İlkbaharda nehirlerde ürer. Atlantik kıyısında ilkbahar ve sonbahar göçleri en verimli dönemlerdir. Az ışıkta, geceleri ve hareketli gelgitlerde en iyi beslenir; yaz balıkları çoğu zaman derine iner veya geceleri beslenir.",
+   "tactics": "Şafakta ve alacakaranlıkta yüzen plug'ları veya bucktail'leri sörfe, akıntılara ve ağızlara atıp düzenli çekin. Ya da çekilen gelgitte dipte dairesel iğne (circle hook) ile bunker parçaları kullanın.",
+   "eating": "İyi beyaz et. Büyük balıklar daha çok kirletici taşır; eyalet uyarılarına uyun ve limitler içinde kalın.",
+   "care": "Slot limitleri, boy kuralları, av dönemleri ve circle hook kuralları yaygındır ve sık değişir. Büyük üreme balıklarını dikkatle bırakın.",
+   "baits": [
+    "Bunker",
+    "İstiridye türleri (clam)",
+    "Yılanbalıkları",
+    "Kan solucanı",
+    "Kum solucanı",
+    "Kalamar"
+   ],
+   "lures": [
+    "Bucktail jig'ler",
+    "Silikon shad'ler",
+    "Yüzen plug'lar",
+    "Yüzey kalemleri (pencil)",
+    "Clouser sinekleri"
+   ],
+   "lookAlikes": {
+    "whiteBass": "Beyaz levrek daha kısa ve daha yüksektir, çizgileri belirsiz ve kesiktir; çizgili levrek daha uzundur ve çizgileri keskin, kesintisizdir."
+   }
+  },
+  "redDrum": {
+   "name": "Kızıl gölge balığı",
+   "summary": "ABD Atlantik ve Körfez kıyılarının bakır renkli bir drum balığı. Sığ bataklık ve düz sularda beslenir, gözle bakarak avlanmanın gözdesi.",
+   "identify": "Uzun gövde, bakırdan bronza sırt, beyaz karına doğru solar. Kuyruk dibinde bir veya daha fazla siyah leke. Çene bıyığı olmayan, aşağı bakan ağız. Kare kenarlı kuyruk.",
+   "where": "Sığ düzlükler, bataklık kenarları, istiridye bankları, dere ağızları, iskeleler ve sörf. Küçük balıklar haliçlerde ve bataklıklarda, çoğu zaman sığ suda kuyruğunu göstererek beslenir. Büyük üreme balıkları sörfte ve ağızların yakınında durur.",
+   "when": "Yayılım alanının büyük bölümünde yıl boyu bulunur. Büyük balıklar geç yazdan sonbahara kadar ağızların ve geçitlerin yakınında ürer. Hareketli gelgitlerde en iyisidir; kabaran gelgit balıkları düzlüklere iter. Gece gündüz beslenir.",
+   "tactics": "Düzlüklerde kuyruğunu gösteren balıkların önüne altın kaşık veya silikon yemi gözle bakarak atın. Sörfte ve geçitlerde dipte dairesel iğneyle kesilmiş kefal veya yengeç kullanın.",
+   "eating": "Orta boy balıklar çok güzeldir; büyük bull red'ler serttir ve genellikle bırakılır.",
+   "care": "Slot limitleri ve av limitleri yaygındır; büyük üreme balıkları genellikle bırakılmalıdır. Yemle birlikte circle hook kullanın.",
+   "baits": [
+    "Karides",
+    "Kefal parçaları",
+    "Yengeç",
+    "Menhaden",
+    "Kesilmiş yem balığı"
+   ],
+   "lures": [
+    "Altın kaşıklar",
+    "Silikon paddletail'ler",
+    "Jig'ler",
+    "Yüzey walker'ları",
+    "Yengeç ve karides sinekleri"
+   ],
+   "lookAlikes": {
+    "spottedSeatrout": "Benekli deniz alasının sırtında ve yüzgeçlerinde çok sayıda küçük benek ve iki büyük köpek dişi vardır; kızıl gölge balığında kuyruğun yakınında birkaç benek bulunur."
+   }
+  },
+  "smallmouthBass": {
+   "name": "Küçük ağızlı levrek",
+   "summary": "Kuzey Amerika'nın serin, berrak göllerinde ve nehirlerinde yaşayan, sert dövüşen bir levrek. Hafif takımlarda sıçramaları ve güçlü hamleleriyle bilinir.",
+   "identify": "Koyu dikey bantlı veya lekeli bronzdan kahverengiye gövde. Çoğu balıkta kırmızı göz. Üst çene gözün altında biter, gözü geçmez. Dikenli ve yumuşak sırt yüzgeçleri arasında sığ bir çentik.",
+   "where": "Kayalık ve çakıllı göller ile akıntılı berrak nehirler. Burunlar, kaya blokları, çakıllı düzlükler, kayalıklar ve akıntı kırılmaları. İlkbaharda sığa, yazın daha derin kayalık yapılara gider.",
+   "when": "İlkbaharda yaklaşık 15 ila 18 °C'de çakıl yuvalarda ürer. İlkbahardan sonbahara kadar aktiftir, sonbaharda iyi beslenir. Berrak suda az ışık ve rüzgarlı günler yardımcı olur.",
+   "tactics": "Bir tüp veya Ned rig'i kerevit taklidi olarak kayaların ve çakılın üzerinde yavaşça sürükleyin. Nehirlerde küçük bir crankbait'i kaya bloklarının arkasındaki akıntı kırılmalarına çaprazlama atın.",
+   "eating": "İyi, sıkı beyaz et. Birçok balıkçı küçük ağızlı levreği, özellikle büyükleri, bırakır.",
+   "care": "Bazı sularda üreme döneminde av kısıtlanır veya yakala-bırak uygulanır. Yuva bekleyen balıkları bırakırken yuvalarının yakınına bırakın.",
+   "baits": [
+    "Kerevit",
+    "Hellgrammite (böcek larvası)",
+    "Canlı küçük balık",
+    "Sülük",
+    "Toprak solucanı"
+   ],
+   "lures": [
+    "Tüp jig'ler",
+    "Ned rig'ler",
+    "Drop-shot silikonlar",
+    "Jerkbait'ler",
+    "Crankbait'ler",
+    "Tüylü jig'ler"
+   ],
+   "lookAlikes": {
+    "largemouthBass": "Büyük ağızlıda koyu bir yan çizgi vardır ve çene gözü geçer; küçük ağızlı bantlı bronzdur ve çenesi gözün altında biter."
+   }
+  },
+  "muskellunge": {
+   "name": "Muskellunge",
+   "summary": "Kuzey Amerika'nın en büyük turnası; nadir ve güçlü bir kupa balığı. 'On bin atışın balığı' olarak bilinir.",
+   "identify": "Sırt yüzgeci çok geride, çok uzun gövde. Büyük dişli ördek gagası çeneler. Açık yeşil, gümüş veya bronz; koyu bantlı, benekli veya işaretsiz. Yanağın ve solungaç kapağının alt yarısı pulsuz.",
+   "where": "Berrak göller ve büyük nehirler. Ot kenarları, kaya resifleri, burunlar ve yazın yem balığı yakınında açık su. Büyük balıklar çoğu zaman en derin ot kenarlarının ve sığlıkların yakınındadır.",
+   "when": "İlkbaharda, genellikle turnadan sonra, sığ koylarda ürer. Geç yaz ve sonbahar zirvedir; en büyük balıklar donmadan önce soğuk suda gelir. Kapalı günler ve ayın doğuşu veya batışı beslenmeyi tetikleyebilir.",
+   "tactics": "Büyük bucktail veya jerkbait'leri ot kenarlarının üzerine atın ve her çekişi teknenin yanında sekiz şekliyle bitirin. Sonbaharda derinlik kırılmaları boyunca büyük crankbait'lerle trolling yapın.",
+   "eating": "Yenir ama neredeyse her zaman bırakılır; yavaş büyür ve sayısı azdır.",
+   "care": "Yüksek boy sınırları ve yakala-bırak yaygındır. Ağır takım, büyük kepçe, uzun pense ve tel şok misina kullanın; balığı suda tutun.",
+   "baits": [
+    "Büyük canlı sucker balıkları",
+    "Büyük canlı shiner'lar",
+    "Büyük ölü yem balıkları"
+   ],
+   "lures": [
+    "Büyük bucktail spinner'lar",
+    "Jerkbait'ler",
+    "Glide bait'ler",
+    "Büyük silikon swimbait'ler",
+    "Yüzey yemleri"
+   ],
+   "lookAlikes": {
+    "northernPike": "Turnanın koyu gövdesinde açık benekler ve tamamen pullu yanağı vardır; muskellunge'un açık gövdesinde koyu işaretler vardır."
+   }
+  },
+  "yellowPerch": {
+   "name": "Sarı levrek",
+   "summary": "Küçük, sürü yapan bir Kuzey Amerika levreği. Kolay tutulur, boldur ve özellikle buz üstünde en lezzetli küçük balıklardan biridir.",
+   "identify": "Altın sarısı gövde ve altı ila sekiz koyu dikey bant. İki ayrı sırt yüzgeci, ilki dikenli. Sarımsıdan turuncuya alt yüzgeçler. Küçük ağız, büyük diş yok.",
+   "where": "Göller, göletler, barajlar ve yavaş nehirler. Ot kenarları, kumlu düzlükler, kayalık tümsekler ve derinlik kırılmalarının hemen dışındaki yumuşak zemin yakınında. Sürüler yazın ve kışın daha derine iner.",
+   "when": "Erken ilkbaharda ürer, jelatinimsi yumurta şeritlerini otlara ve çalılara bırakır. Yıl boyu vurur ve buz avının en iyi türlerindendir. Çoğunlukla gündüz beslenir, sabah ve akşam en iyisidir.",
+   "tactics": "Sonarla bir sürü bulun ve dibe tam üstünde küçük bir kaşık veya yemli jig ile avlanın. Biri vurduğunda yerinizde kalın. Yazın ot kenarlarında küçük balıkları şamandıra ile kullanın.",
+   "eating": "Mükemmel, hafif, beyaz fileto. Dikenli yüzgeçler var; fileto yaparken veya pul soyarken dikkatli olun.",
+   "care": "Dikenli yüzgeçler ve solungaç kapakları. Küçük balık türlerinde av limitleri yaygındır.",
+   "baits": [
+    "Canlı küçük balık",
+    "Solucanlar",
+    "Balmumu kurdu",
+    "Levrek gözü",
+    "Kurtçuk (maggot)"
+   ],
+   "lures": [
+    "Küçük jig'ler",
+    "Jigging kaşıkları",
+    "Küçük spinner'lar",
+    "Drop-shot silikonlar"
+   ],
+   "lookAlikes": {
+    "europeanPerch": "Neredeyse ikiz; Avrupa levreğinin alt yüzgeçleri kırmızımsı turuncudur ve Avrupa ile Avustralya'da yaşar.",
+    "walleye": "Genç sudağın camsı gözleri, keskin dişleri ve belirgin bant yerine eğer biçimli lekeleri vardır."
+   }
+  },
+  "bluegill": {
+   "name": "Mavi solungaçlı güneş balığı",
+   "summary": "Neredeyse her Kuzey Amerika göletinde ve gölünde bulunan küçük bir güneş balığı. Kolay tutulur; yeni başlayanlar ve sinek balıkçıları için harikadır.",
+   "identify": "Yuvarlak, yassı gövde; zeytinden mavi-mora, belirsiz dikey bantlı. Solungaç kapağında siyah kulak kanadı ve yumuşak sırt yüzgecinin arkasında koyu leke. Çok küçük ağız. Üreme dönemindeki erkeklerin göğsü turuncudur.",
+   "where": "Göletler, göller ve yavaş nehirler. Sığ otlar, iskeleler, nilüferler ve devrilmiş ağaçlar. Üreme koloniler sığ suda kum veya çakılda yuvarlak yuvalar yapar. Büyük balıklar yazın daha derindedir.",
+   "when": "Su yaklaşık 20 °C'nin üzerine çıkınca geç ilkbahardan yaz boyunca, çoğu zaman dalgalar halinde ürer. Sıcak aylarda gündüz en hareketlidir. Soğuk suda yavaşlar ama buz altında da vurur.",
+   "tactics": "İskelelerin veya ot kenarlarının yakınında küçük bir şamandıra altında bir parça solucan sarkıtın. Sinek oltasıyla üreme yatakları üzerinde küçük bir popper veya kauçuk bacaklı nimf kullanın.",
+   "eating": "Tatlı beyaz et, bütün olarak kızartılınca veya küçük fileto olarak güzel.",
+   "care": "Küçük balık avı genelde serbesttir ama çoğu zaman sınırlıdır. Cılız kalan göletlerde küçük balıkları tutarak dengeyi koruyun.",
+   "baits": [
+    "Solucanlar",
+    "Cırcır böcekleri",
+    "Balmumu kurdu",
+    "Un kurdu",
+    "Ekmek"
+   ],
+   "lures": [
+    "Küçük jig'ler",
+    "Küçük popper'lar",
+    "Nimfler",
+    "Küçük spinner'lar",
+    "Minik silikon yemler"
+   ],
+   "lookAlikes": {
+    "blackCrappie": "Crappie'nin siyah benekleri, büyük ağzı ve uzun anal yüzgeci vardır; mavi solungaçlının küçük ağzı ve koyu kulak kanadı vardır."
+   }
+  },
+  "blackCrappie": {
+   "name": "Siyah crappie",
+   "summary": "Mükemmel lezzetiyle bilinen, sürü yapan bir Kuzey Amerika küçük balığı. Çalı yığınları, iskeleler ve kütükler çevresinde ve buz altında avlanır.",
+   "identify": "Düzensiz siyah benekli, yüksek, yassı gümüş gövde. Büyük ağız. Neredeyse aynı boyda uzun anal ve sırt yüzgeçleri; sırt yüzgecinde yedi veya sekiz diken. Kafanın arkası çukur oluşturur.",
+   "where": "Berrak göller, barajlar, göletler ve yavaş nehirler. Çalı yığınları, ayakta kalan kütükler, iskeleler, köprü ayakları ve ot kenarları. Yazın ve kışın çoğu zaman daha derin havzalar üzerinde açık suda asılı durur.",
+   "when": "Su yaklaşık 15 ila 18 °C'ye ulaşınca ilkbaharda sığ örtüde ürer. İlkbahar en kolay dönemdir. Şafakta, alacakaranlıkta ve ışık altında geceleri en çok beslenir. Buz altında da iyi vurur.",
+   "tactics": "Küçük bir jig veya canlı küçük balığı çalı yığınlarına ve kütüklere dikey olarak sarkıtın, derinlik derinlik arayın. İlkbaharda üreme alanlarının yakınında örtü boyunca sığ derinlikte şamandıra ile jig kullanın.",
+   "eating": "Mükemmel, hafif, pul pul ayrılan beyaz et. İnce ağız kolay yırtılır; balığı nazikçe çıkarın.",
+   "care": "Crappie için av limitleri ve boy sınırları yaygındır.",
+   "baits": [
+    "Canlı küçük balık",
+    "Küçük shiner'lar",
+    "Balmumu kurdu"
+   ],
+   "lures": [
+    "Küçük tüp jig'ler",
+    "Kıvrık kuyruklu grub'lar",
+    "Tüylü jig'ler",
+    "Küçük kaşıklar",
+    "Küçük spinner'lar"
+   ],
+   "lookAlikes": {
+    "bluegill": "Mavi solungaçlının küçük ağzı ve koyu kulak kanadı vardır; crappie benekli ve geniş, ince dudaklı büyük ağızlıdır."
+   }
+  },
+  "channelCatfish": {
+   "name": "Kanal yayın balığı",
+   "summary": "Kuzey Amerika'da nehirlerde, göllerde ve göletlerde en yaygın yayın balığı. Güçlü dövüşür ve yemesi güzeldir.",
+   "identify": "Pulsuz, düz gövde; griden zeytine, soluk karın. Genç ve orta boy balıklarda dağınık koyu benekler. Derin çatallı kuyruk. Yuvarlak anal yüzgeç. Ağzın çevresinde sekiz bıyık.",
+   "where": "Nehirler, barajlar, göller ve göletler. Çukurlar, kanal kenarları, oyulmuş kıyılar, kütük yığınları ve taş dolgular. Nehirlerde derin havuzlar ve akıntı kırılmalarının aşağı akış tarafı.",
+   "when": "Sıcak suda geç ilkbahardan erken yaza kadar oyuklarda ürer. Sıcak aylarda en iyisidir. En çok alacakaranlıkta ve geceleri, ayrıca yağmur suyu yükseltip bulandırdıktan sonra beslenir.",
+   "tactics": "Geceleri çukurların ve kanal kenarlarının dibinde kayar kurşun takımıyla kesilmiş yem veya karaciğer kullanın. Circle hook kullanın ve makaraya sarmadan önce olta kamışının yüklenmesini bekleyin.",
+   "eating": "Çok güzel, özellikle temiz sudan küçük balıklar. Pişirmeden önce derisini soyun.",
+   "care": "Sırt ve göğüs yüzgeçlerindeki keskin dikenler acı verici yaralara yol açabilir. Göğüs yüzgeçlerinin arkasından tutun.",
+   "baits": [
+    "Tavuk ciğeri",
+    "Kesilmiş shad",
+    "Toprak solucanı",
+    "Kokulu yem (stink bait)",
+    "Karides",
+    "Hamur yem"
+   ],
+   "lures": [
+    "Yemle süslü jig'ler",
+    "Küçük crankbait'ler",
+    "Küçük kaşıklar"
+   ],
+   "lookAlikes": {
+    "blueCatfish": "Mavi yayın balığında benek yoktur ve anal yüzgeç kenarı düzdür; kanal yayınının anal yüzgeci yuvarlaktır.",
+    "flatheadCatfish": "Yassı başlı yayının başı yassıdır, alt çenesi öne çıkar ve kuyruğu karedir; kanal yayınının kuyruğu çatallıdır."
+   }
+  },
+  "blueCatfish": {
+   "name": "Mavi yayın balığı",
+   "summary": "Kuzey Amerika'nın en büyük yayın balığı. Büyük nehirlerde ve barajlarda yaşar, kupa boyu için avlanır.",
+   "identify": "Hantal, pulsuz gövde; üstü arduvaz mavisinden griye, altı beyaz, koyu benek yok. Derin çatallı kuyruk. Düz kenarlı uzun anal yüzgeç. Ağzın çevresinde sekiz bıyık. Büyük balıklarda kambur sırt.",
+   "where": "Büyük nehirler, barajlar ve gelgitli nehirler. Derin kanallar, kayalıklar, barajların altındaki oyuk çukurlar ve akıntı birleşimleri. Shad sürülerini izler, çoğu zaman açık suda.",
+   "when": "Geç ilkbahardan erken yaza kadar oyuklarda ürer. Yıl boyu aktiftir; büyük balıklar için kış avı iyidir. Gece gündüz beslenir, çoğunlukla barajların altındaki akıntıda en iyisidir.",
+   "tactics": "Derin bir çukurun veya kayalığın akıntı yukarısına demirleyin ve dipte circle hook ile taze kesilmiş shad kullanın. Kışın yemleri kanal kırılmaları boyunca yavaşça sürükleyin.",
+   "eating": "Küçük balıklar iyi yemektir. Büyük yaşlı balıklar daha çok kirletici taşır; yerel uyarılara uyun.",
+   "care": "Keskin yüzgeç dikenleri. Doğal yayılım alanı dışındaki bazı sularda istilacıdır ve oralarda tutulması teşvik edilebilir. Bazı yerlerde kupa limitleri geçerlidir.",
+   "baits": [
+    "Kesilmiş shad",
+    "Kesilmiş skipjack",
+    "Canlı shad",
+    "Tavuk göğsü",
+    "Kesilmiş mavi solungaçlı"
+   ],
+   "lures": [
+    "Büyük jig'ler",
+    "Kaşıklar",
+    "Blade bait'ler"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Kanal yayınında çoğunlukla koyu benekler ve yuvarlak anal yüzgeç vardır; mavi yayında benek yoktur ve anal yüzgeç düzdür.",
+    "flatheadCatfish": "Yassı başlı yayın sarı-kahverengi benekli ve kare kuyrukludur; mavi yayın gri-mavi ve çatallı kuyrukludur."
+   }
+  },
+  "flatheadCatfish": {
+   "name": "Yassı başlı yayın balığı",
+   "summary": "Kuzey Amerika nehirlerinde ve barajlarında yaşayan büyük, yırtıcı bir yayın balığı. Canlı balık yer ve çoğunlukla geceleri yoğun örtü yakınında tutulur.",
+   "identify": "Çok yassı, geniş baş ve öne çıkan alt çene. Sarı, zeytin ve kahverengi benekli. Kare veya hafif çentikli kuyruk, çatallı değil. Küçük gözler. Ağzın çevresinde sekiz bıyık.",
+   "where": "Kütük yığınları, batık ağaçlar, oyulmuş kıyılar, taş yığınları ve derin çukurlar olan nehirler ve barajlar. Gündüz yoğun örtüde dinlenir, geceleri avlanmak için daha sığ düzlüklere ve kenarlara çıkar.",
+   "when": "Erken yazda oyuklarda ve çukurlarda ürer. Geç ilkbahardan erken sonbahara kadar sıcak suda en iyisidir. Çoğunlukla geceleri beslenir; alacakaranlıktan gece yarısından sonrasına kadar zirvedir.",
+   "tactics": "Geceleri kütük yığınlarının veya derin bir çukurun kenarının yakınında canlı bir yem balığını ağır takımla kullanın. Güçlü misina ve büyük bir circle hook kullanın, balığa yemi çevirmesi için zaman tanıyın.",
+   "eating": "Büyük yayınlar arasında en lezzetlisi sayılır: sıkı beyaz et. Çok büyük üreme balıklarını bırakın.",
+   "care": "Canlı yem balığı kullanma kuralları bölgeye göre değişir. Keskin yüzgeç dikenleri. Doğal yayılım alanı dışındaki bazı nehirlerde istilacıdır.",
+   "baits": [
+    "Canlı güneş balığı",
+    "Canlı bullhead",
+    "Canlı shad",
+    "Canlı sucker"
+   ],
+   "lures": [
+    "Büyük jig'ler",
+    "Büyük crankbait'ler",
+    "Büyük swimbait'ler"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Kanal yayınının kuyruğu çatallıdır ve üst çenesi sarkar; yassı başlı yayının kuyruğu kare ve alt çenesi daha uzundur.",
+    "blueCatfish": "Mavi yayın gri-mavi ve çatallı kuyrukludur; yassı başlı yayın sarı-kahverengi benekli ve kare kuyrukludur."
+   }
+  },
+  "brownTrout": {
+   "name": "Dere alabalığı",
+   "summary": "Deniz alasıyla aynı tür olan Salmo trutta'nın nehir ve göl biçimi. Serin, temiz suda sinek ve yapay yem balıkçılarının değer verdiği, tedbirli ve sert dövüşen bir alabalık.",
+   "identify": "Altın kahverengiden zeytine sırt, tereyağı rengi yanlarda çoğunlukla soluk halkalı siyah ve kırmızı benekler. Kare veya hafif çatallı, az benekli veya benek olmayan kuyruk. Yağ yüzgeci çoğu zaman turuncumsu. Gümüşi deniz alasıyla aynı tür.",
+   "where": "Örtünün yakınında durur: oyulmuş kıyılar, kaya blokları, ot yatakları ve havuz kuyrukları. Nehirlerde hızlı ve yavaş su arasındaki birleşimlere bakın. Göllerde kenarlarda ve derinlik kırılmalarında devriye gezer, yaz sıcağında daha derine iner.",
+   "when": "Sonbahar ve erken kışta temiz çakılda ürer. Su yaklaşık 8 ila 16 °C iken en aktiftir. İlkbahar ve sonbahar en iyisidir; yazın şafakta, alacakaranlıkta ve geceleri avlanın. Böcek çıkışlarında ve yağmur suyu bulandırdıktan sonra sert beslenir.",
+   "tactics": "Bir nimf veya kuru sineği akıntı yukarısına atın ve doğal olarak akıntı birleşimlerine ve havuz başlarına sürüklenmesine izin verin. Bulanık suda bir spinner veya streamer'ı örtünün yanından çaprazlama aşağı salındırın, sonra kıyıya yakın çekin.",
+   "eating": "Pembeden beyaza etiyle güzel bir yemektir. İzin verilen yerlerde yalnızca küçük balıkları tutun; üreme stoku olan büyük yabani balıkları bırakın.",
+   "care": "Av yasakları, boy sınırları ve yalnızca sinek veya yakala-bırak suları yaygındır. Birçok su ruhsat artı izin gerektirir. Tutmadan önce ellerinizi ıslatın.",
+   "baits": [
+    "Toprak solucanı",
+    "Kurtçuk (maggot)",
+    "Caddis larvası",
+    "Küçük balık",
+    "Çekirge"
+   ],
+   "lures": [
+    "Dönen kaşık (inline spinner)",
+    "Küçük kaşık",
+    "Minnow plug",
+    "Kuru sinek",
+    "Nimf",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Aynı tür. Deniz alaları denizde zaman geçirdikten sonra gümüşi ve daha az, X biçimli benekli olur; dere alabalıkları altın renkli ve kırmızı benekli kalır.",
+    "rainbowTrout": "Gökkuşağı alabalığında pembe yan şerit ve kuyruk boyunca çok sayıda küçük benek vardır; dere alabalığında şerit yoktur ve kuyruk neredeyse benek içermez.",
+    "atlanticSalmon": "Somonun kuyruğu çatallıdır, kuyruk sapı incedir ve çenesi gözün altında biter; alabalıkta çene gözü geçer."
+   }
+  },
+  "brookTrout": {
+   "name": "Brook alabalığı",
+   "summary": "Kuzey Amerika'nın doğusuna özgü, küçük, canlı renkli bir char (kırmızı benekli alabalık); Avrupa'nın bazı bölgelerine getirilmiştir. Soğuk, temiz derelerde ve göletlerde bulunur, görünüşüyle sevilir.",
+   "identify": "Koyu zeytin sırtta soluk dalgalı solucan benzeri işaretler, yanlarda açık benekler ve mavi halkalı küçük kırmızı benekler. Alt yüzgeçlerin ön kenarı parlak beyaz, ardından siyah. Kuyruk neredeyse kare.",
+   "where": "Soğuk kaynak dereleri, pınarla beslenen çaylar, kunduz göletleri ve berrak göller. Kütüklerin altında, oyulmuş kıyılarda ve şelale havuzlarında durur. 20 °C'nin çok üstündeki sudan kaçınır, bu yüzden yazın pınarların ve giriş ağızlarının yakınına bakın.",
+   "when": "Sonbaharda, çoğu zaman yeraltı suyunun yükseldiği yerlerde çakılda ürer. Su serin kaldığı sürece ilkbahardan sonbahara iyi beslenir. Küçük derelerde şafak ve alacakaranlıktaki az ışık en iyisidir. Bazı göllerde kışın buz altında da avlanır.",
+   "tactics": "Küçük derelere aşağı akış tarafından alçak ve yavaş yaklaşın. Her cebe ve her kütüğün altına bir solucan veya nimf bırakın. Göletlerde ot kenarlarının yakınında yavaş çekilen küçük bir streamer veya spinner iyi çalışır.",
+   "eating": "Mükemmel, hafif et. Balıklar küçüktür, bu yüzden yasal olan yerlerde yalnızca birkaç tane tutun. Küçük derelerdeki yabani balıklar kolayca aşırı avlanır.",
+   "care": "Bazı bölgelerde yabani yerli popülasyonlar korunur, bazılarında ise yerli olmayıp avlanması teşvik edilir. Yerel kuralları ve av dönemlerini kontrol edin.",
+   "baits": [
+    "Toprak solucanı",
+    "Küçük larva (grub)",
+    "Un kurdu",
+    "Çekirge",
+    "Cırcır böceği"
+   ],
+   "lures": [
+    "Küçük dönen kaşık (inline spinner)",
+    "Mikro kaşık",
+    "Kuru sinek",
+    "Nimf",
+    "Küçük streamer"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Brook alabalığının koyu gövdesinde açık benekler ve sırtta solucan işaretleri vardır; dere alabalığının açık gövdesinde koyu benekler vardır.",
+    "lakeTrout": "Göl alabalığının kuyruğu derin çatallıdır, kırmızı benek yoktur ve gri renklidir; brook alabalığının kuyruğu daha karedir ve kırmızı benekleri vardır.",
+    "arcticChar": "Arktik alabalığında brook alabalığının sırtta ve sırt yüzgecinde her zaman gösterdiği solucan işaretleri yoktur."
+   }
+  },
+  "lakeTrout": {
+   "name": "Göl alabalığı",
+   "summary": "Derin, soğuk Kuzey Amerika göllerinin büyük, uzun ömürlü bir char'ı. Yazın trolling yapanlar ve kışın buz balıkçıları tarafından avlanır; yavaş büyür ve çok büyük boylara ulaşabilir.",
+   "identify": "Soluk benekle kaplı griden yeşile gövde, kırmızı veya pembe benek yok. Derin çatallı kuyruk. Büyük baş ve keskin dişli büyük ağız. Alt yüzgeçlerde ince beyaz kenar olabilir.",
+   "where": "Derin, berrak, soğuk göller. İlkbaharda buzlar çözüldükten sonra ve sonbaharda yüzeye ve kıyıya yakın. Yazın termoklinin altında, çoğunlukla 15 ila 40 m derinde, resiflerin, tümseklerin ve yem balığı sürülerinin yakınında.",
+   "when": "Sonbaharda, çoğu zaman geceleri kayalık sığlıklarda ürer. İlkbaharda ve geç sonbaharda sığda, yaz boyunca derindedir. Yaklaşık 8 ila 12 °C suyu tercih eder. Kışın buz altında çok popülerdir. Derin suda ışığın önemi azdır.",
+   "tactics": "Sonarda yem balığı gördüğünüz derinlikte downrigger veya lead core ile kaşık veya plug trolling yapın. Buz altında dibe yakın bir tüp veya ağır kaşıkla jig yapın, sonra balıkları yukarı çekmek için yavaşça kaldırın.",
+   "eating": "Zengin, yağlı et. Bazı göllerde büyük balıklar daha yüksek düzeyde kirletici taşır; yerel uyarılara bakın ve sofra için küçük balıkları tercih edin.",
+   "care": "Yavaş büyümesi popülasyonların aşırı avlanmasını kolaylaştırır, bu yüzden birçok suda limitler ve av dönemleri vardır. Derin sudan çıkarılan balıkların dikkatle ve çabuk bırakılması gerekebilir.",
+   "baits": [
+    "Ölü smelt",
+    "Cisco şeritleri",
+    "Sucker eti",
+    "Küçük balık (minnow)"
+   ],
+   "lures": [
+    "Ağır jig",
+    "Tüp jig",
+    "Trolling kaşığı",
+    "Flutter kaşık",
+    "Büyük swimbait"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Brook alabalığında kırmızı benekler, sırtta solucan işaretleri ve neredeyse kare bir kuyruk vardır; göl alabalığının kuyruğu derin çatallıdır.",
+    "arcticChar": "Arktik alabalığında çoğu zaman karında pembe veya kırmızı benekler ve daha sığ çatallı kuyruk vardır; göl alabalığının benekleri tamamen soliktir."
+   }
+  },
+  "chinookSalmon": {
+   "name": "Chinook somonu",
+   "summary": "Kral somon olarak da bilinen en büyük Pasifik somonu. Anadromdur; Büyük Göller gibi yerlerde göllere salınmış popülasyonları vardır. Boyutu ve gücü için avlanır.",
+   "identify": "Mavi-yeşil sırt, gümüşi yanlar, sırtta ve kuyruğun her iki lobunda siyah benekler. Diş diplerinde siyah diş etleri. Üreme dönemindeki balıklar koyu, kırmızımsı veya zeytin renge döner. Büyük, sağlam gövde.",
+   "where": "Denizde akıntı kenarlarında, burunlarda ve yem balığı sürülerinde, çoğu zaman derinde. Büyük göllerde soğuk suyu ve yemi izler, yazın derindedir. Nehirlerde üreme göçü sırasında derin havuzlarda ve akıntıda durur.",
+   "when": "Stoğa göre ilkbahardan sonbahara nehirlere girer, geç yazdan sonbahara ürer ve sonra ölür. Göl balıkları geç yazda nehir ağızlarının yakınında toplanır. Şafakta ve kapalı günlerde en iyisidir.",
+   "tactics": "Sonarda yemin göründüğü derinlikte bir flasher ile hoochie veya kesilmiş ringa trolling yapın. Nehirlerde plug'ları geri sürükleyerek veya yumurta yemi derin tutunma sularından sürükleyerek kullanın.",
+   "eating": "Mükemmel, zengin et. Balığı çabuk kanını akıtıp buzlayın. Bazı göllerde büyük balıklar için tüketim uyarıları vardır.",
+   "care": "Bazı göç sürüleri tehdit altındadır; bu yüzden av dönemleri, tutma kuralları ve takım limitleri sık değişir ve kısa sürede kapanabilir. Her çıkıştan önce güncel kuralları kontrol edin.",
+   "baits": [
+    "Tuzlanmış somon yumurtası",
+    "Ringa",
+    "Hamsi",
+    "Sardalya şeritleri"
+   ],
+   "lures": [
+    "Trolling kaşığı",
+    "Flasher ve hoochie",
+    "Plug",
+    "Büyük spinner",
+    "Drift bobber"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Chinook'un diş etleri siyahtır ve kuyruğun her iki lobunda benekler vardır; coho'nun diş etleri beyazdır ve benekler yalnızca kuyruğun üst lobundadır.",
+    "rainbowTrout": "Denize giden gökkuşağı alabalıklarının (steelhead) ağzı beyaz, anal yüzgeç ışınları daha az ve pembe şeridi vardır; chinook'un ağzı içeriden siyahtır."
+   }
+  },
+  "cohoSalmon": {
+   "name": "Coho somonu",
+   "summary": "Gümüş somon olarak da bilinen bir Pasifik somonu. Anadromdur, Büyük Göller'de salınmış popülasyonları vardır. Havadaki mücadeleleriyle ve yapay yemleri kolayca almasıyla bilinir.",
+   "identify": "Metalik mavi sırt, parlak gümüşi yanlar, sırtta ve yalnızca kuyruğun üst lobunda küçük siyah benekler. Diş diplerinde beyaz diş etleri. Üreme dönemindeki erkekler kırmızıya döner ve çenesi kancalaşır.",
+   "where": "Denizde derin su üzerinde yüzeye yakın, gelgit çizgileri boyunca ve yem sürülerinin çevresinde. Göllerde sıcaklık kırılmalarını izleyerek açık suda dolaşır. Nehirlerde yavaş havuzlarda, bataklık kollarında ve odunsu örtünün yakınında durur.",
+   "when": "Geç yazdan kışa nehirlere girer, sonbahar ve erken kışta ürer, sonra ölür. Balıklar günün erken saatlerinde yüzeye yakındır. Nehirleri yükselten yağmur çoğu zaman taze balık getirir.",
+   "tactics": "Yüzeye yakın hızlı trolling yapın; flasher arkasında kaşık veya yem kullanın. Nehirlerde spinner atın veya jig'leri yavaş havuzlardan çekiştirerek düzenli çekin.",
+   "eating": "Çok güzel, hafif kırmızı et. Çabuk kanını akıtıp soğutun. Büyük Göller balıkları için yerel kirletici tavsiyelerine bakın.",
+   "care": "Yabani ve kuluçkahane balıkları için kurallar farklı olabilir; çoğu zaman yağ yüzgecinin kesik olup olmamasına bağlıdır. Av dönemleri ve tutma kuralları yıldan yıla değişir.",
+   "baits": [
+    "Tuzlanmış somon yumurtası",
+    "Ringa şeridi",
+    "Hamsi",
+    "Karides"
+   ],
+   "lures": [
+    "Dönen kaşık (inline spinner)",
+    "Kaşık",
+    "Flasher ve hoochie",
+    "Çekiştirmeli jig",
+    "Streamer sinek"
+   ],
+   "lookAlikes": {
+    "chinookSalmon": "Coho'nun diş etleri beyazdır ve benekler yalnızca kuyruğun üst lobundadır; chinook'un diş etleri siyahtır ve benekler tüm kuyruktadır.",
+    "rainbowTrout": "Gökkuşağında pembe şerit ve kuyruk boyunca benekler vardır; gümüş coho'da pembe şerit yoktur."
+   }
+  },
+  "whiteBass": {
+   "name": "Beyaz levrek",
+   "summary": "Kuzey Amerika nehirlerinin ve barajlarının küçük, sürü yapan ılıman levreği. Çoğu zaman çok sayıda bulunur; sürüler yüzeyde yem balığı kovaladığında hızlıca tutulur.",
+   "identify": "Gümüşi, yüksek ve yanlardan yassı gövde; ince koyu yatay çizgiler, çoğu zaman belirsiz veya kesik. İki sırt yüzgeci, neredeyse ayrı. Alt çenesi hafif öne çıkan küçük baş.",
+   "where": "Burunlar, düzlükler ve kanal kenarları yakınında barajların ve büyük nehirlerin açık suyu. İlkbaharda barajların altında ve kollarda toplanır. Yazın shad sürülerini izler ve yüzeyi kaynatırken görülebilir.",
+   "when": "Su yaklaşık 12 ila 18 °C olunca ilkbaharda kollarda ve barajların altında ürer. Yaz ve erken sonbahar, şafakta ve alacakaranlıkta yüzey beslenmesi getirir. Sürüler hareket halindedir; kuşlara ve kaynamalara bakın.",
+   "tactics": "Balıklar yüzeyi kaynattığında küçük bir kaşık veya jig'i kaynamanın içine atın ve hızlı çekin. İlkbaharda barajların altındaki akıntıda ve besleyici derelerde jig veya küçük balıkla avlanın.",
+   "eating": "Taze iken yemesi güzel. Daha hafif tat için filetodaki koyu kırmızı çizgiyi çıkarın. Genelde boldur.",
+   "care": "Çoğu zaman cömert limitler vardır, ama beyaz levreğin melezlerle veya çizgili levrekle karıştığı bazı sularda kurallar konur. Sırt yüzgecindeki dikenler keskindir.",
+   "baits": [
+    "Canlı küçük balık",
+    "Shad",
+    "Küçük kerevit",
+    "Kesilmiş yem balığı"
+   ],
+   "lures": [
+    "Küçük kaşık",
+    "Dönen kaşık (inline spinner)",
+    "Jig başlı grub",
+    "Yüzey popper'ı",
+    "Blade bait"
+   ],
+   "lookAlikes": {
+    "stripedBass": "Çizgili levrekler daha uzun ve ince, belirgin kesintisiz çizgili ve dilinde iki diş yamasıdır; beyaz levrekte tek yama vardır."
+   }
+  },
+  "zander": {
+   "name": "Sudak",
+   "summary": "Levrek ve Amerikan sudağıyla akraba, büyük bir Avrupa avcısı. Büyük gözleriyle az ışıkta beslenir; dövüşü ve mükemmel beyaz eti için avlanır.",
+   "identify": "Uzun, ince gövde; gri-yeşil sırt, koyu dikey bantlı gümüşi yanlar. İki ayrı sırt yüzgeci, ilki dikenli, koyu benek sıralarıyla. Büyük camsı gözler. Belirgin köpek dişleri.",
+   "where": "Bulanık göller, yavaş nehirler, kanallar ve barajlar. Dip yapılarının yakınında durur: derinlik kırılmaları, kanal kenarları, köprü ayakları, liman duvarları ve takılma yerleri. Az ışıkta ve bulanık suda sığa çıkar.",
+   "when": "Su yaklaşık 10 ila 14 °C olunca ilkbaharda ürer, erkekler yuvayı korur. Geç yazdan sonbahar ve kışa kadar en iyisidir. En çok alacakaranlıkta, şafakta, geceleri ve kapalı günlerde veya bulanık suda beslenir.",
+   "tactics": "Silikon bir shad'i kısa kaldırmalarla dipte sektirin, düşerken temasta kalın. Tekneden kenarların üzerinde dikey jig yapın. Hafif takımlarda statik ölü yemler alacakaranlıkta işe yarar, çünkü sudak yemi dirençle bırakır.",
+   "eating": "Az kılçıklı, mükemmel, sıkı beyaz et. Yalnızca ihtiyacınız kadarını alın ve büyük üreme balıklarını geri bırakın.",
+   "care": "Kıta Avrupası'nda ilkbaharda av yasakları ve boy sınırları yaygındır. Britanya'nın bazı yerlerinde yerli değildir ve geri bırakma veya taşıma kuralları farklıdır. Dişlere ve sırt dikenlerine dikkat edin.",
+   "baits": [
+    "Küçük ölü yem balığı",
+    "Canlı kızılgöz",
+    "Balık şeridi",
+    "Büyük solucan (lobworm)"
+   ],
+   "lures": [
+    "Jig başlı silikon shad",
+    "Drop shot solucan",
+    "İnce crankbait",
+    "Blade bait",
+    "Dikey jig"
+   ],
+   "lookAlikes": {
+    "walleye": "Amerikan sudağının kuyruğun alt lobunda beyaz ucu ve ilk sırt yüzgecinin arkasında koyu lekesi vardır; sudakta ikisi de yoktur.",
+    "europeanPerch": "Levreğin gövdesi yüksektir, belirgin koyu bantları, kırmızı alt yüzgeçleri vardır ve köpek dişi yoktur; sudak ince yapılıdır ve büyük köpek dişleri vardır."
+   }
+  },
+  "tench": {
+   "name": "Kadife balığı",
+   "summary": "Avrupa'nın durgun ve yavaş sularında yaşayan, sağlam yapılı, zeytin yeşili bir balık; Avustralya'ya da getirilmiştir. Otlu yerlerdeki güçlü dövüşü nedeniyle olta balıkçıları arasında popülerdir.",
+   "identify": "Kaygan bir kaplamanın altında çok küçük pullu kalın gövde, zeytinden altın yeşiline. Küçük kırmızı-turuncu göz. Ağzın her köşesinde bir küçük bıyık. Yuvarlak yüzgeçler, erkeklerin karın yüzgeçleri daha büyüktür.",
+   "where": "Yumuşak diplı otlu göller, göletler, çakıl ocakları ve yavaş nehirler. Nilüferlerin, kamış yataklarının ve ot kenarlarının yakınında, genellikle dipte beslenir. Sıkı kümeler halinde yükselen kabarcıklar çoğu zaman beslenen balıkları gösterir.",
+   "when": "Su yaklaşık 18 °C'yi geçince geç ilkbahar ve yazda ürer. En iyi av geç ilkbahardan erken sonbahara kadardır. En çok şafakta ve ilk ışık saatlerinde beslenir. Su soğuyunca durgunlaşır.",
+   "tactics": "Otun yakınındaki bir noktayı tırmıkla veya önceden yemleyin, sonra mısır veya solucanla dibe yatan bir şamandıra kullanın. Temiz bir alan üzerinde yem karışımı ve maggot ile method veya açık uçlu feeder de iyi çalışır.",
+   "eating": "Yenir ama çoğu zaman çamur tadındadır ve nadiren tutulur. Çoğu balıkçı tüm kadife balıklarını çabucak geri bırakır.",
+   "care": "Birçok suda olta balığı av yasakları veya balık tutma ve taşıma kuralları vardır. Koruyucu mukusa özen gösterin: ıslak eller ve yumuşak bir mat kullanın.",
+   "baits": [
+    "Tatlı mısır",
+    "Kurtçuk (maggot)",
+    "Caster'lar",
+    "Kırmızı solucan",
+    "Ekmek parçası",
+    "Küçük pelet"
+   ],
+   "lures": [
+    "Küçük ağırlıklı nimf",
+    "Kan kurdu sineği",
+    "Küçük buzzer sineği"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Havuz balığı yüksek gövdeli, bronzdur ve bıyığı yoktur; kadife balığı zeytin yeşili, çok küçük pullu, kırmızı gözlü ve iki bıyıklıdır."
+   }
+  },
+  "roach": {
+   "name": "Kızılgöz",
+   "summary": "Avrupa'nın en yaygın olta balıklarından biri. Tüm yıl beslenen gümüşi bir sürü balığıdır ve yarışma ile eğlence balıkçıları için temel balıktır.",
+   "identify": "Mavi-yeşil sırtlı, kırmızı gözlü ve turuncudan kırmızıya alt yüzgeçli gümüşi gövde. Sırt yüzgecinin ön kısmı doğrudan karın yüzgeçlerinin dibinin üstündedir. Ağız burunla aynı hizada veya biraz altında.",
+   "where": "Göller, kanallar ve yavaş nehirler. Yazın ot kenarlarında ve çakılın üzerinde, kışın marinalar, dirsekler ve çukurlar gibi daha derin, yavaş suda. Berrak suda çoğu zaman orta suda, soğukta dibe yakın.",
+   "when": "Su yaklaşık 12 °C'ye ısınınca ilkbaharda otların arasında ürer. Tüm yıl beslenir ve en iyi kış türlerinden biridir. Az ışıkta ve hafif bulanık suda en iyisidir. Berrak, parlak günler balıkları derine iter.",
+   "tactics": "Düzenli bir maggot veya kenevir damlatması yapın ve üzerinde hafif bir şamandıra ile avlanın, vuruş gelene kadar derinliği ayarlayın. Nehirlerde sopa şamandırayı akıntı hızında akıtın (trotting).",
+   "eating": "Yenir ama çok kılçıklıdır, bu yüzden nadiren yenir. İzin verilen yerlerde sıklıkla canlı veya ölü yem olarak kullanılır.",
+   "care": "Birçok nehirde olta balığı av yasakları geçerlidir. Kızılgözü yem olarak kullanma ve balıkları sular arasında taşıma kuralları değişir, almadan önce kontrol edin.",
+   "baits": [
+    "Kurtçuk (maggot)",
+    "Caster'lar",
+    "Kenevir tohumu",
+    "Ekmek kesiği (punch)",
+    "Tatlı mısır",
+    "Kan kurdu"
+   ],
+   "lures": [
+    "Küçük nimf",
+    "Küçük ıslak sinek",
+    "Minik kuru sinek"
+   ],
+   "lookAlikes": {
+    "rudd": "Kızılkanatın yukarı bakan ağzı, altın yanları ve karın yüzgeçlerinin arkasında duran sırt yüzgeci vardır; kızılgözün kırmızı gözü ve karın yüzgeçlerinin üstünde sırt yüzgeci vardır.",
+    "commonBream": "Genç çapak daha yüksek ve yassıdır, uzun anal yüzgeci ve mat yüzgeçleri vardır; kızılgöz daha yuvarlak ve kırmızı yüzgeçlidir.",
+    "ide": "Ide'nin daha küçük başı ve daha çok, daha ince pulları, sarı gözü ve hafif içbükey anal yüzgeci vardır."
+   }
+  },
+  "rudd": {
+   "name": "Kızılkanat",
+   "summary": "Avrupa'nın otlu durgun sularında yaşayan, altın renkli, yüzeyde beslenen bir olta balığı. Parlak yüzgeçleri ve yüzeye yakın yemleri almaya istekliliği onu yaz favorisi yapar.",
+   "identify": "Parlak kırmızı yüzgeçli, yüksek, altın-bronz gövde. Yüzeyde beslenmeye uygun, yukarı bakan ağız. Sırt yüzgeci karın yüzgeçleri hizasının belirgin biçimde gerisinde. Karın ve anal yüzgeç arasında keskin bir omurga.",
+   "where": "Sığ, otlu göller, göletler, drenaj kanalları ve yavaş nehirler. Kamış yataklarının ve nilüferlerin boyunca yüzeye yakın beslenir. Sıcak havada üst katmanlarda dolaşır; soğukta dibe yakın iner.",
+   "when": "Geç ilkbahar ve erken yazda otların üzerinde ürer. Geç ilkbahardan erken sonbahara kadar sıcak ve sakin havada en iyisidir. Akşamları yüzeyde böcek yer. Kışın kızılgözden daha sakindir.",
+   "tactics": "Kamışların yakınında yüzen ekmek veya maggot ile gevşek yemleyin ve sığ ayarlı hafif bir şamandıra veya yavaş batan bir yem kullanın. Hafif bir sinek oltasında küçük bir kuru sinek, yazın dolaşan balıkları yakalar.",
+   "eating": "Kılçıklıdır ve nadiren yenir. Balıkları dikkatle geri bırakın.",
+   "care": "Birçok suda olta balığı av yasakları ve balık taşıma kuralları geçerlidir.",
+   "baits": [
+    "Yüzen ekmek",
+    "Kurtçuk (maggot)",
+    "Caster'lar",
+    "Tatlı mısır",
+    "Küçük böcekler"
+   ],
+   "lures": [
+    "Küçük kuru sinek",
+    "Küçük nimf",
+    "Küçük ıslak sinek",
+    "Minik spinner"
+   ],
+   "lookAlikes": {
+    "roach": "Kızılgözün ağzı düzdür, gözü kırmızıdır ve sırt yüzgeci karın yüzgeçlerinin tam üstündedir; kızılkanatın ağzı yukarı bakar ve yüzgeçleri daha kırmızıdır."
+   }
+  },
+  "chub": {
+   "name": "Tatlısu kefali",
+   "summary": "Hemen her şeyi yiyen, gözüpek ve dayanıklı bir Avrupa nehir balığı. Tüm yıl tutulabilir ve küçük nehirlerin klasik hedefidir.",
+   "identify": "Geniş başlı ve büyük ağızlı uzun, yuvarlak gövde. Koyu kenarlı iri pullar ağ deseni oluşturur. Koyu gri-yeşil sırt, pirinç rengi yanlar. Sırt yüzgeci gri, anal ve karın yüzgeçleri turuncu-kırmızı. Yuvarlak, dışa kavisli anal yüzgeç.",
+   "where": "Nehirler ve dereler, bazen göller. Sarkan ağaçların altında, takılma yerlerinin, oyulmuş kıyıların, enkaz yığınlarının ve köprü ayaklarının yakınında durur. Yazın hızlı akıntılarda, kışın örtü yakınındaki yavaş, derin yerlerde.",
+   "when": "Geç ilkbaharda çakıllı sığlıklarda ürer. Diğer balıkların az beslendiği soğuk suda bile tüm yıl beslenir. Alacakaranlık ve kapalı günler verimlidir. Yağmurdan sonra yükselen, bulanık su çoğu zaman mükemmeldir.",
+   "tactics": "Bir takılma yerinin yanına büyük bir parça ekmek veya peynir hamuru ile serbest misina veya touch-leger yapın ve kamışı elinizde tutun. Yazın sarkan ağaçların altına küçük bir crankbait veya yüzey sineği atın.",
+   "eating": "Kılçıklı ve yumuşak etlidir, nadiren yenir. Balıkları geri bırakın.",
+   "care": "Nehirlerde ilkbaharda çoğu zaman olta balığı av yasakları vardır. Tatlısu kefali ürkektir, bu yüzden kıyıda alçak ve sessiz durun.",
+   "baits": [
+    "Ekmek parçası",
+    "Peynir hamuru",
+    "Büyük solucan (lobworm)",
+    "Sümüklü böcek",
+    "Kurtçuk (maggot)",
+    "Konserve et"
+   ],
+   "lures": [
+    "Küçük crankbait",
+    "Dönen kaşık (inline spinner)",
+    "Yüzey sineği",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "ide": "Ide'nin başı daha küçük, pulları daha çok ve küçüktür, anal yüzgeç kenarı içbükeydir; tatlısu kefalinin büyük başı ve dışbükey anal yüzgeci vardır.",
+    "asp": "Asp'ın gözün altına uzanan çok büyük ağzı ve öne çıkan alt çenesi vardır; tatlısu kefalinin başı daha yuvarlak ve küt."
+   }
+  },
+  "barbel": {
+   "name": "Bıyıklı balık",
+   "summary": "Güçlü akıntıya göre yapılmış, Avrupa'nın güçlü, dipte beslenen nehir balığı. Çığlık atan hamleleriyle ünlüdür; nehir büyük balık avcılarının ilk hedefidir.",
+   "identify": "Düz karınlı uzun gövde, bronzdan altın kahverengine sırt ve yanlar. Kalın dudaklı alt konumlu ağız ve dört bıyık. Mercandan turuncuya alt yüzgeçler. Ön ışını sert ve tırtıklı yüksek sırt yüzgeci.",
+   "where": "Çakıllı veya taşlı dipli hızlı ile orta hızlı nehirler. Ot yataklarının altında, takılma yerlerinin yakınında, daha derin kanallarda ve hızlı ile yavaş su arasındaki kırışıkta durur. Çoğu zaman güçlü akıntıda dipte beslenir.",
+   "when": "Geç ilkbaharda temiz çakıllı sığlıklarda ürer. Yazdan sonbahara en iyisidir. En çok alacakaranlıkta ve karanlığa doğru beslenir. Sıcak bir dönem veya yükselen, bulanık su kışın da balıkları harekete geçirebilir.",
+   "tactics": "Çakıllı bir akıntıyı kenevir ve pelet ile yemleyin, sonra ağır bir feeder veya kurşunla saç sistemli (hair rig) pelet kullanın. Takımı sıkı tutun; vuruşlar genellikle ani bir çekiş olarak gelir.",
+   "eating": "Bıyıklı balığın yumurtası zehirlidir ve asla yenmemelidir. Balık kılçıklıdır ve neredeyse her zaman geri bırakılır.",
+   "care": "Uzun bir mücadeleden sonra yoruldukları için bıyıklı balığı tamamen toparlanana kadar akıntıya karşı bakacak şekilde tutarak bırakın. Nehirlerde av yasakları yaygındır.",
+   "baits": [
+    "Halibut peleti",
+    "Boilie'ler",
+    "Konserve et",
+    "Kenevir tohumu",
+    "Kurtçuk (maggot)",
+    "Büyük solucan (lobworm)"
+   ],
+   "lures": [
+    "Ağır nimf",
+    "Küçük jig",
+    "Küçük silikon yem"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Sazanın gövdesi yüksektir ve sırt boyunca uzanan uzun sırt yüzgeci vardır; bıyıklı balık ince, düz karınlı ve kısa sırt yüzgeçlidir."
+   }
+  },
+  "ide": {
+   "name": "Ide balığı",
+   "summary": "Avrupa'nın büyük nehirlerinde ve göllerinde bulunan, sürü yapan bir sazangil. Altın orfoz (golden orfe) olarak da yetiştirilir. Yem, yapay yem ve sinekleri alır.",
+   "identify": "Gümüşten pirince, daha koyu sırtlı, tıknaz gövde. Tatlısu kefaline göre küçük baş. Pembemsi ile kırmızımsı yüzgeçler. Gözler sarımsı. Anal yüzgeç kenarı hafif içbükey. Pulları tatlısu kefalinden daha küçük.",
+   "where": "Büyük ova nehirleri, nehir kolları, kanallar ve göller, ayrıca Baltık'ın acı suları. Ot, köprü ve derinlik değişimlerinin yakınında, çoğunlukla orta suda durur. İlkbaharda çakıl için akıntı yukarısına çıkar.",
+   "when": "Erken ilkbaharda, çoğu zaman su hâlâ soğukken çakılda veya su basmış bitki örtüsünde ürer. İlkbahardan sonbahara kadar, sıklıkla böcekler için yüzeye yakın beslenir. Akşam genellikle en iyisidir.",
+   "tactics": "Durgun suda gevşek yem üzerinde maggot veya solucanla şamandıra kullanın. Yazın yüzeye yakın çıkan balıklara küçük spinner veya kuru sinek atın.",
+   "eating": "Yenir ama kılçıklıdır. Genellikle geri bırakılır.",
+   "care": "Birçok bölgede ilkbaharda av yasakları geçerlidir. Özellikle bazı ülkelerde süs amaçlı altın orfoz için balık taşıma kuralları vardır.",
+   "baits": [
+    "Kurtçuk (maggot)",
+    "Caster'lar",
+    "Ekmek",
+    "Solucanlar",
+    "Tatlı mısır"
+   ],
+   "lures": [
+    "Küçük spinner",
+    "Küçük kaşık",
+    "Nimf",
+    "Kuru sinek"
+   ],
+   "lookAlikes": {
+    "chub": "Tatlısu kefalinin başı geniş, pulları iri ve anal yüzgeci dışbükeydir; ide'nin başı daha küçük ve anal yüzgeci hafif içbükeydir.",
+    "roach": "Kızılgözün gözü kırmızıdır, gövdesi daha küçük ve yüksek, pulları iridir; ide'nin gözü sarıdır ve gövdesi daha uzundur."
+   }
+  },
+  "asp": {
+   "name": "Asp balığı",
+   "summary": "Orta ve Doğu Avrupa'dan, hızlı ve yırtıcı bir sazangil. Yüzeyde küçük balıkları avlar ve büyük nehirlerde heyecan verici bir yapay yem hedefidir.",
+   "identify": "Koyu sırtlı, uzun, hidrodinamik gümüşi gövde. Gözün altına kadar uzanan çok büyük ağız; öne çıkan alt çene üst çenedeki çentiğe oturur. Çenelerde diş yok. Gri sırt ve kuyruk yüzgeçleri.",
+   "where": "Açık suyu olan büyük nehirler, barajlar ve göller. Savaklar, mahmuz uçları, nehir ağızları ve akıntı kırılmaları yakınında avlanır. Çoğu zaman yüzeyde yem balığını kovalar ve görünür sıçramalar bırakır.",
+   "when": "Erken ilkbaharda akıntıdaki çakılda ürer. Geç ilkbahardan sonbahara en iyisidir. Yüzey beslenmesi şafakta, alacakaranlıkta ve sıcak yaz günlerinde en güçlüdür. Kışın daha sakindir, daha derinde beslenir.",
+   "tactics": "Yüzey saldırılarını izleyin, sonra ince ve ağır bir yemi onların uzağına atıp hızlı çekin. Savakların yakınında akıntıya çaprazlama atın ve yüzeye yakın hızlı çekin.",
+   "eating": "Yenir ama çok sayıda ince kılçığı vardır. Çoğunlukla geri bırakılır.",
+   "care": "Yayılım alanının bazı yerlerinde korunur veya av yasağı vardır. Yerel kuralları kontrol edin.",
+   "baits": [
+    "Küçük yem balığı",
+    "Gümüşi balık (bleak)",
+    "Büyük böcekler"
+   ],
+   "lures": [
+    "Atılan jig (casting jig)",
+    "İnce kaşık",
+    "Yüzey stickbait",
+    "Pencil popper",
+    "Küçük minnow plug",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "chub": "Tatlısu kefalinin başı yuvarlak ve küt, ağzı daha küçüktür; asp'ın uzun, geniş ağzı ve öne çıkık alt çenesi vardır.",
+    "ide": "Ide'nin ağzı küçük ve gövdesi daha yüksektir; asp ince yapılıdır ve ağzı göze kadar uzanır."
+   }
+  },
+  "welsCatfish": {
+   "name": "Yayın balığı",
+   "summary": "Avrupa'nın en büyük tatlı su balığı; büyük nehirlerde ve göllerde yaşayan dev bir yayın. Boyutu ve gücü için uzman balıkçılar tarafından avlanır.",
+   "identify": "Geniş, yassı baş ve çok geniş ağızlı uzun, pulsuz gövde. Üst çenede iki uzun, çenenin altında dört kısa bıyık. Minik sırt yüzgeci ve kuyruğa kadar uzanan çok uzun anal yüzgeç. Benekli koyu renk.",
+   "where": "Büyük yavaş nehirler, derin göller ve barajlar. Derin çukurlarda, oyulmuş kıyıların altında, devrilmiş ağaçların yakınında ve takılma yerlerinde yatar. Geceleri daha sığ beslenme alanlarına çıkar.",
+   "when": "Su yaklaşık 20 °C'ye ulaşınca geç ilkbahardan erken yaza kadar ürer. Geç ilkbahardan sonbahara sıcak suda en hareketlidir. Çoğunlukla geceleri ve az ışıkta beslenir. Soğuk kış suyunda hareketsizdir.",
+   "tactics": "Geceleri takılma yerlerinin yakınında şamandıra altında veya güçlü bir dip takımında canlı veya ölü yem kullanın. Tekneden, balıkları çağırmak için bir clonk kullanın ve yemi dikey bir takımla sunun.",
+   "eating": "Küçük balıklar yemesi güzeldir. Büyük balıklar daha yüksek düzeyde kirletici taşıyabilir, bu yüzden bırakın.",
+   "care": "Bazı ülkelerde sonradan getirilmiştir ve taşıma veya tutma kısıtlayan kurallar değişir. Güçlü takım kullanın ve büyük balıkları ıslak bir matın üzerinde veya suda dikkatle tutun.",
+   "baits": [
+    "Canlı balık",
+    "Kalamar",
+    "Solucan demeti",
+    "Sülük",
+    "Halibut peleti"
+   ],
+   "lures": [
+    "Büyük silikon shad",
+    "Büyük spinnerbait",
+    "Büyük wobbler",
+    "Lipless crankbait"
+   ],
+   "lookAlikes": {
+    "burbot": "Tatlı su morinasının tek çene bıyığı, iki sırt yüzgeci ve benekli açık kahve rengi vardır; yayın balığının altı bıyığı ve minik bir sırt yüzgeci vardır."
+   }
+  },
+  "grayling": {
+   "name": "Grayling",
+   "summary": "Büyük, yelken gibi sırt yüzgeçli, soğuk ve temiz Avrupa nehirlerinin ince, gümüşi balığı. Özellikle sonbahar ve kışın sinek balıkçıları arasında popülerdir.",
+   "identify": "Dağınık siyah benekli gümüş-gri gövde. Kırmızı ve mor işaretli çok büyük sırt yüzgeci, erkeklerde daha büyük. Küçük ağız, armut biçimli göz bebekleri. Alabalık gibi küçük bir yağ yüzgeci var.",
+   "where": "Çakıllı yataklı hızlı ile orta hızlı, serin nehirler. Akıntılarda, daha derin kanallarda ve havuz kuyruklarında, genellikle dibe yakın sürüler halinde durur. Temiz, oksijenli su şarttır.",
+   "when": "İlkbaharda çakılda ürer. Geç yazdan kışa kadar, grayling soğuk suda iyi beslendiğinde en iyisidir. Kışın öğle saatleri çoğu zaman en iyisidir. Sıcak suya ve kirliliğe çok hassastır.",
+   "tactics": "Küçük ağırlıklı nimfleri kısa misinayla, Çek veya Euro tarzında, akıntılar ve sularda dibe yakın avlayın. Sopa şamandırayla maggot akıtmak da işe yarar.",
+   "eating": "Kekik kokusuna sahip olduğu söylenen narin et. Taze yenmesi en iyisidir ama birçok balıkçı tüm grayling'leri bırakır.",
+   "care": "Birçok nehirde korunur veya yalnızca yakala-bırak uygulanır. Nazikçe tutun ve çabuk bırakın, çünkü grayling strese duyarlıdır.",
+   "baits": [
+    "Kurtçuk (maggot)",
+    "Kırmızı solucan",
+    "Caddis larvası",
+    "Tatlı mısır"
+   ],
+   "lures": [
+    "Küçük nimf",
+    "Kuru sinek",
+    "Euro nimf takımı",
+    "Küçük spinner"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Dere alabalığının kırmızı benekleri ve küçük bir sırt yüzgeci vardır; grayling'in yüksek, yelken benzeri sırt yüzgeci ve küçük ağzı vardır."
+   }
+  },
+  "atlanticSalmon": {
+   "name": "Atlantik somonu",
+   "summary": "Kuzey Atlantik'in somonu; nehirlerde doğar, denizde olgunlaşır, sonra ürmek için döner. Avrupa'da ve Kuzey Amerika'nın kuzeydoğusunda geleneksel bir sinek balıkçılığı hedefidir.",
+   "identify": "Koyu sırtlı, gümüş gövde ve küçük, X biçimli siyah benekler; yan çizginin altında az. İnce kuyruk sapı ve hafif çatallı kuyruk. Üst çene gözün altında biter. Üreme dönemindeki erkekler bronz ve kırmızıya döner, çeneleri kancalaşır.",
+   "where": "Üreme alanlarına giderken nehirlerde. Havuzlarda ve akıntılarda, havuz kuyruklarında, çağlayanların altında ve üstünde ve kaya bloklarının yakınında yatar. Su yükselince hareket eder, nehirler alçakken derin havuzlarda dinlenir.",
+   "when": "Nehre göre ilkbahardan sonbahara nehirlere girer, geç sonbahar ve kışta ürer. Yağmurdan sonra ve yükselen suda taze balıkların yem alma ihtimali en yüksektir. Az ışık ve serin su yardımcı olur.",
+   "tactics": "Islak veya tüp sineği havuzdan çaprazlama aşağı salındırın, yavaşça dönmesine izin verin. Tüm suyu taramak için her atıştan sonra bir adım atın. İzin verilen yerlerde spin avı da işe yarar.",
+   "eating": "Mükemmel et, ama yabani somonlar çoğunlukla bırakılır. Genellikle satın aldığınız çiftlik somonudur.",
+   "care": "Yabani stoklar birçok bölgede azalıyor; zorunlu yakala-bırak, yalnızca sinek kuralları ve av dönemleri yaygındır. Birçok su ruhsat ve bölge izni gerektirir.",
+   "baits": [
+    "Büyük karides (prawn)",
+    "Karides (shrimp)",
+    "Solucan"
+   ],
+   "lures": [
+    "Islak sinek",
+    "Tüp sinek",
+    "Kaşık",
+    "Spinner",
+    "Plug"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Deniz alasının kuyruğu karedir, kuyruk sapı daha kalındır ve çenesi gözün ötesine uzanır; somonun kuyruğu çatallıdır ve kuyruk sapı incedir.",
+    "brownTrout": "Dere alabalığı altın kahverengi, kırmızı benekli ve yan çizginin altında çok benekliyken; somon gümüşi ve az benekli."
+   }
+  },
+  "arcticChar": {
+   "name": "Arktik alabalığı",
+   "summary": "Kuzey göllerinin ve nehirlerinin soğuk su char'ı ve en kuzeyde yaşayan tatlı su balığı. Yerleşik ve denize giden biçimleri vardır. Özellikle üreme döneminde renklidir.",
+   "identify": "İnce gövde, koyu sırt, gümüşiden turuncuya yanlar ve soluk pembe, kırmızı veya krem benekler. Üreme dönemindeki balıklarda karın turuncudan kırmızıya. Alt yüzgeçlerin ön kenarı beyaz. Kuyruk hafif çatallı.",
+   "where": "Derin, soğuk, berrak göller, yazın çoğu zaman derin suda; ayrıca dağ dereleri, kuzey nehirleri ve kıyılar. Buzlar çözülürken ve sonbaharda çakılda sığda. Denize giden biçimler nehir ağızlarının yakınında toplanır.",
+   "when": "Sonbaharda göllerde ve nehirlerde çakıllı veya kayalık diplerde ürer. Erken yazda kıyıya yakın ve kışın buz altında en iyisidir. Berrak göllerde az ışık en iyisidir.",
+   "tactics": "Buz altında dibe yakın küçük bir kaşık veya maggot ile süslü jig kullanın. Açık suda erken yazda kıyılarda ve giriş ağızlarında küçük kaşıklarla trolling yapın veya atın.",
+   "eating": "Mükemmel pembe et. İzin verilen yerlerde yalnızca birkaç tane tutun.",
+   "care": "Yalıtılmış popülasyonlar hassastır ve bazı bölgelerde korunur. Av dönemleri ve limitler çok değişir. Derin sudan çıkarılan balıkların çabuk bırakılması gerekir.",
+   "baits": [
+    "Solucan",
+    "Kurtçuk (maggot)",
+    "Küçük balık şeridi",
+    "Karides"
+   ],
+   "lures": [
+    "Küçük kaşık",
+    "Küçük jig",
+    "Spinner",
+    "Nimf",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Brook alabalığının sırtında ve sırt yüzgecinde solucan benzeri işaretler vardır; Arktik alabalığında bunlar yoktur.",
+    "lakeTrout": "Göl alabalığının kuyruğu derin çatallıdır ve yalnızca soluk benekleri vardır; Arktik alabalığının çatalı daha sığdır ve kırmızı veya pembe benekleri vardır.",
+    "brownTrout": "Dere alabalığının siyah benekleri vardır; Arktik alabalığında yalnızca açık benekler vardır, siyah yoktur."
+   }
+  },
+  "burbot": {
+   "name": "Tatlı su morinası",
+   "summary": "Morina ailesinin tek tatlı su üyesi. Kuzey göllerinde ve nehirlerinde bulunan soğuk su, dipte yaşayan bir balık; çoğunlukla kışın buz altında tutulur.",
+   "identify": "Benekli sarı-kahverengi ve koyu işaretli uzun, yılan balığı benzeri gövde. Çenenin altında belirgin bir bıyık. İkincisi çok uzun iki sırt yüzgeci ve uzun bir anal yüzgeç. Küçük pullar ve kaygan deri.",
+   "where": "Kayalık veya yumuşak dipli derin, soğuk göller ve nehirler. Kışın çakıl ve kum üzerinde ürerken sığa çıkar. Yazın derine, kayaların altına ve soğuk suya gider.",
+   "when": "Kış ortasında, çoğu zaman buz altında ürer. Geç sonbahardan erken ilkbahara kadar en iyisidir. Çoğunlukla geceleri, dibe yakın beslenir. Sıcak yaz suyunda hareketsizdir.",
+   "tactics": "Geceleri buz altında veya kıyıdan dipte ölü yem veya balıkla süslü ışıklı jig kullanın. Yemleri kayalık yamaçların yakınında kum veya çakıl üzerine yerleştirin.",
+   "eating": "Çok güzel, sıkı beyaz et. Bazı ülkelerde ciğeri yenir. Pişirmeden önce derisini soyun.",
+   "care": "Britanya dahil yayılım alanının bazı yerlerinde neslinin tükenmiştir ve bazı bölgelerde korunur. Yerel kuralları kontrol edin.",
+   "baits": [
+    "Ölü küçük balık (minnow)",
+    "Balık şeridi",
+    "Büyük toprak solucanı",
+    "Smelt"
+   ],
+   "lures": [
+    "Işıklı jig",
+    "Jigging kaşığı",
+    "Çıngıraklı kaşık"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Yayın balığının altı bıyığı ve minik bir sırt yüzgeci vardır; tatlı su morinasının tek çene bıyığı ve iki sırt yüzgeci vardır."
+   }
+  },
+  "murrayCod": {
+   "name": "Murray morinası",
+   "summary": "Murray-Darling Havzası'na özgü, Avustralya'nın en büyük tatlı su balığı. Uzun ömürlü, güçlü bir avcı ve yapay yem balıkçılarının simge hedefi.",
+   "identify": "Koyu benekli, benekli yeşilden sarımsı yeşile kalın gövde ve krem karın. Geniş ağızlı büyük, geniş baş. Yuvarlak kuyruk ve yüzgeçler. Yüzgeçlerin kenarı çoğu zaman beyazdır.",
+   "where": "Murray-Darling Havzası'ndaki nehirler, billabong'lar (nehir göllenmeleri) ve barajlar. Devrilmiş ağaçlar, kaya bankları ve oyulmuş kıyılar gibi takılma yerlerinin yakınında durur. Çoğu zaman daha derin çukurlarda, örtüden avını pusuya düşürür.",
+   "when": "İlkbahardan erken yaza kadar ürer (güney yarımküre, yaklaşık Ekim-Aralık). En iyi av geç yazdan erken kışa kadardır. Şafakta, alacakaranlıkta, geceleri ve nehirler yükselirken hareketlidir.",
+   "tactics": "Spinnerbait veya derin crankbait'leri takılma yerlerinin hemen yanına atın ve yapıya yakın çekin. Geceleri takılma yerlerinin üzerinde yüzey yemleri büyük balıkları tetikleyebilir.",
+   "eating": "Yemesi güzeldir ama büyük balıklar bırakılmalıdır, çünkü ana üreme balıklarıdır.",
+   "care": "Yayılım alanının büyük bölümünde ilkbahar av yasağı ve slot limitleri uygulanır. Yerli balıklar sıkı yönetilir. Büyük balıkları dikkatle tutun.",
+   "baits": [
+    "Yabby (tatlı su kerevitleri)",
+    "Karides",
+    "Bardi larvası",
+    "Solucanlar"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Derin crankbait",
+    "Yüzey yemi",
+    "Büyük swimbait",
+    "Chatterbait"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenPerch": {
+   "name": "Altın levrek",
+   "summary": "Yellowbelly veya callop olarak da bilinen, yerli bir Avustralya tatlı su balığı. İç bölge nehirlerinde ve göllerinde bulunur, barajlara salınır.",
+   "identify": "Yüksek, yanlardan basık gövde, zeytin yeşilinden bronza sırt ve sarı karın. İçbükey alın profilli küçük baş. Yuvarlak kuyruk. Sırt yüzgecinin ön kısmı dikenli.",
+   "where": "Murray-Darling Havzası'nın ve ötesinin iç bölge nehirleri, gölleri ve barajları. Takılma yerlerinin, kaya bankların ve barajlardaki kütüklerin yakınında durur. Sıcakta kıyılar boyunca ve sığlarda dolaşır.",
+   "when": "Nehirler yükseldikten sonra ilkbahar ve yazda ürer (güney yarımküre). İlkbahardan sonbahara, daha sıcak suda en iyisidir. Gece gündüz, özellikle yağmurdan sonra beslenir.",
+   "tactics": "Kütüklerin yakınına küçük crankbait'ler veya spinnerbait'ler atın ve yavaş çekin. Barajlarda batmış kütüklerin kenarları boyunca küçük derin dalan yemlerle trolling yapın.",
+   "eating": "İyi, sıkı beyaz et. Yalnızca yasal boydaki balıkları tutun.",
+   "care": "Birçok bölgede boy ve av limitleri geçerlidir. Balık salınan barajların kendi kuralları olabilir.",
+   "baits": [
+    "Yabby (tatlı su kerevitleri)",
+    "Karides",
+    "Solucanlar",
+    "Bardi larvası"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Küçük crankbait",
+    "Silikon yem",
+    "Lipless crankbait"
+   ],
+   "lookAlikes": {
+    "australianBass": "Avustralya levreği daha ince, gümüş-bronz ve düz alınlıdır; altın levreğin alnı içbükey ve karnı sarıdır."
+   }
+  },
+  "australianBass": {
+   "name": "Avustralya levreği",
+   "summary": "Doğu kıyısı nehirlerinde ve haliçlerinde yaşayan yerli bir Avustralya balığı; çoğu zaman sadece bass denir. Güçlü dövüşüyle ve yapay yem ile sinekleri almasıyla bilinir.",
+   "identify": "Gümüş-bronzdan koyu kahverengiye, yüksek ve yanlardan basık gövde. Büyük gözler ve düz alın. Dibinde birleşen iki sırt yüzgeci, ilki dikenli. Çatallı kuyruk.",
+   "where": "Doğu Avustralya'nın kıyı nehirleri, haliçleri ve barajları. Takılma yerlerinin, oyulmuş kıyıların ve sarkan ağaçların yakınında durur. Kışın ürerken haliçlere gider.",
+   "when": "Kışın haliçlerde ürer (güney yarımküre, yaklaşık Haziran-Ağustos). Nehirlerde ve barajlarda ilkbahardan sonbahara en iyisidir. Alacakaranlık ve şafak en verimlidir.",
+   "tactics": "Alacakaranlıkta sarkan ağaçların yakınına yüzey yemleri atın. Barajlarda kütüklerin ve burunların çevresinde derin crankbait veya silikon yemlerle avlanın.",
+   "eating": "Yenir ama çoğunlukla bırakılır. Sofradan çok spor için daha iyidir.",
+   "care": "Bazı bölgelerde kış üremesi sırasında haliçlerde mevsimlik yasaklar geçerlidir. Balıkları dikkatle bırakın.",
+   "baits": [
+    "Karides",
+    "Cırcır böceği",
+    "Solucanlar",
+    "Küçük balık"
+   ],
+   "lures": [
+    "Yüzey yemi",
+    "Spinnerbait",
+    "Küçük crankbait",
+    "Silikon yem",
+    "Sinek"
+   ],
+   "lookAlikes": {
+    "goldenPerch": "Altın levreğin alnı içbükey ve karnı sarıdır; Avustralya levreğinin alnı düz ve gövdesi gümüş-bronzdur."
+   }
+  },
+  "barramundi": {
+   "name": "Barramundi",
+   "summary": "Kuzey Avustralya nehirlerinin ve haliçlerinin büyük, güçlü bir avcısı. Sıçrayan dövüşleri ve sofra kalitesiyle bilinir.",
+   "identify": "Koyu sırtlı, uzun, gümüşi gövde. Gözün ötesine uzanan büyük ağız. İki sırt yüzgeci, ilki dikenli. Yuvarlak kuyruk. İçbükey baş profili. Bazı ışıklarda parlayan kırmızı-turuncu gözler.",
+   "where": "Kuzey Avustralya'nın tropik nehirleri, haliçleri, mangrovları ve kıyı suları. Takılma yerlerinin, kaya bankların, dere ağızlarının, drenaj kanallarının ve taşkın ovası çıkışlarının yakınında durur. Yağmur mevsimi taşkınlarında nehirlerde akıntı yukarısına gider.",
+   "when": "Yağmur mevsimi civarında haliçlerde ve nehir ağızlarında ürer (güney yarımküre, yaklaşık Ekim-Şubat). En iyisi yağmur öncesi hazırlık dönemi ve yağmur sonrası akıntıdır. Gelgitlerde, şafakta ve alacakaranlıkta sert beslenir.",
+   "tactics": "Çekilen gelgitte sert gövdeli minnow'ları veya silikon yemleri takılma yerlerine ve drenaj kanallarına atın. Nehirlerde kaya bankları ve takılma yerlerinin kenarları boyunca derin dalan yemlerle trolling yapın.",
+   "eating": "Mükemmel beyaz et. Yalnızca yasal boydaki balıkları tutun ve büyük üreme dişilerini bırakın.",
+   "care": "Kuzey Avustralya'nın bazı bölgelerinde üreme çevresinde av yasakları ile boy ve av limitleri uygulanır. Solungaç kapakları keskindir, bu yüzden dikkatli tutun.",
+   "baits": [
+    "Canlı kefal",
+    "Canlı karides (prawn)",
+    "Cherabin",
+    "Balık şeridi"
+   ],
+   "lures": [
+    "Sert gövdeli minnow",
+    "Silikon paddle tail",
+    "Yüzey walker",
+    "Sinek",
+    "Vibe yem"
+   ],
+   "lookAlikes": {}
+  },
+  "pollack": {
+   "name": "Pollak",
+   "summary": "Doğu Atlantik'te kayalık zeminlerde ve batıklarda bulunan, bronzdan zeytine, morina ailesinden bir balık. Balıkçılar hafif yapay yem takımında ilk sert dalışını çok sever.",
+   "identify": "Hidrodinamik gövde, zeytinden bronza sırt, soluk karın. Üç sırt, iki anal yüzgeç. Alt çene üstten belirgin biçimde öne çıkar ve çene bıyığı yoktur. Koyu yan çizgi göğüs yüzgecinin üstünde kavis yapar.",
+   "where": "Kıyıdan yosun (kelp) yatakları, kayalık burunlar, resifler ve liman duvarları; daha büyük balıklar açıktaki batıklarda ve kayalıklarda. Yapıya yakın durur ve özellikle gelgit akıntısında yapının üstüne çıkıp beslenir.",
+   "when": "Kıyıda geç ilkbahardan sonbahara kadar; daha büyük balıklar kışın ve ürediklerinde erken ilkbaharda batıklarda. Kayalardan şafakta, alacakaranlıkta ve karanlıkta en iyisidir; parlak öğle güneşi balıkları derine iter.",
+   "tactics": "Kayalardan alacakaranlıkta takılmaz (weedless) bir silikon yemi atıp yosunun üzerinden yavaş sarın. Batıkların üzerinde bir shad'i dibe bırakın ve düzenle sarın; vurduğunda sarmaya devam edin ve balığın örtüye geri dalmasını önleyin.",
+   "eating": "İyi beyaz balık, morinadan biraz daha yumuşak. Çabuk kanını akıtıp soğutun ve taze yiyin.",
+   "care": "Yerel stoklar bazı yerlerde azalmıştır ve asgari boylar yaygındır. Derin batıklardan çıkan balıklar çoğu zaman başarıyla bırakılamaz, bu yüzden yalnızca ihtiyacınız kadarını alın.",
+   "baits": [
+    "Canlı veya ölü kum yılanbalığı (sandeel)",
+    "Deniz solucanı (ragworm)",
+    "Uskumru şeridi",
+    "Karides (prawn)",
+    "Canlı pouting veya küçük balık"
+   ],
+   "lures": [
+    "Silikon sandeel",
+    "Takılmaz silikon shad",
+    "Metal jig",
+    "Sığ dalan plug",
+    "Batan stickbait"
+   ],
+   "lookAlikes": {
+    "saithe": "Pollak'ın koyu yan çizgisi göğüs yüzgecinin üstünde kavis yapar; saithe'in düz, soluk bir çizgisi ve daha koyu, yeşilimsi bir sırtı vardır.",
+    "whiting": "Bakalyaronun göğüs yüzgeci dibinde koyu bir leke ve alt çeneyi örten bir üst çene vardır; pollak'ın alt çenesi öne çıkar."
+   }
+  },
+  "saithe": {
+   "name": "Saithe",
+   "summary": "Kuzey Atlantik'in koyu renkli, hızlı bir morina akrabası; İngiltere'de coley, Kuzey Amerika'da pollock denir. Sürüler batıklarda ve kuzey kayalık kıyılarında yem ve yapay yemleri sert vurur.",
+   "identify": "Torpil biçimli, koyu yeşilden neredeyse siyaha sırt, gümüş-gri yanlar, soluk karın. Üç sırt yüzgeci. Düz, soluk yan çizgi. Alt çene üstten biraz uzun, çene bıyığı minik veya yok. Kuyruk hafif çatallı.",
+   "where": "Gençler limanların, iskelelerin ve kayalık kıyıların çevresinde; yetişkinler açıkta batıkların, resiflerin ve dik kayalıkların üzerinde, çoğunlukla dipte değil orta suda. Norveç, İskoçya, İzlanda ve New England kıyılarında yaygındır.",
+   "when": "Geç kış ve erken ilkbaharda derin suda ürer. Kıyı avı yazdan sonbahara en iyisidir; sürüler gün boyu beslenir ve kıyıya yakın hareket şafakta, alacakaranlıkta ve akan gelgitte zirve yapar.",
+   "tactics": "Batıkların veya kayalıkların üzerinde bir pirk veya shad'i dibe bırakın ve su sütununda hızlı sarın; saithe çoğu zaman yapının hayli üstünde durur. Kuzey kıyılarında alacakaranlıkta metal jig'leri akıntıya doğru atın.",
+   "eating": "Yemesi güzel; eti hafif gridir, pişince beyazlaşır. Çabuk kanını akıtıp soğutun; balık köftesi ve kızarmış fileto için uygundur.",
+   "care": "Boy ve av kuralları ülkeye ve bölgeye göre değişir, balığı tutmadan önce kontrol edin.",
+   "baits": [
+    "Uskumru şeridi",
+    "Ringa",
+    "Kum yılanbalığı (sandeel)",
+    "Kalamar",
+    "Deniz solucanı (ragworm)"
+   ],
+   "lures": [
+    "Pirk",
+    "Silikon shad",
+    "Tüylü veya karides takımları",
+    "Metal jig",
+    "Kaşık"
+   ],
+   "lookAlikes": {
+    "pollack": "Saithe'in yan çizgisi düz ve solukur; pollak'ın koyu çizgisi göğüs yüzgecinin üstünde kavis yapar ve sırtı bronzdur.",
+    "atlanticCod": "Morina benekli ve belirgin çene bıyıklıdır, soluk yan çizgisi kavislidir; saithe sade ve koyudur, bıyığı çok küçüktür veya yoktur."
+   }
+  },
+  "plaice": {
+   "name": "Pisi balığı",
+   "summary": "Avrupa'nın kumlu ve çakıllı diplerinde yaşayan, turuncu benekleriyle kolayca tanınan sağ gözlü bir yassı balık. Lezzeti nedeniyle tekne ve plaj balıkçıları arasında popüler.",
+   "identify": "Sol yanına yatan, iki gözü sağ tarafta olan yassı, oval gövde. Üst yüz kahverengi, parlak turuncudan kırmızıya benekli; alt yüz beyaz. Pürüzsüz deri, gözlerin arkasında 4 ila 7 kemik kabarcık sırası, küçük ağız.",
+   "where": "Sığ koylardan yaklaşık 50 m'ye kadar kum, ince çakıl ve midye yatakları. Gelgitin yiyecek sürüklediği bankların ve kum sırtlarının boyunca, ilkbaharda da kabuklu yatakları çevresinde sık bulunur.",
+   "when": "Kışın ve erken ilkbaharda açıkta ürer. İlkbahardan sonbahara beslenmek için kıyıya yaklaşır; üremeden sonra çoğu zaman zayıftır ve yaz ortasından itibaren en iyi kondisyondadır. Hareketli gelgitte çoğunlukla gündüz beslenir.",
+   "tactics": "Kum üzerinde sürüklenin veya demirleyin, uzun bir şok misina kullanın ve yemli iğnenin üstüne renkli boncuk veya kaşık ekleyin. Kurşunu dipte yavaşça sektirin ve balığa kalkmadan önce vuruşlara zaman verin.",
+   "eating": "Mükemmel, tatlı beyaz et. Taze yiyin; iki yanı fileto yapın veya kılçığıyla bütün pişirin.",
+   "care": "Birçok bölgede asgari karaya çıkarma boyları geçerlidir. Küçük balıkları çabuk bırakın ve tutmadan önce ellerinizi ıslatın.",
+   "baits": [
+    "Deniz solucanı (ragworm)",
+    "Kum solucanı (lugworm)",
+    "Soyunma yengeci (peeler crab)",
+    "Midye",
+    "Jilet midyesi",
+    "Kalamar şeridi"
+   ],
+   "lures": [
+    "Yemin önünde pisi kaşığı",
+    "Renkli boncuklar ve payetler",
+    "Küçük yemli spinner"
+   ],
+   "lookAlikes": {
+    "flounder": "Dere pisisinin yüzgeç diplerinde ve yan çizgide kaba, dikenli derisi ve mat benekleri vardır; pisi balığı pürüzsüz ve parlak turuncu benekli."
+   }
+  },
+  "giltheadBream": {
+   "name": "Çipura",
+   "summary": "Akdeniz'in ve doğu Atlantik'in yüksek gövdeli çipurası, şimdi kuzeye, Britanya'ya yayılıyor. Sert dövüşür ve sofranın en değerli balıklarından biridir.",
+   "identify": "Gözler arasında altın bir bant ve solungaç kapağının üstünde koyu bir leke olan yüksek, oval gümüş-gri gövde. Yanlarda ince koyu çizgiler. Dik baş, azı dişi benzeri dişli güçlü çeneler, tek dikenli sırt yüzgeci.",
+   "where": "Genellikle 1 ila 30 m derinlikte kum, çamur ve midyeli kayalar üzerinde haliçler, lagünler, limanlar ve korunaklı koylar. Sıcak, sığ suyu sever; soğuk dönemlerde daha derine gider.",
+   "when": "Akdeniz'de geç sonbahardan kışa kadar daha derin suda ürer. En iyi av, su sıcakken geç ilkbahardan sonbahara kadardır; zirve şafakta, alacakaranlıkta ve midye yatakları üzerinde kabaran gelgittedir.",
+   "tactics": "Midye yatakları üzerinde kısa saplı güçlü bir iğneyle yengeç veya midye yemini leger ile bırakıp bekleyin; balık sıklıkla yemi almadan önce ağzında tadar. Yalnızca kamış düzenli aşağı çekince iğneyi vurun.",
+   "eating": "Mükemmel, sıkı beyaz et; çoğunlukla bütün ızgara veya fırında. İyice pullarını temizleyin.",
+   "care": "Güçlü çeneler hafif iğneleri ve kabuklu yemleri ezebilir. Birçok ülkede asgari boylar geçerlidir; mümkünse büyük balıkları bırakın.",
+   "baits": [
+    "Sert kabuklu veya soyunma yengeci",
+    "Midye",
+    "Jilet midyesi",
+    "Deniz solucanı (ragworm)",
+    "Karides"
+   ],
+   "lures": [
+    "Küçük silikon yengeç taklidi",
+    "Küçük silikon karides",
+    "Hafif jig başı ve grub"
+   ],
+   "lookAlikes": {}
+  },
+  "garfish": {
+   "name": "Zargana",
+   "summary": "Yazın, çoğu zaman uskumruyla birlikte kıyıya gelen, ince, gagalı bir yüzey balığı. Hafif takımda sıçrar ve kuyruğuyla yürür; iskelelerden ve kayalardan sık tutulur.",
+   "identify": "Küçük keskin dişli dar çenelerden oluşan uzun gagalı, çok uzun ve ince gövde. Yeşil-mavi sırt, parlak gümüşi yanlar ve karın. Sırt ve anal yüzgeçler çatallı kuyruğun yakınında, çok geride. Kılçıkları yeşildir.",
+   "where": "Kayalık kıyılar, iskeleler, liman ağızları ve açık plajlar boyunca ve yüzen otların çevresinde yüzeye yakın. Küçük balık sürülerini takip ederek resiflerin ve kumun üzerindeki berrak suya girer.",
+   "when": "Kuzey Avrupa'da zargana geç ilkbaharda kıyıya gelir, erken yazda otlara yumurtlar ve sonbahara kadar kalır. Gündüz yüzeye yakın beslenir ve sıcak, sakin, berrak suda en hareketlidir.",
+   "tactics": "İnce bir uskumru şeridini yüzeyin 1 ila 2 m altında şamandıra ile tutun ve vurmadan önce şamandıranın uzaklaşmasına izin verin; kemikli gaga zor kancalanır. Küçük kaşıklarla hafif spin de iyi çalışır.",
+   "eating": "Yemesi güzeldir. Yeşil kılçıklar zararsızdır; doğal pigmentten yeşil olur.",
+   "care": "Gagadaki küçük dişler parmakları çizebilir. Kancayı çabuk çıkarın ve bırakacaksanız nazikçe geri verin.",
+   "baits": [
+    "İnce uskumru şeridi",
+    "Kum yılanbalığı (sandeel)",
+    "Küçük balık şeridi",
+    "Deniz solucanı (ragworm)"
+   ],
+   "lures": [
+    "Küçük spinner",
+    "İnce metal kaşık",
+    "Küçük yüzey yemi",
+    "Streamer sinek"
+   ],
+   "lookAlikes": {}
+  },
+  "ballanWrasse": {
+   "name": "Kikla",
+   "summary": "Avrupa'nın kayalık kıyılarının en büyük yaygın kiklası. Kalın dudaklı ve güçlüdür; takıldığında doğrudan yosunlara dalar, bu yüzden hafif yapay yem ve şamandıra balıkçılarının gözdesidir.",
+   "identify": "İri pullu ve büyük, kauçuk gibi dudaklı kalın, yüksek gövde. Renk değişkendir: yeşil, kahverengi veya kırmızımsı, soluk benekli. Önünde keskin dikenler olan uzun tek sırt yüzgeci. Yuvarlak kuyruk.",
+   "where": "Kıyı şeridinden yaklaşık 20 m'ye kadar kayalık resifler, yosun yatakları, kanallar ve liman duvarları. Kayaya ve ota sıkı kalır, çoğu zaman örtünün birkaç metre içinde.",
+   "when": "Su ısındığında geç ilkbahardan sonbahara en hareketlidir; kışın daha derine gider. Ot yuvaları yapar ve geç ilkbahar ile erken yazda ürer. Yalnızca gündüz beslenir ve geceleri kayaların arasında dinlenir.",
+   "tactics": "Yengeç veya solucan yemini kayaların yakınında şamandıra altında veya hafif bir leger ile tutun ya da takılmaz bir silikon yemi yosunların arasında yavaş çalıştırın. Vuruşta sıkı tutun ve balığın örtüye dalmasını önleyin.",
+   "eating": "Yenir ama kılçıklı ve yumuşaktır; çoğu balıkçı geri bırakır.",
+   "care": "Yavaş büyür ve uzun yaşar, bu yüzden çoğu balıkçı bırakır. Keskin sırt dikenlerine dikkat edin. Bazı bölgelerde asgari boylar geçerlidir.",
+   "baits": [
+    "Sert kabuklu veya soyunma yengeci",
+    "Deniz solucanı (ragworm)",
+    "Karides (prawn)",
+    "Midye",
+    "Deniz tavşanı (limpet)"
+   ],
+   "lures": [
+    "Takılmaz silikon yem",
+    "Texas takımlı creature yem",
+    "Drop shot solucan",
+    "Küçük jig başı ve grub"
+   ],
+   "lookAlikes": {}
+  },
+  "whiting": {
+   "name": "Bakalyaro",
+   "summary": "Sonbahar ve kışın Avrupa kıyılarında yaygın, küçük, ince bir morina akrabası. Hava karardıktan sonra avlanan plaj ve tekne balıkçıları için güvenilir bir av.",
+   "identify": "Kumsalından mavi-griye sırt, gümüş yanlar ve soluk karınlı ince gövde. Üç sırt yüzgeci, iki anal yüzgeç. Göğüs yüzgecinin dibinde küçük koyu bir leke. Üst çene alt çeneyi örter; çene bıyığı minik veya yok.",
+   "where": "Plajlar, haliç ağızları, iskeleler ve limanların önünde kumlu ve çamurlu dipler; sığ sörften daha derin açık suya kadar. Soğuk aylarda sayıca kıyıya yaklaşır.",
+   "when": "İlkbaharda ürer. İngiltere ve İrlanda'da en iyi kıyı avı sonbahardan kışa kadardır; çoğu vuruş hava karardıktan sonra ve kabaran gelgitte gelir.",
+   "tactics": "Geceleri plajdan veya iskeleden küçük balık veya solucan şeritleriyle iki veya üç iğneli flapper takımı atın. Tekneden kum üzerinde, dibin hemen üstünde yemli tüylü takımlarla sürüklenin.",
+   "eating": "Yumuşak, narin beyaz et. Çok taze yiyin; kızartma veya balık köftesi için en iyisi.",
+   "care": "Birçok bölgede asgari boylar geçerlidir. Küçük balıkları çabuk bırakın.",
+   "baits": [
+    "Uskumru şeridi",
+    "Kalamar şeridi",
+    "Kum solucanı (lugworm)",
+    "Deniz solucanı (ragworm)",
+    "Kum yılanbalığı (sandeel)"
+   ],
+   "lures": [
+    "Tüylü veya karides takımları",
+    "Küçük metal jig",
+    "Boncuklu yemli flapper"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Morina benekli ve belirgin çene bıyıklıdır; bakalyaro sade gümüşidir, bıyığı minik veya yoktur ve göğüs yüzgeci dibinde koyu bir leke vardır.",
+    "pollack": "Pollak'ın alt çenesi öne çıkar ve yan çizgisi kavislidir; bakalyaronun üst çenesi örter ve çizgisi düzdür."
+   }
+  },
+  "spottedSeatrout": {
+   "name": "Benekli deniz alası",
+   "summary": "Körfez ve ABD güneydoğusu haliçlerinde, drum ailesinden gümüşi, benekli bir balık; speckled trout da denir. Yapay yem ve yem balıkçıları için en popüler kıyı balıklarından biri.",
+   "identify": "Koyu gri-yeşil sırtlı, sırtta, sırt yüzgeçlerinde ve kuyrukta çok sayıda yuvarlak siyah benekli, uzun gümüşi gövde. Ağız içi turuncu; üst çenenin ucunda bir veya iki belirgin köpek dişi. İki sırt yüzgeci.",
+   "where": "Genellikle 1 ila 3 m derinlikte sığ otlu düzlükler, kum çukurları, istiridye bankları ve bataklık kenarları. Soğuk havada veya yaz sıcağında daha derin kanallara, kanallara ve çukurlara gider.",
+   "when": "İlkbahardan yaza geceleri ürer. En çok şafakta, alacakaranlıkta ve hareketli gelgitlerde beslenir. En iyi aylar bölgeye göre değişir; kışın soğuk cepheler balıkları derin, daha sıcak suya iter.",
+   "tactics": "Otlu düzlüklerde patlatmalı şamandıra (popping cork) altında canlı karides veya silikon yemle sürüklenin, birkaç saniyede bir patlatın. İlk ışıkta sığ otların ve çukurların üzerinde yürüyen bir yüzey yemi çalıştırın.",
+   "eating": "Hafif, yumuşak beyaz et. Çabuk buzlayın ve taze yiyin; iyi dondurulmaz.",
+   "care": "Yumuşak ağız kolay yırtılır, bu yüzden hafif fren ve kepçe kullanın. Boy, av ve slot limitleri yaygındır; büyük balıkları nazikçe tutun.",
+   "baits": [
+    "Canlı karides",
+    "Finger mullet (küçük kefal)",
+    "Pinfish",
+    "Croaker",
+    "Menhaden"
+   ],
+   "lures": [
+    "Silikon paddle tail",
+    "Patlatmalı şamandıra takımı",
+    "Walk-the-dog yüzey yemi",
+    "Askıda kalan twitchbait",
+    "Altın kaşık"
+   ],
+   "lookAlikes": {
+    "redDrum": "Kızıl gölge balığı bronzdur, kuyruk dibinde bir veya daha fazla siyah göz lekesi vardır ve sırtında benek yoktur; deniz alası gümüşidir ve çok benekli."
+   }
+  },
+  "snook": {
+   "name": "Snook",
+   "summary": "Florida'nın ve Meksika Körfezi'nin mangrovlar, iskeleler ve ağızlar çevresinde bulunan, uzun, gümüşi pusu avcısı. Güçlü hamleleri ve sıçramalarıyla, yapılarda misina kesmesiyle ünlü.",
+   "identify": "Kuyruğa kadar uzanan net, siyah yan çizgili uzun gümüşi gövde. Eğimli alın, öne çıkan alt çeneli büyük ağız. İki ayrı sırt yüzgeci. Solungaç kapağının kenarı çok keskin.",
+   "where": "Mangrov kıyıları, iskeleler, köprüler, set duvarları, ağızlar ve geçitler; yazın plajlar boyunca. Soğuk havada nehirlere, kanallara ve derin yerleşim havzalarına çıkar.",
+   "when": "Yazın geçitlerin, ağızların ve plajların çevresinde ürer. Soğuğa duyarlıdır ve serin suda beslenmeyi bırakır. Hareketli gelgitlerde ve geceleri iskele ve köprü ışıkları altında en iyi vurur.",
+   "tactics": "Alçalan gelgitte mangrov kenarlarına canlı pilchard'ı serbest misinayla (free-line) bırakın. Geceleri iskele ışıkları altında gölge çizgisinin akıntı yukarısına jig veya sinek atın ve ışığa doğru sürüklenmesine izin verin.",
+   "eating": "İyi beyaz et. Pişirmeden önce derisini çıkarın, çünkü sabunumsu bir tat verir.",
+   "care": "Genellikle av yasakları ve slot limitleriyle sıkı yönetilir. Keskin solungaç kapağı misinayı ve elleri kesebilir. Tutarken gövdeyi destekleyin ve büyük balıkları çabuk bırakın.",
+   "baits": [
+    "Canlı pilchard veya sardalya",
+    "Pinfish",
+    "Kefal",
+    "Canlı karides",
+    "Ladyfish parçası"
+   ],
+   "lures": [
+    "Silikon paddle tail",
+    "Bucktail jig",
+    "Yüzey plug",
+    "Askıda kalan twitchbait",
+    "Beyaz streamer sinek"
+   ],
+   "lookAlikes": {}
+  },
+  "tarpon": {
+   "name": "Tarpon",
+   "summary": "Sıcak Atlantik ve Körfez kıyılarının dev, gümüşi av balığı; 'gümüş kral' olarak bilinir. Muhteşem sıçramaları ve uzun dövüşü için aranır, neredeyse her zaman yakala-bırak yapılır.",
+   "identify": "Çok büyük, plaka gibi pullarla kaplı büyük, yüksek gümüş gövde. Kemikli çenesi öne çıkan yukarı bakan ağız. Uzun, sarkan son ışınlı tek sırt yüzgeci. Derin çatallı kuyruk. Çoğu zaman yüzeyde hava yutmak için yuvarlanır.",
+   "where": "Ağızlar, geçitler, köprüler, plajlar, mangrov iç bölgeleri ve nehirler. Gençler acı su kanallarında ve göletlerde yaşar. Büyük balıklar plajları izler ve gelgitle geçitlerden geçer.",
+   "when": "Florida'da ana göç ilkbahardan yaz ortasına kadar sürer, yazın açıkta ürer. Sıcak su gerekir ve soğuk dönemlerde sessizleşir. Şafakta, alacakaranlıkta, geceleri ve güçlü gelgitlerde en iyi vurur.",
+   "tactics": "Çekilen gelgitle bir geçitten circle hook üzerinde canlı yengeci sürükleyin. Plajlarda yuvarlanan balıkları sinekle gözle bakarak avlayın. Balık sıçradığında kopmayı önlemek için kamış ucunu balığa doğru indirin.",
+   "eating": "Yenmez; kılçıklı ve sofra için kötü bir balık. Tüm balıkları bırakın.",
+   "care": "Yakala-bırak normdur ve birçok bölgede balık tutmak kısıtlıdır. Fotoğraf için büyük balıkları suda tutun ve bırakmadan önce canlandırın.",
+   "baits": [
+    "Canlı yengeç",
+    "Kefal",
+    "Pinfish",
+    "Threadfin ringa",
+    "Canlı karides"
+   ],
+   "lures": [
+    "Tarpon sineği",
+    "Büyük silikon swimbait",
+    "Bucktail jig",
+    "Yüzen plug"
+   ],
+   "lookAlikes": {}
+  },
+  "bluefish": {
+   "name": "Lüfer",
+   "summary": "Dünya çapında bulunan, hızlı, dişli, sürü yapan bir avcı; Avustralya'da tailor denir. Şiddetli yüzey saldırıları ve plajlardan ve teknelerden yapay yem ve yemle sert dövüşüyle bilinir.",
+   "identify": "Mavi-yeşil sırtlı ve gümüş yanlı hidrodinamik gövde. Öne çıkan alt çeneli ve ustura gibi keskin diş sıralı büyük ağız. İki sırt yüzgeci, çatallı kuyruk ve göğüs yüzgeci dibinde koyu bir leke.",
+   "where": "Yem balığı sürülerinin toplandığı her yerde: sörf plajları, ağızlar, nehir ağızları, burunlar, iskeleler ve açık su. Büyük sürüler halinde kıyı boyunca hareket eder, çoğu zaman yemi sığlıklara kovalar.",
+   "when": "ABD kuzeydoğusunda sezon geç ilkbahardan sonbahara, Akdeniz'de çoğunlukla yazdan sonbahara sürer. Doğu Avustralya'da tailor sonbahardan kışa göç eder (güney yarımküre). En sert şafakta ve alacakaranlıkta beslenir.",
+   "tactics": "İlk ışıkta metal slug veya popper'ları beslenen sürülere atın ve hızlı sarın. Avustralya sörfünde birleştirilmiş iğnelerde pilchard'ı oluklara atın. Isırıp koparmayı önlemek için kısa tel veya kalın şok misina kullanın.",
+   "eating": "Yağlı ve keskin lezzetli; hemen kanını akıtıp buzlayın ve taze yiyin. Bazı bölgeler büyük balıklar için tüketim tavsiyesi yayımlar.",
+   "care": "Dişler derin kesiklere yol açar: uzun pense ile kancayı çıkarın ve parmaklarınızı ağızdan uzak tutun. Boy ve av limitleri yaygındır.",
+   "baits": [
+    "Menhaden veya bunker",
+    "Kefal",
+    "Birleştirilmiş iğnelerde pilchard",
+    "Kalamar",
+    "Kum yılanbalığı (sandeel)"
+   ],
+   "lures": [
+    "Metal slug veya kaşık",
+    "Popper",
+    "Dalan plug",
+    "Ağır jig üzerinde silikon yem",
+    "Tel şoklu spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "summerFlounder": {
+   "name": "Yazlık pisi (fluke)",
+   "summary": "ABD Atlantik kıyısının, fluke olarak da bilinen, büyük sol gözlü bir yassı balığı. Lezzeti ve dişli, agresif beslenmesi için değerlidir.",
+   "identify": "Sağ yanına yatan, iki gözü sol tarafta olan yassı gövde. Üst yüz kahverengi, dağınık benekli; soluk halkalı birkaç belirgin göz lekesi var. Alt yüz beyaz. Keskin dişli büyük ağız.",
+   "where": "Koylarda, ağızlarda ve kanal kenarlarında kum ve çamur dipler; çoğu zaman bir derinlik kırılmasının yamacında yatar. Daha büyük balıklar geç yazda kıyıya yakın batıklara, resiflere ve tümseklere gider.",
+   "when": "Geç ilkbahardan itibaren koylara girer ve yaz boyunca kalır, sonra sonbaharda ürmek için açığa çıkar. En iyi hareketli gelgitte, berrak suda, çoğunlukla gündüz beslenir.",
+   "tactics": "Kalamar şeridi veya silikon kuyrukla süslü bir bucktail'i kanal kenarları boyunca dipte tıkırdatarak sürükleyin. Ağırlık hissettiğinizde bir an bekleyin, sonra sertçe kaldırın.",
+   "eating": "Mükemmel, hafif beyaz et. İki yanı fileto yapın.",
+   "care": "Av dönemleri ve boy sınırları genellikle katıdır. Kepçe kullanın; balıklar çoğu zaman yüzeyde kurtulur. Dişlere dikkat edin.",
+   "baits": [
+    "Kalamar şeridi",
+    "Canlı killifish",
+    "Kum yılanbalığı (sand eel)",
+    "Shiner veya spearing",
+    "Fluke karın şeridi"
+   ],
+   "lures": [
+    "Silikon kuyruklu bucktail jig",
+    "Jig başında silikon yem",
+    "Spinner ve yem takımı"
+   ],
+   "lookAlikes": {}
+  },
+  "blackSeaBass": {
+   "name": "Siyah deniz levreği",
+   "summary": "ABD Atlantik kıyısı boyunca kayalık zeminlerin tıknaz bir dip balığı. Batıklarda ve resiflerde boldur ve yayılım alanındaki en lezzetli balıklardan biridir.",
+   "identify": "Pulların açık merkezleriyle ağ görünümü veren koyu griden siyaha tıknaz gövde. Beyaz kenarlı uzun dikenli sırt yüzgeci. Kuyruğun üstünde çoğu zaman uzun bir ışın. Üreme dönemindeki erkeklerde başta mavi bir kambur görülür.",
+   "where": "Genellikle 5 ila 40 m derinlikte kayalık dip, batıklar, resifler, mendirekler ve midye yatakları. Yapıya sıkı kalır, çoğu zaman gruplar halinde. Kışın daha derin açık suya gider.",
+   "when": "Orta Atlantik'te ve New England'da geç ilkbahardan sonbahara kıyıdadır ve geç ilkbahar ile yazda ürer. Gün boyu vurur; gelgit hareketi yardımcı olur.",
+   "tactics": "Batıkların ve resiflerin tam üzerinde kalamar şeritleriyle high-low dip takımı kullanın. Misinayı dikey tutun, ilk çıngırtıda kaldırın ve vuruşlar kesilirse sık yer değiştirin.",
+   "eating": "Mükemmel, sıkı beyaz et; bütün veya fileto olarak iyi.",
+   "care": "Keskin sırt dikenleri ve solungaç kapakları; dikkatli tutun. Av dönemleri ve asgari boylar yaygındır. Derin sudan çıkan balıklar basınç değişiminden zarar görebilir.",
+   "baits": [
+    "Kalamar şeridi",
+    "İstiridye türleri (clam)",
+    "Yengeç",
+    "Kesilmiş balık",
+    "Kum solucanı (sandworm)"
+   ],
+   "lures": [
+    "Küçük bucktail jig",
+    "Diamond jig",
+    "Yavaş atma (slow-pitch) jig",
+    "Çekici (teaser) takılı high-low takımı"
+   ],
+   "lookAlikes": {}
+  },
+  "sheepshead": {
+   "name": "Sheepshead",
+   "summary": "ABD Atlantik ve Körfez kıyılarında, kazıkların ve kayaların çevresinde kabuklularla beslenen, bantlı, yüksek gövdeli bir balık. Usta yem hırsızı olarak bilinir ve yemesi güzeldir.",
+   "identify": "Beş veya altı belirgin siyah dikey bantlı yüksek, yassılaşmış gümüş-gri gövde. Sırt ve anal yüzgeçlerde güçlü dikenler. Küt burun ve insan dişine benzeyen geniş dişlerle dolu ağız.",
+   "where": "Köprü ve iskele kazıkları, mendirekler, set duvarları, taş yığınları ve istiridye bankları; deniz kabuğuyla kaplı her şeyin yakınında. Ürerken kıyıya yakın resiflere ve batıklara gider.",
+   "when": "Geç kış ve erken ilkbaharda, balıklar sayıca toplandığında ürer. Florida ve Körfez'de en iyi av kıştan ilkbahara kadardır. Hareketli gelgitte en iyi vurur; gündüz beslenir.",
+   "tactics": "Küçük, güçlü bir iğnede kum yengecini (fiddler crab) kazıkların yanından dümdüz aşağı bırakın. Zayıf bir dokunuşu hissedin ve hemen sertçe vurun. Kazıklardaki deniz kabuklarını kazımak balıkları çeker.",
+   "eating": "İyi, hafif beyaz et; ama kalın pullar ve dikenler temizliği yavaşlatır.",
+   "care": "Yüzgeçlerdeki dikenler keskindir. Boy ve av limitleri yaygındır.",
+   "baits": [
+    "Kum yengeci (fiddler crab)",
+    "Kum piresi (sand flea)",
+    "Deniz kabuğu (barnacle) veya istiridye",
+    "Canlı karides",
+    "Midye"
+   ],
+   "lures": [
+    "Yemle süslü küçük jig",
+    "Küçük yengeç sineği",
+    "Küçük silikon yengeç taklidi"
+   ],
+   "lookAlikes": {}
+  },
+  "redSnapper": {
+   "name": "Kırmızı snapper",
+   "summary": "Meksika Körfezi'nin ve ABD güneydoğusunun gül kırmızısı resif balığı. Açıktaki resiflerde, batıklarda ve platformlarda, genellikle sıkı yönetilen dönemlerde tutulan değerli bir sofra balığı.",
+   "identify": "Karında pembeye solan gül kırmızısı gövde, kırmızı göz ve sivri burun. Önünde dikenler olan tek sırt yüzgeci. Gençlerde yumuşak sırt yüzgecinin altında, üst yanda koyu bir leke var.",
+   "where": "Çoğunlukla 20 ila 100 m derinlikte açık resifler, batıklar, kayalıklar, yapay resifler ve petrol ile gaz platformları. Büyük balıklar dibe yakın durur; küçük balıklar çoğu zaman yapının üstüne çıkar.",
+   "when": "Yazın ürer. Açık olan yerlerde yıl boyu tutulabilir ama eğlence amaçlı dönemler çoğu zaman kısadır. Gece gündüz vurur; gelgit hareketi yardımcı olur.",
+   "tactics": "Yapının üzerine circle hook'lu ve kesilmiş yemli bir dip takımı bırakın; kamış yüklenince sarın. Büyük balıklar çekingense hafif ağırlıklı bir yemi chum izinde aşağı serbest bırakın.",
+   "eating": "Mükemmel, sıkı beyaz et.",
+   "care": "Genellikle kısa açık dönemler ve sıkı limitler vardır. Circle hook'lar ve bir alçaltma aleti (descending device) bırakılan balıkların hayatta kalmasına yardımcı olur.",
+   "baits": [
+    "Kesilmiş kalamar",
+    "Menhaden",
+    "Sardalya",
+    "Cigar minnow",
+    "Canlı pinfish"
+   ],
+   "lures": [
+    "Dikey jig",
+    "Bucktail jig",
+    "Yavaş atma (slow-pitch) jig",
+    "Butterfly jig"
+   ],
+   "lookAlikes": {}
+  },
+  "kingMackerel": {
+   "name": "Kral uskumru",
+   "summary": "ABD güneydoğusunun ve Körfez'in kingfish olarak adlandırılan, uzun, dişli, açık deniz avcısı. Hızlı ilk hamleleriyle bilinir; trolling ve resiflerin ve iskelelerin yakınında canlı yem balıkçılığıyla tutulur.",
+   "identify": "Zeytin-mavisi sırtlı uzun, ince gümüş gövde. Yan çizgi ikinci sırt yüzgecinin altında keskin biçimde alçalır. Ön sırt yüzgeci sade gridir, siyah leke yoktur. Ağız keskin dişlerle dolu. Derin çatallı kuyruk.",
+   "where": "Kıyıya yakın resifler, batıklar, kayalıklar, gelgit çizgileri, ağızlar ve balıkçı iskelelerinin uçları; genellikle temiz, sıcak suda. Menhaden ve diğer yem balığı sürülerini izler.",
+   "when": "İlkbaharda kuzeye, sonbaharda güneye göç eder; av zirveleri bu geçişlerdedir. Yazın ürer. Sıcak suyu tercih eder ve sabahın erken saatlerinde en iyi vurur.",
+   "tactics": "Resif kenarları ve gelgit çizgileri boyunca tel stinger takımıyla canlı bir yemi yavaş trolling yapın. Frenı hafif ayarlayın ve ilk hamlenin gitmesine izin verin; ağır baskı iğneleri çeker.",
+   "eating": "Yağlıdır, taze dumanlanmış veya ızgara en iyisidir. Büyük balıklarda cıva yüksektir, özellikle hamileyseniz yemeyi sınırlayın.",
+   "care": "Dişler misinayı ve parmakları keser; tel ve pense kullanın. Boy ve av limitleri yaygındır.",
+   "baits": [
+    "Canlı menhaden",
+    "Blue runner",
+    "Ribbonfish",
+    "Cigar minnow",
+    "Kefal"
+   ],
+   "lures": [
+    "Trolling kaşığı",
+    "Dalan plug",
+    "Etekli ballyhoo takımı",
+    "Tüylü jig"
+   ],
+   "lookAlikes": {}
+  },
+  "mahiMahi": {
+   "name": "Mahi-mahi",
+   "summary": "Dünya çapında sıcak denizlerde bulunan, hızlı büyüyen, canlı renkli açık deniz balığı; dolphinfish veya dorado da denir. Harika bir spor ve mükemmel bir yemektir.",
+   "identify": "Çatallı kuyruğa doğru incelen uzun gövde; sırt yüzgeci neredeyse sırtın tüm uzunluğunca uzanır. Canlıyken canlı yeşil, mavi ve altın, öldükten sonra solar. Yetişkin erkeklerde dik, kare alın.",
+   "where": "Sıcak mavi suda açıkta, yüzen ot hatları, enkaz, şamandıralar ve sıcaklık kırılmaları boyunca. Sürüler yüzen her şeyin altında toplanır.",
+   "when": "ABD doğu kıyısı açıklarında ve Körfez'de çoğunlukla geç ilkbahardan yaza; Akdeniz'de geç yazdan sonbahara; Avustralya'da çoğunlukla yaz, Aralık-Nisan (güney yarımküre). Sıcak suda gündüz beslenir.",
+   "tactics": "Ot hatları boyunca küçük etekli yemler veya takımlı ballyhoo ile trolling yapın. Kancaya takılan ilk balığı teknenin yanında suda tutun, çünkü sürünün geri kalanı çoğu zaman yakında kalır; sonra onlara yem veya jig atın.",
+   "eating": "Mükemmel, hafif et. Hemen soğutun: kötü soğutulmuş balık scombroid zehirlenmesine yol açabilir.",
+   "care": "Hızlı büyür ama popülerdir; av limitleri yaygındır. Güvertede çırpınan balıklar insanları yaralayabilir, bu yüzden çabuk kontrol altına alın.",
+   "baits": [
+    "Ballyhoo",
+    "Kalamar",
+    "Kesilmiş balık parçası",
+    "Canlı pilchard"
+   ],
+   "lures": [
+    "Etekli trolling yemi",
+    "Trolling tüyü",
+    "Popper",
+    "Bucktail jig",
+    "Yem balığı sineği"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinTuna": {
+   "name": "Sarı yüzgeçli orkinos",
+   "summary": "Kuzey Amerika'da ve Avustralya'da açıkta tutulan, güçlü, sıcak su orkinosu. Uzun, derin dövüşler ve yüksek kaliteli et için aranır.",
+   "identify": "Koyu metalik mavi sırtlı ve gümüş-beyaz karınlı torpil biçimli gövde. Yanda altın-sarı şerit. Parlak sarı yüzgeççikler. Yetişkinlerde uzun, orak biçimli sarı ikinci sırt ve anal yüzgeçler gelişir.",
+   "where": "Kanyonların, kıta kenarlarının, deniz dağlarının ve sıcaklık kırılmalarının üzerinde açık mavi su; çoğunlukla kuşların, yunusların, yüzen nesnelerin ve balık toplayıcı cihazların altında.",
+   "when": "Meksika Körfezi'nde çoğu zaman yıl boyu; ABD kuzeydoğusu açıklarında yaz ve sonbaharda; güneydoğu Avustralya'da çoğu zaman geç sonbahardan kışa (güney yarımküre). Şafakta ve alacakaranlıkta en hareketlidir.",
+   "tactics": "Çalışan kuşların ve sıcaklık kırılmalarının çevresinde etekli yemlerle trolling yapın. Ya da demirleyin veya sürüklenin ve düzenli bir kesilmiş parça izi bırakın; kancalı parçayı floro karbon şok misinayla bu izden aşağı gönderin.",
+   "eating": "Mükemmel. Hemen kanını akıtın, bağırsaklarını çıkarın ve buzlayın. Büyük orkinoslar orta düzeyde cıva taşır, bu yüzden her gün yemeyin.",
+   "care": "Çoğu suda av ve boy limitleri geçerlidir. Uzun mücadeleler balığı yorar; bıraktığınız balıkları tekne yavaş giderken suda tutarak canlandırın.",
+   "baits": [
+    "Canlı pilchard veya uskumru",
+    "Kesilmiş yem parçaları",
+    "Kalamar",
+    "Uçan balık"
+   ],
+   "lures": [
+    "Etekli trolling yemi",
+    "Cedar plug",
+    "Stickbait",
+    "Popper",
+    "Metal jig"
+   ],
+   "lookAlikes": {}
+  },
+  "australasianSnapper": {
+   "name": "Snapper",
+   "summary": "Güney Avustralya ve Yeni Zelanda'nın pembe resif balığı; çoğu zaman yalnızca snapper denir. Tekne ve kıyı balıkçıları için ilk hedef ve sofra için çok değerlidir.",
+   "identify": "Üst yarıda çok sayıda küçük parlak mavi benek taşıyan, boyla birlikte solan koyu pembeden bakır rengine gövde. Büyük yaşlı balıklarda alında kabarıklık ve etli burun gelişir. Güçlü köpek dişleri, tek dikenli sırt yüzgeci.",
+   "where": "Kıyı resifleri, moloz ve çakıl yamaları, resife yakın kum kenarları ve Port Phillip gibi büyük koylar, genellikle 5 ila 80 m. Küçük balıklar haliçlerde ve limanlarda; büyük balıklar kaya duvarları ve derin resif çevresinde.",
+   "when": "Çoğunlukla ilkbahar ve yazda ürer (güney yarımküre), bu da büyük balıkları koylara çeker. En iyi şafak, alacakaranlık, gece ve gelgit değişiminde, özellikle bir fırtına suyu karıştırdıktan sonra beslenir.",
+   "tactics": "Resifin akıntı yukarısına demirleyin, berley (yem karışımı) atın ve ağırlıksız bir pilchard'ı izden aşağı bırakın. Ya da hafif jig başlarındaki silikon yemleri resif ve kum kenarları üzerinde zıplatın, yavaşça batmasına izin verin.",
+   "eating": "Mükemmel beyaz et, en iyisi orta boy balıklardan. Kanını akıtıp buzlayın.",
+   "care": "Boy ve av limitleri geçerlidir, bazı bölgeler üreme sırasında balık tutmayı yasaklar. Büyük balıklar yaşlı üreme balıklarıdır ve sığ sudan bırakılınca iyi hayatta kalır.",
+   "baits": [
+    "Pilchard",
+    "Kalamar",
+    "Tuzlanmış orkinos",
+    "Karides (prawn)",
+    "Balık fileto",
+    "Yengeç"
+   ],
+   "lures": [
+    "Silikon jerk shad",
+    "Mikro jig",
+    "Blade veya vibe",
+    "Yavaş atma (slow-pitch) jig"
+   ],
+   "lookAlikes": {}
+  },
+  "duskyFlathead": {
+   "name": "Dusky flathead",
+   "summary": "En büyük flathead; doğu Avustralya haliçlerinin pusu avcısı. Silikon yem ve yemle sık tutulur ve tabakta çok değerlidir.",
+   "identify": "Geniş, yassı baş ve üstte gözlerle uzun, yassılaşmış gövde. Kumlu kahverengiden koyu griye, benekli, soluk karın. Küçük dişli büyük ağız. Solungaç kapaklarında ve sırt yüzgecinde keskin dikenler.",
+   "where": "Haliçlerde kum ve çamur düzlükler, kanal kırılmaları, ot kenarları ve dere ağızları; gömülü yatar, yalnızca gözler görünür. Yiyeceğin akıntıyla sürüklenmesini beklerek akıntıya dönük durur.",
+   "when": "İlkbahar ve yazda haliç ağızlarının yakınında ürer (güney yarımküre). Av ilkbahardan sonbahara en iyisidir; kışın daha yavaştır. Düzlüklerden çekilen gelgit çoğu zaman en verimlidir.",
+   "tactics": "Gelgit alçalırken silikon bir yemi kırılmalar boyunca dipte yavaşça zıplatın, kumun üzerinde dinlenmesi için duraklayın. Ya da karides veya pilchard'ı düzlükler ve kanal kenarları üzerinde sürükleyin.",
+   "eating": "Mükemmel beyaz et. Dikenlerin çevresinde dikkatle fileto yapın.",
+   "care": "Solungaç kapağı dikenleri acı kesiklere yol açar; başın arkasından tutun veya dudak tutacağı kullanın. Büyük balıklar üreme dişileridir ve birçok bölge bunları azami boy sınırıyla korur.",
+   "baits": [
+    "Canlı veya taze karides (prawn)",
+    "Pilchard",
+    "Poddy mullet (genç kefal)",
+    "Whitebait",
+    "Plaj veya kan solucanı"
+   ],
+   "lures": [
+    "Silikon paddletail",
+    "Blade veya vibe",
+    "Sığ dalan sert gövdeli yem",
+    "Silikon grub"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinBream": {
+   "name": "Sarı yüzgeçli çipura",
+   "summary": "Doğu Avustralya haliçlerinin ve plajlarının gümüşi bir çipurası. Ürkek ve sert dövüşen, neredeyse her yapının çevresinde bulunur; hafif takım ve yapay yem balıkçılığının dayanağı.",
+   "identify": "Yeşilimsiden bronza sırtlı yüksek, oval gümüş gövde. Sarı karın ve anal yüzgeçler ve alt kuyrukta sarı ton. Güçlü dişli küçük ağız, tek dikenli sırt yüzgeci.",
+   "where": "Sığ düzlüklerden daha derin kanallara kadar istiridye rafları, kaya duvarları, mangrov kenarları, iskeleler, köprüler, takılma yerleri ve sörf plajları. Çoğu zaman yapıya sıkı yakın beslenir.",
+   "when": "Kışın üremek için haliç ağızlarına ve plajlara gider (güney yarımküre). Yıl boyu tutulur; az ışıkta, yağmurdan sonra ve berrak suda gelen gelgitte en iyisidir.",
+   "tactics": "İnce misinayla hafif ağırlıklı bir karidesi istiridye raflarının veya takılma yerlerinin yanından aşağı bırakın. Küçük crankbait'leri kaya duvarlarına sıkı atın ve kayaların üzerinde sektirin.",
+   "eating": "İyi, tatlı beyaz et, en iyisi orta boy balıklardan. Pullarını soyun ve kanını akıtın.",
+   "care": "Keskin sırt dikenleri. Çoğu eyalette boy ve av limitleri geçerlidir.",
+   "baits": [
+    "Karides (prawn)",
+    "Nipper veya yabby",
+    "Plaj solucanı",
+    "Kefal şeridi",
+    "Pipi"
+   ],
+   "lures": [
+    "Silikon grub",
+    "Küçük crankbait",
+    "Blade",
+    "Küçük yüzey walker"
+   ],
+   "lookAlikes": {}
+  },
+  "kingGeorgeWhiting": {
+   "name": "King George bakalyarosu",
+   "summary": "Güney Avustralya koylarının ve deniz çayırı düzlüklerinin benekli bir bakalyarosu. Ülkenin en lezzetli balıklarından biri olarak değer görür ve küçük tekne balıkçılarının gözdesidir.",
+   "identify": "Sivri burunlu ve küçük ağızlı uzun, ince gövde. Üst gövde boyunca bronz-kahverengi benek sıraları ve kesik çizgilerle kremden gümüşe. İki sırt yüzgeci, hafif çatallı kuyruk.",
+   "where": "Genellikle 2 ila 10 m derinlikte, Port Phillip, Western Port ve Spencer Gulf gibi sığ koylarda ve körfezlerde deniz çayırı yatakları arasındaki kum yamaları. Daha büyük balıklar daha derin kum ve resif kenarlarında.",
+   "when": "Güney Avustralya'da en iyi av yaz ve sonbahardadır (güney yarımküre). Yetişkinler geç sonbahar ve kışta ürmek için açık kıyıya gider. Gelgit değişimlerinde ve az ışıkta en iyi vurur.",
+   "tactics": "Deniz çayırının yanındaki kum yamalarının üzerine demirleyin ve berley atın. Kayar kurşun ve uzun bir şok misinayla pipi veya kalamarlı küçük uzun saplı bir iğne kullanın. Dokunuşlara vurmak yerine düzenli bir çekişi bekleyin.",
+   "eating": "Mükemmel, narin beyaz et. Fileto yapın ve sade pişirin.",
+   "care": "Boy ve av limitleri geçerlidir. Küçük balıkları nazikçe tutun ve çabuk geri bırakın.",
+   "baits": [
+    "Pipi",
+    "Kalamar şeridi",
+    "Midye",
+    "Bass yabby",
+    "Pipi ve kalamar karışımı"
+   ],
+   "lures": [
+    "Küçük silikon solucan",
+    "Yemli blade",
+    "Küçük kaşık"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowtailKingfish": {
+   "name": "Sarı kuyruklu kral balığı",
+   "summary": "Ilıman Pasifik sularının güçlü bir jack balığı; Avustralya'da kingfish, Kaliforniya'da yellowtail denir. Ağır takımda resife ve iskelelere doğru acımasız hamleleriyle bilinir.",
+   "identify": "Koyu mavi-yeşil sırtlı ve gümüş-beyaz karınlı, gözden kuyruğa uzanan sarıdan bronza bir şeritle bölünmüş uzun, kaslı gövde. Parlak sarı, derin çatallı kuyruk. Küçük pullar.",
+   "where": "Resif kayalıkları, burunlar, iskeleler, kanal işaretleri, adalar ve açık deniz dağları; sığ köpükten 100 m veya daha derine. Çoğu zaman yemin çevresinde sürüler halinde dolaşır.",
+   "when": "Avustralya'da çoğunlukla geç ilkbahardan sonbahara (güney yarımküre); Kaliforniya'da ilkbahardan sonbahara. Gün boyu beslenir, çoğu zaman şafakta ve güçlü gelgitlerde en iyisidir.",
+   "tactics": "Resif kenarlarında ve iskele kazıklarının yanında canlı kalamar veya uskumruyu downrigger ile indirin. Ya da ekolayzerde görülen sürülerde knife jig'leri hızlı çalıştırın. Frenı kilitleyin ve balığı yapıya ulaşmadan döndürün.",
+   "eating": "İyi, sıkı et; en iyisi orta boy balıklardan, çok büyük balıklar daha serttir. Kanını akıtıp buzlayın.",
+   "care": "Çoğu bölgede boy ve av limitleri geçerlidir. Balıklar yapıya sert dalar, bu yüzden güçlü misina ve şok misina kullanın.",
+   "baits": [
+    "Canlı kalamar",
+    "Slimy veya mavi uskumru",
+    "Yellowtail scad",
+    "Sardalya",
+    "Zargana"
+   ],
+   "lures": [
+    "Knife jig",
+    "Stickbait",
+    "Popper",
+    "Büyük silikon yem",
+    "Yavaş atma (slow-pitch) jig"
+   ],
+   "lookAlikes": {}
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "whiting",
+  "summary": "A small, slender cod relative common along European coasts in autumn and winter. A reliable catch for beach and boat anglers fishing after dark.",
+  "identify": "Slender body with sandy to blue-grey back, silver sides and a pale belly. Three dorsal fins, two anal fins. Small dark spot at the base of the pectoral fin. Upper jaw overhangs the lower; chin barbel tiny or absent.",
+  "lookAlikes": [
+    {
+      "id": "atlanticCod",
+      "tell": "Cod is mottled with a clear chin barbel; whiting is plain silver with a tiny or no barbel and a dark spot at the pectoral base."
+    },
+    {
+      "id": "pollack",
+      "tell": "Pollack's lower jaw juts out and its lateral line curves; whiting's upper jaw overhangs and its line is straight."
+    }
+  ],
+  "where": "Sandy and muddy bottoms off beaches, estuary mouths, piers and harbours, from shallow surf to deeper water offshore. Moves close to the shore in numbers in colder months.",
+  "when": "Spawns in spring. In the UK and Ireland the best shore fishing is from autumn through winter, with most bites after dark and on the flood tide.",
+  "baits": [
+    "Mackerel strip",
+    "Squid strip",
+    "Lugworm",
+    "Ragworm",
+    "Sandeel"
+  ],
+  "lures": [
+    "Feathers or shrimp rigs",
+    "Small metal jig",
+    "Baited flapper with beads"
+  ],
+  "tactics": "Cast a two- or three-hook flapper rig with small strips of fish or worm from a beach or pier at night. From a boat, drift over sand with baited feathers just off the bottom.",
+  "lengthCm": {
+    "typical": [
+      25,
+      40
+    ],
+    "max": 70
+  },
+  "eating": "Soft, delicate white flesh. Eat very fresh; best fried or in fish cakes.",
+  "care": "Minimum sizes apply in many areas. Return small fish quickly."
+}

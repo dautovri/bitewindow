@@ -1,0 +1,32 @@
+{
+  "id": "yellowtailKingfish",
+  "summary": "A powerful jack of temperate Pacific waters, called kingfish in Australia and yellowtail in California. Known for brutal runs back to reef and wharves on heavy tackle.",
+  "identify": "Long, muscular body with a dark blue-green back and silver-white belly, split by a yellow to bronze stripe from eye to tail. Bright yellow, deeply forked tail. Small scales.",
+  "lookAlikes": [],
+  "where": "Reef pinnacles, headlands, wharves, channel markers, islands and offshore seamounts, from shallow wash to 100 m or more. Often roams in schools around bait.",
+  "when": "In Australia mainly late spring to autumn (southern hemisphere); in California spring to autumn. Feeds through the day, often best at dawn and on strong tides.",
+  "baits": [
+    "Live squid",
+    "Slimy or blue mackerel",
+    "Yellowtail scad",
+    "Sardine",
+    "Garfish"
+  ],
+  "lures": [
+    "Knife jig",
+    "Stickbait",
+    "Popper",
+    "Large soft plastic",
+    "Slow-pitch jig"
+  ],
+  "tactics": "Downrig a live squid or mackerel near reef edges and wharf pylons. Or jig knife jigs fast through schools marked on the sounder. Lock the drag and turn the fish before it reaches structure.",
+  "lengthCm": {
+    "typical": [
+      70,
+      110
+    ],
+    "max": 250
+  },
+  "eating": "Good firm flesh, best from medium fish; very large fish are coarser. Bleed and ice.",
+  "care": "Size and bag limits apply in most areas. Fish dive hard for structure, so use strong line and leader."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "sheepshead",
+  "summary": "A banded, deep-bodied fish of US Atlantic and Gulf coasts that feeds on shellfish around pilings and rocks. Known as a skilled bait thief and good eating.",
+  "identify": "Deep, flattened body, silver-grey with five or six bold black vertical bars. Strong spines on the dorsal and anal fins. Blunt snout and a mouth full of broad, human-like teeth.",
+  "lookAlikes": [],
+  "where": "Bridge and dock pilings, jetties, seawalls, rock piles and oyster bars, close to anything covered in barnacles. Moves to nearshore reefs and wrecks to spawn.",
+  "when": "Spawns in late winter and early spring, when fish gather in numbers. Best fishing is winter to spring in Florida and the Gulf. Bites best on a moving tide; feeds in daylight.",
+  "baits": [
+    "Fiddler crab",
+    "Sand flea",
+    "Barnacle or oyster",
+    "Live shrimp",
+    "Mussel"
+  ],
+  "lures": [
+    "Small jig tipped with bait",
+    "Small crab fly",
+    "Small soft crab imitation"
+  ],
+  "tactics": "Drop a fiddler crab on a small strong hook straight down beside pilings. Feel for a faint tap and set the hook firmly at once. Scraping barnacles off the pilings draws fish in.",
+  "lengthCm": {
+    "typical": [
+      30,
+      50
+    ],
+    "max": 90
+  },
+  "eating": "Good, mild white flesh, though the thick scales and spines make cleaning slow.",
+  "care": "Spines on the fins are sharp. Size and bag limits are common."
+}

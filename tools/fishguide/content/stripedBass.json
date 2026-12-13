@@ -1,0 +1,38 @@
+{
+  "id": "stripedBass",
+  "summary": "A large striped bass of the US Atlantic coast that runs up rivers to spawn; also stocked in lakes. A top surf and estuary target.",
+  "identify": "Long silver body with seven or eight unbroken dark stripes along the sides. Two separate dorsal fins, the first spiny. Dark olive to blue back, white belly. Lower jaw slightly longer.",
+  "lookAlikes": [
+    {
+      "id": "whiteBass",
+      "tell": "White bass is shorter and deeper with faint, broken stripes; striped bass is longer with sharp, unbroken stripes."
+    }
+  ],
+  "where": "Surf beaches, rocky shores, jetties, inlets, estuaries and tidal rivers; in lakes, open water over points and channels. Holds on rips, current seams and bait schools. Moves north in spring, south in autumn.",
+  "when": "Spawns in spring in rivers. On the Atlantic coast the spring and autumn migrations are peak times. Feeds best in low light, at night and on moving tides; summer fish often go deep or feed at night.",
+  "baits": [
+    "Bunker",
+    "Clams",
+    "Eels",
+    "Bloodworms",
+    "Sand worms",
+    "Squid"
+  ],
+  "lures": [
+    "Bucktail jigs",
+    "Soft plastic shads",
+    "Swimming plugs",
+    "Topwater pencils",
+    "Clouser flies"
+  ],
+  "tactics": "At dawn and dusk, cast swimming plugs or bucktails into surf, rips and inlets and retrieve steadily. Or fish chunks of bunker on the bottom on a circle hook on an outgoing tide.",
+  "lengthCm": {
+    "typical": [
+      50,
+      90
+    ],
+    "max": 200
+  },
+  "eating": "Good white meat. Large fish carry more contaminants; follow state advisories and keep within limits.",
+  "care": "Slot limits, size rules, seasons and circle-hook rules are common and change often. Release large breeding fish carefully."
+}

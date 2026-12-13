@@ -1,0 +1,36 @@
+{
+  "id": "australianBass",
+  "summary": "A native Australian fish of east coast rivers and estuaries, often called bass. Known for strong fights and taking lures and flies.",
+  "identify": "Silver-bronze to dark brown body, deep and laterally compressed. Large eyes and a straight forehead. Two dorsal fins joined at the base, the first spiny. Forked tail.",
+  "lookAlikes": [
+    {
+      "id": "goldenPerch",
+      "tell": "Golden perch have a concave forehead and yellow belly; Australian bass have a straight forehead and silver-bronze body."
+    }
+  ],
+  "where": "Coastal rivers, estuaries and impoundments of eastern Australia. Holds near snags, undercut banks, and overhanging trees. Moves to estuaries in winter to spawn.",
+  "when": "Spawns in winter in estuaries (southern hemisphere, around June to August). Best from spring to autumn in rivers and impoundments. Dusk and dawn are most productive.",
+  "baits": [
+    "Shrimp",
+    "Crickets",
+    "Worms",
+    "Small fish"
+  ],
+  "lures": [
+    "Surface lure",
+    "Spinnerbait",
+    "Small crankbait",
+    "Soft plastic",
+    "Fly"
+  ],
+  "tactics": "Cast surface lures near overhanging trees at dusk. In impoundments, fish deep crankbaits or soft plastics around timber and points.",
+  "lengthCm": {
+    "typical": [
+      25,
+      40
+    ],
+    "max": 60
+  },
+  "eating": "Edible but mostly released. Better for sport than the table.",
+  "care": "Seasonal closures in estuaries during winter spawning apply in some areas. Release fish carefully."
+}

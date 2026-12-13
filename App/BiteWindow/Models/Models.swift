@@ -52,6 +52,16 @@ final class Spot {
         }
     }
 
+    /// The fish the picker offers: those of this water found in the spot's region, sorted by
+    /// name after "Any fish", and the spot's own fish even when it is not one of them.
+    var speciesChoices: [Species] {
+        let region = FishRegion.of(latitude: latitude, longitude: longitude)
+        var list = Species.choices(for: water, region: region).dropFirst()
+            .sorted { $0.localizedName.localizedStandardCompare($1.localizedName) == .orderedAscending }
+        if !list.contains(species), species != .general, species.lives(in: water) { list.insert(species, at: 0) }
+        return [.general] + list
+    }
+
     var water: WaterType {
         get { WaterType(rawValue: waterRaw) ?? .warmFreshwater }
         set { waterRaw = newValue.rawValue }

@@ -1,0 +1,30 @@
+{
+  "id": "summerFlounder",
+  "summary": "A large left-eyed flatfish of the US Atlantic coast, also called fluke. Valued for its eating quality and for its toothy, aggressive feeding.",
+  "identify": "Flat body lying on its right side with both eyes on the left. Upper side brown with scattered spots, including several distinct eyespots ringed in pale. Underside white. Large mouth with sharp teeth.",
+  "lookAlikes": [],
+  "where": "Sand and mud bottoms in bays, inlets and channel edges, often lying on the slope of a drop-off. Larger fish move to nearshore wrecks, reefs and lumps in late summer.",
+  "when": "Moves inshore into bays from late spring and stays through summer, then heads offshore in autumn to spawn. Feeds best on a moving tide with clear water, mostly in daylight.",
+  "baits": [
+    "Squid strip",
+    "Live killifish",
+    "Sand eel",
+    "Shiner or spearing",
+    "Fluke belly strip"
+  ],
+  "lures": [
+    "Bucktail jig with soft tail",
+    "Soft plastic on jig head",
+    "Spinner and bait rig"
+  ],
+  "tactics": "Drift a bucktail tipped with a squid strip or soft tail, keeping it tapping the bottom along channel edges. When you feel weight, wait a moment, then lift firmly.",
+  "lengthCm": {
+    "typical": [
+      35,
+      55
+    ],
+    "max": 95
+  },
+  "eating": "Excellent mild white flesh. Fillet both sides.",
+  "care": "Seasons and size limits are usually strict. Use a net, as fish often shake free at the surface, and mind the teeth."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "europeanPerch",
+  "summary": "The striped perch of European lakes and rivers, also introduced to Australia as redfin. Bold, easy to catch and good to eat.",
+  "identify": "Humped back, greenish body with five to nine dark vertical bars. Two separate dorsal fins, the first spiny with a dark spot at its rear. Orange to red pelvic and anal fins. Rough scales.",
+  "lookAlikes": [
+    {
+      "id": "yellowPerch",
+      "tell": "Yellow perch looks very similar but has yellowish lower fins; it lives in North America, not Europe."
+    },
+    {
+      "id": "zander",
+      "tell": "Zander is slimmer with glassy eyes, fang teeth and faint markings; perch is humped with bold bars."
+    }
+  ],
+  "where": "Lakes, slow rivers, canals and reservoirs. Around weed beds, reeds, jetties, boat moorings, sunken trees and drop-offs. Small perch shoal in the shallows; bigger fish hold deeper and near features.",
+  "when": "Spawns in spring, laying ribbon-like egg strands on weeds and branches. Bites all year; autumn and winter produce the biggest fish. Most active at dawn, dusk and on overcast days.",
+  "baits": [
+    "Worms",
+    "Maggots",
+    "Small live fish",
+    "Prawns",
+    "Casters"
+  ],
+  "lures": [
+    "Small spinners",
+    "Drop-shot soft plastics",
+    "Small jigs",
+    "Small crankbaits",
+    "Streamers"
+  ],
+  "tactics": "Drop-shot a small soft plastic near jetties, boats and drop-offs, keeping it barely moving. Or float-fish a worm close to cover; perch often hang under moored boats.",
+  "lengthCm": {
+    "typical": [
+      15,
+      35
+    ],
+    "max": 60
+  },
+  "eating": "Excellent firm white fillets. Spiny fins and tough scales; skin or fillet them.",
+  "care": "Sharp spines on the dorsal fin and gill cover. In parts of Australia redfin are a declared pest and must not be released alive or moved."
+}

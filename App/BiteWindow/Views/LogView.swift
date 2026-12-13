@@ -44,7 +44,10 @@ struct LogView: View {
             }
             .screenBackground()
             .navigationTitle("Journal")
-            .toolbar { ToolbarItem(placement: .topBarTrailing) { SettingsButton() } }
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) { GuideButton() }
+                ToolbarItem(placement: .topBarTrailing) { SettingsButton() }
+            }
         }
     }
 

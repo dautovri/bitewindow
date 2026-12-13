@@ -159,6 +159,8 @@ final class AppRouter {
     var showSettings = false
     /// Something the Map tab should do as soon as it is in front; it clears it when done.
     var mapRequest: MapRequest?
+    /// The fish guide, open at the list or at one fish.
+    var guide: GuideRequest?
 }
 
 struct RootView: View {
@@ -197,6 +199,7 @@ struct RootView: View {
         .environment(\.horizontalSizeClass, .compact)
         // Settings are not a tab: the gear on each tab opens them here.
         .sheet(isPresented: $router.showSettings) { SettingsView() }
+        .sheet(item: $router.guide) { FishGuideView(request: $0) }
         .tint(Theme.accent)
         .environment(router)
         // The medium widget's Apple Weather mark links the legal page; a widget link always
@@ -212,6 +215,8 @@ struct RootView: View {
             // `-BCTab 1` opens a tab, `-BCSettings YES` the settings (UI checks without taps).
             if UserDefaults.standard.object(forKey: "BCTab") != nil { router.selectedTab = UserDefaults.standard.integer(forKey: "BCTab") }
             if UserDefaults.standard.bool(forKey: "BCSettings") { router.showSettings = true }
+            // `-BCGuide all` opens the fish guide, `-BCGuide murrayCod` one fish.
+            if let raw = UserDefaults.standard.string(forKey: "BCGuide") { router.guide = GuideRequest(species: Species(rawValue: raw)) }
             // `-BCOpenSpot "Lake Fork"` opens that spot's day screen on the Spots tab.
             if let name = UserDefaults.standard.string(forKey: "BCOpenSpot"),
                let spot = try? modelContext.fetch(FetchDescriptor<Spot>()).first(where: { $0.name == name }) {

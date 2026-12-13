@@ -109,7 +109,7 @@ private fun units(): Units = when (LocaleData.getMeasurementSystem(ULocale.forLo
     else -> Units.METRIC
 }
 
-private fun measure(value: Double, unit: MeasureUnit, fraction: Int): String {
+internal fun measure(value: Double, unit: MeasureUnit, fraction: Int): String {
     val numbers = NumberFormat.getInstance(locale()).apply {
         minimumFractionDigits = fraction
         maximumFractionDigits = fraction
@@ -162,6 +162,8 @@ fun Species.label(context: Context): String = context.getString(
         Species.FLOUNDER -> R.string.flounder
         Species.STRIPED_BASS -> R.string.striped_bass
         Species.RED_DRUM -> R.string.red_drum
+        // Species added with the fish guide take their names from its language files.
+        else -> return com.dautovri.bitecurve.data.FishGuide.entry(context, this)?.name ?: displayName
     },
 )
 
@@ -183,6 +185,18 @@ fun Species.image(): Int? = when (this) {
     Species.FLOUNDER -> R.drawable.fish_flounder
     Species.STRIPED_BASS -> R.drawable.fish_striped_bass
     Species.RED_DRUM -> R.drawable.fish_red_drum
+    else -> null
+}
+
+/**
+ * The fish a picker offers: those of this water found in the region of the coordinates, by name
+ * after "Any fish", and the current fish even when it is not one of them.
+ */
+fun speciesChoices(context: Context, water: WaterType, region: com.dautovri.bitecurve.core.FishRegion?, current: Species?): List<Pair<Species, String>> {
+    val collator = java.text.Collator.getInstance()
+    val list = Species.choices(water, region).drop(1).sortedWith(compareBy(collator) { it.label(context) }).toMutableList()
+    if (current != null && current != Species.GENERAL && current !in list && current.livesIn(water)) list.add(0, current)
+    return (listOf(Species.GENERAL) + list).map { it to it.label(context) }
 }
 
 fun WaterType.label(context: Context): String = context.getString(

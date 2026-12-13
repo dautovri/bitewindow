@@ -1,0 +1,41 @@
+{
+  "id": "pollack",
+  "summary": "A bronze to olive member of the cod family found over rocky ground and wrecks in the eastern Atlantic. Anglers prize its hard first dive on light lure tackle.",
+  "identify": "Streamlined, olive to bronze back, pale belly. Three dorsal fins, two anal fins. Lower jaw clearly juts past the upper and there is no chin barbel. Dark lateral line curves up over the pectoral fin.",
+  "lookAlikes": [
+    {
+      "id": "saithe",
+      "tell": "Pollack's dark lateral line curves over the pectoral fin; saithe has a straight pale line and a darker, greener back."
+    },
+    {
+      "id": "whiting",
+      "tell": "Whiting has a dark spot at the pectoral base and an upper jaw that overhangs the lower; pollack's lower jaw juts out."
+    }
+  ],
+  "where": "Kelp beds, rocky headlands, reefs and harbour walls from the shore; larger fish on offshore wrecks and pinnacles. Holds close to structure and rises off it to feed, especially in tidal run.",
+  "when": "Inshore from late spring to autumn, with larger fish on wrecks in winter and early spring when they spawn. Best at dawn, dusk and into dark from rocks; bright midday sun pushes fish deeper.",
+  "baits": [
+    "Live or dead sandeel",
+    "Ragworm",
+    "Mackerel strip",
+    "Prawn",
+    "Live pouting or small fish"
+  ],
+  "lures": [
+    "Soft plastic sandeel",
+    "Weedless soft shad",
+    "Metal jig",
+    "Shallow diving plug",
+    "Sinking stickbait"
+  ],
+  "tactics": "From rocks, cast a weedless soft plastic and wind slowly over the kelp at dusk. Over wrecks, drop a shad to the bottom and wind steadily up; when it hits, keep winding and stop the fish diving back into cover.",
+  "lengthCm": {
+    "typical": [
+      35,
+      70
+    ],
+    "max": 130
+  },
+  "eating": "Good white fish, a little softer than cod. Bleed and chill quickly and eat fresh.",
+  "care": "Local stocks are depleted in places and minimum sizes are common. Fish from deep wrecks often cannot be released successfully, so take only what you need."
+}

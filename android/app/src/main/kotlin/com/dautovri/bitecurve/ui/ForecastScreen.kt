@@ -111,7 +111,7 @@ private suspend fun snapshot(spot: Spot, context: SpotContext, forecast: Forecas
 /** The Spots tab: one card per saved spot with today's index, best window and the weather now. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onPlanner: () -> Unit, onSettings: () -> Unit) {
+fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onPlanner: () -> Unit, onSettings: () -> Unit, onGuide: () -> Unit = {}) {
     val app = app()
     val data by app.store.data.collectAsStateWithLifecycle()
     val isPro by app.entitlements.isPro.collectAsStateWithLifecycle()
@@ -137,6 +137,7 @@ fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onPlanner: () 
                 actions = {
                     IconButton(onPlanner) { Icon(Icons.Filled.CalendarMonth, stringResource(R.string.planner), tint = Theme.colors.accent) }
                     IconButton(onAddSpot) { Icon(Icons.Filled.Add, stringResource(R.string.add_spot), tint = Theme.colors.accent) }
+                    IconButton(onGuide) { Icon(FishGlyph, stringResource(R.string.fish_guide), tint = Theme.colors.accent) }
                     IconButton(onSettings) { Icon(Icons.Filled.Settings, stringResource(R.string.settings), tint = Theme.colors.accent) }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = Theme.colors.background),

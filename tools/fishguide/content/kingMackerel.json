@@ -1,0 +1,31 @@
+{
+  "id": "kingMackerel",
+  "summary": "A long, toothy pelagic predator of the US southeast and Gulf, called kingfish. Known for fast first runs and caught by trolling and live-bait fishing near reefs and piers.",
+  "identify": "Long, slim silver body with an olive-blue back. Lateral line dips sharply below the second dorsal fin. Front dorsal fin is plain grey with no black patch. Mouth packed with sharp teeth. Deeply forked tail.",
+  "lookAlikes": [],
+  "where": "Nearshore reefs, wrecks, ledges, tide lines, inlets and the ends of fishing piers, usually in clean warm water. Follows schools of menhaden and other baitfish.",
+  "when": "Migrates north in spring and south in autumn, with fishing peaks during those runs. Spawns in summer. Prefers warm water and bites best early in the morning.",
+  "baits": [
+    "Live menhaden",
+    "Blue runner",
+    "Ribbonfish",
+    "Cigar minnow",
+    "Mullet"
+  ],
+  "lures": [
+    "Trolling spoon",
+    "Diving plug",
+    "Skirted ballyhoo rig",
+    "Feather jig"
+  ],
+  "tactics": "Slow-troll a live bait on a wire stinger rig along reef edges and tide lines. Set the drag light and let the first run go, as heavy pressure pulls hooks.",
+  "lengthCm": {
+    "typical": [
+      70,
+      120
+    ],
+    "max": 180
+  },
+  "eating": "Oily, best smoked or grilled fresh. Large fish are high in mercury, so limit how much you eat, especially if pregnant.",
+  "care": "Teeth cut lines and fingers; use wire and pliers. Size and bag limits are common."
+}

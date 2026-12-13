@@ -1,0 +1,35 @@
+{
+  "id": "grayling",
+  "summary": "A slim, silvery fish of cold, clean European rivers with a large, sail-like dorsal fin. Popular with fly anglers, especially in autumn and winter.",
+  "identify": "Silver-grey body with scattered black spots. Very large dorsal fin with red and purple marks, larger in males. Small mouth, pear shaped pupils. Has a small adipose fin like trout.",
+  "lookAlikes": [
+    {
+      "id": "brownTrout",
+      "tell": "Brown trout have red spots and a small dorsal fin; grayling have a tall, sail-like dorsal and a small mouth."
+    }
+  ],
+  "where": "Fast to medium paced, cool rivers with gravel beds. Holds in shoals in glides, deeper runs and pool tails, usually near the bottom. Clean, well oxygenated water is essential.",
+  "when": "Spawns in spring on gravel. Best from late summer into winter, when grayling feed well in cold water. Midday is often best in winter. Very sensitive to warm water and pollution.",
+  "baits": [
+    "Maggots",
+    "Red worm",
+    "Caddis larvae",
+    "Sweetcorn"
+  ],
+  "lures": [
+    "Small nymph",
+    "Dry fly",
+    "Euro nymphing rig",
+    "Small spinner"
+  ],
+  "tactics": "Fish small weighted nymphs close to the bottom using a short line, Czech or Euro style, through runs and glides. Trotting maggots on a stick float also works.",
+  "lengthCm": {
+    "typical": [
+      25,
+      40
+    ],
+    "max": 60
+  },
+  "eating": "Delicate flesh said to smell of thyme. Best eaten fresh, but many anglers release all grayling.",
+  "care": "Protected or catch and release only in many rivers. Handle gently and release quickly, as grayling are sensitive to stress."
+}

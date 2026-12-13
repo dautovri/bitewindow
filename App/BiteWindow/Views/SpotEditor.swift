@@ -75,7 +75,7 @@ struct SpotEditor: View {
             }
             LabeledContent("Target species") {
                 Picker("Target species", selection: $spot.species) {
-                    ForEach(Species.choices(for: spot.water), id: \.self) { Text(verbatim: $0.localizedName).tag($0) }
+                    ForEach(spot.speciesChoices, id: \.self) { Text(verbatim: $0.localizedName).tag($0) }
                 }
                 .labelsHidden()
                 .pickerStyle(.menu)

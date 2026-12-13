@@ -1,0 +1,1797 @@
+{
+ "species": {
+  "largemouthBass": {
+   "name": "Biban american (bass)",
+   "summary": "Cel mai popular pește sportiv de apă dulce din America de Nord, introdus și în unele părți ale Europei. Atacă puternic năluca, se ține strâns de ascunzători și se luptă bine.",
+   "identify": "Spate verde-măsliniu, burta deschisă la culoare, o dungă întunecată întreruptă pe lateral. Gură mare: falca superioară trece de marginea din spate a ochiului. O adâncitură pronunțată aproape desparte înotătoarea dorsală spinoasă de cea moale.",
+   "where": "Lacuri calde, cu multă vegetație, bălți și râuri lente. Căutați de-a lungul marginilor cu vegetație, nuferilor, copacilor căzuți, debarcaderelor și pragurilor de adâncime. La mică adâncime primăvara, pe margini mai adânci și la umbră la mijlocul verii, înapoi pe zonele line toamna.",
+   "when": "Depune icre primăvara, când apa ajunge la 15-20 °C, păzind cuiburile în apă mică. Cel mai activ în lunile calde; vara, zorii, amurgul și zilele înnorate sunt cele mai bune. Încetinește sub aproximativ 10 °C.",
+   "tactics": "Aruncați un vierme din plastic moale cu plumb sau un jig în golurile din ascunzători și lăsați-l să cadă, urmărind firul după un tremur. Pe lumină slabă, lucrați lent o nălucă de suprafață peste câmpurile de vegetație, cu pauze.",
+   "eating": "Carne albă bună și fină la exemplarele mai mici. Bassul mai mare e mai bine să fie eliberat. Respectați avertizările locale privind mercurul pentru peștii din lacuri.",
+   "care": "În unele zone pescuitul sau păstrarea bassului sunt restricționate în perioada de reproducere. Unde a fost introdus, pot exista reguli privind mutarea sau eliberarea lui.",
+   "baits": [
+    "Pești mici vii",
+    "Viermi mari de pământ",
+    "Raci",
+    "Broaște",
+    "Pești-soare mici"
+   ],
+   "lures": [
+    "Viermi din plastic moale",
+    "Spinnerbait-uri",
+    "Crankbait-uri",
+    "Broaște de suprafață",
+    "Jig-uri",
+    "Poppere"
+   ],
+   "lookAlikes": {
+    "smallmouthBass": "Smallmouth are culoare bronz cu dungi verticale, iar falca îi ajunge sub ochi; largemouth are o dungă laterală și falca trece de ochi."
+   }
+  },
+  "walleye": {
+   "name": "Șalău american",
+   "summary": "Un biban mare nord-american, apreciat pentru gust. Se hrănește mai ales pe lumină slabă, așa că pescuitul seara și noaptea dă rezultate.",
+   "identify": "Corp lung și rotunjit, de la măsliniu la auriu, cu pete transversale întunecate. Ochi mari, sticloși, care reflectă lumina. Dinți ascuțiți. Pată întunecată în spatele dorsalei spinoase și vârf alb pe lobul inferior al cozii.",
+   "where": "Lacuri mari, lacuri de acumulare și râuri. Recife de pietriș și piatră, capuri, margini cu vegetație și praguri de curent sub baraje. La mică adâncime la amurg și noaptea, mai adânc în zilele însorite și la mijlocul verii.",
+   "when": "Depune icre la începutul primăverii, imediat după topirea gheții, pe pietriș și piatră în apă mică sau în râuri. Cel mai bun primăvara și toamna. Se hrănește cel mai mult la zori, la amurg, noaptea și în zilele cu vânt sau înnorate, când lumina e slabă.",
+   "tactics": "Târâți lent pe fund un jig cu un pește mic pe capurile pietroase. Seara, pescuiți în trolling sau aruncați crankbait-uri care merg la mică adâncime de-a lungul marginilor recifelor și malurilor bătute de vânt.",
+   "eating": "Printre cei mai buni pești de apă dulce la gust: carne fermă, albă și fină. Verificați avertizările locale privind mercurul în peștii mari.",
+   "care": "Sunt frecvente interdicțiile în perioada de reproducere și limitele de mărime. Atenție la dinții ascuțiți și la opercule când scoateți cârligul.",
+   "baits": [
+    "Viermi mari de pământ",
+    "Pești mici vii",
+    "Lipitori",
+    "Fâșii de momeală tăiată"
+   ],
+   "lures": [
+    "Jig cu pește mic",
+    "Jig cu plastic moale",
+    "Crankbait-uri",
+    "Blade bait-uri",
+    "Montaje cu spinner"
+   ],
+   "lookAlikes": {
+    "zander": "Șalăul european este rudă apropiată: nu are vârf alb pe lobul inferior al cozii și nici pată întunecată în spatele primei dorsale.",
+    "yellowPerch": "Bibanul galben are corpul mai înalt, cu dungi verticale marcate, gura mică și nu are dinți ca niște colți."
+   }
+  },
+  "northernPike": {
+   "name": "Știucă",
+   "summary": "Un prădător cu corp lung, întâlnit în nordul Americii de Nord și în Europa. Atacurile agresive și mărimea o fac o țintă de top pentru pescarii cu năluci.",
+   "identify": "Corp lung, cu dorsala așezată departe în spate. Bot de rață plin de dinți ascuțiți. De la verde la măsliniu, cu rânduri de pete deschise în formă de bob de fasole. Obrazul complet acoperit cu solzi, opercula cu solzi doar în jumătatea superioară.",
+   "where": "Golfuri cu vegetație, margini de stufăriș, porțiuni lente de râu și praguri de adâncime în lacuri. Știucile mici stau în vegetație; cele mari se mută vara în ape mai adânci și mai reci și patrulează marginile lângă bancurile de pești mici.",
+   "when": "Depune icre la începutul primăverii în ape mici inundate, imediat după topirea gheții. Se hrănește bine în apă rece, așa că primăvara, toamna și iarna sunt cele mai bune; vara pescuiți dimineața devreme sau la adâncime. Activă pe parcursul zilei, adesea mai bună pe lumină slabă.",
+   "tactics": "Aruncați linguri oscilante sau jerkbait-uri de-a lungul marginilor cu vegetație și deasupra vârfurilor de vegetație scufundată, variind viteza. Iarna, lăsați un pește mort pe fund lângă pragurile de adâncime. Folosiți mereu un lider de oțel sau gros.",
+   "eating": "Carne albă gustoasă, cu multe oase în formă de Y; știucile mai mici sunt cele mai bune pentru masă. Eliberați femelele mari.",
+   "care": "Sunt frecvente perioadele de prohibiție primăvara, mai ales în Europa. Folosiți lider de oțel, clește lung și minciog mare; scoateți cârligul repede și sprijiniți corpul peștelui.",
+   "baits": [
+    "Babușcă sau hering mort",
+    "Șprot",
+    "Pești de nadă vii",
+    "Sardină"
+   ],
+   "lures": [
+    "Linguri oscilante",
+    "Spinnerbait-uri",
+    "Swimbait-uri mari din plastic moale",
+    "Jerkbait-uri",
+    "Linguri rotative",
+    "Streamere pentru știucă"
+   ],
+   "lookAlikes": {
+    "muskellunge": "Muskie are semne închise pe corp deschis și nu are solzi pe partea de jos a obrazului; știuca are pete deschise pe corp închis."
+   }
+  },
+  "rainbowTrout": {
+   "name": "Păstrăv curcubeu",
+   "summary": "Originar din vestul Americii de Nord, introdus pe scară largă în Europa și Australia. Se luptă puternic, sare și prinde momeli, năluci și muște.",
+   "identify": "Corp aerodinamic, de la argintiu la măsliniu, cu o dungă roz sau roșie pe lateral. Pete mici negre pe spate, pe dorsală și pe toată coada. Înotătoare adipoasă mică. Gura se termină aproape de marginea din spate a ochiului.",
+   "where": "Râuri, pâraie, lacuri și lacuri de acumulare reci. În râuri, pe repezișuri, la capul bulboanelor și la liniile de curent. În lacuri, la intrările de apă, pe capuri și în adâncurile mai reci vara. Peștii repopulați umblă adesea aproape de suprafață.",
+   "when": "Peștii sălbatici depun icre de la sfârșitul iernii până primăvara în pâraie cu pietriș (în Australia, aproximativ din iunie până în octombrie). Cel mai bun când apa are în jur de 10-18 °C. Se hrănește la zori, la amurg și în timpul ecloziunilor de insecte; evită apa caldă.",
+   "tactics": "În râuri, lăsați o nimfă sau un vierme să plutească natural prin repezișuri și linii de curent. În lacuri, aruncați și recuperați lent un spinner sau o lingură mică, sau țineți momeala sub un plutitor lângă intrările de apă.",
+   "eating": "Foarte bun la gust, cu carne de la roz la albă. Păstrați-l rece și consumați-l proaspăt. În unele ape, peștii sălbatici se pescuiesc doar cu eliberare.",
+   "care": "Sunt frecvente perioadele de prohibiție, regulile privind uneltele și apele cu pescuit doar cu eliberare pentru păstrăv. Umeziți-vă mâinile înainte de a-l atinge și țineți peștele în apă când îl eliberați.",
+   "baits": [
+    "Viermi",
+    "Larve de muscă",
+    "Icre de somon",
+    "Porumb",
+    "Pastă de aluat",
+    "Viermi de făină"
+   ],
+   "lures": [
+    "Spinnere mici",
+    "Linguri",
+    "Nimfe",
+    "Muște uscate",
+    "Woolly bugger",
+    "Năluci mici tip pește"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Păstrăvul indigen are pete roșii sau portocalii cu halouri deschise și puține pete pe coadă; curcubeul are o dungă roz și coada pătată.",
+    "cohoSalmon": "Somonul coho are gingii albe într-o gură întunecată și pete doar pe lobul superior al cozii; curcubeul are gura deschisă și coada pătată în întregime."
+   }
+  },
+  "crucianCarp": {
+   "name": "Caracudă",
+   "summary": "Un crap european mic, cu corp înalt, din iazuri și lacuri. Pește sfios, cu mușcături delicate, care răsplătește uneltele ușoare cu plutitor.",
+   "identify": "Corp foarte înalt și rotunjit, de la bronz la auriu. Fără mustăți. Dorsală lungă cu marginea convexă (curbată spre exterior). Înotătoare și coadă rotunjite. Exemplarele tinere au adesea o pată întunecată la baza cozii.",
+   "where": "Iazuri mici, stătătoare, cu vegetație, vechi balastiere și maluri de lac. Căutați lângă nuferi, stufăriș și fund moale, mâlos, de obicei în apă de mai puțin de 2 m adâncime.",
+   "when": "Depune icre de la sfârșitul primăverii până la începutul verii, în apă caldă. Se hrănește cel mai bine de la sfârșitul primăverii până la începutul toamnei, mai ales la zori și la amurg. Foarte liniștită în apă rece.",
+   "tactics": "Folosiți un plutitor sensibil, plumbuit astfel încât să iasă doar un vârf mic, fir subțire și cârlig mic. Pescuiți deasupra unei cantități mici de nadă răspândită, aproape de nuferi, și chiar la cea mai mică scufundare sau ridicare.",
+   "eating": "Comestibilă, dar plină de oase; de cele mai multe ori este eliberată de pescari.",
+   "care": "Caracuda adevărată este în declin în unele zone, în parte din cauza încrucișării cu peștișorul auriu și cu crapul. Multe bălți cer ca toți peștii să fie eliberați.",
+   "baits": [
+    "Larve de muscă",
+    "Porumb dulce",
+    "Pâine în bile mici",
+    "Pelete mici",
+    "Viermi",
+    "Pupe de muscă"
+   ],
+   "lures": [
+    "Nimfe mici",
+    "Muște minuscule cu pâine",
+    "Muște mici cu larve"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Crapul are patru mustăți în jurul gurii și corpul mai lung; caracuda nu are mustăți.",
+    "commonBream": "Plătica este mai turtită, cu înotătoarea anală lungă și gura în formă de tub; caracuda este mai rotundă, cu anala scurtă."
+   }
+  },
+  "commonCarp": {
+   "name": "Crap",
+   "summary": "Un pește puternic, greu, care se hrănește pe fund, originar din Europa și Asia, introdus în America de Nord și Australia. Căutat pentru mărime și pentru luptele lungi și puternice.",
+   "identify": "Corp gros, de la bronz la auriu, cu solzi mari (crapul oglindă are solzi mari răzleți, crapul gol aproape deloc). Patru mustăți la gură. Dorsală lungă cu un spin zimțat în față.",
+   "where": "Lacuri, iazuri, râuri lente și canale. De-a lungul stufărișului, nuferilor, copacilor aplecați, bancurilor de pietriș și golfurilor mâloase. Maluri calde și puțin adânci primăvara și vara; zone mai adânci iarna.",
+   "when": "Depune icre de la sfârșitul primăverii până la începutul verii, în ape mici cu vegetație, când apa are în jur de 18 °C. Se hrănește cel mai mult din primăvară până toamna, adesea la zori, la amurg și noaptea. Se mai prinde și iarna, dar mai încet.",
+   "tactics": "Pescuiți cu un boilie sau porumb pe montaj cu fir de păr (hair rig), cu cârlig automat, deasupra unui mic strat de nadă și așteptați. Vara, abordați malurile pe furiș și lăsați pâine sau biscuiți pentru câini să plutească pentru peștii care se hrănesc la suprafață.",
+   "eating": "Consumat pe scară largă în Europa și Asia; poate avea gust de mâl în unele ape. Folosiți o saltea moale și atenție la scoaterea cârligului pentru peștii pe care îi eliberați.",
+   "care": "În Australia și în unele părți ale Americii de Nord este dăunător și adesea nu are voie să fie eliberat viu. Multe bălți europene cer ca toți crapii să fie eliberați.",
+   "baits": [
+    "Boilies",
+    "Porumb dulce",
+    "Pâine",
+    "Pelete",
+    "Viermi",
+    "Alune de pământ tigrate (tiger nuts)"
+   ],
+   "lures": [
+    "Muște din pâine sau biscuiți de câine",
+    "Nimfe mici",
+    "Muște cu icre de crap"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Caracuda nu are mustăți și are corpul mai înalt și mai rotund; crapul are patru mustăți.",
+    "tench": "Linul este verde-măsliniu, cu solzi minusculi, ochi roșii și doar două mustăți mici."
+   }
+  },
+  "europeanPerch": {
+   "name": "Biban",
+   "summary": "Bibanul dungat din lacurile și râurile Europei, introdus și în Australia sub numele de redfin. Îndrăzneț, ușor de prins și bun la gust.",
+   "identify": "Spate cocoșat, corp verzui cu cinci până la nouă dungi verticale întunecate. Două dorsale separate, prima spinoasă, cu o pată întunecată în spate. Înotătoare pelviene și anală de la portocalii la roșii. Solzi aspri.",
+   "where": "Lacuri, râuri lente, canale și lacuri de acumulare. În jurul câmpurilor de vegetație, stufărișului, pontoanelor, ambarcațiunilor ancorate, copacilor scufundați și pragurilor de adâncime. Bibanii mici formează stoluri la mică adâncime; cei mai mari stau mai adânc și lângă obstacole.",
+   "when": "Depune icre primăvara, lăsând panglici de icre pe vegetație și crengi. Mușcă tot anul; toamna și iarna dau cei mai mari pești. Cel mai activ la zori, la amurg și în zilele înnorate.",
+   "tactics": "Pescuiți cu drop-shot un plastic moale mic lângă pontoane, bărci și praguri de adâncime, ținându-l aproape nemișcat. Sau pescuiți cu plutitor un vierme aproape de ascunzători; bibanii stau adesea sub bărcile ancorate.",
+   "eating": "Fileuri albe, ferme, excelente. Înotătoare spinoase și solzi duri; jupuiți-l sau fileți-l.",
+   "care": "Spini ascuțiți pe dorsală și pe operculă. În unele părți ale Australiei redfin este dăunător declarat și nu trebuie eliberat viu sau mutat.",
+   "baits": [
+    "Viermi",
+    "Larve de muscă",
+    "Pești mici vii",
+    "Creveți",
+    "Pupe de muscă"
+   ],
+   "lures": [
+    "Spinnere mici",
+    "Plastice moi cu drop-shot",
+    "Jig-uri mici",
+    "Crankbait-uri mici",
+    "Streamere"
+   ],
+   "lookAlikes": {
+    "yellowPerch": "Bibanul galben arată foarte asemănător, dar are înotătoarele de jos gălbui; trăiește în America de Nord, nu în Europa.",
+    "zander": "Șalăul este mai zvelt, cu ochi sticloși, colți și marcaje șterse; bibanul este cocoșat, cu dungi marcate."
+   }
+  },
+  "commonBream": {
+   "name": "Plătică",
+   "summary": "Un pește european de stol, cu corp înalt, din lacuri, canale și râuri lente. Se prinde în număr mare cu feeder și plutitor, un clasic al concursurilor de pescuit.",
+   "identify": "Corp înalt, subțire, turtit lateral, bronz la adulți și argintiu la tineri. Înotătoare anală lungă. Cap mic cu o gură care se prelungește în jos ca un tub. Înotătoare gri închis. Foarte mucoasă.",
+   "where": "Lacuri mari, lacuri de acumulare, canale și râuri lente și adânci. Se hrănește pe fund moale de mâl și nămol, în apă deschisă, adesea în porțiunile adânci din mijloc. Stolurile se mișcă, așa că urmăriți bulele și apa tulbure.",
+   "when": "Depune icre de la sfârșitul primăverii până la începutul verii, în ape mici cu vegetație. Cel mai bună de la sfârșitul primăverii până toamna. Se hrănește intens la amurg, noaptea și în zilele calde, înnorate, cu apa ușor ondulată.",
+   "tactics": "Pescuiți cu feeder tip colivie sau method feeder deasupra unui strat de nadă cu larve și porumb, aruncând precis mereu în același loc. Stolurile se hrănesc în reprize, așa că reîmprospătați mereu locul.",
+   "eating": "Plină de oase și rar mâncată în Europa de Vest; de obicei este eliberată. Țineți-o într-un juvelnic încăpător doar scurt timp.",
+   "care": "În unele țări, peștii de râu au perioade de prohibiție primăvara. Manevrați-i blând; mucusul gros le protejează pielea.",
+   "baits": [
+    "Larve de muscă",
+    "Viermi",
+    "Porumb dulce",
+    "Pupe de muscă",
+    "Pâine",
+    "Pelete"
+   ],
+   "lures": [
+    "Nimfe mici",
+    "Muște cu larve roșii",
+    "Muște buzzer mici"
+   ],
+   "lookAlikes": {
+    "roach": "Babușca are ochiul roșu, anala scurtă și corpul mai rotund; plătica are anala lungă și corpul turtit și mucos.",
+    "crucianCarp": "Caracuda are dorsala lungă și anala scurtă; plătica are dorsala scurtă și anala lungă."
+   }
+  },
+  "europeanSeaBass": {
+   "name": "Lavrac",
+   "summary": "Un prădător argintiu și luptător al coastelor europene. Vânează în valuri, printre stânci și în estuare și atacă năluci și momeli aproape de țărm.",
+   "identify": "Corp aerodinamic argintiu, cu spatele gri închis și burta albă. Două dorsale separate, prima cu spini puternici. Spini ascuțiți pe operculă. Solzi mari. Exemplarele tinere pot avea pete negre.",
+   "where": "Plaje cu valuri, recife stâncoase, diguri de port, estuare și guri de râu. Vânează în spumă, în jurul stâncilor și de-a lungul liniilor de maree. Mai ales în apă mică, aproape de țărm, în lunile calde.",
+   "when": "Aproape de țărm mai ales din primăvară până la sfârșitul toamnei, cu vârf vara și toamna. Depune icre în larg, iarna și la începutul primăverii. Cel mai bun la maree în creștere, la zori, la amurg și noaptea, și în valuri după o furtună.",
+   "tactics": "La zori, aruncați o nălucă de tip minnow care merge la mică adâncime sau una de suprafață peste fund stâncos sau în valuri și recuperați constant. Sau pescuiți cu crab proaspăt năpârlit pe fund, în canalele estuarelor, la flux.",
+   "eating": "Excelent la gust, carne fermă și albă. Atenție la spini când îl manevrați și îl fileți.",
+   "care": "Sunt frecvente reguli stricte în Marea Britanie și în UE: mărimi minime, limite de captură și perioade de pescuit cu eliberare care se schimbă de la an la an. Spinii de pe înotătoare și opercule taie.",
+   "baits": [
+    "Crab năpârlit",
+    "Viermi de mare (ragworm)",
+    "Pește-lance (sandeel)",
+    "Calmar",
+    "Fâșie de macrou",
+    "Viermi de nisip (lugworm)"
+   ],
+   "lures": [
+    "Năluci de suprafață",
+    "Pești-lance din plastic moale",
+    "Năluci tip minnow",
+    "Jig-uri metalice",
+    "Muște Clouser"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticCod": {
+   "name": "Cod",
+   "summary": "Un pește mare de apă rece din Atlanticul de Nord, căutat de pe barcă și de pe mal. Faimos pentru calitatea cărnii și pentru pescuitul de iarnă.",
+   "identify": "Corp masiv, cu trei dorsale și două anale. O singură mustață sub bărbie. Falca superioară mai lungă decât cea inferioară. Maro, verde sau roșcat, cu pete marmorate și o linie laterală palidă, curbată.",
+   "where": "Fund stâncos, epave, recife și bancuri de nisip în larg; de asemenea plaje abrupte, ponton și maluri stâncoase în lunile reci. Peștii mari stau adesea mai adânc, lângă structuri și de-a lungul fundurilor de pietriș sau de scoici.",
+   "when": "Pescuitul de pe mal este cel mai bun de la sfârșitul toamnei și iarna, mai ales după furtuni și la maree mari. Pescuitul de pe barcă deasupra epavelor merge cea mai mare parte a anului. Depune icre de la sfârșitul iernii până primăvara. Se hrănește ziua și noaptea.",
+   "tactics": "De pe barcă, jiguiți un pirk sau un shad moale aproape de fund deasupra epavelor și recifelor. De pe mal, pescuiți cu amestecuri de vierme de nisip și calmar pe montaj pulley pe fund accidentat, după vânt dinspre larg.",
+   "eating": "Excelentă carne albă, în foi. Sângerați și răciți imediat după prindere. Stocurile sunt epuizate în multe zone, așa că luați doar cât aveți nevoie.",
+   "care": "Stocurile de cod sunt sub presiune în multe regiuni; limitele de mărime și de captură și perioadele de închidere sunt frecvente și se schimbă des.",
+   "baits": [
+    "Vierme de nisip (lugworm)",
+    "Crab năpârlit",
+    "Calmar",
+    "Midii",
+    "Macrou",
+    "Cuțit de mare"
+   ],
+   "lures": [
+    "Pirk-uri",
+    "Shad-uri din plastic moale",
+    "Pene sau muppets",
+    "Jig-uri metalice"
+   ],
+   "lookAlikes": {
+    "pollack": "Polacul are falca inferioară ieșită în față, linia laterală întunecată și curbată și nu are mustață pe bărbie.",
+    "saithe": "Polacul negru are linia laterală dreaptă și deschisă, falca inferioară ceva mai lungă și doar o mustață foarte mică sau deloc.",
+    "whiting": "Merlanul este zvelt, cu o pată întunecată la baza înotătoarei pectorale, și nu are mustață sau are una foarte mică."
+   }
+  },
+  "atlanticMackerel": {
+   "name": "Macrou",
+   "summary": "Un pește rapid, de stol, din Atlanticul de Nord. Vine aproape de țărm vara și se prinde în număr mare cu pene și năluci mici, pentru consum și ca momeală.",
+   "identify": "Corp în formă de torpilă. Spate albastru-verzui irizat, cu bare ondulate întunecate, burta alb-argintie. Două dorsale bine separate și un rând de înotătoare mici spre coada puternic bifurcată.",
+   "where": "Coasta deschisă, ponton, diguri, stânci și bărci. Urmărește pești mici la mijlocul apei și la suprafață. Vine aproape de țărm odată cu apa caldă și se mută în ape mai adânci iarna.",
+   "when": "Aproape de țărm mai ales de la sfârșitul primăverii până la începutul toamnei în Atlanticul de Nord. Depune icre primăvara și la începutul verii. Cel mai bun la zori, la amurg și la flux, adesea acolo unde păsările care se scufundă arată pești mici.",
+   "tactics": "Aruncați un șir de pene sau o nălucă metalică mică de pe ponton sau barcă, lăsați-o să se scufunde, apoi recuperați repede cu smucituri. Odată ce un pește vine, stolul este de obicei aproape.",
+   "eating": "Bogat, gras și foarte bun proaspăt. Se strică repede: păstrați-l rece și mâncați-l sau congelați-l în aceeași zi.",
+   "care": "Luați doar cât veți folosi. Unele zone au limite de captură pentru macrou.",
+   "baits": [
+    "Fâșie de macrou",
+    "Pește-lance (sandeel)",
+    "Fâșie de pește sub plutitor",
+    "Viermi de mare (ragworm)"
+   ],
+   "lures": [
+    "Pene",
+    "Spinnere metalice mici",
+    "Montaje sabiki",
+    "Jig-uri metalice mici"
+   ],
+   "lookAlikes": {}
+  },
+  "seaTrout": {
+   "name": "Păstrăv de mare",
+   "summary": "Forma marină a păstrăvului indigen (Salmo trutta, aceeași specie cu păstrăv indigen). Se întoarce din mare în râuri pentru a depune icre și se pescuiește mai ales noaptea.",
+   "identify": "Corp argintiu ca al somonului, cu pete negre, adesea în formă de X, mai ales deasupra liniei laterale. Pedunculul caudal gros și coada dreaptă. Falca superioară trece de marginea din spate a ochiului. Aceeași specie cu păstrăvul indigen.",
+   "where": "Estuare, fiorduri, coaste adăpostite și râuri. În râuri se odihnesc ziua în bulboane adânci și sub ascunzători, ieșind noaptea la capătul bulboanelor și pe porțiunile line. În mare, lângă alge, stânci și guri de râu.",
+   "when": "Urcă în râuri mai ales de la sfârșitul primăverii până toamna, cu vârf vara. Depune icre de la sfârșitul toamnei până iarna. În râuri pescuiți noaptea, ideal după lăsarea întunericului, în nopți calde de vară. În apă sărată, la zori și la amurg.",
+   "tactics": "Noaptea, lăsați o muscă umedă să traverseze în diagonală capătul bulboanelor, pe un fir cu scufundare lentă. În estuare și pe coastă, aruncați linguri subțiri sau năluci mici tip minnow peste alge și stânci, la zori.",
+   "eating": "Carne roz excelentă. Multe râuri încurajează eliberarea peștilor mari sau colorați.",
+   "care": "Sunt frecvente licențele, sezoanele, regulile privind metoda și pescuitul cu eliberare. Țineți peștele ud și în apă când scoateți cârligul.",
+   "baits": [
+    "Viermi",
+    "Pește-lance (sandeel)",
+    "Pești mici",
+    "Creveți",
+    "Viermi de mare (ragworm)"
+   ],
+   "lures": [
+    "Muște umede",
+    "Tube fly-uri",
+    "Spinnere mici",
+    "Linguri subțiri",
+    "Năluci mici tip minnow",
+    "Năluci de suprafață"
+   ],
+   "lookAlikes": {
+    "atlanticSalmon": "Somonul are pedunculul caudal subțire, coada bifurcată și falca care se termină sub ochi; falca păstrăvului de mare trece de ochi.",
+    "brownTrout": "Aceeași specie. Păstrăvii indigeni de râu sunt aurii cu pete roșii; păstrăvii de mare sunt argintii cu pete negre."
+   }
+  },
+  "flounder": {
+   "name": "Cambulă",
+   "summary": "Un pește plat mic al coastelor europene, care urcă și în apa dulce. Se prinde de pe plaje, din estuare și râuri, adesea iarna.",
+   "identify": "Pește plat, oval, cu ochii de obicei pe partea dreaptă. Partea de sus de la maro la verzui, uneori cu pete portocalii șterse. Solzi aspri, ghimpoși, de-a lungul liniei laterale și la baza înotătoarelor. Partea de jos albă.",
+   "where": "Estuare mâloase și nisipoase, porturi, râuri cu maree și plaje adăpostite. Urcă pe canale și pâraie odată cu fluxul pentru a se hrăni pe zonele de mâl. Poate urca departe în râuri, în apă dulce.",
+   "when": "Cel mai bună în estuare de la sfârșitul verii până iarna. Se mută în larg pentru a depune icre de la sfârșitul iernii până primăvara. Se hrănește la flux și în prima parte a refluxului, ziua și noaptea.",
+   "tactics": "Pescuiți cu vierme de mare sau crab năpârlit pe un montaj flapper cu două cârlige, în canalele estuarelor, la flux. Mărgele mici, strălucitoare, deasupra cârligului ajută. Recuperați lent la câteva minute, ca să mișcați momeala.",
+   "eating": "De la acceptabil la bun, cel mai bun proaspăt, din apă curată. Fileți-l sau gătiți-l întreg.",
+   "care": "În unele zone se aplică mărimi minime de debarcare.",
+   "baits": [
+    "Viermi de mare (ragworm)",
+    "Crab năpârlit",
+    "Vierme de nisip (lugworm)",
+    "Midii",
+    "Creveți"
+   ],
+   "lures": [
+    "Linguri pentru cambulă cu momeală",
+    "Viermi mici din plastic moale",
+    "Montaje cu mărgele atractoare"
+   ],
+   "lookAlikes": {
+    "plaice": "Cambula aurie are pete portocalii vii, piele netedă și noduri osoase în spatele ochilor; cambula este aspră la baza înotătoarelor."
+   }
+  },
+  "stripedBass": {
+   "name": "Biban dungat",
+   "summary": "Un biban de mare dungat, mare, de pe coasta atlantică a SUA, care urcă pe râuri pentru a depune icre; introdus și în lacuri. O țintă de top în valuri și estuare.",
+   "identify": "Corp lung argintiu, cu șapte sau opt dungi întunecate continue pe laterale. Două dorsale separate, prima spinoasă. Spate de la măsliniu închis la albastru, burta albă. Falca inferioară ușor mai lungă.",
+   "where": "Plaje cu valuri, maluri stâncoase, diguri, strâmtori, estuare și râuri cu maree; în lacuri, ape deschise deasupra capurilor și canalelor. Stă în curenți puternici, la liniile de curent și lângă bancurile de pești mici. Se mută spre nord primăvara și spre sud toamna.",
+   "when": "Depune icre primăvara în râuri. Pe coasta atlantică, migrațiile de primăvară și toamnă sunt momentele de vârf. Se hrănește cel mai bine pe lumină slabă, noaptea și la maree în mișcare; vara peștii merg adesea la adâncime sau se hrănesc noaptea.",
+   "tactics": "La zori și la amurg, aruncați plug-uri înotătoare sau bucktail-uri în valuri, curenți și strâmtori și recuperați constant. Sau pescuiți bucăți de bunker pe fund cu un cârlig circular, la reflux.",
+   "eating": "Carne albă bună. Peștii mari acumulează mai mulți contaminanți; urmați avertizările statului și respectați limitele.",
+   "care": "Sunt frecvente limitele pe intervale de mărime, regulile de mărime, sezoanele și regulile privind cârligul circular, și se schimbă des. Eliberați cu grijă reproducătorii mari.",
+   "baits": [
+    "Bunker",
+    "Scoici",
+    "Țipari",
+    "Viermi sângerii",
+    "Viermi de nisip",
+    "Calmar"
+   ],
+   "lures": [
+    "Jig-uri bucktail",
+    "Shad-uri din plastic moale",
+    "Plug-uri înotătoare",
+    "Pencil-uri de suprafață",
+    "Muște Clouser"
+   ],
+   "lookAlikes": {
+    "whiteBass": "Bassul alb este mai scurt și mai înalt, cu dungi șterse și întrerupte; bibanul dungat este mai lung, cu dungi clare, continue."
+   }
+  },
+  "redDrum": {
+   "name": "Corvină roșie",
+   "summary": "O corvină de culoarea cuprului de pe coastele atlantică și din Golful Mexic ale SUA. Se hrănește în ape mici de mlaștini și zone line, o favorită a pescuitului cu vizualizarea peștelui.",
+   "identify": "Corp lung, spate de la cupru la bronz, care se estompează spre burta albă. Una sau mai multe pete negre lângă baza cozii. Gură orientată în jos, fără mustăți pe bărbie. Coadă cu marginea dreaptă.",
+   "where": "Zone line puțin adânci, margini de mlaștină, bancuri de stridii, guri de pârâu, pontoane și valuri. Peștii mai mici în estuare și mlaștini, adesea cu coada ieșită din apă mică. Reproducătorii mari stau în valuri și lângă strâmtori.",
+   "when": "Prezentă tot anul în mare parte din arealul ei. Peștii mari depun icre de la sfârșitul verii până toamna, lângă strâmtori și treceri. Cel mai bună la maree în mișcare; fluxul împinge peștii pe zonele line. Se hrănește ziua și noaptea.",
+   "tactics": "Aruncați la vedere o lingură aurie sau un plastic moale în fața peștilor cu coada ieșită, pe zonele line. În valuri și treceri, pescuiți chefal sau crab tăiat pe fund, cu un cârlig circular.",
+   "eating": "Exemplarele de mărime medie sunt foarte bune; cele mari, bull red, sunt aspre și de obicei eliberate.",
+   "care": "Sunt frecvente limitele pe intervale de mărime și limitele de captură; reproducătorii mari trebuie de obicei eliberați. Folosiți cârlige circulare cu momeală.",
+   "baits": [
+    "Creveți",
+    "Bucăți de chefal",
+    "Crab",
+    "Menhaden",
+    "Momeală tăiată"
+   ],
+   "lures": [
+    "Linguri aurii",
+    "Paddletail-uri din plastic moale",
+    "Jig-uri",
+    "Walker-e de suprafață",
+    "Muște de crab și creveți"
+   ],
+   "lookAlikes": {
+    "spottedSeatrout": "Corvina pătată are multe pete mici pe spate și pe înotătoare și doi colți mari; corvina roșie are câteva pete lângă coadă."
+   }
+  },
+  "smallmouthBass": {
+   "name": "Biban american cu gura mică",
+   "summary": "Un bass luptător din lacuri și râuri reci și limpezi din America de Nord. Cunoscut pentru salturi și pentru fugile puternice pe unelte ușoare.",
+   "identify": "Corp de la bronz la maro, cu dungi sau pete verticale întunecate. Ochi roșu la mulți pești. Falca superioară se termină sub ochi, nu dincolo de el. Adâncitură mică între dorsala spinoasă și cea moale.",
+   "where": "Lacuri cu piatră și pietriș și râuri limpezi cu curent. Capuri, bolovani, zone line de pietriș, praguri și linii de curent. Se mută la mică adâncime primăvara și pe structuri stâncoase mai adânci vara.",
+   "when": "Depune icre primăvara la aproximativ 15-18 °C, pe cuiburi de pietriș. Activ din primăvară până toamna, cu hrănire bună toamna. Lumina slabă și zilele cu vânt ajută în apă limpede.",
+   "tactics": "Târâți lent un tub sau un montaj Ned peste pietre și pietriș, imitând un rac. În râuri, aruncați un crankbait mic peste liniile de curent din spatele bolovanilor.",
+   "eating": "Carne albă bună și fermă. Mulți pescari eliberează smallmouth, mai ales exemplarele mari.",
+   "care": "Unele ape restricționează captura în perioada de reproducere sau sunt doar cu eliberare. Eliberați peștele care păzea un cuib lângă cuibul său.",
+   "baits": [
+    "Raci",
+    "Hellgrammite",
+    "Pești mici vii",
+    "Lipitori",
+    "Viermi mari de pământ"
+   ],
+   "lures": [
+    "Tube jig-uri",
+    "Montaje Ned",
+    "Plastice cu drop-shot",
+    "Jerkbait-uri",
+    "Crankbait-uri",
+    "Jig-uri cu păr"
+   ],
+   "lookAlikes": {
+    "largemouthBass": "Largemouth are o dungă întunecată pe lateral și falca trece de ochi; smallmouth este bronz, cu dungi, iar falca se termină sub ochi."
+   }
+  },
+  "muskellunge": {
+   "name": "Muskellunge",
+   "summary": "Cea mai mare știucă din America de Nord, un trofeu rar și puternic. Cunoscut drept peștele celor zece mii de aruncări.",
+   "identify": "Corp foarte lung, cu dorsala așezată departe în spate. Fălci de bot de rață cu dinți mari. Verde deschis, argintiu sau bronz, cu dungi sau pete întunecate, sau fără marcaje. Jumătatea inferioară a obrazului și a operculei fără solzi.",
+   "where": "Lacuri limpezi și râuri mari. Margini cu vegetație, recife stâncoase, capuri și ape deschise lângă pești mici vara. Peștii mari stau adesea lângă cele mai adânci margini cu vegetație și bancuri.",
+   "when": "Depune icre primăvara, de obicei după știucă, în golfuri puțin adânci. Sfârșitul verii și toamna sunt cele mai bune, cu cei mai mari pești în apă rece înainte de îngheț. Zilele înnorate și răsăritul sau apusul lunii pot declanșa hrănirea.",
+   "tactics": "Aruncați bucktail-uri sau jerkbait-uri mari peste marginile cu vegetație și încheiați fiecare recuperare cu un opt lângă barcă. Toamna, pescuiți în trolling crankbait-uri mari de-a lungul pragurilor de adâncime.",
+   "eating": "Comestibil, dar aproape mereu eliberat; crește lent și este puțin numeros.",
+   "care": "Sunt frecvente limitele mari de mărime și pescuitul cu eliberare. Folosiți unelte grele, un minciog mare, clești lungi și lideri de oțel; țineți peștele în apă.",
+   "baits": [
+    "Sucker mari vii",
+    "Pești mici mari vii",
+    "Pești mari morți"
+   ],
+   "lures": [
+    "Spinnere bucktail mari",
+    "Jerkbait-uri",
+    "Glide bait-uri",
+    "Swimbait-uri mari din plastic moale",
+    "Năluci de suprafață"
+   ],
+   "lookAlikes": {
+    "northernPike": "Știuca are pete deschise pe corp închis și obrazul complet acoperit cu solzi; muskie are marcaje închise pe corp deschis."
+   }
+  },
+  "yellowPerch": {
+   "name": "Biban galben",
+   "summary": "Un biban nord-american mic, de stol. Ușor de prins, abundent și unul dintre cei mai buni pești mici pentru tigaie, mai ales la copcă.",
+   "identify": "Corp galben până la auriu, cu șase până la opt dungi verticale întunecate. Două dorsale separate, prima spinoasă. Înotătoare de jos de la gălbui la portocalii. Gură mică, fără dinți mari.",
+   "where": "Lacuri, iazuri, lacuri de acumulare și râuri lente. Lângă margini cu vegetație, zone line nisipoase, ridicături stâncoase și fund moale chiar după pragurile de adâncime. Stolurile se mută mai adânc vara și iarna.",
+   "when": "Depune icre la începutul primăverii, lăsând panglici gelatinoase de icre pe vegetație și crengi. Mușcă tot anul și este o specie de top la pescuitul la copcă. Se hrănește mai ales ziua, cel mai bine dimineața și seara.",
+   "tactics": "Găsiți un stol cu sonarul și lucrați o lingură mică sau un jig cu momeală chiar pe fund. Când unul mușcă, rămâneți pe loc. Vara, pescuiți pești mici cu plutitor de-a lungul marginilor cu vegetație.",
+   "eating": "Fileuri albe, fine, excelente. Înotătoare spinoase; fileți sau curățați de solzi cu grijă.",
+   "care": "Înotătoare și opercule spinoase. Sunt frecvente limitele de captură pentru peștii mici de tigaie.",
+   "baits": [
+    "Pești mici vii",
+    "Viermi",
+    "Larve de molie a cerii",
+    "Ochi de biban",
+    "Larve de muscă"
+   ],
+   "lures": [
+    "Jig-uri mici",
+    "Linguri de jigging",
+    "Spinnere mici",
+    "Plastice cu drop-shot"
+   ],
+   "lookAlikes": {
+    "europeanPerch": "Aproape gemeni; bibanul european are înotătoarele de jos roșu-portocalii și trăiește în Europa și Australia.",
+    "walleye": "Șalăul american tânăr are ochi sticloși, dinți ascuțiți și pete transversale, nu dungi marcate."
+   }
+  },
+  "bluegill": {
+   "name": "Bluegill",
+   "summary": "Un pește-soare mic, găsit în aproape orice iaz și lac din America de Nord. Ușor de prins și grozav pentru începători și pentru pescarii cu muscă.",
+   "identify": "Corp rotund și turtit, de la măsliniu la albastru-violet, cu dungi verticale șterse. Clapetă neagră pe operculă (urechea) și o pată întunecată în spatele dorsalei moi. Gură foarte mică. Masculii reproducători au pieptul portocaliu.",
+   "where": "Iazuri, lacuri și râuri lente. Vegetație de mică adâncime, pontoane, nuferi și copaci căzuți. Coloniile de reproducere fac cuiburi rotunde pe nisip sau pietriș în apă mică. Peștii mai mari stau mai adânc vara.",
+   "when": "Depune icre de la sfârșitul primăverii până vara, în apă de peste aproximativ 20 °C, adesea în valuri. Cel mai activ în lunile calde, ziua. Încetinește în apă rece, dar mușcă la copcă.",
+   "tactics": "Țineți o bucată de vierme sub un plutitor mic, lângă pontoane sau margini cu vegetație. Cu o undiță de muscă, pescuiți un popper mic sau o nimfă cu picioare de cauciuc peste cuiburi.",
+   "eating": "Carne albă și dulce, bună prăjită întreagă sau în fileuri mici.",
+   "care": "Captura peștilor mici de tigaie este de obicei permisă, dar adesea limitată. Mențineți echilibrul în iazurile cu pești pitici păstrând peștii mai mici.",
+   "baits": [
+    "Viermi",
+    "Greieri",
+    "Larve de molie a cerii",
+    "Viermi de făină",
+    "Pâine"
+   ],
+   "lures": [
+    "Jig-uri mici",
+    "Poppere mici",
+    "Nimfe",
+    "Spinnere mici",
+    "Plastice moi minuscule"
+   ],
+   "lookAlikes": {
+    "blackCrappie": "Crappie are pete negre mici, gura mare și anala lungă; bluegill are gura minusculă și clapeta neagră de pe operculă."
+   }
+  },
+  "blackCrappie": {
+   "name": "Crappie negru",
+   "summary": "Un pește mic de tigaie, de stol, din America de Nord, cunoscut pentru carnea excelentă. Se pescuiește în jurul crengilor, pontoanelor și buștenilor, și la copcă.",
+   "identify": "Corp înalt, turtit, argintiu, cu pete negre neregulate. Gură mare. Anala și dorsala lungi, aproape de aceeași mărime, dorsala cu șapte sau opt spini. Ceafa formează o adâncitură.",
+   "where": "Lacuri limpezi, lacuri de acumulare, iazuri și râuri lente. Grămezi de crengi, copaci în picioare, pontoane, piloni de pod și margini cu vegetație. Adesea suspendat în apă deschisă deasupra bazinelor mai adânci vara și iarna.",
+   "when": "Depune icre primăvara, când apa ajunge la aproximativ 15-18 °C, în ascunzători de mică adâncime. Primăvara este cea mai ușoară perioadă. Se hrănește cel mai mult la zori, la amurg și noaptea sub lumini. Mușcă bine la copcă.",
+   "tactics": "Coborâți vertical un jig mic sau un pește mic în grămezile de crengi și în copacii scufundați, lucrând adâncime cu adâncime. Primăvara, țineți un jig sub plutitor la mică adâncime de-a lungul ascunzătorilor din apropierea zonelor de reproducere.",
+   "eating": "Excelentă carne albă, fină, în foi. Gura subțire se rupe ușor; scoateți peștele cu blândețe.",
+   "care": "Sunt frecvente limitele de captură și de mărime pentru crappie.",
+   "baits": [
+    "Pești mici vii",
+    "Pești mici de nadă",
+    "Larve de molie a cerii"
+   ],
+   "lures": [
+    "Tube jig-uri mici",
+    "Grub-uri cu coadă răsucită",
+    "Jig-uri cu păr",
+    "Linguri mici",
+    "Spinnere mici"
+   ],
+   "lookAlikes": {
+    "bluegill": "Bluegill are gura minusculă și clapeta neagră de pe operculă; crappie este pătat, cu gura mare și buze subțiri."
+   }
+  },
+  "channelCatfish": {
+   "name": "Somn de canal",
+   "summary": "Cel mai răspândit somn din America de Nord, în râuri, lacuri și iazuri. Luptător puternic și bun la gust.",
+   "identify": "Corp neted, fără solzi, de la gri la măsliniu, cu burta deschisă. Peștii tineri și cei de mărime medie au pete întunecate răzlețe. Coadă puternic bifurcată. Înotătoare anală rotunjită. Opt mustăți în jurul gurii.",
+   "where": "Râuri, lacuri de acumulare, lacuri și iazuri. Gropi, margini de canal, maluri surpate, aglomerări de buștean și anrocamente. În râuri, bulboane adânci și partea din aval a liniilor de curent.",
+   "when": "Depune icre de la sfârșitul primăverii până la începutul verii, în apă caldă, folosind cavități. Cel mai bun în lunile calde. Se hrănește cel mai mult la amurg și noaptea și după ploile care ridică și tulbură apa.",
+   "tactics": "Pescuiți cu momeală tăiată sau ficat pe un montaj cu plumb glisant, pe fundul gropilor și al marginilor de canal, noaptea. Folosiți un cârlig circular și lăsați undița să se încarce înainte de a recupera.",
+   "eating": "Foarte bun la gust, mai ales exemplarele mai mici din apă curată. Jupuiți-l înainte de gătit.",
+   "care": "Spinii ascuțiți de la dorsală și pectorale pot provoca răni dureroase. Țineți-l de sub pectorale.",
+   "baits": [
+    "Ficat de pui",
+    "Shad tăiat",
+    "Viermi mari de pământ",
+    "Stink bait",
+    "Creveți",
+    "Pastă de aluat"
+   ],
+   "lures": [
+    "Jig-uri cu momeală",
+    "Crankbait-uri mici",
+    "Linguri mici"
+   ],
+   "lookAlikes": {
+    "blueCatfish": "Somnul albastru nu are pete și are anala cu marginea dreaptă; anala somnului de canal este rotunjită.",
+    "flatheadCatfish": "Flathead are capul plat, falca inferioară ieșită în față și coada dreaptă; somnul de canal are coada bifurcată."
+   }
+  },
+  "blueCatfish": {
+   "name": "Somn albastru",
+   "summary": "Cel mai mare somn din America de Nord. Trăiește în râuri mari și lacuri de acumulare și este căutat pentru mărimea de trofeu.",
+   "identify": "Corp voluminos, fără solzi, albastru-ardezie până la gri deasupra, alb dedesubt, fără pete întunecate. Coadă puternic bifurcată. Anală lungă, cu marginea dreaptă. Opt mustăți în jurul gurii. Spate cocoșat la peștii mari.",
+   "where": "Râuri mari, lacuri de acumulare și râuri cu maree. Canale adânci, praguri, gropi de eroziune sub baraje și linii de curent. Urmărește bancurile de shad, adesea în apă deschisă.",
+   "when": "Depune icre de la sfârșitul primăverii până la începutul verii, în cavități. Activ tot anul, cu pescuit bun de iarnă pentru pești mari. Se hrănește ziua și noaptea, adesea cel mai bine în curentul de sub baraje.",
+   "tactics": "Ancorați în amonte de o groapă adâncă sau de un prag și pescuiți shad proaspăt tăiat pe fund, cu un cârlig circular. Plimbați lent momelile de-a lungul pragurilor canalului iarna.",
+   "eating": "Peștii mai mici sunt buni la gust. Peștii mari și bătrâni acumulează mai mulți contaminanți; urmați avertizările locale.",
+   "care": "Spini ascuțiți la înotătoare. Este introdus și invaziv în unele ape din afara arealului nativ, unde păstrarea poate fi încurajată. În unele locuri se aplică limite pentru trofee.",
+   "baits": [
+    "Shad tăiat",
+    "Skipjack tăiat",
+    "Shad viu",
+    "Piept de pui",
+    "Bluegill tăiat"
+   ],
+   "lures": [
+    "Jig-uri mari",
+    "Linguri",
+    "Blade bait-uri"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Somnul de canal are adesea pete întunecate și anala rotunjită; somnul albastru nu are pete și are anala dreaptă.",
+    "flatheadCatfish": "Flathead este marmorat galben-maro, cu coada dreaptă; somnul albastru este gri-albăstrui, cu coada bifurcată."
+   }
+  },
+  "flatheadCatfish": {
+   "name": "Somn cu cap plat",
+   "summary": "Un somn mare, prădător, din râurile și lacurile de acumulare nord-americane. Mănâncă pești vii și se prinde mai ales noaptea, lângă ascunzători dense.",
+   "identify": "Cap foarte plat și lat, cu falca inferioară ieșită în față. Marmorat galben, măsliniu și maro. Coadă dreaptă până la ușor crestată, nu bifurcată. Ochi mici. Opt mustăți în jurul gurii.",
+   "where": "Râuri și lacuri de acumulare cu aglomerări de buștean, copaci scufundați, maluri surpate, grămezi de pietre și gropi adânci. Se odihnește ziua în ascunzători dense și se mută noaptea pe zone line și margini mai puțin adânci, la vânătoare.",
+   "when": "Depune icre la începutul verii, în cavități și gropi. Cel mai bun de la sfârșitul primăverii până la începutul toamnei, în apă caldă. Se hrănește mai ales noaptea; de la amurg până după miezul nopții este momentul de vârf.",
+   "tactics": "Noaptea, pescuiți un pește de nadă viu și activ pe un montaj greu, lângă aglomerări de buștean sau marginea unei gropi adânci. Folosiți fir puternic și un cârlig circular mare și dați peștelui timp să întoarcă momeala.",
+   "eating": "Considerat cel mai gustos somn mare: carne albă, fermă. Eliberați reproducătorii foarte mari.",
+   "care": "Regulile privind folosirea peștilor de nadă vii variază după zonă. Spini ascuțiți la înotătoare. Invaziv în unele râuri din afara arealului nativ.",
+   "baits": [
+    "Pești-soare vii",
+    "Bullhead vii",
+    "Shad vii",
+    "Sucker vii"
+   ],
+   "lures": [
+    "Jig-uri mari",
+    "Crankbait-uri mari",
+    "Swimbait-uri mari"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Somnul de canal are coada bifurcată și falca superioară ieșită în față; flathead are coada dreaptă și falca inferioară mai lungă.",
+    "blueCatfish": "Somnul albastru este gri-albăstrui, cu coada bifurcată; flathead este marmorat galben-maro, cu coada dreaptă."
+   }
+  },
+  "brownTrout": {
+   "name": "Păstrăv indigen",
+   "summary": "Forma de râu și de lac a speciei Salmo trutta, aceeași specie cu păstrăvul de mare. Un păstrăv prudent, luptător, foarte apreciat de pescarii cu muscă și cu năluci în ape reci și curate.",
+   "identify": "Spate de la maro-auriu la măsliniu, laterale de culoarea untului, cu pete negre și roșii, adesea cu halou deschis. Coadă dreaptă sau ușor bifurcată, cu puține pete sau deloc. Înotătoare adipoasă adesea cu nuanță portocalie. Aceeași specie cu păstrăvul de mare argintiu.",
+   "where": "Stă lângă ascunzători: maluri surpate, bolovani, câmpuri de vegetație și capetele bulboanelor. În râuri, priviți liniile dintre apa rapidă și cea lentă. În lacuri patrulează malurile și pragurile de adâncime, mergând mai adânc în căldura verii.",
+   "when": "Depune icre toamna și la începutul iernii, pe pietriș curat. Cel mai activ în apă de aproximativ 8-16 °C. Cel mai bun primăvara și toamna; vara pescuiți la zori, la amurg și noaptea. Se hrănește intens în timpul ecloziunilor de insecte și după ce ploaia tulbură apa.",
+   "tactics": "Aruncați în amonte și lăsați o nimfă sau o muscă uscată să plutească natural spre linii de curent și capete de bulboane. În apă tulbure, lăsați un spinner sau un streamer să traverseze în diagonală pe lângă ascunzători, apoi recuperați aproape de mal.",
+   "eating": "Bun la gust, cu carne de la roz la albă. Păstrați doar peștii mici unde este permis și eliberați peștii sălbatici mari, care sunt reproducătorii.",
+   "care": "Sunt frecvente perioadele de prohibiție, limitele de mărime și apele doar cu muscă sau cu eliberare. Multe ape necesită licență plus permis. Umeziți-vă mâinile înainte de a-l atinge.",
+   "baits": [
+    "Vierme de pământ",
+    "Larve de muscă",
+    "Larve de tricopter",
+    "Pește mic",
+    "Lăcustă"
+   ],
+   "lures": [
+    "Spinner in-line",
+    "Lingură mică",
+    "Plug tip minnow",
+    "Muscă uscată",
+    "Nimfă",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Aceeași specie. Păstrăvii de mare sunt argintii, cu mai puține pete în formă de x după timpul petrecut în mare; păstrăvii indigeni rămân aurii cu pete roșii.",
+    "rainbowTrout": "Curcubeii au o dungă laterală roz și multe pete mici pe coadă; păstrăvii indigeni nu au dunga și au coada aproape fără pete.",
+    "atlanticSalmon": "Somonul are coada bifurcată, pedunculul caudal subțire și falca care se termină sub ochi; la păstrăvi falca trece de ochi."
+   }
+  },
+  "brookTrout": {
+   "name": "Păstrăv fântânel",
+   "summary": "Un păstrăv de lac mic, viu colorat, originar din estul Americii de Nord, introdus în unele părți ale Europei. Trăiește în pâraie și iazuri reci și curate și este îndrăgit pentru frumusețe.",
+   "identify": "Spate măsliniu închis, cu marcaje deschise ondulate ca niște viermi, pete deschise și pete roșii mici cu halouri albastre pe laterale. Înotătoarele de jos au marginea din față albă vie, urmată de negru. Coadă aproape dreaptă.",
+   "where": "Pâraie reci de cap de vale, râuri alimentate de izvoare, iazuri de castori și lacuri limpezi. Stă sub buștenii căzuți, maluri surpate și în bulboane de cădere. Evită apa mult peste 20 °C, așa că vara căutați lângă izvoare și intrări de apă.",
+   "when": "Depune icre toamna, pe pietriș, adesea acolo unde apa freatică iese la suprafață. Se hrănește bine din primăvară până toamna, oricând apa rămâne rece. Lumina slabă de la zori și amurg este cea mai bună pe pâraiele mici. La copcă, iarna, în unele lacuri.",
+   "tactics": "Abordați pâraiele mici jos și încet, dinspre aval. Lăsați un vierme sau o nimfă în fiecare buzunar și sub fiecare buștean. În iazuri, un streamer mic sau un spinner recuperat lent lângă marginile cu vegetație merge bine.",
+   "eating": "Excelent, cu carne fină. Peștii sunt mici, așa că păstrați doar câțiva unde este legal. Peștii sălbatici din pâraiele mici sunt ușor de supra-pescuit.",
+   "care": "Populațiile sălbatice native sunt protejate în unele zone, în timp ce în altele specia nu este nativă și captura este încurajată. Verificați regulile și sezoanele locale.",
+   "baits": [
+    "Vierme de pământ",
+    "Larve mici",
+    "Vierme de făină",
+    "Lăcustă",
+    "Greier"
+   ],
+   "lures": [
+    "Spinner in-line mic",
+    "Micro lingură",
+    "Muscă uscată",
+    "Nimfă",
+    "Streamer mic"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Păstrăvul fântânel are pete deschise pe corp închis și marcaje de vierme pe spate; păstrăvul indigen are pete închise pe corp deschis.",
+    "lakeTrout": "Păstrăvul de lac are coada puternic bifurcată, fără pete roșii și culoare cenușie; păstrăvul fântânel are coada mai dreaptă și pete roșii.",
+    "arcticChar": "Păstrăvul arctic nu are marcajele de vierme pe spate și pe dorsală pe care păstrăvul fântânel le arată mereu."
+   }
+  },
+  "lakeTrout": {
+   "name": "Păstrăv de lac",
+   "summary": "Un păstrăv de lac mare și longeviv din lacurile adânci și reci nord-americane. Căutat de cei care pescuiesc la copcă vara și iarna, crește lent și poate atinge dimensiuni mari.",
+   "identify": "Corp de la gri la verde, acoperit cu pete deschise, fără pete roșii sau roz. Coadă puternic bifurcată. Cap și gură mari, cu dinți ascuțiți. Înotătoarele de jos pot avea o margine albă subțire.",
+   "where": "Lacuri adânci, limpezi și reci. Aproape de suprafață și de mal primăvara, după topirea gheții, și din nou toamna. Vara merge adânc, adesea 15-40 m, sub termoclină, lângă recife, ridicături și bancuri de pești mici.",
+   "when": "Depune icre toamna, pe bancuri stâncoase, adesea noaptea. La mică adâncime primăvara și la sfârșitul toamnei, adânc pe parcursul verii. Preferă apa de aproximativ 8-12 °C. Foarte popular la copcă, iarna. Lumina contează mai puțin în apă adâncă.",
+   "tactics": "Pescuiți în trolling linguri sau plug-uri cu downrigger sau fir cu miez de plumb, la adâncimea la care sonarul arată pești mici. La gheață, lucrați un tub sau o lingură grea aproape de fund, apoi ridicați lent pentru a atrage peștii în sus.",
+   "eating": "Carne bogată, grasă. Peștii mari au niveluri mai mari de contaminanți în unele lacuri, așa că verificați avertizările locale și preferați peștii mai mici pentru masă.",
+   "care": "Creșterea lentă face populațiile ușor de supra-pescuit, așa că multe ape au limite și sezoane. Peștii aduși din apă adâncă pot necesita o eliberare rapidă și atentă.",
+   "baits": [
+    "Șproți morți",
+    "Fâșii de cisco",
+    "Carne de sucker",
+    "Pește mic"
+   ],
+   "lures": [
+    "Jig greu",
+    "Tube jig",
+    "Lingură de trolling",
+    "Lingură flutter",
+    "Swimbait mare"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Păstrăvul fântânel are pete roșii, marcaje de vierme pe spate și coada aproape dreaptă; păstrăvul de lac are coada puternic bifurcată.",
+    "arcticChar": "Păstrăvul arctic are adesea pete roz sau roșii pe burtă și coada mai puțin bifurcată; petele păstrăvului de lac sunt toate deschise."
+   }
+  },
+  "chinookSalmon": {
+   "name": "Somon chinook",
+   "summary": "Cel mai mare somon din Pacific, numit și king salmon. Anadrom, cu populații de apă dulce repopulate în locuri precum Marile Lacuri. Căutat pentru mărime și forță.",
+   "identify": "Spate albastru-verzui, laterale argintii, pete negre pe spate și pe ambii lobi ai cozii. Gingii negre la baza dinților. Peștii în reproducere devin închiși, roșcați sau măslinii. Corp mare, robust.",
+   "where": "În mare, de-a lungul marginilor de curent, capurilor și bancurilor de pești mici, adesea adânc. În lacuri mari urmează apa rece și peștii mici, adânc vara. În râuri stă în bulboane adânci și urcă în timpul migrației de reproducere.",
+   "when": "Urcările intră în râuri din primăvară până toamna, în funcție de stoc, și depun icre de la sfârșitul verii până toamna, apoi mor. Peștii din lacuri se adună lângă gurile râurilor la sfârșitul verii. Cel mai bun la zori și în zilele înnorate.",
+   "tactics": "Pescuiți în trolling un flasher cu un hoochie sau hering tăiat la adâncimea la care sonarul arată pești mici. În râuri, pescuiți cu plug-uri în marșarier sau lăsați icre să plutească prin apa adâncă în care stă peștele.",
+   "eating": "Carne excelentă, bogată. Sângerați și puneți peștele repede în gheață. Unele lacuri au avertizări de consum pentru peștii mari.",
+   "care": "Unele urcări sunt amenințate, așa că sezoanele, regulile de păstrare și limitele pentru unelte se schimbă des și se pot închide la scurt timp. Verificați regulile actuale înainte de fiecare ieșire.",
+   "baits": [
+    "Icre de somon conservate",
+    "Hering",
+    "Anșoa",
+    "Fâșii de sardină"
+   ],
+   "lures": [
+    "Lingură de trolling",
+    "Flasher și hoochie",
+    "Plug",
+    "Spinner mare",
+    "Drift bobber"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Chinook are gingii negre și pete pe ambii lobi ai cozii; coho are gingii albe și pete doar pe lobul superior al cozii.",
+    "rainbowTrout": "Curcubeii care merg la mare (steelhead) au gura albă, mai puține raze la anală și o dungă roz; gura chinookului este neagră în interior."
+   }
+  },
+  "cohoSalmon": {
+   "name": "Somon coho",
+   "summary": "Un somon din Pacific, numit și silver salmon. Anadrom, cu populații repopulate în Marile Lacuri. Cunoscut pentru luptele aeriene și pentru că prinde ușor năluci.",
+   "identify": "Spate albastru metalic, laterale argintii strălucitoare, pete negre mici pe spate și doar pe lobul superior al cozii. Gingii albe la baza dinților. Masculii în reproducere devin roșii, cu maxilarul în cârlig.",
+   "where": "Aproape de suprafață deasupra apelor mai adânci în mare, de-a lungul liniilor de maree și în jurul bancurilor de pești mici. În lacuri umblă în apă deschisă urmărind schimbările de temperatură. În râuri stă în bulboane lente, brațe moarte și lângă ascunzători de lemn.",
+   "when": "Intră în râuri de la sfârșitul verii până iarna și depune icre toamna și la începutul iernii, apoi moare. Peștii sunt aproape de suprafață dimineața devreme. Ploaia care ridică râurile aduce adesea pești proaspeți.",
+   "tactics": "Pescuiți în trolling rapid, aproape de suprafață, cu linguri sau momeală în spatele unui flasher. În râuri, aruncați spinnere sau jig-uri cu smucituri prin bulboane lente și recuperați constant.",
+   "eating": "Foarte bun, cu carne roșie fină. Sângerați și răciți repede. Verificați sfaturile locale privind contaminanții pentru peștii din Marile Lacuri.",
+   "care": "Peștii sălbatici și cei din crescătorii pot avea reguli diferite, adesea în funcție de înotătoarea adipoasă tăiată sau nu. Sezoanele și păstrarea se schimbă de la an la an.",
+   "baits": [
+    "Icre de somon conservate",
+    "Fâșie de hering",
+    "Anșoa",
+    "Creveți"
+   ],
+   "lures": [
+    "Spinner in-line",
+    "Lingură",
+    "Flasher și hoochie",
+    "Jig cu smucituri",
+    "Muscă streamer"
+   ],
+   "lookAlikes": {
+    "chinookSalmon": "Coho are gingii albe și pete doar pe lobul superior al cozii; chinook are gingii negre și pete pe toată coada.",
+    "rainbowTrout": "Curcubeii au o dungă roz și pete pe toată coada; coho argintiu nu are dunga roz."
+   }
+  },
+  "whiteBass": {
+   "name": "Bass alb",
+   "summary": "Un bass temperat mic, de stol, din râuri și lacuri de acumulare nord-americane. Adesea întâlnit în număr mare și prins repede când stolurile urmăresc pești mici la suprafață.",
+   "identify": "Corp argintiu, înalt și turtit lateral, cu dungi orizontale subțiri întunecate, adesea șterse sau întrerupte. Două dorsale, aproape separate. Cap mic, cu falca inferioară ușor ieșită în față.",
+   "where": "Ape deschise ale lacurilor de acumulare și ale râurilor mari, lângă capuri, zone line și margini de canal. Primăvara se adună sub baraje și în afluenți. Vara urmărește bancurile de shad și poate fi văzut spărgând suprafața.",
+   "when": "Depune icre primăvara în afluenți și sub baraje, când apa ajunge la aproximativ 12-18 °C. Vara și la începutul toamnei aduc hrănire la suprafață, la zori și la amurg. Stolurile sunt în mișcare, așa că urmăriți păsările și clocotul apei.",
+   "tactics": "Când peștii sparg suprafața, aruncați o lingură mică sau un jig în clocot și recuperați repede. Primăvara, pescuiți jig-uri sau pești mici în curentul de sub baraje și în pâraiele afluente.",
+   "eating": "Bun la gust când este proaspăt. Scoateți linia roșie închisă de pe filet pentru un gust mai fin. De obicei abundent.",
+   "care": "Adesea are limite generoase, dar unele ape stabilesc reguli acolo unde bassul alb se amestecă cu hibrizi sau cu bibanul dungat. Spinii dorsalei sunt ascuțiți.",
+   "baits": [
+    "Pește mic viu",
+    "Shad",
+    "Raci mici",
+    "Momeală tăiată"
+   ],
+   "lures": [
+    "Lingură mică",
+    "Spinner in-line",
+    "Grub pe cap de jig",
+    "Popper de suprafață",
+    "Blade bait"
+   ],
+   "lookAlikes": {
+    "stripedBass": "Bibanii dungați sunt mai lungi și mai zvelți, cu dungi marcate, continue, și două zone cu dinți pe limbă; bassul alb are una."
+   }
+  },
+  "zander": {
+   "name": "Șalău",
+   "summary": "Un mare prădător european, înrudit cu bibanul și cu șalăul american. Se hrănește pe lumină slabă datorită ochilor mari și este căutat pentru luptă și pentru carnea albă excelentă.",
+   "identify": "Corp lung, zvelt, spate gri-verzui, laterale argintii cu dungi verticale mai închise. Două dorsale separate, prima spinoasă, cu rânduri de pete întunecate. Ochi mari, sticloși. Dinți proeminenți, ca niște colți.",
+   "where": "Lacuri tulburi, râuri lente, canale și lacuri de acumulare. Stă lângă structuri de fund: praguri de adâncime, margini de canal, piloni de pod, diguri de port și obstacole. Se mută mai la mică adâncime pe lumină slabă și în apă tulbure.",
+   "when": "Depune icre primăvara, când apa ajunge la aproximativ 10-14 °C, iar masculii păzesc cuiburile. Cel mai bun de la sfârșitul verii până toamna și iarna. Se hrănește cel mai mult la amurg, la zori, noaptea și în zilele înnorate sau în apă tulbure.",
+   "tactics": "Săltați un shad moale pe fund cu ridicări scurte, păstrând contactul la coborâre. De pe barcă, jiguiți vertical peste margini. Peștii morți statici pe montaje ușoare merg la amurg, pentru că șalăul lasă momeala dacă simte rezistență.",
+   "eating": "Carne albă fermă excelentă, cu puține oase. Luați doar cât aveți nevoie și eliberați reproducătorii mari.",
+   "care": "Sunt frecvente perioadele de prohibiție primăvara și limitele de mărime în Europa continentală. În unele părți din Marea Britanie nu este nativ, iar regulile privind eliberarea sau mutarea lui diferă. Atenție la dinți și la spinii dorsalei.",
+   "baits": [
+    "Pești mici morți",
+    "Babușcă vie",
+    "Fâșie de pește",
+    "Vierme mare"
+   ],
+   "lures": [
+    "Shad moale pe cap de jig",
+    "Vierme drop shot",
+    "Crankbait subțire",
+    "Blade bait",
+    "Jig vertical"
+   ],
+   "lookAlikes": {
+    "walleye": "Șalăul american are vârf alb pe lobul inferior al cozii și o pată întunecată în spatele primei dorsale; șalăul european nu are niciuna.",
+    "europeanPerch": "Bibanul are corpul înalt, cu dungi întunecate marcate, înotătoare roșii de jos și nu are colți; șalăul este zvelt și are canini mari."
+   }
+  },
+  "tench": {
+   "name": "Lin",
+   "summary": "Un pește robust, verde-măsliniu, din ape stătătoare și lente din Europa, introdus și în Australia. Popular printre pescarii de pește de apă dulce pentru lupta puternică în locurile cu vegetație.",
+   "identify": "Corp gros, cu solzi minusculi sub un strat de mucus, de la măsliniu la verde-auriu. Ochi mic, portocaliu-roșcat. O mustață mică în fiecare colț al gurii. Înotătoare rotunjite, masculii având pelvienele mai mari.",
+   "where": "Lacuri cu vegetație, iazuri, balastiere și râuri lente cu fund moale. Se hrănește lângă nuferi, stufăriș și margini cu vegetație, de obicei pe fund. Bulele care ies în pete dese marchează adesea peștii care se hrănesc.",
+   "when": "Depune icre de la sfârșitul primăverii și vara, când apa depășește aproximativ 18 °C. Cel mai bun pescuit de la sfârșitul primăverii până la începutul toamnei. Se hrănește cel mai mult la zori și în primele ore de lumină. Devine letargic când apa se răcește.",
+   "tactics": "Greblați sau nădiți un loc lângă vegetație, apoi pescuiți cu plutitor așezat, cu porumb sau vierme. Un method feeder sau un feeder cu capăt deschis, cu nadă și larve, merge bine și deasupra unei zone curate.",
+   "eating": "Comestibil, dar adesea cu gust de mâl și rar păstrat. Cei mai mulți pescari eliberează repede toți linii.",
+   "care": "Multe ape au perioade de prohibiție pentru peștii de apă dulce sau reguli privind păstrarea și mutarea peștilor. Tratați cu grijă mucusul protector: mâini ude și o saltea moale.",
+   "baits": [
+    "Porumb dulce",
+    "Larve de muscă",
+    "Pupe de muscă",
+    "Vierme roșu",
+    "Fulgi de pâine",
+    "Pelete mici"
+   ],
+   "lures": [
+    "Nimfă mică cu plumb",
+    "Muscă cu larvă roșie",
+    "Muscă buzzer mică"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Caracuda este înaltă, bronz și fără mustăți; linul este verde-măsliniu, cu solzi minusculi, ochi roșii și două mustăți."
+   }
+  },
+  "roach": {
+   "name": "Babușcă",
+   "summary": "Unul dintre cei mai comuni pești de apă dulce din Europa. O specie argintie, de stol, care se hrănește tot anul și este de bază pentru pescarii de concurs și de plăcere.",
+   "identify": "Corp argintiu cu spate albastru-verzui, ochi roșu și înotătoare de jos de la portocalii la roșii. Începutul dorsalei se află exact deasupra bazei pelvienelor. Gura la nivelul botului sau ușor dedesubt.",
+   "where": "Lacuri, canale și râuri mai lente. Vara pe margini cu vegetație și peste pietriș, iarna în ape mai adânci și mai lente, precum porturi de agrement, cotituri și adâncituri. Adesea la mijlocul apei în apă limpede și lângă fund când e frig.",
+   "when": "Depune icre primăvara printre vegetație, când apa se încălzește la aproximativ 12 °C. Se hrănește tot anul și este una dintre cele mai bune specii de iarnă. Cel mai bună pe lumină slabă și în apă ușor colorată. Zilele limpezi și strălucitoare împing peștii mai adânc.",
+   "tactics": "Hrăniți constant cu un fir subțire de larve sau cânepă și pescuiți cu un plutitor ușor deasupra, ajustând adâncimea până vin mușcăturile. Pe râuri, lăsați un plutitor stick să coboare prin locul de pescuit cu viteza curentului.",
+   "eating": "Comestibilă, dar foarte osoasă, așa că rar este mâncată. Adesea folosită ca nadă vie sau moartă, acolo unde este permis.",
+   "care": "Perioadele de prohibiție pentru peștii de apă dulce se aplică pe multe râuri. Regulile privind folosirea babuștei ca nadă și mutarea peștilor între ape variază, așa că verificați înainte de a lua vreunul.",
+   "baits": [
+    "Larve de muscă",
+    "Pupe de muscă",
+    "Semințe de cânepă",
+    "Pâine în bile mici",
+    "Porumb dulce",
+    "Viermi sângerii"
+   ],
+   "lures": [
+    "Nimfă mică",
+    "Muscă umedă mică",
+    "Muscă uscată minusculă"
+   ],
+   "lookAlikes": {
+    "rudd": "Roșioara are gura orientată în sus, laterale aurii și dorsala așezată în spatele pelvienelor; babușca are ochiul roșu și dorsala deasupra pelvienelor.",
+    "commonBream": "Plăticile tinere sunt mai înalte și mai turtite, cu anala lungă și înotătoare șterse; babușca este mai rotundă, cu înotătoare roșii.",
+    "ide": "Văduvița are capul mai mic, cu solzi mai numeroși și mai fini, ochiul galben și anala ușor concavă."
+   }
+  },
+  "rudd": {
+   "name": "Roșioară",
+   "summary": "Un pește de apă dulce auriu, care se hrănește la suprafață, din ape stătătoare cu vegetație din Europa. Înotătoarele vii și dorința de a lua momeli aproape de suprafață îl fac o favorită a verii.",
+   "identify": "Corp înalt, bronz-auriu, cu înotătoare roșu aprins. Gură orientată în sus, potrivită pentru hrănirea la suprafață. Dorsala așezată clar în spatele liniei pelvienelor. Carenă ascuțită pe burtă între pelviene și anală.",
+   "where": "Lacuri puțin adânci cu vegetație, iazuri, canale de drenaj și râuri lente. Se hrănește aproape de suprafață de-a lungul stufărișului și nuferilor. Pe vreme caldă umblă în straturile de sus; pe vreme rece coboară lângă fund.",
+   "when": "Depune icre de la sfârșitul primăverii până la începutul verii, peste vegetație. Cel mai bună de la sfârșitul primăverii până la începutul toamnei, pe vreme caldă și calmă. Se hrănește cu insecte la suprafață seara. Mai liniștită iarna decât babușca.",
+   "tactics": "Nădiți cu pâine plutitoare sau larve aproape de stuf și pescuiți cu un plutitor ușor, reglat la mică adâncime, sau cu o momeală care se scufundă lent. O muscă uscată mică, pe o undiță ușoară de muscă, prinde vara peștii care umblă.",
+   "eating": "Osoasă și rar mâncată. Eliberați peștii cu grijă.",
+   "care": "Perioadele de prohibiție pentru peștii de apă dulce și regulile privind mutarea peștilor se aplică în multe ape.",
+   "baits": [
+    "Pâine plutitoare",
+    "Larve de muscă",
+    "Pupe de muscă",
+    "Porumb dulce",
+    "Insecte mici"
+   ],
+   "lures": [
+    "Muscă uscată mică",
+    "Nimfă mică",
+    "Muscă umedă mică",
+    "Spinner minuscul"
+   ],
+   "lookAlikes": {
+    "roach": "Babușca are gura dreaptă, ochiul roșu și dorsala exact deasupra pelvienelor; roșioara are gura orientată în sus și înotătoare mai roșii."
+   }
+  },
+  "chub": {
+   "name": "Clean",
+   "summary": "Un pește de râu european, îndrăzneț și rezistent, care mănâncă aproape orice. Cleanul se poate prinde tot anul și este o țintă clasică pe râurile mici.",
+   "identify": "Corp lung, rotund, cu cap lat și gură mare. Solzi mari cu margini întunecate, care dau un desen de plasă. Spate gri-verzui închis, laterale arămii. Dorsala gri, anala și pelvienele portocaliu-roșcate. Anala rotunjită, convexă.",
+   "where": "Râuri și pâraie, uneori lacuri. Stă sub copaci aplecați, lângă obstacole, maluri surpate, plute de resturi și piloni de pod. Vara stă pe porțiuni line mai rapide; iarna, în locuri lente și adânci, lângă ascunzători.",
+   "when": "Depune icre la sfârșitul primăverii, pe zone puțin adânci cu pietriș. Se hrănește tot anul, inclusiv în apă rece, când puțini alți pești se hrănesc. Amurgul și zilele înnorate sunt productive. Apa în creștere și colorată după ploaie este adesea excelentă.",
+   "tactics": "Pescuiți liber sau cu touch-legering un bumb mare de pâine sau pastă de brânză lângă un obstacol și țineți undița. Vara, aruncați un crankbait mic sau o muscă de suprafață sub copaci aplecați.",
+   "eating": "Osos, cu carne moale, și rar mâncat. Eliberați peștii.",
+   "care": "Râurile au adesea perioade de prohibiție primăvara pentru peștii de apă dulce. Cleanul este prudent, așa că stați jos și liniștit lângă mal.",
+   "baits": [
+    "Fulgi de pâine",
+    "Pastă de brânză",
+    "Vierme mare",
+    "Limacși",
+    "Larve de muscă",
+    "Conservă de carne"
+   ],
+   "lures": [
+    "Crankbait mic",
+    "Spinner in-line",
+    "Muscă de suprafață",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "ide": "Văduvița are capul mai mic, solzi mai mulți și mai mici și marginea anală concavă; cleanul are capul mare și anala convexă.",
+    "asp": "Avatul are o gură uriașă care ajunge sub ochi și falca inferioară ieșită în față; cleanul are capul mai rotund și mai bont."
+   }
+  },
+  "barbel": {
+   "name": "Mreană",
+   "summary": "Un pește puternic de râu european, care se hrănește pe fund, făcut pentru curent puternic. Faimos pentru fugile care fac mulineta să urle, este o țintă de top pentru pescarii de trofee din râuri.",
+   "identify": "Corp lung cu burta plată, spate și laterale de la bronz la maro-auriu. Gură inferioară cu buze groase și patru mustăți. Înotătoare de jos de la coral la portocaliu. Dorsală înaltă cu prima rază rigidă și zimțată.",
+   "where": "Râuri cu curent rapid până la mediu, cu fund de pietriș sau piatră. Stă sub câmpuri de vegetație, lângă obstacole, în canale mai adânci și la linia dintre apa rapidă și cea lentă. Se hrănește pe fund, adesea în curent puternic.",
+   "when": "Depune icre la sfârșitul primăverii, pe zone puțin adânci cu pietriș curat. Cel mai bună de vara până toamna. Se hrănește cel mai mult la amurg și în întuneric. O perioadă caldă sau apa în creștere și colorată pot activa peștii iarna.",
+   "tactics": "Nădiți un canal cu pietriș cu cânepă și pelete, apoi pescuiți cu un feeder greu sau cu plumb și un pelet pe fir de păr. Țineți unealta ferm, pentru că mușcătura vine de obicei ca o tragere bruscă.",
+   "eating": "Icrele de mreană sunt toxice și nu trebuie mâncate niciodată. Peștele este osos și aproape întotdeauna eliberat.",
+   "care": "Eliberați mreana după o revenire completă, cu fața spre curent, pentru că obosește după o luptă lungă. Perioadele de prohibiție pe râuri sunt frecvente.",
+   "baits": [
+    "Pelete de halibut",
+    "Boilies",
+    "Conservă de carne",
+    "Semințe de cânepă",
+    "Larve de muscă",
+    "Vierme mare"
+   ],
+   "lures": [
+    "Nimfă grea",
+    "Jig mic",
+    "Plastic moale mic"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Crapul are corpul înalt, cu o dorsală lungă de-a lungul spatelui; mreana este zveltă, cu burta plată și dorsala scurtă."
+   }
+  },
+  "ide": {
+   "name": "Văduviță",
+   "summary": "Un pește de stol din familia crapilor, întâlnit în râurile și lacurile mari din Europa. Crescut și ca orfă aurie. Prinde momeli, năluci și muște.",
+   "identify": "Corp îndesat, de la argintiu la arămiu, cu spatele mai închis. Cap mic în comparație cu cel al cleanului. Înotătoare de la roz la roșcate. Ochi gălbui. Marginea anală ușor concavă. Solzi mai mici decât ai cleanului.",
+   "where": "Râuri mari de câmpie, brațe moarte, canale și lacuri, de asemenea părți salmastre ale Mării Baltice. Stă lângă vegetație, poduri și schimbări de adâncime, adesea la mijlocul apei. Urcă în amonte pe pietriș primăvara.",
+   "when": "Depune icre devreme primăvara, pe pietriș sau vegetație inundată, adesea când apa este încă rece. Se hrănește din primăvară până toamna, adesea aproape de suprafață, cu insecte. Seara este de obicei cel mai bună.",
+   "tactics": "Pescuiți cu plutitor, cu larve sau vierme, deasupra unei nade răspândite, în apă liniștită. Vara, aruncați spinnere mici sau muște uscate peștilor care ies la suprafață.",
+   "eating": "Comestibilă, dar osoasă. De obicei eliberată.",
+   "care": "Perioadele de prohibiție de primăvară se aplică în multe regiuni. Regulile privind mutarea peștilor se aplică, mai ales pentru orfa aurie ornamentală în unele țări.",
+   "baits": [
+    "Larve de muscă",
+    "Pupe de muscă",
+    "Pâine",
+    "Viermi",
+    "Porumb dulce"
+   ],
+   "lures": [
+    "Spinner mic",
+    "Lingură mică",
+    "Nimfă",
+    "Muscă uscată"
+   ],
+   "lookAlikes": {
+    "chub": "Cleanul are capul lat, solzi mai mari și anala convexă; văduvița are capul mai mic și anala ușor concavă.",
+    "roach": "Babușca are ochiul roșu, corpul mai mic și mai înalt și solzi mai mari; văduvița are ochiul galben și corpul mai lung."
+   }
+  },
+  "asp": {
+   "name": "Avat",
+   "summary": "Un membru rapid și răpitor al familiei crapilor din Europa centrală și de est. Vânează pești mici la suprafață și este o țintă captivantă pentru năluci în râuri mari.",
+   "identify": "Corp lung, aerodinamic, argintiu, cu spatele închis. Gură foarte mare, care ajunge sub ochi, cu falca inferioară ieșită în față, care intră într-o adâncitură a celei superioare. Fără dinți în fălci. Dorsală și coadă gri.",
+   "where": "Râuri mari, lacuri de acumulare și lacuri cu apă deschisă. Vânează lângă stăvilare, capete de epiuri, guri de râu și linii de curent. Urmărește adesea pești mici la suprafață, lăsând stropi vizibili.",
+   "when": "Depune icre devreme primăvara, pe pietriș în curent. Cel mai bun de la sfârșitul primăverii până toamna. Hrănirea la suprafață este cea mai puternică la zori și la amurg și în zilele calde de vară. Mai liniștit iarna, hrănindu-se mai adânc.",
+   "tactics": "Urmăriți atacurile la suprafață, apoi aruncați mult dincolo de ele o nălucă subțire și grea și recuperați repede. Lângă stăvilare, aruncați peste curent și recuperați repede, aproape de suprafață.",
+   "eating": "Comestibil, dar cu multe oase fine. În mare parte eliberat.",
+   "care": "Protejat sau cu perioade de prohibiție în unele părți ale arealului. Verificați regulile locale.",
+   "baits": [
+    "Pești mici de nadă",
+    "Obleț",
+    "Insecte mari"
+   ],
+   "lures": [
+    "Jig de aruncare",
+    "Lingură subțire",
+    "Stickbait de suprafață",
+    "Pencil popper",
+    "Plug mic tip minnow",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "chub": "Cleanul are capul rotund și bont și gura mai mică; avatul are gura lungă și lată și falca inferioară ieșită în față.",
+    "ide": "Văduvița are gura mică și corpul mai înalt; avatul este zvelt, cu gura care ajunge până spre ochi."
+   }
+  },
+  "welsCatfish": {
+   "name": "Somn",
+   "summary": "Cel mai mare pește de apă dulce din Europa, un somn uriaș din râuri și lacuri mari. Căutat de pescarii specializați pentru mărime și forță.",
+   "identify": "Corp lung, fără solzi, cu cap lat și plat și gură foarte largă. Două mustăți lungi pe falca superioară și patru scurte sub bărbie. Dorsală minusculă și o anală foarte lungă, care ajunge până la coadă. Culoare închisă, marmorată.",
+   "where": "Râuri mari și lente, lacuri adânci și lacuri de acumulare. Stă în gropi adânci, sub maluri surpate, lângă copaci căzuți și în zone cu obstacole. Se mută noaptea în zone de hrănire mai puțin adânci.",
+   "when": "Depune icre de la sfârșitul primăverii până la începutul verii, când apa ajunge la aproximativ 20 °C. Cel mai activ de la sfârșitul primăverii până toamna, în apă caldă. Se hrănește mai ales noaptea și pe lumină slabă. Inactiv în apa rece de iarnă.",
+   "tactics": "Pescuiți cu o momeală vie sau moartă sub plutitor sau pe un montaj puternic de fund, lângă obstacole, noaptea. De pe barcă, folosiți un clonk pentru a chema peștii și prezentați o momeală pe un montaj vertical.",
+   "eating": "Peștii mici sunt buni la gust. Peștii mari pot avea niveluri mai mari de contaminanți, așa că eliberați-i.",
+   "care": "Introdus în unele țări, iar regulile privind mutarea sau păstrarea lui variază. Folosiți unelte puternice și manevrați cu grijă peștii mari, pe o saltea udă sau în apă.",
+   "baits": [
+    "Pești vii",
+    "Calmar",
+    "Mănunchi de viermi",
+    "Lipitori",
+    "Pelete de halibut"
+   ],
+   "lures": [
+    "Shad moale mare",
+    "Spinnerbait mare",
+    "Wobbler mare",
+    "Crankbait lipless"
+   ],
+   "lookAlikes": {
+    "burbot": "Mihalțul are o mustață pe bărbie, două dorsale și culoare maro-deschis marmorată; somnul are șase mustăți și o dorsală minusculă."
+   }
+  },
+  "grayling": {
+   "name": "Lipan",
+   "summary": "Un pește zvelt, argintiu, din râuri europene reci și curate, cu o dorsală mare ca o pânză. Popular printre pescarii cu muscă, mai ales toamna și iarna.",
+   "identify": "Corp gri-argintiu cu pete negre răzlețe. Dorsală foarte mare, cu marcaje roșii și violete, mai mare la masculi. Gură mică, pupile în formă de pară. Are o mică înotătoare adipoasă ca păstrăvii.",
+   "where": "Râuri reci cu curent rapid până la mediu, cu fund de pietriș. Stă în stoluri pe porțiuni line, canale mai adânci și la capătul bulboanelor, de obicei aproape de fund. Apa curată și bine oxigenată este esențială.",
+   "when": "Depune icre primăvara pe pietriș. Cel mai bun de la sfârșitul verii până iarna, când lipanul se hrănește bine în apă rece. Mijlocul zilei este adesea cel mai bun iarna. Foarte sensibil la apa caldă și la poluare.",
+   "tactics": "Pescuiți nimfe mici, cu plumb, aproape de fund, cu fir scurt, în stil ceh sau euro, prin canale și porțiuni line. Lăsarea larvelor să coboare cu un plutitor stick funcționează și ea.",
+   "eating": "Carne delicată, despre care se spune că miroase a cimbru. Cel mai bun consumat proaspăt, dar mulți pescari eliberează toți lipanii.",
+   "care": "Protejat sau doar cu eliberare pe multe râuri. Manevrați blând și eliberați repede, pentru că lipanul este sensibil la stres.",
+   "baits": [
+    "Larve de muscă",
+    "Vierme roșu",
+    "Larve de tricopter",
+    "Porumb dulce"
+   ],
+   "lures": [
+    "Nimfă mică",
+    "Muscă uscată",
+    "Montaj pentru euro nymphing",
+    "Spinner mic"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Păstrăvul indigen are pete roșii și dorsala mică; lipanul are o dorsală înaltă, ca o pânză, și gura mică."
+   }
+  },
+  "atlanticSalmon": {
+   "name": "Somon atlantic",
+   "summary": "Somonul din Atlanticul de Nord, născut în râuri și care se maturizează în mare înainte de a se întoarce pentru a depune icre. O țintă tradițională a pescuitului cu muscă în Europa și în nord-estul Americii de Nord.",
+   "identify": "Corp argintiu cu spate închis și pete mici negre în formă de x, puține sub linia laterală. Pedunculul caudal subțire și coada ușor bifurcată. Falca superioară se termină sub ochi. Masculii în reproducere devin bronz și roșii, cu maxilarul în cârlig.",
+   "where": "Râuri, pe drumul spre zonele de reproducere. Stă în bulboane și pe porțiuni line, la capătul bulboanelor, deasupra și sub repezișuri și lângă bolovani. Se mișcă pe apă în creștere și se odihnește în bulboane mai adânci când râurile sunt scăzute.",
+   "when": "Urcă în râuri din primăvară până toamna, în funcție de râu, și depune icre la sfârșitul toamnei și iarna. Peștii proaspeți, după ploaie și pe apă în creștere, sunt cei mai predispuși să muște. Lumina slabă și apa rece ajută.",
+   "tactics": "Lăsați o muscă umedă sau un tube fly să traverseze în diagonală bulboana, lăsând-o să vină încet. Faceți un pas după fiecare aruncare pentru a acoperi toată apa. Pescuitul cu spinning funcționează unde este permis.",
+   "eating": "Carne excelentă, dar somonii sălbatici sunt în mare parte eliberați. Somonul de crescătorie este cel pe care îl cumpărați de obicei.",
+   "care": "Stocurile sălbatice sunt în declin în multe regiuni, iar eliberarea obligatorie, regulile doar cu muscă și sezoanele sunt frecvente. Multe ape necesită licență și permis pentru sector.",
+   "baits": [
+    "Creveți mari",
+    "Creveți",
+    "Vierme"
+   ],
+   "lures": [
+    "Muscă umedă",
+    "Tube fly",
+    "Lingură",
+    "Spinner",
+    "Plug"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Păstrăvul de mare are coada dreaptă, pedunculul mai gros și falca care trece de ochi; somonul are coada bifurcată și pedunculul subțire.",
+    "brownTrout": "Păstrăvul indigen este maro-auriu cu pete roșii și multe pete sub linia laterală; somonul este argintiu, cu puține."
+   }
+  },
+  "arcticChar": {
+   "name": "Păstrăv arctic",
+   "summary": "Un păstrăv de lac de apă rece din lacuri și râuri nordice și cel mai nordic pește de apă dulce. Există forme rezidente și marine. Colorat, mai ales la reproducere.",
+   "identify": "Corp zvelt, spate închis, laterale de la argintii la portocalii, cu pete roz deschis, roșii sau crem. Burta de la portocalie la roșie la peștii în reproducere. Înotătoare de jos cu marginea din față albă. Coadă ușor bifurcată.",
+   "where": "Lacuri adânci, reci și limpezi, adesea în apă adâncă vara; de asemenea pâraie de munte, râuri nordice și coaste. Aproape de mal la topirea gheții și toamna, pe pietriș. Formele marine se adună lângă gurile râurilor.",
+   "when": "Depune icre toamna pe fund de pietriș sau piatră în lacuri și râuri. Cel mai bun la începutul verii lângă mal și la copcă, iarna. Lumina slabă este cea mai bună în lacurile limpezi.",
+   "tactics": "La copcă, lucrați o lingură mică sau un jig cu o larvă aproape de fund. În apă deschisă, pescuiți în trolling sau aruncați linguri mici la începutul verii de-a lungul malurilor și intrărilor de apă.",
+   "eating": "Carne roz excelentă. Păstrați doar câțiva unde este permis.",
+   "care": "Populațiile izolate sunt vulnerabile și protejate în unele zone. Sezoanele și limitele variază mult. Peștii aduși din apă adâncă necesită eliberare rapidă.",
+   "baits": [
+    "Vierme",
+    "Larvă de muscă",
+    "Fâșie de pește mic",
+    "Creveți"
+   ],
+   "lures": [
+    "Lingură mică",
+    "Jig mic",
+    "Spinner",
+    "Nimfă",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Păstrăvul fântânel are marcaje de vierme pe spate și pe dorsală; păstrăvul arctic nu are aceste marcaje.",
+    "lakeTrout": "Păstrăvul de lac are coada puternic bifurcată și doar pete deschise; păstrăvul arctic are furca mai mică și pete roșii sau roz.",
+    "brownTrout": "Păstrăvul indigen are pete negre; păstrăvul arctic are doar pete deschise, niciuna neagră."
+   }
+  },
+  "burbot": {
+   "name": "Mihalț",
+   "summary": "Singurul reprezentant de apă dulce al familiei codului. Un pește de apă rece, care trăiește pe fund, întâlnit în lacuri și râuri nordice, prins mai ales la copcă, iarna.",
+   "identify": "Corp lung, ca de țipar, marmorat galben-maroniu cu marcaje închise. O mustață proeminentă sub bărbie. Două dorsale, a doua foarte lungă, și o anală lungă. Solzi mici și piele alunecoasă.",
+   "where": "Lacuri și râuri adânci și reci, cu fund stâncos sau moale. Iarna se mută la mică adâncime pentru a depune icre pe pietriș și nisip. Vara merge adânc, sub pietre și în apă rece.",
+   "when": "Depune icre la mijlocul iernii, adesea sub gheață. Cel mai bun de la sfârșitul toamnei până la începutul primăverii. Se hrănește mai ales noaptea, aproape de fund. Inactiv în apa caldă de vară.",
+   "tactics": "Pescuiți pe fund cu o momeală moartă sau un jig luminos cu un bumb de pește, noaptea, la copcă sau de pe mal. Așezați momelile peste nisip sau pietriș, lângă pante stâncoase.",
+   "eating": "Carne albă, fermă, foarte bună. Ficatul se mănâncă în unele țări. Jupuiți-l înainte de gătit.",
+   "care": "Dispărut în unele părți ale arealului, inclusiv în Marea Britanie, și protejat în unele zone. Verificați regulile locale.",
+   "baits": [
+    "Pește mic mort",
+    "Fâșie de pește",
+    "Vierme mare",
+    "Șprot"
+   ],
+   "lures": [
+    "Jig luminos",
+    "Lingură de jigging",
+    "Lingură cu zornăitoare"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Somnul are șase mustăți și o dorsală minusculă; mihalțul are o mustață pe bărbie și două dorsale."
+   }
+  },
+  "murrayCod": {
+   "name": "Murray cod",
+   "summary": "Cel mai mare pește de apă dulce din Australia, nativ în bazinul Murray-Darling. Un prădător longeviv, puternic, și o țintă emblematică pentru pescarii cu năluci.",
+   "identify": "Corp gros, marmorat de la verde la verde-gălbui, cu pete mai închise și burta crem. Cap mare și lat, cu gura largă. Coadă și înotătoare rotunjite. Înotătoarele au adesea margini albe.",
+   "where": "Râuri, brațe moarte și lacuri de acumulare din bazinul Murray-Darling. Stă lângă obstacole precum copaci căzuți, bancuri de piatră și maluri surpate. Adesea în gropi mai adânci, pândind prada din ascunzătoare.",
+   "when": "Depune icre de la primăvară până la începutul verii (emisfera sudică, aproximativ din octombrie până în decembrie). Cel mai bun pescuit de la sfârșitul verii până la începutul iernii. Activ la zori, la amurg, noaptea și când râurile cresc.",
+   "tactics": "Aruncați spinnerbait-uri sau crankbait-uri care coboară adânc, chiar lângă obstacole, și recuperați aproape de structură. Năluci de suprafață noaptea peste obstacole pot atrage pești mari.",
+   "eating": "Bun la gust, dar peștii mari este mai bine să fie eliberați, pentru că sunt reproducători de prim rang.",
+   "care": "O perioadă de prohibiție primăvara și limite pe intervale de mărime se aplică în mare parte din areal. Peștii nativi sunt gestionați strict. Manevrați cu grijă peștii mari.",
+   "baits": [
+    "Yabbies",
+    "Creveți",
+    "Larve bardi",
+    "Viermi"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Crankbait care coboară adânc",
+    "Nălucă de suprafață",
+    "Swimbait mare",
+    "Chatterbait"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenPerch": {
+   "name": "Biban auriu",
+   "summary": "Un pește de apă dulce nativ din Australia, cunoscut și ca yellowbelly sau callop. Întâlnit în râuri și lacuri din interior și repopulat în lacuri de acumulare.",
+   "identify": "Corp înalt, comprimat, spate de la verde-măsliniu la bronz, cu burta galbenă. Cap mic, cu profilul frunții concav. Coadă rotunjită. Partea din față a dorsalei este spinoasă.",
+   "where": "Râuri, lacuri și lacuri de acumulare din interior, din bazinul Murray-Darling și mai departe. Stă lângă obstacole, bancuri de piatră și lemn în lacurile de acumulare. Se mișcă de-a lungul malurilor și în ape mici când e cald.",
+   "when": "Depune icre primăvara și vara (emisfera sudică), după creșteri ale râurilor. Cel mai bun din primăvară până toamna, în apă mai caldă. Se hrănește ziua și noaptea, mai ales după ploaie.",
+   "tactics": "Aruncați crankbait-uri mici sau spinnerbait-uri lângă lemn și recuperați lent. În lacurile de acumulare, pescuiți în trolling cu diver-uri mici de adâncime de-a lungul marginilor lemnului scufundat.",
+   "eating": "Carne albă, fermă, bună. Păstrați doar peștii de mărime legală.",
+   "care": "Limitele de mărime și de captură se aplică în multe zone. Lacurile de acumulare repopulate pot avea reguli proprii.",
+   "baits": [
+    "Yabbies",
+    "Creveți",
+    "Viermi",
+    "Larve bardi"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Crankbait mic",
+    "Plastic moale",
+    "Crankbait lipless"
+   ],
+   "lookAlikes": {
+    "australianBass": "Bassul australian este mai zvelt, argintiu-bronz, cu profilul capului drept; bibanul auriu are fruntea concavă și burta galbenă."
+   }
+  },
+  "australianBass": {
+   "name": "Biban australian",
+   "summary": "Un pește nativ din Australia, din râurile și estuarele coastei de est, adesea numit doar bass. Cunoscut pentru luptele puternice și pentru că prinde năluci și muște.",
+   "identify": "Corp de la argintiu-bronz la maro închis, înalt și comprimat lateral. Ochi mari și frunte dreaptă. Două dorsale unite la bază, prima spinoasă. Coadă bifurcată.",
+   "where": "Râuri costiere, estuare și lacuri de acumulare din estul Australiei. Stă lângă obstacole, maluri surpate și copaci aplecați. Se mută iarna în estuare pentru a depune icre.",
+   "when": "Depune icre iarna în estuare (emisfera sudică, în jur de iunie-august). Cel mai bun din primăvară până toamna, în râuri și lacuri de acumulare. Amurgul și zorii sunt cele mai productive.",
+   "tactics": "Aruncați năluci de suprafață lângă copacii aplecați, la amurg. În lacurile de acumulare, pescuiți crankbait-uri de adâncime sau plastice moi în jurul lemnului și al capurilor.",
+   "eating": "Comestibil, dar în mare parte eliberat. Mai bun pentru sport decât pentru masă.",
+   "care": "În unele zone se aplică închideri sezoniere în estuare în timpul reproducerii de iarnă. Eliberați peștii cu grijă.",
+   "baits": [
+    "Creveți",
+    "Greieri",
+    "Viermi",
+    "Pești mici"
+   ],
+   "lures": [
+    "Nălucă de suprafață",
+    "Spinnerbait",
+    "Crankbait mic",
+    "Plastic moale",
+    "Muscă"
+   ],
+   "lookAlikes": {
+    "goldenPerch": "Bibanul auriu are fruntea concavă și burta galbenă; bassul australian are fruntea dreaptă și corpul argintiu-bronz."
+   }
+  },
+  "barramundi": {
+   "name": "Barramundi",
+   "summary": "Un prădător mare și puternic din râurile și estuarele din nordul Australiei. Cunoscut pentru luptele cu salturi și pentru calitatea excelentă la masă.",
+   "identify": "Corp alungit, argintiu, cu spatele închis. Gură mare, care ajunge dincolo de ochi. Două dorsale, prima spinoasă. Coadă rotunjită. Profil al capului concav. Ochi cu strălucire roșu-portocalie în anumită lumină.",
+   "where": "Râuri tropicale, estuare, mangrove și ape de coastă din nordul Australiei. Stă lângă obstacole, bancuri de piatră, guri de pârâu, canale de drenaj și ieșiri din zone inundabile. Urcă în amonte în timpul viiturilor din sezonul ploios.",
+   "when": "Depune icre în estuare și la gurile râurilor în jurul sezonului ploios (emisfera sudică, aproximativ din octombrie până în februarie). Cel mai bun înainte de ploi și la scurgerea de după ele. Se hrănește intens la maree, la zori și la amurg.",
+   "tactics": "Aruncați năluci tip minnow cu corp rigid sau plastice moi în obstacole și canale de drenaj, la reflux. Pescuiți în trolling cu diver-uri de adâncime de-a lungul bancurilor de piatră și marginilor obstacolelor în râuri.",
+   "eating": "Carne albă excelentă. Păstrați doar peștii de mărime legală și eliberați femelele mari, reproducătoare.",
+   "care": "Perioade de prohibiție în jurul reproducerii se aplică în unele părți din nordul Australiei, plus limite de mărime și de captură. Opercula este ascuțită, așa că manevrați cu grijă.",
+   "baits": [
+    "Chefal viu",
+    "Creveți mari vii",
+    "Cherabin",
+    "Fâșie de pește"
+   ],
+   "lures": [
+    "Minnow cu corp rigid",
+    "Plastic moale paddle tail",
+    "Walker de suprafață",
+    "Muscă",
+    "Nălucă vibrantă"
+   ],
+   "lookAlikes": {}
+  },
+  "pollack": {
+   "name": "Polac",
+   "summary": "Un pește din familia codului, de la bronz la măsliniu, întâlnit pe fund stâncos și epave în Atlanticul de Est. Pescarii apreciază primul său plonjon puternic pe unelte ușoare cu năluci.",
+   "identify": "Corp aerodinamic, spate de la măsliniu la bronz, burta deschisă. Trei dorsale, două anale. Falca inferioară iese clar în față față de cea superioară și nu are mustață pe bărbie. Linia laterală închisă urcă în curbă peste pectorală.",
+   "where": "Păduri de alge, capuri stâncoase, recife și diguri de port, de pe mal; peștii mai mari pe epave și piscuri în larg. Stă aproape de structuri și se ridică de pe ele pentru a se hrăni, mai ales în curentul mareei.",
+   "when": "Aproape de țărm de la sfârșitul primăverii până toamna, cu pești mai mari pe epave iarna și la începutul primăverii, când depun icre. Cel mai bun la zori, la amurg și până se întunecă, de pe stânci; soarele puternic de la prânz împinge peștii mai adânc.",
+   "tactics": "De pe stânci, aruncați un plastic moale antiînțepenire și recuperați lent peste alge, la amurg. Peste epave, coborâți un shad până la fund și recuperați constant în sus; când lovește, continuați să recuperați și împiedicați peștele să se scufunde înapoi în ascunzătoare.",
+   "eating": "Pește alb bun, puțin mai moale decât codul. Sângerați și răciți repede și consumați proaspăt.",
+   "care": "Stocurile locale sunt epuizate pe alocuri și mărimile minime sunt frecvente. Peștii de pe epave adânci adesea nu pot fi eliberați cu succes, așa că luați doar cât aveți nevoie.",
+   "baits": [
+    "Pește-lance (sandeel) viu sau mort",
+    "Viermi de mare (ragworm)",
+    "Fâșie de macrou",
+    "Creveți",
+    "Pouting viu sau pește mic"
+   ],
+   "lures": [
+    "Pește-lance din plastic moale",
+    "Shad moale antiînțepenire",
+    "Jig metalic",
+    "Plug care merge la mică adâncime",
+    "Stickbait care se scufundă"
+   ],
+   "lookAlikes": {
+    "saithe": "Linia laterală închisă a polacului curbează peste pectorală; polacul negru are linie dreaptă și deschisă și spatele mai închis și mai verzui.",
+    "whiting": "Merlanul are o pată întunecată la baza pectoralei și falca superioară care o depășește pe cea inferioară; la polac falca inferioară iese în față."
+   }
+  },
+  "saithe": {
+   "name": "Polac negru",
+   "summary": "O rudă închisă la culoare și rapidă a codului din Atlanticul de Nord, numită coley în Marea Britanie și pollock în America de Nord. Stolurile atacă puternic năluci și momeli peste epave și coastele stâncoase nordice.",
+   "identify": "Corp în formă de torpilă, spate de la verde închis la aproape negru, laterale gri-argintii, burta deschisă. Trei dorsale. Linie laterală dreaptă și deschisă. Falca inferioară ceva mai lungă decât cea superioară, mustața de pe bărbie minusculă sau absentă. Coadă ușor bifurcată.",
+   "where": "Peștii tineri în jurul porturilor, ponton și maluri stâncoase; adulții peste epave, recife și praguri abrupte în larg, adesea la mijlocul apei și nu pe fund. Comun de-a lungul Norvegiei, Scoției, Islandei și Noii Anglii.",
+   "when": "Depune icre în ape adânci, la sfârșitul iernii și la începutul primăverii. Pescuitul aproape de țărm este cel mai bun din vară până toamna; stolurile se hrănesc pe tot parcursul zilei, iar lângă mal activitatea atinge vârful la zori, la amurg și la curent de maree.",
+   "tactics": "Peste epave sau praguri, coborâți un pirk sau un shad până la fund și recuperați repede prin coloana de apă, pentru că polacul negru stă adesea mult deasupra structurii. De pe malurile nordice, aruncați jig-uri metalice contra mareei, la amurg.",
+   "eating": "Bun la gust, cu carne ușor cenușie, care devine albă la gătit. Sângerați și răciți repede; foarte potrivit pentru chiftele de pește și fileuri prăjite.",
+   "care": "Regulile privind mărimea și captura variază în funcție de țară și zonă, așa că verificați înainte de a păstra pești.",
+   "baits": [
+    "Fâșie de macrou",
+    "Hering",
+    "Pește-lance (sandeel)",
+    "Calmar",
+    "Viermi de mare (ragworm)"
+   ],
+   "lures": [
+    "Pirk",
+    "Shad din plastic moale",
+    "Pene sau montaje cu creveți",
+    "Jig metalic",
+    "Lingură"
+   ],
+   "lookAlikes": {
+    "pollack": "Polacul negru are linia laterală dreaptă și deschisă; la polac linia închisă curbează peste pectorală, iar spatele este bronz.",
+    "atlanticCod": "Codul este marmorat, cu o mustață evidentă pe bărbie și o linie laterală deschisă, arcuită; polacul negru este uniform și închis, cu mustața minusculă sau absentă."
+   }
+  },
+  "plaice": {
+   "name": "Cambulă aurie",
+   "summary": "Un pește plat cu ochii pe partea dreaptă, de pe fundurile nisipoase și cu pietriș din Europa, ușor de recunoscut după petele portocalii. Popular printre pescarii de pe barcă și de pe plajă pentru calitatea cărnii.",
+   "identify": "Corp plat, oval, culcat pe partea stângă, cu ambii ochi pe partea dreaptă. Partea de sus maro, cu pete portocalii până la roșii vii, partea de jos albă. Piele netedă, un rând de 4-7 noduri osoase în spatele ochilor, gură mică.",
+   "where": "Nisip, pietriș fin și bancuri de midii, din golfuri puțin adânci până la aproximativ 50 m. Adesea găsit de-a lungul bancurilor și creastelor de nisip unde mareea spală hrana, și în jurul bancurilor de moluște primăvara.",
+   "when": "Depune icre în larg iarna și la începutul primăverii. Se mută aproape de țărm pentru a se hrăni din primăvară până toamna, adesea slab după reproducere și în cea mai bună formă de la mijlocul verii. Se hrănește mai ales ziua, la maree în mișcare.",
+   "tactics": "Pescuiți în derivă sau ancorat peste nisip, cu un lider lung, adăugând mărgele colorate sau o lingură deasupra unui cârlig cu momeală. Lăsați plumbul să sară încet pe fund și dați mușcăturilor timp înainte de a trage în pește.",
+   "eating": "Carne albă dulce, excelentă. Consumați proaspăt; fileți ambele părți sau gătiți întreagă, pe os.",
+   "care": "Mărimile minime de debarcare se aplică în multe zone. Eliberați repede peștii mici și umeziți-vă mâinile înainte de a-i atinge.",
+   "baits": [
+    "Viermi de mare (ragworm)",
+    "Vierme de nisip (lugworm)",
+    "Crab năpârlit",
+    "Midii",
+    "Cuțit de mare",
+    "Fâșie de calmar"
+   ],
+   "lures": [
+    "Lingură pentru pește plat în fața momelii",
+    "Mărgele colorate și paiete",
+    "Spinner mic cu momeală"
+   ],
+   "lookAlikes": {
+    "flounder": "Cambula are piele aspră și ghimpoasă la baza înotătoarelor și pe linia laterală și pete șterse; cambula aurie este netedă, cu pete portocalii vii."
+   }
+  },
+  "giltheadBream": {
+   "name": "Doradă",
+   "summary": "O doradă cu corp înalt din Marea Mediterană și Atlanticul de Est, care se răspândește acum spre nord, până în Marea Britanie. Se luptă puternic și este unul dintre cei mai apreciați pești pentru masă.",
+   "identify": "Corp înalt, oval, gri-argintiu, cu o bandă aurie între ochi și o pată întunecată în partea de sus a operculei. Linii întunecate subțiri pe laterale. Cap abrupt, fălci puternice cu dinți ca niște molari, o singură dorsală spinoasă.",
+   "where": "Estuare, lagune, porturi și golfuri adăpostite, peste nisip, mâl și stânci acoperite cu midii, de obicei de la 1 la 30 m. Îi place apa caldă și mică; în perioadele reci se mută în ape mai adânci.",
+   "when": "În Mediterana depune icre în ape mai adânci, de la sfârșitul toamnei până iarna. Cel mai bun pescuit este de la sfârșitul primăverii până toamna, cu apa caldă, cu vârfuri la zori, la amurg și la flux, peste bancuri de moluște.",
+   "tactics": "Lăsați pe fund o momeală de crab sau midie pe un cârlig puternic, cu tijă scurtă, peste bancuri de midii și așteptați; peștele adesea mestecă momeala înainte de a o lua ferm. Trageți în pește doar când undița este trasă constant în jos.",
+   "eating": "Carne albă, fermă, excelentă, adesea la grătar sau coaptă întreagă. Curățați bine de solzi.",
+   "care": "Fălcile puternice pot zdrobi cârligele ușoare și momelile de moluște. Mărimile minime se aplică în multe țări; eliberați peștii mari când puteți.",
+   "baits": [
+    "Crab cu carapace tare sau năpârlit",
+    "Midii",
+    "Cuțit de mare",
+    "Viermi de mare (ragworm)",
+    "Creveți sau creveți mari"
+   ],
+   "lures": [
+    "Imitație mică de crab din plastic moale",
+    "Creveți mici din plastic moale",
+    "Cap de jig ușor cu grub"
+   ],
+   "lookAlikes": {}
+  },
+  "garfish": {
+   "name": "Țipar de mare",
+   "summary": "Un pește subțire, cu cioc, care stă la suprafață și vine aproape de țărm vara, adesea odată cu macroul. Sare și aleargă pe coadă pe unelte ușoare și este o captură comună de pe ponton și stânci.",
+   "identify": "Corp foarte lung și subțire, cu un cioc lung format din fălci înguste, pline de dinți mici și ascuțiți. Spate verde-albăstrui, laterale și burtă argintii strălucitoare. Dorsala și anala așezate departe în spate, lângă coada bifurcată. Oasele sunt verzi.",
+   "where": "Aproape de suprafață, de-a lungul malurilor stâncoase, pontoanelor, intrărilor în port și plajelor deschise, și în jurul algelor plutitoare. Urmărește bancurile de pești mici în apă limpede, peste recife și nisip.",
+   "when": "În nordul Europei țiparul de mare vine aproape de țărm la sfârșitul primăverii, depune icre pe vegetație la începutul verii și rămâne până toamna. Se hrănește ziua, aproape de suprafață, și este cel mai activ în apă caldă, calmă și limpede.",
+   "tactics": "Pescuiți cu plutitor o fâșie subțire de macrou la 1-2 m sub suprafață și lăsați plutitorul să plece înainte de a trage în pește, pentru că ciocul osos este greu de prins. Spinningul ușor cu linguri mici funcționează și el bine.",
+   "eating": "Bun la gust. Oasele verzi sunt inofensive și sunt verzi dintr-un pigment natural.",
+   "care": "Dinții mici de pe cioc pot zgâria degetele. Scoateți repede cârligul și eliberați blând, dacă îl eliberați.",
+   "baits": [
+    "Fâșie subțire de macrou",
+    "Pește-lance (sandeel)",
+    "Fâșie de pește mic",
+    "Viermi de mare (ragworm)"
+   ],
+   "lures": [
+    "Spinner mic",
+    "Lingură metalică subțire",
+    "Nălucă mică de suprafață",
+    "Muscă streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "ballanWrasse": {
+   "name": "Labru ballan",
+   "summary": "Cel mai mare labru comun de pe coastele stâncoase europene. Cu buze groase și puternic, se scufundă direct înapoi în alge când este prins, ceea ce îl face o favorită a pescarilor cu năluci ușoare și cu plutitor.",
+   "identify": "Corp gros, înalt, cu solzi mari și buze mari, cauciucate. Culoarea variază: verde, maro sau roșcat, marmorat cu pete deschise. Dorsală lungă, unică, cu spini ascuțiți în față. Coadă rotunjită.",
+   "where": "Recife stâncoase, păduri de alge, goluri și diguri de port, de la linia țărmului până la aproximativ 20 m. Stă lipit de piatră și vegetație, adesea la câțiva metri de ascunzătoare.",
+   "when": "Cel mai activ de la sfârșitul primăverii până toamna, când apa se încălzește; iarna se mută mai adânc. Construiește cuiburi din alge și depune icre la sfârșitul primăverii și la începutul verii. Se hrănește doar ziua și se odihnește printre stânci noaptea.",
+   "tactics": "Pescuiți cu o momeală de crab sau vierme lângă stânci, sub plutitor sau pe un montaj ușor de fund, sau lucrați un plastic moale antiînțepenire încet prin alge. La mușcătură, țineți ferm și împiedicați peștele să se scufunde înapoi în ascunzătoare.",
+   "eating": "Comestibil, dar osos și moale; cei mai mulți pescari îl eliberează.",
+   "care": "Cu creștere lentă și longeviv, așa că cei mai mulți pescari îl eliberează. Atenție la spinii ascuțiți ai dorsalei. În unele zone se aplică mărimi minime.",
+   "baits": [
+    "Crab cu carapace tare sau năpârlit",
+    "Viermi de mare (ragworm)",
+    "Creveți mari",
+    "Midii",
+    "Scoică-lipitoare (limpet)"
+   ],
+   "lures": [
+    "Plastic moale antiînțepenire",
+    "Nălucă tip creatură în montaj texas",
+    "Vierme drop shot",
+    "Cap de jig mic cu grub"
+   ],
+   "lookAlikes": {}
+  },
+  "whiting": {
+   "name": "Merlan",
+   "summary": "O rudă mică și zveltă a codului, comună pe coastele europene toamna și iarna. O captură sigură pentru pescarii de pe plajă și de pe barcă care pescuiesc după lăsarea întunericului.",
+   "identify": "Corp zvelt, spate de culoarea nisipului până la gri-albăstrui, laterale argintii și burta deschisă. Trei dorsale, două anale. Pată mică întunecată la baza înotătoarei pectorale. Falca superioară o depășește pe cea inferioară; mustața de pe bărbie minusculă sau absentă.",
+   "where": "Fund nisipos și mâlos în fața plajelor, la gurile estuarelor, lângă ponton și în porturi, de la valurile mici până la ape mai adânci în larg. Se apropie de țărm în număr mare în lunile reci.",
+   "when": "Depune icre primăvara. În Regatul Unit și Irlanda, cel mai bun pescuit de pe mal este din toamnă până iarna, cu majoritatea mușcăturilor după lăsarea întunericului și la flux.",
+   "tactics": "Aruncați un montaj flapper cu două sau trei cârlige, cu fâșii mici de pește sau vierme, de pe o plajă sau un ponton, noaptea. De pe barcă, pescuiți în derivă peste nisip cu pene cu momeală chiar deasupra fundului.",
+   "eating": "Carne albă, moale, delicată. Consumați foarte proaspăt; cel mai bun prăjit sau în chiftele de pește.",
+   "care": "Mărimile minime se aplică în multe zone. Eliberați repede peștii mici.",
+   "baits": [
+    "Fâșie de macrou",
+    "Fâșie de calmar",
+    "Vierme de nisip (lugworm)",
+    "Viermi de mare (ragworm)",
+    "Pește-lance (sandeel)"
+   ],
+   "lures": [
+    "Pene sau montaje cu creveți",
+    "Jig metalic mic",
+    "Flapper cu momeală și mărgele"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Codul este marmorat, cu o mustață evidentă pe bărbie; merlanul este argintiu uniform, cu mustața minusculă sau absentă și o pată întunecată la baza pectoralei.",
+    "pollack": "Falca inferioară a polacului iese în față și linia laterală este curbată; la merlan falca superioară o depășește pe cea inferioară, iar linia este dreaptă."
+   }
+  },
+  "spottedSeatrout": {
+   "name": "Corvină pătată",
+   "summary": "Un pește argintiu, pătat, din familia corvinelor, din estuarele Golfului și ale sud-estului SUA, numit și speckled trout. Unul dintre cei mai populari pești de coastă pentru pescarii cu năluci și cu momeli.",
+   "identify": "Corp alungit, argintiu, cu spate gri-verzui închis și multe pete negre rotunde pe spate, pe dorsale și pe coadă. Gura portocalie în interior, cu unul sau doi colți proeminenți în vârful falcii superioare. Două dorsale.",
+   "where": "Zone line puțin adânci cu iarbă, gropi de nisip, bancuri de stridii și margini de mlaștină, de obicei 1-3 m. Se mută în canale, canale artificiale și gropi mai adânci pe vreme rece sau în căldura verii.",
+   "when": "Depune icre noaptea, din primăvară până vara. Se hrănește cel mai mult la zori, la amurg și la maree în mișcare. Cele mai bune luni variază după regiune; frontul rece din iarnă împinge peștii în ape adânci, mai calde.",
+   "tactics": "Pescuiți în derivă pe zonele line cu iarbă, cu o crevetă vie sau un plastic moale sub un plutitor popping, pocnindu-l la câteva secunde. La prima lumină, lucrați o nălucă de suprafață walking peste iarbă puțin adâncă și gropi.",
+   "eating": "Carne albă fină, moale. Puneți repede în gheață și consumați proaspăt, pentru că nu se congelează bine.",
+   "care": "Gura moale se rupe ușor, așa că folosiți o frână ușoară și un minciog. Sunt frecvente limitele de mărime, de captură și pe intervale de mărime; manevrați blând peștii mari.",
+   "baits": [
+    "Creveți vii",
+    "Chefal mic",
+    "Pinfish",
+    "Croaker",
+    "Menhaden"
+   ],
+   "lures": [
+    "Paddle tail din plastic moale",
+    "Montaj cu plutitor popping",
+    "Nălucă de suprafață walk-the-dog",
+    "Twitchbait suspendat",
+    "Lingură aurie"
+   ],
+   "lookAlikes": {
+    "redDrum": "Corvina roșie este bronz, cu una sau mai multe pete negre la baza cozii și fără pete pe spate; corvina pătată este argintie, cu multe pete."
+   }
+  },
+  "snook": {
+   "name": "Snook",
+   "summary": "Un prădător de ambuscadă lung și argintiu din Florida și Golful Mexic, găsit lângă mangrove, ponton și strâmtori. Faimos pentru fugile și salturile puternice și pentru că taie firul pe structuri.",
+   "identify": "Corp lung argintiu, cu o linie laterală neagră bine definită, care merge până în coadă. Frunte înclinată, gură mare cu falca inferioară ieșită în față. Două dorsale separate. Marginea operculei este foarte ascuțită.",
+   "where": "Maluri cu mangrove, pontoane, poduri, ziduri de sprijin, strâmtori și treceri, și de-a lungul plajelor vara. Pe vreme rece urcă pe râuri, canale și în bazine rezidențiale adânci.",
+   "when": "Depune icre vara în jurul trecerilor, strâmtorilor și plajelor. Sensibil la frig și nu se mai hrănește în apă rece. Mușcă cel mai bine la maree în mișcare și noaptea, sub luminile pontoanelor și podurilor.",
+   "tactics": "Lăsați liber o sardină vie spre marginile mangrovelor, la reflux. Noaptea, aruncați jig-uri sau muște în amonte de linia de umbră de sub luminile pontoanelor și lăsați-le să plutească în lumină.",
+   "eating": "Carne albă bună. Scoateți pielea înainte de gătit, pentru că dă un gust de săpun.",
+   "care": "De obicei gestionat strict, cu perioade de prohibiție și limite pe intervale de mărime. Opercula ascuțită poate tăia firul și mâinile. Sprijiniți corpul când îl manevrați și eliberați repede peștii mari.",
+   "baits": [
+    "Sardină vie",
+    "Pinfish",
+    "Chefal",
+    "Creveți vii",
+    "Bucată de ladyfish"
+   ],
+   "lures": [
+    "Paddle tail din plastic moale",
+    "Jig bucktail",
+    "Plug de suprafață",
+    "Twitchbait suspendat",
+    "Muscă streamer albă"
+   ],
+   "lookAlikes": {}
+  },
+  "tarpon": {
+   "name": "Tarpon",
+   "summary": "Un pește sportiv uriaș, argintiu, de pe coastele calde ale Atlanticului și Golfului, cunoscut ca silver king. Căutat pentru salturile spectaculoase și luptele lungi, aproape întotdeauna cu eliberare.",
+   "identify": "Corp mare, înalt, argintiu, acoperit cu solzi foarte mari, în formă de plăci. Gură orientată în sus, cu un maxilar osos ieșit în față. Dorsală unică, cu ultima rază lungă, flotantă. Coadă puternic bifurcată. Se rostogolește adesea la suprafață pentru a înghiți aer.",
+   "where": "Strâmtori, treceri, poduri, plaje, zone de mangrove din interior și râuri. Juvenilii trăiesc în canale și iazuri salmastre. Peștii mari urmează plajele și traversează trecerile odată cu mareea.",
+   "when": "În Florida, migrația principală merge din primăvară până la mijlocul verii, cu reproducere în larg vara. Are nevoie de apă caldă și devine liniștit în perioadele reci. Mușcă cel mai bine la zori, la amurg, noaptea și la maree puternice.",
+   "tactics": "Lăsați în derivă un crab viu pe un cârlig circular, cu mareea de reflux, printr-o trecere. Pe plaje, pescuiți la vedere cu muscă peștii care se rostogolesc. Coborâți vârful undiței spre pește când sare, ca să nu rupeți firul.",
+   "eating": "Nu se mănâncă; osos și slab la masă. Eliberați toți peștii.",
+   "care": "Captura cu eliberare este norma, iar păstrarea peștilor este restricționată în multe zone. Țineți peștii mari în apă pentru fotografii și reanimați-i înainte de eliberare.",
+   "baits": [
+    "Crab viu",
+    "Chefal",
+    "Pinfish",
+    "Threadfin herring",
+    "Creveți vii"
+   ],
+   "lures": [
+    "Muscă de tarpon",
+    "Swimbait moale mare",
+    "Jig bucktail",
+    "Plug înotător"
+   ],
+   "lookAlikes": {}
+  },
+  "bluefish": {
+   "name": "Lufar",
+   "summary": "Un prădător rapid, de stol, cu dinți ascuțiți, găsit pe tot globul, numit tailor în Australia. Cunoscut pentru atacurile violente la suprafață și luptele grele cu năluci și momeli, de pe plaje și de pe bărci.",
+   "identify": "Corp aerodinamic, cu spate albastru-verzui și laterale argintii. Gură mare, cu falca inferioară ieșită în față și rânduri de dinți ascuțiți ca briciul. Două dorsale, coadă bifurcată și o pată întunecată la baza pectoralei.",
+   "where": "Plaje cu valuri, strâmtori, guri de râu, capuri, ponton și apă deschisă, oriunde se adună stoluri de pești mici. Se deplasează de-a lungul coastelor în stoluri mari, adesea împingând peștii mici în ape puțin adânci.",
+   "when": "În nord-estul SUA sezonul merge de la sfârșitul primăverii până toamna; în Mediterana mai ales din vară până toamna. În estul Australiei, tailor urcă din toamnă până iarna (emisfera sudică). Se hrănește cel mai intens la zori și la amurg.",
+   "tactics": "Aruncați slug-uri metalice sau poppere în stolurile care se hrănesc, la prima lumină, și recuperați repede. În valurile australiene, aruncați o sardină pe cârlige legate în șir în șanțuri. Folosiți un lider scurt de oțel sau gros, ca să evitați tăierea firului.",
+   "eating": "Gras și cu gust puternic; sângerați și puneți imediat în gheață și consumați proaspăt. Unele zone emit sfaturi de consum pentru peștii mari.",
+   "care": "Dinții provoacă tăieturi adânci: scoateți cârligul cu clești lungi și țineți degetele departe de gură. Sunt frecvente limitele de mărime și de captură.",
+   "baits": [
+    "Menhaden sau bunker",
+    "Chefal",
+    "Sardină pe cârlige legate în șir",
+    "Calmar",
+    "Pește-lance (sandeel)"
+   ],
+   "lures": [
+    "Slug sau lingură metalică",
+    "Popper",
+    "Plug cu scufundare",
+    "Plastic moale pe jig greu",
+    "Spinner cu lider de oțel"
+   ],
+   "lookAlikes": {}
+  },
+  "summerFlounder": {
+   "name": "Cambulă de vară",
+   "summary": "O cambulă mare cu ochii pe partea stângă de pe coasta atlantică a SUA, numită și fluke. Apreciată pentru calitatea cărnii și pentru hrănirea agresivă, plină de dinți.",
+   "identify": "Corp plat, culcat pe partea dreaptă, cu ambii ochi pe partea stângă. Partea de sus maro, cu pete răzlețe, inclusiv mai mulți ocelați distincți, încercuiți de culoare deschisă. Partea de jos albă. Gură mare, cu dinți ascuțiți.",
+   "where": "Fund nisipos și mâlos în golfuri, strâmtori și margini de canal, adesea culcată pe panta unui prag de adâncime. Peștii mai mari se mută spre epave, recife și ridicături de lângă țărm la sfârșitul verii.",
+   "when": "Se mută în golfuri de la sfârșitul primăverii și rămâne pe parcursul verii, apoi pleacă în larg toamna pentru a depune icre. Se hrănește cel mai bine la maree în mișcare, cu apă limpede, mai ales ziua.",
+   "tactics": "Pescuiți în derivă cu un bucktail cu o fâșie de calmar sau o coadă moale, ținându-l lovind fundul de-a lungul marginilor de canal. Când simțiți greutate, așteptați o clipă, apoi trageți ferm.",
+   "eating": "Carne albă fină, excelentă. Fileți ambele părți.",
+   "care": "Sezoanele și limitele de mărime sunt de obicei stricte. Folosiți un minciog, pentru că peștii se desprind adesea la suprafață, și atenție la dinți.",
+   "baits": [
+    "Fâșie de calmar",
+    "Killifish viu",
+    "Pește-lance (sand eel)",
+    "Shiner sau spearing",
+    "Fâșie de burtă de fluke"
+   ],
+   "lures": [
+    "Jig bucktail cu coadă moale",
+    "Plastic moale pe cap de jig",
+    "Montaj cu spinner și momeală"
+   ],
+   "lookAlikes": {}
+  },
+  "blackSeaBass": {
+   "name": "Biban de mare negru",
+   "summary": "Un pește de fund robust, de pe fund stâncos, de-a lungul coastei atlantice a SUA. Abundent peste epave și recife și unul dintre cei mai gustoși pești din arealul său.",
+   "identify": "Corp robust, de la gri închis la negru, cu centre deschise pe solzi, care dau un aspect de plasă. Dorsală lungă spinoasă, cu margine albă. Coada are adesea o rază lungă deasupra. Masculii reproducători arată o cocoașă albastră pe cap.",
+   "where": "Fund stâncos, epave, recife, epiuri și bancuri de midii, de obicei 5-40 m. Stă lipit de structură, adesea în grupuri. Se mută în ape mai adânci în larg iarna.",
+   "when": "În Atlanticul mijlociu și în Noua Anglie este aproape de țărm de la sfârșitul primăverii până toamna și depune icre la sfârșitul primăverii și vara. Mușcă pe parcursul zilei; mișcarea mareei ajută.",
+   "tactics": "Pescuiți cu un montaj de fund high-low, cu fâșii de calmar, direct peste epave și recife. Țineți firul vertical, ridicați la prima zdruncinătură și schimbați des locul dacă mușcăturile se opresc.",
+   "eating": "Carne albă, fermă, excelentă, bună întreagă sau în fileuri.",
+   "care": "Spini ascuțiți la dorsală și pe operculă; manevrați cu grijă. Sezoanele și mărimile minime sunt frecvente. Peștii din apă adâncă pot suferi din cauza schimbărilor de presiune.",
+   "baits": [
+    "Fâșie de calmar",
+    "Scoică",
+    "Crab",
+    "Momeală tăiată",
+    "Viermi de nisip"
+   ],
+   "lures": [
+    "Jig bucktail mic",
+    "Jig diamond",
+    "Jig slow-pitch",
+    "Montaj high-low cu teaser"
+   ],
+   "lookAlikes": {}
+  },
+  "sheepshead": {
+   "name": "Sheepshead",
+   "summary": "Un pește înalt, dungat, de pe coastele atlantică și din Golful Mexic ale SUA, care se hrănește cu moluște în jurul pilonilor și pietrelor. Cunoscut ca un priceput hoț de momeli și bun la gust.",
+   "identify": "Corp înalt, turtit, gri-argintiu, cu cinci sau șase dungi verticale negre marcate. Spini puternici la dorsală și la anală. Bot bont și gura plină de dinți lați, asemănători celor omenești.",
+   "where": "Piloni de pod și ponton, epiuri, ziduri de sprijin, grămezi de piatră și bancuri de stridii, aproape de orice acoperit cu scoici-rață (barnacles). Se mută spre recife și epave de lângă țărm pentru a depune icre.",
+   "when": "Depune icre la sfârșitul iernii și la începutul primăverii, când peștii se adună în număr mare. Cel mai bun pescuit este din iarnă până primăvara în Florida și în Golf. Mușcă cel mai bine la maree în mișcare; se hrănește ziua.",
+   "tactics": "Coborâți un crab fiddler pe un cârlig mic și puternic, direct în jos, lângă piloni. Simțiți o ușoară atingere și trageți ferm imediat. Răzuirea scoicilor-rață de pe piloni atrage peștii.",
+   "eating": "Carne albă fină, bună, deși solzii groși și spinii fac curățarea lentă.",
+   "care": "Spinii înotătoarelor sunt ascuțiți. Sunt frecvente limitele de mărime și de captură.",
+   "baits": [
+    "Crab fiddler",
+    "Purice de nisip",
+    "Scoică-rață sau stridie",
+    "Creveți vii",
+    "Midii"
+   ],
+   "lures": [
+    "Jig mic cu momeală",
+    "Muscă mică de crab",
+    "Imitație mică de crab din plastic moale"
+   ],
+   "lookAlikes": {}
+  },
+  "redSnapper": {
+   "name": "Snapper roșu",
+   "summary": "Un pește de recif roșu-trandafiriu din Golful Mexic și din sud-estul SUA. Pește de masă foarte apreciat, prins peste recife, epave și platforme în larg, de obicei în sezoane strict gestionate.",
+   "identify": "Corp roșu-trandafiriu, care devine roz spre burtă, cu ochi roșu și bot ascuțit. Dorsală unică, cu spini în față. Peștii tineri au o pată întunecată deasupra, sub dorsala moale.",
+   "where": "Recife în larg, epave, praguri, recife artificiale și platforme petroliere și de gaze, mai ales la 20-100 m. Peștii mari stau aproape de fund; cei mai mici se ridică adesea deasupra structurii.",
+   "when": "Depune icre vara. Poate fi prins tot anul unde este deschis, dar sezoanele recreative sunt adesea scurte. Mușcă ziua și noaptea; mișcarea mareei ajută.",
+   "tactics": "Coborâți un montaj de fund cu cârlige circulare și momeală tăiată peste structură; recuperați când undița se încarcă. Dacă peștii mari sunt sfioși, lăsați liber o momeală ușor încărcată pe o dâră de nadă.",
+   "eating": "Carne albă fermă, excelentă.",
+   "care": "De obicei sezoane deschise scurte și limite stricte. Cârligele circulare și un dispozitiv de coborâre ajută peștii eliberați să supraviețuiască.",
+   "baits": [
+    "Calmar tăiat",
+    "Menhaden",
+    "Sardină",
+    "Cigar minnow",
+    "Pinfish viu"
+   ],
+   "lures": [
+    "Jig vertical",
+    "Jig bucktail",
+    "Jig slow-pitch",
+    "Jig butterfly"
+   ],
+   "lookAlikes": {}
+  },
+  "kingMackerel": {
+   "name": "Macrou rege",
+   "summary": "Un prădător pelagic lung, cu dinți ascuțiți, din sud-estul SUA și din Golf, numit kingfish. Cunoscut pentru prima fugă rapidă și prins în trolling și cu momeală vie lângă recife și ponton.",
+   "identify": "Corp lung, zvelt, argintiu, cu spate albastru-măsliniu. Linia laterală coboară brusc sub a doua dorsală. Prima dorsală este gri uniform, fără pată neagră. Gura plină de dinți ascuțiți. Coadă puternic bifurcată.",
+   "where": "Recife de lângă țărm, epave, praguri, linii de maree, strâmtori și capetele pontoanelor de pescuit, de obicei în apă curată și caldă. Urmărește stolurile de menhaden și alți pești mici.",
+   "when": "Migrează spre nord primăvara și spre sud toamna, cu vârfuri de pescuit în aceste urcări. Depune icre vara. Preferă apa caldă și mușcă cel mai bine dimineața devreme.",
+   "tactics": "Pescuiți încet în trolling o momeală vie, pe un montaj cu stinger de oțel, de-a lungul marginilor recifelor și liniilor de maree. Reglați frâna ușor și lăsați prima fugă să treacă, pentru că presiunea mare rupe cârligele.",
+   "eating": "Gras, cel mai bun afumat sau la grătar, proaspăt. Peștii mari au mult mercur, așa că limitați cât mâncați, mai ales dacă sunteți însărcinată.",
+   "care": "Dinții taie firul și degetele; folosiți oțel și clești. Sunt frecvente limitele de mărime și de captură.",
+   "baits": [
+    "Menhaden viu",
+    "Blue runner",
+    "Ribbonfish",
+    "Cigar minnow",
+    "Chefal"
+   ],
+   "lures": [
+    "Lingură de trolling",
+    "Plug cu scufundare",
+    "Montaj ballyhoo cu fustă",
+    "Jig cu pene"
+   ],
+   "lookAlikes": {}
+  },
+  "mahiMahi": {
+   "name": "Mahi-mahi",
+   "summary": "Un pește de apă albastră, cu creștere rapidă și culori vii, găsit în mările calde din toată lumea, numit și dolphinfish sau dorado. Sport excelent și foarte bun la gust.",
+   "identify": "Corp lung, care se îngustează spre coada bifurcată, cu o dorsală care merge aproape pe toată lungimea spatelui. Verde, albastru și auriu vii în viață, care se estompează după moarte. Masculii adulți au fruntea înaltă și dreaptă.",
+   "where": "În larg, în apă albastră și caldă, de-a lungul liniilor de alge plutitoare, resturilor, geamandurilor și schimbărilor de temperatură. Stolurile se adună sub orice plutește.",
+   "when": "Pe coasta de est a SUA și în Golf mai ales de la sfârșitul primăverii până vara; în Mediterana de la sfârșitul verii până toamna; în Australia mai ales vara, din decembrie până în aprilie (emisfera sudică). Se hrănește ziua, în apă caldă.",
+   "tactics": "Pescuiți în trolling cu năluci mici cu fustă sau ballyhoo montat, de-a lungul liniilor de alge. Țineți primul pește prins în apă, lângă barcă, pentru că restul stolului rămâne adesea aproape; apoi aruncați momeli sau jig-uri spre ei.",
+   "eating": "Carne fină excelentă. Răciți imediat: peștii prost răciți pot cauza intoxicație scombroidă.",
+   "care": "Crește repede, dar este foarte căutat; limitele de captură sunt frecvente. Peștii care se zbat pe punte pot răni oamenii, așa că controlați-i repede.",
+   "baits": [
+    "Ballyhoo",
+    "Calmar",
+    "Bucată de pește tăiat",
+    "Sardină vie"
+   ],
+   "lures": [
+    "Nălucă de trolling cu fustă",
+    "Pene de trolling",
+    "Popper",
+    "Jig bucktail",
+    "Muscă tip pește mic"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinTuna": {
+   "name": "Ton cu aripioare galbene",
+   "summary": "Un ton puternic, de apă caldă, prins în larg în America de Nord și în Australia. Căutat pentru luptele lungi și adânci și pentru carnea de înaltă calitate.",
+   "identify": "Corp în formă de torpilă, cu spate albastru metalic închis și burta alb-argintie. Dungă galben-aurie pe lateral. Pinule galbene vii. Adulții dezvoltă a doua dorsală și anala lungi, în formă de seceră, galbene.",
+   "where": "Apă albastră în larg, peste canioane, margini de platformă, munți submarini și schimbări de temperatură, adesea sub păsări, în jurul delfinilor, obiectelor plutitoare și dispozitivelor de agregare a peștilor.",
+   "when": "În Golful Mexic adesea tot anul; în nord-estul SUA vara și toamna; în sud-estul Australiei adesea de la sfârșitul toamnei până iarna (emisfera sudică). Cel mai activ la zori și la amurg.",
+   "tactics": "Pescuiți în trolling cu năluci cu fustă în jurul păsărilor care lucrează și al schimbărilor de temperatură. Sau ancorați ori pescuiți în derivă și lăsați o dâră constantă de bucăți tăiate, trimițând o bucată cu cârlig pe dâră, pe un lider de fluorocarbon.",
+   "eating": "Excelent. Sângerați, eviscerați și puneți imediat în gheață. Tonul mare are mercur moderat, așa că nu-l mâncați zilnic.",
+   "care": "Limitele de captură și de mărime se aplică în majoritatea apelor. Luptele lungi obosesc peștii; reanimați-i pe cei pe care îi eliberați, ținându-i în apă cu barca mișcându-se încet.",
+   "baits": [
+    "Sardină vie sau macrou",
+    "Bucăți de momeală tăiată",
+    "Calmar",
+    "Pește zburător"
+   ],
+   "lures": [
+    "Nălucă de trolling cu fustă",
+    "Cedar plug",
+    "Stickbait",
+    "Popper",
+    "Jig metalic"
+   ],
+   "lookAlikes": {}
+  },
+  "australasianSnapper": {
+   "name": "Snapper australian",
+   "summary": "Un pește de recif roz din sudul Australiei și din Noua Zeelandă, adesea numit doar snapper. O țintă de top pentru pescarii de pe barcă și de pe uscat și foarte apreciat la masă.",
+   "identify": "Corp de la roz închis la arămiu, cu multe pete albastre mici, vii, pe jumătatea de sus, care se estompează cu mărimea. Peștii mari și bătrâni dezvoltă o cocoașă pe frunte și un nas cărnos. Dinți canini puternici, dorsală unică spinoasă.",
+   "where": "Recife de coastă, zone cu pietriș și moloz, margini de nisip lângă recif și golfuri mari, precum Port Phillip, de obicei 5-80 m. Peștii mai mici în estuare și porturi; cei mari în jurul zidurilor de stâncă și recifelor adânci.",
+   "when": "Depune icre mai ales primăvara și vara (emisfera sudică), atrăgând peștii mari în golfuri. Se hrănește cel mai bine în jurul zorilor, amurgului, noaptea și la schimbarea mareei, mai ales după ce o furtună agită apa.",
+   "tactics": "Ancorați în amonte de recif, nădiți și lăsați o sardină fără plumb să coboare pe dâră. Sau faceți plastice moi să sară pe capete de jig ușoare, peste recif și marginile de nisip, lăsându-le să se scufunde încet.",
+   "eating": "Carne albă excelentă, cel mai bună la peștii de mărime moderată. Sângerați și puneți în gheață.",
+   "care": "Limitele de mărime și de captură se aplică, iar unele zone închid pescuitul în timpul reproducerii. Peștii mari sunt reproducători bătrâni și supraviețuiesc bine eliberării din ape puțin adânci.",
+   "baits": [
+    "Sardină",
+    "Calmar",
+    "Ton sărat",
+    "Creveți mari",
+    "File de pește",
+    "Crab"
+   ],
+   "lures": [
+    "Jerk shad din plastic moale",
+    "Micro jig",
+    "Blade sau vibe",
+    "Jig slow-pitch"
+   ],
+   "lookAlikes": {}
+  },
+  "duskyFlathead": {
+   "name": "Flathead închis",
+   "summary": "Cel mai mare dintre flathead-uri, un prădător de ambuscadă din estuarele estului Australiei. O captură comună cu plastice moi și momeli și foarte apreciat la masă.",
+   "identify": "Corp lung, turtit, cu cap lat și plat și ochii deasupra. De la maro-nisipiu la gri închis, cu marmorări, burta deschisă. Gură mare, cu dinți mici. Spini ascuțiți pe operculă și pe dorsală.",
+   "where": "Zone line nisipoase și mâloase, praguri de canal, margini cu vegetație și guri de pârâu din estuare, culcat îngropat, cu doar ochii la vedere. Stă cu fața spre curent, așteptând ca hrana să fie adusă de apă.",
+   "when": "Depune icre primăvara și vara, lângă gurile estuarelor (emisfera sudică). Pescuitul este cel mai bun din primăvară până toamna; mai lent iarna. Refluxul de pe zonele line este adesea cel mai productiv.",
+   "tactics": "Faceți un plastic moale să sară încet pe fund, pe pragurile de adâncime, în timp ce mareea scade, cu pauze, ca să se odihnească pe nisip. Sau pescuiți în derivă cu o crevetă sau o sardină peste zone line și margini de canal.",
+   "eating": "Carne albă excelentă. Fileți cu grijă în jurul spinilor.",
+   "care": "Spinii operculei provoacă tăieturi dureroase; prindeți-l în spatele capului sau folosiți un lip grip. Peștii mari sunt femele reproducătoare, iar multe zone le protejează cu o limită maximă de mărime.",
+   "baits": [
+    "Creveți vii sau proaspeți",
+    "Sardină",
+    "Chefal mic (poddy)",
+    "Whitebait",
+    "Vierme de plajă sau sângeriu"
+   ],
+   "lures": [
+    "Paddletail din plastic moale",
+    "Blade sau vibe",
+    "Hardbody care merge la mică adâncime",
+    "Grub din plastic moale"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinBream": {
+   "name": "Bream cu aripioare galbene",
+   "summary": "Un bream argintiu din estuarele și de pe plajele estului Australiei. Prudent, luptător și găsit în jurul aproape oricărei structuri, este o piatră de temelie a pescuitului ușor și cu năluci.",
+   "identify": "Corp înalt, oval, argintiu, cu spate de la verzui la bronz. Înotătoare pelviene și anală galbene și o nuanță galbenă în partea de jos a cozii. Gură mică, cu dinți puternici, dorsală unică spinoasă.",
+   "where": "Rafturi de stridii, ziduri de piatră, margini de mangrove, ponton, poduri, obstacole și plaje cu valuri, de la zone line puțin adânci la canale mai adânci. Se hrănește adesea lipit de structură.",
+   "when": "Se mută spre gurile estuarelor și plaje pentru a depune icre iarna (emisfera sudică). Prins tot anul; cel mai bun pe lumină slabă, după ploaie și la flux, în apă limpede.",
+   "tactics": "Lăsați o crevetă ușor încărcată să coboare lângă rafturile de stridii sau obstacole, cu fir subțire. Aruncați crankbait-uri mici lipite de zidurile de piatră și faceți-le să se lovească de pietre.",
+   "eating": "Carne albă, dulce, bună, cea mai bună la peștii de mărime medie. Curățați de solzi și sângerați.",
+   "care": "Spini ascuțiți la dorsală. Limitele de mărime și de captură se aplică în majoritatea statelor.",
+   "baits": [
+    "Creveți",
+    "Nipper sau yabby",
+    "Vierme de plajă",
+    "Fâșie de chefal",
+    "Pipi"
+   ],
+   "lures": [
+    "Grub din plastic moale",
+    "Crankbait mic",
+    "Blade",
+    "Walker mic de suprafață"
+   ],
+   "lookAlikes": {}
+  },
+  "kingGeorgeWhiting": {
+   "name": "Whiting King George",
+   "summary": "Un whiting pătat din golfurile și zonele line cu iarbă de mare din sudul Australiei. Apreciat ca unul dintre cei mai gustoși pești din țară și o favorită a pescarilor de pe bărci mici.",
+   "identify": "Corp lung, zvelt, cu bot ascuțit și gură mică. De la crem la argintiu, cu rânduri de pete maro-bronz și linii întrerupte pe partea de sus a corpului. Două dorsale, coadă ușor bifurcată.",
+   "where": "Petice de nisip între câmpuri de iarbă de mare, în golfuri și golfuri puțin adânci, precum Port Phillip, Western Port și Spencer Gulf, de obicei 2-10 m. Peștii mai mari peste nisip mai adânc și margini de recif.",
+   "when": "Cel mai bun pescuit vara și toamna în sudul Australiei (emisfera sudică). Adulții se mută spre coasta deschisă pentru a depune icre la sfârșitul toamnei și iarna. Mușcă cel mai bine la schimbarea mareei și pe lumină slabă.",
+   "tactics": "Ancorați peste petice de nisip lângă iarba de mare și nădiți. Folosiți un plumb alunecător și un lider lung, cu un cârlig mic cu tijă lungă, cu pipi sau calmar. Așteptați o tragere constantă în loc să trageți la atingeri.",
+   "eating": "Carne albă delicată, excelentă. Fileți și gătiți simplu.",
+   "care": "Limitele de mărime și de captură se aplică. Manevrați blând peștii mici și eliberați-i repede.",
+   "baits": [
+    "Pipi",
+    "Fâșie de calmar",
+    "Midii",
+    "Bass yabby",
+    "Cocktail de pipi și calmar"
+   ],
+   "lures": [
+    "Vierme mic din plastic moale",
+    "Blade cu momeală",
+    "Lingură mică"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowtailKingfish": {
+   "name": "Kingfish cu coadă galbenă",
+   "summary": "Un jack puternic din apele temperate ale Pacificului, numit kingfish în Australia și yellowtail în California. Cunoscut pentru fugile brutale spre recif și debarcadere pe unelte grele.",
+   "identify": "Corp lung, musculos, cu spate albastru-verzui închis și burta alb-argintie, împărțit de o dungă de la galben la bronz, de la ochi la coadă. Coadă galbenă vie, puternic bifurcată. Solzi mici.",
+   "where": "Piscuri de recif, capuri, debarcadere, balize de canal, insule și munți submarini în larg, de la zona de spumă puțin adâncă până la 100 m sau mai mult. Adesea umblă în stoluri în jurul peștilor mici.",
+   "when": "În Australia mai ales de la sfârșitul primăverii până toamna (emisfera sudică); în California din primăvară până toamna. Se hrănește pe parcursul zilei, adesea cel mai bine la zori și la maree puternice.",
+   "tactics": "Coborâți cu downrigger un calmar viu sau un macrou lângă marginile recifelor și pilonii debarcaderelor. Sau lucrați rapid knife jig-uri prin stoluri marcate pe sonar. Blocați frâna și întoarceți peștele înainte de a ajunge la structură.",
+   "eating": "Carne fermă bună, cea mai bună la peștii de mărime medie; peștii foarte mari sunt mai aspri. Sângerați și puneți în gheață.",
+   "care": "Limitele de mărime și de captură se aplică în majoritatea zonelor. Peștii se scufundă puternic spre structură, așa că folosiți fir și lider puternice.",
+   "baits": [
+    "Calmar viu",
+    "Macrou slimy sau albastru",
+    "Yellowtail scad",
+    "Sardină",
+    "Țipar de mare"
+   ],
+   "lures": [
+    "Knife jig",
+    "Stickbait",
+    "Popper",
+    "Plastic moale mare",
+    "Jig slow-pitch"
+   ],
+   "lookAlikes": {}
+  }
+ }
+}

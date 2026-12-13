@@ -15,47 +15,148 @@ enum class WaterType(val raw: String) {
     }
 }
 
+/** Where a species lives, by broad region. A spot outside all three offers every species. */
+enum class FishRegion(val raw: String) {
+    NORTH_AMERICA("northAmerica"), EUROPE("europe"), AUSTRALIA("australia");
+
+    companion object {
+        /** The region a coordinate falls in, from coarse boxes (New Zealand is outside Australia's). */
+        fun of(latitude: Double, longitude: Double): FishRegion? = when {
+            latitude in 7.0..84.0 && longitude in -170.0..-50.0 -> NORTH_AMERICA
+            latitude in 34.0..72.0 && longitude in -25.0..45.0 -> EUROPE
+            latitude in -45.0..-9.0 && longitude in 112.0..155.0 -> AUSTRALIA
+            else -> null
+        }
+
+        /** The region of a country code (ISO 3166-1 alpha-2). */
+        fun fromRegionCode(regionCode: String?): FishRegion? {
+            val code = regionCode?.uppercase() ?: return null
+            return when {
+                code in Species.northAmericanRegions -> NORTH_AMERICA
+                code == "AU" -> AUSTRALIA
+                code in Species.europeanRegions -> EUROPE
+                else -> null
+            }
+        }
+    }
+}
+
+/** Whether a species is native to a region or was brought there. */
+enum class Origin { NATIVE, INTRODUCED }
+
 /**
- * Species thermal parameters are the same heuristic placeholders as in the Swift engine.
- * `raw` is the value stored on each spot and sent in shared trips, identical to the Swift raw
- * values: never rename one, only add. The order is the Swift declaration order.
+ * Species thermal curves are heuristic, the same table as the Swift engine; generated from
+ * tools/fishguide/catalog.tsv. `raw` is the value stored on each spot and sent in shared trips,
+ * identical to the Swift raw values: never rename one, only add. The order is the Swift
+ * declaration order.
  */
-enum class Species(val raw: String, val displayName: String, val thermal: ThermalParameters, val habitat: Habitat) {
-    LARGEMOUTH_BASS("largemouthBass", "Largemouth bass", ThermalParameters(27.0, 8.0, 36.0), Habitat.FRESH),
-    WALLEYE("walleye", "Walleye", ThermalParameters(22.0, 7.0, 31.0), Habitat.FRESH),
-    NORTHERN_PIKE("northernPike", "Northern pike", ThermalParameters(20.0, 7.0, 29.0), Habitat.FRESH),
-    RAINBOW_TROUT("rainbowTrout", "Rainbow trout", ThermalParameters(16.0, 6.0, 25.0), Habitat.FRESH),
-    CRUCIAN_CARP("crucianCarp", "Crucian carp", ThermalParameters(24.0, 6.0, 34.0), Habitat.FRESH),
-    COMMON_CARP("commonCarp", "Common carp", ThermalParameters(26.0, 6.0, 35.0), Habitat.FRESH),
-    EUROPEAN_PERCH("europeanPerch", "Perch", ThermalParameters(19.0, 7.0, 28.0), Habitat.FRESH),
-    COMMON_BREAM("commonBream", "Bream", ThermalParameters(21.0, 6.0, 30.0), Habitat.FRESH),
-
+enum class Species(
+    val raw: String,
+    val displayName: String,
+    val scientificName: String,
+    val thermal: ThermalParameters,
+    val habitat: Habitat,
+    val cyprinid: Boolean = false,
+    val coldWater: Boolean = false,
+    val regions: Map<FishRegion, Origin> = emptyMap(),
+) {
+    // BEGIN GENERATED species (tools/fishguide/build.py)
+    LARGEMOUTH_BASS("largemouthBass", "Largemouth bass", "Micropterus salmoides", ThermalParameters(27.0, 8.0, 36.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE, FishRegion.EUROPE to Origin.INTRODUCED)),
+    WALLEYE("walleye", "Walleye", "Sander vitreus", ThermalParameters(22.0, 7.0, 31.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    NORTHERN_PIKE("northernPike", "Northern pike", "Esox lucius", ThermalParameters(20.0, 7.0, 29.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE, FishRegion.EUROPE to Origin.NATIVE)),
+    RAINBOW_TROUT("rainbowTrout", "Rainbow trout", "Oncorhynchus mykiss", ThermalParameters(16.0, 6.0, 25.0), Habitat.FRESH, cyprinid = false, coldWater = true, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE, FishRegion.EUROPE to Origin.INTRODUCED, FishRegion.AUSTRALIA to Origin.INTRODUCED)),
+    CRUCIAN_CARP("crucianCarp", "Crucian carp", "Carassius carassius", ThermalParameters(24.0, 6.0, 34.0), Habitat.FRESH, cyprinid = true, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    COMMON_CARP("commonCarp", "Common carp", "Cyprinus carpio", ThermalParameters(26.0, 6.0, 35.0), Habitat.FRESH, cyprinid = true, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.INTRODUCED, FishRegion.EUROPE to Origin.NATIVE, FishRegion.AUSTRALIA to Origin.INTRODUCED)),
+    EUROPEAN_PERCH("europeanPerch", "Perch", "Perca fluviatilis", ThermalParameters(19.0, 7.0, 28.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE, FishRegion.AUSTRALIA to Origin.INTRODUCED)),
+    COMMON_BREAM("commonBream", "Bream", "Abramis brama", ThermalParameters(21.0, 6.0, 30.0), Habitat.FRESH, cyprinid = true, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
     /** No particular fish: the thermal term stays neutral. The default at sea. */
-    GENERAL("general", "Any fish", ThermalParameters(20.0, 10.0, 32.0), Habitat.ANY),
-    EUROPEAN_SEA_BASS("europeanSeaBass", "Sea bass", ThermalParameters(18.0, 6.0, 28.0), Habitat.SALT),
-    ATLANTIC_COD("atlanticCod", "Cod", ThermalParameters(10.0, 5.0, 18.0), Habitat.SALT),
-    ATLANTIC_MACKEREL("atlanticMackerel", "Mackerel", ThermalParameters(14.0, 5.0, 22.0), Habitat.SALT),
-    SEA_TROUT("seaTrout", "Sea trout", ThermalParameters(13.0, 6.0, 22.0), Habitat.SALT),
-    FLOUNDER("flounder", "Flounder", ThermalParameters(15.0, 6.0, 25.0), Habitat.SALT),
-    STRIPED_BASS("stripedBass", "Striped bass", ThermalParameters(18.0, 6.0, 27.0), Habitat.SALT),
-    RED_DRUM("redDrum", "Red drum", ThermalParameters(24.0, 7.0, 33.0), Habitat.SALT);
+    GENERAL("general", "Any fish", "", ThermalParameters(20.0, 10.0, 32.0), Habitat.ANY),
+    EUROPEAN_SEA_BASS("europeanSeaBass", "Sea bass", "Dicentrarchus labrax", ThermalParameters(18.0, 6.0, 28.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    ATLANTIC_COD("atlanticCod", "Cod", "Gadus morhua", ThermalParameters(10.0, 5.0, 18.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE, FishRegion.EUROPE to Origin.NATIVE)),
+    ATLANTIC_MACKEREL("atlanticMackerel", "Mackerel", "Scomber scombrus", ThermalParameters(14.0, 5.0, 22.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE, FishRegion.EUROPE to Origin.NATIVE)),
+    SEA_TROUT("seaTrout", "Sea trout", "Salmo trutta", ThermalParameters(13.0, 6.0, 22.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    FLOUNDER("flounder", "Flounder", "Platichthys flesus", ThermalParameters(15.0, 6.0, 25.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    STRIPED_BASS("stripedBass", "Striped bass", "Morone saxatilis", ThermalParameters(18.0, 6.0, 27.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    RED_DRUM("redDrum", "Red drum", "Sciaenops ocellatus", ThermalParameters(24.0, 7.0, 33.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    SMALLMOUTH_BASS("smallmouthBass", "Smallmouth bass", "Micropterus dolomieu", ThermalParameters(24.0, 7.0, 33.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    MUSKELLUNGE("muskellunge", "Muskellunge", "Esox masquinongy", ThermalParameters(24.0, 7.0, 33.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    YELLOW_PERCH("yellowPerch", "Yellow perch", "Perca flavescens", ThermalParameters(22.0, 7.0, 31.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    BLUEGILL("bluegill", "Bluegill", "Lepomis macrochirus", ThermalParameters(28.0, 8.0, 36.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    BLACK_CRAPPIE("blackCrappie", "Black crappie", "Pomoxis nigromaculatus", ThermalParameters(23.0, 7.0, 32.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    CHANNEL_CATFISH("channelCatfish", "Channel catfish", "Ictalurus punctatus", ThermalParameters(28.0, 8.0, 36.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    BLUE_CATFISH("blueCatfish", "Blue catfish", "Ictalurus furcatus", ThermalParameters(27.0, 8.0, 36.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    FLATHEAD_CATFISH("flatheadCatfish", "Flathead catfish", "Pylodictis olivaris", ThermalParameters(28.0, 8.0, 37.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    BROWN_TROUT("brownTrout", "Brown trout", "Salmo trutta", ThermalParameters(15.0, 6.0, 24.0), Habitat.FRESH, cyprinid = false, coldWater = true, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.INTRODUCED, FishRegion.EUROPE to Origin.NATIVE, FishRegion.AUSTRALIA to Origin.INTRODUCED)),
+    BROOK_TROUT("brookTrout", "Brook trout", "Salvelinus fontinalis", ThermalParameters(14.0, 6.0, 23.0), Habitat.FRESH, cyprinid = false, coldWater = true, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE, FishRegion.EUROPE to Origin.INTRODUCED)),
+    LAKE_TROUT("lakeTrout", "Lake trout", "Salvelinus namaycush", ThermalParameters(11.0, 5.0, 20.0), Habitat.FRESH, cyprinid = false, coldWater = true, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    CHINOOK_SALMON("chinookSalmon", "Chinook salmon", "Oncorhynchus tshawytscha", ThermalParameters(13.0, 5.0, 23.0), Habitat.BOTH, cyprinid = false, coldWater = true, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    COHO_SALMON("cohoSalmon", "Coho salmon", "Oncorhynchus kisutch", ThermalParameters(13.0, 5.0, 23.0), Habitat.BOTH, cyprinid = false, coldWater = true, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    WHITE_BASS("whiteBass", "White bass", "Morone chrysops", ThermalParameters(24.0, 7.0, 33.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    ZANDER("zander", "Zander", "Sander lucioperca", ThermalParameters(23.0, 7.0, 32.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    TENCH("tench", "Tench", "Tinca tinca", ThermalParameters(24.0, 7.0, 33.0), Habitat.FRESH, cyprinid = true, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE, FishRegion.AUSTRALIA to Origin.INTRODUCED)),
+    ROACH("roach", "Roach", "Rutilus rutilus", ThermalParameters(20.0, 7.0, 30.0), Habitat.FRESH, cyprinid = true, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    RUDD("rudd", "Rudd", "Scardinius erythrophthalmus", ThermalParameters(22.0, 7.0, 31.0), Habitat.FRESH, cyprinid = true, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    CHUB("chub", "Chub", "Squalius cephalus", ThermalParameters(20.0, 7.0, 30.0), Habitat.FRESH, cyprinid = true, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    BARBEL("barbel", "Barbel", "Barbus barbus", ThermalParameters(19.0, 7.0, 28.0), Habitat.FRESH, cyprinid = true, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    IDE("ide", "Ide", "Leuciscus idus", ThermalParameters(20.0, 7.0, 29.0), Habitat.FRESH, cyprinid = true, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    ASP("asp", "Asp", "Leuciscus aspius", ThermalParameters(20.0, 7.0, 29.0), Habitat.FRESH, cyprinid = true, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    WELS_CATFISH("welsCatfish", "Wels catfish", "Silurus glanis", ThermalParameters(25.0, 8.0, 34.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    GRAYLING("grayling", "Grayling", "Thymallus thymallus", ThermalParameters(14.0, 5.0, 22.0), Habitat.FRESH, cyprinid = false, coldWater = true, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    ATLANTIC_SALMON("atlanticSalmon", "Atlantic salmon", "Salmo salar", ThermalParameters(14.0, 5.0, 23.0), Habitat.BOTH, cyprinid = false, coldWater = true, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE, FishRegion.EUROPE to Origin.NATIVE)),
+    ARCTIC_CHAR("arcticChar", "Arctic char", "Salvelinus alpinus", ThermalParameters(11.0, 5.0, 20.0), Habitat.FRESH, cyprinid = false, coldWater = true, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE, FishRegion.EUROPE to Origin.NATIVE)),
+    BURBOT("burbot", "Burbot", "Lota lota", ThermalParameters(10.0, 5.0, 20.0), Habitat.FRESH, cyprinid = false, coldWater = true, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE, FishRegion.EUROPE to Origin.NATIVE)),
+    MURRAY_COD("murrayCod", "Murray cod", "Maccullochella peelii", ThermalParameters(24.0, 7.0, 33.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.AUSTRALIA to Origin.NATIVE)),
+    GOLDEN_PERCH("goldenPerch", "Golden perch", "Macquaria ambigua", ThermalParameters(25.0, 7.0, 35.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.AUSTRALIA to Origin.NATIVE)),
+    AUSTRALIAN_BASS("australianBass", "Australian bass", "Percalates novemaculeata", ThermalParameters(23.0, 7.0, 32.0), Habitat.FRESH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.AUSTRALIA to Origin.NATIVE)),
+    BARRAMUNDI("barramundi", "Barramundi", "Lates calcarifer", ThermalParameters(29.0, 7.0, 38.0), Habitat.BOTH, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.AUSTRALIA to Origin.NATIVE)),
+    POLLACK("pollack", "Pollack", "Pollachius pollachius", ThermalParameters(12.0, 5.0, 20.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    SAITHE("saithe", "Saithe", "Pollachius virens", ThermalParameters(9.0, 5.0, 18.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE, FishRegion.EUROPE to Origin.NATIVE)),
+    PLAICE("plaice", "Plaice", "Pleuronectes platessa", ThermalParameters(12.0, 5.0, 21.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    GILTHEAD_BREAM("giltheadBream", "Gilthead bream", "Sparus aurata", ThermalParameters(22.0, 6.0, 31.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    GARFISH("garfish", "Garfish", "Belone belone", ThermalParameters(17.0, 5.0, 25.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    BALLAN_WRASSE("ballanWrasse", "Ballan wrasse", "Labrus bergylta", ThermalParameters(15.0, 5.0, 23.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    WHITING("whiting", "Whiting", "Merlangius merlangus", ThermalParameters(11.0, 5.0, 19.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.EUROPE to Origin.NATIVE)),
+    SPOTTED_SEATROUT("spottedSeatrout", "Spotted seatrout", "Cynoscion nebulosus", ThermalParameters(24.0, 7.0, 33.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    SNOOK("snook", "Snook", "Centropomus undecimalis", ThermalParameters(26.0, 6.0, 34.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    TARPON("tarpon", "Tarpon", "Megalops atlanticus", ThermalParameters(28.0, 6.0, 36.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    BLUEFISH("bluefish", "Bluefish", "Pomatomus saltatrix", ThermalParameters(21.0, 6.0, 29.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE, FishRegion.EUROPE to Origin.NATIVE, FishRegion.AUSTRALIA to Origin.NATIVE)),
+    SUMMER_FLOUNDER("summerFlounder", "Summer flounder", "Paralichthys dentatus", ThermalParameters(20.0, 6.0, 28.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    BLACK_SEA_BASS("blackSeaBass", "Black sea bass", "Centropristis striata", ThermalParameters(19.0, 6.0, 27.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    SHEEPSHEAD("sheepshead", "Sheepshead", "Archosargus probatocephalus", ThermalParameters(23.0, 7.0, 32.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    RED_SNAPPER("redSnapper", "Red snapper", "Lutjanus campechanus", ThermalParameters(24.0, 6.0, 31.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    KING_MACKEREL("kingMackerel", "King mackerel", "Scomberomorus cavalla", ThermalParameters(26.0, 5.0, 32.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE)),
+    MAHI_MAHI("mahiMahi", "Mahi-mahi", "Coryphaena hippurus", ThermalParameters(26.0, 5.0, 32.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE, FishRegion.EUROPE to Origin.NATIVE, FishRegion.AUSTRALIA to Origin.NATIVE)),
+    YELLOWFIN_TUNA("yellowfinTuna", "Yellowfin tuna", "Thunnus albacares", ThermalParameters(25.0, 5.0, 31.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE, FishRegion.AUSTRALIA to Origin.NATIVE)),
+    AUSTRALASIAN_SNAPPER("australasianSnapper", "Snapper", "Chrysophrys auratus", ThermalParameters(19.0, 6.0, 27.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.AUSTRALIA to Origin.NATIVE)),
+    DUSKY_FLATHEAD("duskyFlathead", "Dusky flathead", "Platycephalus fuscus", ThermalParameters(22.0, 6.0, 30.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.AUSTRALIA to Origin.NATIVE)),
+    YELLOWFIN_BREAM("yellowfinBream", "Yellowfin bream", "Acanthopagrus australis", ThermalParameters(22.0, 7.0, 31.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.AUSTRALIA to Origin.NATIVE)),
+    KING_GEORGE_WHITING("kingGeorgeWhiting", "King George whiting", "Sillaginodes punctatus", ThermalParameters(18.0, 5.0, 26.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.AUSTRALIA to Origin.NATIVE)),
+    YELLOWTAIL_KINGFISH("yellowtailKingfish", "Yellowtail kingfish", "Seriola lalandi", ThermalParameters(21.0, 5.0, 28.0), Habitat.SALT, cyprinid = false, coldWater = false, regions = mapOf(FishRegion.NORTH_AMERICA to Origin.NATIVE, FishRegion.AUSTRALIA to Origin.NATIVE));
+    // END GENERATED species
 
-    enum class Habitat { FRESH, SALT, ANY }
+    enum class Habitat { FRESH, SALT, BOTH, ANY }
 
     /** Whether the species belongs on a spot with this water. */
     fun livesIn(water: WaterType): Boolean = when (habitat) {
-        Habitat.ANY -> true
+        Habitat.ANY, Habitat.BOTH -> true
         Habitat.SALT -> water.isSalt
         Habitat.FRESH -> !water.isSalt
     }
 
+    /** Whether the species belongs on a spot with this water in this region; no region accepts all. */
+    fun livesIn(water: WaterType, region: FishRegion?): Boolean {
+        if (!livesIn(water)) return false
+        if (region == null || this == GENERAL) return true
+        return regions.containsKey(region)
+    }
+
     /** Carp and their kin, for which no lunar effect is documented. */
-    val isCyprinid: Boolean get() = this == CRUCIAN_CARP || this == COMMON_CARP || this == COMMON_BREAM
+    val isCyprinid: Boolean get() = cyprinid
 
     val defaultWater: WaterType
         get() = when {
             habitat == Habitat.SALT -> WaterType.INSHORE_SALT
-            this == RAINBOW_TROUT -> WaterType.COLD_FRESHWATER
+            coldWater -> WaterType.COLD_FRESHWATER
             else -> WaterType.WARM_FRESHWATER
         }
 
@@ -63,24 +164,36 @@ enum class Species(val raw: String, val displayName: String, val thermal: Therma
         fun fromRaw(raw: String?): Species? = entries.firstOrNull { it.raw == raw }
 
         /** The fish a spot offers for its water, the general profile first. */
-        fun choices(water: WaterType): List<Species> =
-            listOf(GENERAL) + entries.filter { it != GENERAL && it.livesIn(water) }
+        fun choices(water: WaterType, region: FishRegion? = null): List<Species> =
+            listOf(GENERAL) + entries.filter { it != GENERAL && it.livesIn(water, region) }
 
-        private val northAmericanRegions = setOf(
+        val northAmericanRegions = setOf(
             "AG", "AI", "AW", "BB", "BL", "BM", "BQ", "BS", "BZ", "CA", "CR", "CU",
             "CW", "DM", "DO", "GD", "GL", "GP", "GT", "HN", "HT", "JM", "KN", "KY",
             "LC", "MF", "MQ", "MS", "MX", "NI", "PA", "PM", "PR", "SV", "SX", "TC",
             "TT", "US", "VC", "VG", "VI",
         )
 
+        val europeanRegions = setOf(
+            "AD", "AL", "AT", "BA", "BE", "BG", "BY", "CH", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FO",
+            "FR", "GB", "GG", "GI", "GR", "HR", "HU", "IE", "IM", "IS", "IT", "JE", "LI", "LT", "LU", "LV",
+            "MC", "MD", "ME", "MK", "MT", "NL", "NO", "PL", "PT", "RO", "RS", "RU", "SE", "SI", "SK", "SM",
+            "UA", "VA", "XK",
+        )
+
         /** The fish a new spot starts with: the general profile at sea, else by region. */
         fun defaultSpecies(regionCode: String?, water: WaterType): Species =
             if (water.isSalt) GENERAL else defaultSpecies(regionCode)
 
-        /** North America defaults to walleye; everywhere else to northern pike. */
+        /** North America: walleye; Australia: golden perch; New Zealand: brown trout; else northern pike. */
         fun defaultSpecies(regionCode: String?): Species {
             val code = regionCode?.uppercase()
-            return if (code != null && code in northAmericanRegions) WALLEYE else NORTHERN_PIKE
+            return when {
+                code == "AU" -> GOLDEN_PERCH
+                code == "NZ" -> BROWN_TROUT
+                code != null && code in northAmericanRegions -> WALLEYE
+                else -> NORTHERN_PIKE
+            }
         }
     }
 }

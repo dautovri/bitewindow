@@ -7,9 +7,20 @@ import { isGeohash5 } from "./lib.ts";
 
 export const WATERS = ["warmFreshwater", "coldFreshwater", "inshoreSalt", "offshore"] as const;
 export const SPECIES = [
-  "largemouthBass", "walleye", "northernPike", "rainbowTrout", "crucianCarp", "commonCarp", "europeanPerch",
-  "commonBream", "general", "europeanSeaBass", "atlanticCod", "atlanticMackerel", "seaTrout", "flounder",
-  "stripedBass", "redDrum",
+  // BEGIN GENERATED species (tools/fishguide/build.py)
+  "largemouthBass", "walleye", "northernPike", "rainbowTrout", "crucianCarp", "commonCarp",
+  "europeanPerch", "commonBream", "general", "europeanSeaBass", "atlanticCod", "atlanticMackerel",
+  "seaTrout", "flounder", "stripedBass", "redDrum", "smallmouthBass", "muskellunge",
+  "yellowPerch", "bluegill", "blackCrappie", "channelCatfish", "blueCatfish", "flatheadCatfish",
+  "brownTrout", "brookTrout", "lakeTrout", "chinookSalmon", "cohoSalmon", "whiteBass",
+  "zander", "tench", "roach", "rudd", "chub", "barbel",
+  "ide", "asp", "welsCatfish", "grayling", "atlanticSalmon", "arcticChar",
+  "burbot", "murrayCod", "goldenPerch", "australianBass", "barramundi", "pollack",
+  "saithe", "plaice", "giltheadBream", "garfish", "ballanWrasse", "whiting",
+  "spottedSeatrout", "snook", "tarpon", "bluefish", "summerFlounder", "blackSeaBass",
+  "sheepshead", "redSnapper", "kingMackerel", "mahiMahi", "yellowfinTuna", "australasianSnapper",
+  "duskyFlathead", "yellowfinBream", "kingGeorgeWhiting", "yellowtailKingfish",
+  // END GENERATED species
 ] as const;
 export const WATER_SOURCES = ["measured", "satellite", "modelled"] as const;
 /** Scoring models the app can name (`Forecaster.modelID`); version 1 payloads were all "prior-1". */

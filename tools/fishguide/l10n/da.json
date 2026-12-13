@@ -1,0 +1,1797 @@
+{
+ "species": {
+  "largemouthBass": {
+   "name": "Ørredaborre",
+   "summary": "Nordamerikas mest populære sportsfisk i ferskvand, også udsat i dele af Europa. Slår hårdt til på kunstagn, står tæt ved dækning og kæmper godt.",
+   "identify": "Grøn til olivenfarvet ryg, lys bug og et afbrudt mørkt bånd langs siden. Stor mund: Overkæben rækker forbi øjets bageste kant. Et dybt hak deler næsten den pigfinnede og den bløde rygfinne.",
+   "where": "Varme, tangbevoksede søer, damme og langsomme åer. Søg langs tangkanter, åkander, væltede træer, broer og kanter. Lavt vand om foråret, dybere kanter og skygge midt på sommeren og tilbage på lavvandede flader om efteråret.",
+   "when": "Gyder om foråret, når vandet når cirka 15 til 20 °C, og vogter reder på lavt vand. Mest aktiv i de varme måneder; morgen, aften og overskyede dage er bedst om sommeren. Går i stå under cirka 10 °C.",
+   "tactics": "Kast en belastet gummiorm eller jig ind i huller i dækningen og lad den falde, mens du holder øje med snøren efter et ryk. I svagt lys fører du et overfladeagn langsomt over tangbede med pauser.",
+   "eating": "God, mild hvid kød fra mindre fisk. Større aborrer er bedre at sætte ud. Følg lokale advarsler om kviksølv for søfisk.",
+   "care": "Nogle steder er fiskeri efter eller hjemtagning af ørredaborre begrænset under gydeperioden. Hvor den er udsat, kan der gælde regler om flytning eller udsætning.",
+   "baits": [
+    "Levende shinere",
+    "Regnorme",
+    "Krebs",
+    "Frøer",
+    "Små solaborrer"
+   ],
+   "lures": [
+    "Gummiorme",
+    "Spinnerbaits",
+    "Crankbaits",
+    "Topwater-frøer",
+    "Jigs",
+    "Poppere"
+   ],
+   "lookAlikes": {
+    "smallmouthBass": "Smallmouth bass er bronzefarvet med lodrette striber, og dens kæbe stopper under øjet; ørredaborren har et sidebånd og en kæbe forbi øjet."
+   }
+  },
+  "walleye": {
+   "name": "Amerikansk sandart",
+   "summary": "En stor nordamerikansk aborre, værdsat for sin smag. Æder mest i svagt lys, så fiskeri om aftenen og natten betaler sig.",
+   "identify": "Lang, rund krop, oliven til guld med mørke sadelpletter. Store glasagtige øjne, der reflekterer lys. Skarpe tænder. Mørk plet bagest på den pigfinnede rygfinne og hvid spids på den nederste halelap.",
+   "where": "Store søer, reservoirer og floder. Grus- og stenrev, pynter, tangkanter og strømkanter under dæmninger. Lavt vand i skumringen og om natten, dybere på lyse dage og midt på sommeren.",
+   "when": "Gyder tidligt om foråret lige efter isen er gået over grus og sten på lavt vand eller i floder. Bedst forår og efterår. Æder mest ved daggry, skumring, om natten og på blæsende eller overskyede dage med svagt lys.",
+   "tactics": "Træk en jig med en småfisk langsomt hen ad bunden på stenede pynter. Om aftenen kan du trolle eller kaste lavtgående crankbaits langs revkanter og blæsende kyster.",
+   "eating": "En af de bedste ferskvandsfisk at spise: fast, hvid og mild. Tjek lokale råd om kviksølv i store fisk.",
+   "care": "Fredningstider i gydeperioden og mindstemål er almindelige. Pas på de skarpe tænder og gællelågene, når du afkroger.",
+   "baits": [
+    "Regnorme",
+    "Levende småfisk",
+    "Igler",
+    "Strimler af agnfisk"
+   ],
+   "lures": [
+    "Jig og småfisk",
+    "Jig med gummihale",
+    "Crankbaits",
+    "Blade baits",
+    "Spinnerrigge"
+   ],
+   "lookAlikes": {
+    "zander": "Sandart er dens europæiske slægtning: ingen hvid spids på den nederste halelap og ingen mørk plet bagest på den første rygfinne.",
+    "yellowPerch": "Gul aborre er højere i kroppen med tydelige lodrette striber, en lille mund og ingen hugtænder."
+   }
+  },
+  "northernPike": {
+   "name": "Gedde",
+   "summary": "Et langstrakt rovdyr i det nordlige Nordamerika og Europa. Voldsomme hug og størrelse gør den til et topmål for spinnefiskere.",
+   "identify": "Lang krop med rygfinnen sat langt tilbage. Andenæb-snude fuld af skarpe tænder. Grøn til oliven med rækker af lyse, bønneformede pletter. Kinden helt skællet, gællelåget kun skællet i den øvre halvdel.",
+   "where": "Tangbevoksede bugter, rørkanter, langsomme åstrækninger og kanter i søer. Små gedder står i tang; store trækker om sommeren til dybere, køligere vand og patruljerer kanter ved stimer af foderfisk.",
+   "when": "Gyder tidligt om foråret på oversvømmede lavvandede områder lige efter isen er gået. Æder godt i køligt vand, så forår, efterår og vinter er bedst; om sommeren fisk tidligt eller dybt. Aktiv hele dagen, ofte bedst i svagt lys.",
+   "tactics": "Kast blink eller jerkbaits langs tangkanter og over nedsunkne tangtoppe og varier tempoet. Om vinteren ligger du en død agnfisk på bunden nær kanter. Brug altid et stål- eller kraftigt forfang.",
+   "eating": "Velsmagende hvidt kød med mange Y-ben; mindre gedder er bedst til bordet. Sæt store hunner ud.",
+   "care": "Fredningstid om foråret er almindelig, især i Europa. Brug stålforfang, en lang tang og et stort net; afkrog hurtigt og støt kroppen.",
+   "baits": [
+    "Død skalle eller sild",
+    "Smelt",
+    "Levende agnfisk",
+    "Sardin"
+   ],
+   "lures": [
+    "Blink",
+    "Spinnerbaits",
+    "Store gummifisk",
+    "Jerkbaits",
+    "Spinnere",
+    "Geddestreamere"
+   ],
+   "lookAlikes": {
+    "muskellunge": "Muskellunge har mørke tegn på en lys krop og ingen skæl på den nederste kind; geddens har lyse pletter på en mørk krop."
+   }
+  },
+  "rainbowTrout": {
+   "name": "Regnbueørred",
+   "summary": "Stammer fra det vestlige Nordamerika og er udsat vidt omkring i Europa og Australien. Kæmper hårdt, springer og tager agn, kunstagn og fluer.",
+   "identify": "Strømlinet, sølvfarvet til olivenfarvet krop med et lyserødt eller rødt bånd langs siden. Små sorte pletter over ryggen, rygfinnen og hele halen. Lille fedtfinne. Munden slutter nær øjets bagkant.",
+   "where": "Kolde åer, bække, søer og reservoirer. I åer ved stryg, hovedet af høl og strømkanter. I søer ved tilløb, pynter og de køligere dybder om sommeren. Udsatte fisk svømmer ofte nær overfladen.",
+   "when": "Vilde fisk gyder fra sen vinter til forår i grusbække (i Australien cirka juni til oktober). Bedst ved cirka 10 til 18 °C vandtemperatur. Æder ved skumring og under insektklækninger; undgår varmt vand.",
+   "tactics": "I åer lader du en nymfe eller en orm drive naturligt gennem stryg og kanter. I søer kaster du en lille spinner eller blink og trækker langsomt ind, eller hænger agn under en flåd nær tilløb.",
+   "eating": "Meget god spisefisk med lyserødt til hvidt kød. Hold den kølig og spis den frisk. Vilde fisk er nogle steder kun til fang og slip.",
+   "care": "Fredningstider, redskabsregler og fang-og-slip-vande er almindelige for ørred. Fugt hænderne før du rører fisken, og hold den i vandet ved udsætning.",
+   "baits": [
+    "Orme",
+    "Fluelarver",
+    "Laksekaviar",
+    "Majs",
+    "Dej",
+    "Melorme"
+   ],
+   "lures": [
+    "Små spinnere",
+    "Blink",
+    "Nymfer",
+    "Tørfluer",
+    "Woolly buggers",
+    "Små wobblere"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Ørred har røde eller orange pletter med lyse kranse og få pletter på halen; regnbueørred har et lyserødt bånd og en plettet hale.",
+    "cohoSalmon": "Sølvlaks har hvidt tandkød i en mørk mund og pletter kun på den øvre halelap; regnbueørred har en lys mund og en helt plettet hale."
+   }
+  },
+  "crucianCarp": {
+   "name": "Karuds",
+   "summary": "En lille, højrygget europæisk karpefisk i damme og søer. Sky, forsigtige bidere, som belønner fint fiskeri med flåd.",
+   "identify": "Meget høj, rund krop, bronze til gylden. Ingen skægtråde. Lang rygfinne med en udadbuet kant. Afrundede finner og hale. Unge fisk har ofte en mørk plet ved halerod.",
+   "where": "Små, stillestående, tangbevoksede damme, gamle grusgrave og søbredder. Søg nær åkander, rørskove og bløde, mudrede bunde, som regel på mindre end 2 m vand.",
+   "when": "Gyder fra sent forår til forsommer i varmt vand. Æder bedst fra sent forår til tidligt efterår, mest ved daggry og skumring. Meget rolig i koldt vand.",
+   "tactics": "Brug en følsom flåd, belastet så kun en lille spids står frem, tynd line og en lille krog. Fisk over lidt løst foder tæt på åkander og slå ind ved det mindste dyk eller løft.",
+   "eating": "Spiselig men benet; sættes som regel ud igen.",
+   "care": "Ægte karudser er i tilbagegang nogle steder, delvis på grund af blanding med guldfisk og karper. Mange fiskevande beder om, at alle sættes ud.",
+   "baits": [
+    "Fluelarver",
+    "Sukkermajs",
+    "Brødstanser",
+    "Små pellets",
+    "Orme",
+    "Casters"
+   ],
+   "lures": [
+    "Små nymfer",
+    "Bittesmå brødfluer",
+    "Små fluelarve-fluer"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Karpe har fire skægtråde omkring munden og en længere krop; karuds har ingen skægtråde.",
+    "commonBream": "Brasen er fladere med en lang gattefinne og en fremskydelig rørmund; karuds er rundere med en kort gattefinne."
+   }
+  },
+  "commonCarp": {
+   "name": "Karpe",
+   "summary": "En stærk, tung bundæder, hjemmehørende i Europa og Asien, indført i Nordamerika og Australien. Eftertragtet for størrelse og lange, kraftfulde drill.",
+   "identify": "Tyk krop, bronze til guld, med store skæl (spejlkarper har spredte store skæl, læderkarper næsten ingen). Fire skægtråde ved munden. Lang rygfinne med en savtakket pig forrest.",
+   "where": "Søer, damme, langsomme åer og kanaler. Langs rørskove, åkander, overhængende træer, grusbanker og mudrede bugter. Varme, lavvandede bredder om foråret og sommeren; dybere områder om vinteren.",
+   "when": "Gyder fra sent forår til forsommer i tangbevoksede lavvandede områder, når vandet er omkring 18 °C. Æder mest fra forår til efterår, ofte ved daggry, skumring og om natten. Kan stadig fanges om vinteren, men langsommere.",
+   "tactics": "Fisk en boilie eller majs på hårmontage som bolt rig over et lille foderleje og vent. Om sommeren sniger du dig langs bredden og flyder brød eller hundekiks ud til fisk, der æder i overfladen.",
+   "eating": "Spises meget i Europa og Asien; kan smage mudret fra visse vande. Brug en polstret afkrogningsmåtte og afkrog omhyggeligt fisk, du sætter ud.",
+   "care": "I Australien og dele af Nordamerika er den et skadedyr og må ofte ikke genudsættes levende. Mange europæiske fiskevande kræver, at alle karper sættes ud.",
+   "baits": [
+    "Boilies",
+    "Sukkermajs",
+    "Brød",
+    "Pellets",
+    "Orme",
+    "Tigernødder"
+   ],
+   "lures": [
+    "Brød- eller hundekiksfluer",
+    "Små nymfer",
+    "Karpeæg-fluer"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Karuds har ingen skægtråde og en højere, rundere krop; karpe har fire skægtråde.",
+    "tench": "Suder er olivengrøn med bittesmå skæl, røde øjne og kun to små skægtråde."
+   }
+  },
+  "europeanPerch": {
+   "name": "Aborre",
+   "summary": "Den stribede aborre fra europæiske søer og åer, også indført i Australien som redfin. Dristig, let at fange og god at spise.",
+   "identify": "Pukkelrygget, grønlig krop med fem til ni mørke lodrette striber. To adskilte rygfinner, den første pigget med en mørk plet bagest. Orange til røde bug- og gattefinner. Ru skæl.",
+   "where": "Søer, langsomme åer, kanaler og reservoirer. Ved tangbede, rør, broer, fortøjede både, nedsunkne træer og kanter. Små aborrer stimer på lavt vand; større fisk står dybere og nær strukturer.",
+   "when": "Gyder om foråret og lægger bånd af rogn på planter og grene. Bider hele året; efterår og vinter giver de største fisk. Mest aktiv ved skumring og på overskyede dage.",
+   "tactics": "Fisk med dropshot og en lille gummihale nær broer, både og kanter og lad den næsten ikke bevæge sig. Eller fisk med flåd og orm tæt på dækning; aborrer står ofte under fortøjede både.",
+   "eating": "Fremragende faste hvide filleter. Pigfinner og sejt skæl; skind eller filetér den.",
+   "care": "Skarpe pigge på rygfinnen og gællelåget. I dele af Australien er redfin et erklæret skadedyr og må ikke genudsættes levende eller flyttes.",
+   "baits": [
+    "Orme",
+    "Fluelarver",
+    "Små levende fisk",
+    "Rejer",
+    "Casters"
+   ],
+   "lures": [
+    "Små spinnere",
+    "Dropshot-gummiagn",
+    "Små jigs",
+    "Små crankbaits",
+    "Streamere"
+   ],
+   "lookAlikes": {
+    "yellowPerch": "Gul aborre ligner den meget, men har gullige underfinner; den lever i Nordamerika, ikke Europa.",
+    "zander": "Sandart er slankere med glasagtige øjne, hugtænder og svage tegninger; aborren er pukkelrygget med tydelige striber."
+   }
+  },
+  "commonBream": {
+   "name": "Brasen",
+   "summary": "En højrygget europæisk stimefisk i søer, kanaler og langsomme åer. Fanges i mængde på feeder og flåd, en klassiker i konkurrencefiskeri.",
+   "identify": "Høj, tynd, fladsiden krop, bronzefarvet hos voksne og sølvfarvet hos unge (flire). Lang gattefinne. Lille hoved med en mund, der strækker sig ned som et rør. Mørkegrå finner. Meget slimet.",
+   "where": "Store søer, reservoirer, kanaler og langsomme, dybe åer. Æder over blød mudder og slam på åbent vand, ofte i de dybere midtpartier. Stimer strejfer rundt, så kig efter bobler og farvet vand.",
+   "when": "Gyder fra sent forår til forsommer i tangbevoksede lavvandede områder. Bedst fra sent forår til efterår. Æder kraftigt i skumringen, om natten og på varme, overskyede dage med krusning.",
+   "tactics": "Fisk med foderkurv eller method feeder over et leje af grundfoder med fluelarver og majs og kast præcist til samme sted. Stimer æder i byger, så hold pladsen fyldt op.",
+   "eating": "Benet og sjældent spist i Vesteuropa; sættes som regel ud. Hold den kun kort i et rummeligt net.",
+   "care": "På åer gælder i nogle lande fredningstid for fredfisk om foråret. Håndter den blidt; det tykke slim beskytter huden.",
+   "baits": [
+    "Fluelarver",
+    "Orme",
+    "Sukkermajs",
+    "Casters",
+    "Brød",
+    "Pellets"
+   ],
+   "lures": [
+    "Små nymfer",
+    "Blodorm-fluer",
+    "Små buzzer-fluer"
+   ],
+   "lookAlikes": {
+    "roach": "Skalle har et rødt øje, en kort gattefinne og en rundere krop; brasen har en lang gattefinne og en slimet, flad krop.",
+    "crucianCarp": "Karuds har en lang rygfinne og kort gattefinne; brasen har en kort rygfinne og lang gattefinne."
+   }
+  },
+  "europeanSeaBass": {
+   "name": "Havbars",
+   "summary": "Et sølvfarvet, kampstærkt rovdyr langs Europas kyster. Jager i brænding, ved klipper og i flodmundinger og tager kunstagn og agn tæt på land.",
+   "identify": "Strømlinet sølvkrop med mørkegrå ryg og hvid bug. To adskilte rygfinner, den første med kraftige pigge. Skarpe pigge på gællelåget. Store skæl. Unge fisk kan have sorte pletter.",
+   "where": "Brændingsstrande, klippefyldte rev, havnemoler, flodmundinger og åmundinger. Jager i hvidt vand, ved klipper og langs tidevandslinjer. Mest på lavt vand tæt på land i de varme måneder.",
+   "when": "Nær kysten mest fra forår til sent efterår med højdepunkt om sommeren og efteråret. Gyder længere ude om vinteren til det tidlige forår. Bedst ved stigende tidevand, ved daggry, skumring og nat samt i brændingen efter en blæsevejr.",
+   "tactics": "Kast ved daggry en lavtgående wobbler eller et overfladeagn over stenet bund eller ind i brændingen og træk jævnt ind. Eller fisk med blød krabbe på bunden i flodmundingens render ved stigende vand.",
+   "eating": "Fremragende spisefisk, fast og hvid. Pas på piggene ved håndtering og filetering.",
+   "care": "Strenge regler er almindelige i Storbritannien og EU: mindstemål, fangstbegrænsninger og perioder med fang og slip, der ændrer sig fra år til år. Pigge på finner og gællelåg skærer.",
+   "baits": [
+    "Blød krabbe",
+    "Havbørsteorm",
+    "Tobis",
+    "Blæksprutte",
+    "Makrelstrimmel",
+    "Sandorm"
+   ],
+   "lures": [
+    "Overfladeagn",
+    "Gummitobis",
+    "Minnow-wobblere",
+    "Metaljigs",
+    "Clouser-fluer"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticCod": {
+   "name": "Torsk",
+   "summary": "En stor koldtvandsfisk i Nordatlanten, fisket fra både og kyst. Berømt for sin spisekvalitet og vinterfiskeri.",
+   "identify": "Kraftig krop med tre rygfinner og to gattefinner. En enkelt skægtråd under hagen. Overkæben længere end underkæben. Brun, grøn eller rødlig med marmorerede pletter og en lys, buet sidelinje.",
+   "where": "Stenbund, vrag, rev og sandbanker længere ude; også stejle strande, moler og klippekyster i den kolde årstid. Store fisk står ofte dybere nær strukturer og langs grus- eller muslingebanker.",
+   "when": "Kystfiskeri er bedst sent efterår og vinter, især efter storme og ved store tidevand. Bådfiskeri over vrag virker store dele af året. Gyder fra sen vinter til forår. Æder dag og nat.",
+   "tactics": "Fra både jigger du en pilk eller gummishad nær bunden over vrag og rev. Fra kysten fisker du cocktails af sandorm og blæksprutte på pulley rig over ru bund efter pålandsvind.",
+   "eating": "Fremragende flagnende hvidt kød. Bløddræb og køl ved fangst. Bestandene er udtyndede mange steder, så tag kun det, du har brug for.",
+   "care": "Torskebestandene er under pres i mange regioner; mindstemål, fangstbegrænsninger og lukninger er almindelige og ændrer sig ofte.",
+   "baits": [
+    "Sandorm",
+    "Blød krabbe",
+    "Blæksprutte",
+    "Musling",
+    "Makrel",
+    "Knivmusling"
+   ],
+   "lures": [
+    "Pilke",
+    "Gummishads",
+    "Fjer eller muppets",
+    "Metaljigs"
+   ],
+   "lookAlikes": {
+    "pollack": "Lubbe har en fremstående underkæbe, en mørk, buet sidelinje og ingen skægtråd.",
+    "saithe": "Sej har en lige, lys sidelinje, en lidt længere underkæbe og kun en bitte lille skægtråd eller ingen.",
+    "whiting": "Hvilling er slank med en mørk plet ved brystfinnens rod og har ingen eller en meget lille skægtråd."
+   }
+  },
+  "atlanticMackerel": {
+   "name": "Makrel",
+   "summary": "En hurtig stimefisk i Nordatlanten. Kommer ind under kysten om sommeren og fanges i mængde på fjer og små kunstagn, til spisning og som agn.",
+   "identify": "Torpedoformet krop. Skiftende blågrøn ryg med mørke bølgede bånd, sølvhvid bug. To vidt adskilte rygfinner og en række små finnelets foran den dybt kløvede hale.",
+   "where": "Åben kyst, moler, havnemoler, klippeplader og både. Jager småfisk i midtvand og ved overfladen. Kommer ind under kysten med varmt vand og trækker til dybere vand om vinteren.",
+   "when": "Nær kysten mest fra sent forår til tidligt efterår i Nordatlanten. Gyder om foråret og forsommeren. Bedst ved daggry, skumring og stigende tidevand, ofte hvor dykkende fugle afslører foderfisk.",
+   "tactics": "Kast en række fjer eller et lille metalagn fra mole eller båd, lad det synke og træk så hurtigt ind med ryk. Når først en fisk er på, er stimen som regel tæt på.",
+   "eating": "Rig, fed og meget god frisk. Fordærves hurtigt: hold den kold og spis eller frys den samme dag.",
+   "care": "Tag kun, hvad du bruger. Nogle områder har fangstbegrænsninger for makrel.",
+   "baits": [
+    "Makrelstrimmel",
+    "Tobis",
+    "Fiskestrimmel under flåd",
+    "Havbørsteorm"
+   ],
+   "lures": [
+    "Fjer",
+    "Små metalspinnere",
+    "Sabiki-rigge",
+    "Små metaljigs"
+   ],
+   "lookAlikes": {}
+  },
+  "seaTrout": {
+   "name": "Havørred",
+   "summary": "Den havgående form af ørred (Salmo trutta, samme art). Vender tilbage fra havet til åer for at gyde og fiskes mest om natten.",
+   "identify": "Sølvkrop som en laks med sorte, ofte X-formede pletter, mest over sidelinjen. Tyk halerod og lige hale. Overkæben rækker forbi øjets bagkant. Samme art som ørred.",
+   "where": "Flodmundinger, fjorde, beskyttede kyster og åer. I åer hviler de om dagen i dybe høl og under dækning og trækker om natten ud til hølenes haler og glideflader. I havet nær tang, sten og åmundinger.",
+   "when": "Går op i åerne mest fra sent forår til efterår med højdepunkt om sommeren. Gyder sent efterår til vinter. I åer fisk om natten, ideelt efter mørkets frembrud på varme sommernætter. I saltvand ved daggry og skumring.",
+   "tactics": "Om natten svinger du en våd flue på tværs og nedstrøms gennem hølets hale på en langsomt synkende line. I flodmundinger og langs kysten kaster du slanke blink eller små wobblere over tang og sten ved daggry.",
+   "eating": "Fremragende lyserødt kød. Mange åer opfordrer til at sætte store eller farvede fisk ud.",
+   "care": "Licenser, sæsoner, regler for metoder og fang og slip er almindelige. Hold fisken våd og i vandet ved afkrogning.",
+   "baits": [
+    "Orme",
+    "Tobis",
+    "Små fisk",
+    "Rejer",
+    "Havbørsteorm"
+   ],
+   "lures": [
+    "Våde fluer",
+    "Tubefluer",
+    "Små spinnere",
+    "Slanke blink",
+    "Små wobblere",
+    "Overfladeagn"
+   ],
+   "lookAlikes": {
+    "atlanticSalmon": "Laks har en slank halerod, en kløvet hale og en kæbe, der slutter under øjet; havørredens kæbe går forbi øjet.",
+    "brownTrout": "Samme art. Stationære ørreder er gyldne med røde pletter; havørreder er sølvfarvede med sorte pletter."
+   }
+  },
+  "flounder": {
+   "name": "Skrubbe",
+   "summary": "En lille fladfisk langs Europas kyster, som også går op i ferskvand. Fanges fra strande, flodmundinger og åer, ofte om vinteren.",
+   "identify": "Flad, oval fisk, øjnene som regel på højre side. Brun til grønlig overside, nogle gange med matte orange pletter. Ru, tornede skæl langs sidelinjen og ved finnernes rødder. Hvid underside.",
+   "where": "Mudrede og sandede flodmundinger, havne, tidevandsåer og beskyttede strande. Trækker op ad render og kanaler ved stigende vand for at æde på mudderfladerne. Kan trække langt op ad åer ind i ferskvand.",
+   "when": "Bedst i flodmundinger fra sensommer til vinter. Trækker til havs for at gyde sent på vinteren til foråret. Æder ved stigende vand og i den første del af faldende vand, dag og nat.",
+   "tactics": "Fisk havbørsteorm eller blød krabbe på et flapper-rig med to kroge i flodmundingens render ved stigende vand. Små skinnende perler over krogen hjælper. Træk langsomt ind hvert par minutter for at bevæge agnet.",
+   "eating": "Middel til god spisefisk, bedst frisk fra rent vand. Filetér eller tilbered hel.",
+   "care": "Mindstemål gælder nogle steder.",
+   "baits": [
+    "Havbørsteorm",
+    "Blød krabbe",
+    "Sandorm",
+    "Musling",
+    "Rejer"
+   ],
+   "lures": [
+    "Skrubbeblink med agn",
+    "Små gummiorme",
+    "Perlerigge"
+   ],
+   "lookAlikes": {
+    "plaice": "Rødspætte har skarpt orange pletter, glat hud og benknopper bag øjnene; skrubben er ru langs finnernes rødder."
+   }
+  },
+  "stripedBass": {
+   "name": "Stribet bars",
+   "summary": "En stor stribet bars fra USAs atlanterhavskyst, som går op i åer for at gyde; også udsat i søer. Et topmål i brænding og flodmundinger.",
+   "identify": "Lang sølvkrop med syv eller otte ubrudte mørke striber langs siderne. To adskilte rygfinner, den første pigget. Mørk oliven til blå ryg, hvid bug. Underkæben lidt længere.",
+   "where": "Brændingsstrande, klippekyster, moler, indløb, flodmundinger og tidevandsåer; i søer åbent vand over pynter og render. Står ved strømrender, strømkanter og foderfiskestimer. Trækker nordpå om foråret, sydpå om efteråret.",
+   "when": "Gyder om foråret i åer. På atlanterhavskysten er forårs- og efterårstrækkene højdepunkterne. Æder bedst i svagt lys, om natten og ved bevægeligt tidevand; sommerfisk går ofte dybt eller æder om natten.",
+   "tactics": "Kast ved daggry og skumring svømmende plugs eller bucktails ind i brænding, strømrender og indløb og træk jævnt ind. Eller fisk bidder af bunker på bunden på en circle hook ved faldende vand.",
+   "eating": "God hvidt kød. Store fisk bærer mere forurening; følg statens råd og hold dig inden for grænserne.",
+   "care": "Slotgrænser, størrelsesregler, sæsoner og krav om circle hooks er almindelige og ændrer sig ofte. Sæt store gydefisk forsigtigt ud.",
+   "baits": [
+    "Bunker",
+    "Muslinger",
+    "Ål",
+    "Blodorme",
+    "Sandorme",
+    "Blæksprutte"
+   ],
+   "lures": [
+    "Bucktail-jigs",
+    "Gummishads",
+    "Svømmende plugs",
+    "Topwater-pencils",
+    "Clouser-fluer"
+   ],
+   "lookAlikes": {
+    "whiteBass": "Hvid bars er kortere og højere med svage, afbrudte striber; stribet bars er længere med skarpe, ubrudte striber."
+   }
+  },
+  "redDrum": {
+   "name": "Rød trommefisk",
+   "summary": "En kobberfarvet trommefisk langs USAs atlanterhavs- og golfkyst. Æder i lavvandede sumpe og flader, en favorit til synsfiskeri.",
+   "identify": "Lang krop, kobber til bronze ryg, der toner til hvid bug. En eller flere sorte pletter nær halerod. Nedadvendt mund uden skægtråde. Lige afskåret hale.",
+   "where": "Lavvandede flader, sumpkanter, østersbanker, bækmundinger, broer og brænding. Mindre fisk i flodmundinger og sumpe, ofte med halen over vand i lavt vand. Store gydefisk står i brændingen og nær indløb.",
+   "when": "Til stede hele året i store dele af udbredelsesområdet. Store fisk gyder fra sensommer til efterår nær indløb og passager. Bedst ved bevægeligt tidevand; stigende vand skubber fisk ind på fladerne. Æder dag og nat.",
+   "tactics": "Kast en guldsked eller gummiagn foran fiskene, der æder på fladerne, ved synsfiskeri. I brænding og passager fisker du skårne stykker multe eller krabbe på bunden med circle hook.",
+   "eating": "Mellemstore fisk er meget gode; store bull reds er grove og sættes som regel ud.",
+   "care": "Slotgrænser og fangstbegrænsninger er almindelige; store gydefisk skal som regel sættes ud. Brug circle hooks med agn.",
+   "baits": [
+    "Rejer",
+    "Bidder af multe",
+    "Krabbe",
+    "Menhaden",
+    "Skåret agnfisk"
+   ],
+   "lures": [
+    "Guldskeer",
+    "Gummi-paddletails",
+    "Jigs",
+    "Topwater-walkere",
+    "Krabbe- og rejefluer"
+   ],
+   "lookAlikes": {
+    "spottedSeatrout": "Spotted seatrout har mange små pletter på ryg og finner og to store hugtænder; rød trommefisk har få pletter nær halen."
+   }
+  },
+  "smallmouthBass": {
+   "name": "Smallmouth bass",
+   "summary": "En kampstærk bars i kolde, klare nordamerikanske søer og åer. Kendt for spring og kraftige udløb på let grej.",
+   "identify": "Bronze til brun krop med mørke lodrette striber eller pletter. Rødt øje hos mange fisk. Overkæben slutter under øjet, ikke bag det. Lavt hak mellem den pigfinnede og den bløde rygfinne.",
+   "where": "Stenede og gruset søer og klare åer med strøm. Pynter, store sten, grusflader, afsatser og strømkanter. Lavt vand om foråret og dybere stenstrukturer om sommeren.",
+   "when": "Gyder om foråret ved cirka 15 til 18 °C på grusreder. Aktiv fra forår til efterår med godt æde om efteråret. Svagt lys og blæsende dage hjælper i klart vand.",
+   "tactics": "Træk en tube eller Ned rig langsomt over sten og grus og efterlign en krebs. I åer kaster du en lille crankbait på tværs af strømkanter bag store sten.",
+   "eating": "God, fast hvidt kød. Mange fiskere sætter smallmouth ud, især store fisk.",
+   "care": "Nogle vande begrænser fangst under gydningen eller er fang-og-slip. Sæt rede-vogtende fisk ud nær deres rede.",
+   "baits": [
+    "Krebs",
+    "Hellgrammites",
+    "Levende småfisk",
+    "Igler",
+    "Regnorme"
+   ],
+   "lures": [
+    "Tube-jigs",
+    "Ned rigs",
+    "Dropshot-gummiagn",
+    "Jerkbaits",
+    "Crankbaits",
+    "Hair jigs"
+   ],
+   "lookAlikes": {
+    "largemouthBass": "Ørredaborre har et mørkt sidebånd og en kæbe bag øjet; smallmouth er bronzefarvet med striber og en kæbe, der slutter under øjet."
+   }
+  },
+  "muskellunge": {
+   "name": "Muskellunge",
+   "summary": "Nordamerikas største gedde, et sjældent og kraftfuldt trofæ. Kendt som fisken med ti tusinde kast.",
+   "identify": "Meget lang krop med rygfinnen sat langt tilbage. Andenæbskæber med store tænder. Lysegrøn, sølv eller bronze med mørke striber eller pletter eller uden tegning. Nederste halvdel af kind og gællelåg uden skæl.",
+   "where": "Klare søer og store åer. Tangkanter, stenrev, pynter og om sommeren åbent vand nær foderfisk. Store fisk står ofte ved de dybeste tangkanter og grunde.",
+   "when": "Gyder om foråret, som regel efter geddens, i lavvandede bugter. Sensommer og efterår er højsæson med de største fisk i koldt vand før tilfrysning. Overskyede dage og månens op- eller nedgang kan udløse æden.",
+   "tactics": "Kast store bucktails eller jerkbaits over tangkanter og afslut hver indtagning med en otte ved båden. Om efteråret troller du store crankbaits langs kanter.",
+   "eating": "Spiselig men næsten altid sat ud; vokser langsomt og er fåtallig.",
+   "care": "Høje mindstemål og fang og slip er almindeligt. Brug kraftigt grej, et stort net, en lang tang og stålforfang; hold fisken i vandet.",
+   "baits": [
+    "Store levende suckers",
+    "Store levende shinere",
+    "Store døde agnfisk"
+   ],
+   "lures": [
+    "Store bucktail-spinnere",
+    "Jerkbaits",
+    "Glidebaits",
+    "Store gummifisk",
+    "Topwater-agn"
+   ],
+   "lookAlikes": {
+    "northernPike": "Gedde har lyse pletter på en mørk krop og en fuldt skællet kind; muskellunge har mørke tegn på en lys krop."
+   }
+  },
+  "yellowPerch": {
+   "name": "Gul aborre",
+   "summary": "En lille, stimeagtig nordamerikansk aborre. Let at fange, talrig og en af de bedste panfish at spise, især gennem isen.",
+   "identify": "Gul til gylden krop med seks til otte mørke lodrette striber. To adskilte rygfinner, den første pigget. Gullige til orange underfinner. Lille mund, ingen store tænder.",
+   "where": "Søer, damme, reservoirer og langsomme åer. Nær tangkanter, sandflader, stenede forhøjninger og blød bund lige uden for kanter. Stimer trækker dybere om sommeren og vinteren.",
+   "when": "Gyder tidligt om foråret og lægger geleagtige rognbånd på planter og kvas. Bider hele året og er en topart til isfiskeri. Æder mest om dagen, bedst morgen og aften.",
+   "tactics": "Find en stime med ekkolod og jigg en lille ske eller en jig med agn lige på bunden. Når en bider, bliv stående. Om sommeren fisker du småfisk med flåd langs tangkanter.",
+   "eating": "Fremragende milde hvide filleter. Pigfinner; filetér eller skæl forsigtigt.",
+   "care": "Pigfinner og gællelåg. Fangstbegrænsninger for panfish er almindelige.",
+   "baits": [
+    "Levende småfisk",
+    "Orme",
+    "Voksmøllarver",
+    "Aborreøjne",
+    "Fluelarver"
+   ],
+   "lures": [
+    "Små jigs",
+    "Jigging-skeer",
+    "Små spinnere",
+    "Dropshot-gummiagn"
+   ],
+   "lookAlikes": {
+    "europeanPerch": "Næsten tvillinger; europæisk aborre har rødorange underfinner og lever i Europa og Australien.",
+    "walleye": "Unge amerikanske sandart har glasagtige øjne, skarpe tænder og sadelpletter, ikke tydelige striber."
+   }
+  },
+  "bluegill": {
+   "name": "Bluegill",
+   "summary": "En lille solaborre, der findes i næsten alle nordamerikanske damme og søer. Let at fange og fantastisk for begyndere og fluefiskere.",
+   "identify": "Rund, flad krop, oliven til blålilla med svage lodrette striber. Sort øreflig på gællelåget og en mørk plet bagest på den bløde rygfinne. Meget lille mund. Gydende hanner har orange bryst.",
+   "where": "Damme, søer og langsomme åer. Lavvandet tang, broer, åkander og væltede træer. Gydekolonier laver runde reder på sand eller grus på lavt vand. Større fisk står dybere om sommeren.",
+   "when": "Gyder fra sent forår gennem sommeren i vand over cirka 20 °C, ofte i bølger. Mest aktiv i de varme måneder om dagen. Langsom i koldt vand men bider gennem isen.",
+   "tactics": "Hæng et stykke orm under en lille flåd nær broer eller tangkanter. Med fluestang fisker du en lille popper eller en nymfe med gummiben over gydebede.",
+   "eating": "Sødt hvidt kød, godt stegt helt eller som små filleter.",
+   "care": "Fangst af panfish er som regel tilladt men ofte begrænset. Hold forkrøblede damme i balance ved at beholde mindre fisk.",
+   "baits": [
+    "Orme",
+    "Fårekyllinger",
+    "Voksmøllarver",
+    "Melorme",
+    "Brød"
+   ],
+   "lures": [
+    "Små jigs",
+    "Små poppere",
+    "Nymfer",
+    "Små spinnere",
+    "Bittesmå gummiagn"
+   ],
+   "lookAlikes": {
+    "blackCrappie": "Crappie har sorte pletter, en stor mund og en lang gattefinne; bluegill har en bitte lille mund og en mørk øreflig."
+   }
+  },
+  "blackCrappie": {
+   "name": "Sort crappie",
+   "summary": "En stimeagtig nordamerikansk panfish, kendt for fremragende smag. Fiskes ved kvashobe, broer og tømmer samt gennem isen.",
+   "identify": "Høj, flad sølvkrop med uregelmæssige sorte pletter. Stor mund. Lange gatte- og rygfinner næsten lige store, rygfinnen med syv eller otte pigge. Baghovedet danner en fordybning.",
+   "where": "Klare søer, reservoirer, damme og langsomme åer. Kvashobe, stående tømmer, broer, brosøjler og tangkanter. Svæver ofte i åbent vand over dybere bassiner om sommeren og vinteren.",
+   "when": "Gyder om foråret, når vandet når cirka 15 til 18 °C, i lavvandet dækning. Foråret er den letteste tid. Æder mest ved daggry, skumring og om natten under lys. Bider godt gennem isen.",
+   "tactics": "Dyp en lille jig eller småfisk lodret ned i kvashobe og tømmer og arbejd dig dybde for dybde. Om foråret flyder du en jig på lavt vand langs dækning nær gydeområder.",
+   "eating": "Fremragende mildt, flagnende hvidt kød. Den tynde mund river let, så land fisken forsigtigt.",
+   "care": "Fangstbegrænsninger og mindstemål for crappie er almindelige.",
+   "baits": [
+    "Levende småfisk",
+    "Små shinere",
+    "Voksmøllarver"
+   ],
+   "lures": [
+    "Små tube-jigs",
+    "Curly-tail-grubs",
+    "Hair jigs",
+    "Små skeer",
+    "Små spinnere"
+   ],
+   "lookAlikes": {
+    "bluegill": "Bluegill har en bitte lille mund og en mørk øreflig; crappie er plettet med en stor, tyndlæbet mund."
+   }
+  },
+  "channelCatfish": {
+   "name": "Kanalmalle",
+   "summary": "Nordamerikas mest udbredte malle, i åer, søer og damme. Stærk kæmper og god at spise.",
+   "identify": "Glat krop uden skæl, grå til oliven med lys bug. Unge og mellemstore fisk har spredte mørke pletter. Dybt kløvet hale. Afrundet gattefinne. Otte skægtråde omkring munden.",
+   "where": "Åer, reservoirer, søer og damme. Høl, kanter af render, underskårne bredder, tømmerophobninger og stenpakninger. I åer dybe høl og læsiden af strømkanter.",
+   "when": "Gyder fra sent forår til forsommer i varmt vand i hulrum. Bedst i de varme måneder. Æder mest i skumringen og om natten og efter regn, der hæver og farver vandet.",
+   "tactics": "Fisk skåret agn eller lever på glidende blyrig på bunden af høl og renders kanter om natten. Brug circle hook og lad stangen bøje sig, før du kurbler ind.",
+   "eating": "Meget god spisefisk, især mindre fisk fra rent vand. Flå før tilberedning.",
+   "care": "Skarpe pigge på ryg- og brystfinner kan give smertefulde sår. Hold fisken bag brystfinnerne.",
+   "baits": [
+    "Kyllingelever",
+    "Skåret shad",
+    "Regnorme",
+    "Stinkagn",
+    "Rejer",
+    "Dejagn"
+   ],
+   "lures": [
+    "Jigs med agn",
+    "Små crankbaits",
+    "Små skeer"
+   ],
+   "lookAlikes": {
+    "blueCatfish": "Blå malle har ingen pletter og en lige gattefinne; kanalmallens gattefinne er afrundet.",
+    "flatheadCatfish": "Fladhovedet malle har et fladt hoved, en fremstående underkæbe og en kvadratisk hale; kanalmallen har en kløvet hale."
+   }
+  },
+  "blueCatfish": {
+   "name": "Blå malle",
+   "summary": "Nordamerikas største malle. Lever i store åer og reservoirer og fiskes for sin trofæstørrelse.",
+   "identify": "Kraftig, skælløs krop, skiferblå til grå ovenpå, hvid nedenunder, ingen mørke pletter. Dybt kløvet hale. Lang gattefinne med lige kant. Otte skægtråde omkring munden. Store fisk har pukkelryg.",
+   "where": "Store åer, reservoirer og tidevandsåer. Dybe render, afsatser, udskylningshøl under dæmninger og strømkanter. Følger stimer af shad, ofte i åbent vand.",
+   "when": "Gyder fra sent forår til forsommer i hulrum. Aktiv hele året med godt vinterfiskeri efter store fisk. Æder dag og nat, ofte bedst i bevægeligt vand under dæmninger.",
+   "tactics": "Ankr op over et dybt hul eller en afsats og fisk frisk skåret shad på bunden med circle hook. Om vinteren lader du agn drive langsomt langs rendekanter.",
+   "eating": "Mindre fisk er gode at spise. Store, gamle fisk bærer mere forurening; følg lokale råd.",
+   "care": "Skarpe finnepigge. Indført og invasiv i nogle vande uden for sit naturlige udbredelsesområde, hvor hjemtagning kan opmuntres. Nogle steder gælder trofægrænser.",
+   "baits": [
+    "Skåret shad",
+    "Skåret skipjack",
+    "Levende shad",
+    "Kyllingebryst",
+    "Skåret bluegill"
+   ],
+   "lures": [
+    "Store jigs",
+    "Skeer",
+    "Blade baits"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Kanalmalle har ofte mørke pletter og en afrundet gattefinne; blå malle har ingen pletter og en lige gattefinne.",
+    "flatheadCatfish": "Fladhovedet malle er gulbrun marmoreret med en kvadratisk hale; blå malle er gråblå med en kløvet hale."
+   }
+  },
+  "flatheadCatfish": {
+   "name": "Fladhovedet malle",
+   "summary": "En stor rovlevende malle i nordamerikanske åer og reservoirer. Æder levende fisk og fanges mest om natten nær tæt dækning.",
+   "identify": "Meget fladt, bredt hoved med fremstående underkæbe. Marmoreret gul, oliven og brun. Kvadratisk til let indskåret hale, ikke kløvet. Små øjne. Otte skægtråde omkring munden.",
+   "where": "Åer og reservoirer med tømmerophobninger, nedsunkne træer, underskårne bredder, stenbunker og dybe høl. Hviler i tæt dækning om dagen og trækker ud på lavere flader og kanter for at jage om natten.",
+   "when": "Gyder tidligt om sommeren i hulrum og høl. Bedst fra sent forår til tidligt efterår i varmt vand. Æder mest om natten; fra skumring til efter midnat er bedst.",
+   "tactics": "Om natten fisker du en livlig agnfisk på et tungt rig nær tømmerophobninger eller kanten af et dybt hul. Brug stærk line og en stor circle hook, og giv fisken tid til at vende agnet.",
+   "eating": "Regnes for den bedst smagende store malle: fast hvidt kød. Sæt meget store gydefisk ud.",
+   "care": "Regler for brug af levende agnfisk varierer fra område til område. Skarpe finnepigge. Invasiv i nogle åer uden for sit naturlige udbredelsesområde.",
+   "baits": [
+    "Levende solaborrer",
+    "Levende dværgmaller",
+    "Levende shad",
+    "Levende suckers"
+   ],
+   "lures": [
+    "Store jigs",
+    "Store crankbaits",
+    "Store swimbaits"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Kanalmalle har en kløvet hale og en overhængende overkæbe; fladhovedet malle har en kvadratisk hale og en længere underkæbe.",
+    "blueCatfish": "Blå malle er gråblå med en kløvet hale; fladhovedet malle er gulbrun marmoreret med en kvadratisk hale."
+   }
+  },
+  "brownTrout": {
+   "name": "Ørred",
+   "summary": "Å- og søformen af Salmo trutta, samme art som havørred. En påpasselig, kampstærk ørred, værdsat af flue- og kunstagnfiskere i køligt, rent vand.",
+   "identify": "Gyldenbrun til olivenfarvet ryg, smørgule flanker med sorte og røde pletter, ofte med lyse kranse. Lige eller let kløvet hale med få eller ingen pletter. Fedtfinne ofte orange. Samme art som den sølvfarvede havørred.",
+   "where": "Står nær dækning: underskårne bredder, store sten, tangbede og hølenes haler. I åer kig efter kanter mellem hurtigt og langsomt vand. I søer patruljerer den bredder og kanter og går dybere i sommervarmen.",
+   "when": "Gyder om efteråret og tidligt om vinteren på rent grus. Mest aktiv i vand omkring 8 til 16 °C. Bedst forår og efterår; om sommeren fisk ved daggry, skumring og om natten. Æder hårdt under insektklækninger og efter regn har farvet vandet.",
+   "tactics": "Kast opstrøms og lad en nymfe eller tørflue drive naturligt ind i kanter og hølhoveder. I farvet vand svinger du en spinner eller streamer på tværs og nedstrøms forbi dækning og trækker så ind tæt på bredden.",
+   "eating": "God spisefisk med lyserødt til hvidt kød. Tag kun små fisk, hvor det er tilladt, og sæt store vilde fisk ud, for de er gydebestanden.",
+   "care": "Fredningstider, mindstemål og vande kun til fluefiskeri eller fang og slip er almindelige. Mange vande kræver licens plus tilladelse. Fugt hænderne før du rører fisken.",
+   "baits": [
+    "Regnorm",
+    "Fluelarver",
+    "Vårfluelarver",
+    "Lille småfisk",
+    "Græshoppe"
+   ],
+   "lures": [
+    "Spinner",
+    "Lille ske",
+    "Minnow-wobbler",
+    "Tørflue",
+    "Nymfe",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Samme art. Havørreder er sølvfarvede med færre, X-formede pletter efter tiden i havet; ørreder forbliver gyldne med røde pletter.",
+    "rainbowTrout": "Regnbueørreder har et lyserødt sidebånd og mange små pletter på halen; ørreder mangler båndet og har en næsten plettfri hale.",
+    "atlanticSalmon": "Laks har en kløvet hale, en slank halerod og en kæbe, der slutter under øjet; hos ørred rækker kæben forbi øjet."
+   }
+  },
+  "brookTrout": {
+   "name": "Bækørred",
+   "summary": "En lille, farverig fjeldørred fra det østlige Nordamerika, indført i dele af Europa. Lever i kolde, rene bække og damme og er elsket for sit udseende.",
+   "identify": "Mørk olivenfarvet ryg med lyse, ormeagtige tegn, lyse pletter og små røde pletter med blå kranse på flankerne. Underfinner med en lys hvid forkant efterfulgt af sort. Hale næsten lige.",
+   "where": "Kolde kildebække, kildefødte åer, bæverdamme og klare søer. Står under træstammer, underskårne bredder og i faldhøl. Undgår vand meget over 20 °C, så søg nær kilder og tilløb om sommeren.",
+   "when": "Gyder om efteråret over grus, ofte hvor grundvand siver op. Æder godt fra forår til efterår, så længe vandet er køligt. Svagt lys ved daggry og skumring er bedst på små bække. På nogle søer gennem isen om vinteren.",
+   "tactics": "Nærm dig små bække lavt og langsomt nedefra. Dyp en orm eller nymfe i hver lomme og under hver træstamme. På damme virker en langsomt indtaget lille streamer eller spinner ved tangkanter godt.",
+   "eating": "Fremragende, mildt kød. Fiskene er små, så tag kun nogle få, hvor det er lovligt. Vilde fisk i små bække overfiskes let.",
+   "care": "Vilde hjemmehørende bestande er fredet nogle steder, mens den andre steder er ikke-hjemmehørende, og fangst opmuntres. Tjek lokale regler og sæsoner.",
+   "baits": [
+    "Regnorm",
+    "Lille larve",
+    "Melorm",
+    "Græshoppe",
+    "Fårekylling"
+   ],
+   "lures": [
+    "Lille spinner",
+    "Mikroske",
+    "Tørflue",
+    "Nymfe",
+    "Lille streamer"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Bækørred har lyse pletter på en mørk krop og ormetegn på ryggen; ørred har mørke pletter på en lys krop.",
+    "lakeTrout": "Amerikansk søørred har en dybt kløvet hale, ingen røde pletter og gråt udseende; bækørred har en mere lige hale og røde pletter.",
+    "arcticChar": "Fjeldørred mangler ormetegnene på ryg og rygfinne, som bækørred altid har."
+   }
+  },
+  "lakeTrout": {
+   "name": "Amerikansk søørred",
+   "summary": "En stor, langlivet fjeldørred i dybe, kolde nordamerikanske søer. Fiskes med trolling om sommeren og af isfiskere om vinteren, vokser langsomt og kan blive meget stor.",
+   "identify": "Grå til grøn krop dækket af lyse pletter, ingen røde eller lyserøde pletter. Dybt kløvet hale. Stort hoved og stor mund med skarpe tænder. Underfinnerne kan have en tynd hvid kant.",
+   "where": "Dybe, klare, kolde søer. Nær overfladen og kysten om foråret efter isen er gået og igen om efteråret. Om sommeren går den dybt, ofte 15 til 40 m, under springlaget nær rev, forhøjninger og stimer af foderfisk.",
+   "when": "Gyder om efteråret på stenede banker, ofte om natten. Lavt vand om foråret og sent på efteråret, dybt hele sommeren. Foretrækker vand omkring 8 til 12 °C. Meget populær gennem isen om vinteren. Lys betyder mindre på dybt vand.",
+   "tactics": "Trol skeer eller plugs med downriggere eller blykernelinje i den dybde, hvor ekkoloddet viser foderfisk. Gennem isen jigger du en tube eller tung ske nær bunden og løfter den langsomt for at trække fisk op.",
+   "eating": "Rigt, fedt kød. Store fisk bærer højere forureningsniveauer i nogle søer, så tjek lokale råd og vælg hellere mindre fisk til bordet.",
+   "care": "Langsom vækst gør bestandene lette at overfiske, så mange vande har grænser og sæsoner. Fisk bragt op fra dybt vand kan kræve forsigtig og hurtig udsætning.",
+   "baits": [
+    "Død smelt",
+    "Cisco-strimler",
+    "Sucker-kød",
+    "Småfisk"
+   ],
+   "lures": [
+    "Tung jig",
+    "Tube-jig",
+    "Trolleske",
+    "Flutter-ske",
+    "Stor swimbait"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Bækørred har røde pletter, ormetegn på ryggen og en næsten lige hale; amerikansk søørred har en dybt kløvet hale.",
+    "arcticChar": "Fjeldørred viser ofte lyserøde eller røde pletter på bugen og en mere lav kløft; søørredens pletter er alle lyse."
+   }
+  },
+  "chinookSalmon": {
+   "name": "Kongelaks",
+   "summary": "Den største stillehavslaks, også kaldet chinook. Går mellem hav og å, med udsatte ferskvandsbestande bl.a. i De Store Søer. Eftertragtet for sin størrelse og kraft.",
+   "identify": "Blågrøn ryg, sølvfarvede sider, sorte pletter på ryg og begge halelapper. Sort tandkød ved tændernes rod. Gydende fisk bliver mørke, rødlige eller olivenfarvede. Stor, kraftig krop.",
+   "where": "I havet langs strømkanter, pynter og stimer af foderfisk, ofte dybt. I store søer følger den koldt vand og foderfisk, dybt om sommeren. I åer står den i dybe høl og trækker under gydevandringen.",
+   "when": "Trækket går op i åerne fra forår til efterår afhængigt af bestanden og gyder sidst på sommeren til efteråret, hvorefter de dør. Søfisk samles nær åmundinger sent på sommeren. Bedst ved daggry og på overskyede dage.",
+   "tactics": "Trol en flasher med en hoochie eller skåret sild i den dybde, hvor foderfisk viser sig på ekkoloddet. I åer trækker du plugs baglæns eller lader rogn drive gennem dybt stående vand.",
+   "eating": "Fremragende, rigt kød. Bløddræb og læg på is hurtigt. Nogle søer har kostråd for store fisk.",
+   "care": "Nogle træk er truede, så sæsoner, regler for hjemtagning og redskabsgrænser ændrer sig ofte og kan lukke med kort varsel. Tjek de gældende regler før hver tur.",
+   "baits": [
+    "Kureret laksekaviar",
+    "Sild",
+    "Ansjos",
+    "Sardinstrimler"
+   ],
+   "lures": [
+    "Trolleske",
+    "Flasher og hoochie",
+    "Plug",
+    "Stor spinner",
+    "Drift bobber"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Kongelaks har sort tandkød og pletter på begge halelapper; sølvlaks har hvidt tandkød og pletter kun på den øvre halelap.",
+    "rainbowTrout": "Havgående regnbueørred (steelhead) har en hvid mund, færre gattefinnestråler og et lyserødt bånd; kongelaksens mund er sort indvendigt."
+   }
+  },
+  "cohoSalmon": {
+   "name": "Sølvlaks",
+   "summary": "En stillehavslaks, også kaldet coho. Går mellem hav og å, med udsatte bestande i De Store Søer. Kendt for luftige kampe og for at tage kunstagn villigt.",
+   "identify": "Metalblå ryg, lyse sølvfarvede sider, små sorte pletter på ryggen og kun på den øvre lap af halen. Hvidt tandkød ved tændernes rod. Gydende hanner bliver røde med krogkæbe.",
+   "where": "I havet nær overfladen over dybere vand, langs tidevandslinjer og omkring stimer af foderfisk. I søer strejfer den rundt i åbent vand langs temperaturspring. I åer står den i langsomme høl, bagvande og nær træ-dækning.",
+   "when": "Går op i åer fra sensommeren ind i vinteren og gyder om efteråret og tidligt om vinteren, hvorefter den dør. Fiskene står nær overfladen tidligt på dagen. Regn, der hæver åerne, bringer ofte friske fisk ind.",
+   "tactics": "Trol hurtigt nær overfladen med skeer eller agn bag en flasher. I åer kaster du spinnere eller twitcher jigs gennem langsomme høl og trækker jævnt ind.",
+   "eating": "Meget god, mildt rødt kød. Bløddræb og køl hurtigt. Tjek lokale råd om forurening for fisk fra De Store Søer.",
+   "care": "Vilde fisk og udklækningsfisk kan have forskellige regler, ofte baseret på om fedtfinnen er klippet. Sæsoner og hjemtagning ændrer sig fra år til år.",
+   "baits": [
+    "Kureret laksekaviar",
+    "Silde-strimmel",
+    "Ansjos",
+    "Rejer"
+   ],
+   "lures": [
+    "Spinner",
+    "Ske",
+    "Flasher og hoochie",
+    "Twitching-jig",
+    "Streamerflue"
+   ],
+   "lookAlikes": {
+    "chinookSalmon": "Sølvlaks har hvidt tandkød og pletter kun på den øvre halelap; kongelaks har sort tandkød og pletter på hele halen.",
+    "rainbowTrout": "Regnbueørred har et lyserødt bånd og pletter lige over hele halen; sølvlaks mangler det lyserøde bånd."
+   }
+  },
+  "whiteBass": {
+   "name": "Hvid bars",
+   "summary": "En lille, stimeagtig tempereret bars i nordamerikanske åer og reservoirer. Findes ofte i store mængder og fanges hurtigt, når stimer jager foderfisk ved overfladen.",
+   "identify": "Sølvfarvet, høj og sammentrykt krop med tynde mørke vandrette striber, ofte svage eller afbrudte. To rygfinner, næsten adskilte. Lille hoved med en lidt fremstående underkæbe.",
+   "where": "Åbent vand i reservoirer og store åer nær pynter, flader og rendekanter. Om foråret samles den under dæmninger og i bifloder. Om sommeren følger den stimer af shad og kan ses bryde overfladen.",
+   "when": "Gyder om foråret i bifloder og under dæmninger, når vandet når cirka 12 til 18 °C. Sommer og tidligt efterår bringer overfladeæden ved daggry og skumring. Stimerne er i bevægelse, så hold øje med fugle og boblende vand.",
+   "tactics": "Når fisk bryder overfladen, kaster du en lille ske eller jig ind i boblerne og trækker hurtigt ind. Om foråret fisker du jigs eller småfisk i strømmen under dæmninger og i tilløbsbække.",
+   "eating": "God at spise frisk. Fjern den mørkerøde linje langs fileten for mildere smag. Som regel talrig.",
+   "care": "Ofte generøse grænser, men nogle vande sætter regler, hvor hvid bars og hybrider eller stribet bars blandes. Piggene på rygfinnen er skarpe.",
+   "baits": [
+    "Levende småfisk",
+    "Shad",
+    "Små krebs",
+    "Skåret agn"
+   ],
+   "lures": [
+    "Lille ske",
+    "Spinner",
+    "Grub på jighoved",
+    "Topwater-popper",
+    "Blade bait"
+   ],
+   "lookAlikes": {
+    "stripedBass": "Stribet bars er længere og slankere med tydelige, ubrudte striber og to tandfelter på tungen; hvid bars har ét."
+   }
+  },
+  "zander": {
+   "name": "Sandart",
+   "summary": "Et stort europæisk rovdyr i familie med aborre og amerikansk sandart. Æder i svagt lys med sine store øjne og fiskes for sin kamp og fremragende hvide kød.",
+   "identify": "Lang, slank krop, gråegrøn ryg, sølvfarvede sider med mørkere lodrette striber. To adskilte rygfinner, den første pigget, med rækker af mørke pletter. Store glasagtige øjne. Fremtrædende hugtænder.",
+   "where": "Uklare søer, langsomme åer, kanaler og reservoirer. Står nær strukturer ved bunden: kanter, rendekanter, brosøjler, havnemoler og hængere. Trækker op på lavere vand i svagt lys og farvet vand.",
+   "when": "Gyder om foråret, når vandet når cirka 10 til 14 °C, og hannerne vogter reder. Bedst fra sensommer gennem efterår og vinter. Æder mest i skumringen, ved daggry, om natten og på overskyede dage eller i farvet vand.",
+   "tactics": "Lad en gummishad hoppe langs bunden med korte løft og hold kontakt, mens den falder. Fra båd jigger du lodret over kanter. Statiske døde agnfisk på lette rigge virker i skumringen, fordi sandart taber agn ved modstand.",
+   "eating": "Fremragende fast hvidt kød med få ben. Tag kun, hvad du har brug for, og sæt store gydefisk ud.",
+   "care": "På det europæiske fastland er fredningstid om foråret og mindstemål almindelige. I dele af Storbritannien er den ikke hjemmehørende, og reglerne for udsætning eller flytning varierer. Pas på tænderne og rygfinnens pigge.",
+   "baits": [
+    "Små døde agnfisk",
+    "Levende skalle",
+    "Fiskestrimmel",
+    "Regnorm"
+   ],
+   "lures": [
+    "Gummishad på jighoved",
+    "Dropshot-orm",
+    "Slank crankbait",
+    "Blade bait",
+    "Lodret jig"
+   ],
+   "lookAlikes": {
+    "walleye": "Amerikansk sandart har en hvid spids på den nederste halelap og en mørk plet bagest på den første rygfinne; sandart mangler begge.",
+    "europeanPerch": "Aborrer er højryggede med tydelige mørke striber, røde underfinner og ingen hugtænder; sandarten er slank med store hugtænder."
+   }
+  },
+  "tench": {
+   "name": "Suder",
+   "summary": "En kraftig, olivengrøn fisk i stille og langsomme vande i Europa, også indført i Australien. Populær blandt fredfiskefiskere for sin stærke kamp i tang.",
+   "identify": "Tyk krop med bittesmå skæl under et slimlag, oliven til gyldengrøn. Lille rødorange øje. En lille skægtråd i hver mundvig. Afrundede finner, hanner med større bugfinner.",
+   "where": "Tangbevoksede søer, damme, grusgrave og langsomme åer med blød bund. Æder tæt ved åkander, rørskove og tangkanter, som regel på bunden. Bobler, der stiger op i tætte klynger, markerer ofte ædende fisk.",
+   "when": "Gyder fra sent forår og sommer, når vandet passerer cirka 18 °C. Bedst fra sent forår til tidligt efterår. Æder mest ved daggry og i de første lystimer. Bliver træg, når vandet bliver koldt.",
+   "tactics": "Riv eller foder en plads ved tang og fisk så en liggende flåd med majs eller orm. En method feeder eller åben foderkurv med grundfoder og fluelarver virker også godt over en ryddet plet.",
+   "eating": "Spiselig men ofte mudret i smagen og sjældent taget med. De fleste fiskere sætter alle suder hurtigt ud.",
+   "care": "Mange vande har fredningstid for fredfisk eller regler for hjemtagning og flytning. Behandl det beskyttende slim varsomt: fugtige hænder og en blød måtte.",
+   "baits": [
+    "Sukkermajs",
+    "Fluelarver",
+    "Casters",
+    "Rød orm",
+    "Brødflage",
+    "Små pellets"
+   ],
+   "lures": [
+    "Lille belastet nymfe",
+    "Blodorm-flue",
+    "Lille buzzer-flue"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Karuds er høj, bronzefarvet og har ingen skægtråde; suder er olivengrøn med bittesmå skæl, røde øjne og to skægtråde."
+   }
+  },
+  "roach": {
+   "name": "Skalle",
+   "summary": "En af Europas mest almindelige fredfisk. En sølvfarvet stimefisk, der æder hele året og er en fast del af både konkurrence- og fritidsfiskeriet.",
+   "identify": "Sølvkrop med blågrøn ryg, rødt øje og orange til røde underfinner. Forkanten af rygfinnen sidder lige over bugfinnernes rod. Munden på linje med eller lidt under snuden.",
+   "where": "Søer, kanaler og langsommere åer. Om sommeren ved tangkanter og over grus, om vinteren i dybere, langsommere vand som lystbådehavne, bugter og lavninger. Ofte i midtvand i klart vand og nær bunden i kulde.",
+   "when": "Gyder om foråret i tang, når vandet varmes til cirka 12 °C. Æder hele året og er en af de bedste vinterarter. Bedst i svagt lys og i let farvet vand. Klare, lyse dage presser fiskene dybere.",
+   "tactics": "Foder en jævn strøm af fluelarver eller hamp og fisk en let flåd over det; justér dybden, til bid kommer. På åer lader du en stickflåd drive ned gennem pladsen i strømmens tempo.",
+   "eating": "Spiselig men meget benet, så den spises sjældent. Bruges ofte som levende eller død agnfisk, hvor det er tilladt.",
+   "care": "Fredningstid for fredfisk gælder på mange åer. Regler for brug af skaller som agn og flytning af fisk mellem vande varierer, så tjek før du tager nogen med.",
+   "baits": [
+    "Fluelarver",
+    "Casters",
+    "Hampefrø",
+    "Brødstanser",
+    "Sukkermajs",
+    "Blodorm"
+   ],
+   "lures": [
+    "Lille nymfe",
+    "Lille våd flue",
+    "Bittesmå tørflue"
+   ],
+   "lookAlikes": {
+    "rudd": "Rudskalle har en opadvendt mund, gyldne flanker og en rygfinne bag bugfinnerne; skalle har et rødt øje og rygfinnen over bugfinnerne.",
+    "commonBream": "Unge brasen er højere og fladere med en lang gattefinne og matte finner; skalle er rundere med røde finner.",
+    "ide": "Rimte har et mindre hoved med flere, finere skæl, et gult øje og en let konkav gattefinne."
+   }
+  },
+  "rudd": {
+   "name": "Rudskalle",
+   "summary": "En gylden fredfisk, der æder ved overfladen, i tangbevoksede stille vande i Europa. Lyse finner og villighed til at tage agn nær overfladen gør den til en sommerfavorit.",
+   "identify": "Høj, gyldenbronzefarvet krop med lysende skarlagenrøde finner. Opadvendt mund egnet til at æde ved overfladen. Rygfinnen sidder tydeligt bag linjen af bugfinnerne. Skarp køl på bugen mellem bug- og gattefinne.",
+   "where": "Lavvandede, tangbevoksede søer, damme, grøfter og langsomme åer. Æder nær overfladen langs rørskove og åkander. I varmt vejr strejfer den i de øvre lag; i koldt vejr går den ned nær bunden.",
+   "when": "Gyder fra sent forår til forsommer over tang. Bedst fra sent forår til tidligt efterår i varmt, roligt vejr. Æder insekter ved overfladen om aftenen. Mere stille om vinteren end skalle.",
+   "tactics": "Foder flydende brød eller fluelarver nær rørene og fisk en let flåd sat lavt eller et langsomt synkende agn. En lille tørflue på en let fluestang fanger strejfende fisk om sommeren.",
+   "eating": "Benet og sjældent spist. Sæt fisken forsigtigt ud.",
+   "care": "Fredningstid for fredfisk og regler for flytning af fisk gælder på mange vande.",
+   "baits": [
+    "Flydende brød",
+    "Fluelarver",
+    "Casters",
+    "Sukkermajs",
+    "Små insekter"
+   ],
+   "lures": [
+    "Lille tørflue",
+    "Lille nymfe",
+    "Lille våd flue",
+    "Bittesmå spinner"
+   ],
+   "lookAlikes": {
+    "roach": "Skalle har en vandret mund, et rødt øje og en rygfinne lige over bugfinnerne; rudskalle har en opadvendt mund og rødere finner."
+   }
+  },
+  "chub": {
+   "name": "Døbel",
+   "summary": "En dristig, hårdfør åfisk i Europa, der æder næsten alt. Døbel kan fanges hele året og er et klassisk mål på små åer.",
+   "identify": "Lang, rund krop med bredt hoved og stor mund. Store skæl med mørke kanter, der giver et netmønster. Mørk gråegrøn ryg, messingfarvede sider. Rygfinne grå, gatte- og bugfinner orangerøde. Afrundet, buet gattefinne.",
+   "where": "Åer og bække, nogle gange søer. Står under overhængende træer, nær hængere, underskårne bredder, drivende affald og brosøjler. Om sommeren i hurtigere glideflader; om vinteren i langsomme, dybe pladser nær dækning.",
+   "when": "Gyder sidst på foråret på grusbanker. Æder hele året, også i koldt vand, hvor få andre fisk æder. Skumring og overskyede dage er produktive. Stigende, farvet vand efter regn er ofte fremragende.",
+   "tactics": "Fisk et stort stykke brød eller ostedej frit eller med følleje tæt på en hænger og hold stangen. Om sommeren kaster du en lille crankbait eller overfladeflue under overhængende træer.",
+   "eating": "Benet med blødt kød og sjældent spist. Sæt den ud.",
+   "care": "Åer har ofte fredningstid for fredfisk om foråret. Døbel er sky, så hold dig lav og stille ved bredden.",
+   "baits": [
+    "Brødflage",
+    "Ostedej",
+    "Regnorm",
+    "Snegle",
+    "Fluelarver",
+    "Frokostkød"
+   ],
+   "lures": [
+    "Lille crankbait",
+    "Spinner",
+    "Overfladeflue",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "ide": "Rimte har et mindre hoved, flere og mindre skæl og en konkav gattefinnekant; døbel har et stort hoved og en buet gattefinne.",
+    "asp": "Asp har en kæmpemund, der rækker under øjet, og en fremstående underkæbe; døbel har et rundere, stumpere hoved."
+   }
+  },
+  "barbel": {
+   "name": "Barbe",
+   "summary": "En kraftig bundædende åfisk i Europa, bygget til stærk strøm. Berømt for hylende udløb og et topmål for specialfiskere på åer.",
+   "identify": "Lang krop med flad bug, bronze til gyldenbrun ryg og sider. Underbidt mund med tykke læber og fire skægtråde. Koral- til orange underfinner. Høj rygfinne med en stiv, savtakket forreste stråle.",
+   "where": "Hurtige til middelhurtige åer med grus- eller stenbund. Står under tangbede, nær hængere, i dybere render og i grænsen mellem hurtigt og langsomt vand. Æder på bunden, ofte i stærk strøm.",
+   "when": "Gyder sidst på foråret på rene grusbanker. Bedst fra sommer til efterår. Æder mest i skumringen og ind i mørket. En varm periode eller stigende, farvet vand kan tænde fiskene om vinteren.",
+   "tactics": "Fod et grusstrøg med hamp og pellets og fisk så en tung feeder eller et bly med en pellet på hårmontage. Hold grejet fast, for bid kommer som regel som et pludseligt ryk.",
+   "eating": "Barberogn er giftig og må aldrig spises. Fisken er benet og sættes næsten altid ud.",
+   "care": "Sæt barbe ud efter fuld bedring med hovedet mod strømmen, da de er trætte efter en lang kamp. Fredningstid på åer er almindelig.",
+   "baits": [
+    "Helleflynder-pellets",
+    "Boilies",
+    "Frokostkød",
+    "Hampefrø",
+    "Fluelarver",
+    "Regnorm"
+   ],
+   "lures": [
+    "Tung nymfe",
+    "Lille jig",
+    "Lille gummiagn"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Karper er højryggede med en lang rygfinne langs ryggen; barber er slanke med flad bug og en kort rygfinne."
+   }
+  },
+  "ide": {
+   "name": "Rimte",
+   "summary": "En stimeagtig karpefisk i større europæiske åer og søer. Opdrættes også som guldorfe. Tager agn, kunstagn og fluer.",
+   "identify": "Kraftig krop, sølv til messing, mørkere ryg. Hovedet lille sammenlignet med døbelens. Finner lyserøde til rødlige. Øjet gulligt. Gattefinnens kant let konkav. Skæl mindre end døbelens.",
+   "where": "Store lavlandsåer, bagvande, kanaler og søer, også brakke dele af Østersøen. Står nær tang, broer og dybdeskift, ofte i midtvand. Trækker opstrøms til grus om foråret.",
+   "when": "Gyder tidligt om foråret på grus eller oversvømmet vegetation, ofte mens vandet stadig er koldt. Æder fra forår til efterår, ofte nær overfladen på insekter. Aftenen er som regel bedst.",
+   "tactics": "Fisk en flåd med fluelarver eller orm over løst foder i roligt vand. Om sommeren kaster du små spinnere eller tørfluer til fisk, der stiger nær overfladen.",
+   "eating": "Spiselig men benet. Sættes som regel ud.",
+   "care": "Fredningstid om foråret gælder i mange regioner. Regler for flytning af fisk gælder, især for den dekorative guldorfe i nogle lande.",
+   "baits": [
+    "Fluelarver",
+    "Casters",
+    "Brød",
+    "Orme",
+    "Sukkermajs"
+   ],
+   "lures": [
+    "Lille spinner",
+    "Lille ske",
+    "Nymfe",
+    "Tørflue"
+   ],
+   "lookAlikes": {
+    "chub": "Døbel har et bredt hoved, større skæl og en buet gattefinne; rimte har et mindre hoved og en let konkav gattefinne.",
+    "roach": "Skalle har et rødt øje, en mindre, højere krop og større skæl; rimte har et gult øje og en længere krop."
+   }
+  },
+  "asp": {
+   "name": "Asp",
+   "summary": "En hurtig, rovlevende karpefisk fra Central- og Østeuropa. Jager småfisk ved overfladen og er et spændende mål for kunstagnfiskere på store åer.",
+   "identify": "Lang, strømlinet sølvkrop med mørk ryg. Meget stor mund, der rækker under øjet, med en fremstående underkæbe, der passer ind i et hak i overkæben. Ingen tænder i kæberne. Grå rygfinne og hale.",
+   "where": "Store åer, reservoirer og søer med åbent vand. Jager nær stemmeværker, høfdehoveder, åmundinger og strømkanter. Jager ofte foderfisk ved overfladen og efterlader synlige plask.",
+   "when": "Gyder tidligt om foråret på grus i strøm. Bedst fra sent forår til efterår. Overfladeæden er stærkest ved daggry og skumring og på varme sommerdage. Mere stille om vinteren og æder dybere.",
+   "tactics": "Hold øje med angreb ved overfladen, kast så langt forbi dem med et slankt, tungt agn og træk hurtigt ind. Nær stemmeværker kaster du på tværs af strømmen og trækker hurtigt ind nær overfladen.",
+   "eating": "Spiselig men med mange fine ben. Sættes mest ud.",
+   "care": "Fredet eller med fredningstid i dele af udbredelsesområdet. Tjek lokale regler.",
+   "baits": [
+    "Små agnfisk",
+    "Løje",
+    "Store insekter"
+   ],
+   "lures": [
+    "Kast-jig",
+    "Slank ske",
+    "Overflade-stickbait",
+    "Pencil popper",
+    "Lille minnow-plug",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "chub": "Døbel har et rundt, stumpt hoved og en mindre mund; asp har en lang, bred mund og en fremstående underkæbe.",
+    "ide": "Rimte har en lille mund og en højere krop; asp er slank med en mund, der rækker til øjet."
+   }
+  },
+  "welsCatfish": {
+   "name": "Malle",
+   "summary": "Europas største ferskvandsfisk, en kæmpemalle i store åer og søer. Fiskes af specialister for sin størrelse og kraft.",
+   "identify": "Lang, skælløs krop med bredt, fladt hoved og en meget vid mund. To lange skægtråde på overkæben og fire korte under hagen. Bitte lille rygfinne og en meget lang gattefinne helt ud til halen. Mørkt marmoreret.",
+   "where": "Store, langsomme åer, dybe søer og reservoirer. Ligger i dybe høl, under underskårne bredder, nær væltede træer og i områder med hængere. Trækker om natten til lavere ædepladser.",
+   "when": "Gyder sidst på foråret og forsommeren, når vandet når cirka 20 °C. Mest aktiv fra sent forår til efterår i varmt vand. Æder mest om natten og i svagt lys. Inaktiv i koldt vand om vinteren.",
+   "tactics": "Fisk om natten en levende eller død agnfisk under en flåd eller på et stærkt bundrig nær hængere. Fra båd bruger du en clonk til at kalde fisk og præsenterer et agn på et lodret rig.",
+   "eating": "Små fisk er gode at spise. Store fisk kan bære højere forureningsniveauer, så sæt dem ud.",
+   "care": "Indført i nogle lande, og regler om flytning eller hjemtagning varierer. Brug stærkt grej og håndter store fisk forsigtigt på en våd måtte eller i vandet.",
+   "baits": [
+    "Levende fisk",
+    "Blæksprutte",
+    "Ormebundt",
+    "Igler",
+    "Helleflynder-pellets"
+   ],
+   "lures": [
+    "Store gummishads",
+    "Stor spinnerbait",
+    "Stor wobbler",
+    "Lipless crankbait"
+   ],
+   "lookAlikes": {
+    "burbot": "Knude har en skægtråd på hagen, to rygfinner og en marmoreret lysebrun farve; malle har seks skægtråde og en bitte lille rygfinne."
+   }
+  },
+  "grayling": {
+   "name": "Stalling",
+   "summary": "En slank, sølvfarvet fisk i kolde, rene europæiske åer med en stor, sejlagtig rygfinne. Populær blandt fluefiskere, især om efteråret og vinteren.",
+   "identify": "Sølvgrå krop med spredte sorte pletter. Meget stor rygfinne med røde og lilla tegn, større hos hanner. Lille mund, pæreformede pupiller. Har en lille fedtfinne som ørred.",
+   "where": "Hurtige til middelhurtige, kølige åer med grusbund. Står i stimer i glideflader, dybere render og hølenes haler, som regel nær bunden. Rent, iltrigt vand er afgørende.",
+   "when": "Gyder om foråret på grus. Bedst fra sensommer ind i vinteren, når stallinger æder godt i koldt vand. Midt på dagen er ofte bedst om vinteren. Meget følsom over for varmt vand og forurening.",
+   "tactics": "Fisk små belastede nymfer tæt på bunden med kort line, tjekkisk eller Euro-stil, gennem render og glideflader. At lade fluelarver drive på en stickflåd virker også.",
+   "eating": "Delikat kød, der siges at dufte af timian. Bedst spist frisk, men mange fiskere sætter alle stallinger ud.",
+   "care": "Fredet eller kun fang og slip i mange åer. Håndter blidt og sæt hurtigt ud, da stallinger er følsomme over for stress.",
+   "baits": [
+    "Fluelarver",
+    "Rød orm",
+    "Vårfluelarver",
+    "Sukkermajs"
+   ],
+   "lures": [
+    "Lille nymfe",
+    "Tørflue",
+    "Euro-nymphing-montage",
+    "Lille spinner"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Ørred har røde pletter og en lille rygfinne; stalling har en høj, sejlagtig rygfinne og en lille mund."
+   }
+  },
+  "atlanticSalmon": {
+   "name": "Laks",
+   "summary": "Nordatlantens laks, født i åer og voksen i havet, vender tilbage for at gyde. Et traditionelt fluefiskemål i Europa og det nordøstlige Nordamerika.",
+   "identify": "Sølvkrop med mørk ryg og små X-formede sorte pletter, få under sidelinjen. Slank halerod og let kløvet hale. Overkæben slutter under øjet. Gydende hanner bliver bronze og røde med krogkæbe.",
+   "where": "Åer på vej til gydepladserne. Ligger i høl og render, ved hølenes haler, over og under stryg og nær store sten. Trækker videre ved stigende vand og hviler i dybere høl, når åen er lav.",
+   "when": "Går op i åerne fra forår til efterår afhængigt af åen og gyder sent på efteråret og om vinteren. Friske fisk efter regn og ved stigende vand tager mest sandsynligt. Svagt lys og køligt vand hjælper.",
+   "tactics": "Sving en våd flue eller tubeflue på tværs og nedstrøms gennem hølet og lad den komme langsomt rundt. Tag et skridt efter hvert kast for at dække alt vandet. Spinnefiskeri virker, hvor det er tilladt.",
+   "eating": "Fremragende kød, men vilde laks sættes mest ud. Opdrætslaks er det, man normalt køber.",
+   "care": "Vilde bestande er i tilbagegang i mange regioner, og obligatorisk fang og slip, regler om kun fluefiskeri og sæsoner er almindelige. Mange vande kræver licens og en strækningstilladelse.",
+   "baits": [
+    "Store rejer",
+    "Rejer",
+    "Orm"
+   ],
+   "lures": [
+    "Våd flue",
+    "Tubeflue",
+    "Ske",
+    "Spinner",
+    "Plug"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Havørred har en lige hale, en tykkere halerod og en kæbe, der slutter bag øjet; laks har en kløvet hale og en slank halerod.",
+    "brownTrout": "Ørred er gyldenbrun med røde pletter og mange pletter under sidelinjen; laks er sølvfarvet med få."
+   }
+  },
+  "arcticChar": {
+   "name": "Fjeldørred",
+   "summary": "En koldtvands-fjeldørred i nordlige søer og åer og den nordligste ferskvandsfisk. Der findes stationære og havgående former. Farverig, især under gydning.",
+   "identify": "Slank krop, mørk ryg, sølvfarvede til orange sider med bleglyserøde, røde eller cremefarvede pletter. Bugen orange til rød hos gydende fisk. Underfinner med hvid forkant. Hale let kløvet.",
+   "where": "Dybe, kolde, klare søer, ofte på dybt vand om sommeren; også bjergbække, nordlige åer og kyster. Lavt vand nær isens afgang og om efteråret på grus. Havgående former samles nær åmundinger.",
+   "when": "Gyder om efteråret på grus eller stenet bund i søer og åer. Bedst i forsommeren nær kysten og gennem isen om vinteren. Svagt lys er bedst i klare søer.",
+   "tactics": "Gennem isen jigger du en lille ske eller jig med en fluelarve nær bunden. I åbent vand troller du eller kaster små skeer i forsommeren langs kyster og tilløb.",
+   "eating": "Fremragende lyserødt kød. Tag kun nogle få, hvor det er tilladt.",
+   "care": "Isolerede bestande er sårbare og fredet nogle steder. Sæsoner og grænser varierer meget. Fisk bragt op fra dybt vand skal sættes hurtigt ud.",
+   "baits": [
+    "Orm",
+    "Fluelarve",
+    "Lille fiskestrimmel",
+    "Rejer"
+   ],
+   "lures": [
+    "Lille ske",
+    "Lille jig",
+    "Spinner",
+    "Nymfe",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Bækørred har ormeagtige tegn på ryg og rygfinne; fjeldørred mangler dem.",
+    "lakeTrout": "Amerikansk søørred har en dybt kløvet hale og kun lyse pletter; fjeldørred har en lavere kløft og røde eller lyserøde pletter.",
+    "brownTrout": "Ørred har sorte pletter; fjeldørred har kun lyse pletter, ingen sorte."
+   }
+  },
+  "burbot": {
+   "name": "Knude",
+   "summary": "Torskefamiliens eneste ferskvandsmedlem. En koldtvands-bundfisk i nordlige søer og åer, mest fanget gennem isen om vinteren.",
+   "identify": "Lang, ålelignende krop med marmoreret gulbrun og mørk tegning. En fremtrædende skægtråd under hagen. To rygfinner, den anden meget lang, og en lang gattefinne. Små skæl og slimet hud.",
+   "where": "Dybe, kolde søer og åer med stenet eller blød bund. Om vinteren trækker den op på lavere vand for at gyde over grus og sand. Om sommeren går den dybt, under sten og i koldt vand.",
+   "when": "Gyder midt på vinteren, ofte under isen. Bedst fra sent efterår til tidligt forår. Æder mest om natten nær bunden. Inaktiv i varmt sommervand.",
+   "tactics": "Fisk en død agnfisk eller glow-jig med fisk på bunden om natten, gennem isen eller fra bredden. Læg agn over sand eller grus nær stenede skråninger.",
+   "eating": "Meget godt fast hvidt kød. Leveren spises i nogle lande. Flå før tilberedning.",
+   "care": "Uddød i dele af udbredelsesområdet, bl.a. i Storbritannien, og fredet nogle steder. Tjek lokale regler.",
+   "baits": [
+    "Død småfisk",
+    "Fiskestrimmel",
+    "Regnorm",
+    "Smelt"
+   ],
+   "lures": [
+    "Glow-jig",
+    "Jigging-ske",
+    "Rasle-ske"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Malle har seks skægtråde og en bitte lille rygfinne; knude har en skægtråd på hagen og to rygfinner."
+   }
+  },
+  "murrayCod": {
+   "name": "Murray-torsk",
+   "summary": "Australiens største ferskvandsfisk, hjemmehørende i Murray-Darling-bassinet. Et langlivet, kraftfuldt rovdyr og et ikonisk mål for kunstagnfiskere.",
+   "identify": "Tyk krop, marmoreret grøn til gulgrøn med mørkere pletter og cremefarvet bug. Stort, bredt hoved med vid mund. Afrundet hale og finner. Finner ofte med hvide kanter.",
+   "where": "Åer, billabonger og opstemninger i Murray-Darling-bassinet. Står nær hængere som væltede træer, klippebanker og underskårne bredder. Ofte i dybere høl, hvor den overfalder bytte fra dækning.",
+   "when": "Gyder fra forår til forsommer (sydlige halvkugle, cirka oktober til december). Bedst fiskeri fra sensommer til tidlig vinter. Aktiv ved daggry, skumring og om natten og ved stigende åer.",
+   "tactics": "Kast spinnerbaits eller dybe crankbaits tæt mod hængere og træk tæt ved strukturen. Overfladeagn om natten over hængere kan udløse store fisk.",
+   "eating": "God at spise, men store fisk bør sættes ud, da de er de vigtigste gydefisk.",
+   "care": "En fredningstid om foråret og slotgrænser gælder i store dele af udbredelsesområdet. Hjemmehørende fisk forvaltes stramt. Håndter store fisk med omhu.",
+   "baits": [
+    "Yabbies",
+    "Rejer",
+    "Bardi-larver",
+    "Orme"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Dyb crankbait",
+    "Overfladeagn",
+    "Stor swimbait",
+    "Chatterbait"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenPerch": {
+   "name": "Gylden aborre",
+   "summary": "En hjemmehørende australsk ferskvandsfisk, også kendt som yellowbelly eller callop. Findes i indlandsåer og søer og udsættes i opstemninger.",
+   "identify": "Høj, sammentrykt krop, olivengrøn til bronzefarvet ryg med gul bug. Lille hoved med konkav pandeprofil. Afrundet hale. Pigget forreste del af rygfinnen.",
+   "where": "Indlandsåer, søer og opstemninger i Murray-Darling-bassinet og videre. Står nær hængere, klippebanker og tømmer i opstemninger. Bevæger sig langs bredder og på lavt vand, når det er varmt.",
+   "when": "Gyder om foråret og sommeren (sydlige halvkugle) efter stigende åer. Bedst fra forår til efterår i varmere vand. Æder dag og nat, især efter regn.",
+   "tactics": "Kast små crankbaits eller spinnerbaits nær tømmer og træk langsomt ind. I opstemninger troller du små dybtgående wobblere langs kanten af nedsunket tømmer.",
+   "eating": "God, fast hvidt kød. Behold kun fisk af lovlig størrelse.",
+   "care": "Mindstemål og fangstbegrænsninger gælder mange steder. Udsatte opstemninger kan have egne regler.",
+   "baits": [
+    "Yabbies",
+    "Rejer",
+    "Orme",
+    "Bardi-larver"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Lille crankbait",
+    "Gummiagn",
+    "Lipless crankbait"
+   ],
+   "lookAlikes": {
+    "australianBass": "Australsk bars er slankere, sølvbronze med lige pandeprofil; gylden aborre har en konkav pande og gul bug."
+   }
+  },
+  "australianBass": {
+   "name": "Australsk bars",
+   "summary": "En hjemmehørende australsk fisk i østkystens åer og flodmundinger, ofte kaldt bass. Kendt for stærke kampe og for at tage kunstagn og fluer.",
+   "identify": "Sølvbronze til mørkebrun krop, høj og sammentrykt. Store øjne og lige pande. To rygfinner forbundet ved roden, den første pigget. Kløvet hale.",
+   "where": "Kyståer, flodmundinger og opstemninger i det østlige Australien. Står nær hængere, underskårne bredder og overhængende træer. Trækker til flodmundinger om vinteren for at gyde.",
+   "when": "Gyder om vinteren i flodmundinger (sydlige halvkugle, cirka juni til august). Bedst fra forår til efterår i åer og opstemninger. Skumring og daggry er mest produktive.",
+   "tactics": "Kast overfladeagn nær overhængende træer i skumringen. I opstemninger fisker du dybe crankbaits eller gummiagn omkring tømmer og pynter.",
+   "eating": "Spiselig men mest sat ud. Bedre til sport end til bordet.",
+   "care": "Sæsonlukninger i flodmundinger under vintergydningen gælder nogle steder. Sæt fisk forsigtigt ud.",
+   "baits": [
+    "Rejer",
+    "Fårekyllinger",
+    "Orme",
+    "Små fisk"
+   ],
+   "lures": [
+    "Overfladeagn",
+    "Spinnerbait",
+    "Lille crankbait",
+    "Gummiagn",
+    "Flue"
+   ],
+   "lookAlikes": {
+    "goldenPerch": "Gylden aborre har en konkav pande og gul bug; australsk bars har en lige pande og en sølvbronzefarvet krop."
+   }
+  },
+  "barramundi": {
+   "name": "Barramundi",
+   "summary": "Et stort, kraftfuldt rovdyr i det nordlige Australiens åer og flodmundinger. Kendt for springende kampe og fremragende spisekvalitet.",
+   "identify": "Langstrakt sølvkrop med mørk ryg. Stor mund, der rækker forbi øjet. To rygfinner, den første pigget. Afrundet hale. Konkav hovedprofil. Glødende rødorange øjne i visse lys.",
+   "where": "Tropiske åer, flodmundinger, mangrover og kystvande i det nordlige Australien. Står nær hængere, klippebanker, bækmundinger, afløb og udløb fra oversvømmelsesletter. Trækker opstrøms ved regntidens oversvømmelser.",
+   "when": "Gyder i flodmundinger og åmundinger omkring regntiden (sydlige halvkugle, cirka oktober til februar). Bedst under opbygningen før regntiden og afløbet efter. Æder hårdt ved tidevand, ved daggry og skumring.",
+   "tactics": "Kast hardbody-minnows eller gummiagn ind i hængere og afløb ved faldende tidevand. Trol dybe divere langs klippebanker og kanter af hængere i åer.",
+   "eating": "Fremragende hvidt kød. Behold kun fisk af lovlig størrelse og sæt store gydehunner ud.",
+   "care": "Fredningstid omkring gydningen gælder i dele af det nordlige Australien, plus mindstemål og fangstbegrænsninger. Gællelågene er skarpe, så håndter med omhu.",
+   "baits": [
+    "Levende multe",
+    "Levende rejer",
+    "Cherabin",
+    "Fiskestrimmel"
+   ],
+   "lures": [
+    "Hardbody-minnow",
+    "Gummi-paddletail",
+    "Overflade-walker",
+    "Flue",
+    "Vibe-agn"
+   ],
+   "lookAlikes": {}
+  },
+  "pollack": {
+   "name": "Lubbe",
+   "summary": "En bronze- til olivenfarvet torskefisk over stenet bund og vrag i det østlige Atlanterhav. Fiskere værdsætter dens hårde første dyk på let kunstagngrej.",
+   "identify": "Strømlinet, oliven til bronzefarvet ryg, lys bug. Tre rygfinner, to gattefinner. Underkæben stikker tydeligt forbi overkæben, og der er ingen skægtråd. Mørk sidelinje, der krummer op over brystfinnen.",
+   "where": "Fra kysten ved tangskove, stenede pynter, rev og havnemoler; større fisk ved vrag og pinakler længere ude. Står tæt på strukturer og stiger op fra dem for at æde, især i tidevandsstrøm.",
+   "when": "Nær kysten fra sent forår til efterår, med større fisk ved vrag om vinteren og det tidlige forår, når de gyder. Fra klipper bedst ved daggry, skumring og ind i mørket; skarpt middagssol presser fiskene dybere.",
+   "tactics": "Fra klipper kaster du et tangfrit gummiagn i skumringen og kurbler langsomt over tangen. Over vrag lader du en shad falde til bunden og kurbler jævnt op; når den hugger, kurbl videre og forhindr fisken i at dykke tilbage i dækningen.",
+   "eating": "God hvidfisk, lidt blødere end torsk. Bløddræb og køl hurtigt og spis frisk.",
+   "care": "Lokale bestande er nogle steder udtyndede, og mindstemål er almindelige. Fisk fra dybe vrag kan ofte ikke genudsættes med succes, så tag kun, hvad du har brug for.",
+   "baits": [
+    "Levende eller død tobis",
+    "Havbørsteorm",
+    "Makrelstrimmel",
+    "Reje",
+    "Levende brosme eller små fisk"
+   ],
+   "lures": [
+    "Gummitobis",
+    "Tangfri gummishad",
+    "Metaljig",
+    "Lavtgående plug",
+    "Synkende stickbait"
+   ],
+   "lookAlikes": {
+    "saithe": "Lubbens mørke sidelinje krummer over brystfinnen; sej har en lige, lys linje og en mørkere, grønnere ryg.",
+    "whiting": "Hvilling har en mørk plet ved brystfinnens rod og en overkæbe, der hænger over underkæben; hos lubben stikker underkæben frem."
+   }
+  },
+  "saithe": {
+   "name": "Sej",
+   "summary": "En mørk, hurtig torskefisk i Nordatlanten, kaldt coley i Storbritannien og pollock i Nordamerika. Stimer slår hårdt til på kunstagn og agn over vrag og nordlige klippekyster.",
+   "identify": "Torpedoformet, mørkegrøn til næsten sort ryg, sølvgrå sider, lys bug. Tre rygfinner. Lige, lys sidelinje. Underkæben lidt længere end overkæben, skægtråden bitte lille eller manglende. Hale let kløvet.",
+   "where": "Unge fisk omkring havne, moler og klippekyster; voksne over vrag, rev og stejle afsatser længere ude, ofte i midtvand frem for på bunden. Almindelig langs Norge, Skotland, Island og New England.",
+   "when": "Gyder på dybt vand sidst på vinteren og tidligt om foråret. Fiskeri nær kysten er bedst fra sommer til efterår; stimer æder hele dagen, og nær kysten topper aktiviteten ved daggry, skumring og i løbende tidevand.",
+   "tactics": "Over vrag eller afsatser lader du en pilk eller shad falde til bunden og kurbler hurtigt op gennem vandsøjlen, da sej ofte står højt over strukturen. Fra nordlige kyster kaster du metaljigs ind i strømmen i skumringen.",
+   "eating": "God at spise med let gråt kød, der bliver hvidt ved tilberedning. Bløddræb og køl hurtigt; velegnet til fiskefrikadeller og stegte filleter.",
+   "care": "Størrelses- og fangstregler varierer fra land til land og område til område, så tjek før du tager fisk med.",
+   "baits": [
+    "Makrelstrimmel",
+    "Sild",
+    "Tobis",
+    "Blæksprutte",
+    "Havbørsteorm"
+   ],
+   "lures": [
+    "Pilk",
+    "Gummishad",
+    "Fjer eller rejerigge",
+    "Metaljig",
+    "Ske"
+   ],
+   "lookAlikes": {
+    "pollack": "Sej har en lige, lys sidelinje; lubbens mørke linje krummer over brystfinnen, og dens ryg er bronzefarvet.",
+    "atlanticCod": "Torsk er marmoreret med en tydelig skægtråd og en lys, buet sidelinje; sej er ensfarvet mørk med en bitte lille eller ingen skægtråd."
+   }
+  },
+  "plaice": {
+   "name": "Rødspætte",
+   "summary": "En højreøjet fladfisk på europæisk sand- og grusbund, let at kende på sine orange pletter. Populær blandt båd- og strandfiskere for sin spisekvalitet.",
+   "identify": "Flad, oval krop, der ligger på venstre side med begge øjne til højre. Overside brun med skarpt orange til røde pletter, underside hvid. Glat hud, en række af 4 til 7 benknopper bag øjnene, lille mund.",
+   "where": "Sand, fint grus og muslingebanker fra lave bugter til cirka 50 m. Ofte langs banker og sandrygge, hvor tidevandet skyller føde ud, og omkring skaldyrsbanker om foråret.",
+   "when": "Gyder længere ude om vinteren og det tidlige forår. Trækker ind mod kysten for at æde fra forår til efterår, ofte mager efter gydningen og i bedste form fra midsommer. Æder mest i dagslys ved bevægeligt tidevand.",
+   "tactics": "Drift eller ligg for anker over sand med et langt forfang og tilføj farvede perler eller en ske over en agnet krog. Lad blyet hoppe langsomt hen ad bunden og giv bid tid, før du løfter ind i fisken.",
+   "eating": "Fremragende sødt hvidt kød. Spis frisk; filetér begge sider eller tilbered hel på benet.",
+   "care": "Mindstemål gælder i mange områder. Sæt små fisk hurtigt ud og fugt hænderne før du rører dem.",
+   "baits": [
+    "Havbørsteorm",
+    "Sandorm",
+    "Blød krabbe",
+    "Musling",
+    "Knivmusling",
+    "Blæksprutte-strimmel"
+   ],
+   "lures": [
+    "Fladfiskeske foran agn",
+    "Farvede perler og palietter",
+    "Lille agnet spinner"
+   ],
+   "lookAlikes": {
+    "flounder": "Skrubbe har ru, tornet hud langs finnernes rødder og sidelinjen og matte pletter; rødspætte er glat med skarpt orange pletter."
+   }
+  },
+  "giltheadBream": {
+   "name": "Guldbrasen",
+   "summary": "En højrygget havrude i Middelhavet og det østlige Atlanterhav, som nu spreder sig nordpå til Storbritannien. Den kæmper hårdt og er en af de mest værdsatte spisefisk.",
+   "identify": "Høj, oval sølvgrå krop med et gyldent bånd mellem øjnene og en mørk plet øverst på gællelåget. Tynde mørke linjer langs siderne. Stejlt hoved, stærke kæber med kindtandslignende tænder, enkelt pigget rygfinne.",
+   "where": "Flodmundinger, lagune, havne og beskyttede bugter over sand, mudder og muslingedækkede klipper, som regel 1 til 30 m. Kan lide varmt, lavt vand; i kuldeperioder trækker den til dybere vand.",
+   "when": "I Middelhavet gyder den på dybere vand fra sent efterår ind i vinteren. Bedst fiskeri er fra sent forår til efterår, når vandet er varmt, med toppe ved daggry, skumring og stigende tidevand over muslingebanker.",
+   "tactics": "Fisk en krabbe eller muslingeagn på en stærk krog med kort skaft på bunden over muslingebanker og vent; fisken tager ofte agnet i munden, før den tager det fast. Slå kun ind, når stangen trækkes jævnt ned.",
+   "eating": "Fremragende fast hvidt kød, ofte grillet eller bagt hel. Skæl godt.",
+   "care": "De stærke kæber kan knuse lette kroge og skaldyragn. Mindstemål gælder i mange lande; sæt store fisk ud, hvor du kan.",
+   "baits": [
+    "Hårdskallet eller blød krabbe",
+    "Musling",
+    "Knivmusling",
+    "Havbørsteorm",
+    "Reje"
+   ],
+   "lures": [
+    "Lille blød krabbeimitation",
+    "Lille gummireje",
+    "Let jighoved og grub"
+   ],
+   "lookAlikes": {}
+  },
+  "garfish": {
+   "name": "Hornfisk",
+   "summary": "En slank, næbbet overfladefisk, der kommer ind under kysten om sommeren, ofte sammen med makrel. Den springer og går på halen på let grej og er en almindelig fangst fra moler og klipper.",
+   "identify": "Meget lang, tynd krop med et langt næb af smalle kæber med små skarpe tænder. Blågrøn ryg, lyse sølvfarvede sider og bug. Ryg- og gattefinne sidder langt tilbage nær den kløvede hale. Benene er grønne.",
+   "where": "Nær overfladen langs klippekyster, moler, havnemundinger og åbne strande og omkring flydende tang. Følger stimer af småfisk ind i klart vand over rev og sand.",
+   "when": "I Nordeuropa kommer hornfisk ind under kysten sidst på foråret, gyder på tang i forsommeren og bliver til efteråret. De æder i dagslys tæt ved overfladen og er mest aktive i varmt, roligt, klart vand.",
+   "tactics": "Fisk en tynd makrelstrimmel 1 til 2 m under overfladen med flåd og lad flåden løbe af sted, før du slår ind, da det benede næb er svært at kroge. Let spinnefiskeri med små skeer virker også godt.",
+   "eating": "God at spise. De grønne ben er ufarlige og skyldes et naturligt pigment.",
+   "care": "Små tænder på næbbet kan snitte fingre. Afkrog hurtigt og sæt blidt ud, hvis du slipper den.",
+   "baits": [
+    "Tynd makrelstrimmel",
+    "Tobis",
+    "Lille fiskestrimmel",
+    "Havbørsteorm"
+   ],
+   "lures": [
+    "Lille spinner",
+    "Tynd metalske",
+    "Lille overfladeagn",
+    "Streamerflue"
+   ],
+   "lookAlikes": {}
+  },
+  "ballanWrasse": {
+   "name": "Berggylt",
+   "summary": "Den største almindelige læbefisk på europæiske klippekyster. Tyklæbet og stærk dykker den lige tilbage i tangen, når den hugger, hvilket gør den til en favorit for fiskere med let kunstagn- og flådgrej.",
+   "identify": "Tyk, høj krop med store skæl og store gummiagtige læber. Farven varierer: grøn, brun eller rødlig, marmoreret med lyse pletter. Lang enkelt rygfinne med skarpe pigge foran. Afrundet hale.",
+   "where": "Stenrev, tangskove, render og havnemoler, fra kantlinjen til cirka 20 m. Holder sig tæt på sten og tang, ofte inden for få meter fra dækning.",
+   "when": "Mest aktiv fra sent forår til efterår, når vandet bliver varmt; trækker dybere om vinteren. Bygger tangreder og gyder sidst på foråret og forsommeren. Æder kun i dagslys og hviler mellem sten om natten.",
+   "tactics": "Fisk et krabbe- eller ormeagn tæt på sten under en flåd eller på let leger, eller arbejd et tangfrit gummiagn langsomt gennem tangen. Hold fast ved hugget og forhindr fisken i at dykke tilbage i dækningen.",
+   "eating": "Spiselig men benet og blød; de fleste fiskere sætter dem ud.",
+   "care": "Langsomt voksende og langlivet, så de fleste fiskere sætter dem ud. Pas på de skarpe rygpigge. Mindstemål gælder i nogle områder.",
+   "baits": [
+    "Hårdskallet eller blød krabbe",
+    "Havbørsteorm",
+    "Reje",
+    "Musling",
+    "Albueskæl"
+   ],
+   "lures": [
+    "Tangfrit gummiagn",
+    "Texas-rigget creature bait",
+    "Dropshot-orm",
+    "Lille jighoved og grub"
+   ],
+   "lookAlikes": {}
+  },
+  "whiting": {
+   "name": "Hvilling",
+   "summary": "En lille, slank torskefisk, almindelig langs europæiske kyster om efteråret og vinteren. En pålidelig fangst for strand- og bådfiskere, der fisker efter mørkets frembrud.",
+   "identify": "Slank krop med sandfarvet til blågrå ryg, sølvsider og lys bug. Tre rygfinner, to gattefinner. Lille mørk plet ved brystfinnens rod. Overkæben hænger over underkæben; skægtråden er bitte lille eller manglende.",
+   "where": "Sand- og mudderbund ud for strande, flodmundinger, moler og havne, fra lav brænding til dybere vand længere ude. Trækker i store mængder tæt på kysten i de kolde måneder.",
+   "when": "Gyder om foråret. I Storbritannien og Irland er kystfiskeriet bedst fra efterår til vinter med de fleste bid efter mørkets frembrud og ved stigende tidevand.",
+   "tactics": "Kast et flapper-rig med to eller tre kroge og små strimler af fisk eller orm fra en strand eller mole om natten. Fra båd driver du over sand med agnede fjer lige over bunden.",
+   "eating": "Blødt, delikat hvidt kød. Spis meget frisk; bedst stegt eller i fiskefrikadeller.",
+   "care": "Mindstemål gælder i mange områder. Sæt små fisk hurtigt ud.",
+   "baits": [
+    "Makrelstrimmel",
+    "Blæksprutte-strimmel",
+    "Sandorm",
+    "Havbørsteorm",
+    "Tobis"
+   ],
+   "lures": [
+    "Fjer eller rejerigge",
+    "Lille metaljig",
+    "Agnet flapper med perler"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Torsk er marmoreret med en tydelig skægtråd; hvilling er ensfarvet sølv med en bitte lille eller ingen skægtråd og en mørk plet ved brystfinnens rod.",
+    "pollack": "Hos lubben stikker underkæben frem, og sidelinjen er buet; hos hvilling hænger overkæben over, og linjen er lige."
+   }
+  },
+  "spottedSeatrout": {
+   "name": "Spotted seatrout",
+   "summary": "En sølvfarvet, plettet trommefisk i flodmundinger ved Golfkysten og det sydøstlige USA, også kaldet speckled trout. En af de mest populære fisk nær kysten for kunstagn- og agnfiskere.",
+   "identify": "Langstrakt sølvkrop med mørk gråegrøn ryg og mange runde sorte pletter på ryg, rygfinner og hale. Munden orange indvendigt, med en eller to fremtrædende hugtænder i spidsen af overkæben. To rygfinner.",
+   "where": "Lavvandede tangflader, sandhuller, østersbanker og sumpkanter, som regel 1 til 3 m. Trækker til dybere render, kanaler og høl i koldt vejr eller sommervarme.",
+   "when": "Gyder om natten fra forår til sommer. Æder mest ved daggry, skumring og ved bevægeligt tidevand. De bedste måneder varierer fra region til region; kuldefronter om vinteren driver fisk ind på dybt, varmere vand.",
+   "tactics": "Drift over tangflader med en levende reje eller gummiagn under en popping cork og knald den hvert par sekunder. Ved første lys arbejder du en walking topwater over lavt tang og sandhuller.",
+   "eating": "Mildt, blødt hvidt kød. Læg hurtigt på is og spis frisk, da det ikke fryser godt.",
+   "care": "Den bløde mund river let, så brug en let bremse og et net. Slotgrænser, mindstemål og fangstbegrænsninger er almindelige; håndter store fisk blidt.",
+   "baits": [
+    "Levende reje",
+    "Finger mullet",
+    "Pinfish",
+    "Croaker",
+    "Menhaden"
+   ],
+   "lures": [
+    "Gummi-paddletail",
+    "Popping-cork-rig",
+    "Walk-the-dog-topwater",
+    "Svævende twitchbait",
+    "Guldske"
+   ],
+   "lookAlikes": {
+    "redDrum": "Rød trommefisk er bronzefarvet med en eller flere sorte øjepletter ved halerod og ingen pletter på ryggen; seatrout er sølv med mange pletter."
+   }
+  },
+  "snook": {
+   "name": "Snook",
+   "summary": "Et langt, sølvfarvet bagholdsrovdyr i Florida og Mexicogolfen, ved mangrover, broer og indløb. Berømt for stærke udløb og spring og for at skære liner over på strukturer.",
+   "identify": "Lang sølvkrop med en skarpt afgrænset sort sidelinje helt ind i halen. Skrånende pande, stor mund med fremstående underkæbe. To adskilte rygfinner. Gællelågets kant er meget skarp.",
+   "where": "Mangrovekyster, broer, havnemure, indløb og passager samt langs strande om sommeren. I koldt vejr trækker den op i åer, kanaler og dybe boligbassiner.",
+   "when": "Gyder om sommeren omkring passager, indløb og strande. Følsom over for kulde og holder op med at æde i køligt vand. Bider bedst ved bevægeligt tidevand og om natten under bro- og bryggelys.",
+   "tactics": "Lad en levende pilchard drive frit mod mangrovekanter ved faldende tidevand. Om natten kaster du jigs eller fluer op mod strømmen til skyggelinjen under bryggelys og lader dem drive ind i lyset.",
+   "eating": "God hvidt kød. Fjern skindet før tilberedning, da det giver en sæbeagtig smag.",
+   "care": "Normalt strengt forvaltet med fredningstider og slotgrænser. Det skarpe gællelåg kan skære line og hænder. Støt kroppen ved håndtering og sæt store fisk hurtigt ud.",
+   "baits": [
+    "Levende pilchard eller sardin",
+    "Pinfish",
+    "Multe",
+    "Levende reje",
+    "Bid af ladyfish"
+   ],
+   "lures": [
+    "Gummi-paddletail",
+    "Bucktail-jig",
+    "Topwater-plug",
+    "Svævende twitchbait",
+    "Hvid streamerflue"
+   ],
+   "lookAlikes": {}
+  },
+  "tarpon": {
+   "name": "Tarpon",
+   "summary": "En kæmpe sølvfarvet sportsfisk langs varme atlanterhavs- og golfkyster, kendt som silver king. Eftertragtet for sine spektakulære spring og lange kampe, næsten altid som fang og slip.",
+   "identify": "Stor, høj sølvkrop dækket af meget store, pladeagtige skæl. Opadvendt mund med en benet fremstående kæbe. Enkelt rygfinne med en lang, eftersleben sidste stråle. Dybt kløvet hale. Ruller ofte ved overfladen for at gulpe luft.",
+   "where": "Indløb, passager, broer, strande, mangrove-baglandet og åer. Unge fisk lever i brakke kanaler og damme. Store fisk følger strandene og passerer gennem passager med tidevandet.",
+   "when": "I Florida løber hovedtrækket fra forår til midsommer, med gydning på havet om sommeren. Har brug for varmt vand og bliver stille i kuldeperioder. Bider bedst ved daggry, skumring, om natten og ved stærkt tidevand.",
+   "tactics": "Lad en levende krabbe på en circle hook drive med det aftagende tidevand gennem en passage. På strande synsfisker du ruller de fisk med flue. Sænk stangspidsen mod fisken, når den springer, for at undgå brud.",
+   "eating": "Spises ikke; benet og en dårlig spisefisk. Sæt alle fisk ud.",
+   "care": "Fang og slip er normen, og hjemtagning er begrænset i mange områder. Hold store fisk i vandet til fotos og genopliv dem før udsætning.",
+   "baits": [
+    "Levende krabbe",
+    "Multe",
+    "Pinfish",
+    "Threadfin-sild",
+    "Levende reje"
+   ],
+   "lures": [
+    "Tarpon-flue",
+    "Stor gummi-swimbait",
+    "Bucktail-jig",
+    "Svømmende plug"
+   ],
+   "lookAlikes": {}
+  },
+  "bluefish": {
+   "name": "Blåfisk",
+   "summary": "Et hurtigt, tandet stimerovdyr, der findes over hele verden, kaldt tailor i Australien. Kendt for voldsomme overfladeangreb og hårde kampe på kunstagn og agn fra strande og både.",
+   "identify": "Strømlinet krop med blågrøn ryg og sølvsider. Stor mund med fremstående underkæbe og rækker af barberbladsskarpe tænder. To rygfinner, kløvet hale og en mørk plet ved brystfinnens rod.",
+   "where": "Brændingsstrande, indløb, åmundinger, pynter, moler og åbent vand, overalt hvor stimer af foderfisk samles. Bevæger sig i store stimer langs kyster og jager ofte foderfisk ind på lavt vand.",
+   "when": "I det nordøstlige USA løber sæsonen fra sent forår til efterår; i Middelhavet mest sommer til efterår. I det østlige Australien trækker tailor fra efterår ind i vinteren (sydlige halvkugle). Æder hårdest ved daggry og skumring.",
+   "tactics": "Kast metalslugs eller poppere ind i ædende stimer ved første lys og kurbl hurtigt. I den australske brænding kaster du en pilchard på sammenbundne kroge ind i render. Brug et kort stål- eller kraftigt forfang for at undgå afbidning.",
+   "eating": "Fed og kraftig i smagen; bløddræb og læg straks på is og spis frisk. Nogle områder udsteder kostråd for store fisk.",
+   "care": "Tænderne giver dybe snit: afkrog med lang tang og hold fingrene fra munden. Mindstemål og fangstbegrænsninger er almindelige.",
+   "baits": [
+    "Menhaden eller bunker",
+    "Multe",
+    "Pilchard på sammenbundne kroge",
+    "Blæksprutte",
+    "Tobis"
+   ],
+   "lures": [
+    "Metalslug eller ske",
+    "Popper",
+    "Dykkende plug",
+    "Gummiagn på tung jig",
+    "Spinner med stålforfang"
+   ],
+   "lookAlikes": {}
+  },
+  "summerFlounder": {
+   "name": "Sommerflynder",
+   "summary": "En stor venstreøjet fladfisk ved USAs atlanterhavskyst, også kaldet fluke. Værdsat for sin spisekvalitet og sin tandede, aggressive måde at æde på.",
+   "identify": "Flad krop, der ligger på højre side med begge øjne til venstre. Overside brun med spredte pletter, herunder flere tydelige øjepletter med lys kant. Underside hvid. Stor mund med skarpe tænder.",
+   "where": "Sand- og mudderbund i bugter, indløb og på kanter af render, ofte liggende på skråningen af en kant. Større fisk trækker til vrag, rev og forhøjninger nær kysten sidst på sommeren.",
+   "when": "Trækker ind i bugterne fra sent forår og bliver sommeren igennem, og trækker så ud mod havet om efteråret for at gyde. Æder bedst ved bevægeligt tidevand og klart vand, mest i dagslys.",
+   "tactics": "Drift en bucktail med en blæksprutte-strimmel eller blød hale og hold den tappende mod bunden langs rendekanter. Når du mærker vægt, vent et øjeblik og løft så fast.",
+   "eating": "Fremragende mildt hvidt kød. Filetér begge sider.",
+   "care": "Sæsoner og mindstemål er som regel strenge. Brug et net, da fisk ofte ryster sig løs ved overfladen, og pas på tænderne.",
+   "baits": [
+    "Blæksprutte-strimmel",
+    "Levende killifish",
+    "Tobis",
+    "Shiner eller spearing",
+    "Fluke-bugstrimmel"
+   ],
+   "lures": [
+    "Bucktail-jig med blød hale",
+    "Gummiagn på jighoved",
+    "Spinner-og-agn-rig"
+   ],
+   "lookAlikes": {}
+  },
+  "blackSeaBass": {
+   "name": "Sort havaborre",
+   "summary": "En kraftig bundfisk på stenet bund langs USAs atlanterhavskyst. Talrig over vrag og rev og en af de bedst smagende fisk i sit område.",
+   "identify": "Kraftig krop, mørkegrå til sort med lyse skælcentre, der giver et netagtigt udseende. Lang pigget rygfinne med hvid kant. Halen har ofte en lang stråle øverst. Gydende hanner viser en blå pukkel på hovedet.",
+   "where": "Stenet bund, vrag, rev, moler og muslingebanker, som regel 5 til 40 m. Står tæt ved strukturer, ofte i grupper. Trækker til dybere vand længere ude om vinteren.",
+   "when": "I det midtatlantiske område og New England er den nær kysten fra sent forår til efterår og gyder sidst på foråret og om sommeren. Bider hele dagen; tidevandsbevægelse hjælper.",
+   "tactics": "Fisk et high-low-bundrig med blæksprutte-strimler direkte over vrag og rev. Hold linen lodret, løft ved det første rasl og skift plads ofte, hvis bid udebliver.",
+   "eating": "Fremragende fast hvidt kød, godt helt eller filetet.",
+   "care": "Skarpe rygpigge og gællelåg; håndter med omhu. Sæsoner og mindstemål er almindelige. Fisk fra dybt vand kan lide af trykændringer.",
+   "baits": [
+    "Blæksprutte-strimmel",
+    "Musling",
+    "Krabbe",
+    "Skåret fisk",
+    "Sandorm"
+   ],
+   "lures": [
+    "Lille bucktail-jig",
+    "Diamond jig",
+    "Slow-pitch-jig",
+    "High-low-rig med teaser"
+   ],
+   "lookAlikes": {}
+  },
+  "sheepshead": {
+   "name": "Sheepshead",
+   "summary": "En stribet, højrygget fisk ved USAs atlanterhavs- og golfkyster, der æder skaldyr omkring pæle og sten. Kendt som en dygtig agntyv og god at spise.",
+   "identify": "Høj, fladtrykt krop, sølvgrå med fem eller seks tydelige sorte lodrette striber. Stærke pigge på rygfinne og gattefinne. Stump snude og en mund fuld af brede, menneskelignende tænder.",
+   "where": "Bro- og bryggepæle, moler, havnemure, stenbunker og østersbanker, tæt på alt, der er dækket af rurer. Trækker til rev og vrag nær kysten for at gyde.",
+   "when": "Gyder sidst på vinteren og det tidlige forår, når fisk samles i mængde. Bedst fiskeri er vinter til forår i Florida og ved Golfen. Bider bedst ved bevægeligt tidevand; æder i dagslys.",
+   "tactics": "Lad en violinkrabbe på en lille stærk krog falde lige ned ved pælene. Mærk efter et svagt tap og sæt krogen fast med det samme. At skrabe rurer af pælene lokker fisk til.",
+   "eating": "God, mildt hvidt kød, selvom de tykke skæl og pigge gør rengøring langsom.",
+   "care": "Pigge på finnerne er skarpe. Mindstemål og fangstbegrænsninger er almindelige.",
+   "baits": [
+    "Violinkrabbe",
+    "Sandloppe",
+    "Rurer eller østers",
+    "Levende reje",
+    "Musling"
+   ],
+   "lures": [
+    "Lille jig med agn",
+    "Lille krabbeflue",
+    "Lille blød krabbeimitation"
+   ],
+   "lookAlikes": {}
+  },
+  "redSnapper": {
+   "name": "Rød snapper",
+   "summary": "En rosenrød revfisk i Mexicogolfen og det sydøstlige USA. En værdsat spisefisk fanget over rev, vrag og boreplatforme længere ude, som regel i stramt forvaltede sæsoner.",
+   "identify": "Rosenrød krop, der toner til lyserød på bugen, med rødt øje og spids snude. Enkelt rygfinne med pigge foran. Unge fisk har en mørk plet øverst på siden under den bløde rygfinne.",
+   "where": "Rev, vrag, afsatser, kunstige rev og olie- og gasplatforme længere ude, mest 20 til 100 m. Store fisk holder sig nær bunden; mindre fisk stiger ofte op over strukturen.",
+   "when": "Gyder om sommeren. Kan fanges hele året, hvor det er åbent, men fritidssæsoner er ofte korte. Bider dag og nat; tidevandsbevægelse hjælper.",
+   "tactics": "Lad et bundrig med circle hooks og skåret agn falde ned over strukturen og kurbl op, når stangen bøjer. Er store fisk sky, lader du et let belastet agn drive frit ned af en lokkestribe.",
+   "eating": "Fremragende fast hvidt kød.",
+   "care": "Normalt korte åbne sæsoner og strenge grænser. Circle hooks og et nedsænkningsredskab hjælper udsatte fisk med at overleve.",
+   "baits": [
+    "Skåret blæksprutte",
+    "Menhaden",
+    "Sardin",
+    "Cigar minnow",
+    "Levende pinfish"
+   ],
+   "lures": [
+    "Lodret jig",
+    "Bucktail-jig",
+    "Slow-pitch-jig",
+    "Butterfly-jig"
+   ],
+   "lookAlikes": {}
+  },
+  "kingMackerel": {
+   "name": "Kongemakrel",
+   "summary": "Et langt, tandet pelagisk rovdyr i det sydøstlige USA og Golfen, kaldet kingfish. Kendt for hurtige første udløb og fanget ved trolling og levende agn nær rev og moler.",
+   "identify": "Lang, slank sølvkrop med olivenblå ryg. Sidelinjen dykker skarpt under den anden rygfinne. Den forreste rygfinne er ensfarvet grå uden sort plet. Mund fuld af skarpe tænder. Dybt kløvet hale.",
+   "where": "Rev nær kysten, vrag, afsatser, tidevandslinjer, indløb og enderne af fiskemoler, som regel i rent, varmt vand. Følger stimer af menhaden og andre foderfisk.",
+   "when": "Trækker nordpå om foråret og sydpå om efteråret, med fiskeritoppe under de træk. Gyder om sommeren. Foretrækker varmt vand og bider bedst tidligt om morgenen.",
+   "tactics": "Troll et levende agn langsomt på et stål-stinger-rig langs revkanter og tidevandslinjer. Sæt bremsen let og lad det første udløb gå, da hårdt pres trækker krogene ud.",
+   "eating": "Fed, bedst røget eller grillet frisk. Store fisk er rige på kviksølv, så begræns hvor meget du spiser, især hvis du er gravid.",
+   "care": "Tænder skærer line og fingre; brug stål og tang. Mindstemål og fangstbegrænsninger er almindelige.",
+   "baits": [
+    "Levende menhaden",
+    "Blue runner",
+    "Ribbonfish",
+    "Cigar minnow",
+    "Multe"
+   ],
+   "lures": [
+    "Trolleske",
+    "Dykkende plug",
+    "Ballyhoo-rig med skørt",
+    "Fjerjig"
+   ],
+   "lookAlikes": {}
+  },
+  "mahiMahi": {
+   "name": "Mahi-mahi",
+   "summary": "En hurtigtvoksende, farvestrålende havfisk i varme have verden over, også kaldet dolphinfish eller dorado. Fantastisk sportsfisk og fremragende at spise.",
+   "identify": "Lang krop, der smalner af mod en kløvet hale, med en rygfinne, der løber næsten hele ryggens længde. Levende grøn, blå og guld, falmer efter døden. Voksne hanner har en stejl, kantet pande.",
+   "where": "Udenfor kysten i varmt blåt vand, langs flydende tanglinjer, drivgods, bøjer og temperaturspring. Stimer samles under alt, der flyder.",
+   "when": "Ud for USAs østkyst og i Golfen mest sent forår til sommer; i Middelhavet sensommer til efterår; i Australien mest om sommeren, december til april (sydlige halvkugle). Æder i dagslys i varmt vand.",
+   "tactics": "Troll små skørtede agn eller rigget ballyhoo langs tanglinjer. Hold den første kroget fisk i vandet ved siden af båden, da resten af stimen ofte bliver tæt på; kast så agn eller jigs til dem.",
+   "eating": "Fremragende mildt kød. Køl straks: dårligt kølet fisk kan give scombroid-forgiftning.",
+   "care": "Hurtigtvoksende men populær; fangstbegrænsninger er almindelige. Sprællende fisk på dækket kan skade folk, så få dem hurtigt under kontrol.",
+   "baits": [
+    "Ballyhoo",
+    "Blæksprutte",
+    "Bidder af fisk",
+    "Levende pilchard"
+   ],
+   "lures": [
+    "Skørtet trollagn",
+    "Trollefjer",
+    "Popper",
+    "Bucktail-jig",
+    "Foderfisk-flue"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinTuna": {
+   "name": "Gulfinnet tun",
+   "summary": "En kraftfuld varmtvandstun fanget til havs i Nordamerika og Australien. Eftertragtet for lange, dybe kampe og kød af høj kvalitet.",
+   "identify": "Torpedoformet krop med mørk metalblå ryg og sølvhvid bug. Guldgult bånd langs siden. Skarpt gule finlets. Voksne udvikler lange, segllignende gule anden rygfinne og gattefinne.",
+   "where": "Til havs i blåt vand over kløfter, sokkelkanter, undersøiske bjerge og temperaturspring, ofte under fugle, ved delfiner, flydende genstande og fiskesamlere.",
+   "when": "I Mexicogolfen ofte hele året; ud for det nordøstlige USA om sommeren og efteråret; i det sydøstlige Australien ofte sent efterår til vinter (sydlige halvkugle). Mest aktiv ved daggry og skumring.",
+   "tactics": "Troll skørtede agn omkring arbejdende fugle og temperaturspring. Eller ligg for anker eller drift og foder en jævn strøm af skårne stykker, og send et kroget stykke ned ad strømmen på et fluorcarbon-forfang.",
+   "eating": "Fremragende. Bløddræb, tag ud og læg på is med det samme. Store tun har moderat kviksølv, så spis den ikke hver dag.",
+   "care": "Fangstbegrænsninger og mindstemål gælder i de fleste farvande. Lange kampe trætter fisk; genopliv udsatte fisk ved at holde dem i vandet, mens båden sejler langsomt.",
+   "baits": [
+    "Levende pilchard eller makrel",
+    "Skårne agnstykker",
+    "Blæksprutte",
+    "Flyvefisk"
+   ],
+   "lures": [
+    "Skørtet trollagn",
+    "Cedar plug",
+    "Stickbait",
+    "Popper",
+    "Metaljig"
+   ],
+   "lookAlikes": {}
+  },
+  "australasianSnapper": {
+   "name": "Snapper",
+   "summary": "En lyserød revfisk i det sydlige Australien og New Zealand, ofte bare kaldet snapper. Et topmål for både- og landfiskere og højt værdsat til bordet.",
+   "identify": "Dybt lyserød til kobberfarvet krop med mange små klare blå pletter på den øvre halvdel, der falmer med størrelsen. Store gamle fisk udvikler en pukkel på panden og en kødfuld næse. Stærke hjørnetænder, enkelt pigget rygfinne.",
+   "where": "Kystrev, stenbunker og grusflader, sandkanter nær rev og store bugter som Port Phillip, som regel 5 til 80 m. Mindre fisk i flodmundinger og havne; store fisk ved klippevægge og dybt rev.",
+   "when": "Gyder mest om foråret og sommeren (sydlige halvkugle) og trækker store fisk ind i bugterne. Æder bedst omkring daggry, skumring, om natten og ved tidevandsskift, især efter en blæst har rørt vandet op.",
+   "tactics": "Ligg for anker op mod strømmen af revet, foder berley og lad en ubelastet pilchard drive ned ad sporet. Eller hop gummiagn på lette jighoveder over rev og sandkanter og lad dem synke langsomt.",
+   "eating": "Fremragende hvidt kød, bedst fra mellemstore fisk. Bløddræb og læg på is.",
+   "care": "Mindstemål og fangstbegrænsninger gælder, og nogle områder lukker fiskeri under gydningen. Store fisk er gamle gydefisk og overlever udsætning fra lavt vand godt.",
+   "baits": [
+    "Pilchard",
+    "Blæksprutte",
+    "Saltet tun",
+    "Reje",
+    "Fiskefilet",
+    "Krabbe"
+   ],
+   "lures": [
+    "Gummi-jerk-shad",
+    "Mikrojig",
+    "Blade eller vibe",
+    "Slow-pitch-jig"
+   ],
+   "lookAlikes": {}
+  },
+  "duskyFlathead": {
+   "name": "Dusky flathead",
+   "summary": "Den største fladhoved, et bagholdsrovdyr i flodmundinger i det østlige Australien. En almindelig fangst på gummiagn og agn og højt værdsat på tallerkenen.",
+   "identify": "Lang, fladtrykt krop med bredt, fladt hoved og øjne øverst. Sandbrun til mørkegrå marmoreret, lys bug. Stor mund med små tænder. Skarpe pigge på gællelåg og rygfinne.",
+   "where": "Sand- og mudderflader, rendekanter, tangkanter og bækmundinger i flodmundinger, liggende nedgravet med kun øjnene synlige. Vender mod strømmen og venter på, at føde skylles forbi.",
+   "when": "Gyder om foråret og sommeren nær flodmundingens munding (sydlige halvkugle). Fiskeriet er bedst fra forår til efterår; langsommere om vinteren. Det aftagende tidevand fra fladerne er ofte mest produktivt.",
+   "tactics": "Hop et gummiagn langsomt langs bunden ned ad kanter, mens tidevandet falder, og pause, så det hviler på sandet. Eller lad en reje eller pilchard drive hen over flader og rendekanter.",
+   "eating": "Fremragende hvidt kød. Filetér med omhu omkring piggene.",
+   "care": "Gællelågets pigge giver smertefulde snit; greb bag hovedet eller brug læbegreb. Store fisk er gydehunner, og mange områder beskytter dem med en maksimal størrelse.",
+   "baits": [
+    "Levende eller frisk reje",
+    "Pilchard",
+    "Poddy mullet",
+    "Hvidfisk",
+    "Strand- eller blodorm"
+   ],
+   "lures": [
+    "Gummi-paddletail",
+    "Blade eller vibe",
+    "Lavtgående hardbody",
+    "Gummi-grub"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinBream": {
+   "name": "Gulfinnet brasen",
+   "summary": "En sølvfarvet brasen i flodmundinger og på strande i det østlige Australien. Påpasselig, kampstærk og at finde ved næsten enhver struktur, en hjørnesten i fiskeri med let grej og kunstagn.",
+   "identify": "Høj, oval sølvkrop med grønlig til bronzefarvet ryg. Gule bug- og gattefinner og en gul tone på den nederste hale. Lille mund med stærke tænder, enkelt pigget rygfinne.",
+   "where": "Østersstativer, klippevægge, mangroverande, broer, hængere og brændingsstrande, fra lave flader til dybere render. Æder ofte tæt mod strukturer.",
+   "when": "Trækker til flodmundinger og strande for at gyde om vinteren (sydlige halvkugle). Fanges hele året; bedst i svagt lys, efter regn og ved stigende tidevand i klart vand.",
+   "tactics": "Lad en let belastet reje med fin line synke ned ved østersstativer eller hængere. Kast små crankbaits tæt mod klippevægge og lad dem banke hen over stenene.",
+   "eating": "God, sødt hvidt kød, bedst fra mellemstore fisk. Skæl og bløddræb.",
+   "care": "Skarpe rygpigge. Mindstemål og fangstbegrænsninger gælder i de fleste stater.",
+   "baits": [
+    "Reje",
+    "Nipper eller yabby",
+    "Strandorm",
+    "Multe-strimmel",
+    "Pipi"
+   ],
+   "lures": [
+    "Gummi-grub",
+    "Lille crankbait",
+    "Blade",
+    "Lille overflade-walker"
+   ],
+   "lookAlikes": {}
+  },
+  "kingGeorgeWhiting": {
+   "name": "King George whiting",
+   "summary": "En plettet hvilling i bugter og tangflader i det sydlige Australien. Værdsat som en af landets bedst smagende fisk og en favorit for fiskere i små både.",
+   "identify": "Lang, slank krop med spids snude og lille mund. Creme til sølv med rækker af bronzebrune pletter og afbrudte linjer på overkroppen. To rygfinner, let kløvet hale.",
+   "where": "Sandpletter mellem tangenge i lave bugter og golfe som Port Phillip, Western Port og Spencer Gulf, som regel 2 til 10 m. Større fisk over dybere sand og revkanter.",
+   "when": "Bedst fiskeri om sommeren og efteråret i det sydlige Australien (sydlige halvkugle). Voksne trækker til åben kyst for at gyde sidst på efteråret og om vinteren. Bider bedst omkring tidevandsskift og i svagt lys.",
+   "tactics": "Ligg for anker over sandpletter ved siden af tang og foder berley. Brug et løbende bly og et langt forfang til en lille langskaftet krog med pipi eller blæksprutte. Vent på et jævnt træk frem for at slå ind på tap.",
+   "eating": "Fremragende delikat hvidt kød. Filetér og tilbered enkelt.",
+   "care": "Mindstemål og fangstbegrænsninger gælder. Håndter små fisk blidt og sæt dem hurtigt ud.",
+   "baits": [
+    "Pipi",
+    "Blæksprutte-strimmel",
+    "Musling",
+    "Bass yabby",
+    "Pipi-blæksprutte-cocktail"
+   ],
+   "lures": [
+    "Lille gummiorm",
+    "Blade med agn",
+    "Lille ske"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowtailKingfish": {
+   "name": "Yellowtail kingfish",
+   "summary": "En kraftfuld hestemakrel i tempererede stillehavsfarvande, kaldet kingfish i Australien og yellowtail i Californien. Kendt for brutale udløb tilbage mod rev og landgangsbroer på tungt grej.",
+   "identify": "Lang, muskuløs krop med mørk blågrøn ryg og sølvhvid bug, delt af et gult til bronzefarvet bånd fra øje til hale. Skarpt gul, dybt kløvet hale. Små skæl.",
+   "where": "Revpinakler, pynter, landgangsbroer, sejladsmarkeringer, øer og undersøiske bjerge til havs, fra lavt brusende vand til 100 m eller mere. Strejfer ofte i stimer omkring foderfisk.",
+   "when": "I Australien mest fra sent forår til efterår (sydlige halvkugle); i Californien fra forår til efterår. Æder hele dagen, ofte bedst ved daggry og stærkt tidevand.",
+   "tactics": "Fisk en levende blæksprutte eller makrel med downrigger nær revkanter og bryggepæle. Eller jigg knife jigs hurtigt gennem stimer, som ekkoloddet viser. Lås bremsen og vend fisken, før den når strukturen.",
+   "eating": "God fast kød, bedst fra mellemstore fisk; meget store fisk er grovere. Bløddræb og læg på is.",
+   "care": "Mindstemål og fangstbegrænsninger gælder i de fleste områder. Fiskene dykker hårdt mod strukturer, så brug stærk line og forfang.",
+   "baits": [
+    "Levende blæksprutte",
+    "Slimy eller blå makrel",
+    "Yellowtail scad",
+    "Sardin",
+    "Hornfisk"
+   ],
+   "lures": [
+    "Knife jig",
+    "Stickbait",
+    "Popper",
+    "Stort gummiagn",
+    "Slow-pitch-jig"
+   ],
+   "lookAlikes": {}
+  }
+ }
+}

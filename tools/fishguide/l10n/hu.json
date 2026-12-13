@@ -1,0 +1,1797 @@
+{
+ "species": {
+  "largemouthBass": {
+   "name": "Pisztrángsügér",
+   "summary": "Észak-Amerika legnépszerűbb édesvízi sporthala, Európa egyes részein is betelepítették. Keményen üti a műcsalit, szorosan a fedezékhez simul és jól harcol.",
+   "identify": "Háta zöldtől olajzöldig, hasa világos, oldalán megszakadt sötét csík. Nagy száj: a felső állkapocs túlnyúlik a szem hátsó szélén. Mély bevágás szinte kettéosztja a tüskés és a lágy hátúszót.",
+   "where": "Meleg, hínáros tavak, tavacskák és lassú folyók. Keresd a hínárszéleknél, tavirózsák között, kidőlt fáknál, stégeknél és mélyülő peremeknél. Tavasszal sekélyen, nyár közepén mélyebb peremeknél és árnyékban, ősszel újra a sekélyeken.",
+   "when": "Tavasszal ívik, amikor a víz 15-20 C körüli, a fészket sekély vízben őrzi. A meleg hónapokban a legaktívabb; nyáron a hajnal, az alkonyat és a borult napok a legjobbak. 10 C alatt lelassul.",
+   "tactics": "Súlyozott gumihalat vagy jigfejet dobj a fedezék közötti résekbe és hagyd leesni, közben figyeld a zsinórt, nem rándul-e meg. Gyenge fényben lassan, megállásokkal húzz felszíni műcsalit a hínárosok fölött.",
+   "eating": "A kisebb halak húsa finom, enyhe ízű, fehér. A nagyobb sügéreket inkább engedd vissza. A tavi halaknál tartsd be a helyi higanyfigyelmeztetéseket.",
+   "care": "Egyes helyeken az ívási időszakban korlátozzák a fogását vagy megtartását. Ahol betelepített, az áthelyezésére vagy visszaengedésére szabályok vonatkozhatnak.",
+   "baits": [
+    "Élő küsz",
+    "Giliszta",
+    "Folyami rák",
+    "Békák",
+    "Kis naphalak"
+   ],
+   "lures": [
+    "Gumigiliszták",
+    "Spinnerbaitek",
+    "Crankbaitek",
+    "Felszíni békák",
+    "Jigek",
+    "Popperek"
+   ],
+   "lookAlikes": {
+    "smallmouthBass": "A kis szájú fekete sügér bronzszínű, függőleges sávokkal, állkapcsa a szem alatt véget ér; a pisztrángsügérnek oldalcsíkja van és állkapcsa a szemen túlnyúlik."
+   }
+  },
+  "walleye": {
+   "name": "Amerikai süllő",
+   "summary": "Nagy észak-amerikai sügér, ízéért nagyra becsült. Főleg gyenge fényben táplálkozik, ezért az esti és éjszakai horgászat kifizetődő.",
+   "identify": "Hosszú, kerek test, olajzöldtől aranyig, sötét nyergekkel. Nagy, üveges szemek, amelyek visszaverik a fényt. Éles fogak. Sötét folt a tüskés hátúszó hátsó részén és fehér csúcs a farok alsó lebenyén.",
+   "where": "Nagy tavak, víztározók és folyók. Kavicsos és sziklás zátonyok, földnyelvek, hínárszélek és gátak alatti áramlástörések. Alkonyatkor és éjjel sekélyen, fényes napokon és nyár közepén mélyebben.",
+   "when": "Kora tavasszal, közvetlenül a jég elolvadása után ívik kavicson és sziklán, sekély vízben vagy folyókban. Tavasszal és ősszel a legjobb. Hajnalban, alkonyatkor, éjjel, valamint szeles vagy borult napokon táplálkozik a legtöbbet, amikor kevés a fény.",
+   "tactics": "Szikláknál, földnyelveken húzd lassan a fenéken a kishallal megfejelt jiget. Este vontass vagy dobj sekélyen járó crankbaitet a zátonyszélek és a szél által ostromolt partok mentén.",
+   "eating": "Az édesvízi halak egyik legjobbika: szilárd, fehér és enyhe ízű. A nagy halaknál nézd meg a helyi higanyfigyelmeztetéseket.",
+   "care": "Az ívási tilalom és a méretkorlát gyakori. Leakasztáskor vigyázz az éles fogakra és a kopoltyúfedőkre.",
+   "baits": [
+    "Giliszta",
+    "Élő kishal",
+    "Piócák",
+    "Vágott halcsíkok"
+   ],
+   "lures": [
+    "Jig kishallal",
+    "Jig gumicsalival",
+    "Crankbaitek",
+    "Blade baitek",
+    "Spinner szerelékek"
+   ],
+   "lookAlikes": {
+    "zander": "A fogassüllő az európai rokona: a farok alsó lebenyén nincs fehér csúcs, az első hátúszó hátsó részén pedig nincs sötét folt.",
+    "yellowPerch": "A sárga sügér magasabb testű, feltűnő függőleges sávokkal, kicsi szájjal és nincsenek agyarszerű fogai."
+   }
+  },
+  "northernPike": {
+   "name": "Csuka",
+   "summary": "Hosszú testű ragadozó, Észak-Amerika északi részén és Európában is elterjedt. Agresszív támadásai és mérete miatt a műcsalis horgászok kiemelt célpontja.",
+   "identify": "Hosszú test, a hátúszó messze hátul ül. Kacsacsőrre emlékeztető orr, tele éles fogakkal. Zöldtől olajzöldig, babszemszerű világos foltok sorával. Az arc teljesen pikkelyes, a kopoltyúfedőn csak a felső fele.",
+   "where": "Hínáros öblök, nádszélek, lassú folyószakaszok és tavak mélyülő peremei. A kis csukák a hínárban tartózkodnak; a nagyok nyáron mélyebb, hűvösebb vízbe húzódnak és a csalihalrajok szélén járőröznek.",
+   "when": "Kora tavasszal ívik elárasztott sekélyeken, nem sokkal a jég olvadása után. Hűvös vízben jól táplálkozik, ezért a tavasz, az ősz és a tél a legjobb; nyáron kora reggel vagy mélyen horgássz. Egész nap aktív, gyakran gyenge fényben a legjobb.",
+   "tactics": "Dobj kanalas villantót vagy jerkbaitet a hínárszélek mentén és elsüllyedt hínárcsúcsok fölött, váltogasd a sebességet. Télen döglött csalihalat tegyél a fenékre a mélyülők közelében. Mindig használj acél- vagy vastag előkét.",
+   "eating": "Finom fehér hús sok Y alakú szálkával; az asztalra a kisebb csukák a legjobbak. A nagy nőstényeket engedd vissza.",
+   "care": "A tavaszi tilalmi idő gyakori, főleg Európában. Használj acélelőkét, hosszú fogót és nagy merítőt; gyorsan akaszd le és tartsd meg a test súlyát.",
+   "baits": [
+    "Döglött keszeg vagy hering",
+    "Ezüstös szivárványos hal (smelt)",
+    "Élő csalihal",
+    "Szardínia"
+   ],
+   "lures": [
+    "Kanalas villantók",
+    "Spinnerbaitek",
+    "Nagy gumi swimbaitek",
+    "Jerkbaitek",
+    "Forgó villantók",
+    "Csuka streamerek"
+   ],
+   "lookAlikes": {
+    "muskellunge": "A muskellungének sötét jegyei vannak világos testén és az alsó arcán nincs pikkely; a csukának világos foltjai vannak sötét testén."
+   }
+  },
+  "rainbowTrout": {
+   "name": "Szivárványos pisztráng",
+   "summary": "Észak-Amerika nyugati részének őshonos hala, Európában és Ausztráliában is széles körben telepítették. Keményen harcol, ugrál, és csalit, műcsalit és legyet is vesz.",
+   "identify": "Áramvonalas, ezüsttől olajzöldig terjedő test, oldalán rózsaszín vagy piros sávval. Apró fekete pöttyök a háton, a hátúszón és az egész farkon. Kicsi zsírúszó. A száj a szem hátsó széle közelében ér véget.",
+   "where": "Hűvös folyók, patakok, tavak és víztározók. Folyókban a zúgók, a mélyedések eleje és az áramlási határok. Tavakban a beömlők, földnyelvek és nyáron a hűvösebb mélységek. A betelepített halak gyakran a felszín közelében cirkálnak.",
+   "when": "A vadon élők késő télen vagy tavasszal ívnak kavicsos patakokban (Ausztráliában nagyjából júniustól októberig). A legjobb, ha a víz 10-18 C körüli. Hajnalban, alkonyatkor és rajzáskor táplálkozik; kerüli a meleg vizet.",
+   "tactics": "Folyóban sodortass természetesen egy nimfát vagy gilisztát a zúgókon és az áramlási határokon át. Tavakban dobj és lassan húzz kis villantót vagy kanalat, vagy akaszd a csalit úszó alá a beömlők közelében.",
+   "eating": "Nagyon finom, húsa rózsaszíntől fehérig. Tartsd hidegen és frissen edd meg. Egyes vizeken a vadon élő halak csak fogd meg és engedd vissza kategóriába tartoznak.",
+   "care": "A pisztrángoknál gyakori a tilalmi idő, a felszerelési szabály és a fogd meg és engedd vissza víz. Kezelés előtt nedvesítsd meg a kezed, visszaengedéskor tartsd a halat a vízben.",
+   "baits": [
+    "Giliszta",
+    "Csontkukac",
+    "Lazacikra",
+    "Kukorica",
+    "Tésztacsali",
+    "Lisztkukac"
+   ],
+   "lures": [
+    "Kis villantók",
+    "Kanalak",
+    "Nimfák",
+    "Száraz legyek",
+    "Woolly buggerek",
+    "Kis halformájú műcsalik"
+   ],
+   "lookAlikes": {
+    "brownTrout": "A sebes pisztrángnak vörös vagy narancs foltjai vannak világos udvarral, a farkán kevés folt; a szivárványos pisztrángnak rózsaszín sávja és pöttyös farka van.",
+    "cohoSalmon": "Az ezüstlazacnak fehér az íny a sötét szájban, és csak a farok felső lebenyén vannak foltok; a szivárványos pisztráng szája világos, farka végig pöttyös."
+   }
+  },
+  "crucianCarp": {
+   "name": "Széles kárász",
+   "summary": "Kicsi, magas testű európai pontyféle tavakban és tavacskákban. Félénk, finoman harapó hal, amely a könnyű úszós szerelést jutalmazza.",
+   "identify": "Nagyon magas, lekerekített test, bronztól aranyig. Nincs bajusza. Hosszú hátúszó domború (kifelé ívelő) éllel. Lekerekített úszók és farok. A fiatal halakon gyakran sötét folt van a farok tövénél.",
+   "where": "Kicsi, állóvizű, hínáros tavacskák, régi kavicsbányák és tópartok. Keresd a tavirózsák, nádasok és puha iszapos fenék közelében, általában 2 m-nél sekélyebb vízben.",
+   "when": "Késő tavasszal vagy kora nyáron ívik meleg vízben. Késő tavasztól kora őszig táplálkozik a legjobban, leginkább hajnalban és alkonyatkor. Hideg vízben nagyon csendes.",
+   "tactics": "Érzékeny úszót használj úgy sörétezve, hogy csak egy apró csúcsa látszódjon, vékony zsinórt és kis horgot. Kevés szórt etetőanyag fölött horgássz a tavirózsák közelében és a legkisebb merüléskor vagy emelkedéskor akaszd.",
+   "eating": "Ehető, de szálkás; a horgászok többnyire visszaengedik.",
+   "care": "Az igazi széles kárász egyes helyeken fogyatkozik, részben az aranyhallal és a ponttyal való keveredés miatt. Sok horgásztó azt kéri, hogy mindet engedd vissza.",
+   "baits": [
+    "Csontkukac",
+    "Csemegekukorica",
+    "Kenyér (kiszúrt)",
+    "Kis pellet",
+    "Giliszta",
+    "Bábok"
+   ],
+   "lures": [
+    "Kis nimfák",
+    "Apró kenyérlegyek",
+    "Kis csontkukac legyek"
+   ],
+   "lookAlikes": {
+    "commonCarp": "A pontynak négy bajuszszála van a szája körül és hosszabb teste; a széles kárásznak nincs bajusza.",
+    "commonBream": "A dévérkeszeg laposabb, hosszú farok alatti úszóval és kicsőrszerűen kinyúló szájjal; a széles kárász kerekebb, rövid farok alatti úszóval."
+   }
+  },
+  "commonCarp": {
+   "name": "Ponty",
+   "summary": "Erős, nehéz fenéken táplálkozó hal, Európában és Ázsiában őshonos, Észak-Amerikába és Ausztráliába betelepítették. A méretéért és hosszú, erőteljes fárasztásáért horgásszák.",
+   "identify": "Vastag test, bronztól aranyig, nagy pikkelyekkel (a tükrös ponty szétszórt nagy pikkelyekkel, a bőrponty szinte pikkely nélkül). Négy bajuszszál a szájnál. Hosszú hátúszó elöl fogazott tüskével.",
+   "where": "Tavak, tavacskák, lassú folyók és csatornák. Nádasok, tavirózsák, lehajló fák, kavicspadok és iszapos öblök mentén. Tavasszal és nyáron meleg, sekély partszéleken, télen mélyebb részeken.",
+   "when": "Késő tavasszal vagy kora nyáron ívik hínáros sekélyeken, amikor a víz 18 C körüli. Tavasztól őszig táplálkozik a legtöbbet, gyakran hajnalban, alkonyatkor és éjjel. Télen is fogható, de lassabban.",
+   "tactics": "Hajszálelőkés bojlit vagy kukoricát horgássz bolt rig szerelékkel egy kis etetőágy fölött és várj. Nyáron lopakodj a partszéleken, és kenyeret vagy kutyakekszet úsztass a felszínen táplálkozó halaknak.",
+   "eating": "Európában és Ázsiában széles körben fogyasztják; egyes vizekből iszapos ízű lehet. A visszaengedett halakhoz használj puha matracot és óvatosan akaszd le.",
+   "care": "Ausztráliában és Észak-Amerika egyes részein kártevő, és gyakran nem szabad élve visszaengedni. Sok európai horgásztó minden pontyot visszaengedni kér.",
+   "baits": [
+    "Bojlik",
+    "Csemegekukorica",
+    "Kenyér",
+    "Pelletek",
+    "Giliszta",
+    "Tigrismogyoró"
+   ],
+   "lures": [
+    "Kenyér- vagy kutyakeksz legyek",
+    "Kis nimfák",
+    "Ponty ikra legyek"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "A széles kárásznak nincs bajusza és magasabb, kerekebb teste van; a pontynak négy bajuszszála van.",
+    "tench": "A compó olajzöld, apró pikkelyekkel, vörös szemmel és csak két kis bajuszszállal."
+   }
+  },
+  "europeanPerch": {
+   "name": "Sügér",
+   "summary": "Európai tavak és folyók csíkos sügére, Ausztráliába is betelepítették redfin néven. Vakmerő, könnyen fogható és finom.",
+   "identify": "Púpos hát, zöldes test öt-kilenc sötét függőleges sávval. Két különálló hátúszó, az első tüskés, hátsó részén sötét folt. Narancstól vörösig terjedő has- és farok alatti úszók. Durva pikkelyek.",
+   "where": "Tavak, lassú folyók, csatornák és víztározók. Hínárosok, nádasok, stégek, hajókikötők, elsüllyedt fák és mélyülő peremek körül. A kis sügérek a sekélyen rajban úsznak; a nagyobbak mélyebben és építmények mellett tartózkodnak.",
+   "when": "Tavasszal ívik, szalagszerű ikrafüzéreket rak hínárra és ágakra. Egész évben harap; ősszel és télen kerülnek ki a legnagyobb halak. Hajnalban, alkonyatkor és borult napokon a legaktívabb.",
+   "tactics": "Drop shot szereléken kis gumihalat engedj le stégek, hajók és mélyülők közelében és alig mozgasd. Vagy úszós szereléken gilisztát horgássz a fedezék mellett; a sügérek gyakran a kikötött hajók alatt állnak.",
+   "eating": "Kiváló szilárd fehér filék. Tüskés úszók és kemény pikkelyek; nyúzd vagy filézd.",
+   "care": "Éles tüskék a hátúszón és a kopoltyúfedőn. Ausztrália egyes részein a redfin hivatalosan kártevő, élve nem szabad visszaengedni vagy áthelyezni.",
+   "baits": [
+    "Giliszta",
+    "Csontkukac",
+    "Kis élő halak",
+    "Garnélák",
+    "Bábok"
+   ],
+   "lures": [
+    "Kis villantók",
+    "Drop shot gumicsalik",
+    "Kis jigek",
+    "Kis crankbaitek",
+    "Streamerek"
+   ],
+   "lookAlikes": {
+    "yellowPerch": "A sárga sügér nagyon hasonló, de alsó úszói sárgásak; Észak-Amerikában él, nem Európában.",
+    "zander": "A fogassüllő karcsúbb, üveges szemű, agyarfogú és halvány jegyű; a sügér púpos, feltűnő sávokkal."
+   }
+  },
+  "commonBream": {
+   "name": "Dévérkeszeg",
+   "summary": "Magas testű európai rajhal tavakban, csatornákban és lassú folyókban. Feederrel és úszóval nagy számban fogható, a versenyhorgászat alapja.",
+   "identify": "Magas, vékony, oldalról lapított test, felnőtteknél bronz, fiataloknál ezüstös (pontyvakok). Hosszú farok alatti úszó. Kis fej, a száj csővé nyúlik lefelé. Sötétszürke úszók. Nagyon nyálkás.",
+   "where": "Nagy tavak, víztározók, csatornák és lassú, mély folyók. Puha iszapon és üledéken táplálkozik nyílt vízen, gyakran a mélyebb középső szakaszokon. A rajok vándorolnak, ezért keresd a buborékokat és a zavaros vizet.",
+   "when": "Késő tavasszal vagy kora nyáron ívik hínáros sekélyeken. Késő tavasztól őszig a legjobb. Erősen táplálkozik alkonyatkor, éjjel, valamint meleg, borult napokon enyhe hullámzással.",
+   "tactics": "Feederhalat horgássz kosárral vagy method feederrel csontkukaccal és kukoricával tömött etetőanyag-ágy fölött, pontosan ugyanarra a helyre dobva. A rajok hullámokban táplálkoznak, ezért tartsd feltöltve a helyet.",
+   "eating": "Szálkás és Nyugat-Európában ritkán eszik; általában visszaengedik. Csak rövid ideig tartsd tágas haltartó hálóban.",
+   "care": "Egyes országokban a folyami békés halakra tavaszi tilalmi idő érvényes. Bánj vele szelíden; vastag nyálka védi a bőrét.",
+   "baits": [
+    "Csontkukac",
+    "Giliszta",
+    "Csemegekukorica",
+    "Bábok",
+    "Kenyér",
+    "Pelletek"
+   ],
+   "lures": [
+    "Kis nimfák",
+    "Vérféreg legyek",
+    "Kis buzzer legyek"
+   ],
+   "lookAlikes": {
+    "roach": "A bodorkának vörös szeme, rövid farok alatti úszója és kerekebb teste van; a dévérkeszegnek hosszú farok alatti úszója és lapos, nyálkás teste van.",
+    "crucianCarp": "A széles kárásznak hosszú hátúszója és rövid farok alatti úszója van; a dévérkeszegnek rövid hátúszója és hosszú farok alatti úszója."
+   }
+  },
+  "europeanSeaBass": {
+   "name": "Tengeri sügér",
+   "summary": "Ezüstös, keményen harcoló ragadozó az európai partokon. Hullámverésben, sziklák között és torkolatokban vadászik, és a part közelében csalit és műcsalit is vesz.",
+   "identify": "Áramvonalas ezüst test sötétszürke háttal és fehér hassal. Két különálló hátúszó, az első erős tüskékkel. Éles tüskék a kopoltyúfedőn. Nagy pikkelyek. A fiatal halakon fekete foltok lehetnek.",
+   "where": "Hullámzó homokpartok, sziklazátonyok, kikötőfalak, torkolatok és folyótorkolatok. Fehér vízben, sziklák körül és árapályvonalak mentén vadászik. A melegebb hónapokban többnyire sekély vízben, a part közelében.",
+   "when": "A parti sávban főleg tavasztól késő őszig, nyáron és ősszel a csúcs. Télen és kora tavasszal a nyílt tengeren ívik. A legjobb dagálykor, hajnalban, alkonyatkor és éjjel, valamint vihar utáni hullámverésben.",
+   "tactics": "Hajnalban dobj sekélyen járó halformájú műcsalit vagy felszíni csalit sziklás terepre vagy hullámverésbe és egyenletesen húzd. Vagy héjat vedlő rákot horgássz a fenéken torkolati csatornákban, dagálykor.",
+   "eating": "Kiváló, szilárd, fehér hús. Kezeléskor és filézéskor vigyázz a tüskékre.",
+   "care": "Az Egyesült Királyságban és az EU-ban szigorú szabályok gyakoriak: minimális méretek, napi fogási korlátok és fogd meg és engedd vissza időszakok, amelyek évről évre változnak. Az úszók és a kopoltyúfedők tüskéi vágnak.",
+   "baits": [
+    "Vedlő rák",
+    "Tengeri gyűrűsféreg (ragworm)",
+    "Homoki angolna",
+    "Tintahal",
+    "Makrélacsík",
+    "Homokféreg (lugworm)"
+   ],
+   "lures": [
+    "Felszíni műcsalik",
+    "Gumi homoki angolnák",
+    "Halformájú műcsalik",
+    "Fém jigek",
+    "Clouser legyek"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticCod": {
+   "name": "Tőkehal",
+   "summary": "Az Atlanti-óceán északi részének nagy hidegvízi hala, hajóról és partról is horgásszák. Híres ízéről és a téli horgászatról.",
+   "identify": "Nehéz test, három hát- és két farok alatti úszóval. Egyetlen bajuszszál az áll alatt. A felső állkapocs hosszabb az alsónál. Barna, zöld vagy vöröses, foltos mintázattal és halvány, ívelt oldalvonallal.",
+   "where": "Sziklás fenék, hajóroncsok, zátonyok és homokpadok a nyílt tengeren; hideg hónapokban meredek partok, mólók és sziklás partok is. A nagy halak gyakran mélyebben, építmények közelében, kavicsos vagy kagylós ágyak mentén.",
+   "when": "A parti horgászat késő ősszel és télen a legjobb, különösen viharok után és nagy áradáskor. A hajóról történő horgászat a roncsoknál az év nagy részében működik. Késő télen vagy tavasszal ívik. Éjjel-nappal táplálkozik.",
+   "tactics": "Hajóról pirket vagy gumi shadet jigelj a fenéken roncsok és zátonyok fölött. Partról homokféreg és tintahal koktélt horgássz pulley rig szerelékkel durva terepen, part felé fújó szél után.",
+   "eating": "Kiváló, pelyhes fehér hús. Fogás után vérezd ki és hűtsd. Sok helyen az állomány kimerült, ezért csak annyit vigyél el, amennyi kell.",
+   "care": "A tőkehalállományok sok régióban nyomás alatt vannak; a méretkorlátok, fogási korlátok és tilalmak gyakoriak és gyakran változnak.",
+   "baits": [
+    "Homokféreg (lugworm)",
+    "Vedlő rák",
+    "Tintahal",
+    "Kékkagyló",
+    "Makréla",
+    "Tengeri csőkagyló"
+   ],
+   "lures": [
+    "Pirkek",
+    "Gumi shadek",
+    "Tollak vagy muppetek",
+    "Fém jigek"
+   ],
+   "lookAlikes": {
+    "pollack": "A sávos tőkehal alsó állkapcsa kiáll, sötét ívelt oldalvonala van és nincs bajuszszála az állán.",
+    "saithe": "A fekete tőkehal oldalvonala egyenes és halvány, alsó állkapcsa kissé hosszabb, bajuszszála apró vagy nincs.",
+    "whiting": "A vékonybajszú tőkehal karcsú, a mellúszó tövénél sötét folt van, és nincs vagy csak nagyon kicsi a bajuszszála."
+   }
+  },
+  "atlanticMackerel": {
+   "name": "Makréla",
+   "summary": "Gyors, rajban úszó hal az Atlanti-óceán északi részén. Nyáron a partközelbe érkezik, és tollakkal és kis műcsalikkal nagy számban fogható, ételnek és csalinak is.",
+   "identify": "Torpedó alakú test. Irizáló kékeszöld hát sötét hullámos sávokkal, ezüstösfehér has. Két jól elkülönülő hátúszó és egy sor kis úszócska a mélyen villás farok felé.",
+   "where": "Nyílt part, mólók, kikötőfalak, sziklás helyek és hajók. Kis halakat kerget a vízközépben és a felszínen. A meleg vízzel jön a partközelbe, télre mélyebb vízbe vonul.",
+   "when": "Az Atlanti-óceán északi részén a partközelben főleg késő tavasztól kora őszig. Tavasszal és kora nyáron ívik. Hajnalban, alkonyatkor és áradó vízen a legjobb, gyakran ott, ahol a búvárkodó madarak csalihalakat jeleznek.",
+   "tactics": "Móló vagy hajó mellől dobj tollsort vagy kis fémcsalit, hagyd süllyedni, majd gyorsan húzd emelésekkel. Ha egy hal bejött, a raj általában közel van.",
+   "eating": "Gazdag, olajos és frissen nagyon finom. Gyorsan romlik: tartsd hidegen és edd meg vagy fagyaszd le még aznap.",
+   "care": "Csak annyit vigyél el, amennyit felhasználsz. Egyes helyeken napi fogási korlát van a makrélára.",
+   "baits": [
+    "Makrélacsík",
+    "Homoki angolna",
+    "Halcsík úszó alatt",
+    "Tengeri gyűrűsféreg (ragworm)"
+   ],
+   "lures": [
+    "Tollak",
+    "Kis fémvillantók",
+    "Sabiki szerelékek",
+    "Kis fém jigek"
+   ],
+   "lookAlikes": {}
+  },
+  "seaTrout": {
+   "name": "Tengeri pisztráng",
+   "summary": "A sebes pisztráng (Salmo trutta, ugyanaz a faj, mint a sebes pisztráng) tengeri alakja. A tengerből a folyókba vonul ívni, és leginkább éjjel horgásszák.",
+   "identify": "Lazacszerű ezüst test fekete, gyakran X alakú foltokkal, többnyire az oldalvonal fölött. Vastag farokcsík és egyenes farok. A felső állkapocs a szem hátsó széléig vagy azon túl ér. Ugyanaz a faj, mint a sebes pisztráng.",
+   "where": "Torkolatok, tengeri öblök, védett partok és folyók. A folyókban nappal mély medencékben és fedezék alatt pihen, éjjel a medencék végére és a sima szakaszokra vonul. A tengerben hínár, sziklák és folyótorkolatok közelében.",
+   "when": "Főleg késő tavasztól őszig vonul a folyókba, nyáron a csúcs. Késő ősszel vagy télen ívik. Folyókban éjjel horgássz, ideális a sötétedés utáni meleg nyári éjszaka. Sós vízben hajnalban és alkonyatkor.",
+   "tactics": "Éjjel lassan süllyedő zsinóron sodortass nedves legyet átlósan lefelé a medencék végén. Torkolatokban és a parton hajnalban dobj karcsú kanalat vagy kis halformájú műcsalit hínár és sziklák fölé.",
+   "eating": "Kiváló rózsaszín hús. Sok folyó a nagy vagy színes halak visszaengedését ösztönzi.",
+   "care": "Engedély, szezon, módszerekre vonatkozó szabályok és fogd meg és engedd vissza gyakoriak. Kiakasztáskor tartsd a halat nedvesen és a vízben.",
+   "baits": [
+    "Giliszta",
+    "Homoki angolna",
+    "Kis halak",
+    "Garnéla",
+    "Tengeri gyűrűsféreg (ragworm)"
+   ],
+   "lures": [
+    "Nedves legyek",
+    "Tube legyek",
+    "Kis villantók",
+    "Karcsú kanalak",
+    "Kis halformájú műcsalik",
+    "Felszíni műcsalik"
+   ],
+   "lookAlikes": {
+    "atlanticSalmon": "A lazacnak karcsú farokcsíkja, villás farka van, és az állkapcsa a szem alatt ér véget; a tengeri pisztráng állkapcsa a szemen túlnyúlik.",
+    "brownTrout": "Ugyanaz a faj. A folyami sebes pisztráng aranyszínű piros foltokkal; a tengeri pisztráng ezüst fekete foltokkal."
+   }
+  },
+  "brownTrout": {
+   "name": "Sebes pisztráng",
+   "summary": "A Salmo trutta folyami és tavi alakja, ugyanaz a faj, mint a tengeri pisztráng. Óvatos, keményen harcoló pisztráng, a légy- és műcsalis horgászok kedvence hűvös, tiszta vízben.",
+   "identify": "Háta aranybarnától olajzöldig, oldala vajszínű fekete és piros foltokkal, gyakran halvány udvarral. Egyenes vagy enyhén villás farok kevés vagy nulla folttal. A zsírúszó gyakran narancsos árnyalatú. Ugyanaz a faj, mint az ezüstös tengeri pisztráng.",
+   "where": "Fedezék közelében áll: alámosott partoknál, sziklák mellett, hínárosokban és a medencék végén. Folyókban keresd a gyors és lassú víz közötti határokat. Tavakban a partszéleken és a mélyülőknél járőrözik, nyári melegben mélyebbre megy.",
+   "when": "Ősszel és kora télen ívik tiszta kavicson. 8-16 C körüli vízben a legaktívabb. Tavasszal és ősszel a legjobb; nyáron hajnalban, alkonyatkor és éjjel horgássz. Keményen táplálkozik rajzáskor és amikor az eső színezi a vizet.",
+   "tactics": "Dobj felfelé és hagyd, hogy a nimfa vagy a száraz légy természetesen sodródjon az áramlási határokba és a medencék elejére. Színes vízben sodortass villantót vagy streamert átlósan lefelé a fedezék mellett, majd húzd közel a parthoz.",
+   "eating": "Finom, húsa rózsaszíntől fehérig. Csak kis halat tarts meg, ahol szabad, a nagy vadon élő halakat, az ívóállományt, engedd vissza.",
+   "care": "A tilalmi idő, a méretkorlát, valamint a csak legyezős vagy fogd meg és engedd vissza vizek gyakoriak. Sok vízen engedély és napijegy is kell. Kezelés előtt nedvesítsd meg a kezed.",
+   "baits": [
+    "Földigiliszta",
+    "Csontkukac",
+    "Tegzes lárva",
+    "Kis csalihal",
+    "Sáska"
+   ],
+   "lures": [
+    "Forgó villantó",
+    "Kis kanál",
+    "Halformájú wobbler",
+    "Száraz légy",
+    "Nimfa",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Ugyanaz a faj. A tengeri pisztráng ezüstös, kevesebb, X alakú folttal a tengeren töltött idő után; a sebes pisztráng aranyszínű marad piros foltokkal.",
+    "rainbowTrout": "A szivárványos pisztrángnak rózsaszín oldalsávja és sok apró foltja van a farkán; a sebes pisztrángnak nincs sávja és a farka szinte folttalan.",
+    "atlanticSalmon": "A lazacnak villás farka, karcsú farokcsíkja van és az állkapcsa a szem alatt ér véget; a pisztrángnál az állkapocs a szemen túlnyúlik."
+   }
+  },
+  "brookTrout": {
+   "name": "Pataki szaibling",
+   "summary": "Kicsi, élénk színű szaibling, Észak-Amerika keleti részének őshonos hala, Európa egyes részein betelepítették. Hideg, tiszta patakokban és tavacskákban él, és a megjelenéséért szeretik.",
+   "identify": "Sötét olajzöld hát halvány hullámos, féregszerű mintázattal, világos foltokkal és kis piros foltokkal kék udvarral az oldalán. Az alsó úszók fényes fehér elülső éllel, mögötte feketével. A farok majdnem egyenes.",
+   "where": "Hideg forrásvidéki patakok, forrásvizes csermelyek, hódtavak és tiszta tavak. Rönkök alatt, alámosott partoknál és vízesés alatti mélyedésekben áll. Kerüli a 20 C-nál jóval melegebb vizet, ezért nyáron a források és beömlők közelében keresd.",
+   "when": "Ősszel ívik kavicson, gyakran ott, ahol feltör a talajvíz. Tavasztól őszig jól táplálkozik, amíg a víz hűvös marad. Kis patakokon a hajnali és alkonyati gyenge fény a legjobb. Egyes tavakon télen a jégen át.",
+   "tactics": "Kis patakokhoz alacsonyan és lassan közelíts lentről. Engedj gilisztát vagy nimfát minden zsebbe és minden rönk alá. Tavacskákban jól működik a lassan húzott kis streamer vagy villantó a hínárszélek közelében.",
+   "eating": "Kiváló, enyhe ízű hús. A halak kicsik, ezért csak keveset tarts meg, ahol szabad. A kis patakokban élő vadon élő halakat könnyű túlhalászni.",
+   "care": "A vadon élő őshonos állományok egyes helyeken védettek, máshol idegenhonos, és a kifogását ösztönzik. Nézd meg a helyi szabályokat és szezonokat.",
+   "baits": [
+    "Földigiliszta",
+    "Kis lárva",
+    "Lisztkukac",
+    "Sáska",
+    "Tücsök"
+   ],
+   "lures": [
+    "Kis forgó villantó",
+    "Mikro kanál",
+    "Száraz légy",
+    "Nimfa",
+    "Kis streamer"
+   ],
+   "lookAlikes": {
+    "brownTrout": "A pataki szaiblingnek világos foltjai vannak sötét testén és féregszerű mintázata a hátán; a sebes pisztrángnak sötét foltjai vannak világos testén.",
+    "lakeTrout": "A tavi szaibling farka mélyen villás, nincsenek piros foltjai és szürke színű; a pataki szaibling farka laposabb és vannak piros foltjai.",
+    "arcticChar": "Az alpesi szaiblingnek nincs meg a hátán és a hátúszón az a féregszerű mintázat, amely a pataki szaiblingen mindig látszik."
+   }
+  },
+  "lakeTrout": {
+   "name": "Amerikai tavi szaibling",
+   "summary": "Mély, hideg észak-amerikai tavak nagy, hosszú életű szaiblingje. Nyáron vontatással, télen jeges horgászattal célozzák; lassan nő és nagyra nőhet.",
+   "identify": "Szürkétől zöldig terjedő test halvány foltokkal borítva, nincsenek piros vagy rózsaszín foltok. Mélyen villás farok. Nagy fej és száj éles fogakkal. Az alsó úszókon vékony fehér szegély lehet.",
+   "where": "Mély, tiszta, hideg tavak. Tavasszal a jég olvadása után és ősszel újra a felszín és a part közelében. Nyáron mélyre megy, gyakran 15-40 m-re, a hőmérsékleti rétegződés alá, zátonyok, dombok és csalihalrajok közelében.",
+   "when": "Ősszel ívik sziklás zátonyokon, gyakran éjjel. Tavasszal és késő ősszel sekélyen, nyáron mélyen. A 8-12 C körüli vizet kedveli. Télen a jégen át nagyon népszerű. Mély vízben a fény kevésbé számít.",
+   "tactics": "Vontass kanalakat vagy wobblereket downriggerrel vagy ólomzsinórral azon a mélységen, ahol a szonár csalihalat mutat. A jégen át tube jiget vagy nehéz kanalat jigelj a fenék közelében, majd lassan emeld, hogy a halat felcsald.",
+   "eating": "Gazdag, olajos hús. A nagy halak egyes tavakban több szennyezőanyagot tartalmaznak, ezért nézd meg a helyi figyelmeztetéseket és az asztalra inkább a kisebb halakat válaszd.",
+   "care": "A lassú növekedés miatt az állományokat könnyű túlhalászni, ezért sok vízen korlátok és szezonok vannak. A mélyből felhozott halakat gondosan és gyorsan kell visszaengedni.",
+   "baits": [
+    "Döglött smelt",
+    "Cisco csíkok",
+    "Szívóponty hús (sucker)",
+    "Kishal"
+   ],
+   "lures": [
+    "Nehéz jig",
+    "Tube jig",
+    "Vontató kanál",
+    "Flutter kanál",
+    "Nagy swimbait"
+   ],
+   "lookAlikes": {
+    "brookTrout": "A pataki szaiblingnek piros foltjai, féregszerű mintázata a hátán és majdnem egyenes farka van; a tavi szaibling farka mélyen villás.",
+    "arcticChar": "Az alpesi szaiblingnek gyakran rózsaszín vagy piros foltjai vannak a hasán és kisebb a farok villája; a tavi szaibling foltjai mind halványak."
+   }
+  },
+  "chinookSalmon": {
+   "name": "Királylazac",
+   "summary": "A legnagyobb csendes-óceáni lazac, más néven king salmon. Vándorló, betelepített édesvízi állományokkal, például a Nagy-tavakon. Méretéért és erejéért horgásszák.",
+   "identify": "Kékeszöld hát, ezüst oldal, fekete foltok a háton és a farok mindkét lebenyén. Fekete íny a fogak tövénél. Az ívó halak sötétre, vörösesre vagy olajzöldre változnak. Nagy, robusztus test.",
+   "where": "A tengeren az áramlások szélei, földnyelvek és csalihalrajok mentén, gyakran mélyen. Nagy tavakban a hideg vizet és a csalit követi, nyáron mélyen. Folyókban az ívóvándorlás alatt mély medencékben és sodrásban tartózkodik.",
+   "when": "Az állománytól függően tavasztól őszig vonul a folyókba, és késő nyáron vagy ősszel ívik, majd elpusztul. A tavi halak késő nyáron a folyótorkolatok közelében gyülekeznek. Hajnalban és borult napokon a legjobb.",
+   "tactics": "Vontass flashert hoochie-val vagy vágott heringgel azon a mélységen, ahol a szonáron csalihal látszik. Folyókban hátrafelé vontass wobblert vagy sodortass ikrát mély tartózkodóhelyeken.",
+   "eating": "Kiváló, gazdag hús. A halat gyorsan vérezd ki és jegeld. Egyes tavaknál fogyasztási figyelmeztetés van a nagy halakra.",
+   "care": "Egyes vonulások veszélyeztetettek, ezért a szezonok, megtartási szabályok és felszerelési korlátok gyakran változnak, és rövid időn belül le is zárhatnak. Minden kirándulás előtt nézd meg az aktuális szabályokat.",
+   "baits": [
+    "Pácolt lazacikra",
+    "Hering",
+    "Szardella",
+    "Szardíniacsíkok"
+   ],
+   "lures": [
+    "Vontató kanál",
+    "Flasher és hoochie",
+    "Wobbler",
+    "Nagy villantó",
+    "Drift bobber"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "A királylazacnak fekete íny és foltok vannak a farok mindkét lebenyén; az ezüstlazacnak fehér íny és foltok csak a farok felső lebenyén.",
+    "rainbowTrout": "A tengeri szivárványos pisztrángnak (steelhead) fehér a szája, kevesebb a farok alatti úszó sugara és rózsaszín sávja van; a királylazac szája belül fekete."
+   }
+  },
+  "cohoSalmon": {
+   "name": "Ezüstlazac",
+   "summary": "Csendes-óceáni lazac, más néven silver salmon. Vándorló, betelepített állományokkal a Nagy-tavakon. Légi harcáról ismert, és szívesen veszi a műcsalit.",
+   "identify": "Fémes kék hát, élénk ezüst oldal, kis fekete foltok a háton és csak a farok felső lebenyén. Fehér íny a fogak tövénél. Az ívó hímek vörösre változnak, kampós állkapoccsal.",
+   "where": "A tengeren a felszín közelében mélyebb víz fölött, árapályvonalak mentén és csalihalrajok körül. Tavakban nyílt vízen kóborol, a hőmérsékleti határokat követve. Folyókban lassú medencékben, holtágakban és fás fedezék közelében áll.",
+   "when": "Késő nyártól télig vonul a folyókba, és ősszel és kora télen ívik, majd elpusztul. A halak a nap elején a felszín közelében vannak. A folyókat megemelő eső gyakran friss halakat hoz.",
+   "tactics": "Gyorsan vontass a felszín közelében kanalakkal vagy csalival flasher mögött. Folyókban dobj villantót vagy rángass jiget lassú medencéken át és egyenletesen húzd.",
+   "eating": "Nagyon finom, enyhe ízű vörös hús. Gyorsan vérezd ki és hűtsd. A Nagy-tavak halainál nézd meg a helyi szennyezőanyag-tanácsokat.",
+   "care": "A vadon élő és keltetőházi halakra eltérő szabályok vonatkozhatnak, gyakran aszerint, hogy a zsírúszó le van-e vágva. A szezonok és megtartási szabályok évről évre változnak.",
+   "baits": [
+    "Pácolt lazacikra",
+    "Hering csík",
+    "Szardella",
+    "Garnéla"
+   ],
+   "lures": [
+    "Forgó villantó",
+    "Kanál",
+    "Flasher és hoochie",
+    "Rángatós jig",
+    "Streamer légy"
+   ],
+   "lookAlikes": {
+    "chinookSalmon": "Az ezüstlazacnak fehér íny és foltok csak a farok felső lebenyén vannak; a királylazacnak fekete íny és foltok az egész farkon.",
+    "rainbowTrout": "A szivárványos pisztrángnak rózsaszín sávja és foltjai a farok egész szélességében vannak; az ezüstlazacnak nincs rózsaszín sávja."
+   }
+  },
+  "whiteBass": {
+   "name": "Fehér sügér",
+   "summary": "Kicsi, rajban úszó mérsékelt övi sügér észak-amerikai folyókban és víztározókban. Gyakran nagy számban fordul elő, és gyorsan fogható, amikor a rajok a felszínen kergetik a csalihalakat.",
+   "identify": "Ezüstös, magas és oldalról lapított test vékony sötét vízszintes csíkokkal, gyakran halványak vagy megszakadtak. Két hátúszó, szinte különálló. Kis fej kissé kiálló alsó állkapoccsal.",
+   "where": "Víztározók és nagy folyók nyílt vize földnyelvek, sekélyek és csatornaszélek közelében. Tavasszal gátak alatt és mellékfolyókban gyülekezik. Nyáron a shad rajokat követi és látható, ahogy megtöri a felszínt.",
+   "when": "Tavasszal ívik mellékfolyókban és gátak alatt, amikor a víz 12-18 C körüli. Nyáron és kora ősszel hajnalban és alkonyatkor a felszínen táplálkozik. A rajok mozgásban vannak, ezért figyeld a madarakat és a forrongó vizet.",
+   "tactics": "Ha a halak megtörik a felszínt, dobj kis kanalat vagy jiget a forrongásba és gyorsan húzd. Tavasszal jigekkel vagy kishalakkal horgássz gátak alatti sodrásban és mellékpatakokban.",
+   "eating": "Frissen jó. Távolítsd el a filé mentén a sötétvörös csíkot az enyhébb ízért. Általában bőséges.",
+   "care": "Gyakran bőkezű korlátok, de egyes vizeken szabályokat hoznak ott, ahol a fehér sügér hibridekkel vagy csíkos sügérrel keveredik. A hátúszó tüskéi élesek.",
+   "baits": [
+    "Élő kishal",
+    "Shad",
+    "Kis folyami rák",
+    "Vágott csalihal"
+   ],
+   "lures": [
+    "Kis kanál",
+    "Forgó villantó",
+    "Grub jigfejen",
+    "Felszíni popper",
+    "Blade bait"
+   ],
+   "lookAlikes": {
+    "stripedBass": "A csíkos sügér hosszabb és karcsúbb, feltűnő, megszakítatlan csíkokkal és két fogas folttal a nyelvén; a fehér sügérnek egy van."
+   }
+  },
+  "zander": {
+   "name": "Fogassüllő",
+   "summary": "Nagy európai ragadozó, a sügér és az amerikai süllő rokona. Nagy szemével gyenge fényben táplálkozik, és harcáért és kiváló fehér húsáért horgásszák.",
+   "identify": "Hosszú, karcsú test, szürkészöld hát, ezüstös oldal sötétebb függőleges sávokkal. Két különálló hátúszó, az első tüskés, sötét foltsorokkal. Nagy, üveges szemek. Kiemelkedő agyarszerű fogak.",
+   "where": "Zavaros tavak, lassú folyók, csatornák és víztározók. Fenéki építmények közelében tartózkodik: mélyülőknél, csatornaszéleknél, hídpilléreknél, kikötőfalaknál és akadóknál. Gyenge fényben és színes vízben sekélyebbre húzódik.",
+   "when": "Tavasszal ívik, amikor a víz 10-14 C körüli, a hímek őrzik a fészket. Késő nyártól ősszel és télen a legjobb. Alkonyatkor, hajnalban, éjjel, valamint borult napokon vagy színes vízben táplálkozik a legtöbbet.",
+   "tactics": "Pattogtass gumi shadet a fenéken rövid emelésekkel, és esés közben maradj kapcsolatban. Hajóról függőlegesen jigelj a peremek fölött. Alkonyatkor a könnyű szerelékre tett statikus döglött csalihal működik, mert a fogassüllő ellenállás esetén eldobja a csalit.",
+   "eating": "Kiváló, szilárd fehér hús kevés szálkával. Csak annyit vigyél el, amennyi kell, a nagy ívó halakat engedd vissza.",
+   "care": "A szárazföldi Európában a tavaszi tilalmi idő és a méretkorlát gyakori. Nagy-Britannia egyes részein idegenhonos, és a visszaengedésére vagy áthelyezésére vonatkozó szabályok eltérnek. Vigyázz a fogakra és a hátúszó tüskéire.",
+   "baits": [
+    "Kis döglött csalihal",
+    "Élő keszeg",
+    "Halcsík",
+    "Földigiliszta (lobworm)"
+   ],
+   "lures": [
+    "Gumi shad jigfejen",
+    "Drop shot giliszta",
+    "Karcsú crankbait",
+    "Blade bait",
+    "Függőleges jig"
+   ],
+   "lookAlikes": {
+    "walleye": "Az amerikai süllő farka alsó lebenyén fehér csúcs és az első hátúszó hátsó részén sötét folt van; a fogassüllőn egyik sincs.",
+    "europeanPerch": "A sügér magas testű, feltűnő sötét sávokkal, piros alsó úszókkal és agyar nélkül; a fogassüllő karcsú, nagy szemfogakkal."
+   }
+  },
+  "tench": {
+   "name": "Compó",
+   "summary": "Strapabíró, olajzöld hal állóvizekben és lassú vizekben Európában, Ausztráliába is betelepítették. A békéshal-horgászok kedvence erős harcáért hínáros horgászhelyeken.",
+   "identify": "Vastag test apró pikkelyekkel nyálkás bevonat alatt, olajzöldtől aranyzöldig. Kis vörös-narancs szem. Egy kis bajuszszál a száj mindkét sarkában. Lekerekített úszók, a hímeknek nagyobb hasúszóik vannak.",
+   "where": "Hínáros tavak, tavacskák, kavicsbányák és lassú folyók puha fenékkel. Tavirózsák, nádasok és hínárszélek közelében táplálkozik, általában a fenéken. A szoros csoportokban felszálló buborékok gyakran táplálkozó halat jeleznek.",
+   "when": "Késő tavasszal és nyáron ívik, amikor a víz meghaladja a 18 C-ot. A legjobb horgászat késő tavasztól kora őszig. Hajnalban és az első fényes órákban táplálkozik a legtöbbet. Hideg vízben tunyává válik.",
+   "tactics": "Gereblyézz vagy előetess a hínár közelében, majd úszót horgássz kukoricával vagy gilisztával. Method vagy nyitott végű feeder etetőanyaggal és csontkukaccal is jól működik tiszta folt fölött.",
+   "eating": "Ehető, de gyakran iszapos ízű, ritkán tartják meg. A legtöbb horgász minden compót gyorsan visszaenged.",
+   "care": "Sok vízen a békéshalakra tilalmi idő vagy a halak megtartására és áthelyezésére vonatkozó szabályok érvényesek. A védő nyálkát kezeld óvatosan: nedves kéz és puha matrac.",
+   "baits": [
+    "Csemegekukorica",
+    "Csontkukac",
+    "Bábok",
+    "Vörös giliszta",
+    "Kenyérmorzsa",
+    "Kis pelletek"
+   ],
+   "lures": [
+    "Kis súlyozott nimfa",
+    "Vérféreg légy",
+    "Kis buzzer légy"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "A széles kárász magas, bronzszínű és nincs bajusza; a compó olajzöld, apró pikkelyekkel, vörös szemmel és két bajuszszállal."
+   }
+  },
+  "roach": {
+   "name": "Bodorka",
+   "summary": "Európa egyik leggyakoribb békés hala. Ezüstös, rajban úszó faj, amely egész évben táplálkozik, és a verseny- és szabadidős horgászok alapja.",
+   "identify": "Ezüst test kékeszöld háttal, vörös szemmel és narancstól vörösig terjedő alsó úszókkal. A hátúszó eleje közvetlenül a hasúszók tövénél fölött ül. A száj egy szintben vagy kissé az orr alatt.",
+   "where": "Tavak, csatornák és lassabb folyók. Nyáron hínárszéleknél és kavics fölött, télen mélyebb, lassabb vízben, mint kikötők, kanyarok és mélyedések. Tiszta vízben gyakran vízközépen, hidegben a fenék közelében.",
+   "when": "Tavasszal ívik hínár között, amikor a víz 12 C körüli. Egész évben táplálkozik, és a legjobb téli fajok egyike. Gyenge fényben és enyhén színes vízben a legjobb. A tiszta, fényes napok mélyebbre húzzák a halakat.",
+   "tactics": "Folyamatos csurgatással etess csontkukacot vagy kendermagot, és horgássz fölötte könnyű úszóval, a mélységet állítva, míg nem jönnek a harapások. Folyókon engedj egy stick úszót a horgászhelyen a sodrás sebességével.",
+   "eating": "Ehető, de nagyon szálkás, ezért ritkán eszik. Ahol engedélyezett, gyakran élő vagy döglött csaliként használják.",
+   "care": "Sok folyón érvényes a békéshal-tilalmi idő. A bodorka csaliként való használatára és a halak vizek közötti áthelyezésére vonatkozó szabályok eltérnek, ezért nézd meg, mielőtt elviszel bármit.",
+   "baits": [
+    "Csontkukac",
+    "Bábok",
+    "Kendermag",
+    "Kiszúrt kenyér",
+    "Csemegekukorica",
+    "Vérféreg"
+   ],
+   "lures": [
+    "Kis nimfa",
+    "Kis nedves légy",
+    "Apró száraz légy"
+   ],
+   "lookAlikes": {
+    "rudd": "A vörösszárnyú keszegnek felfelé álló szája, arany oldala és a hasúszók mögött ülő hátúszója van; a bodorkának vörös szeme és a hasúszók fölött ülő hátúszója.",
+    "commonBream": "A fiatal dévérkeszeg magasabb és laposabb, hosszú farok alatti úszóval és fakó úszókkal; a bodorka kerekebb, vörös úszókkal.",
+    "ide": "A jászkeszegnek kisebb feje, több, finomabb pikkelye, sárga szeme és kissé homorú farok alatti úszója van."
+   }
+  },
+  "rudd": {
+   "name": "Vörösszárnyú keszeg",
+   "summary": "Arany színű, a felszínen táplálkozó békéshal Európa hínáros állóvizeiben. Élénk úszói és az, hogy a felszín közelében szívesen vesz csalit, a nyár kedvencévé teszi.",
+   "identify": "Magas, aranybronz test élénk skarlátvörös úszókkal. Felfelé álló száj, amely a felszíni táplálkozáshoz illik. A hátúszó egyértelműen a hasúszók vonala mögött ül. Éles taraj a hason a has- és a farok alatti úszó között.",
+   "where": "Sekély, hínáros tavak, tavacskák, vízelvezető árkok és lassú folyók. A felszín közelében táplálkozik nádasok és tavirózsák mentén. Meleg időben a felső rétegekben cirkál, hidegben a fenék közelébe süllyed.",
+   "when": "Késő tavasszal és kora nyáron ívik hínár fölött. Késő tavasztól kora őszig a legjobb meleg, nyugodt időben. Este rovarokkal táplálkozik a felszínen. Télen csendesebb, mint a bodorka.",
+   "tactics": "Szórj úszó kenyeret vagy csontkukacot a nádasok közelében és horgássz könnyű, sekélyre állított úszóval vagy lassan süllyedő csalival. Kis száraz légy könnyű legyezőbottal nyáron elfogja a cirkáló halakat.",
+   "eating": "Szálkás és ritkán eszik. A halat óvatosan engedd vissza.",
+   "care": "Sok vízen a békéshalakra tilalmi idő és a halak áthelyezésére vonatkozó szabályok érvényesek.",
+   "baits": [
+    "Úszó kenyér",
+    "Csontkukac",
+    "Bábok",
+    "Csemegekukorica",
+    "Kis rovarok"
+   ],
+   "lures": [
+    "Kis száraz légy",
+    "Kis nimfa",
+    "Kis nedves légy",
+    "Apró villantó"
+   ],
+   "lookAlikes": {
+    "roach": "A bodorkának egyenes szája, vörös szeme és a hasúszók fölött ülő hátúszója van; a vörösszárnyú keszegnek felfelé álló szája és pirosabb úszói."
+   }
+  },
+  "chub": {
+   "name": "Domolykó",
+   "summary": "Vakmerő, strapabíró európai folyami hal, amely szinte mindent megeszik. A domolykó egész évben fogható és a kis folyók klasszikus célpontja.",
+   "identify": "Hosszú, kerek test széles fejjel és nagy szájjal. Nagy, sötét szélű pikkelyek hálómintát adnak. Sötét szürkészöld hát, sárgaréz oldal. Hátúszója szürke, a farok alatti és a hasúszók narancsvörösek. Lekerekített, domború farok alatti úszó.",
+   "where": "Folyók és patakok, néha tavak. Lehajló fák alatt, akadók közelében, alámosott partoknál, uszadékfa-halmok és hídpillérek mellett tartózkodik. Nyáron gyorsabb sima szakaszokon áll, télen lassú, mély helyeken fedezék közelében.",
+   "when": "Késő tavasszal ívik kavicsos sekélyeken. Egész évben táplálkozik, hideg vízben is, ahol kevés más hal. Alkonyatkor és borult napokon eredményes. Az eső utáni emelkedő, színes víz gyakran kiváló.",
+   "tactics": "Szabad zsinóron vagy touch-leger szereléken tegyél egy nagy darab kenyeret vagy sajttésztát egy akadó közelébe és tartsd a botot. Nyáron dobj kis crankbaitet vagy felszíni legyet a lehajló fák alá.",
+   "eating": "Szálkás, puha húsú, ritkán eszik. A halat engedd vissza.",
+   "care": "A folyókon gyakran tavaszi tilalmi idő van a békéshalakra. A domolykó óvatos, ezért maradj alacsonyan és csendben a parton.",
+   "baits": [
+    "Kenyérmorzsa",
+    "Sajttészta",
+    "Földigiliszta (lobworm)",
+    "Meztelen csigák",
+    "Csontkukac",
+    "Konzervhús"
+   ],
+   "lures": [
+    "Kis crankbait",
+    "Forgó villantó",
+    "Felszíni légy",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "ide": "A jászkeszegnek kisebb feje, több és kisebb pikkelye és homorú élű farok alatti úszója van; a domolykónak nagy feje és domború farok alatti úszója.",
+    "asp": "A balinnak hatalmas, a szem alá érő szája és kiálló alsó állkapcsa van; a domolykónak kerekebb, tompább feje."
+   }
+  },
+  "barbel": {
+   "name": "Márna",
+   "summary": "Erős, a fenéken táplálkozó európai folyami hal, erős sodráshoz épült. Sikoltó vágtáiról híres, a folyami nagyhal-horgászok egyik fő célpontja.",
+   "identify": "Hosszú test lapos hassal, bronztól aranybarnáig terjedő hát és oldal. Alsó állású száj vastag ajkakkal és négy bajuszszállal. Korálltól narancsig terjedő alsó úszók. Magas hátúszó merev, fogazott első sugárral.",
+   "where": "Gyors és közepes sodrású folyók kavicsos vagy köves mederrel. Hínár alatt, akadók közelében, mélyebb csatornákban és a gyors és lassú víz közötti redőben tartózkodik. A fenéken táplálkozik, gyakran erős sodrásban.",
+   "when": "Késő tavasszal ívik tiszta kavicsos sekélyeken. Nyártól őszig a legjobb. Alkonyatkor és a sötétben táplálkozik a legtöbbet. Egy meleg időszak vagy emelkedő, színes víz télen is beindíthatja a halakat.",
+   "tactics": "Etess kendermaggal és pelletekkel egy kavicsos sodrást, majd horgássz nehéz feederrel vagy ólommal hajszálelőkés pelletekkel. Tartsd szilárdan a szereléket, mert a harapás általában hirtelen rántásként jön.",
+   "eating": "A márna ikrája mérgező, soha ne edd meg. A hal szálkás és szinte mindig visszaengedik.",
+   "care": "A márnát teljes felépülés után, sodrással szemben fordítva engedd vissza, mert hosszú harc után kimerül. A folyami tilalmi idő gyakori.",
+   "baits": [
+    "Laposhal pelletek (halibut)",
+    "Bojlik",
+    "Konzervhús",
+    "Kendermag",
+    "Csontkukac",
+    "Földigiliszta (lobworm)"
+   ],
+   "lures": [
+    "Nehéz nimfa",
+    "Kis jig",
+    "Kis gumicsali"
+   ],
+   "lookAlikes": {
+    "commonCarp": "A pontynak magas teste és a hátán végigfutó hosszú hátúszója van; a márna karcsú, lapos hasú, rövid hátúszóval."
+   }
+  },
+  "ide": {
+   "name": "Jászkeszeg",
+   "summary": "A pontyfélék rajban úszó tagja nagyobb európai folyókban és tavakban. Díszhalként aranykeszegként is tenyésztik. Csalit, műcsalit és legyet is vesz.",
+   "identify": "Zömök test, ezüstös vagy sárgaréz színű, sötétebb hát. A fej kicsi a domolykóéhoz képest. Rózsaszínes vagy vöröses úszók. A szem sárgás. A farok alatti úszó széle kissé homorú. A pikkelyek kisebbek, mint a domolykóé.",
+   "where": "Nagy síkvidéki folyók, holtágak, csatornák és tavak, valamint a Balti-tenger brakkvizes részei. Hínár, hidak és mélységváltások közelében tartózkodik, gyakran vízközépen. Tavasszal felfelé vándorol kavicsra.",
+   "when": "Kora tavasszal ívik kavicson vagy elárasztott növényzeten, gyakran még hideg vízben. Tavasztól őszig táplálkozik, gyakran a felszín közelében rovarokkal. Az este általában a legjobb.",
+   "tactics": "Úszót horgássz csontkukaccal vagy gilisztával szórt etetőanyag fölött egyenletes vízben. Nyáron dobj kis villantókat vagy száraz legyeket a felszín közelében emelkedő halaknak.",
+   "eating": "Ehető, de szálkás. Általában visszaengedik.",
+   "care": "Sok régióban érvényes a tavaszi tilalmi idő. A halak áthelyezésére vonatkozó szabályok érvényesek, főleg a dísz aranykeszegre egyes országokban.",
+   "baits": [
+    "Csontkukac",
+    "Bábok",
+    "Kenyér",
+    "Giliszta",
+    "Csemegekukorica"
+   ],
+   "lures": [
+    "Kis villantó",
+    "Kis kanál",
+    "Nimfa",
+    "Száraz légy"
+   ],
+   "lookAlikes": {
+    "chub": "A domolykónak széles feje, nagyobb pikkelyei és domború farok alatti úszója van; a jászkeszegnek kisebb feje és kissé homorú farok alatti úszója.",
+    "roach": "A bodorkának vörös szeme, kisebb, magasabb teste és nagyobb pikkelyei vannak; a jászkeszegnek sárga szeme és hosszabb teste."
+   }
+  },
+  "asp": {
+   "name": "Balin",
+   "summary": "Gyors, ragadozó pontyféle Közép- és Kelet-Európából. A felszínen vadászik kis halakra, és izgalmas műcsalis célpont nagy folyókban.",
+   "identify": "Hosszú, áramvonalas ezüst test sötét háttal. Nagyon nagy száj, amely a szem alá ér, kiálló alsó állkapoccsal, amely a felső bevágásába illik. Az állkapcsokban nincsenek fogak. Szürke hát- és farokúszó.",
+   "where": "Nagy folyók, víztározók és nyílt vizű tavak. Gátak, sarkantyúk végei, folyótorkolatok és áramlástörések közelében vadászik. Gyakran a felszínen kerget csalihalat, látható csobbanásokat hagyva.",
+   "when": "Kora tavasszal ívik kavicson sodrásban. Késő tavasztól őszig a legjobb. A felszíni táplálkozás hajnalban és alkonyatkor, valamint meleg nyári napokon a legerősebb. Télen csendesebb, mélyebben táplálkozik.",
+   "tactics": "Figyeld a felszíni támadásokat, majd dobj messze mögéjük karcsú, nehéz műcsalival és gyorsan húzd. Gátak közelében dobj át az áramláson és gyorsan húzd a felszín közelében.",
+   "eating": "Ehető, de sok finom szálkával. Többnyire visszaengedik.",
+   "care": "Elterjedési területe egyes részein védett vagy tilalmi idő alatt áll. Nézd meg a helyi szabályokat.",
+   "baits": [
+    "Kis csalihal",
+    "Küsz (bleak)",
+    "Nagy rovarok"
+   ],
+   "lures": [
+    "Dobó jig",
+    "Karcsú kanál",
+    "Felszíni stickbait",
+    "Pencil popper",
+    "Kis halformájú wobbler",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "chub": "A domolykónak kerek, tompa feje és kisebb szája van; a balinnak hosszú, széles szája és előreálló alsó állkapcsa.",
+    "ide": "A jászkeszegnek kis szája és magasabb teste van; a balin karcsú, szája a szem felé nyúlik hátra."
+   }
+  },
+  "welsCatfish": {
+   "name": "Európai harcsa",
+   "summary": "Európa legnagyobb édesvízi hala, hatalmas harcsa nagy folyókban és tavakban. Szakértő horgászok célozzák méretéért és erejéért.",
+   "identify": "Hosszú, pikkelytelen test széles, lapos fejjel és nagyon széles szájjal. Két hosszú bajuszszál a felső állkapcson és négy rövid az áll alatt. Apró hátúszó és nagyon hosszú, a farokig futó farok alatti úszó. Foltos sötét szín.",
+   "where": "Nagy lassú folyók, mély tavak és víztározók. Mély gödrökben, alámosott partok alatt, kidőlt fák közelében és akadós részeken fekszik. Éjjel sekélyebb táplálkozóhelyekre vonul.",
+   "when": "Késő tavasszal és kora nyáron ívik, amikor a víz 20 C körüli. Késő tavasztól őszig a legaktívabb meleg vízben. Főleg éjjel és gyenge fényben táplálkozik. Hideg téli vízben nem aktív.",
+   "tactics": "Éjjel akadók közelében élő vagy döglött csalit horgássz úszó alatt vagy erős fenekező szerelékkel. Hajóról használj clonkot a halak hívására és vezesd a csalit függőleges szerelékkel.",
+   "eating": "A kis halak jó ételek. A nagy halak több szennyezőanyagot hordozhatnak, ezért engedd vissza őket.",
+   "care": "Egyes országokban betelepített, és az áthelyezését vagy megtartását korlátozó szabályok eltérnek. Használj erős felszerelést és a nagy halakat nedves matracon vagy a vízben kezeld óvatosan.",
+   "baits": [
+    "Élő halak",
+    "Tintahal",
+    "Gilisztacsomó",
+    "Piócák",
+    "Laposhal pelletek (halibut)"
+   ],
+   "lures": [
+    "Nagy gumi shad",
+    "Nagy spinnerbait",
+    "Nagy wobbler",
+    "Lipless crankbait"
+   ],
+   "lookAlikes": {
+    "burbot": "A menyhalnak egy áll alatti bajuszszála, két hátúszója és foltos barnás színe van; az európai harcsának hat bajuszszála és apró hátúszója."
+   }
+  },
+  "grayling": {
+   "name": "Pénzes pér",
+   "summary": "Karcsú, ezüstös hal hideg, tiszta európai folyókban, nagy, vitorlaszerű hátúszóval. A legyezős horgászok kedvence, főleg ősszel és télen.",
+   "identify": "Ezüstszürke test szétszórt fekete foltokkal. Nagyon nagy hátúszó piros és lila jegyekkel, a hímeknél nagyobb. Kis száj, körte alakú pupilla. A pisztránghoz hasonlóan kis zsírúszója van.",
+   "where": "Gyors és közepes sodrású, hűvös folyók kavicsos mederrel. Rajokban áll sima szakaszokon, mélyebb sodrásokban és a medencék végén, általában a fenék közelében. A tiszta, jól oxigénezett víz elengedhetetlen.",
+   "when": "Tavasszal ívik kavicson. Késő nyártól télig a legjobb, amikor a pénzes pér hideg vízben jól táplálkozik. Télen gyakran a dél a legjobb. Nagyon érzékeny a meleg vízre és a szennyezésre.",
+   "tactics": "Kis súlyozott nimfákat horgássz a fenék közelében rövid zsinórral, cseh vagy Euro stílusban, sodrásokon és sima szakaszokon át. Csontkukaccal stick úszón való sodortatás is működik.",
+   "eating": "Finom hús, amelyről azt mondják, kakukkfű illata van. Frissen a legjobb, de sok horgász minden pénzes pért visszaenged.",
+   "care": "Sok folyón védett vagy csak fogd meg és engedd vissza. Bánj vele szelíden és gyorsan engedd vissza, mert a pénzes pér érzékeny a stresszre.",
+   "baits": [
+    "Csontkukac",
+    "Vörös giliszta",
+    "Tegzes lárva",
+    "Csemegekukorica"
+   ],
+   "lures": [
+    "Kis nimfa",
+    "Száraz légy",
+    "Euro nymphing szerelék",
+    "Kis villantó"
+   ],
+   "lookAlikes": {
+    "brownTrout": "A sebes pisztrángnak piros foltjai és kis hátúszója van; a pénzes pérnek magas, vitorlaszerű hátúszója és kis szája."
+   }
+  },
+  "atlanticSalmon": {
+   "name": "Lazac",
+   "summary": "Az Atlanti-óceán északi részének lazaca, folyóban születik, a tengeren érik, majd ívni visszatér. Hagyományos legyezős célpont Európában és Észak-Amerika északkeleti részén.",
+   "identify": "Ezüst test sötét háttal és kis X alakú fekete foltokkal, kevés az oldalvonal alatt. Karcsú farokcsík és enyhén villás farok. A felső állkapocs a szem alatt ér véget. Az ívó hímek bronz és vörös színűvé válnak kampós állkapoccsal.",
+   "where": "Folyók az ívóhelyek felé vezető úton. Medencékben és sodrásokban, medencék végén, zúgók fölött és alatt, sziklák közelében fekszik. Emelkedő vízzel vándorol, alacsony vízállásnál mélyebb medencékben pihen.",
+   "when": "A folyótól függően tavasztól őszig vonul be a folyókba, és késő ősszel és télen ívik. Eső és emelkedő víz után a friss halak a legvalószínűbben harapnak. Gyenge fény és hűvös víz segít.",
+   "tactics": "Nedves vagy tube legyet sodortass átlósan lefelé a medencén át, hagyd lassan körbejönni. Minden dobás után lépj egyet, hogy minden vizet lefedj. A pergetés ott működik, ahol engedélyezett.",
+   "eating": "Kiváló hús, de a vadon élő lazacot többnyire visszaengedik. Amit általában vásárolsz, az tenyésztett lazac.",
+   "care": "A vadon élő állományok sok régióban hanyatlanak, a kötelező fogd meg és engedd vissza, a csak legyezős szabályok és szezonok gyakoriak. Sok vízhez engedély és szakaszjegy kell.",
+   "baits": [
+    "Garnéla (prawn)",
+    "Garnéla (shrimp)",
+    "Giliszta"
+   ],
+   "lures": [
+    "Nedves légy",
+    "Tube légy",
+    "Kanál",
+    "Villantó",
+    "Wobbler"
+   ],
+   "lookAlikes": {
+    "seaTrout": "A tengeri pisztráng farka egyenes, farokcsíkja vastagabb, állkapcsa a szemen túl ér véget; a lazac farka villás, farokcsíkja karcsú.",
+    "brownTrout": "A sebes pisztráng aranybarna piros foltokkal és sok folttal az oldalvonal alatt; a lazac ezüstös, kevés folttal."
+   }
+  },
+  "arcticChar": {
+   "name": "Alpesi szaibling",
+   "summary": "Hidegvízi szaibling északi tavakban és folyókban, a legészakibb édesvízi hal. Állandó és tengeri vándorló alakja is van. Színes, különösen ívás idején.",
+   "identify": "Karcsú test, sötét hát, ezüstöstől narancsig terjedő oldal halvány rózsaszín, piros vagy krémszínű foltokkal. A has az ívó halakon narancstól vörösig. Az alsó úszók fehér elülső éllel. A farok enyhén villás.",
+   "where": "Mély, hideg, tiszta tavak, nyáron gyakran mély vízben; hegyi patakok, északi folyók és partok is. A jég olvadásakor és ősszel sekélyen kavicson. A tengeri alakok a folyótorkolatok közelében gyülekeznek.",
+   "when": "Ősszel ívik tavak és folyók kavicsos vagy sziklás fenekén. Kora nyáron a part közelében és télen a jégen át a legjobb. Tiszta tavakon a gyenge fény a legjobb.",
+   "tactics": "A jégen át kis kanalat vagy csontkukaccal megfejelt jiget jigelj a fenék közelében. Nyílt vízen kora nyáron vontass vagy dobj kis kanalakat a partok és beömlők mentén.",
+   "eating": "Kiváló rózsaszín hús. Csak keveset tarts meg, ahol szabad.",
+   "care": "Az elszigetelt állományok sérülékenyek és egyes helyeken védettek. A szezonok és korlátok erősen eltérnek. A mélyből felhozott halakat gyorsan vissza kell engedni.",
+   "baits": [
+    "Giliszta",
+    "Csontkukac",
+    "Kishal csík",
+    "Garnéla"
+   ],
+   "lures": [
+    "Kis kanál",
+    "Kis jig",
+    "Villantó",
+    "Nimfa",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "brookTrout": "A pataki szaiblingnek féregszerű mintázata van a hátán és a hátúszón; az alpesi szaiblingen ezek a jegyek hiányoznak.",
+    "lakeTrout": "A tavi szaiblingnek mélyen villás farka és csak halvány foltjai vannak; az alpesi szaiblingnek laposabb a villája és piros vagy rózsaszín foltjai.",
+    "brownTrout": "A sebes pisztrángnak fekete foltjai vannak; az alpesi szaiblingnek csak világos foltjai, fekete nincs."
+   }
+  },
+  "burbot": {
+   "name": "Menyhal",
+   "summary": "A tőkehalfélék egyetlen édesvízi tagja. Hidegvízi, fenéklakó hal északi tavakban és folyókban, főleg télen a jégen át fogják.",
+   "identify": "Hosszú, angolnaszerű test foltos sárgásbarna és sötét jegyekkel. Egy kiemelkedő bajuszszál az áll alatt. Két hátúszó, a második nagyon hosszú, és hosszú farok alatti úszó. Apró pikkelyek és nyálkás bőr.",
+   "where": "Mély, hideg tavak és folyók sziklás vagy puha fenékkel. Télen sekélyebbre vonul, hogy kavicson és homokon ívjon. Nyáron mélyre megy, sziklák alá és hideg vízbe.",
+   "when": "Télközépen ívik, gyakran a jég alatt. Késő őszről kora tavaszig a legjobb. Főleg éjjel táplálkozik a fenék közelében. Meleg nyári vízben inaktív.",
+   "tactics": "Éjjel döglött csalit vagy halat fejelt világító jiget horgássz a fenéken, a jégen át vagy a partról. A csalikat homok vagy kavics fölé tedd sziklás lejtők közelében.",
+   "eating": "Nagyon finom, szilárd fehér hús. Egyes országokban a máját is eszik. Főzés előtt nyúzd meg.",
+   "care": "Elterjedési területe egyes részein, így Nagy-Britanniában is kihalt, és egyes helyeken védett. Nézd meg a helyi szabályokat.",
+   "baits": [
+    "Döglött kishal",
+    "Halcsík",
+    "Giliszta",
+    "Smelt"
+   ],
+   "lures": [
+    "Világító jig",
+    "Jigelő kanál",
+    "Csörgő kanál"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Az európai harcsának hat bajuszszála és apró hátúszója van; a menyhalnak egy áll alatti bajuszszála és két hátúszója."
+   }
+  },
+  "murrayCod": {
+   "name": "Murray-tőkehalsügér",
+   "summary": "Ausztrália legnagyobb édesvízi hala, a Murray-Darling-medencében őshonos. Hosszú életű, erős ragadozó és ikonikus műcsalis célpont.",
+   "identify": "Vastag test, foltos zöldtől sárgászöldig sötétebb foltokkal és krémszínű hassal. Nagy, széles fej széles szájjal. Lekerekített farok és úszók. Az úszókon gyakran fehér szegély van.",
+   "where": "Folyók, holtágak és tározók a Murray-Darling-medencében. Akadók, például kidőlt fák, sziklapadok és alámosott partok közelében tartózkodik. Gyakran mélyebb gödrökben, fedezékből támadja a zsákmányt.",
+   "when": "Tavasztól kora nyárig ívik (déli félteke, nagyjából októbertől decemberig). A legjobb horgászat késő nyártól kora télig. Hajnalban, alkonyatkor és éjjel, valamint emelkedő folyókon aktív.",
+   "tactics": "Dobj spinnerbaitet vagy mély crankbaitet szorosan az akadókhoz és húzd az építmény közelében. Éjjel akadók fölött felszíni műcsalik kiválthatják a nagy halakat.",
+   "eating": "Finom, de a nagy halakat érdemes visszaengedni, mert kiváló szaporító példányok.",
+   "care": "Elterjedési területe nagy részén tavaszi tilalmi idő és slot korlátok érvényesek. Az őshonos halakat szigorúan kezelik. A nagy halakat óvatosan kezeld.",
+   "baits": [
+    "Yabbik (édesvízi rákok)",
+    "Garnéla",
+    "Bardi lárvák",
+    "Giliszta"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Mély crankbait",
+    "Felszíni műcsali",
+    "Nagy swimbait",
+    "Chatterbait"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenPerch": {
+   "name": "Aranysügér",
+   "summary": "Őshonos ausztrál édesvízi hal, más néven yellowbelly vagy callop. Szárazföldi folyókban és tavakban él, tározókba telepítik.",
+   "identify": "Magas, oldalról lapított test, olajzöldtől bronzig terjedő hát sárga hassal. Kis fej homorú homlokprofillal. Lekerekített farok. A hátúszó elülső része tüskés.",
+   "where": "A Murray-Darling-medence és azon túli szárazföldi folyók, tavak és tározók. Akadók, sziklapadok és a tározókban fa közelében tartózkodik. Meleg időben a partok mentén és a sekélyben mozog.",
+   "when": "Tavasszal és nyáron ívik (déli félteke) a folyók áradása után. Tavasztól őszig melegebb vízben a legjobb. Nappal és éjjel is táplálkozik, főleg eső után.",
+   "tactics": "Dobj kis crankbaiteket vagy spinnerbaiteket fa közelébe és lassan húzd. Tározókban vontass kis mélybe merülő wobblereket az elsüllyedt fák szélei mentén.",
+   "eating": "Finom, szilárd fehér hús. Csak a szabályos halat tartsd meg.",
+   "care": "Sok területen méret- és fogási korlát érvényes. A betelepített tározókban saját szabályok lehetnek.",
+   "baits": [
+    "Yabbik (édesvízi rákok)",
+    "Garnéla",
+    "Giliszta",
+    "Bardi lárvák"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Kis crankbait",
+    "Gumicsali",
+    "Lipless crankbait"
+   ],
+   "lookAlikes": {
+    "australianBass": "Az ausztrál sügér karcsúbb, ezüstbronz egyenes fejprofillal; az aranysügérnek homorú homloka és sárga hasa van."
+   }
+  },
+  "australianBass": {
+   "name": "Ausztrál sügér",
+   "summary": "Őshonos ausztrál hal a keleti part folyóiban és torkolataiban, gyakran egyszerűen bassnak hívják. Erős harcáról ismert, és műcsalit és legyet is vesz.",
+   "identify": "Ezüstbronztól sötétbarnáig terjedő test, magas és oldalról lapított. Nagy szemek és egyenes homlok. Két hátúszó a tövénél összenőve, az első tüskés. Villás farok.",
+   "where": "Kelet-Ausztrália parti folyói, torkolatai és tározói. Akadók, alámosott partok és lehajló fák közelében tartózkodik. Télen torkolatokba vonul ívni.",
+   "when": "Télen ívik torkolatokban (déli félteke, nagyjából júniustól augusztusig). Folyókban és tározókban tavasztól őszig a legjobb. Az alkonyat és a hajnal a legeredményesebb.",
+   "tactics": "Alkonyatkor dobj felszíni műcsalit lehajló fák közelébe. Tározókban mély crankbaiteket vagy gumicsalikat horgássz fa és földnyelvek körül.",
+   "eating": "Ehető, de többnyire visszaengedik. Sportra jobb, mint az asztalra.",
+   "care": "Egyes területeken a téli ívás idején a torkolatokban szezonális tilalom érvényes. A halat óvatosan engedd vissza.",
+   "baits": [
+    "Garnéla",
+    "Tücsök",
+    "Giliszta",
+    "Kis halak"
+   ],
+   "lures": [
+    "Felszíni műcsali",
+    "Spinnerbait",
+    "Kis crankbait",
+    "Gumicsali",
+    "Légy"
+   ],
+   "lookAlikes": {
+    "goldenPerch": "Az aranysügérnek homorú homloka és sárga hasa van; az ausztrál sügérnek egyenes homloka és ezüstbronz teste."
+   }
+  },
+  "barramundi": {
+   "name": "Barramundi",
+   "summary": "Nagy, erős ragadozó Észak-Ausztrália folyóiban és torkolataiban. Ugrálós harcáról és kiváló húsáról ismert.",
+   "identify": "Megnyúlt, ezüst test sötét háttal. Nagy száj, amely a szemen túlnyúlik. Két hátúszó, az első tüskés. Lekerekített farok. Homorú fejprofil. A szemei egyes fényben vörös-narancsként világítanak.",
+   "where": "Trópusi folyók, torkolatok, mangrovék és Észak-Ausztrália parti vizei. Akadók, sziklapadok, patakok torkolata, vízelvezetők és ártéri kifolyók közelében tartózkodik. Az esős évszak áradásakor felfelé vonul.",
+   "when": "Torkolatokban és folyótorkolatoknál ívik az esős évszak körül (déli félteke, nagyjából októbertől februárig). A legjobb az esős évszak előtti felfutás és az utána következő lefolyás idején. Árapálykor, hajnalban és alkonyatkor táplálkozik keményen.",
+   "tactics": "Apály idején dobj kemény testű halformájú műcsalikat vagy gumicsalikat akadókba és vízelvezetőkbe. Folyókban vontass mély merülő wobblereket sziklapadok és akadók szélei mentén.",
+   "eating": "Kiváló fehér hús. Csak a szabályos halat tartsd meg és a nagy ívó nőstényeket engedd vissza.",
+   "care": "Észak-Ausztrália egyes részein az ívás körüli tilalmi idő, valamint méret- és fogási korlátok érvényesek. A kopoltyúfedők élesek, ezért óvatosan kezeld.",
+   "baits": [
+    "Élő kefal (mullet)",
+    "Élő garnéla (prawn)",
+    "Cherabin",
+    "Halcsík"
+   ],
+   "lures": [
+    "Kemény testű halformájú műcsali",
+    "Gumicsali paddle farokkal",
+    "Felszíni walker",
+    "Légy",
+    "Vibe műcsali"
+   ],
+   "lookAlikes": {}
+  },
+  "pollack": {
+   "name": "Sávos tőkehal",
+   "summary": "Bronztól olajzöldig terjedő tőkehalféle, amely az Atlanti-óceán keleti részén sziklás fenék és hajóroncsok fölött él. A horgászok az első erős lemerülését becsülik könnyű műcsalis szerelékkel.",
+   "identify": "Áramvonalas test, olajzöldtől bronzig terjedő hát, világos has. Három hát- és két farok alatti úszó. Az alsó állkapocs egyértelműen kiáll a felső mögül, és nincs bajuszszál az állon. Sötét oldalvonala ívben felmegy a mellúszó fölé.",
+   "where": "Partról moszatágyak, sziklás földnyelvek, zátonyok és kikötőfalak; a nagyobb halak a nyílt tengeri roncsokon és csúcsokon. Szorosan az építmény mellett áll, és onnan emelkedik fel táplálkozni, különösen árapályáramlásban.",
+   "when": "A parti sávban késő tavasztól őszig, a nagyobb halak télen és kora tavasszal a roncsokon, amikor ívnak. Hajnalban, alkonyatkor és sötétben sziklákról a legjobb; a fényes déli nap mélyebbre kergeti a halakat.",
+   "tactics": "Sziklákról alkonyatkor dobj hínármentes gumicsalit és lassan húzd a moszat fölött. Roncsok fölött engedj shadet a fenékre és egyenletesen tekerj felfelé; amikor megüti, tekerj tovább és ne hagyd, hogy a hal visszamerüljön a fedezékbe.",
+   "eating": "Jó fehér hal, kicsit puhább, mint a tőkehal. Gyorsan vérezd ki és hűtsd, és frissen edd meg.",
+   "care": "A helyi állományok egyes helyeken kimerültek, és a minimális méretek gyakoriak. A mély roncsokról származó halakat gyakran nem lehet sikeresen visszaengedni, ezért csak annyit vigyél el, amennyi kell.",
+   "baits": [
+    "Élő vagy döglött homoki angolna",
+    "Tengeri gyűrűsféreg (ragworm)",
+    "Makrélacsík",
+    "Garnéla",
+    "Élő pouting vagy kis hal"
+   ],
+   "lures": [
+    "Gumi homoki angolna",
+    "Hínármentes gumi shad",
+    "Fém jig",
+    "Sekélyen merülő wobbler",
+    "Süllyedő stickbait"
+   ],
+   "lookAlikes": {
+    "saithe": "A sávos tőkehal sötét oldalvonala ívben megy a mellúszó fölé; a fekete tőkehalnak egyenes, halvány vonala és sötétebb, zöldebb háta van.",
+    "whiting": "A vékonybajszú tőkehalnak sötét folt van a mellúszó tövénél, és a felső állkapcsa túlnyúlik az alsón; a sávos tőkehal alsó állkapcsa kiáll."
+   }
+  },
+  "saithe": {
+   "name": "Fekete tőkehal",
+   "summary": "Sötét, gyors tőkehalrokon az Atlanti-óceán északi részén, az Egyesült Királyságban coley, Észak-Amerikában pollock néven ismert. A rajok keményen ütik a csalit és a műcsalit roncsok fölött és északi sziklás partokon.",
+   "identify": "Torpedó alakú, sötétzöldtől majdnem feketéig terjedő hát, ezüstszürke oldal, világos has. Három hátúszó. Egyenes, halvány oldalvonal. Az alsó állkapocs kissé hosszabb a felsőnél, az állon a bajuszszál apró vagy hiányzik. A farok enyhén villás.",
+   "where": "A fiatal halak kikötők, mólók és sziklás partok körül; a felnőttek roncsok, zátonyok és meredek peremek fölött a nyílt tengeren, gyakran a vízközépben, nem a fenéken. Gyakori Norvégia, Skócia, Izland és Új-Anglia mentén.",
+   "when": "Késő télen és kora tavasszal mély vízben ívik. A parti horgászat nyártól őszig a legjobb; a rajok egész nap táplálkoznak, a part közelében az aktivitás hajnalban, alkonyatkor és áramló árapálykor tetőzik.",
+   "tactics": "Roncsok vagy peremek fölött engedj pirket vagy shadet a fenékre és gyorsan tekerj felfelé a vízoszlopon, mert a fekete tőkehal gyakran jóval az építmény fölött áll. Északi partokról alkonyatkor dobj fém jigeket az áramlásba.",
+   "eating": "Jó ételnek, húsa kissé szürke, főzéskor fehérre változik. Gyorsan vérezd ki és hűtsd; jól illik halpogácsához és sült filéhez.",
+   "care": "A méret- és fogási szabályok országonként és területenként eltérnek, ezért a megtartás előtt nézd meg őket.",
+   "baits": [
+    "Makrélacsík",
+    "Hering",
+    "Homoki angolna",
+    "Tintahal",
+    "Tengeri gyűrűsféreg (ragworm)"
+   ],
+   "lures": [
+    "Pirk",
+    "Gumi shad",
+    "Tollak vagy garnélás szerelékek",
+    "Fém jig",
+    "Kanál"
+   ],
+   "lookAlikes": {
+    "pollack": "A fekete tőkehalnak egyenes, halvány oldalvonala van; a sávos tőkehal sötét vonala ívben megy a mellúszó fölé és háta bronzszínű.",
+    "atlanticCod": "A tőkehal foltos, egyértelmű állbajuszszállal és ívelt halvány oldalvonallal; a fekete tőkehal egyszínű és sötét, apró vagy hiányzó bajuszszállal."
+   }
+  },
+  "plaice": {
+   "name": "Sima lepényhal",
+   "summary": "Jobb szemű lepényhal európai homokos és kavicsos fenéken, narancs foltjairól könnyen felismerhető. Hajós és parti horgászok körében húsa miatt népszerű.",
+   "identify": "Lapos, ovális test, a bal oldalán fekszik, mindkét szeme a jobb oldalon. A felső oldal barna élénk narancstól vörösig terjedő foltokkal, az alsó fehér. Sima bőr, 4-7 csontos dudor sora a szemek mögött, kis száj.",
+   "where": "Homok, finom kavics és kagylóágyak a sekély öblöktől nagyjából 50 m-ig. Gyakran homokpadok és homokgerincek mentén, ahol az árapály kimossa a táplálékot, valamint tavasszal kagylóágyak körül.",
+   "when": "Télen és kora tavasszal a nyílt tengeren ívik. Tavasztól őszig a partközelbe vonul táplálkozni, az ívás után gyakran sovány, és nyárközéptől a legjobb kondícióban van. Főleg nappal, mozgó árapályon táplálkozik.",
+   "tactics": "Sodródj vagy horgonyozz homok fölött hosszú előkével, a csalival ellátott horog fölé tegyél színes gyöngyöket vagy kanalat. Hagyd, hogy az ólom lassan pattogjon a fenéken, és adj időt a harapásnak, mielőtt a halba emelsz.",
+   "eating": "Kiváló, édes fehér hús. Frissen edd; filézd mindkét oldalát vagy süsd egészben a csonton.",
+   "care": "Sok területen minimális kifogható méret érvényes. A kis halakat gyorsan engedd vissza és kezelés előtt nedvesítsd meg a kezed.",
+   "baits": [
+    "Tengeri gyűrűsféreg (ragworm)",
+    "Homokféreg (lugworm)",
+    "Vedlő rák",
+    "Kékkagyló",
+    "Tengeri csőkagyló",
+    "Tintahalcsík"
+   ],
+   "lures": [
+    "Lepényhalkanál a csali előtt",
+    "Színes gyöngyök és flitterek",
+    "Kis villantó csalival"
+   ],
+   "lookAlikes": {
+    "flounder": "Az érdes lepényhal bőre durva, tüskés az úszótövek és az oldalvonal mentén, foltjai fakók; a sima lepényhal sima, élénk narancs foltokkal."
+   }
+  },
+  "giltheadBream": {
+   "name": "Aranydurbincs",
+   "summary": "Magas testű tengeri durbincs a Földközi-tengeren és az Atlanti-óceán keleti részén, mára északra, Nagy-Britannia felé terjed. Keményen harcol és az asztal egyik legbecsesebb hala.",
+   "identify": "Magas, ovális ezüstszürke test arany sávval a szemek között és sötét folttal a kopoltyúfedő tetején. Vékony sötét vonalak az oldalakon. Meredek fej, erős állkapocs őrlőfogszerű fogakkal, egyetlen tüskés hátúszó.",
+   "where": "Torkolatok, lagúnák, kikötők és védett öblök homok, iszap és kagylóval borított sziklák fölött, általában 1-30 m. Szereti a meleg, sekély vizet; hideg időszakokban mélyebb vízbe vonul.",
+   "when": "A Földközi-tengeren késő őszről télig mélyebb vízben ívik. A legjobb horgászat késő tavasztól őszig, meleg vízben, hajnalban, alkonyatkor és áradó vízen kagylóágyak fölött csúcsosodik.",
+   "tactics": "Erős, rövid szárú horgon rákot vagy kagylót tegyél kagylóágyak fölé leger szereléken és várj; a hal gyakran megrágcsálja a csalit, mielőtt határozottan elvenné. Csak akkor akaszd, amikor a bot egyenletesen lehajlik.",
+   "eating": "Kiváló, szilárd fehér hús, gyakran egészben grillezve vagy sütve. Alaposan pikkelyezd le.",
+   "care": "Az erős állkapocs szétmorzsolhatja a könnyű horgokat és a kagylócsalikat. Sok országban minimális méret érvényes; a nagy halakat engedd vissza, ahol lehet.",
+   "baits": [
+    "Kemény vagy vedlő rák",
+    "Kékkagyló",
+    "Tengeri csőkagyló",
+    "Tengeri gyűrűsféreg (ragworm)",
+    "Garnéla"
+   ],
+   "lures": [
+    "Kis gumi rákutánzat",
+    "Kis gumi garnéla",
+    "Könnyű jigfej és grub"
+   ],
+   "lookAlikes": {}
+  },
+  "garfish": {
+   "name": "Csőrös csuka",
+   "summary": "Karcsú, csőrös felszíni hal, amely nyáron a partközelbe érkezik, gyakran makrélával. Könnyű szerelékkel ugrál és a farkán áll, és mólókról és sziklákról gyakori fogás.",
+   "identify": "Nagyon hosszú, vékony test, hosszú csőr, keskeny állkapcsokkal, amelyeket apró éles fogak szegélyeznek. Zöldeskék hát, élénk ezüst oldal és has. A hát- és a farok alatti úszó messze hátul ül a villás farok közelében. A csontjai zöldek.",
+   "where": "A felszín közelében sziklás partok, mólók, kikötőtorkok és nyílt strandok mentén, valamint úszó hínár körül. Kis halrajokat követ tiszta vízbe zátonyok és homok fölött.",
+   "when": "Észak-Európában a csőrös csuka késő tavasszal érkezik a partközelbe, kora nyáron hínáron ívik, és őszig marad. Nappal táplálkozik a felszín közelében, meleg, nyugodt, tiszta vízben a legaktívabb.",
+   "tactics": "Úszós szerelékkel vékony makrélacsíkot horgássz a felszín alatt 1-2 m-re, és hagyd az úszót elmenni, mielőtt akasztasz, mert a csontos csőrt nehéz megakasztani. Könnyű pergetés kis kanalakkal is jól működik.",
+   "eating": "Finom. A zöld csontok ártalmatlanok, a természetes pigmenttől zöldek.",
+   "care": "A csőr apró fogai megvághatják az ujjakat. Gyorsan akaszd le és finoman engedd vissza, ha visszaengeded.",
+   "baits": [
+    "Vékony makrélacsík",
+    "Homoki angolna",
+    "Kis halcsík",
+    "Tengeri gyűrűsféreg (ragworm)"
+   ],
+   "lures": [
+    "Kis villantó",
+    "Vékony fémkanál",
+    "Kis felszíni műcsali",
+    "Streamer légy"
+   ],
+   "lookAlikes": {}
+  },
+  "ballanWrasse": {
+   "name": "Foltos ajakoshal",
+   "summary": "Az európai sziklás partok legnagyobb gyakori ajakoshala. Vastag ajkú és erős, megakasztva egyenesen vissza a moszatba merül, ezért a könnyű műcsalis és úszós horgászok kedvence.",
+   "identify": "Vastag, magas test nagy pikkelyekkel és nagy gumiszerű ajkakkal. A szín változó: zöld, barna vagy vöröses, halvány foltokkal márványozott. Hosszú, egyetlen hátúszó éles tüskékkel elöl. Lekerekített farok.",
+   "where": "Sziklazátonyok, moszatágyak, szurdokok és kikötőfalak, a partvonaltól nagyjából 20 m-ig. A sziklákhoz és a hínárhoz simul, gyakran néhány méteren belül a fedezéktől.",
+   "when": "Késő tavasztól őszig a legaktívabb, amikor a víz felmelegszik; télen mélyebbre megy. Hínárfészket épít és késő tavasszal és kora nyáron ívik. Csak nappal táplálkozik, éjjel sziklák között pihen.",
+   "tactics": "Rákot vagy gilisztát horgássz közvetlenül a sziklák mellett úszó alatt vagy könnyű leger szereléken, vagy lassan húzz hínármentes gumicsalit a moszatban. Harapáskor tartsd szilárdan és ne hagyd, hogy a hal visszamerüljön a fedezékbe.",
+   "eating": "Ehető, de szálkás és puha; a legtöbb horgász visszaengedi.",
+   "care": "Lassan növő és hosszú életű, ezért a legtöbb horgász visszaengedi. Vigyázz az éles hátúszó tüskékre. Egyes helyeken minimális méret érvényes.",
+   "baits": [
+    "Kemény vagy vedlő rák",
+    "Tengeri gyűrűsféreg (ragworm)",
+    "Garnéla",
+    "Kékkagyló",
+    "Tengeri csészekagyló (limpet)"
+   ],
+   "lures": [
+    "Hínármentes gumicsali",
+    "Texas szereléken lévő creature csali",
+    "Drop shot giliszta",
+    "Kis jigfej és grub"
+   ],
+   "lookAlikes": {}
+  },
+  "whiting": {
+   "name": "Vékonybajszú tőkehal",
+   "summary": "Kicsi, karcsú tőkehalrokon, ősszel és télen gyakori az európai partokon. Megbízható fogás parti és hajós horgászoknak sötétedés után.",
+   "identify": "Karcsú test homokostól kékesszürkéig terjedő háttal, ezüst oldallal és világos hassal. Három hát- és két farok alatti úszó. Kis sötét folt a mellúszó tövénél. A felső állkapocs túlnyúlik az alsón; az állbajusz apró vagy hiányzik.",
+   "where": "Homokos és iszapos fenék strandok, torkolatok, mólók és kikötők előtt, a sekély hullámzástól a mélyebb nyílt vízig. A hidegebb hónapokban nagy számban a part közelébe költözik.",
+   "when": "Tavasszal ívik. Az Egyesült Királyságban és Írországban a legjobb parti horgászat ősztől télig tart, a legtöbb harapás sötétedés után és áradáskor.",
+   "tactics": "Éjjel strandról vagy mólóról dobj két- vagy háromhorgos flapper szereléket kis halcsíkokkal vagy gilisztával. Hajóról sodródj homok fölött csalival ellátott tollakkal közvetlenül a fenék fölött.",
+   "eating": "Puha, finom fehér hús. Nagyon frissen edd; sütve vagy halpogácsában a legjobb.",
+   "care": "Sok területen minimális méret érvényes. A kis halakat gyorsan engedd vissza.",
+   "baits": [
+    "Makrélacsík",
+    "Tintahalcsík",
+    "Homokféreg (lugworm)",
+    "Tengeri gyűrűsféreg (ragworm)",
+    "Homoki angolna"
+   ],
+   "lures": [
+    "Tollak vagy garnélás szerelékek",
+    "Kis fém jig",
+    "Flapper csalival és gyöngyökkel"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "A tőkehal foltos, egyértelmű állbajuszszállal; a vékonybajszú tőkehal egyszínű ezüst, apró vagy hiányzó bajusszal és sötét folttal a mellúszó tövénél.",
+    "pollack": "A sávos tőkehal alsó állkapcsa kiáll és oldalvonala ívelt; a vékonybajszú tőkehal felső állkapcsa túlnyúlik és vonala egyenes."
+   }
+  },
+  "spottedSeatrout": {
+   "name": "Pettyes tengeri pisztráng",
+   "summary": "Ezüstös, pettyes tagja az árnyékhalfélék családjának a Mexikói-öböl és az USA délkeleti részének torkolataiban, speckled trout néven is ismert. A műcsalis és csalis horgászok egyik legnépszerűbb partközeli hala.",
+   "identify": "Megnyúlt ezüst test sötét szürkészöld háttal és sok kerek fekete folttal a háton, a hátúszókon és a farkon. A szája belül narancs, a felső állkapocs hegyén egy-két kiemelkedő agyarral. Két hátúszó.",
+   "where": "Sekély füves lapályok, homokgödrök, osztrigapadok és mocsárszélek, általában 1-3 m. Hideg időben vagy nyári melegben mélyebb csatornákba, árkokba és gödrökbe vonul.",
+   "when": "Tavasztól nyárig éjjel ívik. Hajnalban, alkonyatkor és mozgó árapályon táplálkozik a legtöbbet. A legjobb hónapok régiónként változnak; a téli hidegfrontok a halakat mély, melegebb vízbe szorítják.",
+   "tactics": "Sodródj füves lapályokon élő garnélával vagy gumicsalival popping cork alatt, néhány másodpercenként pattintsd meg. Első fényben dolgozz walking felszíni csalival sekély fű és gödrök fölött.",
+   "eating": "Enyhe, puha fehér hús. Gyorsan jegeld és frissen edd, mert nem fagyaszthatók jól.",
+   "care": "A puha száj könnyen kiszakad, ezért használj gyenge féket és merítőt. A méret-, fogási és slot korlátok gyakoriak; a nagy halakat kezeld szelíden.",
+   "baits": [
+    "Élő garnéla",
+    "Finger mullet",
+    "Pinfish",
+    "Croaker",
+    "Menhaden"
+   ],
+   "lures": [
+    "Gumicsali paddle farokkal",
+    "Popping cork szerelék",
+    "Walk-the-dog felszíni csali",
+    "Lebegő twitchbait",
+    "Arany kanál"
+   ],
+   "lookAlikes": {
+    "redDrum": "A vörös árnyékhal bronzszínű, a farok tövénél egy vagy több fekete szemfolttal és nincs folt a hátán; a pettyes tengeri pisztráng ezüst, sok folttal."
+   }
+  },
+  "snook": {
+   "name": "Snook",
+   "summary": "Hosszú, ezüst lesből támadó ragadozó Floridában és a Mexikói-öbölben, mangrovék, stégek és torkolatok körül él. Erős vágtáiról és ugrásairól, valamint arról híres, hogy építmények között elvágja a zsinórt.",
+   "identify": "Hosszú ezüst test élesen kirajzolódó fekete oldalvonallal, amely a farokba fut. Lejtős homlok, nagy száj kiálló alsó állkapoccsal. Két különálló hátúszó. A kopoltyúfedő széle nagyon éles.",
+   "where": "Mangrovepartok, stégek, hidak, partfalak, torkolatok és átjárók, nyáron strandok mentén. Hideg időben folyókba, csatornákba és mély lakóövezeti medencékbe vonul.",
+   "when": "Nyáron ívik átjárók, torkolatok és strandok körül. Érzékeny a hidegre, és hűvös vízben abbahagyja az evést. Mozgó árapályon és éjjel a stégek és hidak fényei alatt harap a legjobban.",
+   "tactics": "Apadó áradáskor szabad zsinórral engedj élő szardíniát a mangroveszélek felé. Éjjel dobj jigeket vagy legyeket az áramlással szemben a stégfények árnyékvonalán át és hagyd őket a fénybe sodródni.",
+   "eating": "Jó fehér hús. Főzés előtt távolítsd el a bőrt, mert szappanos ízt ad.",
+   "care": "Általában szigorúan szabályozott tilalmi időkkel és slot korlátokkal. Az éles kopoltyúfedő elvághatja a zsinórt és a kezet. Kezeléskor támaszd meg a testet és a nagy halakat gyorsan engedd vissza.",
+   "baits": [
+    "Élő szardínia (pilchard)",
+    "Pinfish",
+    "Kefal",
+    "Élő garnéla",
+    "Ladyfish darab"
+   ],
+   "lures": [
+    "Gumicsali paddle farokkal",
+    "Bucktail jig",
+    "Felszíni wobbler",
+    "Lebegő twitchbait",
+    "Fehér streamer légy"
+   ],
+   "lookAlikes": {}
+  },
+  "tarpon": {
+   "name": "Atlanti tarpon",
+   "summary": "Óriás ezüst sporthal az Atlanti-óceán és a Mexikói-öböl meleg partjain, ezüst királyként ismert. Látványos ugrásaiért és hosszú harcáért keresik, szinte mindig fogd meg és engedd vissza módon.",
+   "identify": "Nagy, magas ezüst test, nagyon nagy, lemezszerű pikkelyekkel borítva. Felfelé álló száj kiálló csontos állkapoccsal. Egyetlen hátúszó hosszú, utánfutó utolsó sugárral. Mélyen villás farok. Gyakran forog a felszínen, hogy levegőt nyeljen.",
+   "where": "Torkolatok, átjárók, hidak, strandok, mangrove hátország és folyók. A fiatal halak brakkvizes csatornákban és tavakban élnek. A nagy halak a strandokat követik és az árapállyal átjárókon utaznak.",
+   "when": "Floridában a fő vonulás tavasztól nyárközépig tart, az ívás nyáron a nyílt tengeren van. Meleg vizet igényel, hideg időszakokban elcsendesedik. Hajnalban, alkonyatkor, éjjel és erős árapálykor harap a legjobban.",
+   "tactics": "Apály idején sodortass egy élő rákot circle hoggal átjárón. Strandokon forgó halakat horgássz legyezéssel látásra. Amikor a hal ugrik, engedd a bot hegyét a hal felé, hogy elkerüld a szakadást.",
+   "eating": "Nem eszik; szálkás és rossz asztali hal. Minden halat engedj vissza.",
+   "care": "A fogd meg és engedd vissza a szokás, a hal megtartása sok helyen korlátozott. A nagy halakat fényképezéshez tartsd a vízben és visszaengedés előtt éleszd fel.",
+   "baits": [
+    "Élő rák",
+    "Kefal",
+    "Pinfish",
+    "Threadfin hering",
+    "Élő garnéla"
+   ],
+   "lures": [
+    "Tarpon légy",
+    "Nagy gumi swimbait",
+    "Bucktail jig",
+    "Úszó wobbler"
+   ],
+   "lookAlikes": {}
+  },
+  "bluefish": {
+   "name": "Vérengző makrahal",
+   "summary": "Gyors, fogas, rajban úszó ragadozó világszerte, Ausztráliában tailor néven ismert. Heves felszíni rajtaütéseiről és erős harcáról ismert műcsalikkal és csalikkal strandokról és hajókról.",
+   "identify": "Áramvonalas test kékeszöld háttal és ezüst oldallal. Nagy száj kiálló alsó állkapoccsal és borotvaéles fogak soraival. Két hátúszó, villás farok és sötét folt a mellúszó tövénél.",
+   "where": "Hullámzó strandok, torkolatok, folyótorkolatok, földnyelvek, mólók és nyílt víz, bárhol, ahol csalihalrajok gyűlnek. Nagy rajokban vonul a partok mentén, gyakran a csalit a sekélybe kergeti.",
+   "when": "Az Egyesült Államok északkeleti részén a szezon késő tavasztól őszig tart; a Földközi-tengeren főleg nyártól őszig. Kelet-Ausztráliában a tailor ősztől télig vonul (déli félteke). Hajnalban és alkonyatkor táplálkozik a legkeményebben.",
+   "tactics": "Első fényben dobj fém slugokat vagy poppereket a táplálkozó rajokba és gyorsan tekerj. Ausztrál hullámzásban dobj szardíniát (pilchard) összefűzött horgokon a vályúkba. Használj rövid acél- vagy vastag előkét az elharapás megakadályozására.",
+   "eating": "Olajos és erős ízű; azonnal vérezd ki és jegeld, és frissen edd. Egyes területek fogyasztási tanácsot adnak ki nagy halakra.",
+   "care": "A fogak mély vágásokat okoznak: hosszú fogóval akaszd le és tartsd távol az ujjaidat a szájtól. A méret- és fogási korlátok gyakoriak.",
+   "baits": [
+    "Menhaden vagy bunker",
+    "Kefal",
+    "Szardínia (pilchard) összefűzött horgokon",
+    "Tintahal",
+    "Homoki angolna"
+   ],
+   "lures": [
+    "Fém slug vagy kanál",
+    "Popper",
+    "Merülő wobbler",
+    "Gumicsali nehéz jigen",
+    "Villantó acélelőkével"
+   ],
+   "lookAlikes": {}
+  },
+  "summerFlounder": {
+   "name": "Nyári lepényhal",
+   "summary": "Nagy bal szemű lepényhal az USA atlanti partján, fluke néven is ismert. Húsa és fogas, agresszív táplálkozása miatt becsült.",
+   "identify": "Lapos test, amely a jobb oldalán fekszik, mindkét szeme a bal oldalon. A felső oldal barna szétszórt foltokkal, köztük több egyértelmű, világos gyűrűs szemfolttal. Az alsó oldal fehér. Nagy száj éles fogakkal.",
+   "where": "Homokos és iszapos fenék öblökben, torkolatokban és csatornaszéleken, gyakran a mélyülő lejtőjén fekve. A nagyobb halak késő nyáron partközeli roncsokra, zátonyokra és dudorokra költöznek.",
+   "when": "Késő tavasztól az öblökbe vonul és nyáron marad, majd ősszel a nyílt tengerre megy ívni. Mozgó árapályon tiszta vízben táplálkozik a legjobban, többnyire nappal.",
+   "tactics": "Sodródj egy tintahalcsíkkal vagy gumifarokkal megfejelt bucktaillel, és tartsd a fenéken kopogtatva a csatornaszélek mentén. Amikor súlyt érzel, várj egy pillanatot, majd határozottan emelj.",
+   "eating": "Kiváló, enyhe fehér hús. Filézd mindkét oldalát.",
+   "care": "A szezonok és a méretkorlátok általában szigorúak. Használj merítőt, mert a halak gyakran lerázzák magukat a felszínen, és vigyázz a fogakra.",
+   "baits": [
+    "Tintahalcsík",
+    "Élő killifish",
+    "Homoki angolna",
+    "Shiner vagy spearing",
+    "Fluke hascsík"
+   ],
+   "lures": [
+    "Bucktail jig gumifarokkal",
+    "Gumicsali jigfejen",
+    "Villantó és csali szerelék"
+   ],
+   "lookAlikes": {}
+  },
+  "blackSeaBass": {
+   "name": "Fekete tengeri sügér",
+   "summary": "Zömök fenéklakó hal az USA atlanti partjának sziklás terepén. Bőséges roncsok és zátonyok fölött és tartományában az egyik legfinomabb hal.",
+   "identify": "Zömök test, sötétszürkétől feketéig, a pikkelyek világos közepével hálós megjelenést adva. Hosszú tüskés hátúszó fehér szegéllyel. A farkon gyakran hosszú sugár van felül. Az ívó hímeken kék púp látszik a fejükön.",
+   "where": "Sziklás fenék, roncsok, zátonyok, hullámtörők és kagylóágyak, általában 5-40 m. Szorosan az építményhez simul, gyakran csoportokban. Télen mélyebb vízbe vonul a nyílt tengerre.",
+   "when": "A közép-atlanti térségben és Új-Angliában késő tavasztól őszig a partközelben van, és késő tavasszal és nyáron ívik. Nappal harap; az árapálymozgás segít.",
+   "tactics": "Horgássz high-low fenekező szereléken tintahalcsíkokkal közvetlenül roncsok és zátonyok fölött. Tartsd a zsinórt függőlegesen, az első zörejnél emelj, és gyakran helyezd át, ha a harapások elmaradnak.",
+   "eating": "Kiváló szilárd fehér hús, egészben vagy filézve is jó.",
+   "care": "Éles hátúszó tüskék és kopoltyúfedők; óvatosan kezeld. A szezonok és minimális méretek gyakoriak. A mély vízből származó halak szenvedhetnek a nyomásváltozástól.",
+   "baits": [
+    "Tintahalcsík",
+    "Kagyló",
+    "Rák",
+    "Vágott hal",
+    "Homokféreg (sandworm)"
+   ],
+   "lures": [
+    "Kis bucktail jig",
+    "Diamond jig",
+    "Slow-pitch jig",
+    "High-low szerelék teaserrel"
+   ],
+   "lookAlikes": {}
+  },
+  "sheepshead": {
+   "name": "Sheepshead",
+   "summary": "Sávos, magas testű hal az USA atlanti és Mexikói-öböl partjain, amely cölöpök és sziklák körül kagylókkal táplálkozik. Ügyes csalilopóként és finom ételként ismert.",
+   "identify": "Magas, lapított test, ezüstszürke öt-hat feltűnő fekete függőleges sávval. Erős tüskék a hát- és a farok alatti úszón. Tompa orr és széles, emberszerű fogakkal teli száj.",
+   "where": "Híd- és stégcölöpök, hullámtörők, partfalak, kőrakások és osztrigapadok, mindennek a közelében, ami kacslábú rákokkal (barnacle) borított. Ívni partközeli zátonyokra és roncsokra költözik.",
+   "when": "Késő télen és kora tavasszal ívik, amikor a halak nagy számban gyűlnek össze. A legjobb horgászat télen és tavasszal van Floridában és a Mexikói-öbölben. Mozgó árapályon harap a legjobban; nappal táplálkozik.",
+   "tactics": "Engedj egy fiddler rákot kis erős horgon egyenesen le a cölöpök mellé. Érezd a halk koppanást és azonnal határozottan akaszd. A cölöpökről lekapart kacslábú rák odavonzza a halakat.",
+   "eating": "Jó, enyhe fehér hús, bár a vastag pikkelyek és tüskék miatt a tisztítás lassú.",
+   "care": "Az úszótüskék élesek. A méret- és fogási korlátok gyakoriak.",
+   "baits": [
+    "Fiddler rák",
+    "Homoki bolha (sand flea)",
+    "Kacslábú rák vagy osztriga",
+    "Élő garnéla",
+    "Kékkagyló"
+   ],
+   "lures": [
+    "Kis jig csalival megfejelve",
+    "Kis rák légy",
+    "Kis gumi rákutánzat"
+   ],
+   "lookAlikes": {}
+  },
+  "redSnapper": {
+   "name": "Vörös snapper",
+   "summary": "Rózsavörös zátonyhal a Mexikói-öbölben és az USA délkeleti részén. Becses asztali hal, amelyet nyílt tengeri zátonyok, roncsok és kútplatformok fölött fognak, általában szigorúan szabályozott szezonokban.",
+   "identify": "Rózsás vörös test, amely a hason rózsaszínbe halványul, vörös szemmel és hegyes orral. Egyetlen hátúszó tüskékkel elöl. A fiatal halakon sötét folt van a felső oldalon a lágy hátúszó alatt.",
+   "where": "Nyílt tengeri zátonyok, roncsok, peremek, mesterséges zátonyok és olaj- és gázplatformok, főleg 20-100 m. A nagy halak a fenék közelében állnak; a kisebbek gyakran az építmény fölé emelkednek.",
+   "when": "Nyáron ívik. Egész évben fogható, ahol nyitva van, de a szabadidős szezonok gyakran rövidek. Nappal és éjjel is harap; az árapálymozgás segít.",
+   "tactics": "Engedj le fenekező szereléket circle hoggal és vágott csalival az építmény fölé; tekerj, amint a bot megterhelődik. Ha a nagy halak félénkek, engedj szabad zsinóron enyhén súlyozott csalit az etetősáv mentén.",
+   "eating": "Kiváló, szilárd fehér hús.",
+   "care": "Általában rövid nyitott szezonok és szigorú korlátok. A circle hogok és a leeresztő eszköz segítenek a visszaengedett halak túlélésében.",
+   "baits": [
+    "Vágott tintahal",
+    "Menhaden",
+    "Szardínia",
+    "Cigar minnow",
+    "Élő pinfish"
+   ],
+   "lures": [
+    "Függőleges jig",
+    "Bucktail jig",
+    "Slow-pitch jig",
+    "Butterfly jig"
+   ],
+   "lookAlikes": {}
+  },
+  "kingMackerel": {
+   "name": "Királymakréla",
+   "summary": "Hosszú, fogas nyílttengeri ragadozó az USA délkeleti részén és a Mexikói-öbölben, kingfishnek hívják. Gyors első vágtáiról ismert, vontatással és élő csalis horgászattal fogják zátonyok és mólók közelében.",
+   "identify": "Hosszú, karcsú ezüst test olajkék háttal. Az oldalvonal élesen lehajlik a második hátúszó alatt. Az elülső hátúszó egyszínű szürke, fekete folt nélkül. A száj tele éles fogakkal. Mélyen villás farok.",
+   "where": "Partközeli zátonyok, roncsok, peremek, árapályvonalak, torkolatok és horgászmólók végei, általában tiszta, meleg vízben. A menhaden és más csalihalak rajait követi.",
+   "when": "Tavasszal északra, ősszel délre vándorol, a horgászat csúcsai ezekre a vonulásokra esnek. Nyáron ívik. A meleg vizet kedveli és kora reggel harap a legjobban.",
+   "tactics": "Lassan vontass élő csalit acélelőkés stinger szereléken zátonyszélek és árapályvonalak mentén. Állítsd a féket gyengére és hagyd az első vágtát, mert a nagy nyomás kihúzza a horgokat.",
+   "eating": "Olajos, frissen füstölve vagy grillezve a legjobb. A nagy halak sok higanyt tartalmaznak, ezért korlátozd a fogyasztást, különösen terhesség alatt.",
+   "care": "A fogak elvágják a zsinórt és az ujjakat; használj acélt és fogót. A méret- és fogási korlátok gyakoriak.",
+   "baits": [
+    "Élő menhaden",
+    "Blue runner",
+    "Ribbonfish",
+    "Cigar minnow",
+    "Kefal"
+   ],
+   "lures": [
+    "Vontató kanál",
+    "Merülő wobbler",
+    "Szoknyás ballyhoo szerelék",
+    "Tollas jig"
+   ],
+   "lookAlikes": {}
+  },
+  "mahiMahi": {
+   "name": "Mahi-mahi",
+   "summary": "Gyorsan növő, élénk színű nyílttengeri hal a meleg tengerekben világszerte, dolphinfish vagy dorado néven is ismert. Remek sport és kiváló étel.",
+   "identify": "Hosszú test, amely villás farokba keskenyedik, a hátúszó szinte a hát teljes hosszában fut. Élő állapotban élénk zöld, kék és arany, elpusztulás után elhalványul. A felnőtt hímeknek meredek, szögletes homloka van.",
+   "where": "Nyílt tengeren meleg kék vízben, úszó hínársávok, törmelék, bóják és hőmérsékleti határok mentén. A rajok mindenféle úszó tárgy alatt gyűlnek.",
+   "when": "Az USA keleti partjainál és a Mexikói-öbölben főleg késő tavasztól nyárig; a Földközi-tengeren késő nyártól őszig; Ausztráliában főleg nyáron, decembertől áprilisig (déli félteke). Nappal táplálkozik meleg vízben.",
+   "tactics": "Vontass kis szoknyás műcsalikat vagy felszerelt ballyhoót hínársávok mentén. Az első megakasztott halat tartsd a vízben a hajó mellett, mert a raj többi tagja gyakran közel marad; ezután dobj nekik csalit vagy jigeket.",
+   "eating": "Kiváló, enyhe hús. Azonnal hűtsd: a rosszul hűtött hal skombroid mérgezést okozhat.",
+   "care": "Gyorsan növő, de népszerű; a fogási korlátok gyakoriak. A fedélzeten verdeső halak sérülést okozhatnak, ezért gyorsan fogd meg őket.",
+   "baits": [
+    "Ballyhoo",
+    "Tintahal",
+    "Vágott halfalat",
+    "Élő szardínia (pilchard)"
+   ],
+   "lures": [
+    "Szoknyás vontató műcsali",
+    "Vontató toll",
+    "Popper",
+    "Bucktail jig",
+    "Csalihal légy"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinTuna": {
+   "name": "Sárgaúszójú tonhal",
+   "summary": "Erős, melegvízi tonhal, amelyet a nyílt tengeren fognak Észak-Amerikában és Ausztráliában. Hosszú, mély harcáért és kiváló minőségű húsáért keresik.",
+   "identify": "Torpedó alakú test sötét fémes kék háttal és ezüstösfehér hassal. Arany-sárga sáv az oldalon. Élénk sárga úszócskák. A felnőtteken hosszú, sarló alakú sárga második hátúszó és farok alatti úszó nő.",
+   "where": "Nyílt tengeri kék víz kanyonok, selfperemek, tengeri hegyek és hőmérsékleti határok fölött, gyakran madarak alatt, delfinek, úszó tárgyak és halösszegyűjtő eszközök körül.",
+   "when": "A Mexikói-öbölben gyakran egész évben; az USA északkeleti részén nyáron és ősszel; Délkelet-Ausztráliában gyakran késő ősztől télig (déli félteke). Hajnalban és alkonyatkor a legaktívabb.",
+   "tactics": "Vontass szoknyás műcsalikat dolgozó madarak és hőmérsékleti határok körül. Vagy horgonyozz vagy sodródj és etess folyamatos vágott falat sávot, a megakasztott falatot küldd le a sávban fluorokarbon előkén.",
+   "eating": "Kiváló. Azonnal vérezd ki, belezd ki és jegeld. A nagy tonhalak mérsékelt higanyt hordoznak, ezért ne edd mindennap.",
+   "care": "A legtöbb vizen méret- és fogási korlát érvényes. A hosszú harcok kimerítik a halat; a visszaengedett halat éleszd fel úgy, hogy a vízben tartod, miközben a hajó lassan halad.",
+   "baits": [
+    "Élő szardínia (pilchard) vagy makréla",
+    "Vágott csalifalatok",
+    "Tintahal",
+    "Repülőhal"
+   ],
+   "lures": [
+    "Szoknyás vontató műcsali",
+    "Cédrus wobbler",
+    "Stickbait",
+    "Popper",
+    "Fém jig"
+   ],
+   "lookAlikes": {}
+  },
+  "australasianSnapper": {
+   "name": "Snapper",
+   "summary": "Rózsaszín zátonyhal Dél-Ausztráliában és Új-Zélandon, gyakran egyszerűen snapper. A hajós és parti horgászok egyik fő célpontja és az asztalon nagyra becsült.",
+   "identify": "Magas rózsaszíntől rézszínűig terjedő test sok kis élénk kék folttal a felső felén, amelyek a mérettel halványulnak. A nagy öreg halakon dudor nő a homlokon és húsos orr. Erős szemfogak, egyetlen tüskés hátúszó.",
+   "where": "Parti zátonyok, törmelék- és kavicsfoltok, homokszélek a zátony közelében és nagy öblök, például Port Phillip, általában 5-80 m. A kisebb halak torkolatokban és kikötőkben; a nagyok sziklafalak és mély zátonyok körül.",
+   "when": "Főleg tavasszal és nyáron ívik (déli félteke), ami a nagy halakat az öblökbe vonzza. Hajnal, alkonyat, éjjel és az árapályváltáskor táplálkozik a legjobban, különösen egy szél után, amely felkavarja a vizet.",
+   "tactics": "Horgonyozz a zátonytól áramlással szemben, etess (berley) és engedj súlyozatlan szardíniát (pilchard) vissza az etetősávban. Vagy ugráltass gumicsalikat könnyű jigfejeken zátonyok és homokszélek fölött, hagyd lassan süllyedni.",
+   "eating": "Kiváló fehér hús, a közepes méretű halakból a legjobb. Vérezd ki és jegeld.",
+   "care": "Méret- és fogási korlátok érvényesek és egyes területeken az ívás alatt a horgászatot lezárják. A nagy halak öreg szaporítók és sekély vízből jól túlélik a visszaengedést.",
+   "baits": [
+    "Szardínia (pilchard)",
+    "Tintahal",
+    "Sózott tonhal",
+    "Garnéla (prawn)",
+    "Halfilé",
+    "Rák"
+   ],
+   "lures": [
+    "Gumi jerk shad",
+    "Mikro jig",
+    "Blade vagy vibe",
+    "Slow-pitch jig"
+   ],
+   "lookAlikes": {}
+  },
+  "duskyFlathead": {
+   "name": "Sötét flathead",
+   "summary": "A legnagyobb flathead, lesből támadó ragadozó Kelet-Ausztrália torkolataiban. Gyakori fogás gumicsalira és csalira, és a tányéron nagyra becsült.",
+   "identify": "Hosszú, lapított test széles, lapos fejjel és a tetején lévő szemekkel. Homokbarnától sötétszürkéig terjedő márványozással, világos has. Nagy száj apró fogakkal. Éles tüskék a kopoltyúfedőkön és a hátúszón.",
+   "where": "Homokos és iszapos lapályok, csatornák mélyülői, hínárszélek és patakok torkolatai torkolatokban, eltemetve fekszik, csak a szeme látszik. Az áramlással szemben áll, és várja, hogy a táplálék elsodródjon mellette.",
+   "when": "Tavasszal és nyáron ívik a torkolatok közelében (déli félteke). A horgászat tavasztól őszig a legjobb; télen lassabb. A lapályokról lefelé tartó apály gyakran a legeredményesebb.",
+   "tactics": "Ugráltass egy gumicsalit lassan a fenéken a mélyülők mentén, ahogy az apály süllyed, megállva, hogy a homokon pihenjen. Vagy sodortass egy garnélát vagy szardíniát lapályokon és csatornaszéleken át.",
+   "eating": "Kiváló fehér hús. Filézd óvatosan a tüskék körül.",
+   "care": "A kopoltyúfedő tüskék fájdalmas vágásokat okoznak; fogd a fej mögött vagy használj ajakfogót. A nagy halak ívó nőstények, és sok terület maximális méretkorláttal védi őket.",
+   "baits": [
+    "Élő vagy friss garnéla (prawn)",
+    "Szardínia (pilchard)",
+    "Poddy mullet",
+    "Whitebait",
+    "Strand- vagy vérféreg"
+   ],
+   "lures": [
+    "Gumicsali paddle farokkal",
+    "Blade vagy vibe",
+    "Sekélyen merülő kemény testű csali",
+    "Gumi grub"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinBream": {
+   "name": "Sárgaúszójú tengeri keszeg",
+   "summary": "Ezüst keszeg Kelet-Ausztrália torkolataiban és strandjain. Óvatos, keményen harcol és szinte minden építmény körül megtalálható, a könnyű szerelékes és műcsalis horgászat alapja.",
+   "identify": "Magas, ovális ezüst test zöldestől bronzig terjedő háttal. Sárga has- és farok alatti úszók és sárgás árnyalat az alsó farkon. Kis száj erős fogakkal, egyetlen tüskés hátúszó.",
+   "where": "Osztrigaállványok, sziklafalak, mangroveszélek, stégek, hidak, akadók és hullámzó strandok, a sekély lapályoktól a mélyebb csatornákig. Gyakran szorosan az építmény mellett táplálkozik.",
+   "when": "Télen torkolatokhoz és strandokhoz vonul ívni (déli félteke). Egész évben fogható; gyenge fényben, eső után és bejövő árapályon tiszta vízben a legjobb.",
+   "tactics": "Engedj egy enyhén súlyozott garnélát le az osztrigaállványok vagy akadók mellé vékony zsinórral. Dobj kis crankbaiteket szorosan a sziklafalakhoz és pattogtasd a sziklákon.",
+   "eating": "Jó, édes fehér hús, a közepes halakból a legjobb. Pikkelyezd le és vérezd ki.",
+   "care": "Éles hátúszó tüskék. A legtöbb államban méret- és fogási korlátok érvényesek.",
+   "baits": [
+    "Garnéla (prawn)",
+    "Nipper vagy yabby",
+    "Beach worm",
+    "Kefalcsík",
+    "Pipi"
+   ],
+   "lures": [
+    "Gumi grub",
+    "Kis crankbait",
+    "Blade",
+    "Kis felszíni walker"
+   ],
+   "lookAlikes": {}
+  },
+  "kingGeorgeWhiting": {
+   "name": "King George whiting",
+   "summary": "Pettyes whiting dél-ausztráliai öblökben és tengerifűlapályokon. Az ország egyik legfinomabb halaként becsülik, és a kis hajós horgászok kedvence.",
+   "identify": "Hosszú, karcsú test hegyes orral és kis szájjal. Krémszíntől ezüstig, bronzbarna foltsorokkal és megszakadt vonalakkal a test felső részén. Két hátúszó, enyhén villás farok.",
+   "where": "Homokfoltok tengerifűágyak között sekély öblökben és öblökben, például Port Phillip, Western Port és Spencer Gulf, általában 2-10 m. A nagyobb halak mélyebb homok és zátonyszélek fölött.",
+   "when": "A legjobb horgászat nyáron és ősszel Dél-Ausztráliában (déli félteke). A felnőttek késő ősszel és télen a nyílt partra vonulnak ívni. Árapályváltáskor és gyenge fényben harap a legjobban.",
+   "tactics": "Horgonyozz homokfoltok fölött a tengerifű mellett és etess (berley). Használj futó ólmot és hosszú előkét kis hosszú szárú horoghoz pipivel vagy tintahallal. Várj az egyenletes húzásra ahelyett, hogy a koppanásokra akasztanál.",
+   "eating": "Kiváló, finom fehér hús. Filézd és készítsd el egyszerűen.",
+   "care": "Méret- és fogási korlátok érvényesek. A kis halakat kezeld szelíden és gyorsan engedd vissza.",
+   "baits": [
+    "Pipi",
+    "Tintahalcsík",
+    "Kékkagyló",
+    "Bass yabby",
+    "Pipi és tintahal koktél"
+   ],
+   "lures": [
+    "Kis gumigiliszta",
+    "Csalival megfejelt blade",
+    "Kis kanál"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowtailKingfish": {
+   "name": "Sárgafarkú királyhal",
+   "summary": "Erős makrélaféle a mérsékelt övi csendes-óceáni vizekben, Ausztráliában kingfish, Kaliforniában yellowtail néven ismert. Brutális vágtáiról ismert vissza a zátonyokhoz és stégekhez, nehéz szereléken.",
+   "identify": "Hosszú, izmos test sötét kékeszöld háttal és ezüstösfehér hassal, amelyet sárgától bronzig terjedő sáv oszt a szemtől a farokig. Élénk sárga, mélyen villás farok. Kis pikkelyek.",
+   "where": "Zátonycsúcsok, földnyelvek, stégek, csatornajelzők, szigetek és nyílt tengeri tengeri hegyek, a sekély hullámzástól 100 m-ig vagy többig. Gyakran rajokban kóborol a csali körül.",
+   "when": "Ausztráliában főleg késő tavasztól őszig (déli félteke); Kaliforniában tavasztól őszig. Nappal táplálkozik, gyakran hajnalban és erős árapálykor a legjobb.",
+   "tactics": "Downriggerrel engedj élő tintahalat vagy makrélát zátonyszélek és stégcölöpök közelébe. Vagy gyorsan jigelj knife jigekkel a szonáron jelzett rajokon át. Zárd a féket és fordítsd meg a halat, mielőtt az építményhez ér.",
+   "eating": "Jó szilárd hús, a közepes halakból a legjobb; a nagyon nagy halak durvábbak. Vérezd ki és jegeld.",
+   "care": "A legtöbb területen méret- és fogási korlátok érvényesek. A halak keményen merülnek az építmény felé, ezért használj erős zsinórt és előkét.",
+   "baits": [
+    "Élő tintahal",
+    "Nyálkás vagy kék makréla",
+    "Yellowtail scad",
+    "Szardínia",
+    "Csőrös csuka"
+   ],
+   "lures": [
+    "Knife jig",
+    "Stickbait",
+    "Popper",
+    "Nagy gumicsali",
+    "Slow-pitch jig"
+   ],
+   "lookAlikes": {}
+  },
+  "flounder": {
+   "name": "Érdes lepényhal",
+   "summary": "Kis lepényhal az európai partokon, amely édesvízbe is felúszik. Strandokról, torkolatokból és folyókból fogják, gyakran télen.",
+   "identify": "Lapos ovális hal, szemei általában a jobb oldalon. Felső oldala barnától zöldesig, néha fakó narancs foltokkal. Durva, tüskés pikkelyek az oldalvonal és az úszótövek mentén. Fehér alsó oldal.",
+   "where": "Iszapos és homokos torkolatok, kikötők, árapályos folyók és védett strandok. Áradáskor csatornákon és patakokon felvonul az iszaplapályokra táplálkozni. Messzire felúszhat a folyókon édesvízbe.",
+   "when": "Torkolatokban késő nyártól télig a legjobb. Késő télen vagy tavasszal a tengerre vonul ívni. Áradáskor és az apály első részében táplálkozik, nappal és éjjel.",
+   "tactics": "Tengeri gyűrűsférget vagy vedlő rákot horgássz kétházas flapper szereléken torkolati csatornákban áradáskor. Segítenek a horog fölötti kis élénk gyöngyök. Néhány percenként lassan húzd meg, hogy a csali mozogjon.",
+   "eating": "Közepes vagy jó étel, tiszta vízből frissen a legjobb. Filézd vagy süsd egészben.",
+   "care": "Egyes területeken minimális kifogható méret érvényes.",
+   "baits": [
+    "Tengeri gyűrűsféreg (ragworm)",
+    "Vedlő rák",
+    "Homokféreg (lugworm)",
+    "Kékkagyló",
+    "Garnéla"
+   ],
+   "lures": [
+    "Lepényhalkanalak csalival",
+    "Kis gumigiliszták",
+    "Gyöngyös vonzó szerelékek"
+   ],
+   "lookAlikes": {
+    "plaice": "A sima lepényhalnak élénk narancs foltjai, sima bőre és csontos dudorai vannak a szemek mögött; az érdes lepényhal az úszótövek mentén durva."
+   }
+  },
+  "stripedBass": {
+   "name": "Csíkos sügér",
+   "summary": "Nagy csíkos sügér az USA atlanti partján, amely ívni felúszik a folyókba; tavakba is telepítik. A hullámzás és a torkolatok kiemelt célpontja.",
+   "identify": "Hosszú ezüst test hét-nyolc megszakítatlan sötét csíkkal az oldalán. Két különálló hátúszó, az első tüskés. Háta sötét olajzöldtől kékig, hasa fehér. Az alsó állkapocs kissé hosszabb.",
+   "where": "Hullámzó strandok, sziklás partok, hullámtörők, torkolatok, folyótorkolatok és árapályos folyók; tavakban nyílt víz földnyelvek és csatornák fölött. Sodrásokon, áramlási határokon és csalihalrajoknál áll. Tavasszal északra, ősszel délre vonul.",
+   "when": "Tavasszal ívik folyókban. Az atlanti parton a tavaszi és őszi vonulás a csúcsidő. Gyenge fényben, éjjel és mozgó árapályon táplálkozik a legjobban; a nyári halak gyakran mélyre mennek vagy éjjel táplálkoznak.",
+   "tactics": "Hajnalban és alkonyatkor dobj swimming wobblereket vagy bucktaileket a hullámzásba, sodrásokba és torkolatokba és egyenletesen húzd. Vagy horgássz bunker darabokat a fenéken circle hoggal apályon.",
+   "eating": "Jó fehér hús. A nagy halak több szennyezőanyagot hordoznak; kövesd az állami figyelmeztetéseket és maradj a korlátokon belül.",
+   "care": "A slot korlátok, méretszabályok, szezonok és circle hog szabályok gyakoriak és gyakran változnak. A nagy ívó halakat óvatosan engedd vissza.",
+   "baits": [
+    "Bunker",
+    "Kagylók",
+    "Angolnák",
+    "Vérférgek",
+    "Homokférgek (sand worms)",
+    "Tintahal"
+   ],
+   "lures": [
+    "Bucktail jigek",
+    "Gumi shadek",
+    "Swimming wobblerek",
+    "Felszíni pencilek",
+    "Clouser legyek"
+   ],
+   "lookAlikes": {
+    "whiteBass": "A fehér sügér rövidebb és magasabb, halvány, megszakadt csíkokkal; a csíkos sügér hosszabb, éles, megszakítatlan csíkokkal."
+   }
+  },
+  "redDrum": {
+   "name": "Vörös árnyékhal",
+   "summary": "Réz színű árnyékhal az USA atlanti és Mexikói-öböl partjain. Sekély mocsárban és lapályokon táplálkozik, a látásra horgászók kedvence.",
+   "identify": "Hosszú test, réztől bronzig terjedő hát, amely fehér hasba halványul. Egy vagy több fekete folt a farok tövénél. Lefelé álló száj, az állon nincs bajuszszál. Szögletes szélű farok.",
+   "where": "Sekély lapályok, mocsárszélek, osztrigapadok, patakok torkolata, stégek és hullámzás. A kisebb halak torkolatokban és mocsarakban, gyakran sekély vízben a farkukat mutatva. A nagy szaporító halak a hullámzásban és torkolatok közelében állnak.",
+   "when": "Tartományának nagy részén egész évben jelen van. A nagy halak késő nyártól őszig ívnak torkolatok és átjárók közelében. Mozgó árapályon a legjobb; az áradás a halakat a lapályokra nyomja. Nappal és éjjel táplálkozik.",
+   "tactics": "Lapályokon dobj arany kanalat vagy gumicsalit a farkukat mutató halak elé és horgássz látásra. Hullámzásban és átjárókban vágott kefalt vagy rákot horgássz a fenéken circle hoggal.",
+   "eating": "A közepes méretű halak nagyon finomak; a nagy bull vörösök durvák és általában visszaengedik őket.",
+   "care": "A slot és fogási korlátok gyakoriak; a nagy ívó halakat általában vissza kell engedni. Csalival használj circle hogokat.",
+   "baits": [
+    "Garnéla",
+    "Kefaldarabok",
+    "Rák",
+    "Menhaden",
+    "Vágott csali"
+   ],
+   "lures": [
+    "Arany kanalak",
+    "Gumicsalik paddle farokkal",
+    "Jigek",
+    "Felszíni walkerek",
+    "Rák és garnéla legyek"
+   ],
+   "lookAlikes": {
+    "spottedSeatrout": "A pettyes tengeri pisztrángnak sok kis foltja van a háton és az úszókon és két nagy agyara; a vörös árnyékhalnak néhány folt van a farok közelében."
+   }
+  },
+  "smallmouthBass": {
+   "name": "Kis szájú fekete sügér",
+   "summary": "Keményen harcoló sügér hűvös, tiszta észak-amerikai tavakban és folyókban. Ugrásairól és erős vágtáiról ismert könnyű szerelékkel.",
+   "identify": "Bronztól barnáig terjedő test sötét függőleges sávokkal vagy foltokkal. Sok halon vörös szem. A felső állkapocs a szem alatt ér véget, nem túl rajta. Sekély bevágás a tüskés és a lágy hátúszó között.",
+   "where": "Sziklás és kavicsos tavak és tiszta, sodrású folyók. Földnyelvek, sziklák, kavicsos lapályok, párkányok és áramlástörések. Tavasszal sekélyre, nyáron mélyebb sziklás építményekhez költözik.",
+   "when": "Tavasszal ívik 15-18 C körül kavicsfészkekben. Tavasztól őszig aktív, jó őszi táplálkozással. Tiszta vízben a gyenge fény és a szeles napok segítenek.",
+   "tactics": "Húzz tube-ot vagy Ned rigot lassan sziklákon és kavicson, folyami rákot utánozva. Folyókban dobj kis crankbaitet az áramlástörések fölé a sziklák mögé.",
+   "eating": "Jó, szilárd fehér hús. Sok horgász visszaengedi a kis szájú sügért, különösen a nagy halakat.",
+   "care": "Egyes vizeken az ívás alatt korlátozzák a fogást vagy csak fogd meg és engedd vissza. A fészket őrző halakat visszaengedéskor a fészek közelében engedd el.",
+   "baits": [
+    "Folyami rák",
+    "Hellgrammite (lárvák)",
+    "Élő kishal",
+    "Piócák",
+    "Giliszta"
+   ],
+   "lures": [
+    "Tube jigek",
+    "Ned rigek",
+    "Drop shot gumicsalik",
+    "Jerkbaitek",
+    "Crankbaitek",
+    "Szőrös jigek"
+   ],
+   "lookAlikes": {
+    "largemouthBass": "A pisztrángsügérnek sötét oldalcsíkja és a szemen túlnyúló állkapcsa van; a kis szájú fekete sügér bronzszínű, sávokkal és a szem alatt véget érő állkapoccsal."
+   }
+  },
+  "muskellunge": {
+   "name": "Muskellunge",
+   "summary": "Észak-Amerika legnagyobb csukája, ritka és erős trófea. A tízezer dobás halaként ismert.",
+   "identify": "Nagyon hosszú test, a hátúszó messze hátul ül. Kacsacsőrszerű állkapcsok nagy fogakkal. Világoszöld, ezüst vagy bronz sötét sávokkal vagy foltokkal, vagy jegyek nélkül. Az arc alsó fele és a kopoltyúfedő pikkelytelen.",
+   "where": "Tiszta tavak és nagy folyók. Hínárszélek, sziklazátonyok, földnyelvek és nyáron nyílt víz csalihalak közelében. A nagy halak gyakran a legmélyebb hínárszéleknél és zátonyoknál.",
+   "when": "Tavasszal ívik, általában a csuka után, sekély öblökben. A késő nyár és az ősz a legjobb, a legnagyobb halak a hideg vízben fagyás előtt. A borult napok és a hold kel vagy nyugszik kiválthatják a táplálkozást.",
+   "tactics": "Dobj nagy bucktaileket vagy jerkbaiteket hínárszélek fölé, és minden húzást fejezz be nyolcassal a hajónál. Ősszel vontass nagy crankbaiteket mélyülők mentén.",
+   "eating": "Ehető, de szinte mindig visszaengedik; lassan nő és kevés van belőle.",
+   "care": "Magas méretkorlátok és fogd meg és engedd vissza gyakoriak. Használj nehéz szerelést, nagy merítőt, hosszú fogót és acélelőkéket; tartsd a halat a vízben.",
+   "baits": [
+    "Nagy élő szívóponty (sucker)",
+    "Nagy élő shiner",
+    "Nagy döglött csalihalak"
+   ],
+   "lures": [
+    "Nagy bucktail villantók",
+    "Jerkbaitek",
+    "Glide baitek",
+    "Nagy gumi swimbaitek",
+    "Felszíni műcsalik"
+   ],
+   "lookAlikes": {
+    "northernPike": "A csukának világos foltjai vannak sötét testén és teljesen pikkelyes arca; a muskellunge sötét jegyei vannak világos testén."
+   }
+  },
+  "yellowPerch": {
+   "name": "Sárga sügér",
+   "summary": "Kicsi, rajban úszó észak-amerikai sügér. Könnyen fogható, bőséges, és az egyik legfinomabb kis hal, különösen a jégen át.",
+   "identify": "Sárgától aranyig terjedő test hat-nyolc sötét függőleges sávval. Két különálló hátúszó, az első tüskés. Sárgás-narancs alsó úszók. Kis száj, nincsenek nagy fogak.",
+   "where": "Tavak, tavacskák, víztározók és lassú folyók. Hínárszélek, homokos lapályok, sziklás dombok és puha fenék mellett, közvetlenül a mélyülők mellett. A rajok nyáron és télen mélyebbre költöznek.",
+   "when": "Kora tavasszal ívik, zselés ikraszalagokat rak hínárra és ágakra. Egész évben harap és a jeges horgászat egyik fő faja. Főleg nappal táplálkozik, reggel és este a legjobb.",
+   "tactics": "Elektronikával keress rajt és jigelj kis kanalat vagy csalival megfejelt jiget közvetlenül a fenéken. Ha az egyik harap, maradj. Nyáron kishalat horgássz úszóval hínárszélek mentén.",
+   "eating": "Kiváló, enyhe fehér filék. Tüskés úszók; filézd vagy pikkelyezd óvatosan.",
+   "care": "Tüskés úszók és kopoltyúfedők. A kis halakra vonatkozó fogási korlátok gyakoriak.",
+   "baits": [
+    "Élő kishal",
+    "Giliszta",
+    "Viaszféreg (waxworm)",
+    "Sügérszemek",
+    "Csontkukac"
+   ],
+   "lures": [
+    "Kis jigek",
+    "Jigelő kanalak",
+    "Kis villantók",
+    "Drop shot gumicsalik"
+   ],
+   "lookAlikes": {
+    "europeanPerch": "Majdnem ikrek; az európai sügérnek vörös-narancs alsó úszói vannak és Európában és Ausztráliában él.",
+    "walleye": "A fiatal amerikai süllőnek üveges szeme, éles fogai és nyergei vannak, nem feltűnő sávok."
+   }
+  },
+  "bluegill": {
+   "name": "Kékkopoltyús naphal",
+   "summary": "Kis naphal, amely szinte minden észak-amerikai tavacskában és tóban megtalálható. Könnyen fogható, kezdőknek és legyezős horgászoknak is remek.",
+   "identify": "Kerek, lapos test, olajzöldtől kékeslilig halvány függőleges sávokkal. Fekete fülcimpa a kopoltyúfedőn és sötét folt a lágy hátúszó hátsó részén. Nagyon kicsi száj. Az ívó hímeknek narancs mellük van.",
+   "where": "Tavacskák, tavak és lassú folyók. Sekély hínár, stégek, tavirózsák és kidőlt fák. Az ívó kolóniák kerek fészket építenek homokon vagy kavicson sekély vízben. A nagyobb halak nyáron mélyebben.",
+   "when": "Késő tavasztól nyáron át ívik 20 C feletti vízben, gyakran hullámokban. A meleg hónapokban nappal a legaktívabb. Hideg vízben lelassul, de a jégen át is harap.",
+   "tactics": "Akassz egy darab gilisztát kis úszó alá stégek vagy hínárszélek közelében. Legyezőbottal horgássz kis popperrel vagy gumilábas nimfával ívófészkek fölött.",
+   "eating": "Édes fehér hús, egészben sütve vagy kis filékként jó.",
+   "care": "A kis halak fogása általában engedélyezett, de gyakran korlátozott. A csökevényes tavacskákat egyensúlyban tartsd a kisebb halak megtartásával.",
+   "baits": [
+    "Giliszta",
+    "Tücskök",
+    "Viaszféreg (waxworm)",
+    "Lisztkukac",
+    "Kenyér"
+   ],
+   "lures": [
+    "Kis jigek",
+    "Kis popperek",
+    "Nimfák",
+    "Kis villantók",
+    "Apró gumicsalik"
+   ],
+   "lookAlikes": {
+    "blackCrappie": "A fekete crappie-nak fekete pöttyei, nagy szája és hosszú farok alatti úszója van; a kékkopoltyús naphalnak apró szája és sötét fülcimpája."
+   }
+  },
+  "blackCrappie": {
+   "name": "Fekete crappie",
+   "summary": "Rajban úszó észak-amerikai kis hal, kiváló ízéről ismert. Ágak, stégek és fák körül, valamint a jégen át célozzák.",
+   "identify": "Magas, lapos ezüst test szabálytalan fekete pöttyökkel. Nagy száj. Hosszú farok alatti és hátúszó, szinte azonos méretű, a hátúszón hét-nyolc tüske. A fej hátulja behorpad.",
+   "where": "Tiszta tavak, víztározók, tavacskák és lassú folyók. Ágkupacok, álló fák, stégek, hídpillérek és hínárszélek. Nyáron és télen gyakran nyílt vízben lebeg mélyebb medencék fölött.",
+   "when": "Tavasszal ívik, amikor a víz 15-18 C körüli, sekély fedezékben. A tavasz a legkönnyebb időszak. Hajnalban, alkonyatkor és éjjel lámpák alatt táplálkozik a legtöbbet. A jégen át jól harap.",
+   "tactics": "Merítsd függőlegesen a kis jiget vagy kishalat ágkupacokba és fák közé, mélységről mélységre dolgozva. Tavasszal sekélyen úsztasd a jiget úszóval a fedezék mentén az ívóhelyek közelében.",
+   "eating": "Kiváló, enyhe, pelyhes fehér hús. A vékony száj könnyen kiszakad, ezért óvatosan emeld ki a halat.",
+   "care": "A crappie-ra vonatkozó fogási és méretkorlátok gyakoriak.",
+   "baits": [
+    "Élő kishal",
+    "Kis shinerek",
+    "Viaszféreg (waxworm)"
+   ],
+   "lures": [
+    "Kis tube jigek",
+    "Göndör farkú grubok",
+    "Szőrös jigek",
+    "Kis kanalak",
+    "Kis villantók"
+   ],
+   "lookAlikes": {
+    "bluegill": "A kékkopoltyús naphalnak apró szája és sötét fülcimpája van; a crappie pöttyös, nagy, vékony ajkú szájjal."
+   }
+  },
+  "channelCatfish": {
+   "name": "Pettyes harcsa",
+   "summary": "Észak-Amerika legelterjedtebb harcsája folyókban, tavakban és tavacskákban. Erősen harcol és jó étel.",
+   "identify": "Sima, pikkelytelen test, szürkétől olajzöldig világos hassal. A fiatal és közepes méretű halakon szétszórt sötét foltok. Mélyen villás farok. Lekerekített farok alatti úszó. Nyolc bajuszszál a száj körül.",
+   "where": "Folyók, víztározók, tavak és tavacskák. Gödrök, csatornaszélek, alámosott partok, uszadékfa-halmok és kőrakások. Folyókban mély medencék és az áramlástörések lefelé eső oldala.",
+   "when": "Késő tavasszal és kora nyáron ívik meleg vízben, üregekben. A meleg hónapokban a legjobb. Alkonyatkor és éjjel, valamint eső után táplálkozik a legtöbbet, amikor az megemeli és színezi a vizet.",
+   "tactics": "Éjjel vágott csalit vagy májat horgássz csúszó ólmos szereléken gödrök és csatornaszélek fenekén. Használj circle hoggot és hagyd a botot megterhelődni, mielőtt tekersz.",
+   "eating": "Nagyon finom, különösen a kisebb halak tiszta vízből. Főzés előtt nyúzd meg.",
+   "care": "Az éles tüskék a hát- és mellúszókon fájdalmas sebeket okozhatnak. Fogd a mellúszók mögött.",
+   "baits": [
+    "Csirkemáj",
+    "Vágott shad",
+    "Giliszta",
+    "Büdös csali (stink bait)",
+    "Garnéla",
+    "Tésztacsali"
+   ],
+   "lures": [
+    "Csalival megfejelt jigek",
+    "Kis crankbaitek",
+    "Kis kanalak"
+   ],
+   "lookAlikes": {
+    "blueCatfish": "A kék harcsának nincs foltja és egyenes szélű a farok alatti úszója; a pettyes harcsának lekerekített a farok alatti úszója.",
+    "flatheadCatfish": "A laposfejű harcsának lapos feje, kiálló alsó állkapcsa és szögletes farka van; a pettyes harcsának villás farka."
+   }
+  },
+  "blueCatfish": {
+   "name": "Kék harcsa",
+   "summary": "Észak-Amerika legnagyobb harcsája. Nagy folyókban és víztározókban él, és trófea méretéért célozzák.",
+   "identify": "Terjedelmes, pikkelytelen test, fent palakék vagy szürke, lent fehér, sötét foltok nélkül. Mélyen villás farok. Hosszú farok alatti úszó egyenes éllel. Nyolc bajuszszál a száj körül. A nagy halakon púpos hát.",
+   "where": "Nagy folyók, víztározók és árapályos folyók. Mély csatornák, párkányok, gátak alatti kimosott gödrök és áramlási határok. A shad rajokat követi, gyakran nyílt vízen.",
+   "when": "Késő tavasszal és kora nyáron ívik üregekben. Egész évben aktív, télen jó a nagy halak horgászata. Nappal és éjjel táplálkozik, gyakran a gátak alatti mozgó áramlásban a legjobb.",
+   "tactics": "Horgonyozz egy mély gödör vagy párkány fölött az áramlással szemben és horgássz friss vágott shadet a fenéken circle hoggal. Télen lassan sodortass csalikat csatornatörések mentén.",
+   "eating": "A kisebb halak jó ételek. A nagy öreg halak több szennyezőanyagot hordoznak; kövesd a helyi figyelmeztetéseket.",
+   "care": "Éles úszótüskék. Egyes vizeken az őshonos tartományán kívül betelepített és invazív, ahol a megtartását ösztönözhetik. Egyes helyeken trófea korlátok érvényesek.",
+   "baits": [
+    "Vágott shad",
+    "Vágott skipjack",
+    "Élő shad",
+    "Csirkemell",
+    "Vágott bluegill"
+   ],
+   "lures": [
+    "Nagy jigek",
+    "Kanalak",
+    "Blade baitek"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "A pettyes harcsának gyakran vannak sötét foltjai és lekerekített farok alatti úszója; a kék harcsának nincs foltja és egyenes a farok alatti úszója.",
+    "flatheadCatfish": "A laposfejű harcsa foltos sárgásbarna szögletes farokkal; a kék harcsa szürkéskék villás farokkal."
+   }
+  },
+  "flatheadCatfish": {
+   "name": "Laposfejű harcsa",
+   "summary": "Nagy ragadozó harcsa észak-amerikai folyókban és víztározókban. Élő halat eszik, és főleg éjjel fogják sűrű fedezék közelében.",
+   "identify": "Nagyon lapos, széles fej kiálló alsó állkapoccsal. Foltos sárga, olajzöld és barna. Szögletes vagy enyhén bevágott farok, nem villás. Kis szemek. Nyolc bajuszszál a száj körül.",
+   "where": "Folyók és víztározók uszadékfa-halmokkal, elsüllyedt fákkal, alámosott partokkal, kőrakásokkal és mély gödrökkel. Nappal sűrű fedezékben pihen, éjjel sekélyebb lapályokra és szélekre vonul vadászni.",
+   "when": "Kora nyáron ívik üregekben és lyukakban. Késő tavasztól kora őszig meleg vízben a legjobb. Főleg éjjel táplálkozik; alkonyattól éjfél utánig a legjobb időszak.",
+   "tactics": "Éjjel élénk csalihalat horgássz nehéz szereléken uszadékfa-halmok vagy egy mély gödör széle közelében. Használj erős zsinórt és nagy circle hoggot, és adj időt a halnak, hogy megforgassa a csalit.",
+   "eating": "A legfinomabb nagy harcsának tartják: szilárd fehér hús. A nagyon nagy ívó halakat engedd vissza.",
+   "care": "Az élő csalihalak használatára vonatkozó szabályok területenként eltérnek. Éles úszótüskék. Egyes folyókon az őshonos tartományán kívül invazív.",
+   "baits": [
+    "Élő naphal",
+    "Élő bullhead",
+    "Élő shad",
+    "Élő szívóponty (sucker)"
+   ],
+   "lures": [
+    "Nagy jigek",
+    "Nagy crankbaitek",
+    "Nagy swimbaitek"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "A pettyes harcsának villás farka és túlnyúló felső állkapcsa van; a laposfejű harcsának szögletes farka és hosszabb alsó állkapcsa.",
+    "blueCatfish": "A kék harcsa szürkéskék villás farokkal; a laposfejű harcsa foltos sárgásbarna szögletes farokkal."
+   }
+  }
+ }
+}

@@ -31,6 +31,12 @@ test("a valid trip is rebuilt from known fields only", () => {
   assert.deepEqual(totals(trip), { hours: 1.5, catches: 2 });
 });
 
+test("species added with the fish guide are accepted", () => {
+  for (const species of ["murrayCod", "zander", "yellowtailKingfish", "general"]) {
+    assert.ok(parseTrip({ ...good(), species }), species);
+  }
+});
+
 test("anything off is refused", () => {
   const bad: Array<(t: any) => void> = [
     (t) => (t.v = 3),

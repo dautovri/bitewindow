@@ -1,0 +1,1797 @@
+{
+ "species": {
+  "largemouthBass": {
+   "name": "Öringabborre",
+   "summary": "Nordamerikas mest populära sportfisk i sötvatten, även utplanterad i delar av Europa. Slår hårt på beten, står tätt vid skydd och kämpar bra.",
+   "identify": "Grön till olivfärgad rygg, ljus buk och ett brutet mörkt band längs sidan. Stor mun: överkäken når förbi ögats bakkant. Ett djupt hack delar nästan den taggiga och den mjuka ryggfenan.",
+   "where": "Varma, vegetationsrika sjöar, dammar och långsamma åar. Sök längs kanter av vass och växter, näckrosor, nedfallna träd, bryggor och branter. Grunt på våren, djupare kanter och skugga mitt i sommaren och tillbaka på grunda flator på hösten.",
+   "when": "Leker på våren när vattnet når omkring 15 till 20 °C och vaktar bon på grunt vatten. Mest aktiv under de varma månaderna; gryning, skymning och mulna dagar är bäst på sommaren. Blir trög under cirka 10 °C.",
+   "tactics": "Kasta en tyngd gummibete eller jigg in i luckor i skyddet och låt den sjunka, medan du håller koll på linan efter en knyck. I svagt ljus för du ett ytbete långsamt över växtbäddar med pauser.",
+   "eating": "Gott, milt vitt kött från mindre fiskar. Större abborrar släpper man hellre tillbaka. Följ lokala råd om kvicksilver för sjöfisk.",
+   "care": "På vissa platser är fiske efter eller upptagning av öringabborre begränsad under lekperioden. Där den är utplanterad kan regler gälla för flytt eller utsättning.",
+   "baits": [
+    "Levande shiners",
+    "Daggmask",
+    "Kräftor",
+    "Grodor",
+    "Små solabborrar"
+   ],
+   "lures": [
+    "Gummiormar",
+    "Spinnerbaits",
+    "Crankbaits",
+    "Topwater-grodor",
+    "Jiggar",
+    "Poppers"
+   ],
+   "lookAlikes": {
+    "smallmouthBass": "Svartabborre är bronsfärgad med lodräta band och käken slutar under ögat; öringabborren har ett sidoband och en käke förbi ögat."
+   }
+  },
+  "walleye": {
+   "name": "Glasögongös",
+   "summary": "En stor nordamerikansk abborre, uppskattad för sin smak. Äter mest i svagt ljus, så kväll och natt ger resultat.",
+   "identify": "Lång, rund kropp, olivgrön till guld med mörka sadelfläckar. Stora glasiga ögon som reflekterar ljus. Vassa tänder. Mörk fläck längst bak på den taggiga ryggfenan och en vit spets på den nedre stjärtflikens ände.",
+   "where": "Stora sjöar, magasin och floder. Grus- och stenrev, uddar, kanter av växter och strömkanter nedanför dammar. Grunt i skymning och natt, djupare på ljusa dagar och mitt i sommaren.",
+   "when": "Leker tidigt på våren strax efter isavgången över grus och sten på grunt vatten eller i floder. Bäst vår och höst. Äter mest i gryning, skymning, på natten och på blåsiga eller mulna dagar med lite ljus.",
+   "tactics": "Dra en jigg med en betesfisk långsamt längs botten på steniga uddar. På kvällen kan du trolla eller kasta grunt gående crankbaits längs revkanter och blåsiga stränder.",
+   "eating": "En av de bästa sötvattensfiskarna att äta: fast, vit och mild. Kolla lokala råd om kvicksilver i stor fisk.",
+   "care": "Fredningstider under lektiden och minimimått är vanliga. Se upp för de vassa tänderna och gälocken vid avkrokning.",
+   "baits": [
+    "Daggmask",
+    "Levande småfisk",
+    "Iglar",
+    "Remsor av betesfisk"
+   ],
+   "lures": [
+    "Jigg och betesfisk",
+    "Jigg med gummibete",
+    "Crankbaits",
+    "Blade baits",
+    "Spinnerrigg"
+   ],
+   "lookAlikes": {
+    "zander": "Gösen är dess europeiska släkting: ingen vit spets på nedre stjärtfliken och ingen mörk fläck längst bak på första ryggfenan.",
+    "yellowPerch": "Gul abborre är högre i kroppen med tydliga lodräta band, liten mun och inga huggtänder."
+   }
+  },
+  "northernPike": {
+   "name": "Gädda",
+   "summary": "Ett långsmalt rovdjur i norra Nordamerika och Europa. Aggressiva hugg och storlek gör den till ett toppmål för spinnfiskare.",
+   "identify": "Lång kropp med ryggfenan långt bak. Anknäbbsnok full av vassa tänder. Grön till oliv med rader av ljusa, bönformade fläckar. Kinden helt täckt av fjäll, gällocket bara i övre halvan.",
+   "where": "Vegetationsrika vikar, vasskanter, långsamma älvsträckor och branter i sjöar. Små gäddor står i växtligheten; stora flyttar på sommaren till djupare, svalare vatten och patrullerar kanter vid stim av betesfisk.",
+   "when": "Leker tidigt på våren på översvämmade grundområden strax efter isavgången. Äter bra i kallt vatten, så vår, höst och vinter är bäst; på sommaren fiska tidigt eller djupt. Aktiv under dagen, ofta bäst i svagt ljus.",
+   "tactics": "Kasta skeddrag eller jerkbaits längs växtkanter och över nedsjunkna växttoppar och variera farten. På vintern lägger du en död betesfisk på botten nära branter. Använd alltid stålforslag eller kraftigt tafs.",
+   "eating": "Gott vitt kött med många Y-ben; mindre gäddor är bäst till middag. Släpp tillbaka stora honor.",
+   "care": "Fredningstid på våren är vanlig, särskilt i Europa. Använd stålforslag, lång tång och stort håv; kroka av snabbt och stötta kroppen.",
+   "baits": [
+    "Död mört eller sill",
+    "Nors",
+    "Levande betesfisk",
+    "Sardin"
+   ],
+   "lures": [
+    "Skeddrag",
+    "Spinnerbaits",
+    "Stora gummifiskar",
+    "Jerkbaits",
+    "Spinnare",
+    "Gäddstreamers"
+   ],
+   "lookAlikes": {
+    "muskellunge": "Maskalung har mörka tecken på en ljus kropp och inga fjäll på nedre kinden; gäddan har ljusa fläckar på en mörk kropp."
+   }
+  },
+  "rainbowTrout": {
+   "name": "Regnbåge",
+   "summary": "Härstammar från västra Nordamerika och är utplanterad vitt omkring i Europa och Australien. Kämpar hårt, hoppar och tar bete, drag och flugor.",
+   "identify": "Strömlinjeformad, silvrig till olivfärgad kropp med ett rosa eller rött band längs sidan. Små svarta prickar över ryggen, ryggfenan och hela stjärten. Liten fettfena. Munnen slutar nära ögats bakkant.",
+   "where": "Svala åar, bäckar, sjöar och magasin. I åar vid forsar, poolernas övre del och strömskarvar. I sjöar vid inlopp, uddar och de svalare djupen på sommaren. Utsatta fiskar går ofta nära ytan.",
+   "when": "Vilda fiskar leker från sen vinter till vår i grusbäckar (i Australien ungefär juni till oktober). Bäst vid cirka 10 till 18 °C. Äter i skymning och vid insektsvak; undviker varmt vatten.",
+   "tactics": "I åar låter du en nymf eller mask driva naturligt genom forsar och skarvar. I sjöar kastar du och drar in en liten spinnare eller skeddrag långsamt, eller hänger bete under en flöte nära inlopp.",
+   "eating": "Mycket gott, rosa till vitt kött. Håll kall och ät färsk. Vilda fiskar är på vissa vatten endast fånga-och-släpp.",
+   "care": "Fredningstider, redskapsregler och fånga-och-släpp-vatten är vanliga för öring. Fukta händerna innan du hanterar fisken och håll den i vattnet vid utsättning.",
+   "baits": [
+    "Mask",
+    "Mask-larver",
+    "Laxrom",
+    "Majs",
+    "Degbete",
+    "Mjölmask"
+   ],
+   "lures": [
+    "Små spinnare",
+    "Skeddrag",
+    "Nymfer",
+    "Torrflugor",
+    "Woolly buggers",
+    "Små wobblers"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Öringen har röda eller orange prickar med ljusa ringar och få prickar på stjärten; regnbågen har ett rosa band och prickig stjärt.",
+    "cohoSalmon": "Silverlax har vitt tandkött i en mörk mun och prickar bara på övre stjärtfliken; regnbågen har ljus mun och en helt prickig stjärt."
+   }
+  },
+  "crucianCarp": {
+   "name": "Ruda",
+   "summary": "En liten, högryggad europeisk karpfisk i dammar och sjöar. Skygga, försiktiga nappare som belönar fint fiske med flöte.",
+   "identify": "Mycket hög, rund kropp, brons till gyllene. Inga skäggtömmar. Lång ryggfena med utåtbuktande kant. Rundade fenor och stjärt. Ungfiskar har ofta en mörk fläck vid stjärtroten.",
+   "where": "Små, stilla, vegetationsrika dammar, gamla grustag och sjökanter. Sök nära näckrosor, vassbälten och mjuka, slamrika bottnar, oftast på mindre än 2 m vatten.",
+   "when": "Leker från sen vår till försommar i varmt vatten. Äter bäst från sen vår till tidig höst, mest i gryning och skymning. Mycket lugn i kallt vatten.",
+   "tactics": "Använd en känslig flöte tyngd så att bara en liten topp syns, tunn lina och en liten krok. Fiska över lite löst foder nära näckrosor och slå till vid minsta doppning eller lyft.",
+   "eating": "Ätlig men benig; släpps oftast tillbaka.",
+   "care": "Äkta rudor minskar på vissa håll, delvis genom korsning med guldfisk och karp. Många fiskevatten ber om att alla släpps tillbaka.",
+   "baits": [
+    "Mask-larver",
+    "Sockermajs",
+    "Brödstans",
+    "Små pellets",
+    "Mask",
+    "Casters"
+   ],
+   "lures": [
+    "Små nymfer",
+    "Pyttesmå brödflugor",
+    "Små flugor med mask-larver"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Karp har fyra skäggtömmar runt munnen och en längre kropp; rudan har inga skäggtömmar.",
+    "commonBream": "Braxen är plattare med lång analfena och en utskjutande rörmun; rudan är rundare med kort analfena."
+   }
+  },
+  "commonCarp": {
+   "name": "Karp",
+   "summary": "En stark, tung bottenfisk, hemma i Europa och Asien, införd i Nordamerika och Australien. Eftertraktad för storlek och långa, kraftfulla drill.",
+   "identify": "Tjock kropp, brons till guld, med stora fjäll (spegelkarp har spridda stora fjäll, läderkarp nästan inga). Fyra skäggtömmar vid munnen. Lång ryggfena med en sågtandad tagg längst fram.",
+   "where": "Sjöar, dammar, långsamma åar och kanaler. Längs vassbälten, näckrosor, överhängande träd, grusbankar och slamrika vikar. Varma, grunda kanter på våren och sommaren; djupare områden på vintern.",
+   "when": "Leker från sen vår till försommar på vegetationsrika grund när vattnet är omkring 18 °C. Äter mest från vår till höst, ofta i gryning, skymning och natt. Kan fortfarande fångas på vintern, men långsammare.",
+   "tactics": "Fiska en boilie eller majs på hårmontage som bolt rig över en liten fodermatta och vänta. På sommaren smyger du längs kanterna och flyter ut bröd eller hundkex till fisk som äter i ytan.",
+   "eating": "Äts mycket i Europa och Asien; kan smaka gyttjigt från vissa vatten. Använd en vadderad avkrokningsmatta och försiktig avkrokning för fisk du släpper tillbaka.",
+   "care": "I Australien och delar av Nordamerika är den en plåga och får ofta inte släppas tillbaka levande. Många europeiska fiskevatten kräver att all karp släpps tillbaka.",
+   "baits": [
+    "Boilies",
+    "Sockermajs",
+    "Bröd",
+    "Pellets",
+    "Mask",
+    "Tigernötter"
+   ],
+   "lures": [
+    "Bröd- eller hundkexflugor",
+    "Små nymfer",
+    "Karpäggsflugor"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Rudan har inga skäggtömmar och en högre, rundare kropp; karpen har fyra skäggtömmar.",
+    "tench": "Sutare är olivgrön med små fjäll, röda ögon och bara två små skäggtömmar."
+   }
+  },
+  "europeanPerch": {
+   "name": "Abborre",
+   "summary": "Den strimmiga abborren i europeiska sjöar och åar, även införd i Australien som redfin. Djärv, lätt att fånga och god att äta.",
+   "identify": "Puckelrygg, grönaktig kropp med fem till nio mörka lodräta band. Två separata ryggfenor, den första taggig med en mörk fläck bak. Orange till röda buk- och analfenor. Grova fjäll.",
+   "where": "Sjöar, långsamma åar, kanaler och magasin. Vid växtbäddar, vass, bryggor, förtöjda båtar, nedsjunkna träd och branter. Små abborrar stimmar på grunt vatten; större fiskar står djupare och nära strukturer.",
+   "when": "Leker på våren och lägger bandliknande romsträngar på växter och grenar. Biter året runt; höst och vinter ger de största fiskarna. Mest aktiv i skymning och på mulna dagar.",
+   "tactics": "Fiska dropshot med ett litet gummibete nära bryggor, båtar och branter och låt det knappt röra sig. Eller fiska med flöte och mask tätt vid skydd; abborre står ofta under förtöjda båtar.",
+   "eating": "Utmärkta fasta vita filéer. Taggiga fenor och sega fjäll; flå eller filéa den.",
+   "care": "Vassa taggar på ryggfenan och gällocket. I delar av Australien är redfin en deklarerad skadeart och får inte släppas tillbaka levande eller flyttas.",
+   "baits": [
+    "Mask",
+    "Mask-larver",
+    "Små levande fiskar",
+    "Räkor",
+    "Casters"
+   ],
+   "lures": [
+    "Små spinnare",
+    "Dropshot-gummibeten",
+    "Små jiggar",
+    "Små crankbaits",
+    "Streamers"
+   ],
+   "lookAlikes": {
+    "yellowPerch": "Gul abborre ser mycket lik ut men har gulaktiga nedre fenor; den lever i Nordamerika, inte i Europa.",
+    "zander": "Gösen är smalare med glasiga ögon, huggtänder och svaga tecken; abborren är puckelryggig med tydliga band."
+   }
+  },
+  "commonBream": {
+   "name": "Braxen",
+   "summary": "En högryggad europeisk stimfisk i sjöar, kanaler och långsamma åar. Fångas i mängd med feeder och flöte, en klassiker i tävlingsfiske.",
+   "identify": "Hög, tunn, sidoplattad kropp, brons hos vuxna och silvrig hos unga (björkna). Lång analfena. Litet huvud med en mun som skjuts ut som ett rör. Mörkgrå fenor. Mycket slemmig.",
+   "where": "Stora sjöar, magasin, kanaler och långsamma, djupa åar. Äter över mjuk lera och slam i öppet vatten, ofta i de djupare mittpartierna. Stimmen vandrar, så leta efter bubblor och färgat vatten.",
+   "when": "Leker från sen vår till försommar på vegetationsrika grund. Bäst från sen vår till höst. Äter kraftigt i skymning, på natten och på varma, mulna dagar med krusning.",
+   "tactics": "Fiska med foderkorg eller method feeder över en fodermatta av grundfoder med mask-larver och majs och kasta exakt till samma plats. Stimmen äter i skov, så håll platsen påfylld.",
+   "eating": "Benig och sällan äten i Västeuropa; släpps oftast tillbaka. Håll den bara kort i ett rymligt håvnät.",
+   "care": "På åar gäller i vissa länder fredningstid för mörtfisk på våren. Hantera varsamt; det tjocka slemmet skyddar huden.",
+   "baits": [
+    "Mask-larver",
+    "Mask",
+    "Sockermajs",
+    "Casters",
+    "Bröd",
+    "Pellets"
+   ],
+   "lures": [
+    "Små nymfer",
+    "Blodmask-flugor",
+    "Små buzzer-flugor"
+   ],
+   "lookAlikes": {
+    "roach": "Mört har rött öga, kort analfena och rundare kropp; braxen har lång analfena och en slemmig, platt kropp.",
+    "crucianCarp": "Rudan har lång ryggfena och kort analfena; braxen har kort ryggfena och lång analfena."
+   }
+  },
+  "europeanSeaBass": {
+   "name": "Havsabborre",
+   "summary": "Ett silvrigt, kämpande rovdjur längs Europas kuster. Jagar i bränningar, vid klippor och i flodmynningar och tar drag och bete nära land.",
+   "identify": "Strömlinjeformad silverkropp med mörkgrå rygg och vit buk. Två separata ryggfenor, den första med kraftiga taggar. Vassa taggar på gällocket. Stora fjäll. Ungfisk kan ha svarta prickar.",
+   "where": "Brännings-stränder, klipprev, hamnmolar, flodmynningar och åmynningar. Jagar i skummande vatten, vid klippor och längs tidvattenlinjer. Mest på grunt vatten nära land under de varma månaderna.",
+   "when": "Nära kusten främst från vår till sen höst, med topp på sommaren och hösten. Leker längre ut på vintern till tidig vår. Bäst vid stigande tidvatten, i gryning, skymning och natt samt i bränningen efter blåst.",
+   "tactics": "Kasta i gryningen en grunt gående wobbler eller ytdrag över stenig botten eller in i bränningen och dra in jämnt. Eller fiska med mjuk krabba på botten i mynningens rännor vid stigande vatten.",
+   "eating": "Utmärkt att äta, fast och vit. Se upp för taggarna vid hantering och filéing.",
+   "care": "Stränga regler är vanliga i Storbritannien och EU: minimimått, fångstbegränsningar och perioder med fånga-och-släpp som ändras från år till år. Taggar på fenor och gällock skär.",
+   "baits": [
+    "Mjuk krabba",
+    "Havsborstmask",
+    "Tobis",
+    "Bläckfisk",
+    "Makrillremsa",
+    "Sandmask"
+   ],
+   "lures": [
+    "Ytdrag",
+    "Gummitobis",
+    "Minnow-drag",
+    "Metalljiggar",
+    "Clouser-flugor"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticCod": {
+   "name": "Torsk",
+   "summary": "En stor kallvattenfisk i Nordatlanten, fiskad från båtar och land. Känd för sin kvalitet på tallriken och för vinterfiske.",
+   "identify": "Kraftig kropp med tre ryggfenor och två analfenor. En enda skäggtöm under hakan. Överkäken längre än underkäken. Brun, grön eller rödaktig med marmorerade fläckar och en ljus, böjd sidolinje.",
+   "where": "Stenbotten, vrak, rev och sandbankar längre ut; även branta stränder, bryggor och klippkuster under kalla månader. Stor fisk står ofta djupare, nära strukturer och längs grus- eller musselbankar.",
+   "when": "Kustfiske är bäst på sen höst och vinter, särskilt efter stormar och vid stora tidvatten. Båtfiske över vrak fungerar under stora delar av året. Leker från sen vinter till vår. Äter dag och natt.",
+   "tactics": "Från båt jiggar du en pilk eller gummishad nära botten över vrak och rev. Från land fiskar du cocktails av sandmask och bläckfisk på pulley-rigg över ojämn botten efter pålandsvind.",
+   "eating": "Utmärkt flagnande vitt kött. Blodavtappa och kyl direkt. Bestånden är utarmade på många platser, så ta bara det du behöver.",
+   "care": "Torskbestånden är pressade i många regioner; minimimått, fångstbegränsningar och stängningar är vanliga och ändras ofta.",
+   "baits": [
+    "Sandmask",
+    "Mjuk krabba",
+    "Bläckfisk",
+    "Mussla",
+    "Makrill",
+    "Knivmussla"
+   ],
+   "lures": [
+    "Pilkar",
+    "Gummishads",
+    "Fjädrar eller muppets",
+    "Metalljiggar"
+   ],
+   "lookAlikes": {
+    "pollack": "Lyrtorsk har utstickande underkäke, en mörk, böjd sidolinje och ingen skäggtöm.",
+    "saithe": "Gråsej har en rak, ljus sidolinje, något längre underkäke och bara en liten skäggtöm eller ingen.",
+    "whiting": "Vitling är smal med en mörk fläck vid bröstfenans bas och har ingen eller en mycket liten skäggtöm."
+   }
+  },
+  "atlanticMackerel": {
+   "name": "Makrill",
+   "summary": "En snabb stimfisk i Nordatlanten. Kommer nära kusten på sommaren och fångas i mängd på pilkar och små drag, till mat och som bete.",
+   "identify": "Torpedformad kropp. Skimrande blågrön rygg med mörka vågiga band, silvervit buk. Två vitt åtskilda ryggfenor och en rad små finnar framför den djupt kluvna stjärten.",
+   "where": "Öppen kust, bryggor, hamnmolar, klippställen och båtar. Jagar småfisk i fritt vatten och vid ytan. Kommer närmare kusten med varmt vatten och går djupare på vintern.",
+   "when": "Nära kusten främst från sen vår till tidig höst i Nordatlanten. Leker på våren och försommaren. Bäst i gryning, skymning och vid stigande tidvatten, ofta där dykande fåglar avslöjar betesfisk.",
+   "tactics": "Kasta en rad makrillfjädrar eller ett litet metalldrag från brygga eller båt, låt det sjunka och dra sedan in snabbt med ryck. När en fisk väl hugger är stimmet oftast nära.",
+   "eating": "Fet, oljig och mycket god färsk. Förstörs snabbt: håll kall och ät eller frys samma dag.",
+   "care": "Ta bara det du ska använda. Vissa områden har fångstbegränsningar för makrill.",
+   "baits": [
+    "Makrillremsa",
+    "Tobis",
+    "Fiskremsa under flöte",
+    "Havsborstmask"
+   ],
+   "lures": [
+    "Makrillfjädrar",
+    "Små metallspinnare",
+    "Sabiki-rigg",
+    "Små metalljiggar"
+   ],
+   "lookAlikes": {}
+  },
+  "seaTrout": {
+   "name": "Havsöring",
+   "summary": "Den havsvandrande formen av öring (Salmo trutta, samma art). Återvänder från havet till åar för att leka och fiskas mest på natten.",
+   "identify": "Silverkropp som en lax, med svarta, ofta X-formade prickar, mest ovanför sidolinjen. Tjock stjärtrot och rak stjärt. Överkäken når förbi ögats bakkant. Samma art som öring.",
+   "where": "Flodmynningar, havsfjordar, skyddade kuster och åar. I åar vilar de på dagen i djupa pooler och under skydd och rör sig på natten ut till poolernas nedre del och glidsträckor. I havet nära tång, klippor och åmynningar.",
+   "when": "Vandrar upp i åarna främst från sen vår till höst, med topp på sommaren. Leker sen höst till vinter. I åar fiska på natten, helst efter mörkrets inbrott på varma sommarnätter. I saltvatten i gryning och skymning.",
+   "tactics": "På natten svingar du en våtfluga tvärs och nedströms genom poolens nedre del på en långsamt sjunkande lina. I flodmynningar och längs kusten kastar du smala skeddrag eller små wobblers över tång och klippor i gryningen.",
+   "eating": "Utmärkt rosa kött. Många åar uppmanar att stor eller färgad fisk släpps tillbaka.",
+   "care": "Fiskekort, säsonger, metodregler och fånga-och-släpp är vanliga. Håll fisken blöt och i vattnet vid avkrokning.",
+   "baits": [
+    "Mask",
+    "Tobis",
+    "Småfisk",
+    "Räka",
+    "Havsborstmask"
+   ],
+   "lures": [
+    "Våtflugor",
+    "Tubflugor",
+    "Små spinnare",
+    "Smala skeddrag",
+    "Små wobblers",
+    "Ytdrag"
+   ],
+   "lookAlikes": {
+    "atlanticSalmon": "Lax har smal stjärtrot, kluven stjärt och en käke som slutar under ögat; havsöringens käke går förbi ögat.",
+    "brownTrout": "Samma art. Stationär öring är gyllene med röda prickar; havsöring är silvrig med svarta prickar."
+   }
+  },
+  "flounder": {
+   "name": "Skrubbskädda",
+   "summary": "En liten plattfisk vid Europas kuster som även går upp i sötvatten. Fångas från stränder, flodmynningar och åar, ofta på vintern.",
+   "identify": "Platt, oval fisk, ögonen oftast på högra sidan. Brun till grönaktig ovansida, ibland med matta orange fläckar. Grova, taggiga fjäll längs sidolinjen och vid fenbaserna. Vit undersida.",
+   "where": "Leriga och sandiga flodmynningar, hamnar, tidvattenåar och skyddade stränder. Rör sig upp i rännor och bäckar vid stigande vatten för att äta på lerbankar. Kan vandra långt upp i åar in i sötvatten.",
+   "when": "Bäst i flodmynningar från sen sommar till vinter. Går ut till havs för att leka sen vinter till vår. Äter vid stigande tidvatten och under första delen av fallande, dag och natt.",
+   "tactics": "Fiska havsborstmask eller mjuk krabba på en flapper-rigg med två krokar i mynningens rännor vid stigande vatten. Små skinande pärlor ovanför kroken hjälper. Dra in långsamt med några minuters mellanrum för att röra betet.",
+   "eating": "Hyfsad till god att äta, bäst färsk från rent vatten. Filéa eller tillaga hel.",
+   "care": "Minimimått gäller i vissa områden.",
+   "baits": [
+    "Havsborstmask",
+    "Mjuk krabba",
+    "Sandmask",
+    "Mussla",
+    "Räka"
+   ],
+   "lures": [
+    "Plattfisksked med bete",
+    "Små gummiormar",
+    "Pärlriggar"
+   ],
+   "lookAlikes": {
+    "plaice": "Rödspätta har klart orange prickar, slät hud och benknölar bakom ögonen; skrubbskäddan är grov längs fenbaserna."
+   }
+  },
+  "stripedBass": {
+   "name": "Randig havsabborre",
+   "summary": "En stor randig abborre vid USA:s atlantkust som går upp i åar för att leka; även utplanterad i sjöar. Ett toppmål i bränning och flodmynningar.",
+   "identify": "Lång silverkropp med sju eller åtta obrutna mörka band längs sidorna. Två separata ryggfenor, den första taggig. Mörk oliv till blå rygg, vit buk. Underkäken något längre.",
+   "where": "Brännings-stränder, klippkuster, vågbrytare, inlopp, flodmynningar och tidvattenåar; i sjöar öppet vatten över uddar och rännor. Står vid strömskarvar, strömkanter och stim av betesfisk. Flyttar norrut på våren, söderut på hösten.",
+   "when": "Leker på våren i åar. På atlantkusten är vår- och höstvandringarna de bästa tiderna. Äter bäst i svagt ljus, på natten och vid rörligt tidvatten; sommarfisk går ofta djupt eller äter på natten.",
+   "tactics": "Kasta simmande plugs eller bucktails i gryning och skymning in i bränning, strömskarvar och inlopp och dra in jämnt. Eller fiska bitar av bunker på botten med circle hook vid fallande vatten.",
+   "eating": "Gott vitt kött. Stor fisk bär mer föroreningar; följ delstatens råd och håll dig inom gränserna.",
+   "care": "Slotgränser, storleksregler, säsonger och krav på circle hooks är vanliga och ändras ofta. Släpp stora lekfiskar varsamt.",
+   "baits": [
+    "Bunker",
+    "Musslor",
+    "Ål",
+    "Blodmask",
+    "Sandmask",
+    "Bläckfisk"
+   ],
+   "lures": [
+    "Bucktail-jiggar",
+    "Gummishads",
+    "Simmande plugs",
+    "Topwater-pencils",
+    "Clouser-flugor"
+   ],
+   "lookAlikes": {
+    "whiteBass": "Vit bas är kortare och högre med svaga, brutna band; randig havsabborre är längre med skarpa, obrutna band."
+   }
+  },
+  "redDrum": {
+   "name": "Röd trumfisk",
+   "summary": "En kopparfärgad trumfisk vid USA:s atlant- och golfkust. Äter i grunda träsk och flator, en favorit för synfiske.",
+   "identify": "Lång kropp, koppar- till bronsfärgad rygg som tonar till vit buk. En eller flera svarta fläckar nära stjärtroten. Nedåtriktad mun utan skäggtömmar. Rakt avskuren stjärt.",
+   "where": "Grunda flator, träskkanter, ostronbankar, bäckmynningar, bryggor och bränning. Mindre fiskar i flodmynningar och träsk, ofta med stjärten ovanför vattnet på grunt vatten. Stora lekfiskar står i bränningen och nära inlopp.",
+   "when": "Närvarande året runt i stora delar av utbredningen. Stor fisk leker från sen sommar till höst nära inlopp och passager. Bäst vid rörligt tidvatten; stigande vatten driver fisk upp på flatorna. Äter dag och natt.",
+   "tactics": "Kasta en gulddrag eller gummibete framför ätande fisk på flatorna vid synfiske. I bränning och passager fiskar du skurna bitar av multe eller krabba på botten med circle hook.",
+   "eating": "Medelstor fisk är mycket god; stora bull reds är grova och släpps oftast tillbaka.",
+   "care": "Slotgränser och fångstbegränsningar är vanliga; stora lekfiskar måste oftast släppas tillbaka. Använd circle hooks med bete.",
+   "baits": [
+    "Räkor",
+    "Multebitar",
+    "Krabba",
+    "Menhaden",
+    "Betesfiskbitar"
+   ],
+   "lures": [
+    "Gulddrag",
+    "Gummi-paddletails",
+    "Jiggar",
+    "Topwater-walkers",
+    "Krabb- och räkflugor"
+   ],
+   "lookAlikes": {
+    "spottedSeatrout": "Spotted seatrout har många små prickar på rygg och fenor och två stora huggtänder; röd trumfisk har några fläckar nära stjärten."
+   }
+  },
+  "smallmouthBass": {
+   "name": "Svartabborre",
+   "summary": "En kämpande abborre i svala, klara nordamerikanska sjöar och åar. Känd för språng och kraftiga utlopp på lätt utrustning.",
+   "identify": "Brons- till brunfärgad kropp med mörka lodräta band eller fläckar. Rött öga hos många fiskar. Överkäken slutar under ögat, inte bakom det. Grunt hack mellan den taggiga och den mjuka ryggfenan.",
+   "where": "Steniga och grusiga sjöar och klara åar med ström. Uddar, stora stenar, grusflator, avsatser och strömkanter. Grunt på våren och djupare stenstrukturer på sommaren.",
+   "when": "Leker på våren vid cirka 15 till 18 °C på grusbon. Aktiv från vår till höst med bra ätande på hösten. Svagt ljus och blåsiga dagar hjälper i klart vatten.",
+   "tactics": "Dra en tube eller Ned rig långsamt över sten och grus och imitera en kräfta. I åar kastar du en liten crankbait tvärs över strömkanter bakom stora stenar.",
+   "eating": "Gott, fast vitt kött. Många fiskare släpper svartabborre, särskilt stor fisk.",
+   "care": "Vissa vatten begränsar uttag under leken eller är fånga-och-släpp. Släpp bovaktande fisk nära sitt bo.",
+   "baits": [
+    "Kräftor",
+    "Hellgrammites",
+    "Levande småfisk",
+    "Iglar",
+    "Daggmask"
+   ],
+   "lures": [
+    "Tube-jiggar",
+    "Ned rigs",
+    "Dropshot-gummibeten",
+    "Jerkbaits",
+    "Crankbaits",
+    "Hair jigs"
+   ],
+   "lookAlikes": {
+    "largemouthBass": "Öringabborre har ett mörkt sidoband och en käke förbi ögat; svartabborre är bronsfärgad med band och en käke som slutar under ögat."
+   }
+  },
+  "muskellunge": {
+   "name": "Maskalung",
+   "summary": "Nordamerikas största gädda, ett sällsynt och kraftfullt troféfiskmål. Känd som fisken med tiotusen kast.",
+   "identify": "Mycket lång kropp med ryggfenan långt bak. Anknäbbskäkar med stora tänder. Ljusgrön, silver eller brons med mörka band eller fläckar eller utan teckning. Nedre halvan av kind och gällock utan fjäll.",
+   "where": "Klara sjöar och stora floder. Växtkanter, stenrev, uddar och på sommaren öppet vatten nära betesfisk. Stor fisk står ofta vid de djupaste växtkanterna och grunden.",
+   "when": "Leker på våren, oftast efter gäddan, i grunda vikar. Sen sommar och höst är bästa tid med de största fiskarna i kallt vatten före islossningen. Mulna dagar och månens upp- eller nedgång kan utlösa ätande.",
+   "tactics": "Kasta stora bucktails eller jerkbaits över växtkanter och avsluta varje intag med en åtta vid båten. På hösten trollar du stora crankbaits längs branter.",
+   "eating": "Ätlig men nästan alltid utsläppt; växer långsamt och är fåtalig.",
+   "care": "Höga minimimått och fånga-och-släpp är vanliga. Använd tung utrustning, ett stort håv, lång tång och stålforslag; håll fisken i vattnet.",
+   "baits": [
+    "Stora levande suckers",
+    "Stora levande shiners",
+    "Stora döda betesfiskar"
+   ],
+   "lures": [
+    "Stora bucktail-spinnare",
+    "Jerkbaits",
+    "Glidebaits",
+    "Stora gummifiskar",
+    "Topwater-drag"
+   ],
+   "lookAlikes": {
+    "northernPike": "Gäddan har ljusa fläckar på en mörk kropp och en helt fjällbeklädd kind; maskalungen har mörka tecken på en ljus kropp."
+   }
+  },
+  "yellowPerch": {
+   "name": "Gul abborre",
+   "summary": "En liten, stimmande nordamerikansk abborre. Lätt att fånga, talrik och en av de bästa panfish att äta, särskilt genom isen.",
+   "identify": "Gul till gyllene kropp med sex till åtta mörka lodräta band. Två separata ryggfenor, den första taggig. Gulaktiga till orange nedre fenor. Liten mun, inga stora tänder.",
+   "where": "Sjöar, dammar, magasin och långsamma åar. Nära växtkanter, sandflator, steniga upphöjningar och mjuk botten strax utanför branter. Stimmen går djupare på sommaren och vintern.",
+   "when": "Leker tidigt på våren och lägger geléartade romband på växter och ris. Biter året runt och är en toppart för isfiske. Äter mest på dagen, bäst morgon och kväll.",
+   "tactics": "Hitta ett stim med ekolod och jigga en liten sked eller jigg med bete rakt på botten. När en biter, stanna kvar. På sommaren fiskar du betesfisk med flöte längs växtkanter.",
+   "eating": "Utmärkta milda vita filéer. Taggiga fenor; filéa eller fjälla varsamt.",
+   "care": "Taggiga fenor och gällock. Fångstbegränsningar för panfish är vanliga.",
+   "baits": [
+    "Levande småfisk",
+    "Mask",
+    "Vaxmal-larver",
+    "Abborrögon",
+    "Mask-larver"
+   ],
+   "lures": [
+    "Små jiggar",
+    "Jigging-skedar",
+    "Små spinnare",
+    "Dropshot-gummibeten"
+   ],
+   "lookAlikes": {
+    "europeanPerch": "Nästan tvillingar; europeisk abborre har rödorange nedre fenor och lever i Europa och Australien.",
+    "walleye": "Unga glasögongösar har glasiga ögon, vassa tänder och sadelfläckar, inte tydliga band."
+   }
+  },
+  "bluegill": {
+   "name": "Blågälad solabborre",
+   "summary": "En liten solabborre som finns i nästan varje nordamerikansk damm och sjö. Lätt att fånga och utmärkt för nybörjare och flugfiskare.",
+   "identify": "Rund, platt kropp, oliv till blålila med svaga lodräta band. Svart öronflik på gällocket och en mörk fläck längst bak på den mjuka ryggfenan. Mycket liten mun. Lekande hanar har orange bröst.",
+   "where": "Dammar, sjöar och långsamma åar. Grunda växter, bryggor, näckrosor och nedfallna träd. Lekkolonier gör runda bon på sand eller grus på grunt vatten. Större fisk djupare på sommaren.",
+   "when": "Leker från sen vår genom sommaren i vatten över cirka 20 °C, ofta i omgångar. Mest aktiv under de varma månaderna på dagen. Långsam i kallt vatten men biter genom isen.",
+   "tactics": "Häng en bit mask under en liten flöte nära bryggor eller växtkanter. Med flugspö fiskar du en liten popper eller nymf med gummiben över lekbäddar.",
+   "eating": "Sött vitt kött, gott friterat helt eller som små filéer.",
+   "care": "Uttag av panfish är oftast tillåtet men ofta begränsat. Håll förkrympta dammar i balans genom att behålla mindre fisk.",
+   "baits": [
+    "Mask",
+    "Syrsor",
+    "Vaxmal-larver",
+    "Mjölmask",
+    "Bröd"
+   ],
+   "lures": [
+    "Små jiggar",
+    "Små poppers",
+    "Nymfer",
+    "Små spinnare",
+    "Pyttesmå gummibeten"
+   ],
+   "lookAlikes": {
+    "blackCrappie": "Crappie har svarta prickar, stor mun och lång analfena; blågälad solabborre har en pytteliten mun och en mörk öronflik."
+   }
+  },
+  "blackCrappie": {
+   "name": "Svart solabborre",
+   "summary": "En stimmande nordamerikansk panfish, känd för utmärkt smak. Fiskas vid risvasar, bryggor och timmer samt genom isen.",
+   "identify": "Hög, platt silverkropp med oregelbundna svarta prickar. Stor mun. Långa anal- och ryggfenor nästan lika stora, ryggfenan med sju eller åtta taggar. Bakhuvudet bildar en sänka.",
+   "where": "Klara sjöar, magasin, dammar och långsamma åar. Risvasar, stående timmer, bryggor, brostöd och växtkanter. Står ofta svävande i öppet vatten över djupare bäcken på sommaren och vintern.",
+   "when": "Leker på våren när vattnet når cirka 15 till 18 °C, i grunt skydd. Våren är lättast. Äter mest i gryning, skymning och på natten under lampor. Biter bra genom isen.",
+   "tactics": "Doppa en liten jigg eller betesfisk lodrätt ner i risvasar och timmer och jobba dig djup för djup. På våren flyter du en jigg på grunt djup längs skydd nära lekområden.",
+   "eating": "Utmärkt milt, flagnande vitt kött. Den tunna munnen river lätt, så landa fisken varsamt.",
+   "care": "Fångstbegränsningar och minimimått för crappie är vanliga.",
+   "baits": [
+    "Levande småfisk",
+    "Små shiners",
+    "Vaxmal-larver"
+   ],
+   "lures": [
+    "Små tube-jiggar",
+    "Curly-tail-grubs",
+    "Hair jigs",
+    "Små skedar",
+    "Små spinnare"
+   ],
+   "lookAlikes": {
+    "bluegill": "Blågälad solabborre har en pytteliten mun och en mörk öronflik; crappie är prickig med en stor, tunnläppad mun."
+   }
+  },
+  "channelCatfish": {
+   "name": "Prickig dvärgmal",
+   "summary": "Nordamerikas mest spridda mal, i åar, sjöar och dammar. Stark kämpe och god att äta.",
+   "identify": "Slät, fjällös kropp, grå till oliv med ljus buk. Unga och medelstora fiskar har spridda mörka prickar. Djupt kluven stjärt. Rundad analfena. Åtta skäggtömmar runt munnen.",
+   "where": "Åar, magasin, sjöar och dammar. Hål, rännkanter, underurholkade stränder, timmerhögar och stenpackning. I åar djupa pooler och nedströmssidan av strömskarvar.",
+   "when": "Leker från sen vår till försommar i varmt vatten, i håligheter. Bäst under de varma månaderna. Äter mest i skymning och natt och efter regn som höjer och färgar vattnet.",
+   "tactics": "Fiska skuret bete eller lever på glidande blyrigg på botten av hål och rännkanter på natten. Använd circle hook och låt spöet böja sig innan du vevar.",
+   "eating": "Mycket gott att äta, särskilt mindre fisk från rent vatten. Flå före tillagning.",
+   "care": "Vassa taggar på rygg- och bröstfenor kan ge smärtsamma sår. Håll bakom bröstfenorna.",
+   "baits": [
+    "Kycklinglever",
+    "Skuren shad",
+    "Daggmask",
+    "Stinkbete",
+    "Räkor",
+    "Degbete"
+   ],
+   "lures": [
+    "Jiggar med bete",
+    "Små crankbaits",
+    "Små skedar"
+   ],
+   "lookAlikes": {
+    "blueCatfish": "Blå dvärgmal har inga prickar och en rak analfena; prickig dvärgmals analfena är rundad.",
+    "flatheadCatfish": "Flatheadmal har ett platt huvud, utstickande underkäke och en rak stjärt; prickig dvärgmal har kluven stjärt."
+   }
+  },
+  "blueCatfish": {
+   "name": "Blå dvärgmal",
+   "summary": "Nordamerikas största mal. Lever i stora floder och magasin och fiskas för sin troféstorlek.",
+   "identify": "Kraftig, fjällös kropp, skifferblå till grå ovan, vit under, inga mörka prickar. Djupt kluven stjärt. Lång analfena med rak kant. Åtta skäggtömmar runt munnen. Stor fisk har puckelrygg.",
+   "where": "Stora floder, magasin och tidvattenåar. Djupa rännor, avsatser, utgrävda hål nedanför dammar och strömskarvar. Följer stim av shad, ofta i öppet vatten.",
+   "when": "Leker från sen vår till försommar i håligheter. Aktiv året runt med bra vinterfiske efter stor fisk. Äter dag och natt, ofta bäst i rörligt vatten nedanför dammar.",
+   "tactics": "Ankra upp ovanför ett djupt hål eller en avsats och fiska färsk skuren shad på botten med circle hook. På vintern låter du bete driva långsamt längs rännkanter.",
+   "eating": "Mindre fisk är god att äta. Stor, gammal fisk bär mer föroreningar; följ lokala råd.",
+   "care": "Vassa fentaggar. Införd och invasiv i vissa vatten utanför sitt naturliga område, där upptagning kan uppmuntras. Troféregler gäller på vissa platser.",
+   "baits": [
+    "Skuren shad",
+    "Skuren skipjack",
+    "Levande shad",
+    "Kycklingbröst",
+    "Skuren blågälad solabborre"
+   ],
+   "lures": [
+    "Stora jiggar",
+    "Skedar",
+    "Blade baits"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Prickig dvärgmal har ofta mörka prickar och en rundad analfena; blå dvärgmal har inga prickar och en rak analfena.",
+    "flatheadCatfish": "Flatheadmal är gulbrun marmorerad med rak stjärt; blå dvärgmal är grå-blå med kluven stjärt."
+   }
+  },
+  "flatheadCatfish": {
+   "name": "Flatheadmal",
+   "summary": "En stor rovlevande mal i nordamerikanska floder och magasin. Äter levande fisk och fångas mest på natten nära tätt skydd.",
+   "identify": "Mycket platt, brett huvud med utstickande underkäke. Marmorerad gul, oliv och brun. Rak till svagt urskuren stjärt, inte kluven. Små ögon. Åtta skäggtömmar runt munnen.",
+   "where": "Floder och magasin med timmerhögar, nedsjunkna träd, underurholkade stränder, stenhögar och djupa hål. Vilar i tätt skydd på dagen och rör sig ut på grundare flator och kanter för att jaga på natten.",
+   "when": "Leker tidigt på sommaren i håligheter och hål. Bäst från sen vår till tidig höst i varmt vatten. Äter mest på natten; från skymning till efter midnatt är bäst.",
+   "tactics": "På natten fiskar du en livlig betesfisk på en tung rigg nära timmerhögar eller kanten av ett djupt hål. Använd stark lina och en stor circle hook och ge fisken tid att vända betet.",
+   "eating": "Anses vara den bäst smakande stora malen: fast vitt kött. Släpp mycket stora lekfiskar.",
+   "care": "Regler för användning av levande betesfisk varierar mellan områden. Vassa fentaggar. Invasiv i vissa floder utanför sitt naturliga område.",
+   "baits": [
+    "Levande solabborrar",
+    "Levande dvärgmalar",
+    "Levande shad",
+    "Levande suckers"
+   ],
+   "lures": [
+    "Stora jiggar",
+    "Stora crankbaits",
+    "Stora swimbaits"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Prickig dvärgmal har kluven stjärt och en överhängande överkäke; flatheadmal har rak stjärt och längre underkäke.",
+    "blueCatfish": "Blå dvärgmal är grå-blå med kluven stjärt; flatheadmal är gulbrun marmorerad med rak stjärt."
+   }
+  },
+  "brownTrout": {
+   "name": "Öring",
+   "summary": "Å- och sjöformen av Salmo trutta, samma art som havsöring. En försiktig, kämpande öring, högt skattad av fluga- och spinnfiskare i svalt, rent vatten.",
+   "identify": "Gyllenbrun till olivfärgad rygg, smörgula flanker med svarta och röda prickar, ofta med ljusa ringar. Rak eller svagt kluven stjärt med få eller inga prickar. Fettfena ofta orange. Samma art som den silvriga havsöringen.",
+   "where": "Står nära skydd: underurholkade stränder, stora stenar, växtbäddar och poolernas nedre del. I åar leta efter skarvar mellan snabbt och långsamt vatten. I sjöar patrullerar den kanter och branter och går djupare i sommarvärmen.",
+   "when": "Leker på hösten och tidig vinter på rent grus. Mest aktiv i vatten omkring 8 till 16 °C. Bäst vår och höst; på sommaren fiska i gryning, skymning och natt. Äter kraftigt vid insektsvak och efter regn som färgat vattnet.",
+   "tactics": "Kasta uppströms och låt en nymf eller torrfluga driva naturligt in i skarvar och poolhuvuden. I färgat vatten svingar du en spinnare eller streamer tvärs och nedströms förbi skydd och drar sedan in nära kanten.",
+   "eating": "God att äta med rosa till vitt kött. Behåll bara små fiskar där det är tillåtet och släpp stor vild fisk, som är lekbeståndet.",
+   "care": "Fredningstider, minimimått och vatten för enbart flugfiske eller fånga-och-släpp är vanliga. Många vatten kräver fiskekort plus tillstånd. Fukta händerna innan du hanterar fisken.",
+   "baits": [
+    "Daggmask",
+    "Maggot",
+    "Nattsländelarver",
+    "Liten betesfisk",
+    "Gräshoppa"
+   ],
+   "lures": [
+    "Spinnare",
+    "Litet skeddrag",
+    "Wobbler",
+    "Torrfluga",
+    "Nymf",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Samma art. Havsöring är silvrig med färre, X-formade prickar efter tiden i havet; öring förblir gyllene med röda prickar.",
+    "rainbowTrout": "Regnbågen har ett rosa sidoband och många små prickar över stjärten; öringen saknar bandet och har en nästan prickfri stjärt.",
+    "atlanticSalmon": "Lax har kluven stjärt, smal stjärtrot och en käke som slutar under ögat; hos öring når käken förbi ögat."
+   }
+  },
+  "brookTrout": {
+   "name": "Bäckröding",
+   "summary": "En liten, färgglad röding från östra Nordamerika, införd i delar av Europa. Lever i kalla, rena bäckar och dammar och är älskad för sitt utseende.",
+   "identify": "Mörk olivfärgad rygg med ljusa, maskliknande teckningar, ljusa fläckar och små röda prickar med blå ringar på flankerna. Nedre fenor med ljus vit framkant följd av svart. Stjärten nästan rak.",
+   "where": "Kalla källbäckar, källmatade åar, bäverdammar och klara sjöar. Står under stockar, underurholkade stränder och i fallpooler. Undviker vatten långt över 20 °C, så sök nära källor och inlopp på sommaren.",
+   "when": "Leker på hösten över grus, ofta där grundvatten väller upp. Äter bra från vår till höst så länge vattnet är svalt. Svagt ljus i gryning och skymning är bäst på små bäckar. På vissa sjöar genom isen på vintern.",
+   "tactics": "Närma dig små bäckar lågt och långsamt nerifrån. Sänk en mask eller nymf i varje ficka och under varje stock. I dammar fungerar en långsamt invevad liten streamer eller spinnare vid växtkanter bra.",
+   "eating": "Utmärkt, milt kött. Fiskarna är små, så behåll bara några få där det är lagligt. Vild fisk i små bäckar blir lätt överfiskad.",
+   "care": "Vilda inhemska bestånd är skyddade i vissa områden, medan den på andra håll är icke-inhemsk och uttag uppmuntras. Kolla lokala regler och säsonger.",
+   "baits": [
+    "Daggmask",
+    "Liten larv",
+    "Mjölmask",
+    "Gräshoppa",
+    "Syrsa"
+   ],
+   "lures": [
+    "Liten spinnare",
+    "Mikroskeddrag",
+    "Torrfluga",
+    "Nymf",
+    "Liten streamer"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Bäckröding har ljusa fläckar på en mörk kropp och maskteckning på ryggen; öring har mörka prickar på en ljus kropp.",
+    "lakeTrout": "Kanadaröding har djupt kluven stjärt, inga röda prickar och grå färg; bäckröding har en rakare stjärt och röda prickar.",
+    "arcticChar": "Fjällröding saknar maskteckningen på rygg och ryggfena som bäckröding alltid visar."
+   }
+  },
+  "lakeTrout": {
+   "name": "Kanadaröding",
+   "summary": "En stor, långlivad röding i djupa, kalla nordamerikanska sjöar. Fiskas med trolling på sommaren och av isfiskare på vintern, växer långsamt och kan bli mycket stor.",
+   "identify": "Grå till grön kropp täckt av ljusa fläckar, inga röda eller rosa prickar. Djupt kluven stjärt. Stort huvud och stor mun med vassa tänder. De nedre fenorna kan ha en tunn vit kant.",
+   "where": "Djupa, klara, kalla sjöar. Nära ytan och stranden på våren efter isavgången och igen på hösten. På sommaren går den djupt, ofta 15 till 40 m, under språngskiktet nära rev, upphöjningar och stim av betesfisk.",
+   "when": "Leker på hösten på steniga grund, ofta på natten. Grunt på våren och sen höst, djupt genom sommaren. Föredrar vatten omkring 8 till 12 °C. Mycket populär genom isen på vintern. Ljus betyder mindre på djupt vatten.",
+   "tactics": "Trolla skedar eller plugs med downriggers eller blykärnelina på det djup där ekolodet visar betesfisk. Genom isen jiggar du en tube eller tung sked nära botten och lyfter den långsamt för att locka upp fisk.",
+   "eating": "Fett, rikt kött. Stor fisk bär högre föroreningshalter i vissa sjöar, så kolla lokala råd och välj hellre mindre fisk till middag.",
+   "care": "Långsam tillväxt gör bestånden lätta att överfiska, så många vatten har begränsningar och säsonger. Fisk som dragits upp från djupt vatten kan behöva varsam och snabb utsättning.",
+   "baits": [
+    "Död nors",
+    "Cisco-remsor",
+    "Suckerkött",
+    "Småfisk"
+   ],
+   "lures": [
+    "Tung jigg",
+    "Tube-jigg",
+    "Trollingsked",
+    "Flutter-sked",
+    "Stor swimbait"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Bäckröding har röda prickar, maskteckning på ryggen och en nästan rak stjärt; kanadaröding har djupt kluven stjärt.",
+    "arcticChar": "Fjällröding har ofta rosa eller röda fläckar på buken och en grundare kluvning; kanadarödingens fläckar är alla ljusa."
+   }
+  },
+  "chinookSalmon": {
+   "name": "Kungslax",
+   "summary": "Den största stillahavslaxen, även kallad chinook. Vandrar mellan hav och å, med utsatta sötvattensbestånd bland annat i Stora sjöarna. Eftertraktad för sin storlek och kraft.",
+   "identify": "Blågrön rygg, silvriga sidor, svarta prickar på ryggen och på båda stjärtflikarna. Svart tandkött vid tändernas bas. Lekfisk blir mörk, rödaktig eller olivfärgad. Stor, kraftig kropp.",
+   "where": "I havet längs strömkanter, uddar och stim av betesfisk, ofta djupt. I stora sjöar följer den kallt vatten och betesfisk, djupt på sommaren. I åar står den i djupa pooler och vandrar under lekvandringen.",
+   "when": "Vandringen går upp i åarna från vår till höst beroende på bestånd och leker sen sommar till höst, därefter dör de. Sjöfisk samlas nära åmynningar sent på sommaren. Bäst i gryning och på mulna dagar.",
+   "tactics": "Trolla en flasher med en hoochie eller skuren sill på det djup där betesfisk syns på ekolodet. I åar backtrollar du plugs eller låter rom driva genom djupa ståndplatser.",
+   "eating": "Utmärkt, rikt kött. Blodavtappa och lägg på is snabbt. Vissa sjöar har kostråd för stor fisk.",
+   "care": "Vissa vandringar är hotade, så säsonger, uttagsregler och redskapsgränser ändras ofta och kan stängas med kort varsel. Kolla gällande regler inför varje tur.",
+   "baits": [
+    "Kurerad laxrom",
+    "Sill",
+    "Ansjovis",
+    "Sardinremsor"
+   ],
+   "lures": [
+    "Trollingsked",
+    "Flasher och hoochie",
+    "Plug",
+    "Stor spinnare",
+    "Drift bobber"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Kungslax har svart tandkött och prickar på båda stjärtflikarna; silverlax har vitt tandkött och prickar bara på övre stjärtfliken.",
+    "rainbowTrout": "Havsvandrande regnbåge (steelhead) har vit mun, färre analfenstrålar och rosa band; kungslaxens mun är svart inuti."
+   }
+  },
+  "cohoSalmon": {
+   "name": "Silverlax",
+   "summary": "En stillahavslax, även kallad coho. Vandrar mellan hav och å, med utsatta bestånd i Stora sjöarna. Känd för luftiga drill och för att den gärna tar drag.",
+   "identify": "Metallblå rygg, ljusa silvriga sidor, små svarta prickar på ryggen och bara på övre stjärtfliken. Vitt tandkött vid tändernas bas. Lekande hanar blir röda med krokkäke.",
+   "where": "I havet nära ytan över djupare vatten, längs tidvattenlinjer och kring stim av betesfisk. I sjöar strövar den i öppet vatten längs temperaturgränser. I åar står den i långsamma pooler, sidoarmar och nära trädskydd.",
+   "when": "Går upp i åarna från sen sommar in i vintern och leker på hösten och tidig vinter, därefter dör den. Fisken står nära ytan tidigt på dagen. Regn som höjer åarna för ofta in färsk fisk.",
+   "tactics": "Trolla snabbt nära ytan med skedar eller bete bakom en flasher. I åar kastar du spinnare eller twitchar jiggar genom långsamma pooler och drar in jämnt.",
+   "eating": "Mycket god, milt rött kött. Blodavtappa och kyl snabbt. Kolla lokala råd om föroreningar för fisk från Stora sjöarna.",
+   "care": "Vild fisk och odlad fisk kan ha olika regler, ofta beroende på om fettfenan är bortklippt. Säsonger och uttag ändras från år till år.",
+   "baits": [
+    "Kurerad laxrom",
+    "Sillremsa",
+    "Ansjovis",
+    "Räka"
+   ],
+   "lures": [
+    "Spinnare",
+    "Sked",
+    "Flasher och hoochie",
+    "Twitchande jigg",
+    "Streamerfluga"
+   ],
+   "lookAlikes": {
+    "chinookSalmon": "Silverlax har vitt tandkött och prickar bara på övre stjärtfliken; kungslax har svart tandkött och prickar på hela stjärten.",
+    "rainbowTrout": "Regnbåge har rosa band och prickar rakt över stjärten; silverlax saknar rosa band."
+   }
+  },
+  "whiteBass": {
+   "name": "Vit bas",
+   "summary": "En liten, stimmande tempererad bas i nordamerikanska floder och magasin. Finns ofta i stora mängder och fångas snabbt när stim jagar betesfisk vid ytan.",
+   "identify": "Silvrig, hög och sidoplattad kropp med tunna mörka vågräta band, ofta svaga eller brutna. Två ryggfenor, nästan åtskilda. Litet huvud med något utstickande underkäke.",
+   "where": "Öppet vatten i magasin och stora floder nära uddar, flator och rännkanter. På våren samlas den nedanför dammar och i tillflöden. På sommaren följer den stim av shad och syns bryta ytan.",
+   "when": "Leker på våren i tillflöden och nedanför dammar när vattnet når cirka 12 till 18 °C. Sommar och tidig höst ger ytätande i gryning och skymning. Stimmen är i rörelse, så håll utkik efter fåglar och bubblande vatten.",
+   "tactics": "När fisk bryter ytan kastar du en liten sked eller jigg in i vaken och drar in snabbt. På våren fiskar du jiggar eller småfisk i strömmen nedanför dammar och i tillflödesbäckar.",
+   "eating": "God att äta färsk. Ta bort den mörkröda linjen längs filén för mildare smak. Oftast rikligt förekommande.",
+   "care": "Ofta generösa gränser, men vissa vatten sätter regler där vit bas och hybrider eller randig havsabborre blandas. Taggarna på ryggfenan är vassa.",
+   "baits": [
+    "Levande småfisk",
+    "Shad",
+    "Små kräftor",
+    "Skuret bete"
+   ],
+   "lures": [
+    "Liten sked",
+    "Spinnare",
+    "Grub på jigghuvud",
+    "Topwater-popper",
+    "Blade bait"
+   ],
+   "lookAlikes": {
+    "stripedBass": "Randig havsabborre är längre och smalare med tydliga, obrutna band och två tandfält på tungan; vit bas har ett."
+   }
+  },
+  "zander": {
+   "name": "Gös",
+   "summary": "Ett stort europeiskt rovdjur, släkt med abborre och glasögongös. Äter i svagt ljus med sina stora ögon och fiskas för sin kamp och sitt utmärkta vita kött.",
+   "identify": "Lång, smal kropp, gråaktigt grön rygg, silvriga sidor med mörkare lodräta band. Två separata ryggfenor, den första taggig, med rader av mörka prickar. Stora glasiga ögon. Framträdande huggtänder.",
+   "where": "Grumliga sjöar, långsamma åar, kanaler och magasin. Håller sig nära bottenstrukturer: branter, rännkanter, brostöd, hamnmolar och hinder. Rör sig grundare i svagt ljus och färgat vatten.",
+   "when": "Leker på våren när vattnet når cirka 10 till 14 °C, och hanarna vaktar bona. Bäst från sen sommar genom höst och vinter. Äter mest i skymning, gryning, på natten och på mulna dagar eller i färgat vatten.",
+   "tactics": "Studsa en gummishad längs botten med korta lyft och håll kontakt när den faller. Från båt jiggar du vertikalt över kanter. Statiska döda betesfiskar på lätta riggar fungerar i skymning eftersom gös släpper bete vid motstånd.",
+   "eating": "Utmärkt fast vitt kött med få ben. Ta bara det du behöver och släpp stora lekfiskar.",
+   "care": "På europeiska fastlandet är fredningstider på våren och minimimått vanliga. I delar av Storbritannien är den inte inhemsk och reglerna för utsättning eller flytt skiljer sig. Se upp för tänderna och ryggfenans taggar.",
+   "baits": [
+    "Små döda betesfiskar",
+    "Levande mört",
+    "Fiskremsa",
+    "Stor mask"
+   ],
+   "lures": [
+    "Gummishad på jigghuvud",
+    "Dropshot-mask",
+    "Smal crankbait",
+    "Blade bait",
+    "Vertikaljigg"
+   ],
+   "lookAlikes": {
+    "walleye": "Glasögongös har en vit spets på nedre stjärtfliken och en mörk fläck bak på första ryggfenan; gösen saknar båda.",
+    "europeanPerch": "Abborrar är högryggade med tydliga mörka band, röda nedre fenor och inga huggtänder; gösen är smal med stora hörntänder."
+   }
+  },
+  "tench": {
+   "name": "Sutare",
+   "summary": "En kraftig, olivgrön fisk i stilla och långsamma vatten i Europa, även införd i Australien. Populär bland mörtfiskfiskare för sin starka kamp i växtlighet.",
+   "identify": "Tjock kropp med små fjäll under ett slemlager, oliv till gyllengrön. Litet rödorange öga. En liten skäggtöm i varje mungipa. Rundade fenor, hanar med större bukfenor.",
+   "where": "Vegetationsrika sjöar, dammar, grustag och långsamma åar med mjuk botten. Äter nära näckrosor, vassbälten och växtkanter, oftast på botten. Bubblor som stiger i täta klungor markerar ofta ätande fisk.",
+   "when": "Leker från sen vår och sommar när vattnet passerar cirka 18 °C. Bäst fiske från sen vår till tidig höst. Äter mest i gryning och de första timmarna av ljus. Blir trög när vattnet blir kallt.",
+   "tactics": "Raka eller förfodra en plats nära växter och fiska sedan en liggande flöte med majs eller mask. En method eller öppen foderkorg med grundfoder och maggot fungerar också bra över en ren fläck.",
+   "eating": "Ätlig men ofta gyttjig i smaken och sällan behållen. De flesta fiskare släpper tillbaka all sutare snabbt.",
+   "care": "Många vatten har fredningstid för mörtfisk eller regler för uttag och flytt. Behandla det skyddande slemmet varsamt: våta händer och en mjuk matta.",
+   "baits": [
+    "Sockermajs",
+    "Maggot",
+    "Casters",
+    "Röd mask",
+    "Brödflaga",
+    "Små pellets"
+   ],
+   "lures": [
+    "Liten tyngd nymf",
+    "Blodmask-fluga",
+    "Liten buzzer-fluga"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Ruda är hög, bronsfärgad och saknar skäggtömmar; sutare är olivgrön med små fjäll, röda ögon och två skäggtömmar."
+   }
+  },
+  "roach": {
+   "name": "Mört",
+   "summary": "En av Europas vanligaste mörtfiskar. En silvrig stimfisk som äter året runt och är en grundpelare för tävlings- och nöjesfiskare.",
+   "identify": "Silverkropp med blågrön rygg, rött öga och orange till röda nedre fenor. Främre delen av ryggfenan sitter rakt ovanför bukfenornas bas. Munnen i nivå med eller något under nosen.",
+   "where": "Sjöar, kanaler och lugnare åar. På sommaren vid växtkanter och över grus, på vintern i djupare, långsammare vatten som marinor, krökar och sänkor. Ofta i mittvatten i klart vatten och nära botten när det är kallt.",
+   "when": "Leker på våren bland växter när vattnet värms till cirka 12 °C. Äter året runt och är en av de bästa vinterarterna. Bäst i svagt ljus och i lätt färgat vatten. Klara, ljusa dagar trycker ner fisken djupare.",
+   "tactics": "Mata en jämn ström maggot eller hampa och fiska en lätt flöte över den; justera djupet tills nappen kommer. På åar låter du en stickflöte driva ned genom platsen i strömmens hastighet.",
+   "eating": "Ätlig men mycket benig, så den äts sällan. Används ofta som levande eller död betesfisk där det är tillåtet.",
+   "care": "Fredningstider för mörtfisk gäller på många åar. Regler för användning av mört som bete och flytt av fisk mellan vatten varierar, så kolla innan du tar med någon.",
+   "baits": [
+    "Maggot",
+    "Casters",
+    "Hampfrö",
+    "Brödstans",
+    "Sockermajs",
+    "Blodmask"
+   ],
+   "lures": [
+    "Liten nymf",
+    "Liten våtfluga",
+    "Pytteliten torrfluga"
+   ],
+   "lookAlikes": {
+    "rudd": "Sarv har uppåtvänd mun, gyllene flanker och ryggfena bakom bukfenorna; mört har rött öga och ryggfena ovanför bukfenorna.",
+    "commonBream": "Ung braxen är högre och plattare med lång analfena och matta fenor; mört är rundare med röda fenor.",
+    "ide": "Id har mindre huvud med fler, finare fjäll, gult öga och en svagt konkav analfena."
+   }
+  },
+  "rudd": {
+   "name": "Sarv",
+   "summary": "En gyllene mörtfisk som äter vid ytan i vegetationsrika stilla vatten i Europa. Klara fenor och villighet att ta bete nära ytan gör den till en sommarfavorit.",
+   "identify": "Hög, gyllenbrons kropp med lysande scharlakansröda fenor. Uppåtvänd mun anpassad för att äta vid ytan. Ryggfenan sitter tydligt bakom linjen för bukfenorna. Vass köl på buken mellan buk- och analfena.",
+   "where": "Grunda, vegetationsrika sjöar, dammar, diken och långsamma åar. Äter nära ytan längs vassbälten och näckrosor. I varmt väder strövar den i de övre skikten; i kallt väder går den ner nära botten.",
+   "when": "Leker sen vår och försommar över växter. Bäst från sen vår till tidig höst i varmt, lugnt väder. Äter insekter vid ytan på kvällen. Lugnare på vintern än mört.",
+   "tactics": "Mata flytande bröd eller maggot nära vassen och fiska en lätt flöte inställd grunt eller ett långsamt sjunkande bete. En liten torrfluga på ett lätt flugspö fångar strövande fisk på sommaren.",
+   "eating": "Benig och sällan äten. Släpp tillbaka varsamt.",
+   "care": "Fredningstider för mörtfisk och regler för flytt av fisk gäller på många vatten.",
+   "baits": [
+    "Flytande bröd",
+    "Maggot",
+    "Casters",
+    "Sockermajs",
+    "Små insekter"
+   ],
+   "lures": [
+    "Liten torrfluga",
+    "Liten nymf",
+    "Liten våtfluga",
+    "Pytteliten spinnare"
+   ],
+   "lookAlikes": {
+    "roach": "Mört har rak mun, rött öga och ryggfena rakt ovanför bukfenorna; sarv har uppåtvänd mun och rödare fenor."
+   }
+  },
+  "chub": {
+   "name": "Färna",
+   "summary": "En djärv, härdig älvfisk i Europa som äter nästan vad som helst. Färna kan fångas året runt och är ett klassiskt mål på små åar.",
+   "identify": "Lång, rund kropp med brett huvud och stor mun. Stora fjäll med mörka kanter som ger ett nätmönster. Mörk gråaktigt grön rygg, mässingsfärgade sidor. Ryggfena grå, anal- och bukfenor orangeröda. Rundad, utåtbuktande analfena.",
+   "where": "Åar och bäckar, ibland sjöar. Står under överhängande träd, nära hinder, underurholkade stränder, drivande skräp och brostöd. På sommaren i snabbare glidsträckor; på vintern i långsamma, djupa ställen nära skydd.",
+   "when": "Leker sen vår på grusgrund. Äter året runt, även i kallt vatten där få andra fiskar äter. Skymning och mulna dagar är produktiva. Stigande, färgat vatten efter regn är ofta utmärkt.",
+   "tactics": "Fiska ett stort stycke bröd eller ostdeg fritt eller med känselbly nära ett hinder och håll spöet. På sommaren kastar du en liten crankbait eller ytfluga under överhängande träd.",
+   "eating": "Benig med mjukt kött och sällan äten. Släpp tillbaka.",
+   "care": "Åar har ofta fredningstider för mörtfisk på våren. Färnan är vaksam, så håll dig låg och tyst vid kanten.",
+   "baits": [
+    "Brödflaga",
+    "Ostdeg",
+    "Stor mask",
+    "Sniglar",
+    "Maggot",
+    "Frukostkött"
+   ],
+   "lures": [
+    "Liten crankbait",
+    "Spinnare",
+    "Ytfluga",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "ide": "Id har mindre huvud, fler och mindre fjäll och en konkav analfenekant; färna har stort huvud och en utåtbuktande analfena.",
+    "asp": "Asp har en enorm mun som når under ögat och en utstickande underkäke; färna har ett rundare, trubbigare huvud."
+   }
+  },
+  "barbel": {
+   "name": "Flodbarb",
+   "summary": "En kraftfull bottenätande älvfisk i Europa, byggd för stark ström. Berömd för tjutande utlopp och ett toppmål för specialfiskare i åar.",
+   "identify": "Lång kropp med platt buk, brons till gyllenbrun rygg och sidor. Underställd mun med tjocka läppar och fyra skäggtömmar. Korall- till orange nedre fenor. Hög ryggfena med en styv, sågtandad främre stråle.",
+   "where": "Snabba till medelsnabba åar med grus- eller stenbotten. Står under växtbäddar, nära hinder, i djupare rännor och i skarven mellan snabbt och långsamt vatten. Äter på botten, ofta i stark ström.",
+   "when": "Leker sen vår på rena grusgrund. Bäst från sommar till höst. Äter mest i skymning och in i mörkret. En varm period eller stigande, färgat vatten kan sätta fisken igång på vintern.",
+   "tactics": "Mata en grusrinne med hampa och pellets och fiska sedan en tung feeder eller ett bly med en pellet på hårmontage. Håll utrustningen stadigt, för nappar kommer oftast som ett plötsligt ryck.",
+   "eating": "Flodbarbens rom är giftig och får aldrig ätas. Fisken är benig och släpps nästan alltid tillbaka.",
+   "care": "Släpp tillbaka barb efter full återhämtning med huvudet mot strömmen, eftersom de är trötta efter ett långt drill. Fredningstider i åar är vanliga.",
+   "baits": [
+    "Hälleflundrepellets",
+    "Boilies",
+    "Frukostkött",
+    "Hampfrö",
+    "Maggot",
+    "Stor mask"
+   ],
+   "lures": [
+    "Tung nymf",
+    "Liten jigg",
+    "Litet gummibete"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Karp är högryggad med en lång ryggfena längs ryggen; flodbarb är smal med platt buk och kort ryggfena."
+   }
+  },
+  "ide": {
+   "name": "Id",
+   "summary": "En stimmande karpfisk i större europeiska åar och sjöar. Föds också upp som guldid. Tar bete, drag och flugor.",
+   "identify": "Kraftig kropp, silver till mässing, mörkare rygg. Huvudet litet jämfört med färnans. Fenor rosa till rödaktiga. Ögat gulaktigt. Analfenans kant svagt konkav. Fjäll mindre än färnans.",
+   "where": "Stora lågland-åar, bakvatten, kanaler och sjöar, även bräckta delar av Östersjön. Står nära växter, broar och djupväxlingar, ofta i mittvatten. Vandrar uppströms till grus på våren.",
+   "when": "Leker tidigt på våren på grus eller översvämmad växtlighet, ofta medan vattnet fortfarande är kallt. Äter från vår till höst, ofta nära ytan på insekter. Kvällen är oftast bäst.",
+   "tactics": "Fiska en flöte med maggot eller mask över löst foder i jämnt vatten. På sommaren kastar du små spinnare eller torrflugor till fisk som stiger nära ytan.",
+   "eating": "Ätlig men benig. Släpps oftast tillbaka.",
+   "care": "Fredningstider på våren gäller i många regioner. Regler för flytt av fisk gäller, särskilt för den dekorativa guldiden i vissa länder.",
+   "baits": [
+    "Maggot",
+    "Casters",
+    "Bröd",
+    "Mask",
+    "Sockermajs"
+   ],
+   "lures": [
+    "Liten spinnare",
+    "Liten sked",
+    "Nymf",
+    "Torrfluga"
+   ],
+   "lookAlikes": {
+    "chub": "Färna har brett huvud, större fjäll och en utåtbuktande analfena; id har mindre huvud och en svagt konkav analfena.",
+    "roach": "Mört har rött öga, en mindre, högre kropp och större fjäll; id har gult öga och längre kropp."
+   }
+  },
+  "asp": {
+   "name": "Asp",
+   "summary": "En snabb, rovlevande karpfisk från Central- och Östeuropa. Jagar småfisk vid ytan och är ett spännande drag-mål i stora åar.",
+   "identify": "Lång, strömlinjeformad silverkropp med mörk rygg. Mycket stor mun som når under ögat, med en utstickande underkäke som passar i ett hack i överkäken. Inga tänder i käkarna. Grå rygg- och stjärtfenor.",
+   "where": "Stora floder, magasin och sjöar med öppet vatten. Jagar nära dammar, bryggspetsar, åmynningar och strömkanter. Jagar ofta betesfisk vid ytan och lämnar synliga plask.",
+   "when": "Leker tidigt på våren på grus i ström. Bäst från sen vår till höst. Ytätandet är starkast i gryning och skymning och på varma sommardagar. Lugnare på vintern och äter djupare.",
+   "tactics": "Håll utkik efter ytattacker, kasta sedan långt förbi dem med ett smalt, tungt drag och dra in snabbt. Nära dammar kastar du tvärs över strömmen och drar in snabbt nära ytan.",
+   "eating": "Ätlig men med många fina ben. Släpps mestadels tillbaka.",
+   "care": "Fredad eller med fredningstid i delar av utbredningen. Kolla lokala regler.",
+   "baits": [
+    "Små betesfiskar",
+    "Löja",
+    "Stora insekter"
+   ],
+   "lures": [
+    "Kast-jigg",
+    "Smal sked",
+    "Yt-stickbait",
+    "Pencil popper",
+    "Liten minnow-plug",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "chub": "Färna har ett runt, trubbigt huvud och mindre mun; asp har en lång, bred mun och en underbitande underkäke.",
+    "ide": "Id har liten mun och högre kropp; asp är smal med en mun som når till ögat."
+   }
+  },
+  "welsCatfish": {
+   "name": "Mal",
+   "summary": "Europas största sötvattensfisk, en jättemal i stora åar och sjöar. Fiskas av specialister för sin storlek och kraft.",
+   "identify": "Lång, fjällös kropp med brett, platt huvud och mycket vid mun. Två långa skäggtömmar på överkäken och fyra korta under hakan. Pytteliten ryggfena och en mycket lång analfena ända till stjärten. Mörkt marmorerad.",
+   "where": "Stora, långsamma åar, djupa sjöar och magasin. Ligger i djupa hål, under underurholkade stränder, nära nedfallna träd och i hindrika områden. Rör sig till grundare ätplatser på natten.",
+   "when": "Leker sen vår och försommar när vattnet når cirka 20 °C. Mest aktiv från sen vår till höst i varmt vatten. Äter mest på natten och i svagt ljus. Inaktiv i kallt vinterväder.",
+   "tactics": "Fiska en levande eller död betesfisk under en flöte eller på en stark bottenrigg nära hinder på natten. Från båt använder du en clonk för att locka fisk och presenterar ett bete på en vertikal rigg.",
+   "eating": "Små fiskar är goda att äta. Stor fisk kan bära högre föroreningshalter, så släpp tillbaka dem.",
+   "care": "Införd i vissa länder och regler för flytt eller uttag varierar. Använd stark utrustning och hantera stor fisk varsamt på en blöt matta eller i vattnet.",
+   "baits": [
+    "Levande fisk",
+    "Bläckfisk",
+    "Maskbunt",
+    "Iglar",
+    "Hälleflundrepellets"
+   ],
+   "lures": [
+    "Stora gummishads",
+    "Stor spinnerbait",
+    "Stor wobbler",
+    "Lipless crankbait"
+   ],
+   "lookAlikes": {
+    "burbot": "Lake har en skäggtöm på hakan, två ryggfenor och en marmorerad ljusbrun färg; mal har sex skäggtömmar och en pytteliten ryggfena."
+   }
+  },
+  "grayling": {
+   "name": "Harr",
+   "summary": "En smal, silvrig fisk i kalla, rena europeiska åar med en stor, segelliknande ryggfena. Populär bland flugfiskare, särskilt på hösten och vintern.",
+   "identify": "Silvergrå kropp med utspridda svarta prickar. Mycket stor ryggfena med röda och lila tecken, större hos hanar. Liten mun, päronformade pupiller. Har en liten fettfena som öring.",
+   "where": "Snabba till medelsnabba, svala åar med grusbotten. Står i stim i glidsträckor, djupare rännor och poolernas nedre del, oftast nära botten. Rent, syrerikt vatten är avgörande.",
+   "when": "Leker på våren på grus. Bäst från sen sommar in i vintern, då harren äter bra i kallt vatten. Mitt på dagen är ofta bäst på vintern. Mycket känslig för varmt vatten och föroreningar.",
+   "tactics": "Fiska små tyngda nymfer nära botten med kort lina, tjeckiskt eller Euro-stil, genom rännor och glidsträckor. Att driva maggot på en stickflöte fungerar också.",
+   "eating": "Delikat kött som sägs dofta av timjan. Bäst äten färsk, men många fiskare släpper tillbaka all harr.",
+   "care": "Fredad eller endast fånga-och-släpp i många åar. Hantera varsamt och släpp snabbt, eftersom harren är känslig för stress.",
+   "baits": [
+    "Maggot",
+    "Röd mask",
+    "Nattsländelarver",
+    "Sockermajs"
+   ],
+   "lures": [
+    "Liten nymf",
+    "Torrfluga",
+    "Euro-nymfing-montage",
+    "Liten spinnare"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Öring har röda prickar och en liten ryggfena; harr har en hög, segelliknande ryggfena och en liten mun."
+   }
+  },
+  "atlanticSalmon": {
+   "name": "Atlantlax",
+   "summary": "Nordatlantens lax, född i åar och vuxen i havet, återvänder för att leka. Ett traditionellt flugfiskemål i Europa och nordöstra Nordamerika.",
+   "identify": "Silverkropp med mörk rygg och små X-formade svarta prickar, få under sidolinjen. Smal stjärtrot och svagt kluven stjärt. Överkäken slutar under ögat. Lekande hanar blir bronsfärgade och röda med krokkäke.",
+   "where": "Åar på väg till lekplatserna. Ligger i pooler och rännor, vid poolernas nedre del, ovanför och nedanför forsar och nära stora stenar. Vandrar vidare vid stigande vatten och vilar i djupare pooler när vattnet är lågt.",
+   "when": "Går upp i åarna från vår till höst beroende på ån och leker sen höst och vinter. Färsk fisk efter regn och vid stigande vatten tar mest sannolikt. Svagt ljus och svalt vatten hjälper.",
+   "tactics": "Svinga en våt- eller tubfluga tvärs och nedströms genom poolen och låt den komma långsamt runt. Ta ett steg efter varje kast för att täcka allt vatten. Spinnfiske fungerar där det är tillåtet.",
+   "eating": "Utmärkt kött, men vild lax släpps oftast tillbaka. Odlad lax är vad man vanligtvis köper.",
+   "care": "Vilda bestånd minskar i många regioner, och obligatoriskt fånga-och-släpp, regler för enbart flugfiske och säsonger är vanliga. Många vatten kräver fiskekort och ett sträcktillstånd.",
+   "baits": [
+    "Stor räka",
+    "Räka",
+    "Mask"
+   ],
+   "lures": [
+    "Våtfluga",
+    "Tubfluga",
+    "Sked",
+    "Spinnare",
+    "Plug"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Havsöring har rak stjärt, tjockare stjärtrot och en käke som slutar bakom ögat; lax har kluven stjärt och smal stjärtrot.",
+    "brownTrout": "Öring är gyllenbrun med röda prickar och många prickar under sidolinjen; lax är silvrig med få."
+   }
+  },
+  "arcticChar": {
+   "name": "Fjällröding",
+   "summary": "En kallvattensröding i nordliga sjöar och åar och den nordligaste sötvattensfisken. Det finns stationära och havsvandrande former. Färgrik, särskilt under leken.",
+   "identify": "Smal kropp, mörk rygg, silvriga till orange sidor med blekrosa, röda eller gräddfärgade prickar. Buken orange till röd hos lekfisk. Nedre fenor med vit framkant. Stjärt svagt kluven.",
+   "where": "Djupa, kalla, klara sjöar, ofta på djupt vatten på sommaren; även fjällbäckar, nordliga åar och kuster. Grunt vid isavgången och på hösten över grus. Havsvandrande former samlas nära åmynningar.",
+   "when": "Leker på hösten på grus eller stenig botten i sjöar och åar. Bäst under försommaren nära stranden och genom isen på vintern. Svagt ljus är bäst i klara sjöar.",
+   "tactics": "Genom isen jiggar du en liten sked eller jigg med en maggot nära botten. I öppet vatten trollar eller kastar du små skedar på försommaren längs stränder och inlopp.",
+   "eating": "Utmärkt rosa kött. Behåll bara några få där det är tillåtet.",
+   "care": "Isolerade bestånd är sårbara och skyddade i vissa områden. Säsonger och gränser varierar mycket. Fisk som dragits upp från djupt vatten måste släppas snabbt.",
+   "baits": [
+    "Mask",
+    "Maggot",
+    "Liten fiskremsa",
+    "Räka"
+   ],
+   "lures": [
+    "Liten sked",
+    "Liten jigg",
+    "Spinnare",
+    "Nymf",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Bäckröding har maskliknande teckning på rygg och ryggfena; fjällröding saknar dem.",
+    "lakeTrout": "Kanadaröding har djupt kluven stjärt och bara ljusa fläckar; fjällröding har grundare kluvning och röda eller rosa fläckar.",
+    "brownTrout": "Öring har svarta prickar; fjällröding har bara ljusa fläckar, inga svarta."
+   }
+  },
+  "burbot": {
+   "name": "Lake",
+   "summary": "Torskfamiljens enda sötvattensmedlem. En kallvattensälskande bottenfisk i nordliga sjöar och åar, mest fångad genom isen på vintern.",
+   "identify": "Lång, ålliknande kropp med marmorerad gulbrun och mörk teckning. En framträdande skäggtöm under hakan. Två ryggfenor, den andra mycket lång, och en lång analfena. Små fjäll och slemmig hud.",
+   "where": "Djupa, kalla sjöar och åar med stenig eller mjuk botten. På vintern flyttar den grundare för att leka över grus och sand. På sommaren går den djupt, under stenar och i kallt vatten.",
+   "when": "Leker mitt i vintern, ofta under isen. Bäst från sen höst till tidig vår. Äter mest på natten nära botten. Inaktiv i varmt sommarvatten.",
+   "tactics": "Fiska en död betesfisk eller glow-jigg med fisk på botten på natten, genom isen eller från stranden. Lägg ut bete över sand eller grus nära steniga sluttningar.",
+   "eating": "Mycket gott fast vitt kött. Levern äts i vissa länder. Flå före tillagning.",
+   "care": "Utdöd i delar av utbredningen, bland annat i Storbritannien, och skyddad i vissa områden. Kolla lokala regler.",
+   "baits": [
+    "Död småfisk",
+    "Fiskremsa",
+    "Daggmask",
+    "Nors"
+   ],
+   "lures": [
+    "Glow-jigg",
+    "Jigging-sked",
+    "Skallerskred"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Mal har sex skäggtömmar och en pytteliten ryggfena; lake har en skäggtöm på hakan och två ryggfenor."
+   }
+  },
+  "murrayCod": {
+   "name": "Murraytorsk",
+   "summary": "Australiens största sötvattensfisk, inhemsk i Murray-Darling-bassängen. Ett långlivat, kraftfullt rovdjur och ett ikoniskt mål för dragfiskare.",
+   "identify": "Tjock kropp, marmorerad grön till gulgrön med mörkare prickar och gräddfärgad buk. Stort, brett huvud med vid mun. Rundad stjärt och fenor. Fenorna har ofta vita kanter.",
+   "where": "Floder, billabongs och dammar i Murray-Darling-bassängen. Står nära hinder som nedfallna träd, klippbankar och underurholkade stränder. Ofta i djupare hål, där den överfaller byte från skydd.",
+   "when": "Leker från vår till försommar (södra halvklotet, ungefär oktober till december). Bäst fiske från sen sommar till tidig vinter. Aktiv i gryning, skymning och natt och vid stigande floder.",
+   "tactics": "Kasta spinnerbaits eller djupa crankbaits tätt mot hinder och dra in nära strukturen. Ytdrag på natten över hinder kan utlösa stora fiskar.",
+   "eating": "God att äta, men stor fisk släpps hellre tillbaka, eftersom den är viktig lekfisk.",
+   "care": "En fredningstid på våren och slotgränser gäller i stora delar av utbredningen. Inhemsk fisk förvaltas strikt. Hantera stor fisk med omsorg.",
+   "baits": [
+    "Yabbies",
+    "Räkor",
+    "Bardi-larver",
+    "Mask"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Djup crankbait",
+    "Ytdrag",
+    "Stor swimbait",
+    "Chatterbait"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenPerch": {
+   "name": "Gul flodabborre",
+   "summary": "En inhemsk australisk sötvattensfisk, även känd som yellowbelly eller callop. Finns i inlandsfloder och sjöar och planteras ut i dammar.",
+   "identify": "Hög, sidoplattad kropp, olivgrön till bronsfärgad rygg med gul buk. Litet huvud med konkav pannprofil. Rundad stjärt. Taggig främre del av ryggfenan.",
+   "where": "Inlandsfloder, sjöar och dammar i Murray-Darling-bassängen och längre. Står nära hinder, klippbankar och timmer i dammar. Rör sig längs stränder och på grunt vatten när det är varmt.",
+   "when": "Leker på våren och sommaren (södra halvklotet) efter stigande floder. Bäst från vår till höst i varmare vatten. Äter dag och natt, särskilt efter regn.",
+   "tactics": "Kasta små crankbaits eller spinnerbaits nära timmer och dra in långsamt. I dammar trollar du små djupgående wobblers längs kanten av dränkt timmer.",
+   "eating": "God, fast vitt kött. Behåll bara fisk av lagligt mått.",
+   "care": "Minimimått och fångstbegränsningar gäller i många områden. Utplanterade dammar kan ha egna regler.",
+   "baits": [
+    "Yabbies",
+    "Räkor",
+    "Mask",
+    "Bardi-larver"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Liten crankbait",
+    "Gummibete",
+    "Lipless crankbait"
+   ],
+   "lookAlikes": {
+    "australianBass": "Australisk abborre är smalare, silverbrons med rak pannprofil; gul flodabborre har konkav panna och gul buk."
+   }
+  },
+  "australianBass": {
+   "name": "Australisk abborre",
+   "summary": "En inhemsk australisk fisk i östkustens åar och flodmynningar, ofta kallad bass. Känd för starka drill och för att ta drag och flugor.",
+   "identify": "Silverbrons till mörkbrun kropp, hög och sidoplattad. Stora ögon och rak panna. Två ryggfenor förenade vid basen, den första taggig. Kluven stjärt.",
+   "where": "Kustnära floder, flodmynningar och dammar i östra Australien. Står nära hinder, underurholkade stränder och överhängande träd. Flyttar till flodmynningar på vintern för att leka.",
+   "when": "Leker på vintern i flodmynningar (södra halvklotet, ungefär juni till augusti). Bäst från vår till höst i floder och dammar. Skymning och gryning är mest givande.",
+   "tactics": "Kasta ytdrag nära överhängande träd i skymningen. I dammar fiskar du djupa crankbaits eller gummibeten runt timmer och uddar.",
+   "eating": "Ätlig men mest utsläppt. Bättre för sporten än för tallriken.",
+   "care": "Säsongsstängningar i flodmynningar under vinterleken gäller i vissa områden. Släpp fisk varsamt.",
+   "baits": [
+    "Räkor",
+    "Syrsor",
+    "Mask",
+    "Små fiskar"
+   ],
+   "lures": [
+    "Ytdrag",
+    "Spinnerbait",
+    "Liten crankbait",
+    "Gummibete",
+    "Fluga"
+   ],
+   "lookAlikes": {
+    "goldenPerch": "Gul flodabborre har konkav panna och gul buk; australisk abborre har rak panna och en silverbronsfärgad kropp."
+   }
+  },
+  "barramundi": {
+   "name": "Barramundi",
+   "summary": "Ett stort, kraftfullt rovdjur i norra Australiens floder och flodmynningar. Känd för hoppande drill och utmärkt kvalitet på tallriken.",
+   "identify": "Långsträckt, silvrig kropp med mörk rygg. Stor mun som når förbi ögat. Två ryggfenor, den första taggig. Rundad stjärt. Konkav huvudprofil. Glödande rödorange ögon i visst ljus.",
+   "where": "Tropiska floder, flodmynningar, mangrove och kustvatten i norra Australien. Står nära hinder, klippbankar, bäckmynningar, avlopp och utlopp från översvämningsslätter. Vandrar uppströms i regntidens översvämningar.",
+   "when": "Leker i flodmynningar och åmynningar kring regntiden (södra halvklotet, ungefär oktober till februari). Bäst under uppbyggnaden före regntiden och avrinningen efter. Äter hårt vid tidvatten, i gryning och skymning.",
+   "tactics": "Kasta hardbody-minnows eller gummibeten in i hinder och avlopp vid fallande tidvatten. Trolla djupgående wobblers längs klippbankar och hinderkanter i floder.",
+   "eating": "Utmärkt vitt kött. Behåll bara fisk av lagligt mått och släpp stora lekhonor.",
+   "care": "Fredningstider kring leken gäller i delar av norra Australien, plus minimimått och fångstbegränsningar. Gällocken är vassa, så hantera med försiktighet.",
+   "baits": [
+    "Levande multe",
+    "Levande räkor",
+    "Cherabin",
+    "Fiskremsa"
+   ],
+   "lures": [
+    "Hardbody-minnow",
+    "Gummi-paddletail",
+    "Yt-walker",
+    "Fluga",
+    "Vibe-drag"
+   ],
+   "lookAlikes": {}
+  },
+  "pollack": {
+   "name": "Lyrtorsk",
+   "summary": "En brons- till olivfärgad torskfisk över stenig botten och vrak i östra Atlanten. Fiskare värdesätter dess hårda första dyk på lätt dragutrustning.",
+   "identify": "Strömlinjeformad, oliv- till bronsfärgad rygg, ljus buk. Tre ryggfenor, två analfenor. Underkäken sticker tydligt ut förbi överkäken och det finns ingen skäggtöm. Mörk sidolinje som böjer upp över bröstfenan.",
+   "where": "Från land vid tångskogar, steniga uddar, rev och hamnmolar; större fiskar vid vrak och pinnaklar längre ut. Står tätt vid strukturer och stiger upp från dem för att äta, särskilt i tidvattenström.",
+   "when": "Nära kusten från sen vår till höst, med större fisk vid vrak på vintern och tidig vår när de leker. Från klippor bäst i gryning, skymning och in i mörkret; starkt middagssol trycker ner fisken djupare.",
+   "tactics": "Från klippor kastar du ett tångfritt gummibete i skymningen och vevar långsamt över tången. Över vrak låter du en shad sjunka till botten och vevar jämnt uppåt; när det hugger, vev vidare och hindra fisken från att dyka tillbaka in i skyddet.",
+   "eating": "God vitfisk, lite mjukare än torsk. Blodavtappa och kyl snabbt och ät färsk.",
+   "care": "Lokala bestånd är utarmade på vissa håll och minimimått är vanliga. Fisk från djupa vrak kan ofta inte släppas tillbaka med framgång, så ta bara det du behöver.",
+   "baits": [
+    "Levande eller död tobis",
+    "Havsborstmask",
+    "Makrillremsa",
+    "Räka",
+    "Levande skärkniv eller småfisk"
+   ],
+   "lures": [
+    "Gummitobis",
+    "Tångfri gummishad",
+    "Metalljigg",
+    "Grundgående plug",
+    "Sjunkande stickbait"
+   ],
+   "lookAlikes": {
+    "saithe": "Lyrtorskens mörka sidolinje böjer över bröstfenan; gråsej har en rak, ljus linje och en mörkare, grönare rygg.",
+    "whiting": "Vitling har en mörk fläck vid bröstfenans bas och en överkäke som hänger över underkäken; hos lyrtorsk sticker underkäken ut."
+   }
+  },
+  "saithe": {
+   "name": "Gråsej",
+   "summary": "En mörk, snabb torskfisk i Nordatlanten, kallad coley i Storbritannien och pollock i Nordamerika. Stimmen slår hårt på drag och bete över vrak och längs nordliga klippkuster.",
+   "identify": "Torpedformad, mörkgrön till nästan svart rygg, silvergrå sidor, ljus buk. Tre ryggfenor. Rak, ljus sidolinje. Underkäken något längre än överkäken, skäggtömmen liten eller saknas. Stjärten svagt kluven.",
+   "where": "Unga fiskar kring hamnar, bryggor och klippiga stränder; vuxna över vrak, rev och branta avsatser längre ut, ofta i mittvatten snarare än på botten. Vanlig längs Norge, Skottland, Island och New England.",
+   "when": "Leker på djupt vatten sen vinter och tidig vår. Fiske nära kusten är bäst från sommar till höst; stimmen äter hela dagen, och nära stranden toppar aktiviteten i gryning, skymning och vid rinnande tidvatten.",
+   "tactics": "Över vrak eller avsatser låter du en pilk eller shad sjunka till botten och vevar snabbt upp genom vattenpelaren, eftersom gråsej ofta står högt över strukturen. Från nordliga stränder kastar du metalljiggar in i strömmen i skymningen.",
+   "eating": "Gott att äta, med något grått kött som blir vitt vid tillagning. Blodavtappa och kyl snabbt; väl lämpad för fiskkakor och stekt filé.",
+   "care": "Storleks- och fångstregler varierar mellan länder och områden, så kolla innan du behåller fisk.",
+   "baits": [
+    "Makrillremsa",
+    "Sill",
+    "Tobis",
+    "Bläckfisk",
+    "Havsborstmask"
+   ],
+   "lures": [
+    "Pilk",
+    "Gummishad",
+    "Fjädrar eller räkriggar",
+    "Metalljigg",
+    "Sked"
+   ],
+   "lookAlikes": {
+    "pollack": "Gråsej har en rak, ljus sidolinje; lyrtorskens mörka linje böjer över bröstfenan och dess rygg är bronsfärgad.",
+    "atlanticCod": "Torsk är marmorerad med en tydlig skäggtöm och en ljus, välvd sidolinje; gråsej är enfärgad mörk med en liten eller ingen skäggtöm."
+   }
+  },
+  "plaice": {
+   "name": "Rödspätta",
+   "summary": "En högeröig plattfisk på europeisk sand- och grusbotten, lätt att känna igen på sina orange prickar. Populär bland båt- och strandfiskare för sin kvalitet på tallriken.",
+   "identify": "Platt, oval kropp som ligger på vänster sida med båda ögonen till höger. Ovansida brun med klara orange till röda prickar, undersida vit. Slät hud, en rad av 4 till 7 benknölar bakom ögonen, liten mun.",
+   "where": "Sand, fint grus och musselbankar från grunda vikar till cirka 50 m. Ofta längs bankar och sandryggar där tidvattnet sköljer ut föda, och kring skaldjursbankar på våren.",
+   "when": "Leker längre ut på vintern och tidig vår. Flyttar in mot kusten för att äta från vår till höst, ofta mager efter leken och i bästa kondition från midsommar. Äter mest i dagsljus vid rinnande tidvatten.",
+   "tactics": "Driv eller ankra över sand med ett långt tafs och lägg till färgade pärlor eller en sked ovanför en betad krok. Låt blyet studsa långsamt längs botten och ge nappar tid innan du lyfter in i fisken.",
+   "eating": "Utmärkt sött vitt kött. Ät färsk; filéa båda sidor eller tillaga hel på benet.",
+   "care": "Minimimått gäller i många områden. Släpp tillbaka små fiskar snabbt och fukta händerna före hantering.",
+   "baits": [
+    "Havsborstmask",
+    "Sandmask",
+    "Mjuk krabba",
+    "Mussla",
+    "Knivmussla",
+    "Bläckfiskremsa"
+   ],
+   "lures": [
+    "Plattfisksked framför bete",
+    "Färgade pärlor och paljetter",
+    "Liten betad spinnare"
+   ],
+   "lookAlikes": {
+    "flounder": "Skrubbskädda har grov, taggig hud längs fenbaserna och sidolinjen och matta prickar; rödspätta är slät med klara orange prickar."
+   }
+  },
+  "giltheadBream": {
+   "name": "Guldsparid",
+   "summary": "En högryggad havsbraxen i Medelhavet och östra Atlanten, som nu sprider sig norrut till Storbritannien. Den kämpar hårt och är en av de mest värderade matfiskarna.",
+   "identify": "Hög, oval silvergrå kropp med ett gyllene band mellan ögonen och en mörk fläck överst på gällocket. Tunna mörka linjer längs sidorna. Brant huvud, kraftiga käkar med kindtandsliknande tänder, en enda taggig ryggfena.",
+   "where": "Flodmynningar, lagun, hamnar och skyddade vikar över sand, lera och musselbeväxta klippor, oftast 1 till 30 m. Gillar varmt, grunt vatten; vid köldperioder flyttar den till djupare vatten.",
+   "when": "I Medelhavet leker den på djupare vatten från sen höst in i vintern. Bäst fiske är sen vår till höst när vattnet är varmt, med toppar i gryning, skymning och vid stigande tidvatten över musselbankar.",
+   "tactics": "Fiska en krabba eller musselbete på en stark krok med kort skaft på botten över musselbankar och vänta; fisken tar ofta betet i munnen innan den tar det ordentligt. Slå till först när spöet dras ner jämnt.",
+   "eating": "Utmärkt fast vitt kött, ofta grillat eller ugnsbakat helt. Fjälla ordentligt.",
+   "care": "De starka käkarna kan krossa lätta krokar och skaldjursbete. Minimimått gäller i många länder; släpp stor fisk där du kan.",
+   "baits": [
+    "Hårdskalig eller mjuk krabba",
+    "Mussla",
+    "Knivmussla",
+    "Havsborstmask",
+    "Räka"
+   ],
+   "lures": [
+    "Liten mjuk krabbaimitation",
+    "Liten gummiräka",
+    "Lätt jigghuvud med grub"
+   ],
+   "lookAlikes": {}
+  },
+  "garfish": {
+   "name": "Näbbgädda",
+   "summary": "En smal, näbbförsedd ytfisk som kommer nära kusten på sommaren, ofta tillsammans med makrill. Den hoppar och går på stjärten på lätt utrustning och är en vanlig fångst från bryggor och klippor.",
+   "identify": "Mycket lång, tunn kropp med lång näbb av smala käkar med små vassa tänder. Blågrön rygg, ljust silvriga sidor och buk. Rygg- och analfena sitter långt bak nära den kluvna stjärten. Benen är gröna.",
+   "where": "Nära ytan längs klippiga stränder, bryggor, hamnmynningar och öppna stränder samt kring flytande tång. Följer stim av småfisk in i klart vatten över rev och sand.",
+   "when": "I norra Europa kommer näbbgäddan nära kusten sen vår, leker på tång på försommaren och stannar till hösten. De äter i dagsljus nära ytan och är mest aktiva i varmt, lugnt, klart vatten.",
+   "tactics": "Fiska en tunn makrillremsa 1 till 2 m under ytan med flöte och låt flötet dra iväg innan du slår, eftersom den benhårda näbben är svår att kroka. Lätt spinnfiske med små skedar fungerar också bra.",
+   "eating": "God att äta. De gröna benen är ofarliga och beror på ett naturligt pigment.",
+   "care": "Små tänder på näbben kan rispa fingrar. Kroka av snabbt och släpp varsamt om du släpper tillbaka.",
+   "baits": [
+    "Tunn makrillremsa",
+    "Tobis",
+    "Liten fiskremsa",
+    "Havsborstmask"
+   ],
+   "lures": [
+    "Liten spinnare",
+    "Tunn metallsked",
+    "Litet ytdrag",
+    "Streamerfluga"
+   ],
+   "lookAlikes": {}
+  },
+  "ballanWrasse": {
+   "name": "Berggylta",
+   "summary": "Den största vanliga läppfisken vid Europas klippkuster. Tjocka läppar och stark, dyker rakt tillbaka in i tången när den hugger, vilket gör den till en favorit för fiskare med lätt drag- och flötutrustning.",
+   "identify": "Tjock, hög kropp med stora fjäll och stora gummiaktiga läppar. Färgen varierar: grön, brun eller rödaktig, marmorerad med ljusa fläckar. Lång enkel ryggfena med vassa taggar framtill. Rundad stjärt.",
+   "where": "Klipprev, tångskogar, rännor och hamnmolar, från strandkanten till cirka 20 m. Håller sig tätt vid sten och tång, ofta inom några meter från skydd.",
+   "when": "Mest aktiv från sen vår till höst när vattnet värms; flyttar djupare på vintern. Bygger tångbon och leker sen vår och försommar. Äter bara i dagsljus och vilar bland stenar på natten.",
+   "tactics": "Fiska ett krabb- eller maskbete nära klipporna under en flöte eller på lätt bottenrigg, eller jobba ett tångfritt gummibete långsamt genom tången. Håll hårt emot vid hugget och hindra fisken från att dyka tillbaka in i skyddet.",
+   "eating": "Ätlig men benig och mjuk; de flesta fiskare släpper tillbaka dem.",
+   "care": "Långsamt växande och långlivade, så de flesta fiskare släpper dem. Se upp för de vassa ryggtaggarna. Minimimått gäller i vissa områden.",
+   "baits": [
+    "Hårdskalig eller mjuk krabba",
+    "Havsborstmask",
+    "Räka",
+    "Mussla",
+    "Hårsnäcka"
+   ],
+   "lures": [
+    "Tångfritt gummibete",
+    "Texas-riggat creature bait",
+    "Dropshot-mask",
+    "Litet jigghuvud med grub"
+   ],
+   "lookAlikes": {}
+  },
+  "whiting": {
+   "name": "Vitling",
+   "summary": "En liten, smal torskfisk som är vanlig längs europeiska kuster på hösten och vintern. En pålitlig fångst för strand- och båtfiskare som fiskar efter mörkrets inbrott.",
+   "identify": "Smal kropp med sandfärgad till blågrå rygg, silversidor och ljus buk. Tre ryggfenor, två analfenor. Liten mörk fläck vid bröstfenans bas. Överkäken hänger över underkäken; skäggtömmen liten eller saknas.",
+   "where": "Sand- och lerbottnar utanför stränder, flodmynningar, bryggor och hamnar, från grund bränning till djupare vatten längre ut. Flyttar i stort antal nära kusten under kalla månader.",
+   "when": "Leker på våren. I Storbritannien och Irland är kustfisket bäst från höst genom vinter, med flest nappar efter mörkrets inbrott och vid stigande tidvatten.",
+   "tactics": "Kasta en flapper-rigg med två eller tre krokar och små remsor av fisk eller mask från en strand eller brygga på natten. Från båt driver du över sand med betade fjädrar strax ovanför botten.",
+   "eating": "Mjukt, delikat vitt kött. Ät mycket färsk; bäst stekt eller i fiskkakor.",
+   "care": "Minimimått gäller i många områden. Släpp tillbaka små fiskar snabbt.",
+   "baits": [
+    "Makrillremsa",
+    "Bläckfiskremsa",
+    "Sandmask",
+    "Havsborstmask",
+    "Tobis"
+   ],
+   "lures": [
+    "Fjädrar eller räkriggar",
+    "Liten metalljigg",
+    "Betad flapper med pärlor"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Torsk är marmorerad med en tydlig skäggtöm; vitling är enfärgat silver med en liten eller ingen skäggtöm och en mörk fläck vid bröstfenans bas.",
+    "pollack": "Hos lyrtorsk sticker underkäken ut och sidolinjen är böjd; hos vitling hänger överkäken över och linjen är rak."
+   }
+  },
+  "spottedSeatrout": {
+   "name": "Spotted seatrout",
+   "summary": "En silvrig, prickig trumfisk i flodmynningar vid Mexikanska golfen och sydöstra USA, även kallad speckled trout. En av de mest populära kustfiskarna för drag- och betesfiskare.",
+   "identify": "Långsträckt silverkropp med mörk gråaktigt grön rygg och många runda svarta prickar på rygg, ryggfenor och stjärt. Munnen orange inuti, med en eller två framträdande huggtänder i överkäkens spets. Två ryggfenor.",
+   "where": "Grunda växtflator, sandhål, ostronbankar och träskkanter, oftast 1 till 3 m. Flyttar till djupare rännor, kanaler och hål vid kallt väder eller sommarvärme.",
+   "when": "Leker på natten från vår till sommar. Äter mest i gryning, skymning och vid rörligt tidvatten. Bästa månaderna varierar mellan regioner; kallfronter på vintern driver fisk in på djupt, varmare vatten.",
+   "tactics": "Driv över växtflator med en levande räka eller gummibete under en popping cork och smäll till den med några sekunders mellanrum. Vid första ljus jobbar du ett walking topwater över grunda växter och sandhål.",
+   "eating": "Milt, mjukt vitt kött. Lägg snabbt på is och ät färsk, eftersom den inte fryser bra.",
+   "care": "Den mjuka munnen river lätt, så använd en lätt broms och ett håv. Slotgränser, minimimått och fångstbegränsningar är vanliga; hantera stor fisk varsamt.",
+   "baits": [
+    "Levande räka",
+    "Finger mullet",
+    "Pinfish",
+    "Croaker",
+    "Menhaden"
+   ],
+   "lures": [
+    "Gummi-paddletail",
+    "Popping-cork-rigg",
+    "Walk-the-dog-topwater",
+    "Svävande twitchbait",
+    "Guldsked"
+   ],
+   "lookAlikes": {
+    "redDrum": "Röd trumfisk är bronsfärgad med en eller flera svarta ögonfläckar vid stjärtroten och inga prickar på ryggen; seatrout är silver med många prickar."
+   }
+  },
+  "snook": {
+   "name": "Snook",
+   "summary": "Ett långt, silvrigt bakhållsrovdjur i Florida och Mexikanska golfen, vid mangrove, bryggor och inlopp. Berömd för starka utlopp och språng och för att skära av lina på strukturer.",
+   "identify": "Lång silverkropp med en skarpt avgränsad svart sidolinje ända in i stjärten. Sluttande panna, stor mun med utstickande underkäke. Två separata ryggfenor. Gällockets kant är mycket vass.",
+   "where": "Mangrovestränder, bryggor, broar, kajer, inlopp och passager samt längs stränder på sommaren. Vid kallt väder flyttar den upp i åar, kanaler och djupa bostadsbassänger.",
+   "when": "Leker på sommaren kring passager, inlopp och stränder. Känslig för kyla och slutar äta i kyligt vatten. Biter bäst vid rörligt tidvatten och på natten under brygg- och brolampor.",
+   "tactics": "Låt en levande pilchard driva fritt mot mangrovekanter vid fallande tidvatten. På natten kastar du jiggar eller flugor uppströms till skuggkanten under bryggljus och låter dem driva in i ljuset.",
+   "eating": "Gott vitt kött. Ta bort skinnet före tillagning, eftersom det ger en tvålaktig smak.",
+   "care": "Vanligen strikt förvaltad med fredningstider och slotgränser. Det vassa gällocket kan skära lina och händer. Stötta kroppen vid hantering och släpp stor fisk snabbt.",
+   "baits": [
+    "Levande pilchard eller sardin",
+    "Pinfish",
+    "Multe",
+    "Levande räka",
+    "Bit av ladyfish"
+   ],
+   "lures": [
+    "Gummi-paddletail",
+    "Bucktail-jigg",
+    "Topwater-plug",
+    "Svävande twitchbait",
+    "Vit streamerfluga"
+   ],
+   "lookAlikes": {}
+  },
+  "tarpon": {
+   "name": "Tarpon",
+   "summary": "En gigantisk silvrig sportfisk vid varma atlant- och golfkuster, känd som silver king. Eftertraktad för sina spektakulära språng och långa drill, nästan alltid som fånga-och-släpp.",
+   "identify": "Stor, hög silverkropp täckt av mycket stora, plattliknande fjäll. Uppåtvänd mun med en benig utstickande käke. Enkel ryggfena med en lång, släpande sista stråle. Djupt kluven stjärt. Rullar ofta vid ytan för att svälja luft.",
+   "where": "Inlopp, passager, broar, stränder, mangrovebakland och floder. Ungfisk lever i bräckta kanaler och dammar. Stor fisk följer stränderna och rör sig genom passager med tidvattnet.",
+   "when": "I Florida går huvudvandringen från vår till midsommar, med lek till havs på sommaren. Behöver varmt vatten och blir tyst vid köldperioder. Biter bäst i gryning, skymning, på natten och vid stark tidvattenström.",
+   "tactics": "Låt en levande krabba på en circle hook driva med det fallande tidvattnet genom en passage. På stränder synfiskar du rullande fisk med fluga. Sänk spötoppen mot fisken när den hoppar för att undvika brott.",
+   "eating": "Äts inte; benig och dålig matfisk. Släpp tillbaka all fisk.",
+   "care": "Fånga-och-släpp är normen och uttag är begränsat i många områden. Håll stor fisk i vattnet för foton och återuppliva den före utsättning.",
+   "baits": [
+    "Levande krabba",
+    "Multe",
+    "Pinfish",
+    "Threadfin-sill",
+    "Levande räka"
+   ],
+   "lures": [
+    "Tarpon-fluga",
+    "Stor gummi-swimbait",
+    "Bucktail-jigg",
+    "Simmande plug"
+   ],
+   "lookAlikes": {}
+  },
+  "bluefish": {
+   "name": "Blåfisk",
+   "summary": "Ett snabbt, tandat stimrovdjur som finns över hela världen, kallat tailor i Australien. Känd för våldsamma ytattacker och hårda drill på drag och bete från stränder och båtar.",
+   "identify": "Strömlinjeformad kropp med blågrön rygg och silversidor. Stor mun med utstickande underkäke och rader av rakbladsvassa tänder. Två ryggfenor, kluven stjärt och en mörk fläck vid bröstfenans bas.",
+   "where": "Brännings-stränder, inlopp, flodmynningar, uddar, bryggor och öppet vatten, överallt där stim av betesfisk samlas. Rör sig i stora stim längs kusten och jagar ofta betesfisk in på grunt vatten.",
+   "when": "I nordöstra USA går säsongen från sen vår till höst; i Medelhavet mest sommar till höst. I östra Australien vandrar tailor från höst in i vintern (södra halvklotet). Äter hårdast i gryning och skymning.",
+   "tactics": "Kasta metalslugs eller poppers in i ätande stim vid första ljus och vev snabbt. I australisk bränning kastar du en pilchard på hopbundna krokar in i rännorna. Använd ett kort stål- eller kraftigt tafs för att förhindra avbitningar.",
+   "eating": "Fet och kraftig i smaken; blodavtappa och lägg på is direkt och ät färsk. Vissa områden utfärdar kostråd för stor fisk.",
+   "care": "Tänderna ger djupa skärsår: kroka av med lång tång och håll fingrarna borta från munnen. Minimimått och fångstbegränsningar är vanliga.",
+   "baits": [
+    "Menhaden eller bunker",
+    "Multe",
+    "Pilchard på hopbundna krokar",
+    "Bläckfisk",
+    "Tobis"
+   ],
+   "lures": [
+    "Metalslug eller sked",
+    "Popper",
+    "Dykande plug",
+    "Gummibete på tung jigg",
+    "Spinnare med stålforslag"
+   ],
+   "lookAlikes": {}
+  },
+  "summerFlounder": {
+   "name": "Sommarflundra",
+   "summary": "En stor vänsteröga plattfisk vid USA:s atlantkust, även kallad fluke. Värderad för sin kvalitet på tallriken och sitt tandade, aggressiva ätande.",
+   "identify": "Platt kropp som ligger på höger sida med båda ögonen till vänster. Ovansida brun med spridda prickar, bland dem flera tydliga ögonfläckar med ljus ring. Undersida vit. Stor mun med vassa tänder.",
+   "where": "Sand- och lerbotten i vikar, inlopp och på rännkanter, ofta liggande på sluttningen av en brant. Större fisk flyttar till vrak, rev och upphöjningar nära kusten sent på sommaren.",
+   "when": "Flyttar in i vikarna från sen vår och stannar genom sommaren, och går sedan ut mot havet på hösten för att leka. Äter bäst vid rörligt tidvatten och klart vatten, mest i dagsljus.",
+   "tactics": "Driv en bucktail med en bläckfiskremsa eller mjuk svans och håll den tappande mot botten längs rännkanter. När du känner tyngd, vänta ett ögonblick och lyft sedan bestämt.",
+   "eating": "Utmärkt milt vitt kött. Filéa båda sidor.",
+   "care": "Säsonger och minimimått är oftast strikta. Använd håv, eftersom fisk ofta skakar sig loss vid ytan, och se upp för tänderna.",
+   "baits": [
+    "Bläckfiskremsa",
+    "Levande killifish",
+    "Tobis",
+    "Shiner eller spearing",
+    "Fluke-bukremsa"
+   ],
+   "lures": [
+    "Bucktail-jigg med mjuk svans",
+    "Gummibete på jigghuvud",
+    "Spinnare-och-bete-rigg"
+   ],
+   "lookAlikes": {}
+  },
+  "blackSeaBass": {
+   "name": "Svart havsabborre",
+   "summary": "En kraftig bottenfisk på stenig botten längs USA:s atlantkust. Talrik över vrak och rev och en av de bäst smakande fiskarna i sitt område.",
+   "identify": "Kraftig kropp, mörkgrå till svart med ljusa fjällcentra som ger ett nätliknande utseende. Lång taggig ryggfena med vit kant. Stjärten har ofta en lång stråle överst. Lekande hanar visar en blå puckel på huvudet.",
+   "where": "Stenig botten, vrak, rev, bryggor och musselbankar, oftast 5 till 40 m. Står tätt vid strukturer, ofta i grupper. Flyttar till djupare vatten längre ut på vintern.",
+   "when": "I mellersta Atlanten och New England finns den nära kusten från sen vår till höst och leker sen vår och sommar. Biter hela dagen; tidvattenrörelse hjälper.",
+   "tactics": "Fiska en high-low-bottenrigg med bläckfiskremsor direkt över vrak och rev. Håll linan lodrät, lyft vid första skallret och byt plats ofta om nappen uteblir.",
+   "eating": "Utmärkt fast vitt kött, gott helt eller filéat.",
+   "care": "Vassa ryggtaggar och gällock; hantera med försiktighet. Säsonger och minimimått är vanliga. Fisk från djupt vatten kan drabbas av tryckförändringar.",
+   "baits": [
+    "Bläckfiskremsa",
+    "Mussla",
+    "Krabba",
+    "Skuren fisk",
+    "Sandmask"
+   ],
+   "lures": [
+    "Liten bucktail-jigg",
+    "Diamond jig",
+    "Slow-pitch-jigg",
+    "High-low-rigg med teaser"
+   ],
+   "lookAlikes": {}
+  },
+  "sheepshead": {
+   "name": "Sheepshead",
+   "summary": "En bandad, högryggad fisk vid USA:s atlant- och golfkust som äter skaldjur kring pålar och klippor. Känd som en skicklig betestjuv och god att äta.",
+   "identify": "Hög, tillplattad kropp, silvergrå med fem eller sex tydliga svarta lodräta band. Kraftiga taggar på rygg- och analfenor. Trubbig nos och en mun full av breda, människoliknande tänder.",
+   "where": "Bro- och bryggpålar, vågbrytare, kajer, stenhögar och ostronbankar, tätt vid allt som är täckt av havstulpaner. Flyttar till rev och vrak nära kusten för att leka.",
+   "when": "Leker sen vinter och tidig vår, då fisk samlas i stort antal. Bästa fisket är vinter till vår i Florida och Mexikanska golfen. Biter bäst vid rörligt tidvatten; äter i dagsljus.",
+   "tactics": "Sänk en fiddlarkrabba på en liten stark krok rakt ner bredvid pålarna. Känn efter ett svagt tapp och sätt kroken hårt direkt. Att skrapa bort havstulpaner från pålarna lockar fisk.",
+   "eating": "God, milt vitt kött, även om de tjocka fjällen och taggarna gör rengöringen långsam.",
+   "care": "Taggarna på fenorna är vassa. Minimimått och fångstbegränsningar är vanliga.",
+   "baits": [
+    "Fiddlarkrabba",
+    "Sandloppa",
+    "Havstulpan eller ostron",
+    "Levande räka",
+    "Mussla"
+   ],
+   "lures": [
+    "Liten jigg med bete",
+    "Liten krabbfluga",
+    "Liten mjuk krabbaimitation"
+   ],
+   "lookAlikes": {}
+  },
+  "redSnapper": {
+   "name": "Röd snapper",
+   "summary": "En rosenröd revfisk i Mexikanska golfen och sydöstra USA. En värderad matfisk som fångas över rev, vrak och borrplattformar längre ut, oftast under strikt reglerade säsonger.",
+   "identify": "Rosenröd kropp som tonar till rosa på buken, med rött öga och spetsig nos. Enkel ryggfena med taggar framtill. Ungfisk har en mörk fläck överst på sidan under den mjuka ryggfenan.",
+   "where": "Rev, vrak, avsatser, konstgjorda rev och olje- och gasplattformar längre ut, oftast 20 till 100 m. Stor fisk står nära botten; mindre fisk stiger ofta upp över strukturen.",
+   "when": "Leker på sommaren. Kan fångas året runt där det är öppet, men fritidssäsonger är ofta korta. Biter dag och natt; tidvattenrörelse hjälper.",
+   "tactics": "Låt en bottenrigg med circle hooks och skuret bete sjunka över strukturen och vev upp när spöet böjer sig. Är stor fisk skygg, låt ett lätt tyngt bete driva fritt ner längs ett lockspår.",
+   "eating": "Utmärkt fast vitt kött.",
+   "care": "Vanligen korta öppna säsonger och strikta gränser. Circle hooks och ett nedsänkningsredskap hjälper utsläppt fisk att överleva.",
+   "baits": [
+    "Skuren bläckfisk",
+    "Menhaden",
+    "Sardin",
+    "Cigar minnow",
+    "Levande pinfish"
+   ],
+   "lures": [
+    "Vertikaljigg",
+    "Bucktail-jigg",
+    "Slow-pitch-jigg",
+    "Butterfly-jigg"
+   ],
+   "lookAlikes": {}
+  },
+  "kingMackerel": {
+   "name": "Kungsmakrill",
+   "summary": "Ett långt, tandat pelagiskt rovdjur i sydöstra USA och Mexikanska golfen, kallat kingfish. Känd för snabba första utlopp och fångad med trolling och levande bete nära rev och bryggor.",
+   "identify": "Lång, smal silverkropp med olivblå rygg. Sidolinjen dyker kraftigt under den andra ryggfenan. Den främre ryggfenan är enfärgat grå utan svart fläck. Mun full av vassa tänder. Djupt kluven stjärt.",
+   "where": "Rev nära kusten, vrak, avsatser, tidvattenlinjer, inlopp och ändarna av fiskebryggor, oftast i rent, varmt vatten. Följer stim av menhaden och annan betesfisk.",
+   "when": "Vandrar norrut på våren och söderut på hösten, med fisketoppar under dessa vandringar. Leker på sommaren. Föredrar varmt vatten och biter bäst tidigt på morgonen.",
+   "tactics": "Trolla ett levande bete långsamt på en stål-stinger-rigg längs revkanter och tidvattenlinjer. Ställ bromsen lätt och låt första utloppet gå, eftersom hårt tryck drar loss krokarna.",
+   "eating": "Fet, bäst rökt eller grillad färsk. Stor fisk är rik på kvicksilver, så begränsa hur mycket du äter, särskilt om du är gravid.",
+   "care": "Tänder skär lina och fingrar; använd stål och tång. Minimimått och fångstbegränsningar är vanliga.",
+   "baits": [
+    "Levande menhaden",
+    "Blue runner",
+    "Ribbonfish",
+    "Cigar minnow",
+    "Multe"
+   ],
+   "lures": [
+    "Trollingsked",
+    "Dykande plug",
+    "Ballyhoo-rigg med kjol",
+    "Fjäderjigg"
+   ],
+   "lookAlikes": {}
+  },
+  "mahiMahi": {
+   "name": "Guldmakrill",
+   "summary": "En snabbväxande, färgstark havsfisk i varma hav över hela världen, även kallad dolphinfish eller dorado. Fantastisk sportfisk och utmärkt att äta.",
+   "identify": "Lång kropp som smalnar av mot en kluven stjärt, med en ryggfena som löper nästan längs hela ryggen. Levande grön, blå och guld, bleknar efter döden. Vuxna hanar har en brant, kantig panna.",
+   "where": "Utomskärs i varmt blått vatten, längs flytande tånglinjer, drivgods, bojar och temperaturgränser. Stim samlas under allt som flyter.",
+   "when": "Utanför USA:s ostkust och i Mexikanska golfen mest sen vår till sommar; i Medelhavet sen sommar till höst; i Australien främst på sommaren, december till april (södra halvklotet). Äter i dagsljus i varmt vatten.",
+   "tactics": "Trolla små kjoldrag eller riggad ballyhoo längs tånglinjer. Håll den första krokade fisken i vattnet bredvid båten, eftersom resten av stimmet ofta stannar nära; kasta sedan bete eller jiggar till dem.",
+   "eating": "Utmärkt milt kött. Kyl direkt: dåligt kyld fisk kan orsaka scombroidförgiftning.",
+   "care": "Snabbväxande men populär; fångstbegränsningar är vanliga. Fisk som slår omkring på däck kan skada människor, så få dem snabbt under kontroll.",
+   "baits": [
+    "Ballyhoo",
+    "Bläckfisk",
+    "Fiskbitar",
+    "Levande pilchard"
+   ],
+   "lures": [
+    "Trollingdrag med kjol",
+    "Trollingfjäder",
+    "Popper",
+    "Bucktail-jigg",
+    "Betesfiskfluga"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinTuna": {
+   "name": "Gulfenad tonfisk",
+   "summary": "En kraftfull varmvattenstonfisk som fångas utomskärs i Nordamerika och Australien. Eftertraktad för långa, djupa drill och högkvalitativt kött.",
+   "identify": "Torpedformad kropp med mörk metallblå rygg och silvervit buk. Guldgult band längs sidan. Klargula finnar. Vuxna får långa, skäriga gula andra rygg- och analfenor.",
+   "where": "Utomskärs i blått vatten över kanjoner, sockelkanter, undervattensberg och temperaturgränser, ofta under fåglar, vid delfiner, flytande föremål och fiskaggregerande anordningar.",
+   "when": "I Mexikanska golfen ofta året runt; utanför nordöstra USA på sommar och höst; i sydöstra Australien ofta sen höst till vinter (södra halvklotet). Mest aktiv i gryning och skymning.",
+   "tactics": "Trolla kjoldrag kring arbetande fåglar och temperaturgränser. Eller ankra eller driv och mata ett jämnt spår av skurna bitar, och skicka en krokad bit ner längs spåret på ett fluorokarbon-tafs.",
+   "eating": "Utmärkt. Blodavtappa, rensa och lägg på is direkt. Stor tonfisk har måttligt med kvicksilver, så ät den inte varje dag.",
+   "care": "Fångstbegränsningar och minimimått gäller i de flesta vatten. Långa drill tröttar fisken; återuppliva utsläppt fisk genom att hålla den i vattnet medan båten går sakta.",
+   "baits": [
+    "Levande pilchard eller makrill",
+    "Skurna betesbitar",
+    "Bläckfisk",
+    "Flygfisk"
+   ],
+   "lures": [
+    "Trollingdrag med kjol",
+    "Cedar plug",
+    "Stickbait",
+    "Popper",
+    "Metalljigg"
+   ],
+   "lookAlikes": {}
+  },
+  "australasianSnapper": {
+   "name": "Snapper",
+   "summary": "En rosa revfisk i södra Australien och Nya Zeeland, ofta bara kallad snapper. Ett toppmål för båt- och landfiskare och högt värderad till bords.",
+   "identify": "Djupt rosa till kopparfärgad kropp med många små klarblå prickar på den övre halvan, som bleknar med storleken. Stor gammal fisk utvecklar en puckel på pannan och en köttig nos. Kraftiga hörntänder, enkel taggig ryggfena.",
+   "where": "Kustrev, rasbotten och grusfläckar, sandkanter nära rev och stora vikar som Port Phillip, oftast 5 till 80 m. Mindre fisk i flodmynningar och hamnar; stor fisk vid klippväggar och djupt rev.",
+   "when": "Leker mest på våren och sommaren (södra halvklotet) och drar stor fisk in i vikarna. Äter bäst kring gryning, skymning, natt och vid tidvattenbyte, särskilt efter att en blåst har rört upp vattnet.",
+   "tactics": "Ankra uppströms om revet, mata berley och låt en otyngd pilchard driva tillbaka längs spåret. Eller hoppa gummibeten på lätta jigghuvuden över rev och sandkanter och låt dem sjunka långsamt.",
+   "eating": "Utmärkt vitt kött, bäst från medelstor fisk. Blodavtappa och lägg på is.",
+   "care": "Minimimått och fångstbegränsningar gäller och vissa områden stänger fisket under leken. Stor fisk är gamla lekfiskar och överlever utsättning från grunt vatten väl.",
+   "baits": [
+    "Pilchard",
+    "Bläckfisk",
+    "Saltad tonfisk",
+    "Räka",
+    "Fiskfilé",
+    "Krabba"
+   ],
+   "lures": [
+    "Gummi-jerk-shad",
+    "Mikrojigg",
+    "Blade eller vibe",
+    "Slow-pitch-jigg"
+   ],
+   "lookAlikes": {}
+  },
+  "duskyFlathead": {
+   "name": "Dusky flathead",
+   "summary": "Den största flathead, ett bakhållsrovdjur i östra Australiens flodmynningar. En vanlig fångst på gummibeten och bete och högt värderad på tallriken.",
+   "identify": "Lång, tillplattad kropp med brett, platt huvud och ögon överst. Sandbrun till mörkgrå marmorerad, ljus buk. Stor mun med små tänder. Vassa taggar på gällocken och ryggfenan.",
+   "where": "Sand- och lerflator, rännkanter, växtkanter och bäckmynningar i flodmynningar, liggande nedgrävd med bara ögonen synliga. Vänder sig mot strömmen och väntar på att föda sköljs förbi.",
+   "when": "Leker på våren och sommaren nära flodmynningarnas mynning (södra halvklotet). Fisket är bäst från vår till höst; långsammare på vintern. Det fallande tidvattnet från flatorna är ofta mest givande.",
+   "tactics": "Hoppa ett gummibete långsamt längs botten nedför branter medan tidvattnet faller och pausa så att det vilar på sanden. Eller låt en räka eller pilchard driva över flator och rännkanter.",
+   "eating": "Utmärkt vitt kött. Filéa försiktigt kring taggarna.",
+   "care": "Taggarna på gällocket ger smärtsamma skärsår; greppa bakom huvudet eller använd läppgrepp. Stor fisk är lekhonor och många områden skyddar dem med ett maxmått.",
+   "baits": [
+    "Levande eller färsk räka",
+    "Pilchard",
+    "Poddy mullet",
+    "Vitfisk",
+    "Strand- eller blodmask"
+   ],
+   "lures": [
+    "Gummi-paddletail",
+    "Blade eller vibe",
+    "Grundgående hardbody",
+    "Gummi-grub"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinBream": {
+   "name": "Gulfenad braxen",
+   "summary": "En silvrig braxen i östra Australiens flodmynningar och stränder. Vaksam, kämpande och finns vid nästan varje struktur, en hörnpelare i fiske med lätt utrustning och drag.",
+   "identify": "Hög, oval silverkropp med grönaktig till bronsfärgad rygg. Gula buk- och analfenor och en gul ton på nedre stjärten. Liten mun med kraftiga tänder, enkel taggig ryggfena.",
+   "where": "Ostronställningar, klippväggar, mangrovekanter, bryggor, broar, hinder och brännings-stränder, från grunda flator till djupare rännor. Äter ofta tätt mot strukturer.",
+   "when": "Flyttar till flodmynningar och stränder för att leka på vintern (södra halvklotet). Fångas året runt; bäst i svagt ljus, efter regn och vid stigande tidvatten i klart vatten.",
+   "tactics": "Låt en lätt tyngd räka med fin lina sjunka bredvid ostronställningar eller hinder. Kasta små crankbaits tätt mot klippväggar och låt dem studsa över stenarna.",
+   "eating": "God, sött vitt kött, bäst från medelstor fisk. Fjälla och blodavtappa.",
+   "care": "Vassa ryggtaggar. Minimimått och fångstbegränsningar gäller i de flesta delstater.",
+   "baits": [
+    "Räka",
+    "Nipper eller yabby",
+    "Strandmask",
+    "Multeremsa",
+    "Pipi"
+   ],
+   "lures": [
+    "Gummi-grub",
+    "Liten crankbait",
+    "Blade",
+    "Liten yt-walker"
+   ],
+   "lookAlikes": {}
+  },
+  "kingGeorgeWhiting": {
+   "name": "King George whiting",
+   "summary": "En prickig vitling i södra Australiens vikar och växtflator. Värderad som en av landets bäst smakande fiskar och en favorit för fiskare i små båtar.",
+   "identify": "Lång, smal kropp med spetsig nos och liten mun. Gräddvit till silver med rader av bronsbruna prickar och brutna linjer på överkroppen. Två ryggfenor, svagt kluven stjärt.",
+   "where": "Sandfläckar bland sjögräsängar i grunda vikar och golfer som Port Phillip, Western Port och Spencer Gulf, oftast 2 till 10 m. Större fisk över djupare sand och revkanter.",
+   "when": "Bäst fiske på sommaren och hösten i södra Australien (södra halvklotet). Vuxna flyttar till öppen kust för att leka sen höst och vinter. Biter bäst kring tidvattenbyte och i svagt ljus.",
+   "tactics": "Ankra över sandfläckar bredvid sjögräs och mata berley. Använd ett löpande bly och ett långt tafs till en liten långskaftad krok med pipi eller bläckfisk. Vänta på ett jämnt drag i stället för att slå på tapp.",
+   "eating": "Utmärkt delikat vitt kött. Filéa och tillaga enkelt.",
+   "care": "Minimimått och fångstbegränsningar gäller. Hantera små fiskar varsamt och släpp dem snabbt.",
+   "baits": [
+    "Pipi",
+    "Bläckfiskremsa",
+    "Mussla",
+    "Bass yabby",
+    "Pipi-bläckfisk-cocktail"
+   ],
+   "lures": [
+    "Liten gummimask",
+    "Blade med bete",
+    "Liten sked"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowtailKingfish": {
+   "name": "Yellowtail kingfish",
+   "summary": "En kraftfull taggmakrill i tempererade Stillahavsvatten, kallad kingfish i Australien och yellowtail i Kalifornien. Känd för brutala utlopp tillbaka mot rev och kajer på tung utrustning.",
+   "identify": "Lång, muskulös kropp med mörk blågrön rygg och silvervit buk, delad av ett gult till bronsfärgat band från öga till stjärt. Klargul, djupt kluven stjärt. Små fjäll.",
+   "where": "Revpinnaklar, uddar, kajer, farledsmarkeringar, öar och undervattensberg utomskärs, från grunt brusande vatten till 100 m eller mer. Strövar ofta i stim kring betesfisk.",
+   "when": "I Australien främst sen vår till höst (södra halvklotet); i Kalifornien vår till höst. Äter hela dagen, ofta bäst i gryning och vid stark tidvattenström.",
+   "tactics": "Fiska en levande bläckfisk eller makrill med downrigger nära revkanter och bryggpålar. Eller jigga knife jigs snabbt genom stim som ekolodet visar. Lås bromsen och vänd fisken innan den når strukturen.",
+   "eating": "Gott fast kött, bäst från medelstor fisk; mycket stor fisk är grövre. Blodavtappa och lägg på is.",
+   "care": "Minimimått och fångstbegränsningar gäller i de flesta områden. Fisken dyker hårt mot strukturer, så använd stark lina och tafs.",
+   "baits": [
+    "Levande bläckfisk",
+    "Slimy eller blå makrill",
+    "Yellowtail scad",
+    "Sardin",
+    "Näbbgädda"
+   ],
+   "lures": [
+    "Knife jig",
+    "Stickbait",
+    "Popper",
+    "Stort gummibete",
+    "Slow-pitch-jigg"
+   ],
+   "lookAlikes": {}
+  }
+ }
+}

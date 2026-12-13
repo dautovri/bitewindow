@@ -1,0 +1,30 @@
+{
+  "id": "kingGeorgeWhiting",
+  "summary": "A spotted whiting of southern Australian bays and seagrass flats. Prized as one of the best-eating fish in the country and a favourite of small-boat anglers.",
+  "identify": "Long, slim body with a pointed snout and small mouth. Cream to silver with rows of bronze-brown spots and broken lines along the upper body. Two dorsal fins, slightly forked tail.",
+  "lookAlikes": [],
+  "where": "Sand patches among seagrass beds in shallow bays and gulfs, such as Port Phillip, Western Port and Spencer Gulf, usually 2 to 10 m. Larger fish over deeper sand and reef edges.",
+  "when": "Best fishing in summer and autumn in southern Australia (southern hemisphere). Adults move to open coast to spawn in late autumn and winter. Bites best around tide changes and in low light.",
+  "baits": [
+    "Pipi",
+    "Squid strip",
+    "Mussel",
+    "Bass yabby",
+    "Pippi and squid cocktail"
+  ],
+  "lures": [
+    "Small soft plastic worm",
+    "Bait-tipped blade",
+    "Small spoon"
+  ],
+  "tactics": "Anchor over sand patches beside seagrass and berley. Use a running sinker and a long trace to a small long-shank hook with pipi or squid. Wait for a steady pull rather than striking at taps.",
+  "lengthCm": {
+    "typical": [
+      30,
+      45
+    ],
+    "max": 70
+  },
+  "eating": "Excellent delicate white flesh. Fillet and cook simply.",
+  "care": "Size and bag limits apply. Handle small fish gently and return them quickly."
+}

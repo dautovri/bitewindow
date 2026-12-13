@@ -1,0 +1,40 @@
+{
+  "id": "crucianCarp",
+  "summary": "A small, deep-bodied European carp of ponds and lakes. Shy, delicate biters that reward light float tackle.",
+  "identify": "Very deep, rounded body, bronze to golden. No barbels. Long dorsal fin with a convex (outward-curving) edge. Rounded fins and tail. Young fish often show a dark spot at the base of the tail.",
+  "lookAlikes": [
+    {
+      "id": "commonCarp",
+      "tell": "Common carp has four barbels around the mouth and a longer body; crucian has no barbels."
+    },
+    {
+      "id": "commonBream",
+      "tell": "Bream is flatter with a long anal fin and a protruding tube mouth; crucian is rounder with a short anal fin."
+    }
+  ],
+  "where": "Small, still, weedy ponds, old pits and lake margins. Look near lily pads, reed beds and soft silty bottoms, usually in water less than 2 m deep.",
+  "when": "Spawns in late spring to early summer in warm water. Feeds best from late spring to early autumn, most at dawn and dusk. Very quiet in cold water.",
+  "baits": [
+    "Maggots",
+    "Sweetcorn",
+    "Bread punch",
+    "Small pellets",
+    "Worms",
+    "Casters"
+  ],
+  "lures": [
+    "Small nymphs",
+    "Tiny bread flies",
+    "Small maggot flies"
+  ],
+  "tactics": "Use a sensitive float shotted so only a tiny tip shows, light line and a small hook. Fish over a little loose feed close to lilies and strike at the smallest dip or lift.",
+  "lengthCm": {
+    "typical": [
+      15,
+      25
+    ],
+    "max": 64
+  },
+  "eating": "Edible but bony; mostly returned by anglers.",
+  "care": "True crucians are declining in some areas, partly from mixing with goldfish and carp. Many fisheries ask for all to be returned."
+}

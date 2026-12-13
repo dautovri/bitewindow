@@ -1,0 +1,38 @@
+{
+  "id": "flatheadCatfish",
+  "summary": "A large predatory catfish of North American rivers and reservoirs. Eats live fish and is caught mostly at night near heavy cover.",
+  "identify": "Very flat, broad head with a protruding lower jaw. Mottled yellow, olive and brown. Square to slightly notched tail, not forked. Small eyes. Eight barbels around the mouth.",
+  "lookAlikes": [
+    {
+      "id": "channelCatfish",
+      "tell": "Channel cat has a forked tail and an upper jaw that overhangs; flathead has a square tail and longer lower jaw."
+    },
+    {
+      "id": "blueCatfish",
+      "tell": "Blue cat is grey-blue with a forked tail; flathead is mottled yellow-brown with a square tail."
+    }
+  ],
+  "where": "Rivers and reservoirs with logjams, sunken trees, undercut banks, rock piles and deep holes. Rests in heavy cover by day and moves to shallower flats and edges to hunt at night.",
+  "when": "Spawns in early summer in cavities and holes. Best from late spring to early autumn in warm water. Feeds mostly at night; dusk to after midnight is prime.",
+  "baits": [
+    "Live sunfish",
+    "Live bullheads",
+    "Live shad",
+    "Live suckers"
+  ],
+  "lures": [
+    "Large jigs",
+    "Large crankbaits",
+    "Large swimbaits"
+  ],
+  "tactics": "At night, fish a lively bait fish on a heavy rig near logjams or the edge of a deep hole. Use strong line and a big circle hook, and give the fish time to turn the bait.",
+  "lengthCm": {
+    "typical": [
+      50,
+      100
+    ],
+    "max": 155
+  },
+  "eating": "Considered the best tasting large catfish: firm white meat. Release very large breeding fish.",
+  "care": "Rules on using live bait fish vary by area. Sharp fin spines. Invasive in some rivers outside its native range."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "blackSeaBass",
+  "summary": "A stout bottom fish of rocky ground along the US Atlantic coast. Plentiful over wrecks and reefs and one of the best-eating fish in its range.",
+  "identify": "Stout body, dark grey to black with pale centres on the scales giving a netted look. Long spiny dorsal fin with white edging. Tail often has a long ray on top. Breeding males show a blue hump on the head.",
+  "lookAlikes": [],
+  "where": "Rocky bottom, wrecks, reefs, jetties and mussel beds, usually 5 to 40 m. Holds tight to structure, often in groups. Moves offshore to deeper water in winter.",
+  "when": "In the mid-Atlantic and New England it is inshore from late spring to autumn and spawns in late spring and summer. Bites through the day; tide movement helps.",
+  "baits": [
+    "Squid strip",
+    "Clam",
+    "Crab",
+    "Cut fish",
+    "Sandworm"
+  ],
+  "lures": [
+    "Small bucktail jig",
+    "Diamond jig",
+    "Slow-pitch jig",
+    "High-low rig with teaser"
+  ],
+  "tactics": "Fish a high-low bottom rig with squid strips directly over wrecks and reef. Keep the line vertical, lift at the first rattle and reposition often if bites stop.",
+  "lengthCm": {
+    "typical": [
+      25,
+      40
+    ],
+    "max": 65
+  },
+  "eating": "Excellent firm white flesh, good whole or filleted.",
+  "care": "Sharp dorsal spines and gill covers; handle with care. Seasons and minimum sizes are common. Fish from deep water may suffer from pressure changes."
+}

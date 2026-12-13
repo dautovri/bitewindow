@@ -494,10 +494,12 @@ class BiteCoreTest {
         val now = utc(2026, 7, 1, 12)
         val context = SpotContext(52.5, 13.4, WaterType.WARM_FRESHWATER, Species.NORTHERN_PIKE)
         val ranked = Forecaster.speciesNow(context, hoursAt(24.0, now), now, 24.0)
-        assertEquals(8, ranked.size)
-        assertTrue(ranked.all { it.species.habitat == Species.Habitat.FRESH })
+        // Berlin is in Europe: its fresh and sea-run fish, native or introduced, and nothing American only.
+        assertEquals(22, ranked.size)
+        assertTrue(ranked.all { it.species.habitat != Species.Habitat.SALT && it.species.regions.containsKey(FishRegion.EUROPE) })
+        assertFalse(ranked.any { it.species == Species.WALLEYE })
         assertEquals(Species.CRUCIAN_CARP, ranked.first().species)
-        assertEquals(Species.RAINBOW_TROUT, ranked.last().species)
+        assertEquals(Species.BURBOT, ranked.last().species)
         // One-pass re-weighting gives the same index as scoring each species in full.
         for (item in ranked) {
             val c = context.copy(species = item.species, waterTempC = 24.0)
@@ -505,7 +507,7 @@ class BiteCoreTest {
             assertEquals(full, item.index, 1e-9)
         }
         val cold = Forecaster.speciesNow(context, hoursAt(12.0, now), now, 12.0)
-        assertEquals(Species.RAINBOW_TROUT, cold.first().species)
+        assertEquals(Species.ARCTIC_CHAR, cold.first().species)
     }
 
     @Test fun testNoSpeciesRankingWithoutWaterTemp() {
@@ -518,11 +520,28 @@ class BiteCoreTest {
         val now = utc(2026, 7, 1, 12)
         val salt = SpotContext(54.4, 10.2, WaterType.INSHORE_SALT, Species.GENERAL)
         val cold = Forecaster.speciesNow(salt, hoursAt(10.0, now), now, 10.0)
-        assertEquals(7, cold.size)
-        assertTrue(cold.all { it.species.habitat == Species.Habitat.SALT })
+        assertEquals(15, cold.size)
+        assertTrue(cold.all { it.species.habitat != Species.Habitat.FRESH && it.species.regions.containsKey(FishRegion.EUROPE) })
         assertEquals(Species.ATLANTIC_COD, cold.first().species)
         val warm = Forecaster.speciesNow(salt, hoursAt(24.0, now), now, 24.0)
-        assertEquals(Species.RED_DRUM, warm.first().species)
+        assertEquals(Species.GILTHEAD_BREAM, warm.first().species)
+    }
+
+    @Test fun testRankingKeepsToTheSpotsRegion() {
+        val now = utc(2026, 1, 15, 2)
+        val murray = SpotContext(-36.0, 146.9, WaterType.WARM_FRESHWATER, Species.GOLDEN_PERCH)
+        val ranked = Forecaster.speciesNow(murray, hoursAt(24.0, now), now, 24.0)
+        assertTrue(ranked.any { it.species == Species.MURRAY_COD })
+        assertFalse(ranked.any { it.species == Species.ZANDER || it.species == Species.WALLEYE })
+        val japan = SpotContext(35.6, 139.7, WaterType.WARM_FRESHWATER, Species.COMMON_CARP)
+        assertEquals(Species.choices(WaterType.WARM_FRESHWATER).size - 1,
+            Forecaster.speciesNow(japan, hoursAt(20.0, now), now, 20.0).size)
+        assertEquals(Species.GOLDEN_PERCH, Species.defaultSpecies("AU", WaterType.WARM_FRESHWATER))
+        assertEquals(FishRegion.EUROPE, FishRegion.of(52.5, 13.4))
+        assertNull(FishRegion.of(-41.3, 174.8))
+        // Swift and Kotlin declare the same species in the same order.
+        assertEquals(70, Species.entries.size)
+        assertEquals("general", Species.entries[8].raw)
     }
 
     @Test fun testSpeciesChoicesFollowTheWater() {
@@ -554,7 +573,7 @@ class BiteCoreTest {
 
     @Test fun testNamesAndRawValuesMatchSwift() {
         // Not in the Swift suite: the raw values are stored on spots and sent in shared trips.
-        assertEquals(16, Species.entries.size)
+        assertEquals(70, Species.entries.size)
         assertEquals("largemouthBass", Species.entries.first().raw)
         assertEquals(Species.RED_DRUM, Species.fromRaw("redDrum"))
         assertEquals(WaterType.INSHORE_SALT, WaterType.fromRaw("inshoreSalt"))

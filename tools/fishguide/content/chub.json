@@ -1,0 +1,41 @@
+{
+  "id": "chub",
+  "summary": "A bold, hardy river fish of Europe that eats almost anything. Chub can be caught all year and are a classic target on small rivers.",
+  "identify": "Long, round body with a broad head and big mouth. Large scales with dark edges giving a net pattern. Dark grey-green back, brassy sides. Dorsal grey, anal and pelvic fins orange-red. Rounded, convex anal fin.",
+  "lookAlikes": [
+    {
+      "id": "ide",
+      "tell": "Ide have a smaller head, more and smaller scales and a concave anal fin edge; chub have a large head and convex anal fin."
+    },
+    {
+      "id": "asp",
+      "tell": "Asp have a huge mouth reaching below the eye and a protruding lower jaw; chub have a rounder, blunter head."
+    }
+  ],
+  "where": "Rivers and streams, sometimes lakes. Holds under overhanging trees, near snags, undercut banks, rafts of debris and bridge pilings. In summer it sits in faster glides; in winter in slow, deep swims near cover.",
+  "when": "Spawns in late spring on gravel shallows. Feeds all year, including in cold water where few other fish feed. Dusk and overcast days are productive. Rising, coloured water after rain is often excellent.",
+  "baits": [
+    "Bread flake",
+    "Cheese paste",
+    "Lobworm",
+    "Slugs",
+    "Maggots",
+    "Luncheon meat"
+  ],
+  "lures": [
+    "Small crankbait",
+    "Inline spinner",
+    "Surface fly",
+    "Streamer"
+  ],
+  "tactics": "Free-line or touch-leger a big piece of bread or cheese paste close to a snag and hold the rod. In summer, cast a small crankbait or surface fly under overhanging trees.",
+  "lengthCm": {
+    "typical": [
+      30,
+      50
+    ],
+    "max": 80
+  },
+  "eating": "Bony with soft flesh and seldom eaten. Return fish.",
+  "care": "Rivers often have coarse fish closed seasons in spring. Chub are wary, so keep low and quiet near the bank."
+}

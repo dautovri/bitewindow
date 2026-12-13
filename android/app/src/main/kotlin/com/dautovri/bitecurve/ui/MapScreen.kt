@@ -152,7 +152,11 @@ private suspend fun search(context: Context, query: String): List<Place> = withC
 }
 
 /** What is known about the crosshair: a name to suggest, the country, and the water the map shows. */
-private data class Suggestion(val name: String? = null, val regionCode: String? = null, val water: SpotWater = SpotWater())
+private data class Suggestion(
+    val name: String? = null, val regionCode: String? = null, val water: SpotWater = SpotWater(),
+    /** Where the pin is, for the fish list: the same coordinates the spot editor uses later. */
+    val fishRegion: com.dautovri.bitecurve.core.FishRegion? = null,
+)
 
 @Suppress("DEPRECATION")
 private suspend fun lookup(context: Context, latitude: Double, longitude: Double): Suggestion =
@@ -190,7 +194,7 @@ private fun currentLocation(context: Context, onResult: (LatLng?) -> Unit) {
  * "my location" asks for it only when tapped.
  */
 @Composable
-fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (Spot) -> Unit, onPaywall: (PaywallContext) -> Unit, onSettings: () -> Unit) {
+fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (Spot) -> Unit, onPaywall: (PaywallContext) -> Unit, onSettings: () -> Unit, onGuide: (Species) -> Unit = {}) {
     val app = app()
     val context = LocalContext.current
     val colors = Theme.colors
@@ -433,7 +437,7 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (
         Box(Modifier.align(Alignment.BottomCenter).padding(16.dp).widthIn(max = Theme.readableWidth)) {
             val selected = spots.firstOrNull { it.id == selectedSpotId }
             if (selected != null) {
-                SpeciesNowCard(selected, outlooks[selected.id], onEdit = { editingSpotId = selected.id }) { selectedSpotId = null }
+                SpeciesNowCard(selected, outlooks[selected.id], onEdit = { editingSpotId = selected.id }, onGuide = onGuide) { selectedSpotId = null }
             } else {
                 // Out of the way while a spot's card is open, so the map stays visible.
                 Button(
@@ -449,7 +453,8 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (
                             val water = map?.let { waterAt(it, context.resources.displayMetrics.density, at) } ?: SpotWater()
                             lookingUp = true
                             scope.launch {
-                                suggestion = lookup(context, at.latitude, at.longitude).copy(water = water)
+                                suggestion = lookup(context, at.latitude, at.longitude)
+                                    .copy(water = water, fishRegion = com.dautovri.bitecurve.core.FishRegion.of(at.latitude, at.longitude))
                                 lookingUp = false
                                 pending = at
                             }
@@ -566,7 +571,7 @@ private fun AddSpotDialog(suggestion: Suggestion, onDismiss: () -> Unit, onSave:
                 }
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                     Text(stringResource(R.string.target_species), Modifier.weight(1f))
-                    MenuPicker(stringResource(R.string.target_species), species.label(context), Species.choices(water).map { it to it.label(context) }) { species = it }
+                    MenuPicker(stringResource(R.string.target_species), species.label(context), speciesChoices(context, water, suggestion.fishRegion, species)) { species = it }
                 }
             }
         },
@@ -673,7 +678,9 @@ private fun SpotPin(name: String, index: Double?, best: SpeciesOutlook?, catches
                 Modifier.background(colors.bite(shown.index), CircleShape).border(1.dp, Color.White.copy(alpha = 0.8f), CircleShape).padding(start = 4.dp, end = 8.dp, top = 2.dp, bottom = 2.dp),
                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp),
             ) {
-                shown.species.image()?.let { Image(painterResource(it), null, Modifier.size(30.dp, 16.dp), contentScale = ContentScale.Fit) }
+                val pinImage = shown.species.image()
+                if (pinImage != null) Image(painterResource(pinImage), null, Modifier.size(30.dp, 16.dp), contentScale = ContentScale.Fit)
+                else FishIcon(Modifier.size(16.dp), tint = Color.White)
                 Text(shown.species.label(context), style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.Bold, color = Color.White, maxLines = 1)
             }
         }
@@ -682,7 +689,7 @@ private fun SpotPin(name: String, index: Double?, best: SpeciesOutlook?, catches
 
 /** Card for a tapped spot: the fish the water suits right now, with their bite index. */
 @Composable
-private fun SpeciesNowCard(spot: Spot, outlook: SpotOutlook?, onEdit: () -> Unit, onClose: () -> Unit) {
+private fun SpeciesNowCard(spot: Spot, outlook: SpotOutlook?, onEdit: () -> Unit, onGuide: (Species) -> Unit, onClose: () -> Unit) {
     val context = LocalContext.current
     val colors = Theme.colors
     BiteCard(padding = 14.dp) {
@@ -708,11 +715,8 @@ private fun SpeciesNowCard(spot: Spot, outlook: SpotOutlook?, onEdit: () -> Unit
             if (ranked.isNotEmpty()) {
                 Text(stringResource(R.string.best_match_right_now).uppercase(), style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.SemiBold, color = colors.secondaryText)
                 for (item in ranked.take(3)) {
-                    Row(Modifier.semantics(mergeDescendants = true) {}, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                        // A light tile, so dark fish (perch, pike) still read in dark mode.
-                        Box(Modifier.size(72.dp, 44.dp).background(if (colors.isDark) Color(0xFFDCE6EC) else Color(0xFFEEF3F6), RoundedCornerShape(10.dp)).padding(horizontal = 6.dp, vertical = 4.dp), contentAlignment = Alignment.Center) {
-                            item.species.image()?.let { Image(painterResource(it), null, contentScale = ContentScale.Fit) }
-                        }
+                    Row(Modifier.clickable(role = Role.Button, onClickLabel = stringResource(R.string.opens_the_fish_guide)) { onGuide(item.species) }.semantics(mergeDescendants = true) {}, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        SpeciesThumb(item.species)
                         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                             Text(item.species.label(context), style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, color = colors.primaryText)
                             val tint = colors.bite(item.index)

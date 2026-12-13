@@ -1,0 +1,34 @@
+{
+  "id": "burbot",
+  "summary": "The only freshwater member of the cod family. A cold-water, bottom-dwelling fish found in northern lakes and rivers, mostly caught through the ice in winter.",
+  "identify": "Long, eel-like body with mottled yellow-brown and dark markings. One prominent barbel under the chin. Two dorsal fins, the second very long, and a long anal fin. Small scales and slimy skin.",
+  "lookAlikes": [
+    {
+      "id": "welsCatfish",
+      "tell": "Wels catfish have six barbels and a tiny dorsal fin; burbot have one chin barbel and two dorsal fins."
+    }
+  ],
+  "where": "Deep, cold lakes and rivers with rocky or soft bottoms. In winter it moves shallower to spawn over gravel and sand. In summer it goes deep, under rocks and in cold water.",
+  "when": "Spawns in mid winter, often under the ice. Best from late autumn to early spring. Feeds mostly at night, near the bottom. Inactive in warm summer water.",
+  "baits": [
+    "Dead minnow",
+    "Fish strip",
+    "Nightcrawler",
+    "Smelt"
+  ],
+  "lures": [
+    "Glow jig",
+    "Jigging spoon",
+    "Rattle spoon"
+  ],
+  "tactics": "Fish a dead bait or glow jig tipped with fish on the bottom at night, through the ice or from the bank. Set baits over sand or gravel near rocky slopes.",
+  "lengthCm": {
+    "typical": [
+      35,
+      60
+    ],
+    "max": 150
+  },
+  "eating": "Very good firm white flesh. Liver is eaten in some countries. Skin before cooking.",
+  "care": "Extinct in parts of its range, including Britain, and protected in some areas. Check local rules."
+}

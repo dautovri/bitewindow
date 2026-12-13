@@ -1,0 +1,45 @@
+{
+  "id": "brookTrout",
+  "summary": "A small, brightly coloured char native to eastern North America, introduced in parts of Europe. Found in cold, clean streams and ponds and loved for its looks.",
+  "identify": "Dark olive back with pale wavy worm-like markings, light spots and small red spots with blue halos on the flanks. Lower fins have a bright white leading edge followed by black. Tail almost square.",
+  "lookAlikes": [
+    {
+      "id": "brownTrout",
+      "tell": "Brook trout have light spots on a dark body and worm marks on the back; brown trout have dark spots on a light body."
+    },
+    {
+      "id": "lakeTrout",
+      "tell": "Lake trout have a deeply forked tail, no red spots and grey coloring; brook trout have a squarer tail and red spots."
+    },
+    {
+      "id": "arcticChar",
+      "tell": "Arctic char lack the worm marks on the back and dorsal fin that brook trout always show."
+    }
+  ],
+  "where": "Cold headwater streams, spring-fed creeks, beaver ponds and clear lakes. Holds under logs, undercut banks and in plunge pools. Avoids water much above 20 C, so look near springs and inflows in summer.",
+  "when": "Spawns in autumn over gravel, often where groundwater wells up. Feeds well from spring to autumn whenever water stays cool. Low light at dawn and dusk is best on small streams. Through the ice in winter on some lakes.",
+  "baits": [
+    "Earthworm",
+    "Small grub",
+    "Mealworm",
+    "Grasshopper",
+    "Cricket"
+  ],
+  "lures": [
+    "Small inline spinner",
+    "Micro spoon",
+    "Dry fly",
+    "Nymph",
+    "Small streamer"
+  ],
+  "tactics": "Approach small streams low and slow from downstream. Drop a worm or nymph into each pocket and under each log. On ponds, a slow retrieved small streamer or spinner near weed edges works well.",
+  "lengthCm": {
+    "typical": [
+      15,
+      35
+    ],
+    "max": 85
+  },
+  "eating": "Excellent, mild flesh. Fish are small, so keep only a few where legal. Wild fish in small streams are easy to overfish.",
+  "care": "Wild native populations are protected in some areas, while in others it is non-native and harvest is encouraged. Check local rules and seasons."
+}

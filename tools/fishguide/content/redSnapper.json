@@ -1,0 +1,31 @@
+{
+  "id": "redSnapper",
+  "summary": "A rose-red reef fish of the Gulf of Mexico and southeast US. Prized table fish caught over offshore reefs, wrecks and rigs, usually in tightly managed seasons.",
+  "identify": "Rosy red body fading to pink on the belly, with a red eye and pointed snout. Single dorsal fin with spines in front. Young fish have a dark spot on the upper side below the soft dorsal fin.",
+  "lookAlikes": [],
+  "where": "Offshore reefs, wrecks, ledges, artificial reefs and oil and gas platforms, mostly 20 to 100 m. Large fish hold near the bottom; smaller fish often rise above structure.",
+  "when": "Spawns in summer. Can be caught year-round where open, but recreational seasons are often short. Bites day and night; tide movement helps.",
+  "baits": [
+    "Cut squid",
+    "Menhaden",
+    "Sardine",
+    "Cigar minnow",
+    "Live pinfish"
+  ],
+  "lures": [
+    "Vertical jig",
+    "Bucktail jig",
+    "Slow-pitch jig",
+    "Butterfly jig"
+  ],
+  "tactics": "Drop a bottom rig with circle hooks and cut bait over structure; wind up once the rod loads. If big fish are shy, free-line a lightly weighted bait down a chum slick.",
+  "lengthCm": {
+    "typical": [
+      40,
+      70
+    ],
+    "max": 100
+  },
+  "eating": "Excellent, firm white flesh.",
+  "care": "Usually short open seasons and strict limits. Circle hooks and a descending device help released fish survive."
+}

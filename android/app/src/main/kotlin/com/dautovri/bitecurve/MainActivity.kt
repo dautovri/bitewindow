@@ -33,6 +33,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.res.stringResource
@@ -41,6 +43,8 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.dautovri.bitecurve.alerts.BiteAlerts
 import com.dautovri.bitecurve.data.nowSeconds
 import com.dautovri.bitecurve.ui.BiteTheme
+import com.dautovri.bitecurve.core.Species
+import com.dautovri.bitecurve.ui.FishGuideScreen
 import com.dautovri.bitecurve.ui.ForecastScreen
 import com.dautovri.bitecurve.ui.HowItWorksScreen
 import com.dautovri.bitecurve.ui.LogScreen
@@ -91,6 +95,7 @@ private sealed interface Pushed {
     data object Settings : Pushed
     data object Planner : Pushed
     data object HowItWorks : Pushed
+    data class Guide(val species: String?) : Pushed
 }
 
 @Composable
@@ -160,7 +165,10 @@ private fun Root() {
             Pushed.Planner -> PlannerScreen(onBack = { stack.remove(top) }, onOpen = { spot, day -> stack.add(Pushed.Detail(spot.id, day)) }, onPaywall = { paywall = it })
             Pushed.Settings -> SettingsScreen(onBack = { stack.remove(top) }, onPaywall = { paywall = it }, onHowItWorks = { stack.add(Pushed.HowItWorks) })
             Pushed.HowItWorks -> HowItWorksScreen { stack.remove(top) }
-            null -> Scaffold(
+            // The guide is drawn over the tabs below, so the map keeps its open card and position.
+            is Pushed.Guide, null -> Box(
+                Modifier.fillMaxSize().then(if (top != null) Modifier.clearAndSetSemantics {} else Modifier),
+            ) { Scaffold(
                 containerColor = colors.background,
                 bottomBar = {
                     NavigationBar(containerColor = colors.card) {
@@ -190,14 +198,22 @@ private fun Root() {
                             onFirstSpot = { spot -> tab = spotsTab; stack.add(Pushed.Detail(spot.id, null)) },
                             onPaywall = { paywall = it },
                             onSettings = { stack.add(Pushed.Settings) },
+                            onGuide = { stack.add(Pushed.Guide(it.raw)) },
                         )
                         spotsTab -> ForecastScreen(
                             onAddSpot = { tab = mapTab }, onOpen = { stack.add(Pushed.Detail(it.id, null)) },
                             onPlanner = { stack.add(Pushed.Planner) }, onSettings = { stack.add(Pushed.Settings) },
+                            onGuide = { stack.add(Pushed.Guide(null)) },
                         )
-                        else -> LogScreen(onPaywall = { paywall = it }, onSettings = { stack.add(Pushed.Settings) })
+                        else -> LogScreen(onPaywall = { paywall = it }, onSettings = { stack.add(Pushed.Settings) }, onGuide = { stack.add(Pushed.Guide(null)) })
                     }
                 }
+            } }
+        }
+        if (top is Pushed.Guide) {
+            // Takes every touch, so nothing reaches the map underneath.
+            Box(Modifier.fillMaxSize().pointerInput(Unit) { awaitPointerEventScope { while (true) awaitPointerEvent() } }) {
+                FishGuideScreen(Species.fromRaw(top.species)) { stack.remove(top) }
             }
         }
     }

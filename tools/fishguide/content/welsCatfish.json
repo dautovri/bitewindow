@@ -1,0 +1,36 @@
+{
+  "id": "welsCatfish",
+  "summary": "Europe's largest freshwater fish, a huge catfish of big rivers and lakes. Targeted by specialist anglers for its size and power.",
+  "identify": "Long, scaleless body with a broad, flat head and a very wide mouth. Two long barbels on the upper jaw and four short ones under the chin. Tiny dorsal fin and a very long anal fin running to the tail. Mottled dark colour.",
+  "lookAlikes": [
+    {
+      "id": "burbot",
+      "tell": "Burbot have one chin barbel, two dorsal fins and a mottled tan colour; wels have six barbels and a tiny dorsal fin."
+    }
+  ],
+  "where": "Large slow rivers, deep lakes and reservoirs. Lies in deep holes, under undercut banks, near fallen trees and in snaggy areas. Moves to shallower feeding areas at night.",
+  "when": "Spawns in late spring and early summer when water reaches about 20 C. Most active from late spring to autumn in warm water. Feeds mostly at night and in low light. Inactive in cold winter water.",
+  "baits": [
+    "Live fish",
+    "Squid",
+    "Worm bunch",
+    "Leeches",
+    "Halibut pellets"
+  ],
+  "lures": [
+    "Large soft shad",
+    "Large spinnerbait",
+    "Large wobbler",
+    "Lipless crankbait"
+  ],
+  "tactics": "Fish a live or dead bait under a float or on a strong bottom rig near snags at night. From a boat, use a clonk to call fish and present a bait on a vertical rig.",
+  "lengthCm": {
+    "typical": [
+      100,
+      200
+    ],
+    "max": 290
+  },
+  "eating": "Small fish are good eating. Large fish can carry higher contaminant levels, so release them.",
+  "care": "Introduced in some countries and rules restricting moving or keeping it vary. Use strong tackle and handle large fish carefully on a wet mat or in the water."
+}

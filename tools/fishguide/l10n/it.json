@@ -1,0 +1,1797 @@
+{
+ "species": {
+  "largemouthBass": {
+   "name": "Persico trota",
+   "summary": "Il pesce d'acqua dolce più amato dai pescatori sportivi del Nord America, introdotto anche in parte dell'Europa. Attacca gli artificiali con violenza, resta aggrappato alle coperture e combatte bene.",
+   "identify": "Dorso da verde a oliva, ventre chiaro, una striscia scura interrotta lungo il fianco. Bocca grande: la mascella superiore supera il bordo posteriore dell'occhio. Una profonda tacca divide quasi in due la pinna dorsale spinosa e quella molle.",
+   "where": "Laghi caldi pieni di vegetazione, stagni e fiumi lenti. Cercatelo lungo i bordi delle alghe, tra le ninfee, gli alberi caduti, i pontili e i salti di fondale. In acqua bassa in primavera, sui bordi più profondi e all'ombra in piena estate, di nuovo sui bassifondi in autunno.",
+   "when": "Si riproduce in primavera quando l'acqua raggiunge circa 15-20 °C, e sorveglia i nidi in acqua bassa. Più attivo nei mesi caldi; in estate alba, tramonto e giornate coperte sono i momenti migliori. Rallenta sotto i 10 °C circa.",
+   "tactics": "Lanciate un siliconico appesantito o un jig negli spazi tra la vegetazione e lasciatelo cadere, controllando il filo per vedere se tende a muoversi. Con poca luce, recuperate lentamente un artificiale di superficie sopra i prati di alghe, con delle pause.",
+   "eating": "Buona carne bianca e delicata nei pesci più piccoli. Gli esemplari più grandi è meglio rilasciarli. Seguite le avvertenze locali sul mercurio per i pesci di lago.",
+   "care": "In alcune zone la pesca o il prelievo del persico trota sono limitati durante la riproduzione. Dove è stato introdotto, possono valere regole sul trasporto o sul rilascio.",
+   "baits": [
+    "Pesciolini vivi",
+    "Grossi lombrichi",
+    "Gamberi di fiume",
+    "Rane",
+    "Piccoli persici sole"
+   ],
+   "lures": [
+    "Vermi siliconici",
+    "Spinnerbait",
+    "Crankbait",
+    "Rane di superficie",
+    "Jig",
+    "Popper"
+   ],
+   "lookAlikes": {
+    "smallmouthBass": "Il persico trota a bocca piccola è bronzeo con barre verticali e la mascella si ferma sotto l'occhio; quello a bocca grande ha una striscia sul fianco e la mascella oltre l'occhio."
+   }
+  },
+  "walleye": {
+   "name": "Lucioperca americano",
+   "summary": "Un grande persico nordamericano, apprezzato per il sapore. Si nutre soprattutto con poca luce, perciò la pesca serale e notturna rende bene.",
+   "identify": "Corpo lungo e tondeggiante, da oliva a dorato con selle scure. Grandi occhi vitrei che riflettono la luce. Denti affilati. Macchia scura in fondo alla dorsale spinosa e punta bianca sul lobo inferiore della coda.",
+   "where": "Grandi laghi, bacini e fiumi. Scogliere di ghiaia e roccia, punte, bordi di alghe e interruzioni di corrente sotto le dighe. In acqua bassa al tramonto e di notte, più in profondità nei giorni luminosi e in piena estate.",
+   "when": "Si riproduce all'inizio della primavera, subito dopo lo sgelo, su ghiaia e roccia in acque basse o nei fiumi. Meglio in primavera e autunno. Si nutre soprattutto all'alba, al tramonto, di notte e nei giorni ventosi o coperti, quando la luce è scarsa.",
+   "tactics": "Trascinate lentamente sul fondo, sulle punte rocciose, un jig con un pesciolino. La sera pescate a traina o lanciate crankbait a nuoto basso lungo i bordi delle scogliere e le rive battute dal vento.",
+   "eating": "Tra i migliori pesci d'acqua dolce da mangiare: carne soda, bianca e delicata. Controllate le avvertenze locali sul mercurio per i pesci grandi.",
+   "care": "Sono comuni i divieti durante la riproduzione e le misure minime. Attenzione ai denti affilati e agli opercoli quando lo slamate.",
+   "baits": [
+    "Grossi lombrichi",
+    "Pesciolini vivi",
+    "Sanguisughe",
+    "Strisce di pesce"
+   ],
+   "lures": [
+    "Jig e pesciolino",
+    "Jig con siliconico",
+    "Crankbait",
+    "Blade bait",
+    "Montature con spinner"
+   ],
+   "lookAlikes": {
+    "zander": "Il lucioperca è il suo parente europeo: senza punta bianca sul lobo inferiore della coda né macchia scura in fondo alla prima dorsale.",
+    "yellowPerch": "Il persico giallo ha il corpo più alto con barre verticali marcate, bocca piccola e niente denti simili a zanne."
+   }
+  },
+  "northernPike": {
+   "name": "Luccio",
+   "summary": "Un predatore dal corpo allungato diffuso in tutto il nord del Nord America e dell'Europa. Le sue mangiate aggressive e la taglia lo rendono un bersaglio di primo piano per chi pesca con gli artificiali.",
+   "identify": "Corpo lungo con la dorsale molto arretrata. Muso a becco d'anatra pieno di denti affilati. Da verde a oliva con file di macchie chiare a forma di fagiolo. Guancia interamente squamata, opercolo squamato solo nella metà superiore.",
+   "where": "Baie con vegetazione, bordi di canneto, tratti lenti dei fiumi e salti di fondale nei laghi. I lucci piccoli stanno tra le alghe; quelli grandi in estate si spostano in acque più fonde e fresche e pattugliano i bordi vicino ai banchi di pesce foraggio.",
+   "when": "Si riproduce all'inizio della primavera nelle zone allagate basse, subito dopo lo sgelo. Si nutre bene con acqua fresca, quindi primavera, autunno e inverno sono i periodi migliori; in estate pescate presto o in profondità. Attivo tutto il giorno, spesso meglio con poca luce.",
+   "tactics": "Lanciate cucchiaini o jerkbait lungo i bordi delle alghe e sopra le cime sommerse, variando la velocità. In inverno posate un pesce morto sul fondo vicino ai salti. Usate sempre un terminale in acciaio o molto robusto.",
+   "eating": "Carne bianca gustosa ma con molte lische a Y; i lucci piccoli sono i migliori per la tavola. Rilasciate le grandi femmine.",
+   "care": "I divieti primaverili sono comuni, soprattutto in Europa. Usate un terminale in acciaio, pinze lunghe e un grande guadino; slamate in fretta e sostenete il corpo.",
+   "baits": [
+    "Triotto o aringa morti",
+    "Latterino",
+    "Pesci esca vivi",
+    "Sardina"
+   ],
+   "lures": [
+    "Cucchiaini",
+    "Spinnerbait",
+    "Grandi swimbait siliconici",
+    "Jerkbait",
+    "Rotanti",
+    "Streamer da luccio"
+   ],
+   "lookAlikes": {
+    "muskellunge": "Il luccio muschiato ha segni scuri su un corpo chiaro e nessuna squama sulla parte bassa della guancia; il luccio ha macchie chiare su un corpo scuro."
+   }
+  },
+  "rainbowTrout": {
+   "name": "Trota iridea",
+   "summary": "Originaria dell'ovest del Nord America, ampiamente immessa in Europa e Australia. Combatte con forza, salta e prende esche, artificiali e mosche.",
+   "identify": "Corpo affusolato, da argentato a oliva, con una banda rosa o rossa lungo il fianco. Piccole macchie nere su dorso, dorsale e tutta la coda. Piccola pinna adiposa. La bocca arriva fin quasi al bordo posteriore dell'occhio.",
+   "where": "Fiumi freschi, torrenti, laghi e bacini. Nei fiumi, le rapide, le teste delle buche e le linee di corrente. Nei laghi, gli immissari, le punte e le profondità più fresche in estate. I pesci di semina spesso nuotano vicino alla superficie.",
+   "when": "Gli esemplari selvatici si riproducono da fine inverno alla primavera nei torrenti di ghiaia (in Australia circa da giugno a ottobre). Meglio con l'acqua a circa 10-18 °C. Si nutre all'alba, al tramonto e durante le schiuse di insetti; evita l'acqua calda.",
+   "tactics": "Nei fiumi, fate derivare naturalmente una ninfa o un verme nelle rapide e lungo le linee di corrente. Nei laghi, lanciate e recuperate lentamente un piccolo rotante o un ondulante, oppure sospendete un'esca sotto un galleggiante vicino agli immissari.",
+   "eating": "Ottima da mangiare, carne da rosa a bianca. Tenetela al fresco e consumatela fresca. In alcune acque i pesci selvatici si pescano solo con rilascio.",
+   "care": "Divieti stagionali, regole sull'attrezzatura e acque no-kill sono comuni per la trota. Bagnatevi le mani prima di maneggiarla e tenete il pesce in acqua quando lo rilasciate.",
+   "baits": [
+    "Vermi",
+    "Bigattini",
+    "Uova di salmone",
+    "Mais",
+    "Pasta per trote",
+    "Camole della farina"
+   ],
+   "lures": [
+    "Piccoli rotanti",
+    "Cucchiaini",
+    "Ninfe",
+    "Mosche secche",
+    "Woolly bugger",
+    "Piccoli minnow"
+   ],
+   "lookAlikes": {
+    "brownTrout": "La trota fario ha punti rossi o arancio con alone chiaro e pochi punti sulla coda; l'iridea ha una banda rosa e la coda punteggiata.",
+    "cohoSalmon": "Il salmone argentato ha le gengive bianche in una bocca scura e punti solo sul lobo superiore della coda; l'iridea ha la bocca chiara e tutta la coda punteggiata."
+   }
+  },
+  "crucianCarp": {
+   "name": "Carassio",
+   "summary": "Una piccola carpa europea dal corpo alto, di stagni e laghi. Pesce timido dalle abboccate delicate, che premia l'attrezzatura leggera a galleggiante.",
+   "identify": "Corpo molto alto e arrotondato, da bronzeo a dorato. Nessun barbiglio. Lunga pinna dorsale con bordo convesso (curvo verso l'esterno). Pinne e coda arrotondate. I giovani mostrano spesso una macchia scura alla base della coda.",
+   "where": "Piccoli stagni con vegetazione e acqua ferma, vecchie cave e margini di laghi. Cercatelo vicino alle ninfee, ai canneti e sui fondi di limo molle, di solito in meno di 2 m d'acqua.",
+   "when": "Si riproduce da fine primavera a inizio estate in acqua calda. Si nutre meglio da fine primavera a inizio autunno, soprattutto all'alba e al tramonto. Molto quieto con l'acqua fredda.",
+   "tactics": "Usate un galleggiante sensibile piombato in modo che ne spunti solo la punta, filo sottile e un amo piccolo. Pescate su un po' di pastura sciolta vicino alle ninfee e ferrate al minimo affondo o sollevamento.",
+   "eating": "Commestibile ma pieno di lische; i pescatori lo rilasciano per lo più.",
+   "care": "Il vero carassio è in calo in alcune zone, anche per l'incrocio con pesci rossi e carpe. Molti campi di pesca chiedono di rilasciarli tutti.",
+   "baits": [
+    "Bigattini",
+    "Mais dolce",
+    "Pane con il punzone",
+    "Piccoli pellet",
+    "Vermi",
+    "Cagnotti"
+   ],
+   "lures": [
+    "Piccole ninfe",
+    "Minuscole mosche al pane",
+    "Piccole mosche a bigattino"
+   ],
+   "lookAlikes": {
+    "commonCarp": "La carpa comune ha quattro barbigli attorno alla bocca e un corpo più lungo; il carassio non ha barbigli.",
+    "commonBream": "L'abramide è più piatto con una lunga anale e una bocca a tubo protrusile; il carassio è più rotondo con anale corta."
+   }
+  },
+  "commonCarp": {
+   "name": "Carpa comune",
+   "summary": "Un potente e pesante pesce di fondo originario di Europa e Asia, introdotto in Nord America e Australia. Ricercato per la taglia e per i combattimenti lunghi e potenti.",
+   "identify": "Corpo spesso, da bronzeo a dorato, con grandi squame (la carpa a specchi ha grosse squame sparse, la carpa cuoio quasi nessuna). Quattro barbigli alla bocca. Lunga dorsale con un raggio seghettato nella parte anteriore.",
+   "where": "Laghi, stagni, fiumi lenti e canali. Lungo i canneti, le ninfee, gli alberi sporgenti, i banchi di ghiaia e le baie fangose. Margini caldi e bassi in primavera ed estate; zone più profonde in inverno.",
+   "when": "Si riproduce da fine primavera a inizio estate nei bassifondi erbosi quando l'acqua è intorno ai 18 °C. Si nutre soprattutto da primavera ad autunno, spesso all'alba, al tramonto e di notte. Si cattura anche in inverno ma più lentamente.",
+   "tactics": "Pescate con una boilie su capello o del mais con montatura bolt rig su un piccolo letto di pastura e aspettate. In estate, avvicinatevi ai margini e fate galleggiare pane o biscotti per cani ai pesci che mangiano in superficie.",
+   "eating": "Molto consumata in Europa e Asia; in alcune acque può sapere di fango. Usate un materassino imbottito e slamate con cura i pesci che rilasciate.",
+   "care": "In Australia e in parti del Nord America è una specie nociva e spesso non può essere rilasciata viva. Molti campi di pesca europei richiedono di rilasciare tutte le carpe.",
+   "baits": [
+    "Boilie",
+    "Mais dolce",
+    "Pane",
+    "Pellet",
+    "Vermi",
+    "Tiger nut"
+   ],
+   "lures": [
+    "Mosche al pane o ai biscotti",
+    "Piccole ninfe",
+    "Mosche a uovo di carpa"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Il carassio non ha barbigli e ha un corpo più alto e rotondo; la carpa comune ha quattro barbigli.",
+    "tench": "La tinca è verde oliva con squame minuscole, occhi rossi e solo due piccoli barbigli."
+   }
+  },
+  "europeanPerch": {
+   "name": "Persico reale",
+   "summary": "Il persico striato dei laghi e dei fiumi d'Europa, introdotto anche in Australia con il nome di redfin. Audace, facile da catturare e buono da mangiare.",
+   "identify": "Dorso gibboso, corpo verdastro con da cinque a nove barre verticali scure. Due dorsali separate, la prima spinosa con una macchia scura in fondo. Pinne ventrali e anale da arancio a rosse. Squame ruvide.",
+   "where": "Laghi, fiumi lenti, canali e bacini. Intorno ai prati di alghe, ai canneti, ai pontili, agli ormeggi, agli alberi sommersi e ai salti di fondale. I persici piccoli stanno in branco in acque basse; quelli più grossi restano più fondi e vicino alle strutture.",
+   "when": "Si riproduce in primavera, deponendo nastri di uova su alghe e rami. Abbocca tutto l'anno; autunno e inverno danno i pesci più grossi. Più attivo all'alba, al tramonto e nei giorni coperti.",
+   "tactics": "Pescate a drop shot un piccolo siliconico vicino ai pontili, alle barche e ai salti, tenendolo quasi fermo. Oppure pescate un verme a galleggiante vicino alle coperture; i persici spesso stazionano sotto le barche ormeggiate.",
+   "eating": "Ottimi filetti bianchi e sodi. Pinne spinose e squame dure; pelateli o sfilettateli.",
+   "care": "Spine taglienti sulla dorsale e sull'opercolo. In alcune zone dell'Australia il redfin è una specie nociva dichiarata e non va rilasciato vivo né spostato.",
+   "baits": [
+    "Vermi",
+    "Bigattini",
+    "Piccoli pesci vivi",
+    "Gamberetti",
+    "Cagnotti"
+   ],
+   "lures": [
+    "Piccoli rotanti",
+    "Siliconici a drop shot",
+    "Piccoli jig",
+    "Piccoli crankbait",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "yellowPerch": "Il persico giallo è molto simile ma ha le pinne inferiori giallastre; vive in Nord America, non in Europa.",
+    "zander": "Il lucioperca è più snello con occhi vitrei, denti a zanna e marcature sfumate; il persico è gibboso con barre marcate."
+   }
+  },
+  "commonBream": {
+   "name": "Abramide",
+   "summary": "Un pesce europeo di branco dal corpo alto, di laghi, canali e fiumi lenti. Si cattura in gran numero con la feeder e il galleggiante, un classico della pesca in gara.",
+   "identify": "Corpo alto, sottile e appiattito ai lati, bronzeo negli adulti e argentato nei giovani (le blicche). Lunga pinna anale. Testa piccola con una bocca che si estende verso il basso a tubo. Pinne grigio scuro. Molto viscido.",
+   "where": "Grandi laghi, bacini, canali e fiumi lenti e profondi. Si nutre su fango e limo molle in acque aperte, spesso nelle zone centrali più profonde. I branchi si spostano: cercate le bollicine e l'acqua colorata.",
+   "when": "Si riproduce da fine primavera a inizio estate nei bassifondi erbosi. Meglio da fine primavera ad autunno. Si nutre con vigore al tramonto, di notte e nei giorni caldi e coperti con un po' di increspatura.",
+   "tactics": "Pescate a feeder con una gabbietta o una method feeder su un letto di pastura con bigattini e mais, lanciando con precisione sempre nello stesso punto. I branchi mangiano a ondate, perciò rifornite continuamente il posto.",
+   "eating": "Pieno di lische e raramente mangiato nell'Europa occidentale; di solito rilasciato. Tenetelo in una grande nassa solo per poco.",
+   "care": "In alcuni paesi i pesci bianchi di fiume hanno un divieto primaverile. Maneggiatelo con delicatezza; il suo muco spesso protegge la pelle.",
+   "baits": [
+    "Bigattini",
+    "Vermi",
+    "Mais dolce",
+    "Cagnotti",
+    "Pane",
+    "Pellet"
+   ],
+   "lures": [
+    "Piccole ninfe",
+    "Mosche a verme di fango",
+    "Piccole mosche buzzer"
+   ],
+   "lookAlikes": {
+    "roach": "Il rutilo ha l'occhio rosso, un'anale corta e un corpo più tondo; l'abramide ha una lunga anale e un corpo piatto e viscido.",
+    "crucianCarp": "Il carassio ha una lunga dorsale e un'anale corta; l'abramide ha una dorsale corta e una lunga anale."
+   }
+  },
+  "europeanSeaBass": {
+   "name": "Spigola",
+   "summary": "Un predatore argentato e combattivo delle coste europee. Caccia nella risacca, tra gli scogli e negli estuari e prende artificiali ed esche vicino a riva.",
+   "identify": "Corpo argentato affusolato con dorso grigio scuro e ventre bianco. Due dorsali separate, la prima con spine robuste. Spine affilate sull'opercolo. Grandi squame. I giovani possono avere punti neri.",
+   "where": "Spiagge con onde, scogliere, moli, estuari e foci. Caccia nell'acqua bianca, intorno agli scogli e lungo le linee di marea. Per lo più in acque basse vicino a riva nei mesi caldi.",
+   "when": "Sotto costa soprattutto da primavera a fine autunno, con picco in estate e autunno. Si riproduce al largo da inverno a inizio primavera. Meglio con la marea in salita, all'alba, al tramonto e di notte, e nella risacca dopo una mareggiata.",
+   "tactics": "All'alba lanciate un minnow a nuoto basso o un artificiale di superficie su fondo roccioso o nella risacca e recuperate con regolarità. Oppure pescate a fondo con granchio in muta nei canali degli estuari con la marea montante.",
+   "eating": "Ottima da mangiare, carne soda e bianca. Attenzione alle spine quando la maneggiate e la sfilettate.",
+   "care": "Nel Regno Unito e nell'UE sono comuni regole rigide: misure minime, limiti di cattura e periodi di rilascio che cambiano di anno in anno. Le spine di pinne e opercoli tagliano.",
+   "baits": [
+    "Granchio in muta",
+    "Verme di mare",
+    "Cicerello",
+    "Calamaro",
+    "Striscia di sgombro",
+    "Arenicola"
+   ],
+   "lures": [
+    "Artificiali di superficie",
+    "Cicerelli siliconici",
+    "Minnow",
+    "Jig metallici",
+    "Mosche Clouser"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticCod": {
+   "name": "Merluzzo",
+   "summary": "Un grande pesce d'acqua fredda dell'Atlantico del Nord, pescato da barca e da riva. Famoso per la qualità delle sue carni e per la pesca invernale.",
+   "identify": "Corpo massiccio con tre dorsali e due anali. Un solo barbiglio sotto il mento. Mascella superiore più lunga dell'inferiore. Bruno, verde o rossastro con macchie screziate e una linea laterale chiara e curva.",
+   "where": "Fondali rocciosi, relitti, scogliere e banchi di sabbia al largo; anche spiagge ripide, moli e coste rocciose nei mesi freddi. I pesci grossi stanno spesso più in profondità, vicino alle strutture e lungo i fondi di ghiaia o di cozze.",
+   "when": "Da riva la pesca è migliore da tardo autunno a inverno, soprattutto dopo le tempeste e con le maree grandi. In barca la pesca sui relitti funziona per gran parte dell'anno. Si riproduce da fine inverno alla primavera. Si nutre di giorno e di notte.",
+   "tactics": "Da barca, fate lavorare un pirk o uno shad siliconico vicino al fondo sui relitti e sulle scogliere. Da riva, pescate cocktail di arenicola e calamaro con una montatura a puleggia su fondo roccioso dopo un vento da mare.",
+   "eating": "Ottima carne bianca a scaglie. Salassatelo e raffreddatelo subito dopo la cattura. Gli stock sono ridotti in molte zone, perciò prendete solo ciò che vi serve.",
+   "care": "Gli stock di merluzzo sono sotto pressione in molte regioni; misure minime, limiti di cattura e chiusure sono comuni e cambiano spesso.",
+   "baits": [
+    "Arenicola",
+    "Granchio in muta",
+    "Calamaro",
+    "Cozza",
+    "Sgombro",
+    "Cannolicchio"
+   ],
+   "lures": [
+    "Pirk",
+    "Shad siliconici",
+    "Piume o muppet",
+    "Jig metallici"
+   ],
+   "lookAlikes": {
+    "pollack": "Il merluzzo giallo ha la mascella inferiore sporgente, una linea laterale scura e curva e nessun barbiglio sul mento.",
+    "saithe": "Il merluzzo carbonaro ha una linea laterale chiara e dritta, la mascella inferiore un po' più lunga e solo un minuscolo barbiglio, o nessuno.",
+    "whiting": "Il merlano è snello, con una macchia scura alla base della pettorale, e non ha barbiglio o ne ha uno molto piccolo."
+   }
+  },
+  "atlanticMackerel": {
+   "name": "Sgombro",
+   "summary": "Un pesce veloce che vive in branco nell'Atlantico del Nord. Arriva sotto costa in estate e si cattura in gran numero con le piume e piccoli artificiali, per la tavola o come esca.",
+   "identify": "Corpo a siluro. Dorso verde-blu iridescente con barre ondulate scure, ventre bianco argenteo. Due dorsali ben separate e una fila di piccole pinnule verso la coda profondamente forcuta.",
+   "where": "Costa aperta, moli, dighe portuali, scogliere e barche. Insegue i pesci piccoli a mezz'acqua e in superficie. Arriva sotto costa con l'acqua calda e si sposta in acque più profonde per l'inverno.",
+   "when": "Sotto costa soprattutto da fine primavera a inizio autunno nell'Atlantico del Nord. Si riproduce in primavera e a inizio estate. Meglio all'alba, al tramonto e con la marea in entrata, spesso dove gli uccelli tuffatori indicano la presenza di pesci foraggio.",
+   "tactics": "Lanciate una sequenza di piume o un piccolo artificiale metallico da un molo o da una barca, lasciate affondare, poi recuperate veloce con degli strappi. Una volta preso un pesce, il branco di solito è vicino.",
+   "eating": "Ricco, grasso e molto buono fresco. Si guasta in fretta: tenetelo al fresco e mangiatelo o congelatelo lo stesso giorno.",
+   "care": "Prendete solo ciò che userete. Alcune zone hanno limiti di cattura per lo sgombro.",
+   "baits": [
+    "Striscia di sgombro",
+    "Cicerello",
+    "Striscia di pesce sotto galleggiante",
+    "Verme di mare"
+   ],
+   "lures": [
+    "Piume",
+    "Piccoli rotanti metallici",
+    "Sabiki",
+    "Piccoli jig metallici"
+   ],
+   "lookAlikes": {}
+  },
+  "seaTrout": {
+   "name": "Trota di mare",
+   "summary": "La forma marina della trota fario (Salmo trutta, la stessa specie di trota fario). Torna dal mare ai fiumi per riprodursi e si pesca soprattutto di notte.",
+   "identify": "Corpo argentato come un salmone, con punti neri, spesso a forma di X, soprattutto sopra la linea laterale. Peduncolo caudale spesso e coda squadrata. La mascella superiore supera il bordo posteriore dell'occhio. Stessa specie della trota fario.",
+   "where": "Estuari, fiordi, coste riparate e fiumi. Nei fiumi di giorno riposa nelle buche profonde e sotto le coperture, spostandosi di notte verso le code delle buche e i tratti scorrevoli. In mare, vicino ad alghe, scogli e foci.",
+   "when": "Risale i fiumi soprattutto da fine primavera ad autunno, con picco in estate. Si riproduce da tardo autunno a inverno. Nei fiumi si pesca di notte, idealmente dopo il buio nelle calde notti estive. In acqua salata, all'alba e al tramonto.",
+   "tactics": "Di notte, fate spazzare una mosca sommersa in diagonale verso valle nelle code delle buche con una coda di topo a affondamento lento. Negli estuari e sulla costa, lanciate sottili cucchiaini o piccoli minnow su alghe e scogli all'alba.",
+   "eating": "Ottima carne rosa. Molti fiumi incoraggiano a rilasciare i pesci grandi o quelli con la livrea riproduttiva.",
+   "care": "Licenze, stagioni, regole sulle tecniche e rilascio obbligatorio sono comuni. Tenete il pesce bagnato e in acqua quando lo slamate.",
+   "baits": [
+    "Vermi",
+    "Cicerello",
+    "Piccoli pesci",
+    "Gamberetti",
+    "Verme di mare"
+   ],
+   "lures": [
+    "Mosche sommerse",
+    "Mosche tube",
+    "Piccoli rotanti",
+    "Sottili cucchiaini",
+    "Piccoli minnow",
+    "Artificiali di superficie"
+   ],
+   "lookAlikes": {
+    "atlanticSalmon": "Il salmone ha un peduncolo caudale sottile, la coda forcuta e la mascella che termina sotto l'occhio; in quella della trota di mare supera l'occhio.",
+    "brownTrout": "Stessa specie. La trota fario di fiume è dorata con punti rossi; la trota di mare è argentata con punti neri."
+   }
+  },
+  "flounder": {
+   "name": "Passera",
+   "summary": "Un piccolo pesce piatto delle coste europee che risale anche in acqua dolce. Si pesca da spiagge, estuari e fiumi, spesso in inverno.",
+   "identify": "Pesce piatto ovale, occhi di solito sul lato destro. Lato superiore da bruno a verdastro, a volte con macchie arancio opache. Squame ruvide e pungenti lungo la linea laterale e alla base delle pinne. Lato inferiore bianco.",
+   "where": "Estuari fangosi e sabbiosi, porti, fiumi con la marea e spiagge riparate. Risale canali e insenature con la marea montante per nutrirsi sulle secche fangose. Può risalire a lungo i fiumi fino in acqua dolce.",
+   "when": "Meglio negli estuari da fine estate a inverno. Va in mare a riprodursi da fine inverno alla primavera. Si nutre con la marea montante e nella prima parte del riflusso, di giorno e di notte.",
+   "tactics": "Pescate con verme di mare o granchio in muta con una montatura a due ami (paternoster) nei canali degli estuari con la marea montante. Piccole perline luminose sopra l'amo aiutano. Recuperate lentamente ogni pochi minuti per spostare l'esca.",
+   "eating": "Da discreto a buono da mangiare, meglio fresco e di acque pulite. Sfilettatelo o cuocetelo intero.",
+   "care": "In alcune zone valgono misure minime di sbarco.",
+   "baits": [
+    "Verme di mare",
+    "Granchio in muta",
+    "Arenicola",
+    "Cozza",
+    "Gamberetti"
+   ],
+   "lures": [
+    "Cucchiaini da passera con esca",
+    "Piccoli vermi siliconici",
+    "Montature con perline attrattive"
+   ],
+   "lookAlikes": {
+    "plaice": "La platessa ha vivaci macchie arancio, pelle liscia e bozzi ossei dietro gli occhi; la passera è ruvida alla base delle pinne."
+   }
+  },
+  "stripedBass": {
+   "name": "Persico striato",
+   "summary": "Un grande persico striato della costa atlantica degli Stati Uniti che risale i fiumi per riprodursi; immesso anche nei laghi. Un bersaglio di primo piano per il surfcasting e negli estuari.",
+   "identify": "Lungo corpo argentato con sette o otto strisce scure continue sui fianchi. Due dorsali separate, la prima spinosa. Dorso da oliva scuro a blu, ventre bianco. Mascella inferiore leggermente più lunga.",
+   "where": "Spiagge con onde, coste rocciose, moli, bocche di porto, estuari e fiumi con la marea; nei laghi, acque aperte sopra punte e canali. Stazionano sulle rapide, sulle linee di corrente e sui branchi di pesce foraggio. In primavera si spostano a nord, in autunno a sud.",
+   "when": "Si riproduce in primavera nei fiumi. Sulla costa atlantica le migrazioni di primavera e autunno sono i momenti migliori. Si nutre meglio con poca luce, di notte e con le maree in movimento; in estate i pesci spesso scendono in profondità o si nutrono di notte.",
+   "tactics": "All'alba e al tramonto lanciate swimming plug o bucktail nella risacca, sulle rapide e nelle bocche e recuperate con regolarità. Oppure pescate a fondo pezzi di menhaden con un amo circle con la marea calante.",
+   "eating": "Buona carne bianca. I pesci grandi accumulano più contaminanti; seguite le avvertenze dello Stato e rispettate i limiti.",
+   "care": "Finestre di misura, misure minime, stagioni e regole sugli ami circle sono comuni e cambiano spesso. Rilasciate con cura i grandi riproduttori.",
+   "baits": [
+    "Menhaden",
+    "Vongole",
+    "Anguille",
+    "Vermi di sangue",
+    "Vermi di sabbia",
+    "Calamaro"
+   ],
+   "lures": [
+    "Jig bucktail",
+    "Shad siliconici",
+    "Swimming plug",
+    "Pencil di superficie",
+    "Mosche Clouser"
+   ],
+   "lookAlikes": {
+    "whiteBass": "Il bass bianco è più corto e alto con strisce sfumate e interrotte; il persico striato è più lungo con strisce nette e continue."
+   }
+  },
+  "redDrum": {
+   "name": "Ombrina rossa",
+   "summary": "Un'ombrina color rame delle coste atlantica e del Golfo degli Stati Uniti. Si nutre nelle paludi e nelle secche basse, una preferita per la pesca a vista.",
+   "identify": "Corpo lungo, dorso da rame a bronzeo che sfuma nel ventre bianco. Una o più macchie nere vicino alla base della coda. Bocca rivolta verso il basso senza barbigli sul mento. Coda a bordo squadrato.",
+   "where": "Secche basse, bordi di paludi, banchi di ostriche, foci di insenature, pontili e risacca. I pesci piccoli negli estuari e nelle paludi, spesso con la coda fuori dall'acqua in acque basse. I grandi riproduttori restano nella risacca e vicino alle bocche.",
+   "when": "Presente tutto l'anno in gran parte del suo areale. I pesci grandi si riproducono da fine estate ad autunno vicino alle bocche e ai passaggi. Meglio con le maree in movimento; la marea montante spinge i pesci sulle secche. Si nutre di giorno e di notte.",
+   "tactics": "Lanciate a vista un cucchiaino dorato o un siliconico davanti ai pesci che grufolano sulle secche. Nella risacca e nelle bocche pescate a fondo muggine tagliato o granchio con un amo circle.",
+   "eating": "I pesci di media taglia sono molto buoni; i grossi «bull red» sono grossolani e di solito rilasciati.",
+   "care": "Finestre di misura e limiti di cattura sono comuni; i grandi riproduttori di solito vanno rilasciati. Usate ami circle con le esche.",
+   "baits": [
+    "Gamberi",
+    "Pezzi di muggine",
+    "Granchio",
+    "Menhaden",
+    "Pesce a pezzi"
+   ],
+   "lures": [
+    "Cucchiaini dorati",
+    "Paddletail siliconici",
+    "Jig",
+    "Walker di superficie",
+    "Mosche a granchio e gamberetto"
+   ],
+   "lookAlikes": {
+    "spottedSeatrout": "Il cinoscione maculato ha molti piccoli punti su dorso e pinne e due grandi zanne; l'ombrina rossa ha pochi punti vicino alla coda."
+   }
+  },
+  "smallmouthBass": {
+   "name": "Persico trota a bocca piccola",
+   "summary": "Un persico trota combattivo dei laghi e dei fiumi freschi e limpidi del Nord America. Noto per i salti e le potenti fughe con l'attrezzatura leggera.",
+   "identify": "Corpo da bronzeo a bruno con barre verticali o chiazze scure. Occhio rosso in molti esemplari. La mascella superiore termina sotto l'occhio, non oltre. Tacca poco profonda tra la dorsale spinosa e quella molle.",
+   "where": "Laghi rocciosi e di ghiaia e fiumi limpidi con corrente. Punte, massi, secche di ghiaia, cenge e interruzioni di corrente. In primavera sale in acque basse e in estate si porta sulle strutture rocciose più profonde.",
+   "when": "Si riproduce in primavera a circa 15-18 °C su nidi di ghiaia. Attivo da primavera ad autunno, con una buona alimentazione in autunno. Poca luce e giornate ventose aiutano in acqua limpida.",
+   "tactics": "Trascinate lentamente un tube o un montaggio Ned su rocce e ghiaia, imitando un gambero di fiume. Nei fiumi, lanciate un piccolo crankbait attraverso le interruzioni di corrente dietro i massi.",
+   "eating": "Buona carne bianca e soda. Molti pescatori rilasciano il persico trota a bocca piccola, soprattutto gli esemplari grandi.",
+   "care": "Alcune acque limitano il prelievo durante la riproduzione o sono no-kill. Tenete vicino al nido il pesce che lo custodisce quando lo rilasciate.",
+   "baits": [
+    "Gamberi di fiume",
+    "Larve di megalottero",
+    "Pesciolini vivi",
+    "Sanguisughe",
+    "Grossi lombrichi"
+   ],
+   "lures": [
+    "Jig tube",
+    "Montaggi Ned",
+    "Siliconici a drop shot",
+    "Jerkbait",
+    "Crankbait",
+    "Jig di pelo"
+   ],
+   "lookAlikes": {
+    "largemouthBass": "Il persico trota a bocca grande ha una striscia scura sul fianco e la mascella oltre l'occhio; quello a bocca piccola è bronzeo con barre e la mascella termina sotto l'occhio."
+   }
+  },
+  "muskellunge": {
+   "name": "Luccio muschiato",
+   "summary": "Il più grande luccio del Nord America, un trofeo raro e potente. Noto come il pesce dei diecimila lanci.",
+   "identify": "Corpo molto lungo con la dorsale molto arretrata. Mascelle a becco d'anatra con grandi denti. Verde chiaro, argento o bronzo con barre o macchie scure, oppure senza segni. Metà inferiore di guancia e opercolo senza squame.",
+   "where": "Laghi limpidi e grandi fiumi. Bordi di alghe, scogliere rocciose, punte, e acque aperte vicino ai pesci foraggio in estate. I pesci grossi stanno spesso vicino ai bordi di alghe più profondi e ai banchi.",
+   "when": "Si riproduce in primavera, di solito dopo il luccio, in baie poco profonde. Fine estate e autunno sono i periodi migliori, con i pesci più grossi in acqua fredda prima del congelamento. I giorni coperti e il sorgere o il tramonto della luna possono scatenare l'alimentazione.",
+   "tactics": "Lanciate grandi bucktail o jerkbait sopra i bordi delle alghe e chiudete ogni recupero con un otto vicino alla barca. In autunno pescate a traina grandi crankbait lungo i salti di fondale.",
+   "eating": "Commestibile ma quasi sempre rilasciato; cresce lentamente ed è poco numeroso.",
+   "care": "Sono comuni misure minime elevate e il rilascio obbligatorio. Usate attrezzatura pesante, un grande guadino, pinze lunghe e terminali in acciaio; tenete il pesce in acqua.",
+   "baits": [
+    "Grossi sucker vivi",
+    "Grossi shiner vivi",
+    "Grossi pesci esca morti"
+   ],
+   "lures": [
+    "Grandi bucktail rotanti",
+    "Jerkbait",
+    "Glide bait",
+    "Grandi swimbait siliconici",
+    "Artificiali di superficie"
+   ],
+   "lookAlikes": {
+    "northernPike": "Il luccio ha macchie chiare su un corpo scuro e la guancia interamente squamata; il luccio muschiato ha segni scuri su un corpo chiaro."
+   }
+  },
+  "yellowPerch": {
+   "name": "Persico giallo",
+   "summary": "Un piccolo persico nordamericano che vive in branco. Facile da catturare, abbondante e uno dei migliori pesci da padella, soprattutto sotto il ghiaccio.",
+   "identify": "Corpo da giallo a dorato con da sei a otto barre verticali scure. Due dorsali separate, la prima spinosa. Pinne inferiori da giallastre ad arancio. Bocca piccola, nessun dente grande.",
+   "where": "Laghi, stagni, bacini e fiumi lenti. Vicino ai bordi di alghe, ai bassifondi sabbiosi, ai dossi rocciosi e ai fondi molli subito dopo i salti. I branchi scendono in profondità in estate e in inverno.",
+   "when": "Si riproduce all'inizio della primavera, deponendo nastri gelatinosi di uova su alghe e ramaglie. Abbocca tutto l'anno ed è una specie di primo piano per la pesca sul ghiaccio. Si nutre soprattutto di giorno, meglio al mattino e alla sera.",
+   "tactics": "Trovate un branco con l'elettronica e fate lavorare un piccolo cucchiaino o un jig innescato direttamente sul fondo. Quando uno abbocca, restate dove siete. In estate pescate pesciolini a galleggiante lungo i bordi delle alghe.",
+   "eating": "Ottimi filetti bianchi e delicati. Pinne spinose; sfilettate o squamate con attenzione.",
+   "care": "Pinne e opercoli spinosi. Sono comuni i limiti di cattura per i pesci da padella.",
+   "baits": [
+    "Pesciolini vivi",
+    "Vermi",
+    "Camole del miele",
+    "Occhi di persico",
+    "Bigattini"
+   ],
+   "lures": [
+    "Piccoli jig",
+    "Cucchiaini da jigging",
+    "Piccoli rotanti",
+    "Siliconici a drop shot"
+   ],
+   "lookAlikes": {
+    "europeanPerch": "Quasi gemelli; il persico reale ha le pinne inferiori rosso-arancio e vive in Europa e Australia.",
+    "walleye": "I giovani lucioperca americani hanno occhi vitrei, denti affilati e selle, non barre marcate."
+   }
+  },
+  "bluegill": {
+   "name": "Bluegill",
+   "summary": "Un piccolo persico sole presente in quasi ogni stagno e lago nordamericano. Facile da catturare e ottimo per i principianti e i pescatori a mosca.",
+   "identify": "Corpo rotondo e piatto, da oliva a blu-viola con deboli barre verticali. Lembo auricolare nero sull'opercolo e macchia scura in fondo alla dorsale molle. Bocca molto piccola. I maschi in riproduzione hanno il petto arancio.",
+   "where": "Stagni, laghi e fiumi lenti. Vegetazione bassa, pontili, ninfee e alberi caduti. Le colonie riproduttive scavano nidi rotondi su sabbia o ghiaia in acque basse. I pesci più grossi stanno più in profondità in estate.",
+   "when": "Si riproduce da fine primavera all'estate con l'acqua sopra i 20 °C circa, spesso a ondate. Più attivo nei mesi caldi, di giorno. Rallenta con l'acqua fredda ma abbocca anche sotto il ghiaccio.",
+   "tactics": "Sospendete un pezzetto di verme sotto un piccolo galleggiante vicino ai pontili o ai bordi delle alghe. Con la canna da mosca, pescate un piccolo popper o una ninfa con zampe di gomma sopra i nidi.",
+   "eating": "Carne bianca e dolce, buona fritta intera o in piccoli filetti.",
+   "care": "Il prelievo dei pesci da padella è di solito consentito ma spesso limitato. Per mantenere in equilibrio gli stagni dove i pesci restano nani, tenete gli esemplari più piccoli.",
+   "baits": [
+    "Vermi",
+    "Grilli",
+    "Camole del miele",
+    "Camole della farina",
+    "Pane"
+   ],
+   "lures": [
+    "Piccoli jig",
+    "Piccoli popper",
+    "Ninfe",
+    "Piccoli rotanti",
+    "Minuscoli siliconici"
+   ],
+   "lookAlikes": {
+    "blackCrappie": "Il crappie ha puntini neri, una bocca grande e una lunga anale; il bluegill ha una bocca minuscola e il lembo auricolare scuro."
+   }
+  },
+  "blackCrappie": {
+   "name": "Crappie nero",
+   "summary": "Un pesce da padella nordamericano che vive in branco, noto per l'ottimo sapore. Si pesca intorno a ramaglie, pontili e alberi sommersi, e sotto il ghiaccio.",
+   "identify": "Corpo alto, piatto e argenteo con puntini neri irregolari. Bocca grande. Lunghe pinne anale e dorsale quasi della stessa misura, la dorsale con sette o otto spine. La parte posteriore della testa forma una rientranza.",
+   "where": "Laghi limpidi, bacini, stagni e fiumi lenti. Cumuli di ramaglie, alberi in piedi, pontili, piloni di ponti e bordi di alghe. Spesso sospeso in acque aperte sopra i bacini più profondi in estate e in inverno.",
+   "when": "Si riproduce in primavera quando l'acqua raggiunge circa 15-18 °C, in coperture basse. La primavera è il periodo più facile. Si nutre soprattutto all'alba, al tramonto e di notte sotto le luci. Abbocca bene sotto il ghiaccio.",
+   "tactics": "Calate in verticale un piccolo jig o un pesciolino nei cumuli di ramaglie e tra gli alberi, esplorando profondità dopo profondità. In primavera fate galleggiare un jig a bassa profondità lungo le coperture vicino alle zone di riproduzione.",
+   "eating": "Ottima carne bianca, delicata e a scaglie. La bocca sottile si strappa facilmente; portate il pesce a terra con delicatezza.",
+   "care": "Sono comuni limiti di cattura e misure minime per il crappie.",
+   "baits": [
+    "Pesciolini vivi",
+    "Piccoli shiner",
+    "Camole del miele"
+   ],
+   "lures": [
+    "Piccoli jig tube",
+    "Grub a coda ricciolata",
+    "Jig di pelo",
+    "Piccoli cucchiaini",
+    "Piccoli rotanti"
+   ],
+   "lookAlikes": {
+    "bluegill": "Il bluegill ha una bocca minuscola e il lembo auricolare scuro; il crappie è punteggiato con una grande bocca dalle labbra sottili."
+   }
+  },
+  "channelCatfish": {
+   "name": "Pesce gatto punteggiato",
+   "summary": "Il pesce gatto più diffuso del Nord America, in fiumi, laghi e stagni. Buon combattente e buono da mangiare.",
+   "identify": "Corpo liscio senza squame, da grigio a oliva con il ventre chiaro. I giovani e gli esemplari medi hanno macchie scure sparse. Coda profondamente forcuta. Anale arrotondata. Otto barbigli attorno alla bocca.",
+   "where": "Fiumi, bacini, laghi e stagni. Buche, bordi dei canali, rive scavate, accumuli di tronchi e massicciate. Nei fiumi, buche profonde e lato a valle delle interruzioni di corrente.",
+   "when": "Si riproduce da fine primavera a inizio estate in acqua calda, usando cavità. Meglio nei mesi caldi. Si nutre soprattutto al tramonto e di notte e dopo la pioggia che alza e colora l'acqua.",
+   "tactics": "Pescate pesce a pezzi o fegato con una montatura a piombo scorrevole sul fondo delle buche e dei bordi dei canali, di notte. Usate un amo circle e lasciate che la canna si carichi prima di recuperare.",
+   "eating": "Molto buono da mangiare, soprattutto i pesci più piccoli di acque pulite. Spellatelo prima di cuocerlo.",
+   "care": "Le spine taglienti di dorsale e pettorali possono causare ferite dolorose. Tenetelo dietro le pettorali.",
+   "baits": [
+    "Fegato di pollo",
+    "Alosa a pezzi",
+    "Grossi lombrichi",
+    "Esche puzzolenti",
+    "Gamberi",
+    "Pasta"
+   ],
+   "lures": [
+    "Jig con esca",
+    "Piccoli crankbait",
+    "Piccoli cucchiaini"
+   ],
+   "lookAlikes": {
+    "blueCatfish": "Il pesce gatto blu non ha macchie e ha un'anale a bordo dritto; quella del pesce gatto punteggiato è arrotondata.",
+    "flatheadCatfish": "Il pesce gatto testa piatta ha la testa piatta, la mascella inferiore sporgente e la coda squadrata; il punteggiato ha la coda forcuta."
+   }
+  },
+  "blueCatfish": {
+   "name": "Pesce gatto blu",
+   "summary": "Il più grande pesce gatto del Nord America. Vive nei grandi fiumi e nei bacini ed è ricercato per le taglie da trofeo.",
+   "identify": "Corpo massiccio senza squame, da blu ardesia a grigio sopra, bianco sotto, senza macchie scure. Coda profondamente forcuta. Lunga anale a bordo dritto. Otto barbigli attorno alla bocca. Dorso gibboso nei pesci grandi.",
+   "where": "Grandi fiumi, bacini e fiumi con la marea. Canali profondi, cenge, buche di erosione sotto le dighe e linee di corrente. Segue i branchi di alose, spesso in acque aperte.",
+   "when": "Si riproduce da fine primavera a inizio estate, in cavità. Attivo tutto l'anno, con una buona pesca invernale dei pesci grossi. Si nutre di giorno e di notte, spesso meglio nella corrente sotto le dighe.",
+   "tactics": "Ancoratevi a monte di una buca profonda o di una cengia e pescate a fondo alosa fresca a pezzi con un amo circle. In inverno fate derivare lentamente le esche lungo le interruzioni del canale.",
+   "eating": "I pesci più piccoli sono buoni da mangiare. I grossi esemplari vecchi accumulano più contaminanti; seguite le avvertenze locali.",
+   "care": "Spine delle pinne taglienti. Introdotto e invasivo in alcune acque fuori dal suo areale d'origine, dove il prelievo può essere incoraggiato. In certi posti valgono limiti per i trofei.",
+   "baits": [
+    "Alosa a pezzi",
+    "Skipjack a pezzi",
+    "Alosa viva",
+    "Petto di pollo",
+    "Bluegill a pezzi"
+   ],
+   "lures": [
+    "Grossi jig",
+    "Cucchiaini",
+    "Blade bait"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Il pesce gatto punteggiato ha spesso macchie scure e un'anale arrotondata; il blu non ha macchie e ha l'anale dritta.",
+    "flatheadCatfish": "Il testa piatta è screziato giallo-bruno con la coda squadrata; il blu è grigio-azzurro con la coda forcuta."
+   }
+  },
+  "flatheadCatfish": {
+   "name": "Pesce gatto testa piatta",
+   "summary": "Un grande pesce gatto predatore dei fiumi e dei bacini nordamericani. Mangia pesce vivo e si pesca soprattutto di notte vicino a grandi coperture.",
+   "identify": "Testa molto piatta e larga con la mascella inferiore sporgente. Screziato di giallo, oliva e bruno. Coda squadrata o leggermente incavata, non forcuta. Occhi piccoli. Otto barbigli attorno alla bocca.",
+   "where": "Fiumi e bacini con accumuli di tronchi, alberi sommersi, rive scavate, cumuli di sassi e buche profonde. Di giorno riposa nelle grandi coperture e di notte si sposta su secche e bordi più bassi per cacciare.",
+   "when": "Si riproduce a inizio estate in cavità e buche. Meglio da fine primavera a inizio autunno in acqua calda. Si nutre soprattutto di notte; dal tramonto a dopo mezzanotte è il momento migliore.",
+   "tactics": "Di notte pescate un pesce esca vivace con una montatura pesante vicino ai tronchi o al bordo di una buca profonda. Usate filo robusto e un grosso amo circle, e date al pesce il tempo di girare l'esca.",
+   "eating": "Considerato il miglior grosso pesce gatto da mangiare: carne bianca e soda. Rilasciate i grandi riproduttori.",
+   "care": "Le regole sull'uso di pesci esca vivi variano da zona a zona. Spine delle pinne taglienti. Invasivo in alcuni fiumi fuori dal suo areale d'origine.",
+   "baits": [
+    "Persici sole vivi",
+    "Bullhead vivi",
+    "Alose vive",
+    "Sucker vivi"
+   ],
+   "lures": [
+    "Grossi jig",
+    "Grossi crankbait",
+    "Grossi swimbait"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "Il pesce gatto punteggiato ha la coda forcuta e la mascella superiore che sporge; il testa piatta ha la coda squadrata e la mascella inferiore più lunga.",
+    "blueCatfish": "Il pesce gatto blu è grigio-azzurro con la coda forcuta; il testa piatta è screziato giallo-bruno con la coda squadrata."
+   }
+  },
+  "brownTrout": {
+   "name": "Trota fario",
+   "summary": "La forma di fiume e di lago di Salmo trutta, la stessa specie della trota di mare. Una trota diffidente e combattiva, apprezzata da chi pesca a mosca e con gli artificiali in acque fresche e pulite.",
+   "identify": "Dorso da bruno dorato a oliva, fianchi color burro con punti neri e rossi, spesso con alone chiaro. Coda squadrata o leggermente forcuta con pochi punti o nessuno. Pinna adiposa spesso sfumata di arancio. Stessa specie della trota di mare argentata.",
+   "where": "Sta vicino alle coperture: rive scavate, massi, prati di alghe e code delle buche. Nei fiumi cercatela lungo le linee tra acqua veloce e lenta. Nei laghi pattuglia i margini e i salti di fondale, scendendo più in profondità con il caldo estivo.",
+   "when": "Si riproduce in autunno e a inizio inverno su ghiaia pulita. Più attiva con l'acqua a circa 8-16 °C. Meglio in primavera e autunno; in estate pescate all'alba, al tramonto e di notte. Si nutre con vigore durante le schiuse di insetti e quando la pioggia colora l'acqua.",
+   "tactics": "Lanciate controcorrente e lasciate che una ninfa o una mosca secca derivi naturalmente nelle linee di corrente e nelle teste delle buche. In acqua colorata fate spazzare un rotante o uno streamer in diagonale verso valle oltre le coperture, poi recuperate vicino alla riva.",
+   "eating": "Buona da mangiare con carne da rosa a bianca. Tenete solo pesci piccoli dove è consentito e rilasciate le grandi trote selvatiche, che sono i riproduttori.",
+   "care": "Divieti stagionali, misure minime e acque solo a mosca o con rilascio sono comuni. In molte acque servono una licenza e un permesso. Bagnatevi le mani prima di maneggiarla.",
+   "baits": [
+    "Lombrico",
+    "Bigattini",
+    "Larve di tricottero",
+    "Piccolo pesciolino",
+    "Cavalletta"
+   ],
+   "lures": [
+    "Rotante",
+    "Piccolo cucchiaino",
+    "Minnow",
+    "Mosca secca",
+    "Ninfa",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Stessa specie. La trota di mare è argentata con meno punti a forma di X dopo il periodo in mare; la trota fario resta dorata con punti rossi.",
+    "rainbowTrout": "L'iridea ha una banda laterale rosa e molti piccoli punti sulla coda; la fario non ha la banda e la coda quasi senza punti.",
+    "atlanticSalmon": "Il salmone ha la coda forcuta, un peduncolo caudale sottile e la mascella che termina sotto l'occhio; nella trota supera l'occhio."
+   }
+  },
+  "brookTrout": {
+   "name": "Salmerino di fonte",
+   "summary": "Un piccolo salmerino dai colori vivaci, originario del Nord America orientale e introdotto in parte dell'Europa. Vive in torrenti e stagni freddi e puliti ed è amato per la sua bellezza.",
+   "identify": "Dorso oliva scuro con marezzature chiare a vermicelli, punti chiari e piccoli punti rossi con alone blu sui fianchi. Pinne inferiori con bordo anteriore bianco vivo seguito da nero. Coda quasi squadrata.",
+   "where": "Torrenti freddi d'alta quota, ruscelli alimentati da sorgenti, stagni di castori e laghi limpidi. Sta sotto i tronchi, le rive scavate e nelle buche sotto le cascatelle. Evita l'acqua molto oltre i 20 °C, perciò in estate cercatelo vicino a sorgenti e immissari.",
+   "when": "Si riproduce in autunno su ghiaia, spesso dove sale l'acqua di falda. Si nutre bene da primavera ad autunno finché l'acqua resta fresca. La poca luce di alba e tramonto è la migliore sui piccoli torrenti. Sotto il ghiaccio in inverno su alcuni laghi.",
+   "tactics": "Avvicinatevi ai piccoli torrenti bassi e lentamente da valle. Calate un verme o una ninfa in ogni tasca e sotto ogni tronco. Sugli stagni, un piccolo streamer o rotante recuperato lentamente vicino ai bordi delle alghe funziona bene.",
+   "eating": "Ottimo, carne delicata. I pesci sono piccoli, perciò tenetene solo pochi dove è legale. I pesci selvatici dei piccoli torrenti si sovrapescano facilmente.",
+   "care": "Le popolazioni selvatiche native sono protette in alcune zone, mentre altrove la specie non è autoctona e il prelievo è incoraggiato. Controllate le regole e le stagioni locali.",
+   "baits": [
+    "Lombrico",
+    "Piccola larva",
+    "Camola della farina",
+    "Cavalletta",
+    "Grillo"
+   ],
+   "lures": [
+    "Piccolo rotante",
+    "Micro cucchiaino",
+    "Mosca secca",
+    "Ninfa",
+    "Piccolo streamer"
+   ],
+   "lookAlikes": {
+    "brownTrout": "Il salmerino di fonte ha punti chiari su un corpo scuro e vermicelli sul dorso; la trota fario ha punti scuri su un corpo chiaro.",
+    "lakeTrout": "Il salmerino di lago ha la coda profondamente forcuta, nessun punto rosso e una colorazione grigia; quello di fonte ha la coda più squadrata e punti rossi.",
+    "arcticChar": "Il salmerino alpino non ha i vermicelli sul dorso e sulla dorsale che il salmerino di fonte mostra sempre."
+   }
+  },
+  "lakeTrout": {
+   "name": "Salmerino di lago",
+   "summary": "Un grande salmerino longevo dei laghi profondi e freddi del Nord America. Si pesca a traina in estate e sotto il ghiaccio in inverno; cresce lentamente e può raggiungere grandi dimensioni.",
+   "identify": "Corpo da grigio a verde coperto di punti chiari, senza punti rossi o rosa. Coda profondamente forcuta. Testa e bocca grandi con denti affilati. Le pinne inferiori possono avere un sottile bordo bianco.",
+   "where": "Laghi profondi, limpidi e freddi. Vicino alla superficie e alla riva in primavera dopo lo sgelo e di nuovo in autunno. In estate scende in profondità, spesso tra 15 e 40 m, sotto il termoclino vicino a scogliere, dossi e branchi di pesci foraggio.",
+   "when": "Si riproduce in autunno su secche rocciose, spesso di notte. In acqua bassa in primavera e a fine autunno, in profondità per tutta l'estate. Preferisce l'acqua a circa 8-12 °C. Molto popolare sotto il ghiaccio in inverno. In acque profonde la luce conta meno.",
+   "tactics": "Pescate a traina cucchiaini o plug con downrigger o lead core alla profondità in cui l'ecoscandaglio mostra pesci foraggio. Sotto il ghiaccio fate lavorare un tube o un cucchiaino pesante vicino al fondo, poi sollevatelo lentamente per attirare i pesci.",
+   "eating": "Carne ricca e grassa. I pesci grandi accumulano più contaminanti in alcuni laghi: controllate le avvertenze locali e preferite pesci piccoli per la tavola.",
+   "care": "La crescita lenta rende le popolazioni facili da sovrapescare, perciò molte acque hanno limiti e stagioni. Un pesce portato su da acque profonde può richiedere un rilascio attento e rapido.",
+   "baits": [
+    "Latterino morto",
+    "Strisce di coregone",
+    "Carne di sucker",
+    "Pesciolino"
+   ],
+   "lures": [
+    "Jig pesante",
+    "Jig tube",
+    "Cucchiaino da traina",
+    "Cucchiaino flutter",
+    "Grande swimbait"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Il salmerino di fonte ha punti rossi, vermicelli sul dorso e una coda quasi squadrata; quello di lago ha la coda profondamente forcuta.",
+    "arcticChar": "Il salmerino alpino mostra spesso punti rosa o rossi sul ventre e una forcatura meno profonda; nel salmerino di lago tutti i punti sono chiari."
+   }
+  },
+  "chinookSalmon": {
+   "name": "Salmone reale",
+   "summary": "Il più grande dei salmoni del Pacifico, chiamato anche king salmon. Anadromo, con popolazioni d'acqua dolce immesse in alcuni posti come i Grandi Laghi. Ricercato per taglia e potenza.",
+   "identify": "Dorso blu-verde, fianchi argentati, punti neri su dorso e su entrambi i lobi della coda. Gengive nere alla base dei denti. I pesci in riproduzione diventano scuri, rossastri o oliva. Corpo grande e robusto.",
+   "where": "In mare lungo i bordi delle correnti, i promontori e i branchi di pesci foraggio, spesso in profondità. Nei grandi laghi segue l'acqua fredda e i pesci foraggio, in profondità in estate. Nei fiumi sta nelle buche profonde e risale durante la migrazione riproduttiva.",
+   "when": "Le risalite entrano nei fiumi da primavera ad autunno a seconda dello stock e si riproducono da fine estate ad autunno, poi muoiono. I pesci dei laghi si radunano vicino alle foci a fine estate. Meglio all'alba e nei giorni coperti.",
+   "tactics": "Pescate a traina un flasher con un hoochie o un'aringa a pezzi alla profondità in cui l'ecoscandaglio mostra i pesci foraggio. Nei fiumi, fate traina all'indietro con dei plug o fate derivare uova nelle acque profonde dove sosta.",
+   "eating": "Carne ricca ed eccellente. Salassate e mettete subito il pesce in ghiaccio. Alcuni laghi hanno avvertenze di consumo per i pesci grandi.",
+   "care": "Alcune risalite sono minacciate, perciò stagioni, regole di prelievo e limiti agli attrezzi cambiano spesso e possono chiudere con breve preavviso. Controllate le regole in vigore prima di ogni uscita.",
+   "baits": [
+    "Uova di salmone stagionate",
+    "Aringa",
+    "Acciuga",
+    "Strisce di sardina"
+   ],
+   "lures": [
+    "Cucchiaino da traina",
+    "Flasher e hoochie",
+    "Plug",
+    "Grande rotante",
+    "Drift bobber"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Il chinook ha le gengive nere e punti su entrambi i lobi della coda; il coho ha le gengive bianche e punti solo sul lobo superiore.",
+    "rainbowTrout": "Le iridee di mare (steelhead) hanno la bocca bianca, meno raggi nell'anale e una banda rosa; la bocca del chinook è nera all'interno."
+   }
+  },
+  "cohoSalmon": {
+   "name": "Salmone argentato",
+   "summary": "Un salmone del Pacifico chiamato anche coho. Anadromo, con popolazioni immesse nei Grandi Laghi. Noto per i combattimenti aerei e per la facilità con cui prende gli artificiali.",
+   "identify": "Dorso blu metallico, fianchi argentati brillanti, piccoli punti neri sul dorso e solo sul lobo superiore della coda. Gengive bianche alla base dei denti. I maschi in riproduzione diventano rossi con la mascella a uncino.",
+   "where": "Vicino alla superficie sopra le acque profonde in mare, lungo le linee di marea e intorno ai branchi di pesci foraggio. Nei laghi percorre le acque aperte seguendo le interruzioni di temperatura. Nei fiumi sta nelle buche lente, nei rami morti e vicino alle coperture di legno.",
+   "when": "Entra nei fiumi da fine estate a inverno e si riproduce in autunno e a inizio inverno, poi muore. I pesci sono vicino alla superficie la mattina presto. La pioggia che fa salire i fiumi porta spesso pesci freschi.",
+   "tactics": "Pescate a traina veloce vicino alla superficie con cucchiaini o esca dietro un flasher. Nei fiumi, lanciate rotanti o fate muovere a scatti dei jig nelle buche lente e recuperate con regolarità.",
+   "eating": "Molto buono, carne rossa e delicata. Salassate e raffreddate in fretta. Controllate le avvertenze locali sui contaminanti per i pesci dei Grandi Laghi.",
+   "care": "I pesci selvatici e quelli di allevamento possono avere regole diverse, spesso in base al fatto che la pinna adiposa sia stata tagliata. Stagioni e prelievo cambiano di anno in anno.",
+   "baits": [
+    "Uova di salmone stagionate",
+    "Striscia di aringa",
+    "Acciuga",
+    "Gamberetti"
+   ],
+   "lures": [
+    "Rotante",
+    "Cucchiaino",
+    "Flasher e hoochie",
+    "Jig a scatti",
+    "Mosca streamer"
+   ],
+   "lookAlikes": {
+    "chinookSalmon": "Il coho ha le gengive bianche e punti solo sul lobo superiore della coda; il chinook ha le gengive nere e punti su tutta la coda.",
+    "rainbowTrout": "L'iridea ha una banda rosa e punti su tutta la coda; il coho argentato non ha la banda rosa."
+   }
+  },
+  "whiteBass": {
+   "name": "Bass bianco",
+   "summary": "Un piccolo persico temperato che vive in branco nei fiumi e nei bacini del Nord America. Spesso presente in gran numero e catturato in fretta quando i branchi inseguono i pesci foraggio in superficie.",
+   "identify": "Corpo argenteo, alto e appiattito ai lati con sottili strisce orizzontali scure, spesso sfumate o interrotte. Due dorsali quasi separate. Testa piccola con la mascella inferiore leggermente sporgente.",
+   "where": "Acque aperte di bacini e grandi fiumi vicino a punte, secche e bordi di canali. In primavera si raduna sotto le dighe e negli affluenti. In estate segue i branchi di alose e si vede rompere la superficie.",
+   "when": "Si riproduce in primavera negli affluenti e sotto le dighe quando l'acqua raggiunge circa 12-18 °C. Estate e inizio autunno portano l'alimentazione in superficie all'alba e al tramonto. I branchi restano in movimento, perciò osservate uccelli e bollate.",
+   "tactics": "Quando i pesci rompono la superficie, lanciate un piccolo cucchiaino o un jig nella bollata e recuperate veloce. In primavera pescate jig o pesciolini nella corrente sotto le dighe e negli affluenti.",
+   "eating": "Buono da mangiare fresco. Togliete la linea rosso scuro lungo il filetto per un sapore più delicato. Di solito abbondante.",
+   "care": "I limiti sono spesso generosi, ma alcune acque fissano regole dove bass bianco, ibridi e persico striato si mescolano. Le spine della dorsale sono affilate.",
+   "baits": [
+    "Pesciolino vivo",
+    "Alosa",
+    "Piccolo gambero di fiume",
+    "Pesce a pezzi"
+   ],
+   "lures": [
+    "Piccolo cucchiaino",
+    "Rotante",
+    "Grub su testina",
+    "Popper di superficie",
+    "Blade bait"
+   ],
+   "lookAlikes": {
+    "stripedBass": "Il persico striato è più lungo e snello con strisce marcate e continue e due placche di denti sulla lingua; il bass bianco ne ha una sola."
+   }
+  },
+  "zander": {
+   "name": "Lucioperca",
+   "summary": "Un grande predatore europeo imparentato con il persico e il lucioperca americano. Si nutre con poca luce grazie ai grandi occhi ed è ricercato per il combattimento e l'eccellente carne bianca.",
+   "identify": "Corpo lungo e snello, dorso grigio-verde, fianchi argentati con barre verticali più scure. Due dorsali separate, la prima spinosa, con file di punti scuri. Grandi occhi vitrei. Denti a zanna ben visibili.",
+   "where": "Laghi torbidi, fiumi lenti, canali e bacini. Sta vicino alle strutture del fondo: salti, bordi dei canali, piloni di ponti, moli e ostacoli sommersi. Sale in acque più basse con poca luce e acqua colorata.",
+   "when": "Si riproduce in primavera quando l'acqua raggiunge circa 10-14 °C, e i maschi custodiscono i nidi. Meglio da fine estate attraverso autunno e inverno. Si nutre soprattutto al tramonto, all'alba, di notte e nei giorni coperti o in acqua colorata.",
+   "tactics": "Fate rimbalzare uno shad siliconico sul fondo con brevi sollevamenti, restando in contatto durante la caduta. Da barca, fate jigging verticale sui bordi. Pesci morti fermi su montature leggere funzionano al tramonto perché il lucioperca lascia l'esca se sente resistenza.",
+   "eating": "Eccellente carne bianca e soda con poche lische. Prendete solo ciò che vi serve e rilasciate i grandi riproduttori.",
+   "care": "In Europa continentale sono comuni divieti primaverili e misure minime. In alcune parti della Gran Bretagna non è autoctono e le regole sul rilascio o sullo spostamento differiscono. Attenzione ai denti e alle spine della dorsale.",
+   "baits": [
+    "Piccoli pesci morti",
+    "Triotto vivo",
+    "Striscia di pesce",
+    "Grosso lombrico"
+   ],
+   "lures": [
+    "Shad siliconico su testina",
+    "Verme a drop shot",
+    "Crankbait sottile",
+    "Blade bait",
+    "Jig verticale"
+   ],
+   "lookAlikes": {
+    "walleye": "Il lucioperca americano ha una punta bianca sul lobo inferiore della coda e una macchia scura in fondo alla prima dorsale; il lucioperca europeo non ha né l'una né l'altra.",
+    "europeanPerch": "Il persico ha il corpo alto con barre scure marcate, pinne inferiori rosse e nessuna zanna; il lucioperca è snello con grandi canini."
+   }
+  },
+  "tench": {
+   "name": "Tinca",
+   "summary": "Un pesce robusto verde oliva delle acque ferme e lente d'Europa, introdotto anche in Australia. Apprezzato dai pescatori di pesce bianco per il combattimento potente tra le alghe.",
+   "identify": "Corpo spesso con squame minuscole sotto un rivestimento viscido, da verde oliva a dorato. Piccolo occhio rosso-arancio. Un piccolo barbiglio a ogni angolo della bocca. Pinne arrotondate, i maschi hanno ventrali più grandi.",
+   "where": "Laghi con vegetazione, stagni, cave allagate e fiumi lenti con fondo molle. Si nutre vicino a ninfee, canneti e bordi di alghe, di solito sul fondo. Bollicine che salgono in gruppi serrati indicano spesso pesci in alimentazione.",
+   "when": "Si riproduce da fine primavera all'estate quando l'acqua supera circa 18 °C. Pesca migliore da fine primavera a inizio autunno. Si nutre soprattutto all'alba e nelle prime ore di luce. Diventa lenta quando l'acqua si raffredda.",
+   "tactics": "Rastrellate o pasturate un posto vicino alle alghe, poi pescate con galleggiante posato con mais o verme. Anche una method feeder o una feeder a estremità aperta con pastura e bigattini funziona bene su una zona libera.",
+   "eating": "Commestibile ma spesso con sapore di fango e raramente tenuta. La maggior parte dei pescatori rilascia in fretta tutte le tinche.",
+   "care": "Molte acque hanno divieti per i pesci bianchi o regole sul prelievo e lo spostamento dei pesci. Trattate con cura il muco protettivo: mani bagnate e materassino morbido.",
+   "baits": [
+    "Mais dolce",
+    "Bigattini",
+    "Cagnotti",
+    "Verme rosso",
+    "Mollica di pane",
+    "Piccoli pellet"
+   ],
+   "lures": [
+    "Piccola ninfa appesantita",
+    "Mosca a verme di fango",
+    "Piccola mosca buzzer"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Il carassio è alto, bronzeo e senza barbigli; la tinca è verde oliva con squame minuscole, occhi rossi e due barbigli."
+   }
+  },
+  "roach": {
+   "name": "Rutilo",
+   "summary": "Uno dei pesci bianchi più comuni d'Europa. Una specie argentata che vive in branco, si nutre tutto l'anno ed è un pilastro per i pescatori di gara e di piacere.",
+   "identify": "Corpo argenteo con dorso blu-verde, occhio rosso e pinne inferiori da arancio a rosse. L'inizio della dorsale è direttamente sopra la base delle ventrali. Bocca allo stesso livello del muso o leggermente sotto.",
+   "where": "Laghi, canali e fiumi più lenti. In estate sui bordi di alghe e sulla ghiaia, in inverno in acque più profonde e lente come marine, anse e depressioni. Spesso a mezz'acqua in acqua limpida e vicino al fondo con il freddo.",
+   "when": "Si riproduce in primavera tra le alghe quando l'acqua si scalda fino a circa 12 °C. Si nutre tutto l'anno ed è una delle migliori specie invernali. Meglio con poca luce e in acqua leggermente colorata. Le giornate chiare e luminose spingono i pesci più in profondità.",
+   "tactics": "Distribuite un filo costante di bigattini o canapa e pescate sopra un galleggiante leggero, regolando la profondità finché arrivano le abboccate. Nei fiumi, fate scendere uno stick float nel posto alla velocità della corrente.",
+   "eating": "Commestibile ma molto pieno di lische, perciò raramente mangiato. Spesso usato come esca viva o morta dove consentito.",
+   "care": "Su molti fiumi valgono i divieti per i pesci bianchi. Le regole sull'uso del rutilo come esca e sullo spostamento dei pesci tra le acque variano: controllate prima di prenderne.",
+   "baits": [
+    "Bigattini",
+    "Cagnotti",
+    "Canapa",
+    "Pane con il punzone",
+    "Mais dolce",
+    "Verme di fango"
+   ],
+   "lures": [
+    "Piccola ninfa",
+    "Piccola mosca sommersa",
+    "Minuscola mosca secca"
+   ],
+   "lookAlikes": {
+    "rudd": "La scardola ha la bocca all'insù, i fianchi dorati e la dorsale dietro le ventrali; il rutilo ha l'occhio rosso e la dorsale sopra le ventrali.",
+    "commonBream": "L'abramide giovane è più alto e piatto con una lunga anale e pinne spente; il rutilo è più tondo con pinne rosse.",
+    "ide": "L'id ha una testa più piccola con squame più numerose e più fini, l'occhio giallo e l'anale leggermente concava."
+   }
+  },
+  "rudd": {
+   "name": "Scardola",
+   "summary": "Un pesce bianco dorato che si nutre in superficie nelle acque ferme e ricche di vegetazione d'Europa. Le pinne vivaci e la disponibilità a prendere esche vicino alla superficie ne fanno un favorito dell'estate.",
+   "identify": "Corpo alto, da bronzeo a dorato con pinne rosso scarlatto. Bocca all'insù adatta a nutrirsi in superficie. Dorsale nettamente dietro la linea delle ventrali. Carena affilata sul ventre tra ventrali e anale.",
+   "where": "Laghi bassi con vegetazione, stagni, canali di scolo e fiumi lenti. Si nutre vicino alla superficie lungo canneti e ninfee. Col caldo nuota negli strati superiori; col freddo scende vicino al fondo.",
+   "when": "Si riproduce a fine primavera e inizio estate sulle alghe. Meglio da fine primavera a inizio autunno con tempo caldo e calmo. Si nutre di insetti in superficie la sera. Più quieta in inverno del rutilo.",
+   "tactics": "Distribuite pane galleggiante o bigattini vicino ai canneti e pescate con un galleggiante leggero regolato basso, o con un'esca che affonda lentamente. Una piccola mosca secca con una canna da mosca leggera cattura in estate i pesci in crociera.",
+   "eating": "Pieno di lische e raramente mangiato. Rilasciate il pesce con cura.",
+   "care": "I divieti per i pesci bianchi e le regole sullo spostamento dei pesci valgono in molte acque.",
+   "baits": [
+    "Pane galleggiante",
+    "Bigattini",
+    "Cagnotti",
+    "Mais dolce",
+    "Piccoli insetti"
+   ],
+   "lures": [
+    "Piccola mosca secca",
+    "Piccola ninfa",
+    "Piccola mosca sommersa",
+    "Minuscolo rotante"
+   ],
+   "lookAlikes": {
+    "roach": "Il rutilo ha la bocca dritta, l'occhio rosso e la dorsale proprio sopra le ventrali; la scardola ha la bocca all'insù e le pinne più rosse."
+   }
+  },
+  "chub": {
+   "name": "Cavedano",
+   "summary": "Un pesce di fiume audace e robusto d'Europa, che mangia quasi di tutto. Il cavedano si cattura tutto l'anno ed è un bersaglio classico dei piccoli fiumi.",
+   "identify": "Corpo lungo e rotondo con testa larga e bocca grande. Grandi squame con bordi scuri che formano un disegno a rete. Dorso grigio-verde scuro, fianchi ottonati. Dorsale grigia, anale e ventrali rosso-arancio. Anale arrotondata e convessa.",
+   "where": "Fiumi e torrenti, a volte laghi. Sta sotto gli alberi sporgenti, vicino agli ostacoli sommersi, alle rive scavate, agli accumuli di detriti e ai piloni dei ponti. In estate resta nei tratti scorrevoli veloci; in inverno nei posti lenti e profondi vicino alle coperture.",
+   "when": "Si riproduce a fine primavera sulle secche di ghiaia. Si nutre tutto l'anno, anche con acqua fredda quando pochi altri pesci mangiano. Il tramonto e i giorni coperti sono produttivi. L'acqua in crescita e colorata dopo la pioggia è spesso eccellente.",
+   "tactics": "Pescate a filo libero o a fondo un grosso pezzo di pane o di pasta di formaggio vicino a un ostacolo, tenendo la canna in mano. In estate lanciate un piccolo crankbait o una mosca di superficie sotto gli alberi sporgenti.",
+   "eating": "Pieno di lische e con carne molle, raramente mangiato. Rilasciate il pesce.",
+   "care": "I fiumi hanno spesso un divieto primaverile per i pesci bianchi. Il cavedano è diffidente, perciò restate bassi e silenziosi vicino alla riva.",
+   "baits": [
+    "Mollica di pane",
+    "Pasta di formaggio",
+    "Grosso lombrico",
+    "Lumache",
+    "Bigattini",
+    "Carne in scatola"
+   ],
+   "lures": [
+    "Piccolo crankbait",
+    "Rotante",
+    "Mosca di superficie",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "ide": "L'id ha una testa più piccola, squame più numerose e piccole e il bordo dell'anale concavo; il cavedano ha una grossa testa e l'anale convessa.",
+    "asp": "L'aspio ha un'enorme bocca che scende sotto l'occhio e la mascella inferiore sporgente; il cavedano ha la testa più tonda e tozza."
+   }
+  },
+  "barbel": {
+   "name": "Barbo",
+   "summary": "Un potente pesce di fondo dei fiumi d'Europa, fatto per la corrente forte. Famoso per le partenze a tutta forza, è un bersaglio di primo piano per i pescatori di grossi esemplari nei fiumi.",
+   "identify": "Corpo lungo con ventre piatto, dorso e fianchi da bronzei a bruno dorato. Bocca inferiore con labbra spesse e quattro barbigli. Pinne inferiori da corallo ad arancio. Alta dorsale con un raggio anteriore rigido e seghettato.",
+   "where": "Fiumi da veloci a medi con fondo di ghiaia o sassi. Sta sotto i prati di alghe, vicino agli ostacoli, nei canali più profondi e nella linea tra acqua veloce e lenta. Si nutre sul fondo, spesso in forte corrente.",
+   "when": "Si riproduce a fine primavera su secche di ghiaia pulita. Meglio da estate ad autunno. Si nutre soprattutto al tramonto e nell'oscurità. Un periodo mite o acqua in crescita e colorata possono risvegliare i pesci in inverno.",
+   "tactics": "Pasturate un tratto di ghiaia con canapa e pellet, poi pescate con una feeder pesante o un piombo con un pellet montato a capello. Tenete l'attrezzatura salda, perché le abboccate arrivano di solito come uno strappo improvviso.",
+   "eating": "Le uova del barbo sono tossiche e non vanno mai mangiate. Il pesce è pieno di lische ed è quasi sempre rilasciato.",
+   "care": "Rilasciate il barbo dopo una piena ripresa, rivolto controcorrente, perché è stanco dopo un lungo combattimento. I divieti sui fiumi sono comuni.",
+   "baits": [
+    "Pellet di ippoglosso",
+    "Boilie",
+    "Carne in scatola",
+    "Canapa",
+    "Bigattini",
+    "Grosso lombrico"
+   ],
+   "lures": [
+    "Ninfa pesante",
+    "Piccolo jig",
+    "Piccolo siliconico"
+   ],
+   "lookAlikes": {
+    "commonCarp": "La carpa ha il corpo alto con una lunga dorsale lungo tutto il dorso; il barbo è snello con il ventre piatto e una dorsale corta."
+   }
+  },
+  "ide": {
+   "name": "Id",
+   "summary": "Un pesce della famiglia delle carpe che vive in branco nei grandi fiumi e laghi d'Europa. Allevato anche come orfe dorato. Prende esche, artificiali e mosche.",
+   "identify": "Corpo tozzo, da argenteo a ottonato, dorso più scuro. Testa piccola rispetto al cavedano. Pinne da rosate a rossastre. Occhio giallastro. Bordo dell'anale leggermente concavo. Squame più piccole di quelle del cavedano.",
+   "where": "Grandi fiumi di pianura, rami laterali, canali e laghi, anche le acque salmastre del Baltico. Sta vicino alle alghe, ai ponti e ai cambi di profondità, spesso a mezz'acqua. In primavera risale verso la ghiaia.",
+   "when": "Si riproduce presto in primavera su ghiaia o vegetazione allagata, spesso quando l'acqua è ancora fredda. Si nutre da primavera ad autunno, spesso vicino alla superficie su insetti. La sera è di solito il momento migliore.",
+   "tactics": "Pescate con un galleggiante con bigattini o verme sopra pastura sciolta in acqua regolare. In estate lanciate piccoli rotanti o mosche secche ai pesci che salgono vicino alla superficie.",
+   "eating": "Commestibile ma pieno di lische. Di solito rilasciato.",
+   "care": "In molte regioni valgono divieti primaverili. Esistono regole sullo spostamento dei pesci, soprattutto per l'orfe dorato ornamentale in alcuni paesi.",
+   "baits": [
+    "Bigattini",
+    "Cagnotti",
+    "Pane",
+    "Vermi",
+    "Mais dolce"
+   ],
+   "lures": [
+    "Piccolo rotante",
+    "Piccolo cucchiaino",
+    "Ninfa",
+    "Mosca secca"
+   ],
+   "lookAlikes": {
+    "chub": "Il cavedano ha una testa larga, squame più grandi e l'anale convessa; l'id ha una testa più piccola e l'anale leggermente concava.",
+    "roach": "Il rutilo ha l'occhio rosso, un corpo più piccolo e alto e squame più grandi; l'id ha l'occhio giallo e un corpo più lungo."
+   }
+  },
+  "asp": {
+   "name": "Aspio",
+   "summary": "Un predatore veloce della famiglia delle carpe dell'Europa centrale e orientale. Caccia i pesci piccoli in superficie ed è un bersaglio emozionante con gli artificiali nei grandi fiumi.",
+   "identify": "Corpo lungo, affusolato e argenteo con il dorso scuro. Bocca molto grande che scende sotto l'occhio, con la mascella inferiore sporgente che si inserisce in una tacca della superiore. Nessun dente sulle mascelle. Dorsale e coda grigie.",
+   "where": "Grandi fiumi, bacini e laghi con acque aperte. Caccia vicino a sbarramenti, punte di pennelli, foci e interruzioni di corrente. Spesso insegue pesci foraggio in superficie, lasciando schizzi visibili.",
+   "when": "Si riproduce presto in primavera su ghiaia nella corrente. Meglio da fine primavera ad autunno. L'alimentazione in superficie è più forte all'alba, al tramonto e nelle calde giornate estive. Più quieto in inverno, si nutre più in profondità.",
+   "tactics": "Osservate gli attacchi in superficie, poi lanciate molto oltre con un artificiale sottile e pesante e recuperate veloce. Vicino agli sbarramenti, lanciate attraverso la corrente e recuperate in fretta vicino alla superficie.",
+   "eating": "Commestibile ma con molte lische sottili. Per lo più rilasciato.",
+   "care": "Protetto o soggetto a divieti in parti del suo areale. Controllate le regole locali.",
+   "baits": [
+    "Piccoli pesci esca",
+    "Alborella",
+    "Grossi insetti"
+   ],
+   "lures": [
+    "Jig da lancio",
+    "Cucchiaino sottile",
+    "Stickbait di superficie",
+    "Pencil popper",
+    "Piccolo minnow",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "chub": "Il cavedano ha la testa tonda e tozza e una bocca più piccola; l'aspio ha una bocca lunga e larga e la mascella inferiore sporgente.",
+    "ide": "L'id ha una bocca piccola e un corpo più alto; l'aspio è snello con una bocca che arriva fino all'occhio."
+   }
+  },
+  "welsCatfish": {
+   "name": "Siluro",
+   "summary": "Il più grande pesce d'acqua dolce d'Europa, un enorme pesce gatto dei grandi fiumi e laghi. Ricercato da pescatori specializzati per taglia e potenza.",
+   "identify": "Corpo lungo senza squame con una testa larga e piatta e una bocca molto ampia. Due lunghi barbigli sulla mascella superiore e quattro corti sotto il mento. Dorsale minuscola e anale molto lunga che arriva fino alla coda. Colore scuro screziato.",
+   "where": "Grandi fiumi lenti, laghi profondi e bacini. Sta nelle buche profonde, sotto le rive scavate, vicino agli alberi caduti e nelle zone con ostacoli sommersi. Di notte si sposta verso zone di alimentazione più basse.",
+   "when": "Si riproduce a fine primavera e inizio estate quando l'acqua raggiunge circa 20 °C. Più attivo da fine primavera ad autunno in acqua calda. Si nutre soprattutto di notte e con poca luce. Inattivo nell'acqua fredda invernale.",
+   "tactics": "Pescate un'esca viva o morta sotto un galleggiante o su una montatura robusta a fondo vicino agli ostacoli, di notte. Da barca, usate un clonk per richiamare i pesci e presentate l'esca su una montatura verticale.",
+   "eating": "I pesci piccoli sono buoni da mangiare. Quelli grandi possono avere livelli più alti di contaminanti, perciò rilasciateli.",
+   "care": "Introdotto in alcuni paesi, e le regole che limitano lo spostamento o il prelievo variano. Usate attrezzatura robusta e maneggiate i pesci grandi con cura su un materassino bagnato o in acqua.",
+   "baits": [
+    "Pesce vivo",
+    "Calamaro",
+    "Mazzo di vermi",
+    "Sanguisughe",
+    "Pellet di ippoglosso"
+   ],
+   "lures": [
+    "Grande shad siliconico",
+    "Grande spinnerbait",
+    "Grande wobbler",
+    "Crankbait senza paletta"
+   ],
+   "lookAlikes": {
+    "burbot": "La bottatrice ha un barbiglio sul mento, due dorsali e un colore fulvo screziato; il siluro ha sei barbigli e una dorsale minuscola."
+   }
+  },
+  "grayling": {
+   "name": "Temolo",
+   "summary": "Un pesce slanciato e argenteo dei fiumi freddi e puliti d'Europa, con una grande pinna dorsale a vela. Apprezzato dai pescatori a mosca, soprattutto in autunno e inverno.",
+   "identify": "Corpo grigio argenteo con punti neri sparsi. Dorsale molto grande con segni rossi e viola, più grande nei maschi. Bocca piccola, pupille a forma di pera. Ha una piccola pinna adiposa come la trota.",
+   "where": "Fiumi freschi da veloci a medi con fondo di ghiaia. Sta in branco nei tratti scorrevoli, nelle correnti più profonde e nelle code delle buche, di solito vicino al fondo. L'acqua pulita e ben ossigenata è essenziale.",
+   "when": "Si riproduce in primavera su ghiaia. Meglio da fine estate a inverno, quando il temolo si nutre bene con acqua fredda. Il mezzogiorno è spesso il momento migliore in inverno. Molto sensibile all'acqua calda e all'inquinamento.",
+   "tactics": "Pescate piccole ninfe appesantite vicino al fondo con filo corto, alla ceca o all'europea, nelle correnti e nei tratti scorrevoli. Funziona anche far scendere bigattini con uno stick float.",
+   "eating": "Carne delicata che si dice sappia di timo. Meglio fresco, ma molti pescatori rilasciano tutti i temoli.",
+   "care": "Protetto o solo con rilascio in molti fiumi. Maneggiatelo con delicatezza e rilasciatelo in fretta, perché il temolo è sensibile allo stress.",
+   "baits": [
+    "Bigattini",
+    "Verme rosso",
+    "Larve di tricottero",
+    "Mais dolce"
+   ],
+   "lures": [
+    "Piccola ninfa",
+    "Mosca secca",
+    "Montatura per nymph all'europea",
+    "Piccolo rotante"
+   ],
+   "lookAlikes": {
+    "brownTrout": "La trota fario ha punti rossi e una piccola dorsale; il temolo ha un'alta dorsale a vela e una bocca piccola."
+   }
+  },
+  "atlanticSalmon": {
+   "name": "Salmone atlantico",
+   "summary": "Il salmone dell'Atlantico del Nord, nato nei fiumi e maturo in mare prima di tornare a riprodursi. Un bersaglio tradizionale della pesca a mosca in Europa e nel nord-est del Nord America.",
+   "identify": "Corpo argenteo con dorso scuro e piccoli punti neri a X, pochi sotto la linea laterale. Peduncolo caudale sottile e coda leggermente forcuta. La mascella superiore termina sotto l'occhio. I maschi in riproduzione diventano bronzei e rossi con la mascella a uncino.",
+   "where": "Fiumi lungo la strada verso le zone di riproduzione. Sta nelle buche e nei tratti scorrevoli, alle code delle buche, a monte e a valle delle rapide e vicino ai massi. Si sposta con l'acqua in crescita e riposa nelle buche più profonde quando i fiumi sono bassi.",
+   "when": "Risale i fiumi da primavera ad autunno a seconda del fiume e si riproduce a tardo autunno e inverno. I pesci freschi dopo la pioggia e con acqua in crescita hanno più probabilità di prendere. Poca luce e acqua fresca aiutano.",
+   "tactics": "Fate spazzare una mosca sommersa o una tube in diagonale verso valle nella buca, lasciandola venire giù lentamente. Fate un passo dopo ogni lancio per coprire tutta l'acqua. Lo spinning funziona dove è consentito.",
+   "eating": "Carne eccellente, ma i salmoni selvatici sono per lo più rilasciati. Il salmone d'allevamento è quello che di solito si compra.",
+   "care": "Gli stock selvatici sono in declino in molte regioni, e il rilascio obbligatorio, le regole solo mosca e le stagioni sono comuni. Molte acque richiedono una licenza e un permesso di tratto.",
+   "baits": [
+    "Gambero",
+    "Gamberetto",
+    "Verme"
+   ],
+   "lures": [
+    "Mosca sommersa",
+    "Mosca tube",
+    "Cucchiaino",
+    "Rotante",
+    "Plug"
+   ],
+   "lookAlikes": {
+    "seaTrout": "La trota di mare ha la coda squadrata, un peduncolo più spesso e la mascella che supera l'occhio; il salmone ha la coda forcuta e un peduncolo sottile.",
+    "brownTrout": "La trota fario è bruno dorata con punti rossi e molti punti sotto la linea laterale; il salmone è argenteo con pochi."
+   }
+  },
+  "arcticChar": {
+   "name": "Salmerino alpino",
+   "summary": "Un salmerino d'acqua fredda dei laghi e dei fiumi del Nord, il pesce d'acqua dolce più settentrionale. Esistono forme stanziali e di mare. Colorato, soprattutto in riproduzione.",
+   "identify": "Corpo slanciato, dorso scuro, fianchi da argentati ad arancio con punti rosa pallido, rossi o crema. Ventre da arancio a rosso nei pesci in riproduzione. Pinne inferiori con bordo anteriore bianco. Coda leggermente forcuta.",
+   "where": "Laghi profondi, freddi e limpidi, spesso in acque profonde in estate; anche torrenti di montagna, fiumi del Nord e coste. In acqua bassa vicino allo sgelo e in autunno sulla ghiaia. Le forme di mare si radunano vicino alle foci.",
+   "when": "Si riproduce in autunno su fondi di ghiaia o roccia in laghi e fiumi. Meglio a inizio estate vicino a riva e sotto il ghiaccio in inverno. La poca luce è la migliore nei laghi limpidi.",
+   "tactics": "Sotto il ghiaccio, fate lavorare vicino al fondo un piccolo cucchiaino o un jig con una larva. In acque aperte, pescate a traina o lanciate piccoli cucchiaini a inizio estate lungo le rive e gli immissari.",
+   "eating": "Ottima carne rosa. Tenetene solo pochi dove consentito.",
+   "care": "Le popolazioni isolate sono vulnerabili e protette in alcune zone. Stagioni e limiti variano molto. Un pesce portato su da acque profonde va rilasciato in fretta.",
+   "baits": [
+    "Verme",
+    "Larva",
+    "Striscia di piccolo pesce",
+    "Gamberetti"
+   ],
+   "lures": [
+    "Piccolo cucchiaino",
+    "Piccolo jig",
+    "Rotante",
+    "Ninfa",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "brookTrout": "Il salmerino di fonte ha i vermicelli sul dorso e sulla dorsale; il salmerino alpino non ha questi segni.",
+    "lakeTrout": "Il salmerino di lago ha la coda profondamente forcuta e solo punti chiari; l'alpino ha una forcatura meno profonda e punti rossi o rosa.",
+    "brownTrout": "La trota fario ha punti neri; il salmerino alpino ha solo punti chiari, nessuno nero."
+   }
+  },
+  "burbot": {
+   "name": "Bottatrice",
+   "summary": "L'unico membro d'acqua dolce della famiglia dei merluzzi. Un pesce di fondo d'acqua fredda dei laghi e dei fiumi del Nord, catturato soprattutto sotto il ghiaccio in inverno.",
+   "identify": "Corpo lungo, simile a un'anguilla, con segni fulvi e scuri screziati. Un barbiglio ben visibile sotto il mento. Due dorsali, la seconda molto lunga, e una lunga anale. Squame piccole e pelle viscida.",
+   "where": "Laghi e fiumi profondi e freddi con fondo roccioso o molle. In inverno si sposta in acque più basse per riprodursi su ghiaia e sabbia. In estate scende in profondità, sotto le rocce e nell'acqua fredda.",
+   "when": "Si riproduce in pieno inverno, spesso sotto il ghiaccio. Meglio da fine autunno a inizio primavera. Si nutre soprattutto di notte, vicino al fondo. Inattiva nell'acqua calda estiva.",
+   "tactics": "Pescate un pesce morto o un jig fluorescente innescato con pesce sul fondo di notte, sotto il ghiaccio o da riva. Posate le esche su sabbia o ghiaia vicino ai pendii rocciosi.",
+   "eating": "Carne bianca molto buona e soda. In alcuni paesi si mangia il fegato. Spellatela prima di cuocerla.",
+   "care": "Estinta in parti del suo areale, tra cui la Gran Bretagna, e protetta in alcune zone. Controllate le regole locali.",
+   "baits": [
+    "Pesciolino morto",
+    "Striscia di pesce",
+    "Grosso lombrico",
+    "Latterino"
+   ],
+   "lures": [
+    "Jig fluorescente",
+    "Cucchiaino da jigging",
+    "Cucchiaino con sonaglio"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Il siluro ha sei barbigli e una dorsale minuscola; la bottatrice ha un barbiglio sul mento e due dorsali."
+   }
+  },
+  "murrayCod": {
+   "name": "Merluzzo di Murray",
+   "summary": "Il più grande pesce d'acqua dolce dell'Australia, originario del bacino del Murray-Darling. Un predatore potente e longevo e un bersaglio iconico per chi pesca con gli artificiali.",
+   "identify": "Corpo spesso, screziato da verde a verde-giallo con punti più scuri e ventre crema. Testa grande e larga con bocca ampia. Coda e pinne arrotondate. Pinne spesso con bordi bianchi.",
+   "where": "Fiumi, billabong e invasi del bacino del Murray-Darling. Sta vicino agli ostacoli sommersi come alberi caduti, barre rocciose e rive scavate. Spesso in buche più profonde, in agguato dalle coperture.",
+   "when": "Si riproduce da primavera a inizio estate (emisfero australe, circa da ottobre a dicembre). Pesca migliore da fine estate a inizio inverno. Attivo all'alba, al tramonto e di notte e durante le piene.",
+   "tactics": "Lanciate spinnerbait o crankbait profondi stretti contro gli ostacoli e recuperate vicino alla struttura. Gli artificiali di superficie di notte sopra gli ostacoli possono scatenare pesci grossi.",
+   "eating": "Buono da mangiare ma i pesci grossi è meglio rilasciarli, perché sono ottimi riproduttori.",
+   "care": "In gran parte del suo areale valgono un divieto primaverile e finestre di misura. I pesci nativi sono gestiti con attenzione. Maneggiate con cura i pesci grandi.",
+   "baits": [
+    "Yabbie",
+    "Gamberetti",
+    "Larve di bardi",
+    "Vermi"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Crankbait profondo",
+    "Artificiale di superficie",
+    "Grande swimbait",
+    "Chatterbait"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenPerch": {
+   "name": "Perca dorata",
+   "summary": "Un pesce d'acqua dolce nativo dell'Australia, noto anche come yellowbelly o callop. Presente in fiumi e laghi dell'interno e immesso negli invasi.",
+   "identify": "Corpo alto e compresso, dorso da verde oliva a bronzeo con ventre giallo. Testa piccola con profilo della fronte concavo. Coda arrotondata. Parte anteriore della dorsale spinosa.",
+   "where": "Fiumi, laghi e invasi dell'interno del bacino del Murray-Darling e oltre. Sta vicino agli ostacoli, alle barre rocciose e al legno negli invasi. Si muove lungo le rive e in acque basse quando fa caldo.",
+   "when": "Si riproduce in primavera e in estate (emisfero australe) dopo le piene. Meglio da primavera ad autunno in acqua più calda. Si nutre di giorno e di notte, soprattutto dopo la pioggia.",
+   "tactics": "Lanciate piccoli crankbait o spinnerbait vicino al legno e recuperate lentamente. Negli invasi pescate a traina piccoli diving lungo i bordi del legno sommerso.",
+   "eating": "Buona carne bianca e soda. Tenete solo pesci di misura legale.",
+   "care": "In molte zone valgono misure minime e limiti di cattura. Gli invasi con semine possono avere regole proprie.",
+   "baits": [
+    "Yabbie",
+    "Gamberetti",
+    "Vermi",
+    "Larve di bardi"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Piccolo crankbait",
+    "Siliconico",
+    "Crankbait senza paletta"
+   ],
+   "lookAlikes": {
+    "australianBass": "Il bass australiano è più snello, argento-bronzeo con profilo della testa dritto; la perca dorata ha la fronte concava e il ventre giallo."
+   }
+  },
+  "australianBass": {
+   "name": "Bass australiano",
+   "summary": "Un pesce nativo dell'Australia dei fiumi e degli estuari della costa orientale, spesso chiamato semplicemente bass. Noto per i combattimenti potenti e per la facilità con cui prende artificiali e mosche.",
+   "identify": "Corpo da argento-bronzeo a bruno scuro, alto e compresso. Occhi grandi e fronte dritta. Due dorsali unite alla base, la prima spinosa. Coda forcuta.",
+   "where": "Fiumi costieri, estuari e invasi dell'Australia orientale. Sta vicino agli ostacoli sommersi, alle rive scavate e agli alberi sporgenti. In inverno si sposta verso gli estuari per riprodursi.",
+   "when": "Si riproduce in inverno negli estuari (emisfero australe, circa da giugno ad agosto). Meglio da primavera ad autunno in fiumi e invasi. Tramonto e alba sono i momenti più produttivi.",
+   "tactics": "Lanciate artificiali di superficie vicino agli alberi sporgenti al tramonto. Negli invasi pescate crankbait profondi o siliconici intorno al legno e alle punte.",
+   "eating": "Commestibile ma per lo più rilasciato. Migliore per lo sport che per la tavola.",
+   "care": "In alcune zone valgono chiusure stagionali negli estuari durante la riproduzione invernale. Rilasciate i pesci con cura.",
+   "baits": [
+    "Gamberetti",
+    "Grilli",
+    "Vermi",
+    "Piccoli pesci"
+   ],
+   "lures": [
+    "Artificiale di superficie",
+    "Spinnerbait",
+    "Piccolo crankbait",
+    "Siliconico",
+    "Mosca"
+   ],
+   "lookAlikes": {
+    "goldenPerch": "La perca dorata ha la fronte concava e il ventre giallo; il bass australiano ha la fronte dritta e il corpo argento-bronzeo."
+   }
+  },
+  "barramundi": {
+   "name": "Barramundi",
+   "summary": "Un grande e potente predatore dei fiumi e degli estuari dell'Australia settentrionale. Noto per i combattimenti con salti e per la grande qualità a tavola.",
+   "identify": "Corpo allungato e argenteo con dorso scuro. Bocca grande che supera l'occhio. Due dorsali, la prima spinosa. Coda arrotondata. Profilo della testa concavo. Occhi rosso-arancio luminosi con certe luci.",
+   "where": "Fiumi tropicali, estuari, mangrovie e acque costiere dell'Australia settentrionale. Sta vicino agli ostacoli sommersi, alle barre rocciose, alle foci di insenature, ai canali di scolo e agli sbocchi delle pianure alluvionali. Risale i fiumi durante le piene della stagione umida.",
+   "when": "Si riproduce negli estuari e alle foci intorno alla stagione umida (emisfero australe, circa da ottobre a febbraio). Meglio prima dell'inizio delle piogge e durante il deflusso dopo. Si nutre con vigore con le maree, all'alba e al tramonto.",
+   "tactics": "Lanciate minnow rigidi o siliconici negli ostacoli e nei canali con la marea calante. Pescate a traina diving profondi lungo le barre rocciose e i bordi degli ostacoli nei fiumi.",
+   "eating": "Eccellente carne bianca. Tenete solo pesci di misura legale e rilasciate le grandi femmine riproduttrici.",
+   "care": "In parti dell'Australia settentrionale valgono chiusure intorno alla riproduzione, oltre a misure minime e limiti di cattura. Gli opercoli sono taglienti: maneggiate con cura.",
+   "baits": [
+    "Muggine vivo",
+    "Gamberi vivi",
+    "Cherabin",
+    "Striscia di pesce"
+   ],
+   "lures": [
+    "Minnow rigido",
+    "Siliconico a coda a paletta",
+    "Walker di superficie",
+    "Mosca",
+    "Artificiale vibrante"
+   ],
+   "lookAlikes": {}
+  },
+  "pollack": {
+   "name": "Merluzzo giallo",
+   "summary": "Un membro da bronzeo a oliva della famiglia dei merluzzi presente su fondali rocciosi e relitti dell'Atlantico orientale. I pescatori apprezzano la sua prima potente immersione con attrezzatura leggera da spinning.",
+   "identify": "Corpo affusolato, dorso da oliva a bronzeo, ventre chiaro. Tre dorsali, due anali. La mascella inferiore sporge nettamente oltre la superiore e non c'è barbiglio sul mento. Linea laterale scura che sale in curva sopra la pettorale.",
+   "where": "Foreste di alghe, promontori rocciosi, scogliere e dighe portuali da riva; pesci più grossi su relitti e pinnacoli al largo. Sta vicino alle strutture e sale da esse per nutrirsi, soprattutto nella corrente di marea.",
+   "when": "Sotto costa da fine primavera ad autunno, con pesci più grossi sui relitti in inverno e a inizio primavera quando si riproducono. Meglio all'alba, al tramonto e fino al buio dagli scogli; il sole forte di mezzogiorno spinge i pesci più in profondità.",
+   "tactics": "Dagli scogli, lanciate un siliconico antialga e recuperate lentamente sopra le alghe al tramonto. Sui relitti, calate uno shad fino al fondo e recuperate con regolarità; alla mangiata continuate a recuperare e impedite al pesce di rituffarsi nelle coperture.",
+   "eating": "Buon pesce bianco, un po' più tenero del merluzzo. Salassatelo e raffreddatelo in fretta e mangiatelo fresco.",
+   "care": "Gli stock locali sono ridotti in alcuni posti e le misure minime sono comuni. I pesci dei relitti profondi spesso non si possono rilasciare con successo, perciò prendete solo ciò che vi serve.",
+   "baits": [
+    "Cicerello vivo o morto",
+    "Verme di mare",
+    "Striscia di sgombro",
+    "Gambero",
+    "Busbana viva o piccolo pesce"
+   ],
+   "lures": [
+    "Cicerello siliconico",
+    "Shad siliconico antialga",
+    "Jig metallico",
+    "Plug a nuoto poco profondo",
+    "Stickbait affondante"
+   ],
+   "lookAlikes": {
+    "saithe": "La linea laterale scura del merluzzo giallo si curva sopra la pettorale; il carbonaro ha una linea chiara e dritta e il dorso più scuro e verde.",
+    "whiting": "Il merlano ha una macchia scura alla base della pettorale e la mascella superiore che sporge sull'inferiore; nel merluzzo giallo è la mascella inferiore a sporgere."
+   }
+  },
+  "saithe": {
+   "name": "Merluzzo carbonaro",
+   "summary": "Un cugino scuro e veloce del merluzzo dell'Atlantico del Nord, chiamato coley nel Regno Unito e pollock in Nord America. I branchi attaccano artificiali ed esche con forza sui relitti e sulle coste rocciose del Nord.",
+   "identify": "Corpo a siluro, dorso da verde scuro a quasi nero, fianchi grigio argento, ventre chiaro. Tre dorsali. Linea laterale chiara e dritta. Mascella inferiore leggermente più lunga della superiore, barbiglio sul mento minuscolo o assente. Coda leggermente forcuta.",
+   "where": "I giovani intorno a porti, moli e coste rocciose; gli adulti su relitti, scogliere e cenge ripide al largo, spesso a mezz'acqua più che sul fondo. Comune lungo Norvegia, Scozia, Islanda e Nuova Inghilterra.",
+   "when": "Si riproduce in acque profonde da fine inverno a inizio primavera. La pesca sotto costa è migliore da estate ad autunno; i branchi si nutrono per tutto il giorno e, vicino a riva, l'attività raggiunge il picco all'alba, al tramonto e con la corrente di marea.",
+   "tactics": "Sui relitti o sulle cenge, calate un pirk o uno shad fino al fondo e recuperate veloce nella colonna d'acqua, perché il carbonaro sta spesso ben sopra la struttura. Dalle coste del Nord, lanciate jig metallici nella corrente al tramonto.",
+   "eating": "Buono da mangiare, con carne leggermente grigia che diventa bianca alla cottura. Salassatelo e raffreddatelo in fretta; ottimo per polpette di pesce e filetti fritti.",
+   "care": "Misure e regole di cattura variano a seconda del paese e della zona, perciò controllate prima di tenere i pesci.",
+   "baits": [
+    "Striscia di sgombro",
+    "Aringa",
+    "Cicerello",
+    "Calamaro",
+    "Verme di mare"
+   ],
+   "lures": [
+    "Pirk",
+    "Shad siliconico",
+    "Piume o montature a gamberetto",
+    "Jig metallico",
+    "Cucchiaino"
+   ],
+   "lookAlikes": {
+    "pollack": "Il carbonaro ha una linea laterale chiara e dritta; nel merluzzo giallo la linea scura si curva sopra la pettorale e il dorso è bronzeo.",
+    "atlanticCod": "Il merluzzo è screziato con un netto barbiglio sul mento e una linea laterale chiara e arcuata; il carbonaro è uniforme e scuro con un barbiglio minuscolo o nessuno."
+   }
+  },
+  "plaice": {
+   "name": "Platessa",
+   "summary": "Un pesce piatto destro dei fondali di sabbia e ghiaia d'Europa, facile da riconoscere dalle macchie arancio. Popolare tra i pescatori da barca e da spiaggia per la qualità a tavola.",
+   "identify": "Corpo piatto e ovale che giace sul lato sinistro con entrambi gli occhi a destra. Lato superiore bruno con vivaci macchie da arancio a rosse, lato inferiore bianco. Pelle liscia, una fila di 4-7 bozzi ossei dietro gli occhi, bocca piccola.",
+   "where": "Sabbia, ghiaia fine e banchi di cozze dalle baie basse fino a circa 50 m. Spesso lungo i banchi e le ondulazioni di sabbia dove la marea porta il cibo, e intorno ai banchi di molluschi in primavera.",
+   "when": "Si riproduce al largo in inverno e a inizio primavera. Si sposta sotto costa per nutrirsi da primavera ad autunno, spesso magra dopo la riproduzione e nella migliore condizione da metà estate. Si nutre soprattutto di giorno con la marea in movimento.",
+   "tactics": "Andate alla deriva o ancoratevi sulla sabbia con un lungo terminale, aggiungendo perline colorate o un cucchiaino sopra un amo innescato. Lasciate che il piombo rimbalzi lentamente sul fondo e date alle abboccate il tempo di arrivare prima di sollevare.",
+   "eating": "Ottima carne bianca e dolce. Mangiatela fresca; sfilettate entrambi i lati o cuocetela intera con la lisca.",
+   "care": "In molte zone valgono misure minime di sbarco. Rilasciate in fretta i pesci piccoli e bagnatevi le mani prima di maneggiarli.",
+   "baits": [
+    "Verme di mare",
+    "Arenicola",
+    "Granchio in muta",
+    "Cozza",
+    "Cannolicchio",
+    "Striscia di calamaro"
+   ],
+   "lures": [
+    "Cucchiaino da pesce piatto davanti all'esca",
+    "Perline colorate e paillettes",
+    "Piccolo rotante con esca"
+   ],
+   "lookAlikes": {
+    "flounder": "La passera ha la pelle ruvida e pungente alla base delle pinne e lungo la linea laterale e macchie spente; la platessa è liscia con vivaci macchie arancio."
+   }
+  },
+  "giltheadBream": {
+   "name": "Orata",
+   "summary": "Un'orata dal corpo alto del Mediterraneo e dell'Atlantico orientale, che oggi risale verso nord fino alla Gran Bretagna. Combatte con forza ed è uno dei pesci più apprezzati a tavola.",
+   "identify": "Corpo alto e ovale grigio argenteo con una banda dorata tra gli occhi e una macchia scura in cima all'opercolo. Sottili linee scure sui fianchi. Testa ripida, mascelle forti con denti a molare, un'unica dorsale spinosa.",
+   "where": "Estuari, lagune, porti e baie riparate su sabbia, fango e rocce coperte di cozze, di solito a 1-30 m. Ama l'acqua calda e bassa; nei periodi freddi si sposta in acque più profonde.",
+   "when": "Nel Mediterraneo si riproduce in acque più profonde da fine autunno all'inverno. La pesca migliore va da fine primavera ad autunno quando l'acqua è calda, con picchi all'alba, al tramonto e con la marea in salita sui banchi di molluschi.",
+   "tactics": "Posate un'esca di granchio o di cozza su un amo robusto a gambo corto sui banchi di cozze e aspettate; il pesce spesso mastica l'esca prima di prenderla con decisione. Ferrate solo quando la canna si piega con costanza.",
+   "eating": "Eccellente carne bianca e soda, spesso grigliata o al forno intera. Squamatela bene.",
+   "care": "Le mascelle forti possono schiacciare ami leggeri e esche di molluschi. In molti paesi valgono misure minime; rilasciate i pesci grandi quando potete.",
+   "baits": [
+    "Granchio duro o in muta",
+    "Cozza",
+    "Cannolicchio",
+    "Verme di mare",
+    "Gamberetto o gambero"
+   ],
+   "lures": [
+    "Piccola imitazione siliconica di granchio",
+    "Piccolo siliconico a gamberetto",
+    "Testina leggera con grub"
+   ],
+   "lookAlikes": {}
+  },
+  "garfish": {
+   "name": "Aguglia",
+   "summary": "Un pesce di superficie sottile e dal becco che arriva sotto costa in estate, spesso con gli sgombri. Salta e cammina sulla coda con attrezzatura leggera ed è una cattura comune da moli e scogli.",
+   "identify": "Corpo molto lungo e sottile con un lungo becco di mascelle strette con piccoli denti affilati. Dorso verde-blu, fianchi e ventre argentei brillanti. Dorsale e anale molto arretrate vicino alla coda forcuta. Le lische sono verdi.",
+   "where": "Vicino alla superficie lungo coste rocciose, moli, imboccature dei porti e spiagge aperte, e intorno alle alghe galleggianti. Segue i branchi di pesci piccoli in acque limpide su scogliere e sabbia.",
+   "when": "Nel Nord Europa l'aguglia arriva sotto costa a fine primavera, si riproduce sulle alghe a inizio estate e resta fino all'autunno. Si nutre di giorno vicino alla superficie ed è più attiva con acqua calda, calma e limpida.",
+   "tactics": "Pescate a galleggiante una sottile striscia di sgombro a 1-2 m sotto la superficie e lasciate che il galleggiante parta prima di ferrare, perché il becco osseo è difficile da agganciare. Funziona bene anche lo spinning leggero con piccoli cucchiaini.",
+   "eating": "Buona da mangiare. Le lische verdi sono innocue e devono il colore a un pigmento naturale.",
+   "care": "I piccoli denti del becco possono pizzicare le dita. Slamate in fretta e rilasciate con delicatezza.",
+   "baits": [
+    "Sottile striscia di sgombro",
+    "Cicerello",
+    "Striscia di piccolo pesce",
+    "Verme di mare"
+   ],
+   "lures": [
+    "Piccolo rotante",
+    "Sottile cucchiaino metallico",
+    "Piccolo artificiale di superficie",
+    "Mosca streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "ballanWrasse": {
+   "name": "Tordo ballan",
+   "summary": "Il più grande tordo comune delle coste rocciose d'Europa. Dalle labbra spesse e potente, si rituffa dritto nelle alghe quando è allamato, il che lo rende un favorito per la pesca leggera con artificiali e a galleggiante.",
+   "identify": "Corpo spesso e alto con grandi squame e grosse labbra gommose. Il colore varia: verde, bruno o rossastro, screziato di punti chiari. Lunga dorsale unica con spine affilate nella parte anteriore. Coda arrotondata.",
+   "where": "Scogliere rocciose, foreste di alghe, canaloni e dighe portuali, dalla riva fino a circa 20 m. Resta attaccato a roccia e alghe, spesso a pochi metri da una copertura.",
+   "when": "Più attivo da fine primavera ad autunno quando l'acqua si scalda; in inverno scende in profondità. Costruisce nidi di alghe e si riproduce a fine primavera e inizio estate. Si nutre solo di giorno e di notte riposa tra le rocce.",
+   "tactics": "Pescate un'esca di granchio o di verme vicino alle rocce sotto un galleggiante o con un piombo leggero, oppure fate lavorare lentamente un siliconico antialga tra le alghe. All'abboccata tenete saldo e impedite al pesce di rituffarsi nelle coperture.",
+   "eating": "Commestibile ma pieno di lische e tenero; la maggior parte dei pescatori lo rilascia.",
+   "care": "Cresce lentamente e vive a lungo, perciò la maggior parte dei pescatori lo rilascia. Attenzione alle spine affilate della dorsale. In alcune zone valgono misure minime.",
+   "baits": [
+    "Granchio duro o in muta",
+    "Verme di mare",
+    "Gambero",
+    "Cozza",
+    "Patella"
+   ],
+   "lures": [
+    "Siliconico antialga",
+    "Creature bait montato texano",
+    "Verme a drop shot",
+    "Piccola testina con grub"
+   ],
+   "lookAlikes": {}
+  },
+  "whiting": {
+   "name": "Merlano",
+   "summary": "Un piccolo cugino slanciato del merluzzo, comune lungo le coste d'Europa in autunno e inverno. Una cattura affidabile per chi pesca da spiaggia e da barca dopo il tramonto.",
+   "identify": "Corpo slanciato, dorso da sabbia a grigio-azzurro, fianchi argentei e ventre chiaro. Tre dorsali, due anali. Piccola macchia scura alla base della pettorale. La mascella superiore sporge sull'inferiore; barbiglio sul mento minuscolo o assente.",
+   "where": "Fondali di sabbia e fango al largo delle spiagge, alle foci degli estuari, vicino ai moli e ai porti, dalla risacca bassa alle acque più profonde al largo. Si avvicina a riva in gran numero nei mesi freddi.",
+   "when": "Si riproduce in primavera. Nel Regno Unito e in Irlanda la pesca migliore da riva va da autunno a inverno, con la maggior parte delle abboccate dopo il buio e con la marea in salita.",
+   "tactics": "Lanciate una montatura paternoster a due o tre ami con piccole strisce di pesce o di verme da una spiaggia o da un molo di notte. Da barca, andate alla deriva sulla sabbia con piume innescate appena sopra il fondo.",
+   "eating": "Carne bianca tenera e delicata. Da mangiare freschissimo; meglio fritto o in polpette di pesce.",
+   "care": "In molte zone valgono misure minime. Rilasciate in fretta i pesci piccoli.",
+   "baits": [
+    "Striscia di sgombro",
+    "Striscia di calamaro",
+    "Arenicola",
+    "Verme di mare",
+    "Cicerello"
+   ],
+   "lures": [
+    "Piume o montature a gamberetto",
+    "Piccolo jig metallico",
+    "Paternoster innescato con perline"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Il merluzzo è screziato con un netto barbiglio sul mento; il merlano è argenteo uniforme con un barbiglio minuscolo o nessuno e una macchia scura alla base della pettorale.",
+    "pollack": "Il merluzzo giallo ha la mascella inferiore sporgente e la linea laterale curva; nel merlano sporge la mascella superiore e la linea è dritta."
+   }
+  },
+  "spottedSeatrout": {
+   "name": "Cinoscione maculato",
+   "summary": "Un membro argenteo e punteggiato della famiglia delle ombrine negli estuari del Golfo e del sud-est degli Stati Uniti, chiamato anche speckled trout. Uno dei pesci costieri più popolari tra chi pesca con artificiali ed esche.",
+   "identify": "Corpo allungato argenteo con dorso grigio-verde scuro e molti punti neri rotondi su dorso, dorsali e coda. Bocca arancio all'interno, con una o due zanne ben visibili alla punta della mascella superiore. Due dorsali.",
+   "where": "Secche basse con praterie di alghe, buche di sabbia, banchi di ostriche e bordi di paludi, di solito a 1-3 m. Si sposta in canali, condotti e buche più profondi con il freddo o il caldo estivo.",
+   "when": "Si riproduce di notte da primavera all'estate. Si nutre soprattutto all'alba, al tramonto e con le maree in movimento. I mesi migliori variano a seconda della regione; i fronti freddi invernali spingono i pesci in acque profonde e più calde.",
+   "tactics": "Andate alla deriva sulle secche con un gamberetto vivo o un siliconico sotto un tappo popping, facendolo schioccare ogni pochi secondi. Alle prime luci, recuperate un artificiale di superficie tipo walking sulle praterie basse e sulle buche di sabbia.",
+   "eating": "Carne bianca delicata e tenera. Mettetela subito in ghiaccio e mangiatela fresca, perché non sopporta bene il congelamento.",
+   "care": "La bocca tenera si strappa facilmente, perciò usate una frizione leggera e un guadino. Misure minime, limiti di cattura e finestre di misura sono comuni; maneggiate con delicatezza i pesci grandi.",
+   "baits": [
+    "Gamberetto vivo",
+    "Piccolo muggine",
+    "Pinfish",
+    "Croaker",
+    "Menhaden"
+   ],
+   "lures": [
+    "Paddletail siliconico",
+    "Montatura con tappo popping",
+    "Artificiale di superficie walking",
+    "Twitchbait sospeso",
+    "Cucchiaino dorato"
+   ],
+   "lookAlikes": {
+    "redDrum": "L'ombrina rossa è bronzea con una o più macchie nere a occhio alla base della coda e senza punti sul dorso; il cinoscione è argenteo con molti punti."
+   }
+  },
+  "snook": {
+   "name": "Snook",
+   "summary": "Un lungo predatore argenteo in agguato della Florida e del Golfo del Messico, presente intorno a mangrovie, pontili e bocche. Famoso per le fughe potenti, i salti e per tagliare il filo sulle strutture.",
+   "identify": "Lungo corpo argenteo con una linea laterale nera ben definita che prosegue nella coda. Fronte inclinata, bocca grande con la mascella inferiore sporgente. Due dorsali separate. Il bordo dell'opercolo è molto tagliente.",
+   "where": "Rive di mangrovie, pontili, ponti, muri, bocche e passaggi, e lungo le spiagge in estate. Con il freddo risale fiumi e canali e si porta nei bacini residenziali profondi.",
+   "when": "Si riproduce in estate intorno ai passaggi, alle bocche e alle spiagge. Sensibile al freddo, smette di nutrirsi in acqua fresca. Abbocca meglio con le maree in movimento e di notte sotto le luci di pontili e ponti.",
+   "tactics": "Lasciate andare a filo libero una pilchard viva verso i bordi delle mangrovie con la marea calante. Di notte lanciate jig o mosche a monte della linea d'ombra sotto le luci dei pontili e lasciateli derivare nella luce.",
+   "eating": "Buona carne bianca. Togliete la pelle prima di cuocere, perché dà un sapore di sapone.",
+   "care": "Di solito gestito con rigore, con chiusure e finestre di misura. L'opercolo tagliente può tagliare filo e mani. Sostenete il corpo quando lo maneggiate e rilasciate in fretta i pesci grandi.",
+   "baits": [
+    "Pilchard o sardina viva",
+    "Pinfish",
+    "Muggine",
+    "Gamberetto vivo",
+    "Pezzo di ladyfish"
+   ],
+   "lures": [
+    "Paddletail siliconico",
+    "Jig bucktail",
+    "Plug di superficie",
+    "Twitchbait sospeso",
+    "Mosca streamer bianca"
+   ],
+   "lookAlikes": {}
+  },
+  "tarpon": {
+   "name": "Tarpone",
+   "summary": "Un gigante argenteo delle coste calde dell'Atlantico e del Golfo, noto come re d'argento. Ricercato per i salti spettacolari e i lunghi combattimenti, quasi sempre con rilascio.",
+   "identify": "Corpo grande, alto e argenteo coperto da grandissime squame a placca. Bocca all'insù con una mascella ossea sporgente. Un'unica dorsale con un lungo ultimo raggio filamentoso. Coda profondamente forcuta. Spesso rotola in superficie per inghiottire aria.",
+   "where": "Bocche, passaggi, ponti, spiagge, entroterra di mangrovie e fiumi. I giovani vivono in canali e stagni salmastri. I pesci grandi seguono le spiagge e attraversano i passaggi con la marea.",
+   "when": "In Florida la migrazione principale va dalla primavera a metà estate, con la riproduzione al largo in estate. Ha bisogno di acqua calda e si quieta durante i periodi freddi. Abbocca meglio all'alba, al tramonto, di notte e con le forti maree.",
+   "tactics": "Fate derivare un granchio vivo su un amo circle con la marea calante attraverso un passaggio. Sulle spiagge, pescate a vista con la mosca i pesci che rotolano. Abbassate la punta della canna verso il pesce quando salta per evitare la rottura.",
+   "eating": "Non si mangia; pieno di lische e povero come pesce da tavola. Rilasciate tutti i pesci.",
+   "care": "Il rilascio è la norma e il prelievo è limitato in molte zone. Tenete i pesci grandi in acqua per le foto e rianimateli prima di rilasciarli.",
+   "baits": [
+    "Granchio vivo",
+    "Muggine",
+    "Pinfish",
+    "Aringa filamentosa",
+    "Gamberetto vivo"
+   ],
+   "lures": [
+    "Mosca da tarpone",
+    "Grande swimbait siliconico",
+    "Jig bucktail",
+    "Swimming plug"
+   ],
+   "lookAlikes": {}
+  },
+  "bluefish": {
+   "name": "Pesce serra",
+   "summary": "Un veloce predatore dai denti, che vive in branco in tutto il mondo, chiamato tailor in Australia. Noto per le violente mangiate in superficie e i combattimenti duri con artificiali ed esche da spiagge e barche.",
+   "identify": "Corpo affusolato con dorso blu-verde e fianchi argentei. Bocca grande con la mascella inferiore sporgente e file di denti affilati come rasoi. Due dorsali, coda forcuta e una macchia scura alla base della pettorale.",
+   "where": "Spiagge con onde, bocche, foci, promontori, moli e acque aperte, ovunque si radunino branchi di pesci foraggio. Si sposta lungo le coste in grandi branchi, spesso inseguendo i pesci foraggio nelle acque basse.",
+   "when": "Nel nord-est degli Stati Uniti la stagione va da fine primavera ad autunno; nel Mediterraneo soprattutto da estate ad autunno. Nell'Australia orientale i tailor passano da autunno a inverno (emisfero australe). Si nutre con più forza all'alba e al tramonto.",
+   "tactics": "Lanciate slug metallici o popper nei branchi in caccia alle prime luci e recuperate veloce. Nella risacca australiana, lanciate una pilchard su ami a grappolo nei canaloni. Usate un terminale corto in acciaio o molto robusto per evitare i tagli.",
+   "eating": "Grasso e dal sapore forte; salassate e mettete subito in ghiaccio e mangiate fresco. Alcune zone danno avvertenze di consumo per i pesci grandi.",
+   "care": "I denti causano tagli profondi: slamate con pinze lunghe e tenete le dita lontane dalla bocca. Misure minime e limiti di cattura sono comuni.",
+   "baits": [
+    "Menhaden o bunker",
+    "Muggine",
+    "Pilchard su ami a grappolo",
+    "Calamaro",
+    "Cicerello"
+   ],
+   "lures": [
+    "Slug o cucchiaino metallico",
+    "Popper",
+    "Plug diving",
+    "Siliconico su jig pesante",
+    "Rotante con terminale in acciaio"
+   ],
+   "lookAlikes": {}
+  },
+  "summerFlounder": {
+   "name": "Passera estiva",
+   "summary": "Un grande pesce piatto sinistro della costa atlantica degli Stati Uniti, chiamato anche fluke. Apprezzato per la qualità a tavola e per l'alimentazione aggressiva, con molti denti.",
+   "identify": "Corpo piatto che giace sul lato destro con entrambi gli occhi a sinistra. Lato superiore bruno con punti sparsi, tra cui diversi ocelli netti con alone chiaro. Lato inferiore bianco. Bocca grande con denti affilati.",
+   "where": "Fondali di sabbia e fango in baie, bocche e bordi di canali, spesso sdraiato sul pendio di un salto. I pesci più grossi si spostano su relitti, scogliere e dossi sotto costa a fine estate.",
+   "when": "Entra nelle baie da fine primavera e vi resta per tutta l'estate, poi va al largo in autunno per riprodursi. Si nutre meglio con la marea in movimento e acqua limpida, soprattutto di giorno.",
+   "tactics": "Andate alla deriva con un bucktail innescato con una striscia di calamaro o una coda siliconica, facendolo toccare il fondo lungo i bordi dei canali. Quando sentite peso, aspettate un istante, poi sollevate con decisione.",
+   "eating": "Eccellente carne bianca e delicata. Sfilettate entrambi i lati.",
+   "care": "Stagioni e misure minime sono di solito rigide. Usate un guadino, perché il pesce spesso si libera in superficie, e attenzione ai denti.",
+   "baits": [
+    "Striscia di calamaro",
+    "Killifish vivo",
+    "Cicerello",
+    "Shiner o spearing",
+    "Striscia di ventre di fluke"
+   ],
+   "lures": [
+    "Jig bucktail con coda siliconica",
+    "Siliconico su testina",
+    "Montatura con rotante e esca"
+   ],
+   "lookAlikes": {}
+  },
+  "blackSeaBass": {
+   "name": "Serrano nero",
+   "summary": "Un robusto pesce di fondo dei fondali rocciosi lungo la costa atlantica degli Stati Uniti. Abbondante su relitti e scogliere e uno dei pesci migliori da mangiare del suo areale.",
+   "identify": "Corpo robusto, da grigio scuro a nero con il centro delle squame più chiaro che dà un aspetto a rete. Lunga dorsale spinosa con bordo bianco. La coda ha spesso un lungo raggio nella parte alta. I maschi in riproduzione mostrano una gobba blu sulla testa.",
+   "where": "Fondali rocciosi, relitti, scogliere, moli e banchi di cozze, di solito a 5-40 m. Resta attaccato alle strutture, spesso in gruppi. In inverno si sposta al largo in acque più profonde.",
+   "when": "Nell'Atlantico centrale e in Nuova Inghilterra è sotto costa da fine primavera ad autunno e si riproduce a fine primavera e in estate. Abbocca per tutto il giorno; il movimento della marea aiuta.",
+   "tactics": "Pescate con una montatura di fondo high-low con strisce di calamaro direttamente sopra i relitti e le scogliere. Tenete il filo verticale, sollevate alla prima abboccata e cambiate spesso posizione se le abboccate cessano.",
+   "eating": "Eccellente carne bianca e soda, buona intera o in filetti.",
+   "care": "Spine della dorsale e opercoli taglienti; maneggiate con cura. Stagioni e misure minime sono comuni. I pesci di acque profonde possono soffrire per i cambiamenti di pressione.",
+   "baits": [
+    "Striscia di calamaro",
+    "Vongola",
+    "Granchio",
+    "Pesce a pezzi",
+    "Verme di sabbia"
+   ],
+   "lures": [
+    "Piccolo jig bucktail",
+    "Jig a diamante",
+    "Jig slow-pitch",
+    "Montatura high-low con teaser"
+   ],
+   "lookAlikes": {}
+  },
+  "sheepshead": {
+   "name": "Sargo testa di pecora",
+   "summary": "Un pesce a bande dal corpo alto delle coste atlantica e del Golfo degli Stati Uniti, che si nutre di molluschi intorno a pali e rocce. Noto come abile ladro di esche e buono da mangiare.",
+   "identify": "Corpo alto e appiattito, grigio argenteo con cinque o sei nette barre verticali nere. Forti spine su dorsale e anale. Muso ottuso e bocca piena di larghi denti simili a quelli umani.",
+   "where": "Pali di ponti e pontili, moli, muri, cumuli di sassi e banchi di ostriche, vicino a tutto ciò che è coperto di balani. Si sposta su scogliere e relitti sotto costa per riprodursi.",
+   "when": "Si riproduce da fine inverno a inizio primavera, quando i pesci si radunano in gran numero. La pesca migliore va da inverno a primavera in Florida e nel Golfo. Abbocca meglio con la marea in movimento; si nutre di giorno.",
+   "tactics": "Calate un granchio violinista su un piccolo amo robusto in verticale accanto ai pali. Sentite un lieve colpetto e ferrate subito con decisione. Raschiare i balani dai pali attira i pesci.",
+   "eating": "Buona carne bianca e delicata, anche se le squame spesse e le spine rendono lenta la pulizia.",
+   "care": "Le spine delle pinne sono taglienti. Misure minime e limiti di cattura sono comuni.",
+   "baits": [
+    "Granchio violinista",
+    "Pulce di sabbia",
+    "Balano o ostrica",
+    "Gamberetto vivo",
+    "Cozza"
+   ],
+   "lures": [
+    "Piccolo jig con esca",
+    "Piccola mosca a granchio",
+    "Piccola imitazione siliconica di granchio"
+   ],
+   "lookAlikes": {}
+  },
+  "redSnapper": {
+   "name": "Lutiano rosso",
+   "summary": "Un pesce di scogliera rosso rosato del Golfo del Messico e del sud-est degli Stati Uniti. Pesce da tavola ricercato, catturato su scogliere, relitti e piattaforme al largo, di solito in stagioni strettamente regolate.",
+   "identify": "Corpo rosso rosato che sfuma nel rosa sul ventre, con occhio rosso e muso appuntito. Un'unica dorsale con spine nella parte anteriore. I giovani hanno una macchia scura sul lato superiore sotto la dorsale molle.",
+   "where": "Scogliere al largo, relitti, cenge, scogliere artificiali e piattaforme petrolifere e di gas, soprattutto a 20-100 m. I pesci grandi stanno vicino al fondo; quelli più piccoli salgono spesso sopra la struttura.",
+   "when": "Si riproduce in estate. Si può catturare tutto l'anno dove la pesca è aperta, ma le stagioni ricreative sono spesso brevi. Abbocca di giorno e di notte; il movimento della marea aiuta.",
+   "tactics": "Calate una montatura di fondo con ami circle e pesce a pezzi sulle strutture; recuperate quando la canna si carica. Se i pesci grandi sono diffidenti, calate a filo libero un'esca poco appesantita lungo una scia di pastura.",
+   "eating": "Eccellente carne bianca e soda.",
+   "care": "Di solito stagioni di apertura brevi e limiti rigidi. Gli ami circle e un dispositivo di discesa aiutano i pesci rilasciati a sopravvivere.",
+   "baits": [
+    "Calamaro a pezzi",
+    "Menhaden",
+    "Sardina",
+    "Cigar minnow",
+    "Pinfish vivo"
+   ],
+   "lures": [
+    "Jig verticale",
+    "Jig bucktail",
+    "Jig slow-pitch",
+    "Jig a farfalla"
+   ],
+   "lookAlikes": {}
+  },
+  "kingMackerel": {
+   "name": "Sgombro reale",
+   "summary": "Un lungo predatore pelagico dai denti del sud-est degli Stati Uniti e del Golfo, chiamato kingfish. Noto per le prime fughe veloci e catturato a traina e con esche vive vicino a scogliere e moli.",
+   "identify": "Corpo lungo e snello argenteo con dorso blu oliva. La linea laterale si abbassa bruscamente sotto la seconda dorsale. La dorsale anteriore è grigia uniforme senza macchia nera. Bocca piena di denti affilati. Coda profondamente forcuta.",
+   "where": "Scogliere sotto costa, relitti, cenge, linee di marea, bocche e fondo dei moli da pesca, di solito in acqua pulita e calda. Segue i branchi di menhaden e altri pesci foraggio.",
+   "when": "Migra verso nord in primavera e verso sud in autunno, con picchi di pesca durante quelle migrazioni. Si riproduce in estate. Preferisce l'acqua calda e abbocca meglio al mattino presto.",
+   "tactics": "Pescate a traina lenta un'esca viva su una montatura a stinger in acciaio lungo i bordi delle scogliere e le linee di marea. Regolate la frizione leggera e lasciate andare la prima fuga, perché una forte pressione sfila gli ami.",
+   "eating": "Grasso, meglio affumicato o grigliato fresco. I pesci grandi sono ricchi di mercurio: limitate la quantità che mangiate, soprattutto in gravidanza.",
+   "care": "I denti tagliano il filo e le dita; usate acciaio e pinze. Misure minime e limiti di cattura sono comuni.",
+   "baits": [
+    "Menhaden vivo",
+    "Carangide blu",
+    "Pesce nastro",
+    "Cigar minnow",
+    "Muggine"
+   ],
+   "lures": [
+    "Cucchiaino da traina",
+    "Plug diving",
+    "Montatura di ballyhoo con gonnellino",
+    "Jig a piume"
+   ],
+   "lookAlikes": {}
+  },
+  "mahiMahi": {
+   "name": "Lampuga",
+   "summary": "Un pesce di mare aperto dai colori vivaci e a crescita rapida, presente nei mari caldi di tutto il mondo, chiamato anche mahi-mahi o dorado. Ottimo sport e ottimo da mangiare.",
+   "identify": "Corpo lungo che si assottiglia verso una coda forcuta, con una dorsale che corre per quasi tutta la lunghezza del dorso. Verde, blu e oro vivaci in vita, che sfumano dopo la morte. I maschi adulti hanno la fronte ripida e squadrata.",
+   "where": "Al largo in acqua blu calda, lungo le linee di alghe galleggianti, detriti, boe e interruzioni di temperatura. I branchi si radunano sotto qualsiasi cosa galleggi.",
+   "when": "Al largo della costa orientale degli Stati Uniti e nel Golfo soprattutto da fine primavera all'estate; nel Mediterraneo da fine estate ad autunno; in Australia soprattutto in estate, da dicembre ad aprile (emisfero australe). Si nutre di giorno in acqua calda.",
+   "tactics": "Pescate a traina piccoli artificiali con gonnellino o ballyhoo montati lungo le linee di alghe. Tenete il primo pesce allamato in acqua accanto alla barca, perché il resto del branco resta spesso vicino; poi lanciate esche o jig agli altri.",
+   "eating": "Eccellente carne delicata. Raffreddate subito: un pesce raffreddato male può causare un'intossicazione da scombroidi.",
+   "care": "Cresce in fretta ma è molto popolare; i limiti di cattura sono comuni. Un pesce che si dimena sul ponte può ferire: controllatelo subito.",
+   "baits": [
+    "Ballyhoo",
+    "Calamaro",
+    "Pezzo di pesce",
+    "Pilchard vivo"
+   ],
+   "lures": [
+    "Artificiale da traina con gonnellino",
+    "Piume da traina",
+    "Popper",
+    "Jig bucktail",
+    "Mosca che imita un pesce foraggio"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinTuna": {
+   "name": "Tonno pinna gialla",
+   "summary": "Un potente tonno d'acque calde catturato al largo in Nord America e in Australia. Ricercato per i lunghi combattimenti in profondità e la carne di alta qualità.",
+   "identify": "Corpo a siluro con dorso blu metallico scuro e ventre bianco argenteo. Banda giallo oro lungo il fianco. Pinnule giallo vivo. Gli adulti sviluppano lunghe seconda dorsale e anale gialle a forma di falce.",
+   "where": "Acqua blu al largo sopra canyon, bordi della piattaforma, montagne sottomarine e interruzioni di temperatura, spesso sotto gli uccelli, intorno ai delfini, a oggetti galleggianti e a dispositivi di aggregazione dei pesci.",
+   "when": "Nel Golfo del Messico spesso tutto l'anno; al largo del nord-est degli Stati Uniti in estate e autunno; nel sud-est dell'Australia spesso da fine autunno a inverno (emisfero australe). Più attivo all'alba e al tramonto.",
+   "tactics": "Pescate a traina artificiali con gonnellino intorno agli uccelli in caccia e alle interruzioni di temperatura. Oppure ancoratevi o andate alla deriva e distribuite una scia costante di pezzi di pesce, mandando un pezzo innescato lungo la scia con un terminale in fluorocarbon.",
+   "eating": "Eccellente. Salassate, eviscerate e mettete subito in ghiaccio. I grandi tonni contengono un po' di mercurio: non mangiatelo ogni giorno.",
+   "care": "Limiti di cattura e misure minime valgono nella maggior parte delle acque. I lunghi combattimenti stancano i pesci; rianimate quelli che rilasciate tenendoli in acqua con la barca che avanza lentamente.",
+   "baits": [
+    "Pilchard o sgombro vivo",
+    "Pezzi di pesce",
+    "Calamaro",
+    "Pesce volante"
+   ],
+   "lures": [
+    "Artificiale da traina con gonnellino",
+    "Plug in cedro",
+    "Stickbait",
+    "Popper",
+    "Jig metallico"
+   ],
+   "lookAlikes": {}
+  },
+  "australasianSnapper": {
+   "name": "Pagro australiano",
+   "summary": "Un pesce di scogliera rosa dell'Australia meridionale e della Nuova Zelanda, spesso chiamato semplicemente snapper. Un bersaglio di primo piano per chi pesca da barca e da terra e molto apprezzato a tavola.",
+   "identify": "Corpo da rosa intenso a ramato con molti piccoli punti blu brillanti sulla metà superiore, che sfumano con la taglia. I grandi pesci vecchi sviluppano un bernoccolo sulla fronte e un naso carnoso. Forti canini, un'unica dorsale spinosa.",
+   "where": "Scogliere costiere, zone di detriti e ghiaia, bordi di sabbia vicino alle scogliere e grandi baie come Port Phillip, di solito a 5-80 m. I pesci piccoli in estuari e porti; i grossi intorno a pareti rocciose e scogliere profonde.",
+   "when": "Si riproduce soprattutto in primavera e in estate (emisfero australe), il che attira i pesci grandi nelle baie. Si nutre meglio intorno all'alba, al tramonto, di notte e al cambio di marea, soprattutto dopo un colpo di vento che smuove l'acqua.",
+   "tactics": "Ancoratevi a monte della scogliera, pasturate e lasciate scendere nella scia una pilchard non appesantita. Oppure fate saltellare siliconici su leggere testine sopra le scogliere e i bordi di sabbia, lasciandoli affondare lentamente.",
+   "eating": "Eccellente carne bianca, migliore nei pesci di taglia media. Salassate e mettete in ghiaccio.",
+   "care": "Valgono misure minime e limiti di cattura e in alcune zone la pesca è chiusa durante la riproduzione. I pesci grandi sono vecchi riproduttori e sopravvivono bene al rilascio da acque basse.",
+   "baits": [
+    "Pilchard",
+    "Calamaro",
+    "Tonno salato",
+    "Gambero",
+    "Filetto di pesce",
+    "Granchio"
+   ],
+   "lures": [
+    "Jerk shad siliconico",
+    "Micro jig",
+    "Blade o vibrante",
+    "Jig slow-pitch"
+   ],
+   "lookAlikes": {}
+  },
+  "duskyFlathead": {
+   "name": "Platicefalo scuro",
+   "summary": "Il più grande dei flathead, un predatore in agguato degli estuari dell'Australia orientale. Una cattura comune con siliconici ed esche e molto apprezzato nel piatto.",
+   "identify": "Corpo lungo e appiattito con testa larga e piatta e occhi sopra. Da bruno sabbia a grigio scuro screziato, ventre chiaro. Bocca grande con piccoli denti. Spine taglienti sugli opercoli e sulla dorsale.",
+   "where": "Secche di sabbia e fango, salti dei canali, bordi di alghe e foci di insenature negli estuari, sdraiato sepolto con solo gli occhi visibili. Si rivolge alla corrente aspettando che il cibo passi.",
+   "when": "Si riproduce in primavera e in estate vicino alle foci degli estuari (emisfero australe). La pesca è migliore da primavera ad autunno; più lenta in inverno. La marea calante sulle secche è spesso la più produttiva.",
+   "tactics": "Fate saltellare lentamente un siliconico sul fondo lungo i salti mentre la marea cala, con pause perché si posi sulla sabbia. Oppure fate derivare un gambero o una pilchard sulle secche e lungo i bordi dei canali.",
+   "eating": "Eccellente carne bianca. Sfilettate con cura attorno alle spine.",
+   "care": "Le spine degli opercoli causano tagli dolorosi; afferrate dietro la testa o usate una pinza per labbro. I pesci grandi sono femmine riproduttrici e molte zone le proteggono con una misura massima.",
+   "baits": [
+    "Gambero vivo o fresco",
+    "Pilchard",
+    "Piccolo muggine",
+    "Bianchetto",
+    "Verme di spiaggia o di sangue"
+   ],
+   "lures": [
+    "Paddletail siliconico",
+    "Blade o vibrante",
+    "Minnow rigido a nuoto basso",
+    "Grub siliconico"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinBream": {
+   "name": "Orata pinna gialla",
+   "summary": "Un'orata argentea degli estuari e delle spiagge dell'Australia orientale. Diffidente e combattiva, presente intorno a quasi ogni struttura, è un pilastro della pesca leggera e con artificiali.",
+   "identify": "Corpo alto, ovale e argenteo con dorso da verdastro a bronzeo. Ventrali e anale gialle e una sfumatura gialla sulla parte bassa della coda. Bocca piccola con denti forti, un'unica dorsale spinosa.",
+   "where": "Graticci di ostriche, muri di roccia, bordi di mangrovie, pontili, ponti, ostacoli sommersi e spiagge con onde, dalle secche basse ai canali più profondi. Si nutre spesso stretto contro le strutture.",
+   "when": "In inverno si sposta alle foci degli estuari e alle spiagge per riprodursi (emisfero australe). Catturata tutto l'anno; meglio con poca luce, dopo la pioggia e con la marea in entrata in acqua limpida.",
+   "tactics": "Fate derivare un gambero leggermente appesantito lungo i graticci di ostriche o gli ostacoli con filo sottile. Lanciate piccoli crankbait stretti ai muri di roccia e fateli sbattere sui sassi.",
+   "eating": "Buona carne bianca e dolce, migliore nei pesci medi. Squamate e salassate.",
+   "care": "Spine della dorsale taglienti. Misure minime e limiti di cattura valgono nella maggior parte degli Stati.",
+   "baits": [
+    "Gambero",
+    "Nipper o yabby",
+    "Verme di spiaggia",
+    "Striscia di muggine",
+    "Pipi"
+   ],
+   "lures": [
+    "Grub siliconico",
+    "Piccolo crankbait",
+    "Blade",
+    "Piccolo walker di superficie"
+   ],
+   "lookAlikes": {}
+  },
+  "kingGeorgeWhiting": {
+   "name": "Sillago di King George",
+   "summary": "Un sillago punteggiato delle baie e delle praterie di fanerogame dell'Australia meridionale. Apprezzato come uno dei migliori pesci da mangiare del paese e favorito dai pescatori su piccole barche.",
+   "identify": "Corpo lungo e snello con muso appuntito e bocca piccola. Da crema ad argenteo con file di punti bruno bronzo e linee interrotte sulla parte superiore del corpo. Due dorsali, coda leggermente forcuta.",
+   "where": "Chiazze di sabbia tra le praterie di fanerogame in baie e golfi poco profondi, come Port Phillip, Western Port e il Golfo di Spencer, di solito a 2-10 m. I pesci più grandi su sabbia più profonda e ai bordi delle scogliere.",
+   "when": "Pesca migliore in estate e autunno nell'Australia meridionale (emisfero australe). Gli adulti si spostano sulla costa aperta per riprodursi a fine autunno e in inverno. Abbocca meglio intorno ai cambi di marea e con poca luce.",
+   "tactics": "Ancoratevi sulle chiazze di sabbia accanto alle fanerogame e pasturate. Usate un piombo scorrevole e un lungo terminale con un piccolo amo a gambo lungo con pipi o calamaro. Aspettate una trazione costante invece di ferrare ai colpetti.",
+   "eating": "Eccellente carne bianca e delicata. Sfilettate e cuocete in modo semplice.",
+   "care": "Valgono misure minime e limiti di cattura. Maneggiate con delicatezza i pesci piccoli e rilasciateli in fretta.",
+   "baits": [
+    "Pipi",
+    "Striscia di calamaro",
+    "Cozza",
+    "Bass yabby",
+    "Cocktail di pipi e calamaro"
+   ],
+   "lures": [
+    "Piccolo verme siliconico",
+    "Blade innescato con esca",
+    "Piccolo cucchiaino"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowtailKingfish": {
+   "name": "Ricciola codagialla",
+   "summary": "Una potente carangide delle acque temperate del Pacifico, chiamata kingfish in Australia e yellowtail in California. Nota per le brutali fughe verso la scogliera e i moli con attrezzatura pesante.",
+   "identify": "Corpo lungo e muscoloso con dorso verde-blu scuro e ventre bianco argenteo, diviso da una banda da gialla a bronzea dall'occhio alla coda. Coda giallo vivo, profondamente forcuta. Squame piccole.",
+   "where": "Pinnacoli di scogliera, promontori, moli, segnali dei canali, isole e montagne sottomarine al largo, dalla risacca bassa a 100 m o più. Spesso gira in branco intorno ai pesci foraggio.",
+   "when": "In Australia soprattutto da fine primavera ad autunno (emisfero australe); in California da primavera ad autunno. Si nutre tutto il giorno, spesso meglio all'alba e con le forti maree.",
+   "tactics": "Calate con il downrigger un calamaro o uno sgombro vivo vicino ai bordi delle scogliere e ai pali dei moli. Oppure fate lavorare veloci i knife jig nei branchi segnalati dall'ecoscandaglio. Bloccate la frizione e girate il pesce prima che raggiunga la struttura.",
+   "eating": "Buona carne soda, migliore nei pesci medi; i pesci molto grandi sono più grossolani. Salassate e mettete in ghiaccio.",
+   "care": "Valgono misure minime e limiti di cattura nella maggior parte delle zone. Il pesce si tuffa con forza verso le strutture, perciò usate filo e terminale robusti.",
+   "baits": [
+    "Calamaro vivo",
+    "Sgombro slimy o blu",
+    "Suro codagialla",
+    "Sardina",
+    "Aguglia"
+   ],
+   "lures": [
+    "Knife jig",
+    "Stickbait",
+    "Popper",
+    "Grande siliconico",
+    "Jig slow-pitch"
+   ],
+   "lookAlikes": {}
+  }
+ }
+}

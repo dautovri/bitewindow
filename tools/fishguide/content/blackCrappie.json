@@ -1,0 +1,35 @@
+{
+  "id": "blackCrappie",
+  "summary": "A schooling North American panfish known for excellent eating. Targeted around brush, docks and timber, and through the ice.",
+  "identify": "Deep, flat silver body with irregular black speckles. Large mouth. Long anal and dorsal fins nearly the same size, dorsal with seven or eight spines. Back of head forms a dip.",
+  "lookAlikes": [
+    {
+      "id": "bluegill",
+      "tell": "Bluegill has a tiny mouth and dark ear flap; crappie is speckled with a big, thin-lipped mouth."
+    }
+  ],
+  "where": "Clear lakes, reservoirs, ponds and slow rivers. Brush piles, standing timber, docks, bridge pilings and weed edges. Often suspended in open water over deeper basins in summer and winter.",
+  "when": "Spawns in spring when water reaches about 15 to 18 C, in shallow cover. Spring is the easiest time. Feeds most at dawn, dusk and at night under lights. Bites well through the ice.",
+  "baits": [
+    "Live minnows",
+    "Small shiners",
+    "Waxworms"
+  ],
+  "lures": [
+    "Small tube jigs",
+    "Curly-tail grubs",
+    "Hair jigs",
+    "Small spoons",
+    "Small spinners"
+  ],
+  "tactics": "Dip a small jig or minnow vertically into brush piles and timber, working depth by depth. In spring, float a jig at shallow depth along cover near spawning areas.",
+  "lengthCm": {
+    "typical": [
+      20,
+      30
+    ],
+    "max": 49
+  },
+  "eating": "Excellent mild, flaky white meat. Thin mouth tears easily; land fish gently.",
+  "care": "Bag limits and size limits on crappie are common."
+}

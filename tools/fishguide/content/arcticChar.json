@@ -1,0 +1,44 @@
+{
+  "id": "arcticChar",
+  "summary": "A cold-water char of northern lakes and rivers, and the most northern freshwater fish. Resident and sea-run forms exist. Colourful, especially when spawning.",
+  "identify": "Slim body, dark back, silvery to orange sides with pale pink, red or cream spots. Belly orange to red in spawning fish. Lower fins with a white leading edge. Tail slightly forked.",
+  "lookAlikes": [
+    {
+      "id": "brookTrout",
+      "tell": "Brook trout have worm-like markings on the back and dorsal fin; Arctic char lack these marks."
+    },
+    {
+      "id": "lakeTrout",
+      "tell": "Lake trout have a deeply forked tail and only pale spots; char have a shallower fork and red or pink spots."
+    },
+    {
+      "id": "brownTrout",
+      "tell": "Brown trout have black spots; Arctic char have only light spots, no black ones."
+    }
+  ],
+  "where": "Deep, cold, clear lakes, often in deep water in summer; also mountain streams, northern rivers and coasts. Shallow near ice out and in autumn on gravel. Sea-run forms gather near river mouths.",
+  "when": "Spawns in autumn on gravel or rocky bottoms in lakes and rivers. Best in early summer near the shore and through the ice in winter. Low light is best in clear lakes.",
+  "baits": [
+    "Worm",
+    "Maggot",
+    "Small fish strip",
+    "Shrimp"
+  ],
+  "lures": [
+    "Small spoon",
+    "Small jig",
+    "Spinner",
+    "Nymph",
+    "Streamer"
+  ],
+  "tactics": "Through the ice, jig a small spoon or jig tipped with a maggot near bottom. In open water, troll or cast small spoons in early summer along shores and inflows.",
+  "lengthCm": {
+    "typical": [
+      30,
+      60
+    ],
+    "max": 100
+  },
+  "eating": "Excellent pink flesh. Keep only a few where permitted.",
+  "care": "Isolated populations are vulnerable and protected in some areas. Seasons and limits vary widely. Fish brought up from deep water need quick release."
+}

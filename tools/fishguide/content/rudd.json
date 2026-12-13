@@ -1,0 +1,36 @@
+{
+  "id": "rudd",
+  "summary": "A golden, surface feeding coarse fish of weedy still waters in Europe. Bright fins and willingness to take baits near the top make it a summer favourite.",
+  "identify": "Deep, golden-bronze body with bright scarlet fins. Upturned mouth suited to surface feeding. Dorsal fin set clearly behind the line of the pelvic fins. Sharp keel on the belly between pelvic and anal fins.",
+  "lookAlikes": [
+    {
+      "id": "roach",
+      "tell": "Roach have a level mouth, red eye and a dorsal fin directly above the pelvic fins; rudd have an upturned mouth and redder fins."
+    }
+  ],
+  "where": "Shallow, weedy lakes, ponds, drains and slow rivers. Feeds near the surface along reed beds and lily pads. In warm weather it cruises in the upper layers; in cold weather it drops near bottom.",
+  "when": "Spawns in late spring and early summer over weed. Best from late spring to early autumn in warm, calm weather. Feeds on insects at the surface in the evening. Quieter in winter than roach.",
+  "baits": [
+    "Floating bread",
+    "Maggots",
+    "Casters",
+    "Sweetcorn",
+    "Small insects"
+  ],
+  "lures": [
+    "Small dry fly",
+    "Small nymph",
+    "Small wet fly",
+    "Tiny spinner"
+  ],
+  "tactics": "Loose feed floating bread or maggots near reeds and fish a light float set shallow, or a slowly sinking bait. A small dry fly on a light fly rod catches cruising fish in summer.",
+  "lengthCm": {
+    "typical": [
+      15,
+      30
+    ],
+    "max": 50
+  },
+  "eating": "Bony and seldom eaten. Return fish carefully.",
+  "care": "Coarse fish closed seasons and rules on moving fish apply on many waters."
+}

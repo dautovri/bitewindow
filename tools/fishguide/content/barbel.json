@@ -1,0 +1,36 @@
+{
+  "id": "barbel",
+  "summary": "A powerful bottom feeding river fish of Europe built for strong current. Famous for screaming runs, it is a top target for river specimen anglers.",
+  "identify": "Long body with a flat belly, bronze to golden brown back and sides. Underslung mouth with thick lips and four barbels. Coral to orange lower fins. Tall dorsal fin with a stiff, serrated front ray.",
+  "lookAlikes": [
+    {
+      "id": "commonCarp",
+      "tell": "Carp are deep bodied with a long dorsal fin running along the back; barbel are slim and flat bellied with a short dorsal."
+    }
+  ],
+  "where": "Fast to medium paced rivers with gravel or stony beds. Holds under weed beds, near snags, in deeper channels and in the crease between fast and slow water. Feeds on the bottom, often in strong flow.",
+  "when": "Spawns in late spring on clean gravel shallows. Best from summer to autumn. Feeds most at dusk and into darkness. A warm spell or rising, coloured water can switch fish on in winter.",
+  "baits": [
+    "Halibut pellets",
+    "Boilies",
+    "Luncheon meat",
+    "Hemp seed",
+    "Maggots",
+    "Lobworm"
+  ],
+  "lures": [
+    "Heavy nymph",
+    "Small jig",
+    "Small soft plastic"
+  ],
+  "tactics": "Bait a gravel run with hemp and pellets, then fish a heavy feeder or lead with a hair-rigged pellet. Hold firm tackle, as bites usually come as a sudden pull round.",
+  "lengthCm": {
+    "typical": [
+      40,
+      70
+    ],
+    "max": 120
+  },
+  "eating": "Barbel roe is toxic and should never be eaten. The fish is bony and is almost always released.",
+  "care": "Return barbel after a full recovery facing upstream in the current, as they tire after a long fight. River closed seasons are common."
+}

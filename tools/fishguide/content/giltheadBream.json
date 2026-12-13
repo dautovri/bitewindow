@@ -1,0 +1,30 @@
+{
+  "id": "giltheadBream",
+  "summary": "A deep-bodied sea bream of the Mediterranean and eastern Atlantic, now spreading north to Britain. It fights hard and is one of the most valued fish for the table.",
+  "identify": "Deep, oval silver-grey body with a gold band between the eyes and a dark blotch at the top of the gill cover. Thin dark lines along the sides. Steep head, strong jaws with molar-like teeth, single spiny dorsal fin.",
+  "lookAlikes": [],
+  "where": "Estuaries, lagoons, harbours and sheltered bays over sand, mud and mussel-covered rocks, usually 1 to 30 m. Likes warm, shallow water; in cold spells moves to deeper water.",
+  "when": "In the Mediterranean it spawns in deeper water from late autumn into winter. Best fishing is late spring to autumn when water is warm, with peaks at dawn, dusk and on a rising tide over shellfish beds.",
+  "baits": [
+    "Hardback or peeler crab",
+    "Mussel",
+    "Razor clam",
+    "Ragworm",
+    "Shrimp or prawn"
+  ],
+  "lures": [
+    "Small soft crab imitation",
+    "Small shrimp soft plastic",
+    "Light jig head and grub"
+  ],
+  "tactics": "Leger a crab or mussel bait on a strong short-shank hook over mussel beds and wait; the fish often mouths the bait before taking it firmly. Strike only when the rod pulls down steadily.",
+  "lengthCm": {
+    "typical": [
+      25,
+      45
+    ],
+    "max": 70
+  },
+  "eating": "Excellent firm white flesh, often grilled or baked whole. Scale well.",
+  "care": "Strong jaws can crush light hooks and shellfish baits. Minimum sizes apply in many countries; release large fish where you can."
+}

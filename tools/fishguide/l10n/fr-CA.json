@@ -1,0 +1,1797 @@
+{
+ "species": {
+  "largemouthBass": {
+   "name": "Achigan à grande bouche",
+   "summary": "Le poisson d'eau douce le plus pêché au sport en Amérique du Nord, aussi introduit dans une partie de l'Europe. Attaque violemment les leurres, reste collé aux obstacles et se bat bien.",
+   "identify": "Dos vert à olive, ventre clair, une bande sombre discontinue le long du flanc. Grande bouche : la mâchoire supérieure dépasse l'arrière de l'œil. Une profonde échancrure sépare presque la nageoire dorsale épineuse de la molle.",
+   "where": "Lacs chauds et herbeux, étangs et rivières lentes. Cherchez le long des bordures d'herbiers, des nénuphars, des arbres tombés, des pontons et des cassures. Peu profond au printemps, bords plus profonds et ombre en plein été, retour sur les platiers à l'automne.",
+   "when": "Fraie au printemps quand l'eau atteint environ 15 à 20 °C et garde ses nids en eau peu profonde. Plus actif pendant les mois chauds ; en été, l'aube, le crépuscule et les jours couverts sont les meilleurs. Ralentit sous environ 10 °C.",
+   "tactics": "Lancez un leurre souple lesté ou un jig dans les trouées de la végétation et laissez-le tomber en surveillant le fil à la recherche d'un tressaillement. Par faible luminosité, ramenez lentement un leurre de surface au-dessus des herbiers, avec des pauses.",
+   "eating": "Bonne chair blanche et douce sur les petits poissons. Les gros achigans sont mieux remis à l'eau. Respectez les avis locaux sur le mercure pour les poissons de lac.",
+   "care": "Dans certaines régions, la pêche ou la garde de l'achigan est restreinte pendant la fraie. Là où il est introduit, des règles sur son transport ou sa remise à l'eau peuvent s'appliquer.",
+   "baits": [
+    "Vairons vivants",
+    "Gros vers de terre",
+    "Écrevisses",
+    "Grenouilles",
+    "Petits poissons-soleil"
+   ],
+   "lures": [
+    "Vers en plastique souple",
+    "Spinnerbaits",
+    "Crankbaits",
+    "Grenouilles de surface",
+    "Jigs",
+    "Poppers"
+   ],
+   "lookAlikes": {
+    "smallmouthBass": "L'achigan à petite bouche est bronze avec des barres verticales et sa mâchoire s'arrête sous l'œil ; celui à grande bouche a une bande latérale et une mâchoire qui dépasse l'œil."
+   }
+  },
+  "walleye": {
+   "name": "Doré jaune",
+   "summary": "Une grande perche nord-américaine, appréciée pour son goût. Il se nourrit surtout à faible luminosité, d'où l'intérêt de pêcher le soir et la nuit.",
+   "identify": "Corps long et rond, olive à doré avec des selles sombres. Gros yeux vitreux qui reflètent la lumière. Dents acérées. Tache sombre à l'arrière de la dorsale épineuse et pointe blanche sur le lobe inférieur de la queue.",
+   "where": "Grands lacs, réservoirs et rivières. Récifs de gravier et de roche, pointes, bordures d'herbiers et ruptures de courant sous les barrages. Peu profond au crépuscule et la nuit, plus profond les jours lumineux et en plein été.",
+   "when": "Fraie au début du printemps, juste après la débâcle, sur le gravier et la roche en eau peu profonde ou en rivière. Meilleur au printemps et à l'automne. Se nourrit surtout à l'aube, au crépuscule, la nuit et par temps venteux ou couvert, quand la lumière est faible.",
+   "tactics": "Traînez lentement sur le fond, sur les pointes rocheuses, un jig garni d'un vairon. Le soir, pêchez à la traîne ou lancez des crankbaits nageant peu profond le long des bords de récifs et des rives battues par le vent.",
+   "eating": "Parmi les meilleurs poissons d'eau douce à table : chair ferme, blanche et douce. Vérifiez les avis locaux sur le mercure pour les gros poissons.",
+   "care": "Les fermetures pendant la fraie et les tailles minimales sont courantes. Attention aux dents acérées et aux opercules en le décrochant.",
+   "baits": [
+    "Gros vers de terre",
+    "Vairons vivants",
+    "Sangsues",
+    "Lanières de poisson coupé"
+   ],
+   "lures": [
+    "Jig et vairon",
+    "Jig avec leurre souple",
+    "Crankbaits",
+    "Leurres à lame",
+    "Montages à cuillère tournante"
+   ],
+   "lookAlikes": {
+    "zander": "Le sandre est son cousin européen : pas de pointe blanche sur le lobe inférieur de la queue ni de tache sombre à l'arrière de la première dorsale.",
+    "yellowPerch": "La perchaude a le corps plus haut avec de larges barres verticales, une petite bouche et pas de dents en crocs."
+   }
+  },
+  "northernPike": {
+   "name": "Grand brochet",
+   "summary": "Un prédateur au corps allongé présent dans tout le nord de l'Amérique du Nord et de l'Europe. Ses attaques agressives et sa taille en font une cible de choix pour les pêcheurs au leurre.",
+   "identify": "Corps long avec la dorsale très reculée. Museau en bec de canard plein de dents acérées. Vert à olive avec des rangées de taches claires en forme de haricot. Joue entièrement écailleuse, opercule écailleux seulement dans sa moitié supérieure.",
+   "where": "Baies herbeuses, bordures de roseaux, parties lentes des rivières et cassures des lacs. Les petits brochets restent dans les herbiers ; les gros gagnent en été des eaux plus profondes et plus fraîches et patrouillent près des bancs de poissons fourrage.",
+   "when": "Fraie au début du printemps dans les zones inondées peu profondes, peu après la débâcle. Se nourrit bien en eau fraîche : printemps, automne et hiver sont les meilleures saisons ; en été, pêchez tôt ou en profondeur. Actif toute la journée, souvent meilleur à faible luminosité.",
+   "tactics": "Lancez des cuillères ou des jerkbaits le long des bordures d'herbiers et au-dessus de leur sommet immergé, en variant la vitesse. En hiver, posez un poisson mort sur le fond près des cassures. Utilisez toujours un bas de ligne en acier ou très solide.",
+   "eating": "Chair blanche savoureuse mais pleine d'arêtes en Y ; les petits brochets sont les meilleurs à table. Remettez les grosses femelles à l'eau.",
+   "care": "Les fermetures de printemps sont courantes, surtout en Europe. Utilisez un bas de ligne en acier, une longue pince et une grande épuisette ; décrochez vite et soutenez le corps.",
+   "baits": [
+    "Gardon ou hareng mort",
+    "Éperlan",
+    "Poissons vifs",
+    "Sardine"
+   ],
+   "lures": [
+    "Cuillères",
+    "Spinnerbaits",
+    "Gros swimbaits souples",
+    "Jerkbaits",
+    "Cuillères tournantes",
+    "Streamers à brochet"
+   ],
+   "lookAlikes": {
+    "muskellunge": "Le maskinongé a des marques sombres sur un corps clair et pas d'écailles sur la joue inférieure ; le brochet a des taches claires sur un corps sombre."
+   }
+  },
+  "rainbowTrout": {
+   "name": "Truite arc-en-ciel",
+   "summary": "Originaire de l'ouest de l'Amérique du Nord, largement introduite en Europe et en Australie. Elle se bat avec force, saute et prend les appâts, les leurres et les mouches.",
+   "identify": "Corps fuselé, argenté à olive, avec une bande rose ou rouge sur le flanc. Petites taches noires sur le dos, la dorsale et toute la queue. Petite nageoire adipeuse. La bouche s'arrête près de l'arrière de l'œil.",
+   "where": "Rivières fraîches, ruisseaux, lacs et réservoirs. En rivière, les radiers, la tête des fosses et les lignes de courant. En lac, les arrivées d'eau, les pointes et les profondeurs plus fraîches en été. Les poissons de repeuplement croisent souvent près de la surface.",
+   "when": "Les poissons sauvages fraient de la fin de l'hiver au printemps sur les ruisseaux à fond de gravier (en Australie, environ de juin à octobre). Meilleure quand l'eau est à 10-18 °C environ. Se nourrit à l'aube, au crépuscule et pendant les éclosions d'insectes ; évite l'eau chaude.",
+   "tactics": "En rivière, faites dériver naturellement une nymphe ou un ver dans les radiers et les lignes de courant. En lac, lancez et ramenez lentement une petite cuillère tournante ou ondulante, ou suspendez un appât sous un flotteur près des arrivées d'eau.",
+   "eating": "Très bonne à table, chair rose à blanche. Gardez-la au frais et mangez-la fraîche. Dans certaines eaux, les poissons sauvages sont en remise à l'eau obligatoire.",
+   "care": "Fermetures, règles sur le matériel et eaux en remise à l'eau obligatoire sont courantes pour la truite. Mouillez vos mains avant de la manipuler et gardez le poisson dans l'eau pour le relâcher.",
+   "baits": [
+    "Vers",
+    "Asticots",
+    "Œufs de saumon",
+    "Maïs",
+    "Pâte à truite",
+    "Vers de farine"
+   ],
+   "lures": [
+    "Petites cuillères tournantes",
+    "Cuillères ondulantes",
+    "Nymphes",
+    "Mouches sèches",
+    "Woolly buggers",
+    "Petits leurres type vairon"
+   ],
+   "lookAlikes": {
+    "brownTrout": "La truite brune a des points rouges ou orange cerclés de clair et peu de points sur la queue ; l'arc-en-ciel a une bande rose et la queue tachetée.",
+    "cohoSalmon": "Le coho a les gencives blanches dans une bouche sombre et des points seulement sur le lobe supérieur de la queue ; l'arc-en-ciel a la bouche claire et toute la queue tachetée."
+   }
+  },
+  "crucianCarp": {
+   "name": "Carassin",
+   "summary": "Une petite carpe européenne au corps haut, des étangs et des lacs. Poisson timide aux touches délicates, qui récompense le matériel léger au flotteur.",
+   "identify": "Corps très haut et arrondi, bronze à doré. Pas de barbillons. Longue nageoire dorsale à bord convexe (courbé vers l'extérieur). Nageoires et queue arrondies. Les jeunes montrent souvent une tache sombre à la base de la queue.",
+   "where": "Petits étangs herbeux à eau calme, vieilles gravières et bords de lacs. Cherchez près des nénuphars, des roselières et des fonds de vase molle, en général par moins de 2 m d'eau.",
+   "when": "Fraie de la fin du printemps au début de l'été en eau chaude. Se nourrit surtout de la fin du printemps au début de l'automne, le plus à l'aube et au crépuscule. Très peu actif en eau froide.",
+   "tactics": "Utilisez un flotteur sensible plombé pour que seule la pointe dépasse, un fil fin et un petit hameçon. Pêchez sur un peu d'amorce libre près des nénuphars et ferrez à la moindre descente ou remontée.",
+   "eating": "Comestible mais plein d'arêtes ; surtout remis à l'eau par les pêcheurs.",
+   "care": "Le vrai carassin recule dans certaines régions, en partie à cause des croisements avec le poisson rouge et la carpe. De nombreux plans d'eau demandent de tous les remettre.",
+   "baits": [
+    "Asticots",
+    "Maïs doux",
+    "Pain à l'emporte-pièce",
+    "Petits pellets",
+    "Vers",
+    "Casters"
+   ],
+   "lures": [
+    "Petites nymphes",
+    "Minuscules mouches au pain",
+    "Petites mouches à asticot"
+   ],
+   "lookAlikes": {
+    "commonCarp": "La carpe commune a quatre barbillons autour de la bouche et un corps plus long ; le carassin n'a pas de barbillons.",
+    "commonBream": "La brème est plus plate, avec une longue anale et une bouche en tube protractile ; le carassin est plus rond avec une anale courte."
+   }
+  },
+  "commonCarp": {
+   "name": "Carpe commune",
+   "summary": "Un poisson fouisseur puissant et lourd, originaire d'Europe et d'Asie, introduit en Amérique du Nord et en Australie. Recherché pour sa taille et ses combats longs et puissants.",
+   "identify": "Corps épais, bronze à doré, avec de grandes écailles (la carpe miroir a de grosses écailles éparses, la carpe cuir presque aucune). Quatre barbillons à la bouche. Longue dorsale avec une épine dentelée à l'avant.",
+   "where": "Lacs, étangs, rivières lentes et canaux. Le long des roselières, des nénuphars, des arbres qui surplombent l'eau, des bancs de gravier et des baies envasées. Bords chauds et peu profonds au printemps et en été ; zones plus profondes en hiver.",
+   "when": "Fraie de la fin du printemps au début de l'été sur les hauts-fonds herbeux, quand l'eau atteint environ 18 °C. Se nourrit surtout du printemps à l'automne, souvent à l'aube, au crépuscule et la nuit. Encore prise en hiver, mais plus lentement.",
+   "tactics": "Pêchez une bouillette montée sur cheveu ou du maïs avec un montage bolt rig sur un petit tapis d'amorce et attendez. En été, approchez-vous des bordures et présentez du pain ou des croquettes pour chien en surface aux poissons qui se nourrissent là.",
+   "eating": "Largement consommée en Europe et en Asie ; elle peut avoir un goût de vase dans certaines eaux. Utilisez un tapis de réception et décrochez avec soin les poissons que vous remettez à l'eau.",
+   "care": "En Australie et dans certaines régions d'Amérique du Nord, c'est une espèce nuisible qu'il est souvent interdit de relâcher vivante. De nombreux plans d'eau européens exigent de remettre toutes les carpes.",
+   "baits": [
+    "Bouillettes",
+    "Maïs doux",
+    "Pain",
+    "Pellets",
+    "Vers",
+    "Tigernuts"
+   ],
+   "lures": [
+    "Mouches au pain ou aux croquettes",
+    "Petites nymphes",
+    "Mouches œuf de carpe"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Le carassin n'a pas de barbillons et un corps plus haut et plus rond ; la carpe commune a quatre barbillons.",
+    "tench": "La tanche est vert olive avec de minuscules écailles, des yeux rouges et seulement deux petits barbillons."
+   }
+  },
+  "europeanPerch": {
+   "name": "Perche",
+   "summary": "La perche rayée des lacs et rivières d'Europe, aussi introduite en Australie sous le nom de redfin. Hardie, facile à prendre et bonne à manger.",
+   "identify": "Dos bossu, corps verdâtre avec cinq à neuf barres verticales sombres. Deux dorsales séparées, la première épineuse avec une tache sombre à l'arrière. Pelviennes et anale orange à rouges. Écailles rugueuses.",
+   "where": "Lacs, rivières lentes, canaux et réservoirs. Autour des herbiers, des roseaux, des pontons, des amarrages de bateaux, des arbres immergés et des cassures. Les petites perches vivent en bancs près du bord ; les plus grosses restent plus profond et près des obstacles.",
+   "when": "Fraie au printemps et dépose ses pontes en rubans sur les herbes et les branches. Mord toute l'année ; l'automne et l'hiver donnent les plus gros poissons. Plus active à l'aube, au crépuscule et par temps couvert.",
+   "tactics": "Pêchez au drop-shot un petit leurre souple près des pontons, des bateaux et des cassures, en le laissant à peine bouger. Ou pêchez un ver au flotteur près des obstacles ; les perches se tiennent souvent sous les bateaux amarrés.",
+   "eating": "Excellents filets blancs et fermes. Nageoires épineuses et écailles dures ; pelez-la ou levez les filets.",
+   "care": "Épines acérées sur la dorsale et l'opercule. Dans certaines régions d'Australie, la redfin est une espèce nuisible déclarée qu'il est interdit de relâcher vivante ou de déplacer.",
+   "baits": [
+    "Vers",
+    "Asticots",
+    "Petits poissons vifs",
+    "Crevettes",
+    "Casters"
+   ],
+   "lures": [
+    "Petites cuillères tournantes",
+    "Leurres souples au drop-shot",
+    "Petits jigs",
+    "Petits crankbaits",
+    "Streamers"
+   ],
+   "lookAlikes": {
+    "yellowPerch": "La perchaude lui ressemble beaucoup mais a les nageoires inférieures jaunâtres ; elle vit en Amérique du Nord, pas en Europe.",
+    "zander": "Le sandre est plus élancé, avec des yeux vitreux, des dents en crocs et des marques estompées ; la perche est bossue avec des barres marquées."
+   }
+  },
+  "commonBream": {
+   "name": "Brème",
+   "summary": "Un poisson de banc européen au corps haut, des lacs, canaux et rivières lentes. Pris en nombre à la feeder et au flotteur, un classique de la pêche en compétition.",
+   "identify": "Corps haut, mince et aplati sur les côtés, bronze chez l'adulte et argenté chez le jeune (brème bordelière). Longue nageoire anale. Petite tête avec une bouche qui se prolonge en tube vers le bas. Nageoires gris foncé. Très visqueuse.",
+   "where": "Grands lacs, réservoirs, canaux et rivières lentes et profondes. Se nourrit sur la vase molle en eau libre, souvent dans les parties centrales plus profondes. Les bancs se déplacent : cherchez les bulles et l'eau colorée.",
+   "when": "Fraie de la fin du printemps au début de l'été sur les hauts-fonds herbeux. Meilleure de la fin du printemps à l'automne. Se nourrit activement au crépuscule, la nuit et par temps chaud et couvert avec un peu de clapot.",
+   "tactics": "Pêchez à la feeder avec une cage ou une method feeder sur un tapis d'amorce garni d'asticots et de maïs, en lançant toujours au même endroit. Les bancs se nourrissent par à-coups : réapprovisionnez le poste.",
+   "eating": "Pleine d'arêtes et rarement mangée en Europe occidentale ; en général remise à l'eau. Ne la gardez que brièvement dans une grande bourriche.",
+   "care": "Dans certains pays, les poissons blancs de rivière sont protégés par une fermeture au printemps. Manipulez-la avec douceur ; son mucus épais protège la peau.",
+   "baits": [
+    "Asticots",
+    "Vers",
+    "Maïs doux",
+    "Casters",
+    "Pain",
+    "Pellets"
+   ],
+   "lures": [
+    "Petites nymphes",
+    "Mouches ver de vase",
+    "Petites mouches buzzer"
+   ],
+   "lookAlikes": {
+    "roach": "Le gardon a l'œil rouge, une anale courte et un corps plus rond ; la brème a une longue anale et un corps plat et visqueux.",
+    "crucianCarp": "Le carassin a une longue dorsale et une anale courte ; la brème a une dorsale courte et une longue anale."
+   }
+  },
+  "europeanSeaBass": {
+   "name": "Bar commun",
+   "summary": "Un prédateur argenté et combatif des côtes européennes. Il chasse dans les vagues, les rochers et les estuaires et prend leurres et appâts près du bord.",
+   "identify": "Corps argenté fuselé, dos gris foncé et ventre blanc. Deux dorsales séparées, la première avec de fortes épines. Épines acérées sur l'opercule. Grandes écailles. Les jeunes peuvent avoir des points noirs.",
+   "where": "Plages de ressac, récifs rocheux, murs de port, estuaires et embouchures. Chasse dans l'eau blanche, autour des rochers et le long des lignes de marée. Surtout en eau peu profonde près du bord pendant les mois chauds.",
+   "when": "Près de la côte surtout du printemps à la fin de l'automne, avec un pic en été et en automne. Fraie au large de l'hiver au début du printemps. Meilleur à marée montante, à l'aube, au crépuscule et la nuit, et dans le ressac après un coup de vent.",
+   "tactics": "À l'aube, lancez un poisson nageur ou un leurre de surface sur fond rocheux ou dans le ressac et ramenez régulièrement. Ou pêchez le crabe mou sur le fond dans les chenaux d'estuaire à marée montante.",
+   "eating": "Excellent à table, chair ferme et blanche. Attention aux épines lors de la manipulation et du filetage.",
+   "care": "Des règles strictes sont courantes au Royaume-Uni et dans l'UE : tailles minimales, quotas et périodes de remise à l'eau qui changent d'une année à l'autre. Les épines des nageoires et des opercules coupent.",
+   "baits": [
+    "Crabe mou",
+    "Néréis",
+    "Lançon",
+    "Calmar",
+    "Lanière de maquereau",
+    "Arénicole"
+   ],
+   "lures": [
+    "Leurres de surface",
+    "Lançons en plastique souple",
+    "Poissons nageurs",
+    "Jigs métalliques",
+    "Mouches Clouser"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticCod": {
+   "name": "Morue",
+   "summary": "Un grand poisson d'eaux froides de l'Atlantique Nord, pêché en bateau et du bord. Réputé pour sa qualité à table et la pêche hivernale.",
+   "identify": "Corps lourd avec trois dorsales et deux anales. Un seul barbillon sous le menton. Mâchoire supérieure plus longue que l'inférieure. Brun, vert ou rougeâtre avec des taches marbrées et une ligne latérale claire et courbe.",
+   "where": "Fonds rocheux, épaves, récifs et bancs de sable au large ; aussi plages abruptes, jetées et côtes rocheuses pendant les mois froids. Les gros poissons sont souvent plus profond, près des structures et des fonds de gravier ou de moules.",
+   "when": "Du bord, la pêche est la meilleure de la fin de l'automne à l'hiver, surtout après les tempêtes et par grandes marées. En bateau, la pêche sur épaves fonctionne une bonne partie de l'année. Fraie de la fin de l'hiver au printemps. Se nourrit de jour comme de nuit.",
+   "tactics": "En bateau, jiggez un pirk ou un shad souple près du fond sur les épaves et les récifs. Du bord, pêchez des cocktails d'arénicole et de calmar sur un montage pulley en fond rocheux après un coup de vent de mer.",
+   "eating": "Excellente chair blanche en feuillets. Saignez-le et mettez-le au froid dès la capture. Les stocks sont épuisés dans de nombreuses zones : ne prenez que ce qu'il vous faut.",
+   "care": "Les stocks de morue sont sous pression dans de nombreuses régions ; tailles minimales, quotas et fermetures sont courants et changent souvent.",
+   "baits": [
+    "Arénicole",
+    "Crabe mou",
+    "Calmar",
+    "Moule",
+    "Maquereau",
+    "Couteau"
+   ],
+   "lures": [
+    "Pirks",
+    "Shads en plastique souple",
+    "Plumes ou muppets",
+    "Jigs métalliques"
+   ],
+   "lookAlikes": {
+    "pollack": "Le lieu jaune a la mâchoire inférieure qui dépasse, une ligne latérale sombre et courbe et pas de barbillon au menton.",
+    "saithe": "La goberge a une ligne latérale claire et droite, la mâchoire inférieure un peu plus longue et seulement un minuscule barbillon, voire aucun.",
+    "whiting": "Le merlan est mince, avec une tache sombre à la base de la pectorale, et n'a pas de barbillon ou un très petit."
+   }
+  },
+  "atlanticMackerel": {
+   "name": "Maquereau",
+   "summary": "Un poisson rapide et grégaire de l'Atlantique Nord. Il arrive près de la côte en été et se prend en nombre aux plumes et aux petits leurres, pour la table ou l'appât.",
+   "identify": "Corps en torpille. Dos bleu-vert irisé avec des barres ondulées sombres, ventre blanc argenté. Deux dorsales bien séparées et une rangée de petites pinnules vers la queue profondément fourchue.",
+   "where": "Côte ouverte, jetées, murs de port, marques rocheuses et bateaux. Poursuit les petits poissons en pleine eau et en surface. Approche de la côte avec l'eau chaude et gagne des eaux plus profondes pour l'hiver.",
+   "when": "Près de la côte surtout de la fin du printemps au début de l'automne dans l'Atlantique Nord. Fraie au printemps et au début de l'été. Meilleur à l'aube, au crépuscule et à marée montante, souvent là où des oiseaux plongeurs trahissent des poissons fourrage.",
+   "tactics": "Lancez un train de plumes ou un petit leurre métallique depuis une jetée ou un bateau, laissez couler, puis ramenez vite avec des relevés. Dès qu'un poisson est pris, le banc est en général tout près.",
+   "eating": "Riche, gras et très bon frais. Il se gâte vite : gardez-le au frais et mangez-le ou congelez-le le jour même.",
+   "care": "Ne prenez que ce que vous utiliserez. Certaines zones ont des quotas pour le maquereau.",
+   "baits": [
+    "Lanière de maquereau",
+    "Lançon",
+    "Lanière de poisson sous flotteur",
+    "Néréis"
+   ],
+   "lures": [
+    "Plumes",
+    "Petites cuillères tournantes métalliques",
+    "Montages sabiki",
+    "Petits jigs métalliques"
+   ],
+   "lookAlikes": {}
+  },
+  "seaTrout": {
+   "name": "Truite brune de mer",
+   "summary": "La forme marine de la truite brune (Salmo trutta, la même espèce que truite brune). Remonte de la mer vers les rivières pour frayer et se pêche surtout la nuit.",
+   "identify": "Corps argenté comme un saumon, avec des points noirs, souvent en X, surtout au-dessus de la ligne latérale. Pédoncule caudal épais et queue carrée. La mâchoire supérieure dépasse l'arrière de l'œil. Même espèce que la truite brune.",
+   "where": "Estuaires, lochs marins, côtes abritées et rivières. En rivière, elle repose de jour dans les fosses profondes et sous les abris, puis sort la nuit vers les queues de fosses et les plats courants. En mer, près des algues, des rochers et des embouchures.",
+   "when": "Remonte les rivières surtout de la fin du printemps à l'automne, avec un pic en été. Fraie de la fin de l'automne à l'hiver. En rivière, pêchez de nuit, idéalement après la tombée du jour par les chaudes nuits d'été. En eau salée, à l'aube et au crépuscule.",
+   "tactics": "La nuit, faites balayer une mouche noyée en travers et vers l'aval dans les queues de fosses avec une soie plongeante lente. En estuaire et sur la côte, lancez de fines cuillères ou de petits leurres type vairon sur les algues et les rochers à l'aube.",
+   "eating": "Excellente chair rose. De nombreuses rivières encouragent à relâcher les gros poissons ou ceux qui ont pris leur robe de frai.",
+   "care": "Permis, saisons, règles sur les techniques et remise à l'eau obligatoire sont courants. Gardez le poisson mouillé et dans l'eau pour le décrocher.",
+   "baits": [
+    "Vers",
+    "Lançon",
+    "Petits poissons",
+    "Crevettes grises",
+    "Néréis"
+   ],
+   "lures": [
+    "Mouches noyées",
+    "Mouches tube",
+    "Petites cuillères tournantes",
+    "Fines cuillères ondulantes",
+    "Petits leurres type vairon",
+    "Leurres de surface"
+   ],
+   "lookAlikes": {
+    "atlanticSalmon": "Le saumon a un pédoncule caudal fin, une queue fourchue et une mâchoire qui s'arrête sous l'œil ; chez la truite de mer, elle dépasse l'œil.",
+    "brownTrout": "Même espèce. La truite brune de rivière est dorée avec des points rouges ; la truite de mer est argentée avec des points noirs."
+   }
+  },
+  "flounder": {
+   "name": "Plie",
+   "summary": "Un petit poisson plat des côtes d'Europe qui remonte aussi en eau douce. Pris sur les plages, dans les estuaires et les rivières, souvent en hiver.",
+   "identify": "Poisson plat ovale, yeux en général du côté droit. Face supérieure brune à verdâtre, parfois avec des taches orange ternes. Écailles rugueuses et piquantes le long de la ligne latérale et à la base des nageoires. Face inférieure blanche.",
+   "where": "Estuaires de vase et de sable, ports, rivières à marée et plages abritées. Remonte les chenaux et les criques à marée montante pour se nourrir sur les vasières. Peut remonter loin dans les rivières jusqu'en eau douce.",
+   "when": "Meilleur en estuaire de la fin de l'été à l'hiver. Gagne la mer pour frayer de la fin de l'hiver au printemps. Se nourrit à la marée montante et pendant le début du jusant, de jour comme de nuit.",
+   "tactics": "Pêchez la néréis ou le crabe mou avec un montage à deux hameçons (paternoster) dans les chenaux d'estuaire à marée montante. De petites perles brillantes au-dessus de l'hameçon aident. Ramenez lentement toutes les quelques minutes pour déplacer l'appât.",
+   "eating": "Correct à bon à table, meilleur frais et d'eau propre. Levez les filets ou cuisez-le entier.",
+   "care": "Des tailles minimales de débarquement s'appliquent dans certaines zones.",
+   "baits": [
+    "Néréis",
+    "Crabe mou",
+    "Arénicole",
+    "Moule",
+    "Crevettes grises"
+   ],
+   "lures": [
+    "Cuillères à flet avec appât",
+    "Petits vers en plastique souple",
+    "Montages à perles attractives"
+   ],
+   "lookAlikes": {
+    "plaice": "La plie d'Europe a des taches orange vif, la peau lisse et des bosses osseuses derrière les yeux ; la plie est rugueuse à la base des nageoires."
+   }
+  },
+  "stripedBass": {
+   "name": "Bar rayé",
+   "summary": "Un grand bar rayé de la côte atlantique des États-Unis, qui remonte les rivières pour frayer ; aussi introduit dans des lacs. Une cible de choix au surfcasting et en estuaire.",
+   "identify": "Long corps argenté avec sept ou huit rayures sombres continues sur les flancs. Deux dorsales séparées, la première épineuse. Dos olive foncé à bleu, ventre blanc. Mâchoire inférieure légèrement plus longue.",
+   "where": "Plages de ressac, côtes rocheuses, jetées, passes, estuaires et rivières à marée ; en lac, eau libre au-dessus des pointes et des chenaux. Se tient sur les remous, les lignes de courant et les bancs de poissons fourrage. Remonte vers le nord au printemps et redescend vers le sud à l'automne.",
+   "when": "Fraie au printemps en rivière. Sur la côte atlantique, les migrations de printemps et d'automne sont les meilleurs moments. Se nourrit surtout à faible luminosité, la nuit et pendant les marées en mouvement ; en été, les poissons descendent souvent en profondeur ou se nourrissent la nuit.",
+   "tactics": "À l'aube et au crépuscule, lancez des poissons nageurs ou des bucktails dans le ressac, les remous et les passes et ramenez régulièrement. Ou posez des morceaux de menhaden sur le fond avec un hameçon circle à marée descendante.",
+   "eating": "Bonne chair blanche. Les gros poissons accumulent plus de contaminants ; suivez les avis de l'État et respectez les limites.",
+   "care": "Fenêtres de taille, tailles minimales, saisons et règles sur les hameçons circle sont courantes et changent souvent. Remettez les gros reproducteurs à l'eau avec précaution.",
+   "baits": [
+    "Menhaden",
+    "Palourdes",
+    "Anguilles",
+    "Vers de vase",
+    "Vers de sable",
+    "Calmar"
+   ],
+   "lures": [
+    "Jigs bucktail",
+    "Shads en plastique souple",
+    "Poissons nageurs",
+    "Pencils de surface",
+    "Mouches Clouser"
+   ],
+   "lookAlikes": {
+    "whiteBass": "Le bar blanc est plus court et plus haut, avec des rayures estompées et discontinues ; le bar rayé est plus long avec des rayures nettes et continues."
+   }
+  },
+  "redDrum": {
+   "name": "Tambour rouge",
+   "summary": "Un tambour cuivré des côtes atlantique et du golfe des États-Unis. Se nourrit dans les marais et les platiers peu profonds, un favori de la pêche à vue.",
+   "identify": "Corps long, dos cuivré à bronze virant au ventre blanc. Une ou plusieurs taches noires près de la base de la queue. Bouche tournée vers le bas sans barbillons au menton. Queue à bord droit.",
+   "where": "Platiers peu profonds, bords de marais, bancs d'huîtres, embouchures de criques, pontons et ressac. Les petits poissons vivent en estuaire et dans les marais, souvent la queue hors de l'eau en eau peu profonde. Les gros reproducteurs restent dans le ressac et près des passes.",
+   "when": "Présent toute l'année sur une grande partie de son aire. Les gros poissons fraient de la fin de l'été à l'automne près des passes. Meilleur pendant les marées en mouvement ; la marée montante pousse les poissons sur les platiers. Se nourrit de jour comme de nuit.",
+   "tactics": "Lancez à vue une cuillère dorée ou un leurre souple devant les poissons qui fouillent le fond sur les platiers. Dans le ressac et les passes, pêchez du mulet coupé ou du crabe sur le fond avec un hameçon circle.",
+   "eating": "Les poissons de taille moyenne sont très bons ; les gros « bull reds » sont grossiers et en général relâchés.",
+   "care": "Fenêtres de taille et quotas sont courants ; les gros reproducteurs doivent en général être relâchés. Utilisez des hameçons circle avec les appâts.",
+   "baits": [
+    "Crevettes",
+    "Morceaux de mulet",
+    "Crabe",
+    "Menhaden",
+    "Poisson coupé"
+   ],
+   "lures": [
+    "Cuillères dorées",
+    "Paddletails en plastique souple",
+    "Jigs",
+    "Walkers de surface",
+    "Mouches crabe et crevette"
+   ],
+   "lookAlikes": {
+    "spottedSeatrout": "L'acoupa tacheté a de nombreux petits points sur le dos et les nageoires et deux gros crocs ; le tambour rouge a quelques points près de la queue."
+   }
+  },
+  "smallmouthBass": {
+   "name": "Achigan à petite bouche",
+   "summary": "Un achigan combatif des lacs et rivières frais et clairs d'Amérique du Nord. Connu pour ses sauts et ses fortes sorties sur matériel léger.",
+   "identify": "Corps bronze à brun avec des barres verticales ou des plaques sombres. Œil rouge chez beaucoup de poissons. La mâchoire supérieure s'arrête sous l'œil, sans le dépasser. Échancrure peu profonde entre la dorsale épineuse et la molle.",
+   "where": "Lacs rocheux et à fond de gravier et rivières claires avec du courant. Pointes, blocs, platiers de gravier, corniches et ruptures de courant. Remonte en eau peu profonde au printemps et gagne les structures rocheuses plus profondes en été.",
+   "when": "Fraie au printemps vers 15 à 18 °C sur des nids de gravier. Actif du printemps à l'automne, avec une bonne alimentation à l'automne. Faible luminosité et jours de vent aident en eau claire.",
+   "tactics": "Traînez lentement un tube ou un montage Ned sur les roches et le gravier, en imitant une écrevisse. En rivière, lancez un petit crankbait en travers des ruptures de courant derrière les blocs.",
+   "eating": "Bonne chair blanche et ferme. Beaucoup de pêcheurs relâchent l'achigan à petite bouche, surtout les gros.",
+   "care": "Certaines eaux limitent la prise pendant la fraie ou sont en remise à l'eau obligatoire. Gardez près de son nid un poisson qui le protège quand vous le relâchez.",
+   "baits": [
+    "Écrevisses",
+    "Larves de megaloptère",
+    "Vairons vivants",
+    "Sangsues",
+    "Gros vers de terre"
+   ],
+   "lures": [
+    "Jigs tube",
+    "Montages Ned",
+    "Plastiques au drop-shot",
+    "Jerkbaits",
+    "Crankbaits",
+    "Jigs à poils"
+   ],
+   "lookAlikes": {
+    "largemouthBass": "L'achigan à grande bouche a une bande sombre sur le flanc et la mâchoire qui dépasse l'œil ; celui à petite bouche est bronze avec des barres et la mâchoire s'arrête sous l'œil."
+   }
+  },
+  "muskellunge": {
+   "name": "Maskinongé",
+   "summary": "Le plus grand des brochets d'Amérique du Nord, un trophée rare et puissant. Connu comme le poisson aux dix mille lancers.",
+   "identify": "Corps très long avec la dorsale très reculée. Mâchoires en bec de canard garnies de grandes dents. Vert clair, argenté ou bronze avec des barres ou des taches sombres, ou sans marques. Moitié inférieure de la joue et de l'opercule sans écailles.",
+   "where": "Lacs clairs et grandes rivières. Bordures d'herbiers, récifs rocheux, pointes, et eau libre près des poissons fourrage en été. Les gros poissons sont souvent près des bordures d'herbiers les plus profondes et des hauts-fonds.",
+   "when": "Fraie au printemps, en général après le brochet, dans des baies peu profondes. La fin de l'été et l'automne sont les meilleurs moments, avec les plus gros poissons en eau froide avant le gel. Les jours couverts et le lever ou le coucher de la lune peuvent déclencher l'alimentation.",
+   "tactics": "Lancez de gros bucktails ou jerkbaits au-dessus des bordures d'herbiers et terminez chaque ramenée par un huit au bateau. À l'automne, pêchez à la traîne de gros crankbaits le long des cassures.",
+   "eating": "Comestible mais presque toujours relâché ; il grandit lentement et ses effectifs sont faibles.",
+   "care": "Des tailles minimales élevées et la remise à l'eau obligatoire sont courantes. Utilisez du matériel lourd, une grande épuisette, une longue pince et des bas de ligne en acier ; gardez le poisson dans l'eau.",
+   "baits": [
+    "Gros meuniers vivants",
+    "Gros ménés vivants",
+    "Gros poissons-appâts morts"
+   ],
+   "lures": [
+    "Gros spinners bucktail",
+    "Jerkbaits",
+    "Glide baits",
+    "Gros swimbaits souples",
+    "Leurres de surface"
+   ],
+   "lookAlikes": {
+    "northernPike": "Le brochet a des taches claires sur un corps sombre et la joue entièrement écailleuse ; le maskinongé a des marques sombres sur un corps clair."
+   }
+  },
+  "yellowPerch": {
+   "name": "Perchaude",
+   "summary": "Une petite perche nord-américaine qui vit en banc. Facile à prendre, abondante et l'un des meilleurs poissons de poêle, surtout sous la glace.",
+   "identify": "Corps jaune à doré avec six à huit barres verticales sombres. Deux dorsales séparées, la première épineuse. Nageoires inférieures jaunâtres à orange. Petite bouche, pas de grandes dents.",
+   "where": "Lacs, étangs, réservoirs et rivières lentes. Près des bordures d'herbiers, des platiers de sable, des bosses rocheuses et des fonds mous juste après les cassures. Les bancs descendent en été et en hiver.",
+   "when": "Fraie au début du printemps, avec des rubans d'œufs gélatineux sur les herbes et les branchages. Mord toute l'année et c'est une espèce de choix de la pêche sur glace. Se nourrit surtout de jour, mieux le matin et le soir.",
+   "tactics": "Repérez un banc à l'électronique et jiggez une petite cuillère ou un jig garni juste sur le fond. Quand une perchaude mord, restez en place. En été, pêchez des vairons au flotteur le long des bordures d'herbiers.",
+   "eating": "Excellents filets blancs et doux. Nageoires épineuses ; levez les filets ou écaillez avec soin.",
+   "care": "Nageoires et opercules épineux. Les quotas sur les poissons de poêle sont courants.",
+   "baits": [
+    "Vairons vivants",
+    "Vers",
+    "Vers de cire",
+    "Yeux de perchaude",
+    "Asticots"
+   ],
+   "lures": [
+    "Petits jigs",
+    "Cuillères à jigging",
+    "Petites cuillères tournantes",
+    "Plastiques au drop-shot"
+   ],
+   "lookAlikes": {
+    "europeanPerch": "Presque jumelle ; la perche européenne a les nageoires inférieures orange-rouge et vit en Europe et en Australie.",
+    "walleye": "Le jeune doré a des yeux vitreux, des dents acérées et des selles, pas de larges barres."
+   }
+  },
+  "bluegill": {
+   "name": "Crapet arlequin",
+   "summary": "Un petit poisson-soleil présent dans presque tous les étangs et lacs nord-américains. Facile à prendre, idéal pour les débutants et les pêcheurs à la mouche.",
+   "identify": "Corps rond et plat, olive à bleu-violet avec de faibles barres verticales. Oreillette noire à l'opercule et tache sombre à l'arrière de la dorsale molle. Très petite bouche. Les mâles en fraie ont la poitrine orange.",
+   "where": "Étangs, lacs et rivières lentes. Herbiers peu profonds, pontons, nénuphars et arbres tombés. Les colonies de fraie creusent des nids ronds sur le sable ou le gravier en eau peu profonde. Les plus gros poissons sont plus profond en été.",
+   "when": "Fraie de la fin du printemps à l'été quand l'eau dépasse environ 20 °C, souvent par vagues. Plus actif pendant les mois chauds, de jour. Ralentit en eau froide mais mord sous la glace.",
+   "tactics": "Suspendez un morceau de ver sous un petit flotteur près des pontons ou des bordures d'herbiers. À la mouche, pêchez un petit popper ou une nymphe à pattes de caoutchouc au-dessus des nids.",
+   "eating": "Chair blanche et sucrée, bonne frite entière ou en petits filets.",
+   "care": "La prise des poissons de poêle est en général permise mais souvent limitée. Pour équilibrer les étangs où les poissons restent nains, gardez les plus petits.",
+   "baits": [
+    "Vers",
+    "Grillons",
+    "Vers de cire",
+    "Vers de farine",
+    "Pain"
+   ],
+   "lures": [
+    "Petits jigs",
+    "Petits poppers",
+    "Nymphes",
+    "Petites cuillères tournantes",
+    "Minuscules leurres souples"
+   ],
+   "lookAlikes": {
+    "blackCrappie": "Le marigane a des mouchetures noires, une grande bouche et une longue anale ; le crapet arlequin a une minuscule bouche et une oreillette sombre."
+   }
+  },
+  "blackCrappie": {
+   "name": "Marigane noire",
+   "summary": "Un poisson de poêle nord-américain qui vit en banc, réputé excellent à table. Pêché autour des branchages, des pontons et des arbres immergés, et sous la glace.",
+   "identify": "Corps haut, plat et argenté avec des mouchetures noires irrégulières. Grande bouche. Longues anale et dorsale presque de même taille, la dorsale avec sept ou huit épines. L'arrière de la tête forme un creux.",
+   "where": "Lacs clairs, réservoirs, étangs et rivières lentes. Amas de branches, arbres debout, pontons, piles de ponts et bordures d'herbiers. Souvent suspendue en eau libre au-dessus des cuvettes profondes en été et en hiver.",
+   "when": "Fraie au printemps quand l'eau atteint environ 15 à 18 °C, dans des abris peu profonds. Le printemps est la période la plus facile. Se nourrit surtout à l'aube, au crépuscule et la nuit sous les lampes. Mord bien sous la glace.",
+   "tactics": "Faites descendre à la verticale un petit jig ou un vairon dans les amas de branches et les arbres, en explorant profondeur par profondeur. Au printemps, pêchez un jig au flotteur à faible profondeur le long des abris près des zones de fraie.",
+   "eating": "Excellente chair blanche, douce et en feuillets. La bouche fine se déchire facilement ; sortez le poisson avec douceur.",
+   "care": "Les quotas et les tailles minimales sont courants pour la marigane.",
+   "baits": [
+    "Vairons vivants",
+    "Petits ménés",
+    "Vers de cire"
+   ],
+   "lures": [
+    "Petits jigs tube",
+    "Grubs à queue frisée",
+    "Jigs à poils",
+    "Petites cuillères ondulantes",
+    "Petites cuillères tournantes"
+   ],
+   "lookAlikes": {
+    "bluegill": "Le crapet arlequin a une minuscule bouche et une oreillette sombre ; la marigane est mouchetée avec une grande bouche aux lèvres fines."
+   }
+  },
+  "channelCatfish": {
+   "name": "Barbue de rivière",
+   "summary": "Le poisson-chat le plus répandu en Amérique du Nord, en rivière, lac et étang. Bon combattant et bon à manger.",
+   "identify": "Corps lisse sans écailles, gris à olive avec le ventre clair. Les jeunes et les poissons moyens ont des taches sombres éparses. Queue profondément fourchue. Anale arrondie. Huit barbillons autour de la bouche.",
+   "where": "Rivières, réservoirs, lacs et étangs. Fosses, bords de chenaux, berges creusées, embâcles et enrochements. En rivière, fosses profondes et côté aval des ruptures de courant.",
+   "when": "Fraie de la fin du printemps au début de l'été en eau chaude, dans des cavités. Meilleur pendant les mois chauds. Se nourrit surtout au crépuscule et la nuit, et après la pluie qui fait monter et colore l'eau.",
+   "tactics": "Pêchez du poisson coupé ou du foie sur un montage à plomb coulissant sur le fond des fosses et des bords de chenaux, la nuit. Utilisez un hameçon circle et laissez la canne se charger avant de ramener.",
+   "eating": "Très bonne à table, surtout les petits poissons d'eau propre. Pelez-la avant de la cuire.",
+   "care": "Les épines acérées de la dorsale et des pectorales peuvent causer des blessures douloureuses. Tenez le poisson derrière les pectorales.",
+   "baits": [
+    "Foie de poulet",
+    "Alose coupée",
+    "Gros vers de terre",
+    "Appâts puants",
+    "Crevettes",
+    "Pâte"
+   ],
+   "lures": [
+    "Jigs garnis d'appât",
+    "Petits crankbaits",
+    "Petites cuillères ondulantes"
+   ],
+   "lookAlikes": {
+    "blueCatfish": "Le poisson-chat bleu n'a pas de taches et une anale à bord droit ; celle de la barbue de rivière est arrondie.",
+    "flatheadCatfish": "Le poisson-chat à tête plate a la tête aplatie, la mâchoire inférieure qui dépasse et la queue carrée ; la barbue de rivière a la queue fourchue."
+   }
+  },
+  "blueCatfish": {
+   "name": "Poisson-chat bleu",
+   "summary": "Le plus grand poisson-chat d'Amérique du Nord. Vit dans les grands fleuves et réservoirs et se pêche pour sa taille de trophée.",
+   "identify": "Corps massif sans écailles, bleu ardoise à gris dessus, blanc dessous, sans taches sombres. Queue profondément fourchue. Longue anale à bord droit. Huit barbillons autour de la bouche. Dos bossu chez les gros poissons.",
+   "where": "Grands fleuves, réservoirs et rivières à marée. Chenaux profonds, corniches, fosses d'affouillement sous les barrages et lignes de courant. Suit les bancs d'aloses, souvent en eau libre.",
+   "when": "Fraie de la fin du printemps au début de l'été, dans des cavités. Actif toute l'année, avec une bonne pêche hivernale des gros poissons. Se nourrit de jour comme de nuit, souvent mieux dans le courant sous les barrages.",
+   "tactics": "Ancrez-vous en amont d'une fosse profonde ou d'une corniche et pêchez de l'alose fraîche coupée sur le fond avec un hameçon circle. Faites dériver lentement des appâts le long des cassures de chenal en hiver.",
+   "eating": "Les petits poissons sont bons à manger. Les gros vieux poissons accumulent plus de contaminants ; suivez les avis locaux.",
+   "care": "Épines de nageoires acérées. Introduit et envahissant dans certaines eaux hors de son aire d'origine, où sa prise peut être encouragée. Des limites de trophée s'appliquent à certains endroits.",
+   "baits": [
+    "Alose coupée",
+    "Tassergal coupé",
+    "Alose vivante",
+    "Blanc de poulet",
+    "Crapet coupé"
+   ],
+   "lures": [
+    "Gros jigs",
+    "Cuillères ondulantes",
+    "Leurres à lame"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "La barbue de rivière a souvent des taches sombres et une anale arrondie ; le poisson-chat bleu n'a pas de taches et une anale droite.",
+    "flatheadCatfish": "Le poisson-chat à tête plate est marbré jaune-brun avec la queue carrée ; le bleu est gris-bleu avec la queue fourchue."
+   }
+  },
+  "flatheadCatfish": {
+   "name": "Poisson-chat à tête plate",
+   "summary": "Un grand poisson-chat prédateur des rivières et réservoirs d'Amérique du Nord. Il mange du poisson vivant et se prend surtout la nuit près de gros obstacles.",
+   "identify": "Tête très plate et large avec la mâchoire inférieure qui dépasse. Marbré de jaune, d'olive et de brun. Queue carrée à légèrement échancrée, pas fourchue. Petits yeux. Huit barbillons autour de la bouche.",
+   "where": "Rivières et réservoirs avec embâcles, arbres immergés, berges creusées, tas de pierres et fosses profondes. Reste dans les gros obstacles de jour et gagne des platiers et bords moins profonds pour chasser la nuit.",
+   "when": "Fraie au début de l'été dans des cavités et des trous. Meilleur de la fin du printemps au début de l'automne en eau chaude. Se nourrit surtout la nuit ; du crépuscule à après minuit est le meilleur moment.",
+   "tactics": "La nuit, pêchez un poisson-appât vif sur un montage lourd près des embâcles ou du bord d'une fosse profonde. Utilisez un fil solide et un gros hameçon circle, et laissez au poisson le temps de retourner l'appât.",
+   "eating": "Considérée comme le meilleur gros poisson-chat à table : chair blanche et ferme. Relâchez les très gros reproducteurs.",
+   "care": "Les règles sur l'emploi de poissons-appâts vifs varient selon les régions. Épines de nageoires acérées. Envahissant dans certaines rivières hors de son aire d'origine.",
+   "baits": [
+    "Poissons-soleil vivants",
+    "Barbottes vivantes",
+    "Aloses vivantes",
+    "Meuniers vivants"
+   ],
+   "lures": [
+    "Gros jigs",
+    "Gros crankbaits",
+    "Gros swimbaits"
+   ],
+   "lookAlikes": {
+    "channelCatfish": "La barbue de rivière a la queue fourchue et la mâchoire supérieure qui avance ; le poisson-chat à tête plate a la queue carrée et la mâchoire inférieure plus longue.",
+    "blueCatfish": "Le poisson-chat bleu est gris-bleu avec la queue fourchue ; celui à tête plate est marbré jaune-brun avec la queue carrée."
+   }
+  },
+  "brownTrout": {
+   "name": "Truite brune",
+   "summary": "La forme de rivière et de lac de Salmo trutta, la même espèce que la truite de mer. Une truite méfiante et combative, prisée des pêcheurs à la mouche et au leurre en eau fraîche et propre.",
+   "identify": "Dos brun doré à olive, flancs beurre avec des points noirs et rouges, souvent cerclés de clair. Queue carrée ou légèrement fourchue avec peu ou pas de points. Nageoire adipeuse souvent teintée d'orange. Même espèce que la truite de mer argentée.",
+   "where": "Reste près des abris : berges creusées, blocs, herbiers et queues de fosses. En rivière, cherchez les lignes entre eau rapide et eau lente. En lac, elle patrouille les bordures et les cassures, et descend plus profond par forte chaleur.",
+   "when": "Fraie à l'automne et au début de l'hiver sur du gravier propre. Plus active quand l'eau est vers 8 à 16 °C. Meilleure au printemps et à l'automne ; en été, pêchez à l'aube, au crépuscule et la nuit. Se nourrit avec ardeur pendant les éclosions d'insectes et quand la pluie colore l'eau.",
+   "tactics": "Lancez en amont et laissez une nymphe ou une mouche sèche dériver naturellement dans les lignes de courant et les têtes de fosses. En eau colorée, faites balayer une cuillère tournante ou un streamer en travers et vers l'aval devant les abris, puis ramenez près de la berge.",
+   "eating": "Bonne à table, chair rose à blanche. Ne gardez que de petits poissons là où c'est permis et relâchez les gros poissons sauvages, qui sont les reproducteurs.",
+   "care": "Fermetures, tailles minimales et eaux réservées à la mouche ou en remise à l'eau obligatoire sont courantes. Beaucoup d'eaux exigent un permis en plus d'une licence. Mouillez vos mains avant de la manipuler.",
+   "baits": [
+    "Ver de terre",
+    "Asticots",
+    "Larves de phrygane",
+    "Petit vairon",
+    "Sauterelle"
+   ],
+   "lures": [
+    "Cuillère tournante",
+    "Petite cuillère ondulante",
+    "Poisson nageur type vairon",
+    "Mouche sèche",
+    "Nymphe",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "seaTrout": "Même espèce. La truite de mer est argentée avec moins de points, en forme de X, après son séjour en mer ; la truite brune reste dorée avec des points rouges.",
+    "rainbowTrout": "L'arc-en-ciel a une bande latérale rose et de nombreux petits points sur la queue ; la fario n'a pas de bande et la queue presque sans points.",
+    "atlanticSalmon": "Le saumon a la queue fourchue, un pédoncule caudal fin et une mâchoire qui s'arrête sous l'œil ; chez la truite, elle dépasse l'œil."
+   }
+  },
+  "brookTrout": {
+   "name": "Omble de fontaine",
+   "summary": "Un petit omble aux couleurs vives, originaire de l'est de l'Amérique du Nord et introduit dans une partie de l'Europe. Vit dans les ruisseaux et étangs froids et propres, apprécié pour sa beauté.",
+   "identify": "Dos olive foncé avec des marbrures claires en vermicelures, des points clairs et de petits points rouges cerclés de bleu sur les flancs. Nageoires inférieures au bord avant blanc vif suivi de noir. Queue presque carrée.",
+   "where": "Ruisseaux froids de tête de bassin, ruisseaux alimentés par des sources, étangs de castors et lacs clairs. Se tient sous les troncs, les berges creusées et dans les fosses sous les chutes. Évite l'eau bien au-dessus de 20 °C : en été, cherchez près des sources et des arrivées d'eau.",
+   "when": "Fraie à l'automne sur du gravier, souvent là où l'eau souterraine remonte. Se nourrit bien du printemps à l'automne tant que l'eau reste fraîche. La faible luminosité de l'aube et du crépuscule est la meilleure sur les petits ruisseaux. Sous la glace en hiver sur certains lacs.",
+   "tactics": "Approchez les petits ruisseaux bas et lentement depuis l'aval. Déposez un ver ou une nymphe dans chaque poche et sous chaque tronc. Sur les étangs, un petit streamer ou une petite cuillère tournante ramenés lentement près des bordures d'herbiers marchent bien.",
+   "eating": "Excellente, chair douce. Les poissons sont petits : n'en gardez que quelques-uns là où c'est légal. Les poissons sauvages des petits ruisseaux se surpêchent facilement.",
+   "care": "Les populations sauvages indigènes sont protégées dans certaines régions, alors qu'ailleurs l'espèce n'est pas indigène et sa prise est encouragée. Vérifiez les règles et les saisons locales.",
+   "baits": [
+    "Ver de terre",
+    "Petite larve",
+    "Ver de farine",
+    "Sauterelle",
+    "Grillon"
+   ],
+   "lures": [
+    "Petite cuillère tournante",
+    "Micro-cuillère",
+    "Mouche sèche",
+    "Nymphe",
+    "Petit streamer"
+   ],
+   "lookAlikes": {
+    "brownTrout": "L'omble de fontaine a des points clairs sur un corps sombre et des vermiculures sur le dos ; la truite brune a des points sombres sur un corps clair.",
+    "lakeTrout": "Le touladi a la queue profondément fourchue, pas de points rouges et une teinte grise ; l'omble de fontaine a la queue plus carrée et des points rouges.",
+    "arcticChar": "L'omble chevalier n'a pas les vermiculures sur le dos et la dorsale que l'omble de fontaine montre toujours."
+   }
+  },
+  "lakeTrout": {
+   "name": "Touladi",
+   "summary": "Un grand omble de longue vie des lacs profonds et froids d'Amérique du Nord. Pêché à la traîne en été et sous la glace en hiver, il grandit lentement et peut atteindre une grande taille.",
+   "identify": "Corps gris à vert couvert de points clairs, sans points rouges ni roses. Queue profondément fourchue. Grosse tête et grande bouche avec des dents acérées. Les nageoires inférieures peuvent avoir un fin liseré blanc.",
+   "where": "Lacs profonds, clairs et froids. Près de la surface et du rivage au printemps après la débâcle et de nouveau à l'automne. En été, il descend en profondeur, souvent entre 15 et 40 m, sous la thermocline près des récifs, des bosses et des bancs de poissons fourrage.",
+   "when": "Fraie à l'automne sur des hauts-fonds rocheux, souvent la nuit. Peu profond au printemps et à la fin de l'automne, profond tout l'été. Préfère l'eau vers 8 à 12 °C. Très populaire sous la glace en hiver. La lumière compte moins en eau profonde.",
+   "tactics": "Pêchez à la traîne des cuillères ou des poissons nageurs avec des downriggers ou du lead core à la profondeur où le sonar montre des poissons fourrage. Sous la glace, jiggez un tube ou une lourde cuillère près du fond, puis relevez-la lentement pour attirer les poissons.",
+   "eating": "Chair riche et grasse. Les gros poissons accumulent plus de contaminants dans certains lacs : vérifiez les avis locaux et privilégiez les petits poissons pour la table.",
+   "care": "La croissance lente rend les populations faciles à surpêcher : beaucoup d'eaux ont des limites et des saisons. Un poisson remonté de grande profondeur peut demander une remise à l'eau soigneuse et rapide.",
+   "baits": [
+    "Éperlan mort",
+    "Lanières de cisco",
+    "Chair de meunier",
+    "Vairon"
+   ],
+   "lures": [
+    "Jig lourd",
+    "Jig tube",
+    "Cuillère de traîne",
+    "Cuillère flutter",
+    "Gros swimbait"
+   ],
+   "lookAlikes": {
+    "brookTrout": "L'omble de fontaine a des points rouges, des vermiculures sur le dos et une queue presque carrée ; le touladi a la queue profondément fourchue.",
+    "arcticChar": "L'omble chevalier montre souvent des points roses ou rouges sur le ventre et une queue moins fourchue ; chez le touladi, tous les points sont clairs."
+   }
+  },
+  "chinookSalmon": {
+   "name": "Saumon chinook",
+   "summary": "Le plus grand des saumons du Pacifique, aussi appelé saumon royal. Anadrome, avec des populations d'eau douce introduites à certains endroits, comme les Grands Lacs. Recherché pour sa taille et sa puissance.",
+   "identify": "Dos bleu-vert, flancs argentés, points noirs sur le dos et sur les deux lobes de la queue. Gencives noires à la base des dents. Les poissons en fraie deviennent sombres, rougeâtres ou olive. Grand corps robuste.",
+   "where": "En mer, le long des bordures de courant, des caps et des bancs de poissons fourrage, souvent en profondeur. Dans les grands lacs, il suit l'eau froide et les poissons fourrage, profond en été. En rivière, il se tient dans les fosses profondes et suit sa migration de fraie.",
+   "when": "Les remontées entrent en rivière du printemps à l'automne selon le stock et fraient de la fin de l'été à l'automne, puis meurent. Les poissons des lacs se rassemblent près des embouchures à la fin de l'été. Meilleur à l'aube et par temps couvert.",
+   "tactics": "Pêchez à la traîne un flasher avec une jupe hoochie ou du hareng coupé à la profondeur où le sonar montre les poissons fourrage. En rivière, pêchez à la traîne arrière des poissons nageurs ou faites dériver des œufs dans les eaux profondes où il se tient.",
+   "eating": "Chair riche et excellente. Saignez et mettez le poisson sur glace rapidement. Certains lacs ont des avis de consommation pour les gros poissons.",
+   "care": "Certaines remontées sont menacées : saisons, règles de rétention et limites de matériel changent souvent et peuvent fermer à court préavis. Vérifiez les règles en vigueur avant chaque sortie.",
+   "baits": [
+    "Œufs de saumon marinés",
+    "Hareng",
+    "Anchois",
+    "Lanières de sardine"
+   ],
+   "lures": [
+    "Cuillère de traîne",
+    "Flasher et jupe hoochie",
+    "Poisson nageur",
+    "Grosse cuillère tournante",
+    "Drift bobber"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Le chinook a les gencives noires et des points sur les deux lobes de la queue ; le coho a les gencives blanches et des points seulement sur le lobe supérieur.",
+    "rainbowTrout": "La truite arc-en-ciel de mer (steelhead) a la bouche blanche, moins de rayons à l'anale et une bande rose ; l'intérieur de la bouche du chinook est noir."
+   }
+  },
+  "cohoSalmon": {
+   "name": "Saumon coho",
+   "summary": "Un saumon du Pacifique aussi appelé saumon argenté. Anadrome, avec des populations introduites dans les Grands Lacs. Connu pour ses combats aériens et pour prendre facilement les leurres.",
+   "identify": "Dos bleu métallique, flancs argentés brillants, petits points noirs sur le dos et sur le lobe supérieur de la queue seulement. Gencives blanches à la base des dents. Les mâles en fraie deviennent rouges avec la mâchoire en crochet.",
+   "where": "Près de la surface au-dessus de l'eau profonde en mer, le long des lignes de marée et autour des bancs de poissons fourrage. En lac, il parcourt l'eau libre en suivant les ruptures de température. En rivière, il se tient dans les fosses lentes, les bras morts et près des abris de bois.",
+   "when": "Entre en rivière de la fin de l'été à l'hiver et fraie à l'automne et au début de l'hiver, puis meurt. Les poissons sont près de la surface tôt dans la journée. La pluie qui fait monter les rivières amène souvent des poissons frais.",
+   "tactics": "Pêchez à la traîne rapide près de la surface avec des cuillères ou un appât derrière un flasher. En rivière, lancez des cuillères tournantes ou faites twitcher des jigs dans les fosses lentes et ramenez régulièrement.",
+   "eating": "Très bon, chair rouge et douce. Saignez et mettez au froid rapidement. Vérifiez les avis locaux sur les contaminants pour les poissons des Grands Lacs.",
+   "care": "Les poissons sauvages et ceux d'écloserie peuvent avoir des règles différentes, souvent selon que la nageoire adipeuse est coupée ou non. Saisons et rétention changent d'une année à l'autre.",
+   "baits": [
+    "Œufs de saumon marinés",
+    "Lanière de hareng",
+    "Anchois",
+    "Crevettes"
+   ],
+   "lures": [
+    "Cuillère tournante",
+    "Cuillère",
+    "Flasher et jupe hoochie",
+    "Jig twitché",
+    "Mouche streamer"
+   ],
+   "lookAlikes": {
+    "chinookSalmon": "Le coho a les gencives blanches et des points seulement sur le lobe supérieur de la queue ; le chinook a les gencives noires et des points sur toute la queue.",
+    "rainbowTrout": "L'arc-en-ciel a une bande rose et des points sur toute la queue ; le coho argenté n'a pas la bande rose."
+   }
+  },
+  "whiteBass": {
+   "name": "Bar blanc",
+   "summary": "Un petit bar tempéré qui vit en banc dans les rivières et réservoirs d'Amérique du Nord. Souvent présent en grand nombre et pris vite quand les bancs poursuivent des poissons fourrage en surface.",
+   "identify": "Corps argenté, haut et aplati sur les côtés avec de fines rayures horizontales sombres, souvent estompées ou discontinues. Deux dorsales presque séparées. Petite tête avec la mâchoire inférieure légèrement avancée.",
+   "where": "Eau libre des réservoirs et des grandes rivières près des pointes, des platiers et des bords de chenaux. Au printemps, il se rassemble sous les barrages et dans les affluents. En été, il suit les bancs d'aloses et on le voit crever la surface.",
+   "when": "Fraie au printemps dans les affluents et sous les barrages quand l'eau atteint environ 12 à 18 °C. L'été et le début de l'automne apportent une alimentation en surface à l'aube et au crépuscule. Les bancs restent en mouvement : surveillez les oiseaux et les bouillonnements.",
+   "tactics": "Quand les poissons crèvent la surface, lancez une petite cuillère ou un jig dans le bouillonnement et ramenez vite. Au printemps, pêchez des jigs ou des vairons dans le courant sous les barrages et dans les ruisseaux affluents.",
+   "eating": "Bon à manger frais. Retirez la ligne rouge foncé le long du filet pour un goût plus doux. Généralement abondant.",
+   "care": "Les limites sont souvent généreuses, mais certaines eaux fixent des règles là où bar blanc, hybrides et bar rayé se mélangent. Les épines de la dorsale sont acérées.",
+   "baits": [
+    "Vairon vivant",
+    "Alose",
+    "Petite écrevisse",
+    "Poisson coupé"
+   ],
+   "lures": [
+    "Petite cuillère",
+    "Cuillère tournante",
+    "Grub sur tête plombée",
+    "Popper de surface",
+    "Leurre à lame"
+   ],
+   "lookAlikes": {
+    "stripedBass": "Le bar rayé est plus long et plus mince avec des rayures marquées et continues et deux plaques de dents sur la langue ; le bar blanc n'en a qu'une."
+   }
+  },
+  "zander": {
+   "name": "Sandre",
+   "summary": "Un grand prédateur européen apparenté à la perche et au doré. Il se nourrit à faible luminosité grâce à ses gros yeux et se pêche pour son combat et son excellente chair blanche.",
+   "identify": "Corps long et mince, dos gris-vert, flancs argentés avec des barres verticales plus sombres. Deux dorsales séparées, la première épineuse, avec des rangées de points sombres. Grands yeux vitreux. Dents en crocs bien visibles.",
+   "where": "Lacs troubles, rivières lentes, canaux et réservoirs. Se tient près des structures du fond : cassures, bords de chenaux, piles de ponts, murs de port et obstacles. Remonte en eau moins profonde à faible luminosité et en eau colorée.",
+   "when": "Fraie au printemps quand l'eau atteint environ 10 à 14 °C, et les mâles gardent les nids. Meilleur de la fin de l'été à l'hiver en passant par l'automne. Se nourrit surtout au crépuscule, à l'aube, la nuit et par temps couvert ou en eau colorée.",
+   "tactics": "Faites rebondir un shad souple sur le fond avec de courts relevés en restant en contact pendant la chute. En bateau, jiggez à la verticale sur les bordures. Les poissons morts posés sur des montages légers marchent au crépuscule, car le sandre lâche l'appât s'il sent une résistance.",
+   "eating": "Excellente chair blanche et ferme avec peu d'arêtes. Ne prenez que ce qu'il vous faut et remettez à l'eau les gros reproducteurs.",
+   "care": "Les fermetures de printemps et les tailles minimales sont courantes en Europe continentale. Dans certaines parties de la Grande-Bretagne, il n'est pas indigène et les règles sur sa remise à l'eau ou son déplacement diffèrent. Attention aux dents et aux épines de la dorsale.",
+   "baits": [
+    "Petits poissons morts",
+    "Gardon vivant",
+    "Lanière de poisson",
+    "Gros ver de terre"
+   ],
+   "lures": [
+    "Shad souple sur tête plombée",
+    "Ver au drop-shot",
+    "Crankbait mince",
+    "Leurre à lame",
+    "Jig vertical"
+   ],
+   "lookAlikes": {
+    "walleye": "Le doré a une pointe blanche sur le lobe inférieur de la queue et une tache sombre à l'arrière de la première dorsale ; le sandre n'a ni l'une ni l'autre.",
+    "europeanPerch": "La perche a le corps haut avec des barres sombres marquées, des nageoires inférieures rouges et pas de crocs ; le sandre est mince avec de grandes canines."
+   }
+  },
+  "tench": {
+   "name": "Tanche",
+   "summary": "Un poisson robuste vert olive des eaux calmes et lentes d'Europe, aussi introduit en Australie. Apprécié des pêcheurs de poissons blancs pour son combat puissant dans les herbiers.",
+   "identify": "Corps épais avec de minuscules écailles sous un mucus visqueux, vert olive à doré. Petit œil rouge-orange. Un petit barbillon à chaque coin de la bouche. Nageoires arrondies, les mâles ont de plus grandes pelviennes.",
+   "where": "Lacs herbeux, étangs, gravières et rivières lentes à fond mou. Se nourrit près des nénuphars, des roselières et des bordures d'herbiers, en général sur le fond. Des bulles qui montent en petits groupes serrés trahissent souvent les poissons en train de se nourrir.",
+   "when": "Fraie à la fin du printemps et en été quand l'eau dépasse environ 18 °C. Meilleure pêche de la fin du printemps au début de l'automne. Se nourrit surtout à l'aube et pendant les premières heures de lumière. Devient léthargique quand l'eau se refroidit.",
+   "tactics": "Ratissez ou amorcez un poste près des herbes, puis pêchez un flotteur posé avec du maïs ou un ver. Une method feeder ou une feeder à bout ouvert avec de l'amorce et des asticots marche aussi bien sur une zone dégagée.",
+   "eating": "Comestible mais souvent au goût de vase et rarement gardée. La plupart des pêcheurs remettent toutes les tanches à l'eau rapidement.",
+   "care": "De nombreuses eaux ont des fermetures pour les poissons blancs ou des règles sur la garde et le déplacement des poissons. Soignez le mucus protecteur : mains mouillées et tapis doux.",
+   "baits": [
+    "Maïs doux",
+    "Asticots",
+    "Casters",
+    "Ver rouge",
+    "Mie de pain",
+    "Petits pellets"
+   ],
+   "lures": [
+    "Petite nymphe lestée",
+    "Mouche ver de vase",
+    "Petite mouche buzzer"
+   ],
+   "lookAlikes": {
+    "crucianCarp": "Le carassin a le corps haut, bronze et pas de barbillons ; la tanche est vert olive avec de minuscules écailles, des yeux rouges et deux barbillons."
+   }
+  },
+  "roach": {
+   "name": "Gardon",
+   "summary": "L'un des poissons blancs les plus communs d'Europe. Une espèce argentée qui vit en banc, se nourrit toute l'année et fait le bonheur des pêcheurs en compétition comme de loisir.",
+   "identify": "Corps argenté avec le dos bleu-vert, l'œil rouge et les nageoires inférieures orange à rouges. L'avant de la dorsale est juste au-dessus de la base des pelviennes. Bouche au niveau du museau ou légèrement en dessous.",
+   "where": "Lacs, canaux et rivières plus lentes. En été sur les bordures d'herbiers et sur le gravier, en hiver dans les eaux plus profondes et plus lentes comme les marinas, les coudes et les creux. Souvent à mi-eau en eau claire et près du fond par temps froid.",
+   "when": "Fraie au printemps dans les herbes quand l'eau se réchauffe vers 12 °C. Se nourrit toute l'année et c'est l'une des meilleures espèces d'hiver. Meilleur à faible luminosité et en eau légèrement colorée. Les jours clairs et lumineux poussent les poissons plus profond.",
+   "tactics": "Distribuez un filet régulier d'asticots ou de chènevis et pêchez un flotteur léger au-dessus, en ajustant la profondeur jusqu'aux touches. En rivière, laissez descendre un stick float dans le poste à la vitesse du courant.",
+   "eating": "Comestible mais très plein d'arêtes, donc rarement mangé. Souvent utilisé comme vif ou mort quand c'est permis.",
+   "care": "Des fermetures pour les poissons blancs s'appliquent sur de nombreuses rivières. Les règles sur l'emploi du gardon comme appât et le déplacement des poissons entre eaux varient : vérifiez avant d'en prendre.",
+   "baits": [
+    "Asticots",
+    "Casters",
+    "Chènevis",
+    "Pain à l'emporte-pièce",
+    "Maïs doux",
+    "Ver de vase"
+   ],
+   "lures": [
+    "Petite nymphe",
+    "Petite mouche noyée",
+    "Minuscule mouche sèche"
+   ],
+   "lookAlikes": {
+    "rudd": "Le rotengle a la bouche retroussée, les flancs dorés et la dorsale placée derrière les pelviennes ; le gardon a l'œil rouge et la dorsale au-dessus des pelviennes.",
+    "commonBream": "La jeune brème est plus haute et plus plate, avec une longue anale et des nageoires ternes ; le gardon est plus rond avec des nageoires rouges.",
+    "ide": "L'ide a une tête plus petite avec des écailles plus nombreuses et plus fines, l'œil jaune et l'anale légèrement concave."
+   }
+  },
+  "rudd": {
+   "name": "Rotengle",
+   "summary": "Un poisson blanc doré qui se nourrit en surface dans les eaux calmes et herbeuses d'Europe. Ses nageoires vives et sa tendance à prendre les appâts près de la surface en font un favori de l'été.",
+   "identify": "Corps haut, bronze doré avec des nageoires rouge écarlate. Bouche retroussée adaptée à l'alimentation en surface. Dorsale nettement placée derrière la ligne des pelviennes. Quille tranchante sur le ventre entre les pelviennes et l'anale.",
+   "where": "Lacs peu profonds et herbeux, étangs, fossés de drainage et rivières lentes. Se nourrit près de la surface le long des roselières et des nénuphars. Par temps chaud, il croise dans les couches supérieures ; par temps froid, il descend près du fond.",
+   "when": "Fraie à la fin du printemps et au début de l'été sur les herbes. Meilleur de la fin du printemps au début de l'automne par temps chaud et calme. Se nourrit d'insectes en surface le soir. Plus calme en hiver que le gardon.",
+   "tactics": "Distribuez du pain flottant ou des asticots près des roseaux et pêchez un flotteur léger réglé peu profond, ou un appât qui coule lentement. Une petite mouche sèche sur une canne à mouche légère prend les poissons qui croisent en été.",
+   "eating": "Plein d'arêtes et rarement mangé. Remettez le poisson à l'eau avec soin.",
+   "care": "Les fermetures pour les poissons blancs et les règles sur le déplacement des poissons s'appliquent sur de nombreuses eaux.",
+   "baits": [
+    "Pain flottant",
+    "Asticots",
+    "Casters",
+    "Maïs doux",
+    "Petits insectes"
+   ],
+   "lures": [
+    "Petite mouche sèche",
+    "Petite nymphe",
+    "Petite mouche noyée",
+    "Minuscule cuillère tournante"
+   ],
+   "lookAlikes": {
+    "roach": "Le gardon a la bouche droite, l'œil rouge et la dorsale juste au-dessus des pelviennes ; le rotengle a la bouche retroussée et les nageoires plus rouges."
+   }
+  },
+  "chub": {
+   "name": "Chevesne",
+   "summary": "Un poisson de rivière hardi et robuste d'Europe, qui mange presque n'importe quoi. Le chevesne se prend toute l'année et c'est une cible classique des petites rivières.",
+   "identify": "Corps long et rond avec une large tête et une grande bouche. Grandes écailles aux bords sombres qui dessinent un réseau. Dos gris-vert foncé, flancs cuivrés. Dorsale grise, anale et pelviennes orange-rouge. Anale arrondie et convexe.",
+   "where": "Rivières et ruisseaux, parfois lacs. Se tient sous les arbres qui surplombent l'eau, près des obstacles, des berges creusées, des amas de débris et des piles de ponts. En été, il reste dans les plats rapides ; en hiver, dans les postes lents et profonds près des abris.",
+   "when": "Fraie à la fin du printemps sur les hauts-fonds de gravier. Se nourrit toute l'année, y compris en eau froide où peu d'autres poissons se nourrissent. Le crépuscule et les jours couverts sont productifs. L'eau montante et colorée après la pluie est souvent excellente.",
+   "tactics": "Pêchez en ligne libre ou au toc un gros morceau de pain ou de pâte de fromage près d'un obstacle en tenant la canne. En été, lancez un petit crankbait ou une mouche de surface sous les arbres qui surplombent l'eau.",
+   "eating": "Plein d'arêtes et chair molle, rarement mangé. Remettez le poisson à l'eau.",
+   "care": "Les rivières ont souvent une fermeture des poissons blancs au printemps. Le chevesne est méfiant : restez bas et silencieux près de la berge.",
+   "baits": [
+    "Mie de pain",
+    "Pâte de fromage",
+    "Gros ver de terre",
+    "Limaces",
+    "Asticots",
+    "Corned-beef"
+   ],
+   "lures": [
+    "Petit crankbait",
+    "Cuillère tournante",
+    "Mouche de surface",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "ide": "L'ide a une tête plus petite, des écailles plus nombreuses et plus petites et le bord de l'anale concave ; le chevesne a une grosse tête et l'anale convexe.",
+    "asp": "L'aspe a une énorme bouche qui descend sous l'œil et la mâchoire inférieure avancée ; le chevesne a la tête plus ronde et plus arrondie."
+   }
+  },
+  "barbel": {
+   "name": "Barbeau",
+   "summary": "Un puissant poisson de fond des rivières d'Europe, fait pour le courant fort. Célèbre pour ses sorties de ligne, c'est une cible de choix des pêcheurs de gros poissons en rivière.",
+   "identify": "Corps long au ventre plat, dos et flancs bronze à brun doré. Bouche infère aux lèvres épaisses avec quatre barbillons. Nageoires inférieures corail à orange. Haute dorsale avec un rayon antérieur raide et dentelé.",
+   "where": "Rivières rapides à moyennes avec un fond de gravier ou de pierres. Se tient sous les herbiers, près des obstacles, dans les chenaux plus profonds et à la limite entre eau rapide et eau lente. Se nourrit sur le fond, souvent dans un courant fort.",
+   "when": "Fraie à la fin du printemps sur des hauts-fonds de gravier propre. Meilleur de l'été à l'automne. Se nourrit surtout au crépuscule et dans la nuit. Une période de douceur ou une eau montante et colorée peuvent réveiller les poissons en hiver.",
+   "tactics": "Amorcez un passage de gravier avec du chènevis et des pellets, puis pêchez une feeder lourde ou un plomb avec un pellet monté sur cheveu. Gardez un matériel solide, car les touches arrivent le plus souvent comme une traction soudaine.",
+   "eating": "Les œufs du barbeau sont toxiques et ne doivent jamais être mangés. Le poisson est plein d'arêtes et presque toujours relâché.",
+   "care": "Remettez le barbeau à l'eau après une récupération complète, face au courant, car il est épuisé après un long combat. Les fermetures en rivière sont courantes.",
+   "baits": [
+    "Pellets de flétan",
+    "Bouillettes",
+    "Corned-beef",
+    "Chènevis",
+    "Asticots",
+    "Gros ver de terre"
+   ],
+   "lures": [
+    "Nymphe lourde",
+    "Petit jig",
+    "Petit leurre souple"
+   ],
+   "lookAlikes": {
+    "commonCarp": "La carpe a le corps haut avec une longue dorsale tout le long du dos ; le barbeau est mince avec le ventre plat et une dorsale courte."
+   }
+  },
+  "ide": {
+   "name": "Ide mélanote",
+   "summary": "Un poisson de la famille des carpes qui vit en banc dans les grandes rivières et lacs d'Europe. Aussi élevé sous le nom de orfe dorée. Prend appâts, leurres et mouches.",
+   "identify": "Corps trapu, argenté à cuivré, dos plus sombre. Tête petite comparée au chevesne. Nageoires rosées à rougeâtres. Œil jaunâtre. Bord de l'anale légèrement concave. Écailles plus petites que celles du chevesne.",
+   "where": "Grandes rivières de plaine, bras morts, canaux et lacs, aussi les eaux saumâtres de la Baltique. Se tient près des herbes, des ponts et des changements de profondeur, souvent à mi-eau. Remonte vers le gravier au printemps.",
+   "when": "Fraie tôt au printemps sur le gravier ou la végétation inondée, souvent quand l'eau est encore froide. Se nourrit du printemps à l'automne, souvent près de la surface sur des insectes. Le soir est en général le meilleur moment.",
+   "tactics": "Pêchez un flotteur avec des asticots ou un ver sur de l'amorce libre dans une eau régulière. En été, lancez de petites cuillères tournantes ou des mouches sèches aux poissons qui gobent près de la surface.",
+   "eating": "Comestible mais plein d'arêtes. En général relâché.",
+   "care": "Des fermetures de printemps s'appliquent dans de nombreuses régions. Des règles sur le déplacement des poissons existent, surtout pour l'orfe dorée d'ornement dans certains pays.",
+   "baits": [
+    "Asticots",
+    "Casters",
+    "Pain",
+    "Vers",
+    "Maïs doux"
+   ],
+   "lures": [
+    "Petite cuillère tournante",
+    "Petite cuillère ondulante",
+    "Nymphe",
+    "Mouche sèche"
+   ],
+   "lookAlikes": {
+    "chub": "Le chevesne a une large tête, de plus grandes écailles et l'anale convexe ; l'ide a une tête plus petite et l'anale légèrement concave.",
+    "roach": "Le gardon a l'œil rouge, un corps plus petit et plus haut et de plus grandes écailles ; l'ide a l'œil jaune et un corps plus long."
+   }
+  },
+  "asp": {
+   "name": "Aspe",
+   "summary": "Un prédateur rapide de la famille des carpes d'Europe centrale et orientale. Chasse les petits poissons en surface et c'est une cible palpitante au leurre dans les grandes rivières.",
+   "identify": "Corps long, fuselé et argenté avec le dos sombre. Très grande bouche qui descend sous l'œil, avec une mâchoire inférieure avancée qui s'emboîte dans une encoche de la supérieure. Pas de dents sur les mâchoires. Dorsale et queue grises.",
+   "where": "Grandes rivières, réservoirs et lacs en eau libre. Chasse près des barrages, des bouts d'épis, des embouchures et des ruptures de courant. Poursuit souvent des poissons fourrage en surface, en laissant des éclaboussures visibles.",
+   "when": "Fraie tôt au printemps sur le gravier dans le courant. Meilleur de la fin du printemps à l'automne. L'alimentation en surface est la plus forte à l'aube, au crépuscule et par chaudes journées d'été. Plus calme en hiver, il se nourrit plus profond.",
+   "tactics": "Guettez les attaques en surface, puis lancez très loin au-delà avec un leurre fin et lourd et ramenez vite. Près des barrages, lancez en travers du courant et ramenez vite près de la surface.",
+   "eating": "Comestible mais avec de nombreuses fines arêtes. Surtout relâché.",
+   "care": "Protégé ou soumis à des fermetures dans certaines parties de son aire. Vérifiez les règles locales.",
+   "baits": [
+    "Petits poissons-appâts",
+    "Ablette",
+    "Gros insectes"
+   ],
+   "lures": [
+    "Jig de lancer",
+    "Cuillère mince",
+    "Stickbait de surface",
+    "Pencil popper",
+    "Petit poisson nageur",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "chub": "Le chevesne a la tête ronde et épaisse et une plus petite bouche ; l'aspe a une longue et large bouche et la mâchoire inférieure avancée.",
+    "ide": "L'ide a une petite bouche et un corps plus haut ; l'aspe est mince avec une bouche qui descend jusqu'à l'œil."
+   }
+  },
+  "welsCatfish": {
+   "name": "Silure glane",
+   "summary": "Le plus grand poisson d'eau douce d'Europe, un énorme poisson-chat des grands fleuves et lacs. Recherché par des pêcheurs spécialisés pour sa taille et sa puissance.",
+   "identify": "Corps long sans écailles avec une tête large et plate et une très grande bouche. Deux longs barbillons à la mâchoire supérieure et quatre courts sous le menton. Minuscule dorsale et très longue anale qui court jusqu'à la queue. Couleur sombre marbrée.",
+   "where": "Grands fleuves lents, lacs profonds et réservoirs. Reste dans les fosses profondes, sous les berges creusées, près des arbres tombés et dans les zones d'obstacles. Gagne des zones d'alimentation moins profondes la nuit.",
+   "when": "Fraie à la fin du printemps et au début de l'été quand l'eau atteint environ 20 °C. Plus actif de la fin du printemps à l'automne en eau chaude. Se nourrit surtout la nuit et à faible luminosité. Inactif en eau froide d'hiver.",
+   "tactics": "Pêchez un appât vif ou mort sous un flotteur ou sur un montage de fond solide près des obstacles, la nuit. En bateau, utilisez un clonk pour appeler les poissons et présentez un appât sur un montage vertical.",
+   "eating": "Les petits poissons sont bons à manger. Les gros peuvent contenir plus de contaminants : relâchez-les.",
+   "care": "Introduit dans certains pays ; les règles qui limitent son déplacement ou sa garde varient. Utilisez un matériel solide et manipulez les gros poissons avec soin sur un tapis mouillé ou dans l'eau.",
+   "baits": [
+    "Poisson vivant",
+    "Calmar",
+    "Paquet de vers",
+    "Sangsues",
+    "Pellets de flétan"
+   ],
+   "lures": [
+    "Gros shad souple",
+    "Gros spinnerbait",
+    "Gros wobbler",
+    "Crankbait sans bavette"
+   ],
+   "lookAlikes": {
+    "burbot": "La lotte a un barbillon au menton, deux dorsales et une couleur fauve marbrée ; le silure a six barbillons et une minuscule dorsale."
+   }
+  },
+  "grayling": {
+   "name": "Ombre commun",
+   "summary": "Un poisson mince et argenté des rivières froides et propres d'Europe, avec une grande dorsale en forme de voile. Apprécié des pêcheurs à la mouche, surtout en automne et en hiver.",
+   "identify": "Corps gris argenté avec des points noirs épars. Très grande dorsale avec des marques rouges et violettes, plus grande chez les mâles. Petite bouche, pupilles en forme de poire. A une petite nageoire adipeuse comme la truite.",
+   "where": "Rivières fraîches rapides à moyennes avec un lit de gravier. Se tient en bancs dans les plats, les courants plus profonds et les queues de fosses, en général près du fond. Une eau propre et bien oxygénée est indispensable.",
+   "when": "Fraie au printemps sur le gravier. Meilleur de la fin de l'été à l'hiver, quand l'ombre se nourrit bien en eau froide. Le milieu de la journée est souvent le meilleur en hiver. Très sensible à l'eau chaude et à la pollution.",
+   "tactics": "Pêchez de petites nymphes lestées près du fond, à ligne courte, à la tchèque ou à l'européenne, dans les courants et les plats. La pêche à l'asticot au stick float marche aussi.",
+   "eating": "Chair délicate qui, dit-on, sent le thym. Meilleur frais, mais beaucoup de pêcheurs relâchent tous les ombres.",
+   "care": "Protégé ou en remise à l'eau obligatoire dans de nombreuses rivières. Manipulez-le avec douceur et relâchez-le vite, car l'ombre est sensible au stress.",
+   "baits": [
+    "Asticots",
+    "Ver rouge",
+    "Larves de phrygane",
+    "Maïs doux"
+   ],
+   "lures": [
+    "Petite nymphe",
+    "Mouche sèche",
+    "Montage de nymphe à l'européenne",
+    "Petite cuillère tournante"
+   ],
+   "lookAlikes": {
+    "brownTrout": "La truite brune a des points rouges et une petite dorsale ; l'ombre a une haute dorsale en voile et une petite bouche."
+   }
+  },
+  "atlanticSalmon": {
+   "name": "Saumon atlantique",
+   "summary": "Le saumon de l'Atlantique Nord, né en rivière et qui grandit en mer avant de revenir frayer. Une cible traditionnelle de la pêche à la mouche en Europe et dans le nord-est de l'Amérique du Nord.",
+   "identify": "Corps argenté avec le dos sombre et de petits points noirs en X, peu nombreux sous la ligne latérale. Pédoncule caudal fin et queue légèrement fourchue. La mâchoire supérieure s'arrête sous l'œil. Les mâles en fraie deviennent bronze et rouges avec la mâchoire en crochet.",
+   "where": "Rivières sur le chemin des frayères. Se tient dans les fosses et les courants, aux queues de fosses, en amont et en aval des rapides et près des blocs. Se déplace sur l'eau montante et repose dans les fosses plus profondes quand les rivières sont basses.",
+   "when": "Remonte les rivières du printemps à l'automne selon le cours d'eau et fraie à la fin de l'automne et en hiver. Les poissons frais après la pluie et l'eau montante sont les plus susceptibles de prendre. Faible luminosité et eau fraîche aident.",
+   "tactics": "Faites balayer une mouche noyée ou une mouche tube en travers et vers l'aval dans la fosse en la laissant venir lentement. Avancez d'un pas après chaque lancer pour couvrir toute l'eau. La pêche au lancer marche là où elle est permise.",
+   "eating": "Excellente chair, mais les saumons sauvages sont en général relâchés. Le saumon d'élevage est celui qu'on achète d'ordinaire.",
+   "care": "Les stocks sauvages déclinent dans de nombreuses régions, et la remise à l'eau obligatoire, la pêche à la mouche seule et les saisons sont courants. Beaucoup d'eaux exigent une licence et un permis de parcours.",
+   "baits": [
+    "Crevette rose",
+    "Crevette grise",
+    "Ver"
+   ],
+   "lures": [
+    "Mouche noyée",
+    "Mouche tube",
+    "Cuillère",
+    "Cuillère tournante",
+    "Poisson nageur"
+   ],
+   "lookAlikes": {
+    "seaTrout": "La truite de mer a la queue carrée, un pédoncule caudal plus épais et la mâchoire qui dépasse l'œil ; le saumon a la queue fourchue et un pédoncule fin.",
+    "brownTrout": "La truite brune est brun doré avec des points rouges et de nombreux points sous la ligne latérale ; le saumon est argenté avec peu de points."
+   }
+  },
+  "arcticChar": {
+   "name": "Omble chevalier",
+   "summary": "Un omble d'eaux froides des lacs et rivières du Nord, le poisson d'eau douce le plus septentrional. Il existe des formes résidentes et de mer. Coloré, surtout en fraie.",
+   "identify": "Corps mince, dos sombre, flancs argentés à orange avec des points rose pâle, rouges ou crème. Ventre orange à rouge chez les poissons en fraie. Nageoires inférieures au bord avant blanc. Queue légèrement fourchue.",
+   "where": "Lacs profonds, froids et clairs, souvent en eau profonde en été ; aussi ruisseaux de montagne, rivières du Nord et côtes. Peu profond près de la débâcle et à l'automne sur le gravier. Les formes de mer se rassemblent près des embouchures.",
+   "when": "Fraie à l'automne sur des fonds de gravier ou de roche dans les lacs et les rivières. Meilleur au début de l'été près du rivage et sous la glace en hiver. La faible luminosité est la meilleure dans les lacs clairs.",
+   "tactics": "Sous la glace, jiggez près du fond une petite cuillère ou un jig garni d'un asticot. En eau libre, pêchez à la traîne ou lancez de petites cuillères au début de l'été le long des rives et des arrivées d'eau.",
+   "eating": "Excellente chair rose. N'en gardez que quelques-uns là où c'est permis.",
+   "care": "Les populations isolées sont vulnérables et protégées dans certaines régions. Saisons et limites varient beaucoup. Un poisson remonté de grande profondeur doit être relâché rapidement.",
+   "baits": [
+    "Ver",
+    "Asticot",
+    "Lanière de petit poisson",
+    "Crevettes"
+   ],
+   "lures": [
+    "Petite cuillère",
+    "Petit jig",
+    "Cuillère tournante",
+    "Nymphe",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "brookTrout": "L'omble de fontaine a des vermiculures sur le dos et la dorsale ; l'omble chevalier n'a pas ces marques.",
+    "lakeTrout": "Le touladi a la queue profondément fourchue et seulement des points clairs ; l'omble chevalier a une queue moins fourchue et des points rouges ou roses.",
+    "brownTrout": "La truite brune a des points noirs ; l'omble chevalier n'a que des points clairs, aucun noir."
+   }
+  },
+  "burbot": {
+   "name": "Lotte",
+   "summary": "Le seul membre d'eau douce de la famille des morues. Un poisson de fond d'eaux froides des lacs et rivières du Nord, surtout pris sous la glace en hiver.",
+   "identify": "Corps long, en forme d'anguille, avec des marques fauves et sombres marbrées. Un barbillon bien visible sous le menton. Deux dorsales, la seconde très longue, et une longue anale. Petites écailles et peau visqueuse.",
+   "where": "Lacs et rivières profonds et froids à fond rocheux ou mou. En hiver, elle remonte en eau moins profonde pour frayer sur le gravier et le sable. En été, elle descend en profondeur, sous les roches et dans l'eau froide.",
+   "when": "Fraie en plein hiver, souvent sous la glace. Meilleure de la fin de l'automne au début du printemps. Se nourrit surtout la nuit, près du fond. Inactive en eau chaude d'été.",
+   "tactics": "Pêchez un poisson mort ou un jig fluorescent garni de poisson sur le fond la nuit, sous la glace ou depuis la rive. Posez les appâts sur du sable ou du gravier près des pentes rocheuses.",
+   "eating": "Très bonne chair blanche et ferme. Le foie se mange dans certains pays. Pelez-la avant de la cuire.",
+   "care": "Éteinte dans une partie de son aire, dont la Grande-Bretagne, et protégée dans certaines régions. Vérifiez les règles locales.",
+   "baits": [
+    "Vairon mort",
+    "Lanière de poisson",
+    "Gros ver de terre",
+    "Éperlan"
+   ],
+   "lures": [
+    "Jig fluorescent",
+    "Cuillère à jigging",
+    "Cuillère à grelot"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Le silure a six barbillons et une minuscule dorsale ; la lotte a un barbillon au menton et deux dorsales."
+   }
+  },
+  "murrayCod": {
+   "name": "Morue de Murray",
+   "summary": "Le plus grand poisson d'eau douce d'Australie, originaire du bassin Murray-Darling. Un prédateur puissant et de longue vie, cible emblématique des pêcheurs au leurre.",
+   "identify": "Corps épais, marbré de vert à vert-jaune avec des points plus sombres et le ventre crème. Grosse tête large avec une grande bouche. Queue et nageoires arrondies. Nageoires souvent bordées de blanc.",
+   "where": "Rivières, billabongs et retenues du bassin Murray-Darling. Se tient près des obstacles comme les arbres tombés, les barres rocheuses et les berges creusées. Souvent dans des fosses plus profondes, à l'affût de ses proies depuis un abri.",
+   "when": "Fraie du printemps au début de l'été (hémisphère sud, environ d'octobre à décembre). Meilleure pêche de la fin de l'été au début de l'hiver. Actif à l'aube, au crépuscule et la nuit et pendant les crues.",
+   "tactics": "Lancez des spinnerbaits ou des crankbaits profonds tout contre les obstacles et ramenez près de la structure. Les leurres de surface la nuit au-dessus des obstacles peuvent déclencher de gros poissons.",
+   "eating": "Bonne à manger mais les gros poissons sont mieux relâchés, car ce sont d'excellents reproducteurs.",
+   "care": "Une fermeture de printemps et des fenêtres de taille s'appliquent sur une grande partie de son aire. Les poissons indigènes sont gérés de près. Manipulez les gros poissons avec soin.",
+   "baits": [
+    "Yabbies",
+    "Crevettes",
+    "Larves de bardi",
+    "Vers"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Crankbait profond",
+    "Leurre de surface",
+    "Gros swimbait",
+    "Chatterbait"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenPerch": {
+   "name": "Perche dorée",
+   "summary": "Un poisson d'eau douce indigène d'Australie, aussi appelé yellowbelly ou callop. Présent dans les rivières et lacs de l'intérieur et introduit dans les retenues.",
+   "identify": "Corps haut et comprimé, dos vert olive à bronze avec le ventre jaune. Petite tête avec un profil du front concave. Queue arrondie. Partie avant de la dorsale épineuse.",
+   "where": "Rivières, lacs et retenues de l'intérieur du bassin Murray-Darling et au-delà. Se tient près des obstacles, des barres rocheuses et du bois dans les retenues. Longe les berges et les eaux peu profondes quand il fait chaud.",
+   "when": "Fraie au printemps et en été (hémisphère sud) après les crues. Meilleure du printemps à l'automne en eau plus chaude. Se nourrit de jour comme de nuit, surtout après la pluie.",
+   "tactics": "Lancez de petits crankbaits ou des spinnerbaits près du bois et ramenez lentement. Dans les retenues, pêchez à la traîne de petits poissons nageurs plongeants le long des bords de bois noyé.",
+   "eating": "Bonne chair blanche et ferme. Ne gardez que les poissons de taille légale.",
+   "care": "Des tailles minimales et des quotas s'appliquent dans de nombreuses zones. Les retenues repeuplées peuvent avoir leurs propres règles.",
+   "baits": [
+    "Yabbies",
+    "Crevettes",
+    "Vers",
+    "Larves de bardi"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Petit crankbait",
+    "Leurre souple",
+    "Crankbait sans bavette"
+   ],
+   "lookAlikes": {
+    "australianBass": "Le bar australien est plus mince, argenté-bronze avec un profil de tête droit ; la perche dorée a le front concave et le ventre jaune."
+   }
+  },
+  "australianBass": {
+   "name": "Bar australien",
+   "summary": "Un poisson indigène d'Australie des rivières et estuaires de la côte est, souvent appelé bass. Connu pour ses combats puissants et pour prendre leurres et mouches.",
+   "identify": "Corps argenté-bronze à brun foncé, haut et comprimé. Grands yeux et front droit. Deux dorsales jointes à la base, la première épineuse. Queue fourchue.",
+   "where": "Rivières côtières, estuaires et retenues de l'est de l'Australie. Se tient près des obstacles, des berges creusées et des arbres qui surplombent l'eau. Gagne les estuaires en hiver pour frayer.",
+   "when": "Fraie en hiver dans les estuaires (hémisphère sud, environ de juin à août). Meilleur du printemps à l'automne en rivière et en retenue. Le crépuscule et l'aube sont les plus productifs.",
+   "tactics": "Lancez des leurres de surface près des arbres qui surplombent l'eau au crépuscule. Dans les retenues, pêchez des crankbaits profonds ou des leurres souples autour du bois et des pointes.",
+   "eating": "Comestible mais surtout relâché. Meilleur pour le sport que pour la table.",
+   "care": "Des fermetures saisonnières dans les estuaires pendant la fraie d'hiver s'appliquent à certains endroits. Relâchez les poissons avec soin.",
+   "baits": [
+    "Crevettes",
+    "Grillons",
+    "Vers",
+    "Petits poissons"
+   ],
+   "lures": [
+    "Leurre de surface",
+    "Spinnerbait",
+    "Petit crankbait",
+    "Leurre souple",
+    "Mouche"
+   ],
+   "lookAlikes": {
+    "goldenPerch": "La perche dorée a le front concave et le ventre jaune ; le bar australien a le front droit et le corps argenté-bronze."
+   }
+  },
+  "barramundi": {
+   "name": "Barramundi",
+   "summary": "Un grand prédateur puissant des rivières et estuaires du nord de l'Australie. Connu pour ses combats avec sauts et sa grande qualité à table.",
+   "identify": "Corps allongé et argenté avec le dos sombre. Grande bouche qui dépasse l'œil. Deux dorsales, la première épineuse. Queue arrondie. Profil de la tête concave. Yeux rouge-orange brillants sous certaines lumières.",
+   "where": "Rivières tropicales, estuaires, mangroves et eaux côtières du nord de l'Australie. Se tient près des obstacles, des barres rocheuses, des embouchures de criques, des drains et des sorties de plaines inondables. Remonte les rivières pendant les crues de la saison des pluies.",
+   "when": "Fraie dans les estuaires et aux embouchures autour de la saison des pluies (hémisphère sud, environ d'octobre à février). Meilleur avant la saison des pluies et pendant la décrue. Se nourrit avec ardeur sur les marées, à l'aube et au crépuscule.",
+   "tactics": "Lancez des poissons nageurs durs ou des leurres souples dans les obstacles et les drains à marée descendante. Pêchez à la traîne des poissons nageurs plongeants le long des barres rocheuses et des bords d'obstacles en rivière.",
+   "eating": "Excellente chair blanche. Ne gardez que les poissons de taille légale et relâchez les grosses femelles reproductrices.",
+   "care": "Des fermetures autour de la fraie s'appliquent dans certaines parties du nord de l'Australie, ainsi que des tailles minimales et des quotas. Les opercules sont tranchants : manipulez avec soin.",
+   "baits": [
+    "Mulet vivant",
+    "Crevettes vivantes",
+    "Cherabin",
+    "Lanière de poisson"
+   ],
+   "lures": [
+    "Poisson nageur dur",
+    "Leurre souple à queue en pagaie",
+    "Walker de surface",
+    "Mouche",
+    "Leurre vibrant"
+   ],
+   "lookAlikes": {}
+  },
+  "pollack": {
+   "name": "Lieu jaune",
+   "summary": "Un membre bronze à olive de la famille des morues, présent sur les fonds rocheux et les épaves de l'Atlantique Est. Les pêcheurs apprécient sa première plongée puissante sur matériel léger au leurre.",
+   "identify": "Corps fuselé, dos olive à bronze, ventre clair. Trois dorsales, deux anales. La mâchoire inférieure dépasse nettement la supérieure et il n'y a pas de barbillon au menton. Ligne latérale sombre qui monte en courbe au-dessus de la pectorale.",
+   "where": "Forêts de laminaires, caps rocheux, récifs et murs de port depuis le bord ; poissons plus gros sur les épaves et pinacles du large. Reste près des structures et monte au-dessus d'elles pour se nourrir, surtout dans le courant de marée.",
+   "when": "Près de la côte de la fin du printemps à l'automne, avec de plus gros poissons sur les épaves en hiver et au début du printemps, quand ils fraient. Meilleur à l'aube, au crépuscule et dans la nuit depuis les rochers ; le plein soleil de midi pousse les poissons plus profond.",
+   "tactics": "Depuis les rochers, lancez un leurre souple antiaccroche et ramenez lentement au-dessus des laminaires au crépuscule. Sur les épaves, descendez un shad jusqu'au fond et ramenez régulièrement ; à la touche, continuez à ramener et empêchez le poisson de replonger dans les abris.",
+   "eating": "Bon poisson blanc, un peu plus tendre que la morue. Saignez-le et mettez-le au froid vite, puis mangez-le frais.",
+   "care": "Les stocks locaux sont épuisés par endroits et les tailles minimales sont courantes. Les poissons des épaves profondes ne peuvent souvent pas être relâchés avec succès : ne prenez que ce dont vous avez besoin.",
+   "baits": [
+    "Lançon vivant ou mort",
+    "Néréis",
+    "Lanière de maquereau",
+    "Crevette rose",
+    "Tacaud vivant ou petit poisson"
+   ],
+   "lures": [
+    "Lançon en plastique souple",
+    "Shad souple antiaccroche",
+    "Jig métallique",
+    "Poisson nageur à faible plongée",
+    "Stickbait coulant"
+   ],
+   "lookAlikes": {
+    "saithe": "La ligne latérale sombre du lieu jaune s'incurve au-dessus de la pectorale ; la goberge a une ligne claire et droite et le dos plus sombre et plus vert.",
+    "whiting": "Le merlan a une tache sombre à la base de la pectorale et la mâchoire supérieure qui dépasse l'inférieure ; chez le lieu jaune, c'est la mâchoire inférieure qui avance."
+   }
+  },
+  "saithe": {
+   "name": "Goberge",
+   "summary": "Un cousin rapide et sombre de la morue de l'Atlantique Nord, appelé coley au Royaume-Uni et pollock en Amérique du Nord. Les bancs prennent leurres et appâts avec force sur les épaves et les côtes rocheuses du Nord.",
+   "identify": "Corps en torpille, dos vert foncé à presque noir, flancs gris argenté, ventre clair. Trois dorsales. Ligne latérale claire et droite. Mâchoire inférieure un peu plus longue que la supérieure, barbillon du menton minuscule ou absent. Queue légèrement fourchue.",
+   "where": "Les jeunes autour des ports, des jetées et des côtes rocheuses ; les adultes sur les épaves, les récifs et les corniches abruptes du large, souvent à mi-eau plutôt que sur le fond. Courant en Norvège, en Écosse, en Islande et en Nouvelle-Angleterre.",
+   "when": "Fraie en eau profonde de la fin de l'hiver au début du printemps. La pêche près de la côte est meilleure de l'été à l'automne ; les bancs se nourrissent toute la journée et, près du bord, l'activité culmine à l'aube, au crépuscule et dans le courant de marée.",
+   "tactics": "Sur les épaves ou les corniches, descendez un pirk ou un shad jusqu'au fond et remontez vite dans la colonne d'eau, car la goberge se tient souvent bien au-dessus de la structure. Depuis les côtes du Nord, lancez des jigs métalliques dans le courant au crépuscule.",
+   "eating": "Bon à manger, chair légèrement grise qui devient blanche à la cuisson. Saignez-le et mettez-le au froid vite ; convient bien aux croquettes de poisson et aux filets frits.",
+   "care": "Les tailles et les règles de capture varient selon le pays et la zone : vérifiez avant de garder des poissons.",
+   "baits": [
+    "Lanière de maquereau",
+    "Hareng",
+    "Lançon",
+    "Calmar",
+    "Néréis"
+   ],
+   "lures": [
+    "Pirk",
+    "Shad en plastique souple",
+    "Plumes ou montages à crevettes",
+    "Jig métallique",
+    "Cuillère"
+   ],
+   "lookAlikes": {
+    "pollack": "La goberge a une ligne latérale claire et droite ; chez le lieu jaune, la ligne sombre s'incurve au-dessus de la pectorale et le dos est bronze.",
+    "atlanticCod": "La morue est marbrée avec un net barbillon au menton et une ligne latérale claire et arquée ; la goberge est unie et sombre avec un barbillon minuscule ou aucun."
+   }
+  },
+  "plaice": {
+   "name": "Plie d'Europe",
+   "summary": "Un poisson plat dextre des fonds de sable et de gravier d'Europe, facile à reconnaître à ses points orange. Apprécié des pêcheurs en bateau et à la plage pour sa qualité à table.",
+   "identify": "Corps plat et ovale couché sur le côté gauche avec les deux yeux à droite. Face supérieure brune avec des points orange vif à rouges, face inférieure blanche. Peau lisse, une rangée de 4 à 7 bosses osseuses derrière les yeux, petite bouche.",
+   "where": "Sable, gravier fin et bancs de moules des baies peu profondes jusqu'à environ 50 m. Souvent le long des bancs et des rides de sable où la marée balaie la nourriture, et autour des bancs de coquillages au printemps.",
+   "when": "Fraie au large en hiver et au début du printemps. Gagne la côte pour se nourrir du printemps à l'automne, souvent maigre après la fraie et en meilleure condition à partir du milieu de l'été. Se nourrit surtout de jour sur une marée en mouvement.",
+   "tactics": "Dérivez ou ancrez-vous sur le sable avec un long bas de ligne, en ajoutant des perles colorées ou une cuillère au-dessus d'un hameçon garni. Laissez le plomb rebondir lentement sur le fond et laissez aux touches le temps de venir avant de ferrer.",
+   "eating": "Excellente chair blanche et sucrée. Mangez-la fraîche ; levez les deux filets ou cuisez-la entière avec l'arête.",
+   "care": "Des tailles minimales de débarquement s'appliquent dans de nombreuses zones. Remettez vite les petits poissons et mouillez vos mains avant de les manipuler.",
+   "baits": [
+    "Néréis",
+    "Arénicole",
+    "Crabe mou",
+    "Moule",
+    "Couteau",
+    "Lanière de calmar"
+   ],
+   "lures": [
+    "Cuillère à poisson plat devant l'appât",
+    "Perles colorées et paillettes",
+    "Petite cuillère tournante avec appât"
+   ],
+   "lookAlikes": {
+    "flounder": "La plie a la peau rugueuse et piquante à la base des nageoires et le long de la ligne latérale, et des points ternes ; la plie d'Europe est lisse avec des points orange vif."
+   }
+  },
+  "giltheadBream": {
+   "name": "Daurade royale",
+   "summary": "Une daurade au corps haut de la Méditerranée et de l'Atlantique Est, qui remonte aujourd'hui vers le nord jusqu'en Grande-Bretagne. Elle se bat avec force et c'est l'un des poissons les plus appréciés à table.",
+   "identify": "Corps haut et ovale gris argenté avec une bande dorée entre les yeux et une tache sombre en haut de l'opercule. Fines lignes sombres sur les flancs. Tête abrupte, fortes mâchoires avec des dents en molaires, une seule dorsale épineuse.",
+   "where": "Estuaires, lagunes, ports et baies abritées sur le sable, la vase et les roches couvertes de moules, en général par 1 à 30 m. Aime l'eau chaude et peu profonde ; lors des coups de froid, elle gagne des eaux plus profondes.",
+   "when": "En Méditerranée, elle fraie en eau plus profonde de la fin de l'automne à l'hiver. La meilleure pêche va de la fin du printemps à l'automne quand l'eau est chaude, avec des pics à l'aube, au crépuscule et à marée montante sur les bancs de coquillages.",
+   "tactics": "Posez un appât de crabe ou de moule sur un hameçon solide à hampe courte sur les bancs de moules et attendez ; le poisson mâchouille souvent l'appât avant de le prendre franchement. Ne ferrez que quand la canne plie de façon régulière.",
+   "eating": "Excellente chair blanche et ferme, souvent grillée ou cuite au four entière. Écaillez bien.",
+   "care": "Ses fortes mâchoires peuvent écraser les hameçons légers et les appâts de coquillages. Des tailles minimales s'appliquent dans de nombreux pays ; relâchez les gros poissons quand vous le pouvez.",
+   "baits": [
+    "Crabe dur ou mou",
+    "Moule",
+    "Couteau",
+    "Néréis",
+    "Crevette grise ou rose"
+   ],
+   "lures": [
+    "Petite imitation de crabe souple",
+    "Petit leurre souple type crevette",
+    "Tête plombée légère avec grub"
+   ],
+   "lookAlikes": {}
+  },
+  "garfish": {
+   "name": "Orphie",
+   "summary": "Un poisson de surface mince et à bec qui arrive près de la côte en été, souvent avec les maquereaux. Il saute et marche sur la queue sur matériel léger et c'est une prise courante depuis les jetées et les rochers.",
+   "identify": "Corps très long et mince avec un long bec aux mâchoires étroites garnies de petites dents acérées. Dos bleu-vert, flancs et ventre argentés brillants. Dorsale et anale très reculées près de la queue fourchue. Les arêtes sont vertes.",
+   "where": "Près de la surface le long des côtes rocheuses, des jetées, des entrées de port et des plages ouvertes, et autour des algues flottantes. Suit les bancs de petits poissons en eau claire sur les récifs et le sable.",
+   "when": "En Europe du Nord, l'orphie arrive près de la côte à la fin du printemps, fraie sur les algues au début de l'été et reste jusqu'à l'automne. Elle se nourrit de jour près de la surface et est la plus active par temps chaud, calme et en eau claire.",
+   "tactics": "Pêchez au flotteur une fine lanière de maquereau à 1 ou 2 m sous la surface et laissez le flotteur filer avant de ferrer, car le bec osseux est difficile à piquer. La pêche légère au lancer avec de petites cuillères marche aussi bien.",
+   "eating": "Bonne à manger. Les arêtes vertes sont inoffensives et doivent leur couleur à un pigment naturel.",
+   "care": "De petites dents sur le bec peuvent entailler les doigts. Décrochez vite et relâchez avec douceur.",
+   "baits": [
+    "Fine lanière de maquereau",
+    "Lançon",
+    "Lanière de petit poisson",
+    "Néréis"
+   ],
+   "lures": [
+    "Petite cuillère tournante",
+    "Fine cuillère métallique",
+    "Petit leurre de surface",
+    "Mouche streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "ballanWrasse": {
+   "name": "Vieille commune",
+   "summary": "Le plus grand labre commun des côtes rocheuses d'Europe. Aux lèvres épaisses et puissant, il replonge tout droit dans les laminaires quand il est piqué, ce qui en fait un favori de la pêche légère au leurre et au flotteur.",
+   "identify": "Corps épais et haut avec de grandes écailles et de grosses lèvres charnues. La couleur varie : vert, brun ou rougeâtre, marbré de points clairs. Longue dorsale unique avec des épines acérées à l'avant. Queue arrondie.",
+   "where": "Récifs rocheux, forêts de laminaires, couloirs et murs de port, du bord jusqu'à environ 20 m. Reste collé à la roche et aux algues, souvent à quelques mètres d'un abri.",
+   "when": "Plus actif de la fin du printemps à l'automne quand l'eau se réchauffe ; descend plus profond en hiver. Construit des nids d'algues et fraie à la fin du printemps et au début de l'été. Ne se nourrit que de jour et se repose entre les roches la nuit.",
+   "tactics": "Pêchez un appât de crabe ou de ver près des roches sous un flotteur ou avec un plomb léger, ou ramenez lentement un leurre souple antiaccroche dans les laminaires. À la touche, tenez ferme et empêchez le poisson de replonger dans les abris.",
+   "eating": "Comestible mais plein d'arêtes et tendre ; la plupart des pêcheurs le remettent à l'eau.",
+   "care": "Croissance lente et longue vie : la plupart des pêcheurs le relâchent. Attention aux épines acérées de la dorsale. Des tailles minimales s'appliquent dans certaines zones.",
+   "baits": [
+    "Crabe dur ou mou",
+    "Néréis",
+    "Crevette rose",
+    "Moule",
+    "Patelle"
+   ],
+   "lures": [
+    "Leurre souple antiaccroche",
+    "Leurre souple type créature monté en texan",
+    "Ver au drop-shot",
+    "Petite tête plombée avec grub"
+   ],
+   "lookAlikes": {}
+  },
+  "whiting": {
+   "name": "Merlan",
+   "summary": "Un petit cousin élancé de la morue, commun sur les côtes d'Europe en automne et en hiver. Une prise fiable pour les pêcheurs de plage et de bateau qui pêchent après la tombée de la nuit.",
+   "identify": "Corps élancé, dos sable à gris-bleu, flancs argentés et ventre clair. Trois dorsales, deux anales. Petite tache sombre à la base de la pectorale. La mâchoire supérieure dépasse l'inférieure ; barbillon du menton minuscule ou absent.",
+   "where": "Fonds de sable et de vase au large des plages, aux embouchures d'estuaires, près des jetées et des ports, du ressac peu profond aux eaux plus profondes du large. Approche de la côte en nombre pendant les mois froids.",
+   "when": "Fraie au printemps. Au Royaume-Uni et en Irlande, la meilleure pêche du bord va de l'automne à l'hiver, avec la plupart des touches après la tombée de la nuit et à marée montante.",
+   "tactics": "Lancez un montage paternoster à deux ou trois hameçons avec de petites lanières de poisson ou de ver depuis une plage ou une jetée la nuit. En bateau, dérivez sur le sable avec des plumes garnies d'appât juste au-dessus du fond.",
+   "eating": "Chair blanche tendre et délicate. À manger très frais ; meilleur frit ou en croquettes de poisson.",
+   "care": "Des tailles minimales s'appliquent dans de nombreuses zones. Remettez vite les petits poissons.",
+   "baits": [
+    "Lanière de maquereau",
+    "Lanière de calmar",
+    "Arénicole",
+    "Néréis",
+    "Lançon"
+   ],
+   "lures": [
+    "Plumes ou montages à crevettes",
+    "Petit jig métallique",
+    "Paternoster garni avec perles"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "La morue est marbrée avec un net barbillon au menton ; le merlan est argenté uni avec un barbillon minuscule ou aucun et une tache sombre à la base de la pectorale.",
+    "pollack": "Le lieu jaune a la mâchoire inférieure qui avance et la ligne latérale courbe ; chez le merlan, la mâchoire supérieure dépasse et la ligne est droite."
+   }
+  },
+  "spottedSeatrout": {
+   "name": "Acoupa tacheté",
+   "summary": "Un membre argenté et tacheté de la famille des tambours dans les estuaires du golfe et du sud-est des États-Unis, aussi appelé speckled trout. L'un des poissons côtiers les plus populaires des pêcheurs au leurre et à l'appât.",
+   "identify": "Corps allongé argenté avec le dos gris-vert foncé et de nombreux points noirs ronds sur le dos, les dorsales et la queue. Bouche orange à l'intérieur, avec un ou deux crocs bien visibles à la pointe de la mâchoire supérieure. Deux dorsales.",
+   "where": "Platiers d'herbiers peu profonds, trous de sable, bancs d'huîtres et bords de marais, en général par 1 à 3 m. Gagne des chenaux, canaux et trous plus profonds par temps froid ou forte chaleur d'été.",
+   "when": "Fraie la nuit du printemps à l'été. Se nourrit surtout à l'aube, au crépuscule et sur les marées en mouvement. Les meilleurs mois varient selon la région ; les fronts froids d'hiver poussent les poissons vers des eaux profondes et plus chaudes.",
+   "tactics": "Dérivez sur les platiers d'herbiers avec une crevette vive ou un leurre souple sous un bouchon claqueur, en le faisant claquer toutes les quelques secondes. Aux premières lueurs, ramenez un leurre de surface de type walking sur les herbiers peu profonds et les trous de sable.",
+   "eating": "Chair blanche douce et tendre. Mettez-la vite sur glace et mangez-la fraîche, car elle ne supporte pas bien la congélation.",
+   "care": "La bouche tendre se déchire facilement : utilisez un frein léger et une épuisette. Tailles minimales, quotas et fenêtres de taille sont courants ; manipulez les gros poissons avec douceur.",
+   "baits": [
+    "Crevette vive",
+    "Mulet de petite taille",
+    "Pinfish",
+    "Tambour croca",
+    "Menhaden"
+   ],
+   "lures": [
+    "Paddletail en plastique souple",
+    "Montage au bouchon claqueur",
+    "Leurre de surface de type walking",
+    "Twitchbait suspending",
+    "Cuillère dorée"
+   ],
+   "lookAlikes": {
+    "redDrum": "Le tambour rouge est bronze avec une ou plusieurs taches noires en œil à la base de la queue et pas de points sur le dos ; l'acoupa est argenté avec de nombreux points."
+   }
+  },
+  "snook": {
+   "name": "Snook",
+   "summary": "Un long prédateur argenté à l'affût de Floride et du golfe du Mexique, présent autour des mangroves, des pontons et des passes. Célèbre pour ses sorties puissantes, ses sauts et pour couper les lignes sur les structures.",
+   "identify": "Long corps argenté avec une ligne latérale noire nettement marquée qui se prolonge jusque dans la queue. Front en pente, grande bouche avec la mâchoire inférieure avancée. Deux dorsales séparées. Le bord de l'opercule est très tranchant.",
+   "where": "Rives de mangroves, pontons, ponts, murs, passes et chenaux, et le long des plages en été. Par temps froid, il remonte les rivières, les canaux et gagne les bassins résidentiels profonds.",
+   "when": "Fraie en été autour des passes, des chenaux et des plages. Sensible au froid, il cesse de se nourrir en eau fraîche. Mord le mieux sur les marées en mouvement et la nuit sous les lumières des pontons et des ponts.",
+   "tactics": "Laissez dériver en ligne libre une pilchard vive vers les bords de mangroves à marée descendante. La nuit, lancez des jigs ou des mouches en amont de la ligne d'ombre sous les lumières des pontons et laissez-les dériver dans la lumière.",
+   "eating": "Bonne chair blanche. Retirez la peau avant de cuire, car elle donne un goût de savon.",
+   "care": "En général strictement géré, avec des fermetures et des fenêtres de taille. L'opercule tranchant peut couper la ligne et les mains. Soutenez le corps en le manipulant et relâchez vite les gros poissons.",
+   "baits": [
+    "Pilchard ou sardine vive",
+    "Pinfish",
+    "Mulet",
+    "Crevette vive",
+    "Morceau de poisson-dame"
+   ],
+   "lures": [
+    "Paddletail en plastique souple",
+    "Jig bucktail",
+    "Poisson nageur de surface",
+    "Twitchbait suspending",
+    "Mouche streamer blanche"
+   ],
+   "lookAlikes": {}
+  },
+  "tarpon": {
+   "name": "Tarpon",
+   "summary": "Un géant argenté des côtes chaudes de l'Atlantique et du golfe, connu comme le roi d'argent. Recherché pour ses sauts spectaculaires et ses longs combats, presque toujours en remise à l'eau obligatoire.",
+   "identify": "Grand corps haut et argenté couvert de très grandes écailles en plaques. Bouche retroussée avec une mâchoire osseuse qui avance. Une seule dorsale avec un long dernier rayon filamenteux. Queue profondément fourchue. Roule souvent en surface pour avaler de l'air.",
+   "where": "Passes, chenaux, ponts, plages, arrière-pays de mangroves et rivières. Les juvéniles vivent dans les canaux et étangs saumâtres. Les gros poissons longent les plages et traversent les passes avec la marée.",
+   "when": "En Floride, la migration principale va du printemps au milieu de l'été, avec une fraie au large en été. Il a besoin d'eau chaude et se calme lors des coups de froid. Mord le mieux à l'aube, au crépuscule, la nuit et sur les fortes marées.",
+   "tactics": "Faites dériver un crabe vif sur un hameçon circle avec le jusant dans une passe. Sur les plages, pêchez à vue à la mouche les poissons qui roulent. Baissez la pointe de la canne vers le poisson quand il saute pour éviter la casse.",
+   "eating": "Non consommé ; plein d'arêtes et mauvais poisson de table. Relâchez tous les poissons.",
+   "care": "La remise à l'eau obligatoire est la norme et la garde est restreinte dans de nombreuses zones. Gardez les gros poissons dans l'eau pour les photos et ranimez-les avant de les relâcher.",
+   "baits": [
+    "Crabe vif",
+    "Mulet",
+    "Pinfish",
+    "Hareng filamenteux",
+    "Crevette vive"
+   ],
+   "lures": [
+    "Mouche à tarpon",
+    "Gros swimbait souple",
+    "Jig bucktail",
+    "Poisson nageur"
+   ],
+   "lookAlikes": {}
+  },
+  "bluefish": {
+   "name": "Tassergal",
+   "summary": "Un prédateur rapide, à dents, qui vit en banc dans le monde entier, appelé tailor en Australie. Connu pour ses attaques violentes en surface et ses combats puissants au leurre et à l'appât depuis les plages et les bateaux.",
+   "identify": "Corps fuselé avec le dos bleu-vert et les flancs argentés. Grande bouche avec la mâchoire inférieure avancée et des rangées de dents tranchantes comme des rasoirs. Deux dorsales, queue fourchue et tache sombre à la base de la pectorale.",
+   "where": "Plages de ressac, passes, embouchures, caps, jetées et eaux libres, partout où des bancs de poissons fourrage se rassemblent. Se déplace le long des côtes en grands bancs, poursuivant souvent les poissons fourrage dans les petits fonds.",
+   "when": "Dans le nord-est des États-Unis, la saison va de la fin du printemps à l'automne ; en Méditerranée surtout de l'été à l'automne. Dans l'est de l'Australie, les tailors passent de l'automne à l'hiver (hémisphère sud). Se nourrit le plus à l'aube et au crépuscule.",
+   "tactics": "Lancez des slugs métalliques ou des poppers dans les bancs en chasse aux premières lueurs et ramenez vite. Dans le ressac australien, lancez une pilchard sur hameçons en grappe dans les gouttières. Utilisez un bas de ligne court en acier ou très solide pour éviter les casses.",
+   "eating": "Gras et de goût fort ; saignez et mettez sur glace aussitôt et mangez frais. Certaines zones donnent des conseils de consommation pour les gros poissons.",
+   "care": "Les dents font de profondes coupures : décrochez à la longue pince et gardez les doigts loin de la bouche. Tailles minimales et quotas sont courants.",
+   "baits": [
+    "Menhaden ou bunker",
+    "Mulet",
+    "Pilchard sur hameçons en grappe",
+    "Calmar",
+    "Lançon"
+   ],
+   "lures": [
+    "Slug ou cuillère métallique",
+    "Popper",
+    "Poisson nageur plongeant",
+    "Leurre souple sur jig lourd",
+    "Cuillère tournante à bas de ligne en acier"
+   ],
+   "lookAlikes": {}
+  },
+  "summerFlounder": {
+   "name": "Flet d'été",
+   "summary": "Un grand poisson plat senestre de la côte atlantique des États-Unis, aussi appelé fluke. Apprécié pour sa qualité à table et son alimentation agressive, avec de nombreuses dents.",
+   "identify": "Corps plat couché sur le côté droit avec les deux yeux à gauche. Face supérieure brune avec des points épars, dont plusieurs ocelles nets cerclés de clair. Face inférieure blanche. Grande bouche aux dents acérées.",
+   "where": "Fonds de sable et de vase des baies, passes et bords de chenaux, souvent couché sur la pente d'une cassure. Les plus gros poissons gagnent les épaves, récifs et bosses près de la côte à la fin de l'été.",
+   "when": "Entre dans les baies de la fin du printemps et y reste tout l'été, puis gagne le large à l'automne pour frayer. Se nourrit le mieux sur une marée en mouvement avec l'eau claire, surtout de jour.",
+   "tactics": "Dérivez avec un bucktail garni d'une lanière de calmar ou d'une queue souple, en le faisant toucher le fond le long des bords de chenaux. Quand vous sentez du poids, attendez un instant, puis relevez fermement.",
+   "eating": "Excellente chair blanche et douce. Levez les deux filets.",
+   "care": "Saisons et tailles minimales sont en général strictes. Utilisez une épuisette, car le poisson se décroche souvent en surface, et attention aux dents.",
+   "baits": [
+    "Lanière de calmar",
+    "Killifish vivant",
+    "Lançon",
+    "Ménés ou spearing",
+    "Lanière de ventre de fluke"
+   ],
+   "lures": [
+    "Jig bucktail avec queue souple",
+    "Leurre souple sur tête plombée",
+    "Montage cuillère tournante et appât"
+   ],
+   "lookAlikes": {}
+  },
+  "blackSeaBass": {
+   "name": "Bar noir",
+   "summary": "Un robuste poisson de fond des fonds rocheux de la côte atlantique des États-Unis. Abondant sur les épaves et les récifs et l'un des meilleurs poissons à table de son aire.",
+   "identify": "Corps robuste, gris foncé à noir avec le centre des écailles plus clair, ce qui donne un aspect en filet. Longue dorsale épineuse à liseré blanc. La queue a souvent un long rayon sur le dessus. Les mâles en reproduction montrent une bosse bleue sur la tête.",
+   "where": "Fonds rocheux, épaves, récifs, jetées et bancs de moules, en général par 5 à 40 m. Reste collé aux structures, souvent en groupes. Gagne des eaux plus profondes au large en hiver.",
+   "when": "Dans le centre de l'Atlantique et en Nouvelle-Angleterre, il est près de la côte de la fin du printemps à l'automne et fraie à la fin du printemps et en été. Mord toute la journée ; le mouvement de la marée aide.",
+   "tactics": "Pêchez un montage de fond high-low avec des lanières de calmar directement au-dessus des épaves et des récifs. Gardez le fil vertical, relevez à la première touche et changez souvent de position si les touches cessent.",
+   "eating": "Excellente chair blanche et ferme, bonne entière ou en filets.",
+   "care": "Épines de dorsale et opercules tranchants ; manipulez avec soin. Saisons et tailles minimales sont courantes. Les poissons de grande profondeur peuvent souffrir des changements de pression.",
+   "baits": [
+    "Lanière de calmar",
+    "Palourde",
+    "Crabe",
+    "Poisson coupé",
+    "Ver de sable"
+   ],
+   "lures": [
+    "Petit jig bucktail",
+    "Jig diamant",
+    "Jig slow-pitch",
+    "Montage high-low avec leurre attractif"
+   ],
+   "lookAlikes": {}
+  },
+  "sheepshead": {
+   "name": "Sargue tête-de-mouton",
+   "summary": "Un poisson rayé au corps haut des côtes atlantique et du golfe des États-Unis, qui se nourrit de coquillages autour des pieux et des rochers. Réputé voleur d'appâts habile et bon à manger.",
+   "identify": "Corps haut et aplati, gris argenté avec cinq ou six barres verticales noires marquées. Fortes épines sur les nageoires dorsale et anale. Museau obtus et bouche pleine de larges dents semblables à celles de l'homme.",
+   "where": "Pieux de ponts et de pontons, jetées, murs, tas de pierres et bancs d'huîtres, près de tout ce qui est couvert de balanes. Gagne les récifs et épaves près de la côte pour frayer.",
+   "when": "Fraie de la fin de l'hiver au début du printemps, quand les poissons se rassemblent en nombre. La meilleure pêche va de l'hiver au printemps en Floride et dans le golfe. Mord le mieux sur une marée en mouvement ; se nourrit de jour.",
+   "tactics": "Descendez un crabe violoniste sur un petit hameçon solide à la verticale contre les pieux. Sentez une faible touche et ferrez fermement aussitôt. Gratter les balanes sur les pieux attire les poissons.",
+   "eating": "Bonne chair blanche et douce, mais les grosses écailles et les épines rendent le nettoyage lent.",
+   "care": "Les épines des nageoires sont tranchantes. Tailles minimales et quotas sont courants.",
+   "baits": [
+    "Crabe violoniste",
+    "Puce de sable",
+    "Balane ou huître",
+    "Crevette vive",
+    "Moule"
+   ],
+   "lures": [
+    "Petit jig garni d'appât",
+    "Petite mouche crabe",
+    "Petite imitation de crabe souple"
+   ],
+   "lookAlikes": {}
+  },
+  "redSnapper": {
+   "name": "Vivaneau rouge",
+   "summary": "Un poisson de récif rouge rosé du golfe du Mexique et du sud-est des États-Unis. Poisson de table recherché, pris sur les récifs, épaves et plateformes du large, en général pendant des saisons très encadrées.",
+   "identify": "Corps rouge rosé qui vire au rose sur le ventre, avec l'œil rouge et le museau pointu. Une seule dorsale avec des épines à l'avant. Les jeunes ont une tache sombre sur le côté supérieur sous la dorsale molle.",
+   "where": "Récifs du large, épaves, corniches, récifs artificiels et plateformes pétrolières et gazières, surtout par 20 à 100 m. Les gros poissons restent près du fond ; les plus petits montent souvent au-dessus de la structure.",
+   "when": "Fraie en été. Peut se prendre toute l'année là où la pêche est ouverte, mais les saisons de loisir sont souvent courtes. Mord de jour comme de nuit ; le mouvement de la marée aide.",
+   "tactics": "Descendez un montage de fond avec des hameçons circle et du poisson coupé sur les structures ; remontez dès que la canne se charge. Si les gros poissons sont frileux, descendez en ligne libre un appât peu lesté dans une traînée d'amorce.",
+   "eating": "Excellente chair blanche et ferme.",
+   "care": "En général des saisons d'ouverture courtes et des limites strictes. Les hameçons circle et un dispositif de descente aident les poissons relâchés à survivre.",
+   "baits": [
+    "Calmar coupé",
+    "Menhaden",
+    "Sardine",
+    "Cigar minnow",
+    "Pinfish vivant"
+   ],
+   "lures": [
+    "Jig vertical",
+    "Jig bucktail",
+    "Jig slow-pitch",
+    "Jig papillon"
+   ],
+   "lookAlikes": {}
+  },
+  "kingMackerel": {
+   "name": "Thazard franc",
+   "summary": "Un long prédateur pélagique à dents du sud-est des États-Unis et du golfe, appelé kingfish. Connu pour ses premières sorties rapides et pris à la traîne et à l'appât vif près des récifs et des jetées.",
+   "identify": "Corps long et mince, argenté avec le dos bleu olive. La ligne latérale plonge brusquement sous la seconde dorsale. La dorsale avant est grise unie sans tache noire. Bouche remplie de dents acérées. Queue profondément fourchue.",
+   "where": "Récifs près de la côte, épaves, corniches, lignes de marée, passes et bouts de jetées de pêche, en général en eau propre et chaude. Suit les bancs de menhaden et autres poissons fourrage.",
+   "when": "Migre vers le nord au printemps et vers le sud à l'automne, avec des pics de pêche pendant ces passages. Fraie en été. Préfère l'eau chaude et mord le mieux tôt le matin.",
+   "tactics": "Pêchez à la traîne lente un appât vif sur un montage à stinger en acier le long des bords de récifs et des lignes de marée. Réglez le frein léger et laissez filer la première sortie, car une forte pression arrache les hameçons.",
+   "eating": "Gras, meilleur fumé ou grillé frais. Les gros poissons sont riches en mercure : limitez la quantité consommée, surtout pendant la grossesse.",
+   "care": "Les dents coupent les lignes et les doigts ; utilisez de l'acier et une pince. Tailles minimales et quotas sont courants.",
+   "baits": [
+    "Menhaden vivant",
+    "Carangue bleue",
+    "Poisson-ruban",
+    "Cigar minnow",
+    "Mulet"
+   ],
+   "lures": [
+    "Cuillère de traîne",
+    "Poisson nageur plongeant",
+    "Montage de ballyhoo avec jupe",
+    "Jig à plumes"
+   ],
+   "lookAlikes": {}
+  },
+  "mahiMahi": {
+   "name": "Mahi-mahi",
+   "summary": "Un poisson de grand large coloré, à croissance rapide, présent dans les mers chaudes du monde entier, aussi appelé coryphène ou dorade coryphène. Excellent sport et excellent à table.",
+   "identify": "Corps long qui s'effile vers une queue fourchue, avec une dorsale qui court presque sur toute la longueur du dos. Vert, bleu et or vifs de son vivant, qui s'estompent après la mort. Les mâles adultes ont un front abrupt et carré.",
+   "where": "Au large en eau bleue chaude, le long des lignes d'algues flottantes, des débris, des bouées et des ruptures de température. Les bancs se rassemblent sous tout ce qui flotte.",
+   "when": "Au large de la côte est des États-Unis et dans le golfe, surtout de la fin du printemps à l'été ; en Méditerranée de la fin de l'été à l'automne ; en Australie surtout en été, de décembre à avril (hémisphère sud). Se nourrit de jour en eau chaude.",
+   "tactics": "Pêchez à la traîne de petits leurres à jupe ou des ballyhoo montés le long des lignes d'algues. Gardez le premier poisson pris dans l'eau le long du bateau, car le reste du banc reste souvent près ; lancez ensuite des appâts ou des jigs aux autres.",
+   "eating": "Excellente chair douce. Mettez au froid aussitôt : un poisson mal refroidi peut provoquer une intoxication scombroïde.",
+   "care": "Croissance rapide mais populaire ; les quotas sont courants. Un poisson qui se débat sur le pont peut blesser : maîtrisez-le vite.",
+   "baits": [
+    "Ballyhoo",
+    "Calmar",
+    "Morceau de poisson coupé",
+    "Pilchard vive"
+   ],
+   "lures": [
+    "Leurre de traîne à jupe",
+    "Plumes de traîne",
+    "Popper",
+    "Jig bucktail",
+    "Mouche imitant un poisson fourrage"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinTuna": {
+   "name": "Thon jaune",
+   "summary": "Un puissant thon d'eaux chaudes pris au large en Amérique du Nord et en Australie. Recherché pour ses longs combats en profondeur et sa chair de haute qualité.",
+   "identify": "Corps en torpille avec le dos bleu métallique sombre et le ventre blanc argenté. Bande jaune doré le long du flanc. Pinnules jaune vif. Les adultes développent de longues secondes dorsale et anale jaunes en forme de faucille.",
+   "where": "Eau bleue du large au-dessus des canyons, des bords du plateau, des monts sous-marins et des ruptures de température, souvent sous les oiseaux, autour des dauphins, des objets flottants et des dispositifs de concentration de poissons.",
+   "when": "Dans le golfe du Mexique souvent toute l'année ; au large du nord-est des États-Unis en été et à l'automne ; dans le sud-est de l'Australie souvent de la fin de l'automne à l'hiver (hémisphère sud). Plus actif à l'aube et au crépuscule.",
+   "tactics": "Pêchez à la traîne des leurres à jupe autour des oiseaux en chasse et des ruptures de température. Ou ancrez-vous ou dérivez et distribuez une traînée régulière de morceaux coupés, en envoyant un morceau piqué dans la traînée avec un bas de ligne en fluorocarbone.",
+   "eating": "Excellent. Saignez, videz et mettez sur glace aussitôt. Les gros thons contiennent un peu de mercure : n'en mangez pas tous les jours.",
+   "care": "Quotas et tailles minimales s'appliquent dans la plupart des eaux. Les longs combats fatiguent les poissons ; ranimez ceux que vous relâchez en les tenant dans l'eau avec le bateau qui avance lentement.",
+   "baits": [
+    "Pilchard ou maquereau vif",
+    "Morceaux de poisson coupé",
+    "Calmar",
+    "Poisson volant"
+   ],
+   "lures": [
+    "Leurre de traîne à jupe",
+    "Plug en cèdre",
+    "Stickbait",
+    "Popper",
+    "Jig métallique"
+   ],
+   "lookAlikes": {}
+  },
+  "australasianSnapper": {
+   "name": "Pagre austral",
+   "summary": "Un poisson de récif rose du sud de l'Australie et de la Nouvelle-Zélande, souvent appelé simplement snapper. Une cible de choix pour les pêcheurs en bateau et du bord, très apprécié à table.",
+   "identify": "Corps rose soutenu à cuivré avec de nombreux petits points bleus brillants sur la moitié supérieure, qui s'estompent avec la taille. Les gros vieux poissons développent une bosse sur le front et un nez charnu. Fortes canines, une seule dorsale épineuse.",
+   "where": "Récifs côtiers, zones de gravats et de gravier, bords de sable près des récifs et grandes baies comme Port Phillip, en général par 5 à 80 m. Les petits poissons dans les estuaires et les ports ; les gros autour des falaises rocheuses et des récifs profonds.",
+   "when": "Fraie surtout au printemps et en été (hémisphère sud), ce qui attire les gros poissons dans les baies. Se nourrit le mieux à l'aube, au crépuscule, la nuit et au changement de marée, surtout après un coup de vent qui trouble l'eau.",
+   "tactics": "Ancrez-vous en amont du récif, amorcez et laissez descendre une pilchard non lestée dans la traînée. Ou faites sautiller des leurres souples sur de légères têtes plombées au-dessus des récifs et des bords de sable, en les laissant couler lentement.",
+   "eating": "Excellente chair blanche, meilleure sur des poissons de taille moyenne. Saignez et mettez sur glace.",
+   "care": "Tailles minimales et quotas s'appliquent et certaines zones ferment la pêche pendant la fraie. Les gros poissons sont de vieux reproducteurs qui survivent bien à la remise à l'eau depuis un faible fond.",
+   "baits": [
+    "Pilchard",
+    "Calmar",
+    "Thon salé",
+    "Crevette rose",
+    "Filet de poisson",
+    "Crabe"
+   ],
+   "lures": [
+    "Jerk shad en plastique souple",
+    "Micro jig",
+    "Leurre à lame ou vibrant",
+    "Jig slow-pitch"
+   ],
+   "lookAlikes": {}
+  },
+  "duskyFlathead": {
+   "name": "Platycéphale sombre",
+   "summary": "Le plus grand des flatheads, un prédateur à l'affût des estuaires de l'est de l'Australie. Une prise courante aux leurres souples et à l'appât, très estimée dans l'assiette.",
+   "identify": "Corps long et aplati avec une tête large et plate et les yeux sur le dessus. Brun sable à gris foncé marbré, ventre clair. Grande bouche aux petites dents. Épines tranchantes sur les opercules et la dorsale.",
+   "where": "Platiers de sable et de vase, cassures de chenaux, bordures d'herbes et embouchures de criques dans les estuaires, couché enfoui avec seulement les yeux visibles. Fait face au courant en attendant que la nourriture passe.",
+   "when": "Fraie au printemps et en été près des embouchures d'estuaires (hémisphère sud). La pêche est meilleure du printemps à l'automne ; plus lente en hiver. Le jusant sur les platiers est souvent le plus productif.",
+   "tactics": "Faites sautiller lentement un leurre souple sur le fond le long des cassures à marée descendante, avec des pauses pour qu'il se pose sur le sable. Ou faites dériver une crevette ou une pilchard sur les platiers et les bords de chenaux.",
+   "eating": "Excellente chair blanche. Levez les filets avec soin autour des épines.",
+   "care": "Les épines des opercules causent des coupures douloureuses ; tenez le poisson derrière la tête ou utilisez une pince à lèvre. Les gros poissons sont des femelles reproductrices et de nombreuses zones les protègent par une taille maximale.",
+   "baits": [
+    "Crevette rose vive ou fraîche",
+    "Pilchard",
+    "Petit mulet",
+    "Blanchaille",
+    "Ver de plage ou de sang"
+   ],
+   "lures": [
+    "Paddletail en plastique souple",
+    "Leurre à lame ou vibrant",
+    "Poisson nageur dur à faible plongée",
+    "Grub en plastique souple"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowfinBream": {
+   "name": "Dorade à nageoires jaunes",
+   "summary": "Une daurade argentée des estuaires et plages de l'est de l'Australie. Méfiante et combative, présente autour de presque toutes les structures, elle est un pilier de la pêche légère et au leurre.",
+   "identify": "Corps haut, ovale et argenté avec le dos verdâtre à bronze. Pelviennes et anale jaunes et reflets jaunes sur le bas de la queue. Petite bouche aux fortes dents, une seule dorsale épineuse.",
+   "where": "Claies à huîtres, murs de roche, bords de mangroves, pontons, ponts, obstacles et plages de ressac, des platiers peu profonds aux chenaux plus profonds. Se nourrit souvent tout contre les structures.",
+   "when": "Gagne les embouchures d'estuaires et les plages pour frayer en hiver (hémisphère sud). Prise toute l'année ; meilleur à faible luminosité, après la pluie et à marée montante en eau claire.",
+   "tactics": "Faites dériver une crevette légèrement lestée le long des claies à huîtres ou des obstacles avec un fil fin. Lancez de petits crankbaits tout contre les murs de roche et faites-les cogner sur les pierres.",
+   "eating": "Bonne chair blanche et sucrée, meilleure sur des poissons moyens. Écaillez et saignez.",
+   "care": "Épines de dorsale tranchantes. Tailles minimales et quotas s'appliquent dans la plupart des États.",
+   "baits": [
+    "Crevette rose",
+    "Nipper ou yabby",
+    "Ver de plage",
+    "Lanière de mulet",
+    "Pipi"
+   ],
+   "lures": [
+    "Grub en plastique souple",
+    "Petit crankbait",
+    "Leurre à lame",
+    "Petit walker de surface"
+   ],
+   "lookAlikes": {}
+  },
+  "kingGeorgeWhiting": {
+   "name": "Sillago de King George",
+   "summary": "Un sillago tacheté des baies et des herbiers du sud de l'Australie. Prisé comme l'un des meilleurs poissons à table du pays et favori des pêcheurs en petit bateau.",
+   "identify": "Corps long et mince avec le museau pointu et une petite bouche. Crème à argenté avec des rangées de points brun bronze et des lignes discontinues sur le haut du corps. Deux dorsales, queue légèrement fourchue.",
+   "where": "Plaques de sable au milieu des herbiers de zostères dans les baies et golfes peu profonds, comme Port Phillip, Western Port et le golfe de Spencer, en général par 2 à 10 m. Les gros poissons sur du sable plus profond et au bord des récifs.",
+   "when": "Meilleure pêche en été et à l'automne dans le sud de l'Australie (hémisphère sud). Les adultes gagnent la côte ouverte pour frayer à la fin de l'automne et en hiver. Mord le mieux autour des changements de marée et à faible luminosité.",
+   "tactics": "Ancrez-vous sur des plaques de sable à côté de l'herbier et amorcez. Utilisez un plomb coulissant et un long bas de ligne jusqu'à un petit hameçon à longue hampe avec du pipi ou du calmar. Attendez une traction régulière plutôt que de ferrer sur les petits coups.",
+   "eating": "Excellente chair blanche et délicate. Levez les filets et cuisez simplement.",
+   "care": "Tailles minimales et quotas s'appliquent. Manipulez les petits poissons avec douceur et remettez-les vite à l'eau.",
+   "baits": [
+    "Pipi",
+    "Lanière de calmar",
+    "Moule",
+    "Bass yabby",
+    "Cocktail de pipi et de calmar"
+   ],
+   "lures": [
+    "Petit ver en plastique souple",
+    "Leurre à lame garni d'appât",
+    "Petite cuillère"
+   ],
+   "lookAlikes": {}
+  },
+  "yellowtailKingfish": {
+   "name": "Sériole à queue jaune",
+   "summary": "Une puissante carangue des eaux tempérées du Pacifique, appelée kingfish en Australie et yellowtail en Californie. Connue pour ses sorties brutales vers le récif et les quais sur matériel lourd.",
+   "identify": "Corps long et musclé avec le dos bleu-vert sombre et le ventre blanc argenté, séparés par une bande jaune à bronze de l'œil à la queue. Queue jaune vif, profondément fourchue. Petites écailles.",
+   "where": "Pinacles de récifs, caps, quais, balises de chenaux, îles et monts sous-marins du large, du ressac peu profond à 100 m ou plus. Parcourt souvent les eaux en bancs autour des poissons fourrage.",
+   "when": "En Australie surtout de la fin du printemps à l'automne (hémisphère sud) ; en Californie du printemps à l'automne. Se nourrit toute la journée, souvent mieux à l'aube et sur les fortes marées.",
+   "tactics": "Descendez au downrigger un calmar ou un maquereau vif près des bords de récifs et des pieux de quai. Ou jiggez vite des knife jigs dans les bancs repérés au sondeur. Bloquez le frein et retournez le poisson avant qu'il n'atteigne la structure.",
+   "eating": "Bonne chair ferme, meilleure sur des poissons moyens ; les très gros poissons sont plus grossiers. Saignez et mettez sur glace.",
+   "care": "Tailles minimales et quotas s'appliquent dans la plupart des zones. Le poisson plonge fort vers les structures : utilisez un fil et un bas de ligne solides.",
+   "baits": [
+    "Calmar vif",
+    "Maquereau slimy ou bleu",
+    "Chinchard à queue jaune",
+    "Sardine",
+    "Orphie"
+   ],
+   "lures": [
+    "Knife jig",
+    "Stickbait",
+    "Popper",
+    "Gros leurre souple",
+    "Jig slow-pitch"
+   ],
+   "lookAlikes": {}
+  }
+ }
+}

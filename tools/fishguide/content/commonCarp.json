@@ -1,0 +1,40 @@
+{
+  "id": "commonCarp",
+  "summary": "A strong, heavy bottom feeder native to Europe and Asia, introduced to North America and Australia. Targeted for size and long, powerful fights.",
+  "identify": "Thick body, bronze to gold, with large scales (mirror carp have scattered big scales, leather carp almost none). Four barbels at the mouth. Long dorsal fin with a serrated spine at the front.",
+  "lookAlikes": [
+    {
+      "id": "crucianCarp",
+      "tell": "Crucian has no barbels and a deeper, rounder body; common carp has four barbels."
+    },
+    {
+      "id": "tench",
+      "tell": "Tench is olive green with tiny scales, red eyes and only two small barbels."
+    }
+  ],
+  "where": "Lakes, ponds, slow rivers and canals. Along reed beds, lily pads, overhanging trees, gravel bars and silty bays. Warm, shallow margins in spring and summer; deeper areas in winter.",
+  "when": "Spawns in late spring to early summer in weedy shallows once water is around 18 C. Feeds most from spring to autumn, often at dawn, dusk and night. Still caught in winter but slower.",
+  "baits": [
+    "Boilies",
+    "Sweetcorn",
+    "Bread",
+    "Pellets",
+    "Worms",
+    "Tiger nuts"
+  ],
+  "lures": [
+    "Bread or dog-biscuit flies",
+    "Small nymphs",
+    "Carp egg flies"
+  ],
+  "tactics": "Fish a hair-rigged boilie or corn on a bolt rig over a small bed of bait and wait. In summer, stalk margins and float bread or dog biscuits to surface-feeding fish.",
+  "lengthCm": {
+    "typical": [
+      45,
+      80
+    ],
+    "max": 120
+  },
+  "eating": "Eaten widely in Europe and Asia; can taste muddy from some waters. Use a padded mat and unhooking care for fish you return.",
+  "care": "In Australia and parts of North America it is a pest and often may not be released alive. Many European fisheries require all carp to be returned."
+}

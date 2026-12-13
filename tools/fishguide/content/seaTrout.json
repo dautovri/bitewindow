@@ -1,0 +1,42 @@
+{
+  "id": "seaTrout",
+  "summary": "The sea-going form of the brown trout (Salmo trutta, the same species as the river-dwelling brown trout). Returns from the sea to rivers to spawn and is fished mostly at night.",
+  "identify": "Silver body like a salmon, with black spots, often X-shaped, mostly above the lateral line. Thick tail wrist and square tail. Upper jaw reaches past the rear of the eye. Same species as brown trout.",
+  "lookAlikes": [
+    {
+      "id": "atlanticSalmon",
+      "tell": "Salmon has a slim tail wrist, a forked tail and a jaw ending below the eye; sea trout's jaw goes past the eye."
+    },
+    {
+      "id": "brownTrout",
+      "tell": "Same species. River-resident brown trout are golden with red spots; sea trout are silver with black spots."
+    }
+  ],
+  "where": "Estuaries, sea lochs, sheltered coasts and rivers. In rivers they rest by day in deep pools and under cover, moving out to the tails and glides at night. In the sea, near weed, rocks and river mouths.",
+  "when": "Runs rivers mainly from late spring to autumn, peaking in summer. Spawns in late autumn to winter. In rivers fish at night, ideally after dark on warm summer nights. In salt water, dawn and dusk.",
+  "baits": [
+    "Worms",
+    "Sandeel",
+    "Small fish",
+    "Shrimp",
+    "Ragworm"
+  ],
+  "lures": [
+    "Wet flies",
+    "Tube flies",
+    "Small spinners",
+    "Slim spoons",
+    "Small minnow lures",
+    "Surface lures"
+  ],
+  "tactics": "At night, swing a wet fly across and down through pool tails on a slow sinking line. In estuaries and on the coast, cast slim spoons or small minnow lures over weed and rocks at dawn.",
+  "lengthCm": {
+    "typical": [
+      35,
+      60
+    ],
+    "max": 130
+  },
+  "eating": "Excellent pink flesh. Many rivers encourage releasing large or coloured fish.",
+  "care": "Licences, seasons, method rules and catch-and-release are common. Keep fish wet and in the water when unhooking."
+}

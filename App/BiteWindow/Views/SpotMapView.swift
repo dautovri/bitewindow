@@ -746,10 +746,14 @@ private struct SpotAnnotationPin: View {
 
             if let best, best.index >= 50 {
                 HStack(spacing: 4) {
-                    best.species.image
-                        .resizable()
-                        .scaledToFit()
-                        .frame(width: 30, height: 16)
+                    Group {
+                        if best.species.hasIllustration {
+                            best.species.image.resizable().scaledToFit()
+                        } else {
+                            Image(systemName: "fish.fill").resizable().scaledToFit().padding(.horizontal, 4)
+                        }
+                    }
+                    .frame(width: 30, height: 16)
                     Text(verbatim: best.species.localizedName)
                         .font(.caption2.weight(.bold))
                         .lineLimit(1)
@@ -778,6 +782,9 @@ private struct SpotAnnotationPin: View {
 
 /// Card for a tapped spot: the fish the water suits right now, with their bite index.
 private struct SpeciesNowCard: View {
+    /// The guide opens from the card itself: on iPhone the card is a sheet, and the app's own
+    /// guide sheet cannot show over it.
+    @State private var guide: GuideRequest?
     let spot: Spot
     @Environment(EntitlementManager.self) private var entitlements
     @Environment(\.horizontalSizeClass) private var sizeClass
@@ -914,7 +921,14 @@ private struct SpeciesNowCard: View {
                     .textCase(.uppercase)
                 // On a phone the catches above already take a row: two fish, so the map stays in view.
                 ForEach(ranked.prefix(sizeClass == .compact && !catches.isEmpty ? 2 : 3), id: \.species) { item in
-                    SpeciesNowRow(item: item)
+                    Button {
+                        guide = GuideRequest(species: item.species)
+                    } label: {
+                        SpeciesNowRow(item: item)
+                            .contentShape(.rect)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityHint(Text("Opens the fish guide"))
                 }
                 Text("Conditions that suit each fish, not a survey of this water.")
                     .font(.caption2)
@@ -932,6 +946,7 @@ private struct SpeciesNowCard: View {
             await SpotSnapshot.load(spot) { snapshot = $0; loaded = true }
             loaded = true
         }
+        .sheet(item: $guide) { FishGuideView(request: $0) }
     }
 
     private func message(_ text: LocalizedStringKey) -> some View {
@@ -946,15 +961,7 @@ private struct SpeciesNowRow: View {
 
     var body: some View {
         HStack(spacing: 12) {
-            // A light tile, so dark fish (perch, pike) still read in dark mode.
-            item.species.image
-                .resizable()
-                .scaledToFit()
-                .padding(.horizontal, 6)
-                .padding(.vertical, 4)
-                .frame(width: 72, height: 44)
-                .background(Color(light: 0xEEF3F6, dark: 0xDCE6EC), in: .rect(cornerRadius: 10, style: .continuous))
-                .accessibilityHidden(true)
+            SpeciesThumb(species: item.species)
             VStack(alignment: .leading, spacing: 4) {
                 Text(verbatim: item.species.localizedName)
                     .font(.subheadline.weight(.semibold))

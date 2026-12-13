@@ -320,6 +320,7 @@ struct SpotsView: View {
                 }
             }
         }
+        ToolbarItem(placement: .topBarTrailing) { GuideButton() }
         ToolbarItem(placement: .topBarTrailing) { SettingsButton() }
         ToolbarItem(placement: .primaryAction) {
             Button(action: onAddSpot) {

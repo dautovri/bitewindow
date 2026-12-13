@@ -1,0 +1,44 @@
+{
+  "id": "roach",
+  "summary": "One of Europe's most common coarse fish. A silver shoaling species that feeds all year and is a staple for match and pleasure anglers.",
+  "identify": "Silver body with a blue-green back, red eye and orange to red lower fins. Front of the dorsal fin sits directly above the base of the pelvic fins. Mouth level with or slightly below the snout.",
+  "lookAlikes": [
+    {
+      "id": "rudd",
+      "tell": "Rudd have an upturned mouth, golden flanks and a dorsal fin set behind the pelvic fins; roach have a red eye and dorsal above the pelvics."
+    },
+    {
+      "id": "commonBream",
+      "tell": "Young bream are deeper and flatter with a long anal fin and dull fins; roach are rounder with red fins."
+    },
+    {
+      "id": "ide",
+      "tell": "Ide have a smaller head with more, finer scales, a yellow eye and a slightly concave anal fin."
+    }
+  ],
+  "where": "Lakes, canals and slower rivers. In summer on weed edges and over gravel, in winter in deeper, slower water such as marinas, bends and depressions. Often in mid water in clear water and near bottom when cold.",
+  "when": "Spawns in spring among weed when water warms to about 12 C. Feeds all year, and is one of the best winter species. Best in low light and in slightly coloured water. Clear, bright days push fish deeper.",
+  "baits": [
+    "Maggots",
+    "Casters",
+    "Hemp seed",
+    "Bread punch",
+    "Sweetcorn",
+    "Bloodworm"
+  ],
+  "lures": [
+    "Small nymph",
+    "Small wet fly",
+    "Tiny dry fly"
+  ],
+  "tactics": "Feed a steady trickle of maggots or hemp and fish a light float over it, adjusting depth until bites come. On rivers, trot a stick float down the swim at current speed.",
+  "lengthCm": {
+    "typical": [
+      15,
+      30
+    ],
+    "max": 50
+  },
+  "eating": "Edible but very bony, so it is rarely eaten. Often used as live or dead bait where that is allowed.",
+  "care": "Coarse closed seasons apply on many rivers. Rules on using roach as bait and moving fish between waters vary, so check before taking any."
+}

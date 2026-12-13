@@ -1,0 +1,45 @@
+{
+  "id": "atlanticCod",
+  "summary": "A large cold-water fish of the North Atlantic, sought from boats and shore. Famous for its eating quality and winter fishing.",
+  "identify": "Heavy body with three dorsal and two anal fins. A single barbel under the chin. Upper jaw longer than the lower. Brown, green or reddish with mottled spots and a pale, curved lateral line.",
+  "lookAlikes": [
+    {
+      "id": "pollack",
+      "tell": "Pollack has a protruding lower jaw, a dark curved lateral line and no chin barbel."
+    },
+    {
+      "id": "saithe",
+      "tell": "Saithe has a straight pale lateral line, a slightly longer lower jaw and only a tiny barbel or none."
+    },
+    {
+      "id": "whiting",
+      "tell": "Whiting is slim with a dark spot at the pectoral fin base and has no or a very small barbel."
+    }
+  ],
+  "where": "Rocky ground, wrecks, reefs and sandbanks offshore; also steep beaches, piers and rocky shores in cold months. Big fish often deeper, near structure and along gravel or mussel beds.",
+  "when": "Shore fishing is best in late autumn and winter, especially after storms and on big tides. Boat fishing over wrecks works through much of the year. Spawns in late winter to spring. Feeds day and night.",
+  "baits": [
+    "Lugworm",
+    "Peeler crab",
+    "Squid",
+    "Mussel",
+    "Mackerel",
+    "Razor clam"
+  ],
+  "lures": [
+    "Pirks",
+    "Soft plastic shads",
+    "Feathers or muppets",
+    "Metal jigs"
+  ],
+  "tactics": "From boats, jig a pirk or soft shad near the bottom over wrecks and reefs. From the shore, fish lugworm and squid cocktails on a pulley rig on rough ground after an onshore blow.",
+  "lengthCm": {
+    "typical": [
+      40,
+      80
+    ],
+    "max": 200
+  },
+  "eating": "Excellent flaky white meat. Bleed and chill on capture. Stocks are depleted in many areas, so take only what you need.",
+  "care": "Cod stocks are under pressure in many regions; size limits, bag limits and closures are common and change often."
+}

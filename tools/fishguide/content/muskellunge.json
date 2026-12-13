@@ -1,0 +1,35 @@
+{
+  "id": "muskellunge",
+  "summary": "North America's largest pike, a rare and powerful trophy. Known as the fish of ten thousand casts.",
+  "identify": "Very long body with the dorsal fin set far back. Duck-bill jaws with large teeth. Light green, silver or bronze with dark bars or spots, or no marks. Lower half of cheek and gill cover unscaled.",
+  "lookAlikes": [
+    {
+      "id": "northernPike",
+      "tell": "Pike has light spots on a dark body and a fully scaled cheek; muskie has dark marks on a light body."
+    }
+  ],
+  "where": "Clear lakes and large rivers. Weed edges, rock reefs, points, and open water near bait fish in summer. Big fish often near the deepest weed edges and shoals.",
+  "when": "Spawns in spring, usually after pike, in shallow bays. Late summer and autumn are prime, with the biggest fish in cold water before freeze-up. Overcast days and moon rise or set can trigger feeding.",
+  "baits": [
+    "Large live suckers",
+    "Large live shiners",
+    "Large dead bait fish"
+  ],
+  "lures": [
+    "Large bucktail spinners",
+    "Jerkbaits",
+    "Glide baits",
+    "Large soft swimbaits",
+    "Topwater lures"
+  ],
+  "tactics": "Cast large bucktails or jerkbaits over weed edges and finish every retrieve with a figure-eight at the boat. In autumn, troll big crankbaits along drop-offs.",
+  "lengthCm": {
+    "typical": [
+      80,
+      120
+    ],
+    "max": 180
+  },
+  "eating": "Edible but nearly always released; slow growing and few in number.",
+  "care": "High size limits and catch-and-release are common. Use heavy tackle, a big net, long pliers and wire leaders; keep the fish in the water."
+}

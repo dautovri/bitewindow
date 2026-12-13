@@ -1,0 +1,31 @@
+{
+  "id": "ballanWrasse",
+  "summary": "The largest common wrasse of European rocky coasts. Thick-lipped and strong, it dives straight back into the kelp when hooked, which makes it a favourite for light lure and float anglers.",
+  "identify": "Thick, deep body with large scales and big rubbery lips. Colour varies: green, brown or reddish, mottled with pale spots. Long single dorsal fin with sharp spines in front. Rounded tail.",
+  "lookAlikes": [],
+  "where": "Rocky reefs, kelp beds, gullies and harbour walls, from the shoreline to about 20 m. Stays tight to rock and weed, often within a few metres of cover.",
+  "when": "Most active from late spring to autumn when water warms; moves deeper in winter. Builds weed nests and spawns in late spring and early summer. Feeds only in daylight and rests among rocks at night.",
+  "baits": [
+    "Hardback or peeler crab",
+    "Ragworm",
+    "Prawn",
+    "Mussel",
+    "Limpet"
+  ],
+  "lures": [
+    "Weedless soft plastic",
+    "Texas-rigged creature bait",
+    "Drop shot worm",
+    "Small jig head and grub"
+  ],
+  "tactics": "Fish a crab or worm bait close to the rocks under a float or on a light leger, or work a weedless soft plastic slowly through kelp. On the bite, hold firm and keep the fish from diving back into cover.",
+  "lengthCm": {
+    "typical": [
+      30,
+      45
+    ],
+    "max": 65
+  },
+  "eating": "Edible but bony and soft; most anglers return them.",
+  "care": "Slow-growing and long-lived, so most anglers release them. Watch the sharp dorsal spines. Minimum sizes apply in some areas."
+}

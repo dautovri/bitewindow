@@ -1,0 +1,31 @@
+{
+  "id": "barramundi",
+  "summary": "A large, powerful predator of northern Australian rivers and estuaries. Known for its jumping fights and great table quality.",
+  "identify": "Elongated, silver body with a dark back. Large mouth extending past the eye. Two dorsal fins, the first spiny. Rounded tail. Concave head profile. Glowing red-orange eyes in some light.",
+  "lookAlikes": [],
+  "where": "Tropical rivers, estuaries, mangroves and coastal waters of northern Australia. Holds near snags, rock bars, creek mouths, drains and floodplain outlets. Moves upstream in wet season floods.",
+  "when": "Spawns in estuaries and river mouths around the wet season (southern hemisphere, about October to February). Best from pre-wet build up and post-wet run-off. Feeds hard on tides, at dawn and dusk.",
+  "baits": [
+    "Live mullet",
+    "Live prawns",
+    "Cherabin",
+    "Fish strip"
+  ],
+  "lures": [
+    "Hardbody minnow",
+    "Soft plastic paddle tail",
+    "Surface walker",
+    "Fly",
+    "Vibe lure"
+  ],
+  "tactics": "Cast hardbody minnows or soft plastics into snags and drains on the run-out tide. Troll deep divers along rock bars and snag edges in rivers.",
+  "lengthCm": {
+    "typical": [
+      55,
+      90
+    ],
+    "max": 200
+  },
+  "eating": "Excellent white flesh. Keep only legal fish and release large breeding females.",
+  "care": "Closed seasons around spawning apply in parts of northern Australia, plus size and bag limits. Gill covers are sharp, so handle with care."
+}

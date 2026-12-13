@@ -1,0 +1,38 @@
+{
+  "id": "largemouthBass",
+  "summary": "North America's most popular freshwater sport fish, also introduced to parts of Europe. Hits lures hard, holds tight to cover and fights well.",
+  "identify": "Green to olive back, pale belly, a broken dark stripe along the side. Large mouth: the upper jaw reaches past the rear edge of the eye. Deep notch almost splits the spiny and soft dorsal fins.",
+  "lookAlikes": [
+    {
+      "id": "smallmouthBass",
+      "tell": "Smallmouth is bronze with vertical bars and its jaw stops below the eye; largemouth has a side stripe and a jaw past the eye."
+    }
+  ],
+  "where": "Warm, weedy lakes, ponds and slow rivers. Look along weed edges, lily pads, fallen trees, docks and drop-offs. Shallow in spring, deeper edges and shade in midsummer, back on flats in autumn.",
+  "when": "Spawns in spring when water reaches about 15 to 20 C, guarding nests in shallow water. Most active in warm months; dawn, dusk and overcast days are best in summer. Slows down below about 10 C.",
+  "baits": [
+    "Live shiners",
+    "Nightcrawlers",
+    "Crayfish",
+    "Frogs",
+    "Small sunfish"
+  ],
+  "lures": [
+    "Soft plastic worms",
+    "Spinnerbaits",
+    "Crankbaits",
+    "Topwater frogs",
+    "Jigs",
+    "Poppers"
+  ],
+  "tactics": "Pitch a weighted soft plastic or jig into gaps in cover and let it fall, watching the line for a twitch. In low light, work a topwater lure slowly over weed beds with pauses.",
+  "lengthCm": {
+    "typical": [
+      30,
+      50
+    ],
+    "max": 97
+  },
+  "eating": "Good mild white meat from smaller fish. Larger bass are better released. Follow local mercury advisories for lake fish.",
+  "care": "Some areas restrict fishing or keeping bass during the spawning period. Where it is introduced, rules on moving or releasing it may apply."
+}

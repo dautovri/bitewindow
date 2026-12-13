@@ -1,0 +1,31 @@
+{
+  "id": "murrayCod",
+  "summary": "Australia's largest freshwater fish, native to the Murray-Darling Basin. A long-lived, powerful predator and an iconic target for lure anglers.",
+  "identify": "Thick body, mottled green to yellow-green with darker spots and a cream belly. Large, broad head with a wide mouth. Rounded tail and fins. Fins often have white edges.",
+  "lookAlikes": [],
+  "where": "Rivers, billabongs and impoundments in the Murray-Darling Basin. Holds near snags such as fallen trees, rock bars and undercut banks. Often in deeper holes, ambushing prey from cover.",
+  "when": "Spawns in spring to early summer (southern hemisphere, about October to December). Best fishing from late summer to early winter. Active at dawn, dusk and night and during rising rivers.",
+  "baits": [
+    "Yabbies",
+    "Shrimp",
+    "Bardi grubs",
+    "Worms"
+  ],
+  "lures": [
+    "Spinnerbait",
+    "Deep crankbait",
+    "Surface lure",
+    "Large swimbait",
+    "Chatterbait"
+  ],
+  "tactics": "Cast spinnerbaits or deep crankbaits tight against snags and retrieve close to the structure. Surface lures at night over snags can trigger big fish.",
+  "lengthCm": {
+    "typical": [
+      50,
+      90
+    ],
+    "max": 180
+  },
+  "eating": "Good eating but large fish are best released, as they are prime breeders.",
+  "care": "A spring closed season and slot limits apply in much of its range. Native fish are managed tightly. Handle large fish with care."
+}

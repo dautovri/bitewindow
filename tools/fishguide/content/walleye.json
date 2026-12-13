@@ -1,0 +1,40 @@
+{
+  "id": "walleye",
+  "summary": "A large North American perch, prized for its taste. Feeds mainly in low light, so evening and night fishing pays off.",
+  "identify": "Long, round body, olive to gold with dark saddles. Big glassy eyes that reflect light. Sharp teeth. Dark blotch at the rear of the spiny dorsal fin and a white tip on the lower lobe of the tail.",
+  "lookAlikes": [
+    {
+      "id": "zander",
+      "tell": "Zander is its European relative: no white tip on the lower tail lobe and no dark blotch at the rear of the first dorsal."
+    },
+    {
+      "id": "yellowPerch",
+      "tell": "Yellow perch is deeper bodied with bold vertical bars, a small mouth and no fang-like teeth."
+    }
+  ],
+  "where": "Large lakes, reservoirs and rivers. Gravel and rock reefs, points, weed edges and current breaks below dams. Shallow at dusk and night, deeper on bright days and in midsummer.",
+  "when": "Spawns in early spring just after ice-out over gravel and rock in shallow water or rivers. Best in spring and autumn. Feeds most at dawn, dusk, at night and on windy or overcast days when light is low.",
+  "baits": [
+    "Nightcrawlers",
+    "Live minnows",
+    "Leeches",
+    "Cut bait strips"
+  ],
+  "lures": [
+    "Jig and minnow",
+    "Jig with soft plastic",
+    "Crankbaits",
+    "Blade baits",
+    "Spinner rigs"
+  ],
+  "tactics": "Drag a jig tipped with a minnow slowly along the bottom on rocky points. In the evening, troll or cast shallow-running crankbaits along reef edges and windblown shores.",
+  "lengthCm": {
+    "typical": [
+      35,
+      60
+    ],
+    "max": 107
+  },
+  "eating": "Among the best eating freshwater fish: firm, white and mild. Check local advisories for mercury in large fish.",
+  "care": "Spawning-season closures and size limits are common. Watch the sharp teeth and gill covers when unhooking."
+}

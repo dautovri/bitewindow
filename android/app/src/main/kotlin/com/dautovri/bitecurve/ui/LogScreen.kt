@@ -107,7 +107,7 @@ import kotlin.math.roundToInt
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun LogScreen(onPaywall: (PaywallContext) -> Unit, onSettings: () -> Unit) {
+fun LogScreen(onPaywall: (PaywallContext) -> Unit, onSettings: () -> Unit, onGuide: () -> Unit = {}) {
     val app = app()
     val colors = Theme.colors
     val data by app.store.data.collectAsStateWithLifecycle()
@@ -122,7 +122,10 @@ fun LogScreen(onPaywall: (PaywallContext) -> Unit, onSettings: () -> Unit) {
         topBar = {
             TopAppBar(
                 title = { Text(stringResource(R.string.journal), fontWeight = FontWeight.Bold) },
-                actions = { IconButton(onSettings) { Icon(Icons.Filled.Settings, stringResource(R.string.settings), tint = colors.accent) } },
+                actions = {
+                    IconButton(onGuide) { Icon(FishGlyph, stringResource(R.string.fish_guide), tint = colors.accent) }
+                    IconButton(onSettings) { Icon(Icons.Filled.Settings, stringResource(R.string.settings), tint = colors.accent) }
+                },
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = colors.background),
             )
         },

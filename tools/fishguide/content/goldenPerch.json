@@ -1,0 +1,35 @@
+{
+  "id": "goldenPerch",
+  "summary": "A native Australian freshwater fish also known as yellowbelly or callop. Found in inland rivers and lakes and stocked in impoundments.",
+  "identify": "Deep, compressed body, olive green to bronze back with a yellow belly. Small head with a concave forehead profile. Rounded tail. Spiny front part of the dorsal fin.",
+  "lookAlikes": [
+    {
+      "id": "australianBass",
+      "tell": "Australian bass are slimmer, silver-bronze with a straight head profile; golden perch have a concave forehead and yellow belly."
+    }
+  ],
+  "where": "Inland rivers, lakes and impoundments of the Murray-Darling Basin and further. Holds near snags, rock bars, and timber in impoundments. Moves along banks and in shallows when warm.",
+  "when": "Spawns in spring and summer (southern hemisphere) after rising rivers. Best from spring to autumn in warmer water. Feeds during the day and night, especially after rain.",
+  "baits": [
+    "Yabbies",
+    "Shrimp",
+    "Worms",
+    "Bardi grubs"
+  ],
+  "lures": [
+    "Spinnerbait",
+    "Small crankbait",
+    "Soft plastic",
+    "Lipless crankbait"
+  ],
+  "tactics": "Cast small crankbaits or spinnerbaits near timber and retrieve slowly. In impoundments, troll small deep divers along the edges of drowned timber.",
+  "lengthCm": {
+    "typical": [
+      30,
+      50
+    ],
+    "max": 75
+  },
+  "eating": "Good firm white flesh. Keep only legal fish.",
+  "care": "Size and bag limits apply in many areas. Stocked impoundments may have their own rules."
+}

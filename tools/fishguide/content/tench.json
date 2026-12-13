@@ -1,0 +1,36 @@
+{
+  "id": "tench",
+  "summary": "A sturdy, olive-green fish of still and slow waters in Europe, also introduced in Australia. Popular with coarse anglers for its strong fight in weedy swims.",
+  "identify": "Thick body with tiny scales under a slimy coat, olive to golden green. Small red-orange eye. One small barbel at each corner of the mouth. Rounded fins, males with larger pelvic fins.",
+  "lookAlikes": [
+    {
+      "id": "crucianCarp",
+      "tell": "Crucian carp are deep, bronze and have no barbels; tench are olive green with tiny scales, red eyes and two barbels."
+    }
+  ],
+  "where": "Weedy lakes, ponds, gravel pits and slow rivers with soft bottoms. Feeds close to lily pads, reed beds and weed edges, usually on the bottom. Bubbles rising in tight patches often mark feeding fish.",
+  "when": "Spawns in late spring and summer when water passes about 18 C. Best fishing from late spring to early autumn. Feeds most at dawn and in the first hours of light. Becomes sluggish when water turns cold.",
+  "baits": [
+    "Sweetcorn",
+    "Maggots",
+    "Casters",
+    "Red worm",
+    "Bread flake",
+    "Small pellets"
+  ],
+  "lures": [
+    "Small weighted nymph",
+    "Bloodworm fly",
+    "Small buzzer fly"
+  ],
+  "tactics": "Rake or pre-bait a swim near weed, then fish a float laid on with corn or worm. A method or open-end feeder with groundbait and maggots also works well over a clear patch.",
+  "lengthCm": {
+    "typical": [
+      25,
+      45
+    ],
+    "max": 70
+  },
+  "eating": "Edible but often muddy tasting and rarely kept. Most anglers return all tench quickly.",
+  "care": "Many waters have coarse fish closed seasons or rules on keeping and moving fish. Treat the protective slime with care: wet hands and a soft mat."
+}

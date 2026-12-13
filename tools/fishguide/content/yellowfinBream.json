@@ -1,0 +1,31 @@
+{
+  "id": "yellowfinBream",
+  "summary": "A silver bream of eastern Australian estuaries and beaches. Wary, hard-fighting and found around nearly every structure, it is a mainstay of light-tackle and lure fishing.",
+  "identify": "Deep, oval silver body with a greenish to bronze back. Yellow pelvic and anal fins and a yellow tinge to the lower tail. Small mouth with strong teeth, single spiny dorsal fin.",
+  "lookAlikes": [],
+  "where": "Oyster racks, rock walls, mangrove edges, jetties, bridges, snags and surf beaches, from shallow flats to deeper channels. Often feeds tight against structure.",
+  "when": "Moves to estuary mouths and beaches to spawn in winter (southern hemisphere). Caught year-round; best in low light, after rain and on the run-in tide in clear water.",
+  "baits": [
+    "Prawn",
+    "Nipper or yabby",
+    "Beach worm",
+    "Mullet strip",
+    "Pipi"
+  ],
+  "lures": [
+    "Soft plastic grub",
+    "Small crankbait",
+    "Blade",
+    "Small surface walker"
+  ],
+  "tactics": "Float a lightly weighted prawn down beside oyster racks or snags with fine line. Cast small crankbaits tight to rock walls and bump them over the rocks.",
+  "lengthCm": {
+    "typical": [
+      22,
+      35
+    ],
+    "max": 65
+  },
+  "eating": "Good, sweet white flesh, best from medium fish. Scale and bleed.",
+  "care": "Sharp dorsal spines. Size and bag limits apply in most states."
+}

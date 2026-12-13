@@ -6,98 +6,124 @@ public struct ThermalParameters: Sendable, Equatable {
     public let criticalMax: Double
 }
 
-/// Species thermal parameters are PLACEHOLDERS (heuristic). Replace with values
-/// sourced from the bioenergetics literature before launch.
+/// Where a species lives, by broad region. A spot outside all three offers every species.
+public enum FishRegion: String, CaseIterable, Codable, Sendable {
+    case northAmerica, europe, australia
+
+    /// The region a coordinate falls in, from coarse boxes (New Zealand is outside Australia's).
+    public static func of(latitude: Double, longitude: Double) -> FishRegion? {
+        if (7...84).contains(latitude), (-170 ... -50).contains(longitude) { return .northAmerica }
+        if (34...72).contains(latitude), (-25...45).contains(longitude) { return .europe }
+        if (-45 ... -9).contains(latitude), (112...155).contains(longitude) { return .australia }
+        return nil
+    }
+
+    /// The region of a country code (ISO 3166-1 alpha-2), for spots without coordinates.
+    public init?(regionCode: String?) {
+        guard let code = regionCode?.uppercased() else { return nil }
+        if Species.northAmericanRegions.contains(code) { self = .northAmerica }
+        else if code == "AU" { self = .australia }
+        else if Species.europeanRegions.contains(code) { self = .europe }
+        else { return nil }
+    }
+}
+
+/// Whether a species is native to a region or was brought there.
+public enum Origin: String, Codable, Sendable { case native, introduced }
+
+/// Species thermal curves are heuristic (see docs/SCIENCE.md); the table is generated from
+/// tools/fishguide/catalog.tsv into SpeciesCatalog.swift.
 public enum Species: String, CaseIterable, Codable, Sendable {
     // Raw values are stored on each spot (SwiftData): never rename a case, only add.
-    case largemouthBass, walleye, northernPike, rainbowTrout
-    case crucianCarp, commonCarp, europeanPerch, commonBream
-    /// No particular fish: the thermal term stays neutral. The default at sea.
-    case general
-    case europeanSeaBass, atlanticCod, atlanticMackerel, seaTrout, flounder, stripedBass, redDrum
+    // `general` is "Any fish": no particular fish, the thermal term stays neutral. The default at sea.
+    // BEGIN GENERATED species (tools/fishguide/build.py)
+    case largemouthBass, walleye, northernPike, rainbowTrout, crucianCarp, commonCarp
+    case europeanPerch, commonBream, general, europeanSeaBass, atlanticCod, atlanticMackerel
+    case seaTrout, flounder, stripedBass, redDrum, smallmouthBass, muskellunge
+    case yellowPerch, bluegill, blackCrappie, channelCatfish, blueCatfish, flatheadCatfish
+    case brownTrout, brookTrout, lakeTrout, chinookSalmon, cohoSalmon, whiteBass
+    case zander, tench, roach, rudd, chub, barbel
+    case ide, asp, welsCatfish, grayling, atlanticSalmon, arcticChar
+    case burbot, murrayCod, goldenPerch, australianBass, barramundi, pollack
+    case saithe, plaice, giltheadBream, garfish, ballanWrasse, whiting
+    case spottedSeatrout, snook, tarpon, bluefish, summerFlounder, blackSeaBass
+    case sheepshead, redSnapper, kingMackerel, mahiMahi, yellowfinTuna, australasianSnapper
+    case duskyFlathead, yellowfinBream, kingGeorgeWhiting, yellowtailKingfish
+    // END GENERATED species
 
-    public enum Habitat: Sendable { case fresh, salt, any }
+    public enum Habitat: String, Sendable { case fresh, salt, both, any }
 
-    public var habitat: Habitat {
-        switch self {
-        case .general: return .any
-        case .europeanSeaBass, .atlanticCod, .atlanticMackerel, .seaTrout, .flounder, .stripedBass, .redDrum: return .salt
-        default: return .fresh
-        }
+    struct Entry {
+        let english: String
+        let scientific: String
+        let habitat: Habitat
+        let thermal: ThermalParameters
+        let cyprinid: Bool
+        let coldWater: Bool
+        let regions: [FishRegion: Origin]
     }
+
+    private var entry: Entry? { Self.catalog[self] }
+
+    public var habitat: Habitat { entry?.habitat ?? .any }
+
+    /// Native or introduced, per region; empty for "Any fish".
+    public var regions: [FishRegion: Origin] { entry?.regions ?? [:] }
+
+    public var scientificName: String { entry?.scientific ?? "" }
+
+    /// Trout, salmon, char, grayling and burbot: fish of cold water.
+    public var isColdWater: Bool { entry?.coldWater ?? false }
 
     /// Whether the species belongs on a spot with this water.
     public func lives(in water: WaterType) -> Bool {
         switch habitat {
-        case .any: return true
+        case .any, .both: return true
         case .salt: return water.isSalt
         case .fresh: return !water.isSalt
         }
     }
 
-    /// The fish a spot offers for its water, the general profile first.
-    public static func choices(for water: WaterType) -> [Species] {
-        [.general] + allCases.filter { $0 != .general && $0.lives(in: water) }
+    /// Whether the species belongs on a spot with this water in this region; a spot outside the
+    /// three regions (`region == nil`) accepts every species of its water.
+    public func lives(in water: WaterType, region: FishRegion?) -> Bool {
+        guard lives(in: water) else { return false }
+        guard let region, self != .general else { return true }
+        return regions[region] != nil
     }
 
-    public var displayName: String {
-        switch self {
-        case .largemouthBass: return "Largemouth bass"
-        case .walleye: return "Walleye"
-        case .northernPike: return "Northern pike"
-        case .rainbowTrout: return "Rainbow trout"
-        case .crucianCarp: return "Crucian carp"
-        case .commonCarp: return "Common carp"
-        case .europeanPerch: return "Perch"
-        case .commonBream: return "Bream"
-        case .general: return "Any fish"
-        case .europeanSeaBass: return "Sea bass"
-        case .atlanticCod: return "Cod"
-        case .atlanticMackerel: return "Mackerel"
-        case .seaTrout: return "Sea trout"
-        case .flounder: return "Flounder"
-        case .stripedBass: return "Striped bass"
-        case .redDrum: return "Red drum"
-        }
+    /// The fish a spot offers for its water, the general profile first.
+    public static func choices(for water: WaterType, region: FishRegion? = nil) -> [Species] {
+        [.general] + allCases.filter { $0 != .general && $0.lives(in: water, region: region) }
     }
+
+    public var displayName: String { entry?.english ?? "Any fish" }
 
     public var thermal: ThermalParameters {
-        switch self {
-        case .largemouthBass: return .init(optimum: 27, sigmaLow: 8, criticalMax: 36)
-        case .walleye: return .init(optimum: 22, sigmaLow: 7, criticalMax: 31)
-        case .northernPike: return .init(optimum: 20, sigmaLow: 7, criticalMax: 29)
-        case .rainbowTrout: return .init(optimum: 16, sigmaLow: 6, criticalMax: 25)
-        case .crucianCarp: return .init(optimum: 24, sigmaLow: 6, criticalMax: 34)
-        case .commonCarp: return .init(optimum: 26, sigmaLow: 6, criticalMax: 35)
-        case .europeanPerch: return .init(optimum: 19, sigmaLow: 7, criticalMax: 28)
-        case .commonBream: return .init(optimum: 21, sigmaLow: 6, criticalMax: 30)
-        // Not used for scoring (`Terms.thermal` is neutral for it); a mild curve for depth advice.
-        case .general: return .init(optimum: 20, sigmaLow: 10, criticalMax: 32)
-        case .europeanSeaBass: return .init(optimum: 18, sigmaLow: 6, criticalMax: 28)
-        case .atlanticCod: return .init(optimum: 10, sigmaLow: 5, criticalMax: 18)
-        case .atlanticMackerel: return .init(optimum: 14, sigmaLow: 5, criticalMax: 22)
-        case .seaTrout: return .init(optimum: 13, sigmaLow: 6, criticalMax: 22)
-        case .flounder: return .init(optimum: 15, sigmaLow: 6, criticalMax: 25)
-        case .stripedBass: return .init(optimum: 18, sigmaLow: 6, criticalMax: 27)
-        case .redDrum: return .init(optimum: 24, sigmaLow: 7, criticalMax: 33)
-        }
+        // "Any fish" is not used for scoring (`Terms.thermal` is neutral for it); a mild curve for depth advice.
+        entry?.thermal ?? .init(optimum: 20, sigmaLow: 10, criticalMax: 32)
     }
 
     /// Carp and their kin, for which no lunar effect is documented.
-    public var isCyprinid: Bool {
-        self == .crucianCarp || self == .commonCarp || self == .commonBream
-    }
+    public var isCyprinid: Bool { entry?.cyprinid ?? false }
 
     public var defaultWater: WaterType {
         if habitat == .salt { return .inshoreSalt }
-        return self == .rainbowTrout ? .coldFreshwater : .warmFreshwater
+        return isColdWater ? .coldFreshwater : .warmFreshwater
     }
 
-    private static let northAmericanRegions: Set<String> = [
+    static let northAmericanRegions: Set<String> = [
         "AG", "AI", "AW", "BB", "BL", "BM", "BQ", "BS", "BZ", "CA", "CR", "CU",
         "CW", "DM", "DO", "GD", "GL", "GP", "GT", "HN", "HT", "JM", "KN", "KY",
         "LC", "MF", "MQ", "MS", "MX", "NI", "PA", "PM", "PR", "SV", "SX", "TC",
         "TT", "US", "VC", "VG", "VI",
+    ]
+
+    static let europeanRegions: Set<String> = [
+        "AD", "AL", "AT", "BA", "BE", "BG", "BY", "CH", "CY", "CZ", "DE", "DK", "EE", "ES", "FI", "FO",
+        "FR", "GB", "GG", "GI", "GR", "HR", "HU", "IE", "IM", "IS", "IT", "JE", "LI", "LT", "LU", "LV",
+        "MC", "MD", "ME", "MK", "MT", "NL", "NO", "PL", "PT", "RO", "RS", "RU", "SE", "SI", "SK", "SM",
+        "UA", "VA", "XK",
     ]
 
     /// The fish a new spot starts with: the general profile at sea, else by the region the
@@ -106,12 +132,15 @@ public enum Species: String, CaseIterable, Codable, Sendable {
         water.isSalt ? .general : defaultSpecies(forRegion: regionCode)
     }
 
-    /// North America defaults to walleye; everywhere else to northern pike.
+    /// North America defaults to walleye, Australia to golden perch, New Zealand to brown trout;
+    /// everywhere else to northern pike.
     public static func defaultSpecies(forRegion regionCode: String? = Locale.current.region?.identifier) -> Species {
-        guard let code = regionCode?.uppercased(), northAmericanRegions.contains(code) else {
-            return .northernPike
+        switch regionCode?.uppercased() {
+        case "AU": return .goldenPerch
+        case "NZ": return .brownTrout
+        case let code? where northAmericanRegions.contains(code): return .walleye
+        default: return .northernPike
         }
-        return .walleye
     }
 }
 

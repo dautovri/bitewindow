@@ -1,0 +1,32 @@
+{
+  "id": "snook",
+  "summary": "A long, silver ambush predator of Florida and the Gulf of Mexico, found around mangroves, docks and inlets. Famous for strong runs and jumps and for cutting lines on structure.",
+  "identify": "Long silver body with a sharply defined black lateral line running into the tail. Sloping forehead, large mouth with protruding lower jaw. Two separate dorsal fins. Gill cover edge is very sharp.",
+  "lookAlikes": [],
+  "where": "Mangrove shorelines, docks, bridges, seawalls, inlets and passes, and along beaches in summer. In cold weather moves up rivers, canals and into deep residential basins.",
+  "when": "Spawns in summer around passes, inlets and beaches. Sensitive to cold and stops feeding in chilly water. Bites best on moving tides and at night under dock and bridge lights.",
+  "baits": [
+    "Live pilchard or sardine",
+    "Pinfish",
+    "Mullet",
+    "Live shrimp",
+    "Ladyfish chunk"
+  ],
+  "lures": [
+    "Soft plastic paddle tail",
+    "Bucktail jig",
+    "Topwater plug",
+    "Suspending twitchbait",
+    "White streamer fly"
+  ],
+  "tactics": "Free-line a live pilchard toward mangrove edges on a falling tide. At night, cast jigs or flies up-current of the shadow line under dock lights and let them drift into the light.",
+  "lengthCm": {
+    "typical": [
+      50,
+      90
+    ],
+    "max": 140
+  },
+  "eating": "Good white flesh. Remove the skin before cooking, as it gives a soapy taste.",
+  "care": "Usually strictly managed with closed seasons and slot limits. The sharp gill cover can cut line and hands. Support the body when handling and release large fish quickly."
+}

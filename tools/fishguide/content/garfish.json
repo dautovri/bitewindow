@@ -1,0 +1,30 @@
+{
+  "id": "garfish",
+  "summary": "A slim, beaked surface fish that arrives inshore in summer, often with mackerel. It leaps and tail-walks on light tackle and is a common catch from piers and rocks.",
+  "identify": "Very long, thin body with a long beak of narrow jaws lined with small sharp teeth. Green-blue back, bright silver sides and belly. Dorsal and anal fins set far back near the forked tail. Bones are green.",
+  "lookAlikes": [],
+  "where": "Near the surface along rocky shores, piers, harbour mouths and open beaches, and around floating weed. Follows shoals of small fish into clear water over reefs and sand.",
+  "when": "In northern Europe garfish arrive inshore in late spring, spawn on weed in early summer and stay until autumn. They feed in daylight close to the surface and are most active in warm, calm, clear water.",
+  "baits": [
+    "Thin mackerel strip",
+    "Sandeel",
+    "Small fish strip",
+    "Ragworm"
+  ],
+  "lures": [
+    "Small spinner",
+    "Thin metal spoon",
+    "Small surface lure",
+    "Streamer fly"
+  ],
+  "tactics": "Float fish a thin strip of mackerel 1 to 2 m below the surface and let the float run away before striking, as the bony beak is hard to hook. Light spinning with small spoons also works well.",
+  "lengthCm": {
+    "typical": [
+      50,
+      75
+    ],
+    "max": 95
+  },
+  "eating": "Good to eat. The green bones are harmless and turn green from natural pigment.",
+  "care": "Small teeth on the beak can nick fingers. Unhook quickly and return gently if releasing."
+}

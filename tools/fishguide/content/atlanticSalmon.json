@@ -1,0 +1,39 @@
+{
+  "id": "atlanticSalmon",
+  "summary": "The salmon of the North Atlantic, born in rivers and maturing at sea before returning to spawn. A traditional fly-fishing target in Europe and northeastern North America.",
+  "identify": "Silver body with a dark back and small x-shaped black spots, few below the lateral line. Slim tail wrist and slightly forked tail. Upper jaw ends below the eye. Spawning males turn bronze and red with a hooked jaw.",
+  "lookAlikes": [
+    {
+      "id": "seaTrout",
+      "tell": "Sea trout have a square tail, thicker tail wrist and a jaw ending past the eye; salmon have a forked tail and a slim wrist."
+    },
+    {
+      "id": "brownTrout",
+      "tell": "Brown trout are golden brown with red spots and many spots below the lateral line; salmon are silvery with few."
+    }
+  ],
+  "where": "Rivers on the way to spawning grounds. Lies in pools and runs, at tails of pools, above and below rapids and near boulders. Moves on rising water and rests in deeper pools when rivers are low.",
+  "when": "Runs into rivers from spring to autumn depending on the river, and spawns in late autumn and winter. Fresh fish after rain and rising water are most likely to take. Low light and cool water help.",
+  "baits": [
+    "Prawn",
+    "Shrimp",
+    "Worm"
+  ],
+  "lures": [
+    "Wet fly",
+    "Tube fly",
+    "Spoon",
+    "Spinner",
+    "Plug"
+  ],
+  "tactics": "Swing a wet or tube fly across and down through the pool, letting it come round slowly. Take a step after each cast to cover all the water. Spinning works where it is allowed.",
+  "lengthCm": {
+    "typical": [
+      60,
+      100
+    ],
+    "max": 150
+  },
+  "eating": "Excellent flesh, but wild salmon are mostly released. Farmed salmon is what you usually buy.",
+  "care": "Wild stocks are in decline in many regions, and mandatory catch and release, fly only rules and seasons are common. Many waters need a licence and a beat permit."
+}
