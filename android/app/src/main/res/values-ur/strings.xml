@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">یہاں مدوجزر کا ڈیٹا نہیں۔ مدوجزر کا عنصر چاند کی منزل سے لگایا گیا اندازہ ہے۔</string>
     <string name="moon_phase_estimate">چاند کی منزل کا اندازہ</string>
     <string name="sister_app_open_hint">Google Play پر Houby کھولتا ہے</string>
+    <string name="spots">جگہیں</string>
+    <string name="journal">جرنل</string>
 </resources>

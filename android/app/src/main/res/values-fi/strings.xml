@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">Täällä ei ole vuorovesitietoja. Vuorovesitekijä on kuun vaiheeseen perustuva arvio.</string>
     <string name="moon_phase_estimate">Arvio kuun vaiheesta</string>
     <string name="sister_app_open_hint">Avaa Houbyn Google Playssa</string>
+    <string name="spots">Paikat</string>
+    <string name="journal">Päiväkirja</string>
 </resources>

@@ -24,6 +24,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.ChevronRight
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.LockOpen
@@ -31,6 +32,7 @@ import androidx.compose.material.icons.filled.NightsStay
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
@@ -75,7 +77,7 @@ import kotlin.math.roundToInt
  */
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
-fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) -> Unit) {
+fun PlannerScreen(onBack: () -> Unit, onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) -> Unit) {
     val app = app()
     val context = LocalContext.current
     val colors = Theme.colors
@@ -139,6 +141,7 @@ fun PlannerScreen(onOpen: (Spot, Double) -> Unit, onPaywall: (PaywallContext) ->
         topBar = {
             TopAppBar(
                 title = { Text(stringResource(R.string.planner), fontWeight = FontWeight.Bold) },
+                navigationIcon = { IconButton(onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, stringResource(R.string.close)) } },
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = colors.background),
             )
         },

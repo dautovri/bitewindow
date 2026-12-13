@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">અહીં ભરતીનો ડેટા નથી. ભરતીનું પરિબળ ચંદ્રની કળા પરથી કરેલો અંદાજ છે.</string>
     <string name="moon_phase_estimate">ચંદ્રની કળાનો અંદાજ</string>
     <string name="sister_app_open_hint">Google Play પર Houby ખોલે છે</string>
+    <string name="spots">સ્પોટ</string>
+    <string name="journal">જર્નલ</string>
 </resources>

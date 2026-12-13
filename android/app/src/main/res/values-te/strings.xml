@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">ఇక్కడ పోటు డేటా లేదు. పోటు అంశం చంద్రుని కళ ఆధారంగా చేసిన అంచనా.</string>
     <string name="moon_phase_estimate">చంద్రుని కళ అంచనా</string>
     <string name="sister_app_open_hint">Google Playలో Houbyని తెరుస్తుంది</string>
+    <string name="spots">స్థలాలు</string>
+    <string name="journal">జర్నల్</string>
 </resources>

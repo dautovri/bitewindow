@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">Itt nincs árapályadat. Az árapály tényezője holdfázis-alapú becslés.</string>
     <string name="moon_phase_estimate">Holdfázis-alapú becslés</string>
     <string name="sister_app_open_hint">Megnyitja a Houby alkalmazást a Google Play áruházban</string>
+    <string name="spots">Helyek</string>
+    <string name="journal">Napló</string>
 </resources>

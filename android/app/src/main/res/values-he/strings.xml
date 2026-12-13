@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">אין כאן נתוני גאות. גורם הגאות הוא הערכה לפי מופע הירח.</string>
     <string name="moon_phase_estimate">הערכה לפי מופע הירח</string>
     <string name="sister_app_open_hint">פותח את Houby ב-Google Play</string>
+    <string name="spots">מקומות</string>
+    <string name="journal">יומן</string>
 </resources>

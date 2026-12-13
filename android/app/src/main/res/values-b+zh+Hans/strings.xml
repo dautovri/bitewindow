@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">此处没有潮汐数据。潮汐因素是根据月相估算的。</string>
     <string name="moon_phase_estimate">根据月相估算</string>
     <string name="sister_app_open_hint">在 Google Play 中打开 Houby</string>
+    <string name="spots">钓点</string>
+    <string name="journal">日志</string>
 </resources>

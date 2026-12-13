@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">Não há dados de maré aqui. O fator maré é uma estimativa pela fase da lua.</string>
     <string name="moon_phase_estimate">Estimativa pela fase da lua</string>
     <string name="sister_app_open_hint">Abre o Houby no Google Play</string>
+    <string name="spots">Pesqueiros</string>
+    <string name="journal">Diário</string>
 </resources>

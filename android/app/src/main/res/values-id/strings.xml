@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">Tidak ada data pasang surut di sini. Faktor pasang surut adalah perkiraan fase bulan.</string>
     <string name="moon_phase_estimate">Perkiraan fase bulan</string>
     <string name="sister_app_open_hint">Membuka Houby di Google Play</string>
+    <string name="spots">Spot</string>
+    <string name="journal">Jurnal</string>
 </resources>

@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">Hier zijn geen getijdengegevens. De getijdenfactor is een schatting op basis van de maanfase.</string>
     <string name="moon_phase_estimate">Schatting op basis van de maanfase</string>
     <string name="sister_app_open_hint">Opent Houby in Google Play</string>
+    <string name="spots">Stekken</string>
+    <string name="journal">Logboek</string>
 </resources>

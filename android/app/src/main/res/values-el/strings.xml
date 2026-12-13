@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">Δεν υπάρχουν δεδομένα παλίρροιας εδώ. Ο παράγοντας παλίρροιας είναι εκτίμηση από τη φάση της σελήνης.</string>
     <string name="moon_phase_estimate">Εκτίμηση από τη φάση της σελήνης</string>
     <string name="sister_app_open_hint">Ανοίγει το Houby στο Google Play</string>
+    <string name="spots">Σημεία</string>
+    <string name="journal">Ημερολόγιο</string>
 </resources>

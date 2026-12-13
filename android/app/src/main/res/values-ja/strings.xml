@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">この場所には潮汐データがありません。潮の要素は月相からの推定です。</string>
     <string name="moon_phase_estimate">月相からの推定</string>
     <string name="sister_app_open_hint">Google Play で Houby を開きます</string>
+    <string name="spots">ポイント</string>
+    <string name="journal">釣行記</string>
 </resources>

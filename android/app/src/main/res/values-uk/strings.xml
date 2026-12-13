@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">Тут немає даних про припливи. Чинник припливу оцінено за фазою місяця.</string>
     <string name="moon_phase_estimate">Оцінка за фазою місяця</string>
     <string name="sister_app_open_hint">Відкриває Houby у Google Play</string>
+    <string name="spots">Місця</string>
+    <string name="journal">Журнал</string>
 </resources>

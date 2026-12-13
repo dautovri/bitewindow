@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">ไม่มีข้อมูลน้ำขึ้นน้ำลงที่นี่ ปัจจัยน้ำขึ้นน้ำลงประเมินจากข้างขึ้นข้างแรม</string>
     <string name="moon_phase_estimate">ประเมินจากข้างขึ้นข้างแรม</string>
     <string name="sister_app_open_hint">เปิด Houby บน Google Play</string>
+    <string name="spots">จุดตกปลา</string>
+    <string name="journal">บันทึก</string>
 </resources>

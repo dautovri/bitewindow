@@ -23,6 +23,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.CalendarMonth
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Delete
@@ -107,10 +108,10 @@ private suspend fun snapshot(spot: Spot, context: SpotContext, forecast: Forecas
     )
 }
 
-/** The Forecast tab: one card per saved spot with today's index, best window and the weather now. */
+/** The Spots tab: one card per saved spot with today's index, best window and the weather now. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onSettings: () -> Unit) {
+fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onPlanner: () -> Unit, onSettings: () -> Unit) {
     val app = app()
     val data by app.store.data.collectAsStateWithLifecycle()
     val isPro by app.entitlements.isPro.collectAsStateWithLifecycle()
@@ -132,8 +133,9 @@ fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onSettings: ()
         containerColor = Theme.colors.background,
         topBar = {
             TopAppBar(
-                title = { Text(stringResource(R.string.forecast), fontWeight = FontWeight.Bold) },
+                title = { Text(stringResource(R.string.spots), fontWeight = FontWeight.Bold) },
                 actions = {
+                    IconButton(onPlanner) { Icon(Icons.Filled.CalendarMonth, stringResource(R.string.planner), tint = Theme.colors.accent) }
                     IconButton(onAddSpot) { Icon(Icons.Filled.Add, stringResource(R.string.add_spot), tint = Theme.colors.accent) }
                     IconButton(onSettings) { Icon(Icons.Filled.Settings, stringResource(R.string.settings), tint = Theme.colors.accent) }
                 },

@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">येथे भरतीचा डेटा नाही. भरतीचा घटक चंद्राच्या कलेवरून अंदाजे काढला आहे.</string>
     <string name="moon_phase_estimate">चंद्राच्या कलेवरून अंदाज</string>
     <string name="sister_app_open_hint">Google Play वर Houby उघडते</string>
+    <string name="spots">स्पॉट</string>
+    <string name="journal">जर्नल</string>
 </resources>

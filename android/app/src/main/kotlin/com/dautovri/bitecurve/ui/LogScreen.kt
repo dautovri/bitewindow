@@ -28,6 +28,7 @@ import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.DragHandle
@@ -46,6 +47,7 @@ import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
@@ -105,7 +107,7 @@ import kotlin.math.roundToInt
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun LogScreen(onPaywall: (PaywallContext) -> Unit) {
+fun LogScreen(onPaywall: (PaywallContext) -> Unit, onSettings: () -> Unit) {
     val app = app()
     val colors = Theme.colors
     val data by app.store.data.collectAsStateWithLifecycle()
@@ -119,7 +121,8 @@ fun LogScreen(onPaywall: (PaywallContext) -> Unit) {
         containerColor = colors.background,
         topBar = {
             TopAppBar(
-                title = { Text(stringResource(R.string.log), fontWeight = FontWeight.Bold) },
+                title = { Text(stringResource(R.string.journal), fontWeight = FontWeight.Bold) },
+                actions = { IconButton(onSettings) { Icon(Icons.Filled.Settings, stringResource(R.string.settings), tint = colors.accent) } },
                 colors = TopAppBarDefaults.topAppBarColors(containerColor = colors.background),
             )
         },

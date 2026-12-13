@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">Pro toto místo nejsou údaje o přílivu. Faktor přílivu je odhad podle fáze měsíce.</string>
     <string name="moon_phase_estimate">Odhad podle fáze měsíce</string>
     <string name="sister_app_open_hint">Otevře Houby v Google Play</string>
+    <string name="spots">Místa</string>
+    <string name="journal">Deník</string>
 </resources>

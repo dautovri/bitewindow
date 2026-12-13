@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">ಇಲ್ಲಿ ಉಬ್ಬರದ ಮಾಹಿತಿ ಇಲ್ಲ. ಉಬ್ಬರ ಅಂಶವು ಚಂದ್ರನ ಕಲೆಯ ಅಂದಾಜು.</string>
     <string name="moon_phase_estimate">ಚಂದ್ರನ ಕಲೆಯ ಅಂದಾಜು</string>
     <string name="sister_app_open_hint">Google Play ನಲ್ಲಿ Houby ತೆರೆಯುತ್ತದೆ</string>
+    <string name="spots">ಸ್ಪಾಟ್‌ಗಳು</string>
+    <string name="journal">ಜರ್ನಲ್</string>
 </resources>

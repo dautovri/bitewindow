@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">Здесь нет данных о приливах. Фактор прилива оценивается по фазе луны.</string>
     <string name="moon_phase_estimate">Оценка по фазе луны</string>
     <string name="sister_app_open_hint">Открывает Houby в Google Play</string>
+    <string name="spots">Места</string>
+    <string name="journal">Журнал</string>
 </resources>

@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">এখানে জোয়ারের ডেটা নেই। জোয়ারের ফ্যাক্টরটি চাঁদের কলা থেকে করা অনুমান।</string>
     <string name="moon_phase_estimate">চাঁদের কলা থেকে অনুমান</string>
     <string name="sister_app_open_hint">Google Play-তে Houby খোলে</string>
+    <string name="spots">স্পট</string>
+    <string name="journal">জার্নাল</string>
 </resources>

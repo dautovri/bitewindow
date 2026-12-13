@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">இங்கே ஓதத் தரவு இல்லை. ஓதக் காரணி நிலவின் கலை மதிப்பீடாகும்.</string>
     <string name="moon_phase_estimate">நிலவின் கலை மதிப்பீடு</string>
     <string name="sister_app_open_hint">Google Play-இல் Houby-ஐத் திறக்கும்</string>
+    <string name="spots">இடங்கள்</string>
+    <string name="journal">பதிவேடு</string>
 </resources>

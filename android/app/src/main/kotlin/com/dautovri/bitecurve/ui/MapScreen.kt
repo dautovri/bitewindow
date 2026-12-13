@@ -40,6 +40,7 @@ import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Cancel
 import androidx.compose.material.icons.filled.Tune
@@ -189,7 +190,7 @@ private fun currentLocation(context: Context, onResult: (LatLng?) -> Unit) {
  * "my location" asks for it only when tapped.
  */
 @Composable
-fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (Spot) -> Unit, onPaywall: (PaywallContext) -> Unit) {
+fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (Spot) -> Unit, onPaywall: (PaywallContext) -> Unit, onSettings: () -> Unit) {
     val app = app()
     val context = LocalContext.current
     val colors = Theme.colors
@@ -398,6 +399,12 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (
                         .clickable(onClick = ::requestCenter).semantics { contentDescription = label; role = Role.Button },
                     contentAlignment = Alignment.Center,
                 ) { Icon(Icons.Filled.MyLocation, null, Modifier.size(20.dp), tint = colors.accent) }
+                val settingsLabel = stringResource(R.string.settings)
+                Box(
+                    Modifier.size(44.dp).clip(CircleShape).background(colors.card.copy(alpha = 0.94f)).border(1.dp, colors.stroke, CircleShape)
+                        .clickable(onClick = onSettings).semantics { contentDescription = settingsLabel; role = Role.Button },
+                    contentAlignment = Alignment.Center,
+                ) { Icon(Icons.Filled.Settings, null, Modifier.size(20.dp), tint = colors.accent) }
             }
             if (results.isNotEmpty() && query.isNotBlank()) {
                 Column(Modifier.fillMaxWidth().background(colors.card.copy(alpha = 0.96f), RoundedCornerShape(14.dp)).border(1.dp, colors.stroke, RoundedCornerShape(14.dp))) {

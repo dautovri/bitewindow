@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">Pas de données de marée ici. Le facteur marée est une estimation d’après la phase de la lune.</string>
     <string name="moon_phase_estimate">Estimation d’après la lune</string>
     <string name="sister_app_open_hint">Ouvre Houby sur Google Play</string>
+    <string name="spots">Spots</string>
+    <string name="journal">Journal</string>
 </resources>

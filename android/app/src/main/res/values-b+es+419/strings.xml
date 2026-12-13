@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">No hay datos de marea aquí. El factor de marea es una estimación por fase lunar.</string>
     <string name="moon_phase_estimate">Estimación por fase lunar</string>
     <string name="sister_app_open_hint">Abre Houby en Google Play</string>
+    <string name="spots">Spots</string>
+    <string name="journal">Diario</string>
 </resources>

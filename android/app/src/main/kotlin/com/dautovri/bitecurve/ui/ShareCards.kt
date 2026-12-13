@@ -237,28 +237,18 @@ object ShareRenderer {
         canvas.restore()
     }
 
-    /** The app's open 270° dial (`IndexGauge`), with the tick at the top for the neutral 50. */
+    /** The app's full ring (`IndexGauge`), filled clockwise from the top. */
     private fun gauge(canvas: Canvas, x: Float, y: Float, size: Float, index: Double) {
         val line = size * 0.1f
         val arc = RectF(x + line / 2, y + line / 2, x + size - line / 2, y + size - line / 2)
         val stroke = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeWidth = line; strokeCap = Paint.Cap.ROUND }
         stroke.color = colors.secondaryText.copy(alpha = 0.18f).toArgb()
-        canvas.drawArc(arc, 135f, 270f, false, stroke)
-        val sweep = (max(0.0, min(100.0, index)) / 100 * 270).toFloat()
+        canvas.drawArc(arc, -90f, 360f, false, stroke)
+        val sweep = (max(0.0, min(100.0, index)) / 100 * 360).toFloat()
         if (sweep > 0) {
             stroke.color = colors.bite(index).toArgb()
-            canvas.drawArc(arc, 135f, sweep, false, stroke)
+            canvas.drawArc(arc, -90f, sweep, false, stroke)
         }
-        val width = size * 0.035f
-        val gap = size * 0.03f
-        val height = line + max(3f, size * 0.06f)
-        val top = y + line / 2 - height / 2
-        fun capsule(color: Int, w: Float) {
-            val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply { this.color = color }
-            canvas.drawRoundRect(RectF(x + size / 2 - w / 2, top, x + size / 2 + w / 2, top + height), w / 2, w / 2, paint)
-        }
-        capsule(background, width + 2 * gap)
-        capsule(colors.primaryText.copy(alpha = 0.7f).toArgb(), width)
         val number = Paint(Paint.ANTI_ALIAS_FLAG or Paint.LINEAR_TEXT_FLAG).apply {
             color = colors.primaryText.toArgb(); textSize = size * 0.34f; typeface = Typeface.DEFAULT_BOLD; textAlign = Paint.Align.CENTER
         }

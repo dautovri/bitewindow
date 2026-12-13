@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">ਇੱਥੇ ਜਵਾਰ ਦਾ ਡਾਟਾ ਨਹੀਂ ਹੈ। ਜਵਾਰ ਕਾਰਕ ਚੰਨ ਦੀ ਕਲਾ ਦਾ ਅੰਦਾਜ਼ਾ ਹੈ।</string>
     <string name="moon_phase_estimate">ਚੰਨ ਦੀ ਕਲਾ ਦਾ ਅੰਦਾਜ਼ਾ</string>
     <string name="sister_app_open_hint">Google Play \'ਤੇ Houby ਖੋਲ੍ਹਦਾ ਹੈ</string>
+    <string name="spots">ਥਾਵਾਂ</string>
+    <string name="journal">ਜਰਨਲ</string>
 </resources>

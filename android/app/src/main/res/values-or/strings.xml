@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">ଏଠାରେ ଜୁଆର ତଥ୍ୟ ନାହିଁ। ଜୁଆର କାରକଟି ଚନ୍ଦ୍ରକଳାରୁ କରାଯାଇଥିବା ଅନୁମାନ।</string>
     <string name="moon_phase_estimate">ଚନ୍ଦ୍ରକଳା ଅନୁମାନ</string>
     <string name="sister_app_open_hint">Google Play ରେ Houby ଖୋଲେ</string>
+    <string name="spots">ସ୍ପଟ୍</string>
+    <string name="journal">ଜର୍ଣ୍ଣାଲ</string>
 </resources>

@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">لا تتوفر بيانات مد وجزر هنا. عامل المد والجزر هو تقدير من طور القمر.</string>
     <string name="moon_phase_estimate">تقدير من طور القمر</string>
     <string name="sister_app_open_hint">يفتح Houby على Google Play</string>
+    <string name="spots">المواقع</string>
+    <string name="journal">السجل</string>
 </resources>

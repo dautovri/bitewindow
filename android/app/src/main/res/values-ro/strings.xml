@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">Nu există date de maree aici. Factorul de maree este o estimare după faza Lunii.</string>
     <string name="moon_phase_estimate">Estimare după faza Lunii</string>
     <string name="sister_app_open_hint">Deschide Houby în Google Play</string>
+    <string name="spots">Locuri</string>
+    <string name="journal">Jurnal</string>
 </resources>

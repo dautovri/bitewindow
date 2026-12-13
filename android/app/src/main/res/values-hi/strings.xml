@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">यहाँ ज्वार का डेटा नहीं है। ज्वार कारक चाँद की कला पर आधारित अनुमान है।</string>
     <string name="moon_phase_estimate">चाँद की कला का अनुमान</string>
     <string name="sister_app_open_hint">Google Play पर Houby खोलता है</string>
+    <string name="spots">स्पॉट</string>
+    <string name="journal">जर्नल</string>
 </resources>

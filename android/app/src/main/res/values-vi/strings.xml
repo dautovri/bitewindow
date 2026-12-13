@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">Không có dữ liệu thủy triều tại đây. Yếu tố thủy triều được ước tính theo pha mặt trăng.</string>
     <string name="moon_phase_estimate">Ước tính theo pha mặt trăng</string>
     <string name="sister_app_open_hint">Mở Houby trên Google Play</string>
+    <string name="spots">Điểm câu</string>
+    <string name="journal">Nhật ký</string>
 </resources>

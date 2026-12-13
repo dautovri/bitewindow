@@ -14,9 +14,8 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.MenuBook
-import androidx.compose.material.icons.automirrored.filled.ShowChart
+import androidx.compose.material.icons.automirrored.filled.List
 import androidx.compose.material.icons.filled.Map
-import androidx.compose.material.icons.filled.CalendarMonth
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -81,14 +80,16 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-// Tabs: Forecast, Planner, Map, Log. Settings opens from the gear on the Forecast tab.
-private const val mapTab = 2
-private const val logTab = 3
+// Tabs as on iPhone: Map, Spots, Journal. The planner opens from Spots; settings from the gear on every tab.
+private const val mapTab = 0
+private const val spotsTab = 1
+private const val logTab = 2
 
 /** A screen pushed over the tabs. */
 private sealed interface Pushed {
     data class Detail(val spotId: String, val day: Double?) : Pushed
     data object Settings : Pushed
+    data object Planner : Pushed
     data object HowItWorks : Pushed
 }
 
@@ -96,7 +97,7 @@ private sealed interface Pushed {
 private fun Root() {
     val app = com.dautovri.bitecurve.ui.app()
     val colors = Theme.colors
-    var tab by rememberSaveable { mutableIntStateOf(0) }
+    var tab by rememberSaveable { mutableIntStateOf(mapTab) }
     val stack = remember { mutableStateListOf<Pushed>() }
     var paywall by remember { mutableStateOf<PaywallContext?>(null) }
     var mapRequest by remember { mutableStateOf<MapRequest?>(null) }
@@ -129,7 +130,7 @@ private fun Root() {
     BackHandler(stack.isNotEmpty()) { stack.removeAt(stack.lastIndex) }
 
     val data by app.store.data.collectAsStateWithLifecycle()
-    TrialOfferEffect(data.spots.size, listInFront = !(showWelcome && !didOnboard) && tab == 0 && stack.isEmpty() && paywall == null) {
+    TrialOfferEffect(data.spots.size, listInFront = !(showWelcome && !didOnboard) && tab == spotsTab && stack.isEmpty() && paywall == null) {
         paywall = PaywallContext.GENERAL
     }
 
@@ -156,6 +157,7 @@ private fun Root() {
                 // The running trip lives on the Log tab.
                 onTripStarted = { stack.clear(); tab = logTab },
             )
+            Pushed.Planner -> PlannerScreen(onBack = { stack.remove(top) }, onOpen = { spot, day -> stack.add(Pushed.Detail(spot.id, day)) }, onPaywall = { paywall = it })
             Pushed.Settings -> SettingsScreen(onBack = { stack.remove(top) }, onPaywall = { paywall = it }, onHowItWorks = { stack.add(Pushed.HowItWorks) })
             Pushed.HowItWorks -> HowItWorksScreen { stack.remove(top) }
             null -> Scaffold(
@@ -163,8 +165,8 @@ private fun Root() {
                 bottomBar = {
                     NavigationBar(containerColor = colors.card) {
                         val tabs = listOf(
-                            R.string.forecast to Icons.AutoMirrored.Filled.ShowChart, R.string.planner to Icons.Filled.CalendarMonth,
-                            R.string.map to Icons.Filled.Map, R.string.log to Icons.AutoMirrored.Filled.MenuBook,
+                            R.string.map to Icons.Filled.Map, R.string.spots to Icons.AutoMirrored.Filled.List,
+                            R.string.journal to Icons.AutoMirrored.Filled.MenuBook,
                         )
                         tabs.forEachIndexed { i, (title, icon) ->
                             NavigationBarItem(
@@ -182,15 +184,18 @@ private fun Root() {
                 // The tab bar already covers the system bar at the bottom; the screens inside must not pad for it again.
                 Box(Modifier.fillMaxSize().padding(bottom = padding.calculateBottomPadding()).consumeWindowInsets(WindowInsets.navigationBars)) {
                     when (tab) {
-                        0 -> ForecastScreen(onAddSpot = { tab = mapTab }, onOpen = { stack.add(Pushed.Detail(it.id, null)) }, onSettings = { stack.add(Pushed.Settings) })
-                        1 -> PlannerScreen(onOpen = { spot, day -> stack.add(Pushed.Detail(spot.id, day)) }, onPaywall = { paywall = it })
                         mapTab -> MapScreen(
                             mapRequest, onRequestHandled = { mapRequest = null },
                             // The first spot: straight to its forecast, curve and all.
-                            onFirstSpot = { spot -> tab = 0; stack.add(Pushed.Detail(spot.id, null)) },
+                            onFirstSpot = { spot -> tab = spotsTab; stack.add(Pushed.Detail(spot.id, null)) },
                             onPaywall = { paywall = it },
+                            onSettings = { stack.add(Pushed.Settings) },
                         )
-                        else -> LogScreen(onPaywall = { paywall = it })
+                        spotsTab -> ForecastScreen(
+                            onAddSpot = { tab = mapTab }, onOpen = { stack.add(Pushed.Detail(it.id, null)) },
+                            onPlanner = { stack.add(Pushed.Planner) }, onSettings = { stack.add(Pushed.Settings) },
+                        )
+                        else -> LogScreen(onPaywall = { paywall = it }, onSettings = { stack.add(Pushed.Settings) })
                     }
                 }
             }

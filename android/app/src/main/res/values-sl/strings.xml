@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">Tukaj ni podatkov o plimovanju. Dejavnik plimovanja je ocenjen iz lunine mene.</string>
     <string name="moon_phase_estimate">Ocena iz lunine mene</string>
     <string name="sister_app_open_hint">Odpre Houby v Google Play</string>
+    <string name="spots">Mesta</string>
+    <string name="journal">Dnevnik</string>
 </resources>

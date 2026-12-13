@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">Ovdje nema podataka o plimi. Čimbenik plime procjenjuje se iz Mjesečeve mijene.</string>
     <string name="moon_phase_estimate">Procjena prema Mjesečevoj mijeni</string>
     <string name="sister_app_open_hint">Otvara Houby u trgovini Google Play</string>
+    <string name="spots">Mjesta</string>
+    <string name="journal">Dnevnik</string>
 </resources>

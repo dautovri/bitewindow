@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">Burada gelgit verisi yok. Gelgit etkeni ay evresinden yapılan bir tahmindir.</string>
     <string name="moon_phase_estimate">Ay evresinden tahmin</string>
     <string name="sister_app_open_hint">Houby\'yi Google Play\'de açar</string>
+    <string name="spots">Noktalar</string>
+    <string name="journal">Günlük</string>
 </resources>

@@ -275,4 +275,6 @@
     <string name="no_tide_data_here_moon_estimate">ഇവിടെ വേലിയേറ്റ ഡാറ്റയില്ല. വേലിയേറ്റ ഘടകം ചന്ദ്രന്റെ ഘട്ടം അടിസ്ഥാനമാക്കിയുള്ള അനുമാനമാണ്.</string>
     <string name="moon_phase_estimate">ചന്ദ്രന്റെ ഘട്ടം അടിസ്ഥാനമാക്കിയുള്ള അനുമാനം</string>
     <string name="sister_app_open_hint">Google Play വഴി Houby തുറക്കുന്നു</string>
+    <string name="spots">സ്പോട്ടുകൾ</string>
+    <string name="journal">ജേണൽ</string>
 </resources>

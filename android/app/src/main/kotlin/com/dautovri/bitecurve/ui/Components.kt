@@ -104,14 +104,14 @@ import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
 
-/** The dial covers three quarters of the circle, open at the bottom. */
-private const val dialSweep = 270f
+/** The ring is a full circle that fills clockwise from 12 o'clock, like the iPhone app. */
+private const val ringStart = -90f
+private const val ringSweep = 360f
 
 /**
- * An open 270° dial filled to the index, like a marine gauge, with a tick at 12 o'clock for the
- * neutral 50: an arc that passes the tick is above average without reading the number. `null`
- * draws the empty dial. Drawn the same way in every language. With an `entranceKey` the arc fills
- * once, the first time there is a value; the number is there from the start.
+ * A full ring filled clockwise from the top to the index, as on iPhone. `null` draws the empty
+ * ring. Drawn the same way in every language. With an `entranceKey` the arc fills once, the first
+ * time there is a value; the number is there from the start.
  */
 @Composable
 fun IndexGauge(index: Double?, size: Dp = 44.dp, entranceKey: String? = null) {
@@ -130,18 +130,9 @@ fun IndexGauge(index: Double?, size: Dp = 44.dp, entranceKey: String? = null) {
             val arc = Size(this.size.width - line, this.size.height - line)
             val corner = Offset(line / 2, line / 2)
             val stroke = Stroke(line, cap = StrokeCap.Round)
-            drawArc(colors.secondaryText.copy(alpha = 0.18f), 135f, dialSweep, false, corner, arc, style = stroke)
-            val sweep = (max(0.0, min(100.0, index ?: 0.0)) / 100 * dialSweep).toFloat() * fill.value
-            if (sweep > 0) drawArc(color, 135f, sweep, false, corner, arc, style = stroke)
-            // The neutral 50, at the top of the dial, cut out of the arc so an arc that ends
-            // right at 50 does not hide it.
-            val width = max(1.5.dp.toPx(), diameter * 0.035f)
-            val gap = max(1.5.dp.toPx(), diameter * 0.03f)
-            val height = line + max(3.dp.toPx(), diameter * 0.06f)
-            val top = line / 2 - height / 2
-            fun capsule(tint: Color, w: Float) = drawRoundRect(tint, Offset(center.x - w / 2, top), Size(w, height), CornerRadius(w / 2))
-            capsule(colors.card, width + 2 * gap)
-            capsule(colors.primaryText.copy(alpha = 0.7f), width)
+            drawArc(colors.secondaryText.copy(alpha = 0.18f), ringStart, ringSweep, false, corner, arc, style = stroke)
+            val sweep = (max(0.0, min(100.0, index ?: 0.0)) / 100 * ringSweep).toFloat() * fill.value
+            if (sweep > 0) drawArc(color, ringStart, sweep, false, corner, arc, style = stroke)
         }
         Text(
             index?.let { "${it.roundToInt()}" } ?: "–", Modifier.offset(y = size * 0.03f),
