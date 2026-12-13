@@ -3,6 +3,27 @@
     {
       "layers": [
         {
+          "image-name": "tinted.png",
+          "name": "tinted",
+          "glass": true,
+          "hidden-specializations": [
+            {
+              "value": true
+            },
+            {
+              "appearance": "tinted",
+              "value": false
+            }
+          ],
+          "position": {
+            "scale": 1,
+            "translation-in-points": [
+              0,
+              0
+            ]
+          }
+        },
+        {
           "image-name": "foreground.png",
           "name": "glyph",
           "glass": true,
@@ -12,7 +33,16 @@
               0,
               0
             ]
-          }
+          },
+          "hidden-specializations": [
+            {
+              "value": false
+            },
+            {
+              "appearance": "tinted",
+              "value": true
+            }
+          ]
         }
       ],
       "name": "Foreground",
