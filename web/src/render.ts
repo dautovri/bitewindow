@@ -158,7 +158,7 @@ ${body}
 <footer class="site">
 <div class="wrap">
 <p><a href="/bitecurve/">BiteCurve support</a> · <a href="/bitecurve/privacy/">BiteCurve privacy</a> · <a href="${esc(HOUBY_URL)}">Houby mushroom forecast</a> · <a href="/">All apps</a></p>
-<p>Impressum / Legal notice: Ruslan Dautov, Germany · <a href="mailto:dautovri@outlook.com">dautovri@outlook.com</a></p>
+<p>Impressum / Legal notice: <a href="https://dautovri.com">Ruslan Dautov</a>, Germany · <a href="mailto:dautovri@outlook.com">dautovri@outlook.com</a></p>
 </div>
 </footer>
 </body>
