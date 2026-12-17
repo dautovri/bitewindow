@@ -23,7 +23,8 @@ targets:
     entitlements:
       path: BiteWindow/BiteWindow.entitlements
       properties:
-        keychain-access-groups: ["$(AppIdentifierPrefix)com.dautovri.bitecurve.shared"]
+        # Second group: the Outdoor bundle with Houby (OutdoorBundlePro.swift).
+        keychain-access-groups: ["$(AppIdentifierPrefix)com.dautovri.bitecurve.shared", "$(AppIdentifierPrefix)com.ruslandautov.outdoor.shared"]
         # Apple Weather from the phone when the weather server has no fresh forecast (DeviceWeather).
         com.apple.developer.weatherkit: true
     scheme:

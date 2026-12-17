@@ -50,13 +50,24 @@ final class EntitlementManager {
     /// before any screen has refreshed the cached state.
     @discardableResult
     static func updateCachedPro() async -> Bool {
-        var pro = false
+        var own = false, lifetime = false, renews = false
+        var periodEnd: Date?
         for await result in Transaction.currentEntitlements {
             guard case .verified(let transaction) = result else { continue }
             if transaction.revocationDate == nil, allIDs.contains(transaction.productID) {
-                pro = true
+                own = true
+                guard let end = transaction.expirationDate else { lifetime = true; continue }
+                periodEnd = max(periodEnd ?? end, end)
+                if let status = await transaction.subscriptionStatus, case .verified(let renewal) = status.renewalInfo,
+                   renewal.willAutoRenew {
+                    renews = true
+                }
             }
         }
+        // Outdoor bundle: Pro here opens Houby Pro and the other way round (OutdoorBundlePro).
+        OutdoorBundlePro.publish(.bitecurve, hasPro: own,
+                                 until: lifetime ? nil : OutdoorBundlePro.grantEnd(periodEnd: periodEnd, renews: renews))
+        var pro = own || OutdoorBundlePro.siblingHasPro(for: .bitecurve)
         #if DEBUG
         // `-BCPro YES` unlocks Pro in Debug builds (screenshots, UI checks).
         // Passed once at launch, it is kept, so a test device stays unlocked when the app is

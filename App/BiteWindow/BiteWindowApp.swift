@@ -263,6 +263,8 @@ struct RootView: View {
         // Refresh saved forecasts whenever the app comes forward, at most hourly.
         .onChange(of: scenePhase, initial: true) { _, phase in
             if phase == .active {
+                // A subscription bought in Houby meanwhile (Outdoor bundle) opens Pro here now.
+                Task { await entitlements.refresh() }
                 // Trips that could not be sent earlier (no signal at the water) go now.
                 Task { await TripSharing.sendPending() }
                 if Date().timeIntervalSince1970 - lastPrefetch > 3600 {
