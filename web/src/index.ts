@@ -51,6 +51,10 @@ const SECURITY = {
   "x-frame-options": "DENY",
 };
 
+// Search (2026-12-18): templated per-place pages stay out of Google's index until the main
+// apps.dautov.dev pages are indexed; links are still followed. Hubs stay indexable.
+export const LEAF_ROBOTS = { "x-robots-tag": "noindex, follow" };
+
 const html = (body: string, status = 200, extra: Record<string, string> = {}) =>
   new Response(body, {
     status,
@@ -87,7 +91,7 @@ export async function handle(req: Request, env: Env, now = Date.now() / 1000): P
     return known ? Response.redirect(url.origin + target, 301) : notFound();
   }
   if (parts.length === 2 && parts[1] === "") {
-    return WATERS.some((w) => w.state.toLowerCase() === parts[0]) ? html(renderHub(parts[0])) : notFound();
+    return WATERS.some((w) => w.state.toLowerCase() === parts[0]) ? html(renderHub(parts[0]), 200, LEAF_ROBOTS) : notFound();
   }
   if (parts.length === 3 && parts[2] === "") {
     const water = findWater(parts[0], parts[1]);
@@ -95,7 +99,7 @@ export async function handle(req: Request, env: Env, now = Date.now() / 1000): P
     const page = await readPage(store(env.PAGES), path, now);
     // No stored forecast: 503 so search engines come back later instead of indexing an empty page.
     if (!page) return html(renderPending(water), 503, { "retry-after": "3600", "cache-control": "no-store" });
-    return html(renderWater(water, page, now));
+    return html(renderWater(water, page, now), 200, LEAF_ROBOTS);
   }
   return notFound();
 }
