@@ -503,6 +503,7 @@ struct SpotMapView: View {
                 appearances += 1
             }
         }
+        UsageCounts.record(.spotAdded)
         fetchForecast(for: spot)
         searchedName = nil
         searchCompleter.clear()
@@ -942,6 +943,7 @@ private struct SpeciesNowCard: View {
             }
         }
         .modifier(SpotCardChrome(on: chrome))
+        .countsForecastViewed(snapshot.hasWeather)
         .task(id: lastPrefetch) {
             await SpotSnapshot.load(spot) { snapshot = $0; loaded = true }
             loaded = true

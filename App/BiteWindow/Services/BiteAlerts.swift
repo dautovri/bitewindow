@@ -225,7 +225,8 @@ final class NotificationHandler: NSObject, UNUserNotificationCenterDelegate {
             catches = min(max(Int(digits) ?? 2, 2), 500)
         default: return
         }
-        await TripRecorder.logWindow(spotID: id, start: Date(timeIntervalSince1970: start),
-                                     end: Date(timeIntervalSince1970: end), catches: catches)
+        let trip = await TripRecorder.logWindow(spotID: id, start: Date(timeIntervalSince1970: start),
+                                                end: Date(timeIntervalSince1970: end), catches: catches)
+        if trip != nil { await UsageCounts.record(.tripLogged) }
     }
 }

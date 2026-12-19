@@ -32,11 +32,46 @@ final class EntitlementManager {
             for await result in Transaction.updates {
                 if case .verified(let transaction) = result {
                     await transaction.finish()
+                    Self.countApproval(of: transaction)
                 }
                 await self?.refresh()
             }
         }
         Task { [weak self] in await self?.refresh() }
+    }
+
+    /// Set while a purchase made here waits for a parent's approval (Ask to Buy), which can come days later.
+    private static let awaitingApprovalKey = "proAwaitingApproval"
+
+    /// Counts how a purchase made on the Pro screen ended.
+    static func countPurchase(_ result: Result<Product.PurchaseResult, any Error>) {
+        switch result {
+        case .success(.success(.verified(let transaction))):
+            UserDefaults.standard.removeObject(forKey: awaitingApprovalKey)
+            // Buying again what the account already has succeeds with the old transaction.
+            if isNew(purchaseDate: transaction.purchaseDate) { UsageCounts.record(.purchaseCompleted) }
+        case .success(.pending):
+            UserDefaults.standard.set(true, forKey: awaitingApprovalKey)
+        case .success(.userCancelled):
+            UsageCounts.record(.purchaseCancelled)
+        case .success(.success(.unverified)), .failure:
+            UsageCounts.record(.purchaseFailed)
+        case .success:
+            break
+        }
+    }
+
+    /// Counts the approved purchase. Other updates (renewals, refunds, another device) are not a step taken here.
+    private static func countApproval(of transaction: StoreKit.Transaction) {
+        guard allIDs.contains(transaction.productID), transaction.reason == .purchase, transaction.revocationDate == nil,
+              UserDefaults.standard.bool(forKey: awaitingApprovalKey) else { return }
+        UserDefaults.standard.removeObject(forKey: awaitingApprovalKey)
+        UsageCounts.record(.purchaseCompleted)
+    }
+
+    /// An hour of tolerance, because the date is Apple's and the clock is the device's.
+    nonisolated static func isNew(purchaseDate: Date, now: Date = .now) -> Bool {
+        abs(now.timeIntervalSince(purchaseDate)) < 3600
     }
 
     /// Recomputes access from verified current entitlements. StoreKit keeps a

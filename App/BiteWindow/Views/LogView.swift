@@ -60,7 +60,10 @@ struct LogView: View {
                     // trip; checked right before asking.
                     Task {
                         try? await Task.sleep(for: .milliseconds(800))
-                        if ReviewPrompt.isDue(after: ended) { requestReview() }
+                        if ReviewPrompt.isDue(after: ended) {
+                            requestReview()
+                            UsageCounts.record(.ratingAsked)
+                        }
                     }
                 }
             }
@@ -240,6 +243,7 @@ private struct ActiveTripRow: View {
     private func end() {
         let ended = trip
         TripRecorder.end(ended)
+        UsageCounts.record(.tripLogged)
         try? ended.modelContext?.save()
         onEnded(ended)
     }

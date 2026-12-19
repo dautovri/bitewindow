@@ -15,6 +15,11 @@ struct BiteWindowApp: App {
     @State private var entitlements = EntitlementManager(listens: !BiteWindowApp.isHostingTests)
     @State private var sampler = PressureSampler()
 
+    init() {
+        // Before anything that leaves a trace of an install in use.
+        if !Self.isHostingTests { UsageCounts.start(wasUsedBefore: UsageCounts.hasEarlierTraces()) }
+    }
+
     var body: some Scene {
         WindowGroup {
             Group {
@@ -248,7 +253,11 @@ struct RootView: View {
             WelcomeView { choice in
                 // The trial is offered once, after the first forecast has been seen; a second
                 // visit from Settings does not offer it again.
-                if !didOnboard { UserDefaults.standard.set(true, forKey: WelcomeView.offerTrialKey) }
+                if !didOnboard {
+                    UserDefaults.standard.set(true, forKey: WelcomeView.offerTrialKey)
+                    // Skip leaves the welcome screen without completing it.
+                    if case .skip = choice {} else { UsageCounts.record(.onboardingCompleted) }
+                }
                 didOnboard = true
                 showWelcome = false
                 router.selectedTab = AppRouter.Tab.map
@@ -263,6 +272,7 @@ struct RootView: View {
         // Refresh saved forecasts whenever the app comes forward, at most hourly.
         .onChange(of: scenePhase, initial: true) { _, phase in
             if phase == .active {
+                UsageCounts.record(.appOpened)
                 // A subscription bought in Houby meanwhile (Outdoor bundle) opens Pro here now.
                 Task { await entitlements.refresh() }
                 // Trips that could not be sent earlier (no signal at the water) go now.

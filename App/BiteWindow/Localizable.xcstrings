@@ -101096,6 +101096,566 @@
           }
         }
       }
+    },
+    "Share anonymous usage counts" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مشاركة أعداد الاستخدام المجهولة"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "বেনামী ব্যবহারের হিসাব শেয়ার করুন"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comparteix recomptes d'ús anònims"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sdílet anonymní počty použití"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Del anonyme brugsantal"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anonyme Nutzungszahlen teilen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Κοινοποίηση ανώνυμων μετρήσεων χρήσης"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compartir recuentos de uso anónimos"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compartir conteos de uso anónimos"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jaa nimettömät käyttömäärät"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partager les compteurs d'utilisation anonymes"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partager les décomptes d’utilisation anonymes"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "અનામી વપરાશ ગણતરીઓ શેર કરો"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "שיתוף ספירות שימוש אנונימיות"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "अनाम उपयोग गिनती साझा करें"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dijeli anonimni broj korištenja"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Névtelen használati számok megosztása"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bagikan jumlah penggunaan anonim"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Condividi conteggi d'uso anonimi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "匿名の利用回数を共有"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ಅನಾಮಧೇಯ ಬಳಕೆಯ ಎಣಿಕೆಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಿ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "익명 사용 횟수 공유"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "അജ്ഞാത ഉപയോഗ കണക്കുകൾ പങ്കിടുക"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "अनामिक वापर संख्या शेअर करा"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kongsi kiraan penggunaan tanpa nama"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Del anonyme brukstall"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anonieme gebruiksaantallen delen"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ଅଜ୍ଞାତ ବ୍ୟବହାର ଗଣନା ଶେୟର୍ କରନ୍ତୁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ਗੁੰਮਨਾਮ ਵਰਤੋਂ ਗਿਣਤੀ ਸਾਂਝੀ ਕਰੋ"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Udostępniaj anonimowe liczniki użycia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compartilhar contagens de uso anônimas"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partilhar contagens de utilização anónimas"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partajează contorizări anonime de utilizare"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Делиться анонимной статистикой использования"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zdieľať anonymné počty použití"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deli anonimne podatke o uporabi"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dela anonym användningsstatistik"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "அடையாளமற்ற பயன்பாட்டு எண்ணிக்கைகளைப் பகிர்"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "అజ్ఞాత వినియోగ గణనలను షేర్ చేయి"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "แชร์จำนวนการใช้งานแบบไม่ระบุตัวตน"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anonim kullanım sayılarını paylaş"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ділитися анонімними підрахунками використання"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "گمنام استعمال کی گنتی شیئر کریں"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chia sẻ số lượt sử dụng ẩn danh"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "共享匿名使用次数"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "分享匿名使用次數"
+          }
+        }
+      }
+    },
+    "Counts a few steps, such as opening the app, at most once a day. No name, account or device identifier is sent, and the counts can't be linked to you." : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يحصي بضع خطوات، مثل فتح التطبيق، مرة واحدة يومياً على الأكثر. لا يتم إرسال أي اسم أو حساب أو معرّف جهاز، ولا يمكن ربط الأعداد بك."
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "দিনে সর্বোচ্চ একবার অ্যাপ খোলার মতো কয়েকটি ধাপ গণনা করে। কোনো নাম, অ্যাকাউন্ট বা ডিভাইস শনাক্তকারী পাঠানো হয় না এবং এই গণনাগুলো আপনার সাথে যুক্ত করা যাবে না।"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compta alguns passos, com ara obrir l'app, com a màxim un cop al dia. No s'envia cap nom, compte ni identificador del dispositiu, i els recomptes no es poden vincular a tu."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Počítá několik kroků, například otevření aplikace, nejvýše jednou denně. Neodesílá se žádné jméno, účet ani identifikátor zařízení a počty s vámi nelze nijak propojit."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tæller nogle få trin, f.eks. når du åbner appen, højst én gang om dagen. Der sendes intet navn, konto eller enheds-id, og tallene kan ikke kædes sammen med dig."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zählt höchstens einmal täglich einige Schritte, wie das Öffnen der App. Es werden weder Name noch Account- oder Gerätekennung gesendet, und die Zahlen können nicht mit dir verknüpft werden."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Καταμετρά μερικά βήματα, όπως το άνοιγμα της εφαρμογής, το πολύ μία φορά την ημέρα. Δεν αποστέλλεται όνομα, λογαριασμός ή αναγνωριστικό συσκευής και οι μετρήσεις δεν μπορούν να συνδεθούν με εσάς."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuenta algunos pasos, como abrir la app, como máximo una vez al día. No se envía ningún nombre, cuenta ni identificador de dispositivo, y los recuentos no se pueden vincular contigo."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cuenta algunos pasos, como abrir la app, como máximo una vez al día. No se envía ningún nombre, cuenta ni identificador del dispositivo, y los conteos no se pueden vincular contigo."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laskee muutamia vaiheita, kuten apin avaamisen, enintään kerran päivässä. Nimeä, tiliä tai laitetunnistetta ei lähetetä, eikä määriä voida yhdistää sinuun."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compte quelques étapes, comme l'ouverture de l'app, au maximum une fois par jour. Aucun nom, compte ou identifiant d'appareil n'est envoyé, et ces compteurs ne peuvent pas vous être associés."
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Compte quelques étapes, comme l’ouverture de l’app, au plus une fois par jour. Aucun nom, compte ou identifiant d’appareil n’est envoyé, et les décomptes ne peuvent pas vous être associés."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "દિવસમાં વધુમાં વધુ એક વાર, ઍપ ખોલવા જેવા કેટલાક પગલાં ગણે છે. કોઈ નામ, અકાઉન્ટ અથવા ડિવાઇસ ઓળખકર્તા મોકલવામાં આવતું નથી અને આ ગણતરીઓને તમારી સાથે લિંક કરી શકાતી નથી."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סופר מספר פעולות, כמו פתיחת היישום, לכל היותר פעם ביום. לא נשלחים שם, חשבון או מזהה מכשיר, ולא ניתן לקשר את הספירות אליך."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "दिन में अधिकतम एक बार ऐप खोलने जैसे कुछ चरणों की गिनती करता है। कोई नाम, अकाउन्ट या डिवाइस पहचानकर्ता नहीं भेजा जाता है, और इन गिनतियों को आपसे जोड़ा नहीं जा सकता।"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Broji nekoliko koraka, poput otvaranja aplikacije, najviše jednom dnevno. Ne šalje se ime, račun ni identifikator uređaja te se podaci ne mogu povezati s vama."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Naponta legfeljebb egyszer megszámol néhány lépést, például az app megnyitását. Név, fiók vagy eszközazonosító nem kerül elküldésre, és a számok nem kapcsolhatók hozzád."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menghitung beberapa langkah, seperti membuka app, paling banyak sekali sehari. Tidak ada nama, akun, atau pengidentifikasi perangkat yang dikirim, dan hitungan tersebut tidak dapat ditautkan ke Anda."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conta alcuni passaggi, come l'apertura dell'app, al massimo una volta al giorno. Non vengono inviati nome, account o identificativo del dispositivo e i conteggi non possono essere collegati a te."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アプリを開くといったいくつかのステップを1日最大1回カウントします。名前、アカウント、デバイス識別子は送信されず、カウントがあなたと紐付けられることはありません。"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ದಿನಕ್ಕೆ ಗರಿಷ್ಠ ಒಮ್ಮೆ ಮಾತ್ರ ಆ್ಯಪ್ ತೆರೆಯುವಂತಹ ಕೆಲವು ಹಂತಗಳನ್ನು ಎಣಿಸುತ್ತದೆ. ಯಾವುದೇ ಹೆಸರು, ಖಾತೆ ಅಥವಾ ಸಾಧನದ ಗುರುತನ್ನು ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ ಮತ್ತು ಈ ಎಣಿಕೆಗಳನ್ನು ನಿಮ್ಮೊಂದಿಗೆ ಲಿಂಕ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 열기 같은 몇 가지 단계를 하루 최대 한 번 기록합니다. 이름, 계정 또는 기기 식별자는 전송되지 않으며, 기록된 횟수는 사용자와 연결될 수 없습니다."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ആപ്പ് തുറക്കുന്നത് പോലുള്ള ചില ഘട്ടങ്ങൾ ദിവസത്തിൽ പരമാവധി ഒരു തവണ എണ്ണുന്നു. പേരോ അക്കൗണ്ടോ ഉപകരണ ഐഡിയോ അയയ്ക്കുന്നില്ല, കൂടാതെ ഈ കണക്കുകൾ നിങ്ങളുമായി ബന്ധിപ്പിക്കാനും കഴിയില്ല."
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "दिवसातून जास्तीत जास्त एकदा, ॲप उघडणे यांसारख्या काही टप्प्यांची मोजणी करते. कोणतेही नाव, खाते किंवा डिव्हाइस आयडेंटिफायर पाठवला जात नाही आणि ही मोजणी तुमच्याशी जोडली जाऊ शकत नाही."
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mengira beberapa langkah, seperti membuka app, paling banyak sekali sehari. Tiada nama, akaun atau pengecam peranti dihantar, dan kiraan ini tidak boleh dipautkan kepada anda."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teller noen få trinn, som å åpne appen, høyst én gang om dagen. Ingen navn, konto eller enhets-ID sendes, og tallene kan ikke knyttes til deg."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Telt hooguit één keer per dag een paar stappen, zoals het openen van de app. Er wordt geen naam, account of apparaat-ID verzonden en de aantallen kunnen niet aan jou worden gekoppeld."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ଦିନକୁ ସର୍ବାଧିକ ଥରେ ଆପ୍ ଖୋଲିବା ଭଳି କିଛି ପଦକ୍ଷେପ ଗଣନା କରେ। କୌଣସି ନାମ, ଆକାଉଣ୍ଟ୍ କିମ୍ବା ଡିଭାଇସ୍ ଆଇଡେଣ୍ଟିଫାୟର୍ ପଠାଯାଏ ନାହିଁ ଏବଂ ଏହି ଗଣନାଗୁଡ଼ିକୁ ଆପଣଙ୍କ ସହିତ ଲିଙ୍କ୍ କରାଯାଇପାରିବ ନାହିଁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ਦਿਨ ਵਿੱਚ ਵੱਧ ਤੋਂ ਵੱਧ ਇੱਕ ਵਾਰ ਐਪ ਖੋਲ੍ਹਣ ਵਰਗੇ ਕੁਝ ਕਦਮਾਂ ਦੀ ਗਿਣਤੀ ਕਰਦਾ ਹੈ। ਕੋਈ ਨਾਮ, ਖਾਤਾ ਜਾਂ ਡਿਵਾਈਸ ਪਛਾਣਕਰਤਾ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਇਹਨਾਂ ਗਿਣਤੀਆਂ ਨੂੰ ਤੁਹਾਡੇ ਨਾਲ ਜੋੜਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ।"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zlicza kilka kroków, takich jak otwarcie aplikacji, najwyżej raz dziennie. Żadne imię, konto ani identyfikator urządzenia nie są wysyłane, a liczników nie można powiązać z Tobą."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conta algumas etapas, como abrir o app, no máximo uma vez por dia. Nenhum nome, conta ou identificador de dispositivo é enviado, e as contagens não podem ser vinculadas a você."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conta alguns passos, como abrir a app, no máximo uma vez por dia. Não é enviado qualquer nome, conta ou identificador do dispositivo, e as contagens não podem ser associadas a ti."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numără câțiva pași, cum ar fi deschiderea aplicației, cel mult o dată pe zi. Nu se trimit numele, contul sau identificatorul dispozitivului, iar numărările nu pot fi asociate cu tine."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подсчитывает несколько действий, например открытие приложения, не чаще раза в день. Имя, аккаунт и идентификатор устройства не отправляются, и данные нельзя связать с вами."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Počíta niekoľko krokov, napríklad otvorenie apky, najviac raz za deň. Neodosiela sa žiadne meno, účet ani identifikátor zariadenia a počty s vami nemožno prepojiť."
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Največ enkrat na dan prešteje nekaj korakov, kot je odpiranje aplikacije. Ime, račun ali identifikator naprave se ne pošljejo, podatkov pa ni mogoče povezati z vami."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Räknar några få steg, som att öppna appen, högst en gång om dagen. Inget namn, konto eller enhets-ID skickas och antalen kan inte kopplas till dig."
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "செயலியைத் திறப்பது போன்ற சில படிகளை ஒரு நாளைக்கு அதிகபட்சம் ஒருமுறை கணக்கிடும். பெயர், கணக்கு அல்லது சாதன அடையாளங்காட்டி எதுவும் அனுப்பப்படுவதில்லை, மேலும் இந்த எண்ணிக்கைகளை உங்களுடன் இணைக்க முடியாது."
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "యాప్‌ను తెరవడం వంటి కొన్ని దశలను రోజుకు గరిష్టంగా ఒక్కసారి లెక్కిస్తుంది. పేరు, ఖాతా లేదా పరికర ఐడెంటిఫైయర్ ఏదీ పంపబడదు మరియు ఈ గణనలను మీతో లింక్ చేయడం సాధ్యం కాదు."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "นับบางขั้นตอน เช่น การเปิดแอป สูงสุดวันละหนึ่งครั้ง ไม่มีการส่งชื่อ บัญชี หรือตัวระบุอุปกรณ์ และไม่สามารถเชื่อมโยงจำนวนนับกับคุณได้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uygulamayı açma gibi birkaç adımı günde en fazla bir kez sayar. Ad, hesap veya aygıt tanıtıcısı gönderilmez ve bu sayılar sizinle ilişkilendirilemez."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Підраховує кілька дій, як-от відкриття програми, щонайбільше раз на день. Ім’я, обліковий запис або ідентифікатор пристрою не надсилаються, а підрахунки неможливо пов’язати з вами."
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "دن میں زیادہ سے زیادہ ایک بار ایپ کھولنے جیسے چند مراحل کو شمار کرتا ہے۔ کوئی نام، اکاؤنٹ یا ڈیوائس کا شناخت کنندہ نہیں بھیجا جاتا، اور ان گنتیوں کو آپ سے منسلک نہیں کیا جا سکتا۔"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đếm một vài bước, chẳng hạn như mở ứng dụng, tối đa mỗi ngày một lần. Không gửi tên, tài khoản hay mã định danh thiết bị và số lượt đếm không thể liên kết với bạn."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每天最多统计一次打开 App 等少数步骤。不会发送姓名、账户或设备标识符，且统计次数无法与你关联。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每天最多計算一次開啟 App 等少數步驟。不會傳送姓名、帳號或裝置識別碼，且計算結果無法與你連結。"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

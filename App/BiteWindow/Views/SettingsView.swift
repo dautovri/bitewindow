@@ -18,6 +18,7 @@ struct SettingsView: View {
     /// iOS refused notifications: the toggle goes back off and the footer says where to allow them.
     @State private var alertsDenied = false
     @AppStorage(TripSharing.enabledKey) private var sharingOn = false
+    @AppStorage(UsageCounts.key) private var sharesUsageCounts = false
     @Query private var allTrips: [Trip]
     @State private var deletingShared = false
     @State private var deleteFailed = false
@@ -119,6 +120,14 @@ struct SettingsView: View {
                 .alert("Could not reach the server. Nothing was deleted.", isPresented: $deleteFailed) {
                     Button("OK", role: .cancel) {}
                 }
+
+                Section {
+                    Toggle("Share anonymous usage counts", isOn: Binding(get: { sharesUsageCounts }, set: { UsageCounts.choose($0) }))
+                        .accessibilityIdentifier("UsageCountsToggle")
+                } footer: {
+                    Text(UsageCounts.explanation)
+                }
+                .listRowBackground(Theme.card)
 
                 Section {
                     Button {
@@ -310,6 +319,7 @@ struct PaywallView: View {
                     .foregroundStyle(BiteScale.onSolid)
                     .tint(Theme.accent)
                     Button("Restore Purchases") {
+                        UsageCounts.record(.restoreStarted)
                         Task {
                             try? await AppStore.sync()
                             await entitlements.refresh()
@@ -356,7 +366,9 @@ struct PaywallView: View {
                 // Required on auto-renewable subscription paywalls (App Review 3.1.2).
                 .subscriptionStorePolicyDestination(url: Legal.privacy, for: .privacyPolicy)
                 .subscriptionStorePolicyDestination(url: Legal.terms, for: .termsOfService)
-                .onInAppPurchaseCompletion { _, _ in
+                .onInAppPurchaseStart { _ in UsageCounts.record(.purchaseStarted) }
+                .onInAppPurchaseCompletion { _, result in
+                    EntitlementManager.countPurchase(result)
                     await entitlements.refresh()
                     if entitlements.isPro { dismiss() }
                 }
@@ -369,6 +381,10 @@ struct PaywallView: View {
         .modifier(PageSizedSheet())
         .task(id: attempt) {
             await verifyProductsLoad()
+            guard !Task.isCancelled, !loadFailed else { return }
+            // Ownership first (Houby's subscription counts too): an owner never saw an offer.
+            await entitlements.refresh()
+            if !Task.isCancelled, !entitlements.isPro { UsageCounts.record(.paywallShown) }
         }
     }
 

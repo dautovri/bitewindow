@@ -384,6 +384,8 @@ struct SpotSnapshot {
     /// Why the card shows a saved forecast; nil while it is live (or still loading).
     var unavailable: Forecast.Unavailable?
     var savedAt: Date?
+    /// False before the first download, when the score rests on sun, moon and tide alone.
+    var hasWeather = false
 
     init() {}
 
@@ -391,6 +393,7 @@ struct SpotSnapshot {
         let days = DayOutlooks.days(context: context, hours: forecast.hours, calendar: calendar, days: 10, now: now)
         guard days.count >= 2 else { return }
         self.days = days.map { $0.window?.meanIndex }
+        hasWeather = !forecast.hours.isEmpty
         points = days[0].points
         self.today = days[0].window
         self.tomorrow = days[1].window
@@ -461,6 +464,7 @@ private struct SpotCard: View {
         .contentShape(.rect(cornerRadius: Theme.cardRadius))
         .accessibilityElement(children: .combine)
         .accessibilityAddTraits(isShown ? .isSelected : [])
+        .countsForecastViewed(snapshot.hasWeather)
         .task(id: "\(spot.waterRaw)|\(spot.speciesRaw)|\(spot.waterTempC ?? -999)|\(spot.timeZoneID ?? "")|\(lastPrefetch)") { await load() }
     }
 
