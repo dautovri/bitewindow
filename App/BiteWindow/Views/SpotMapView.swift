@@ -439,6 +439,7 @@ struct SpotMapView: View {
     /// From the welcome screen: the sample water saved as a spot (or the one already saved
     /// there), the map on it and its card open.
     private func openSample(_ water: SampleWater) {
+        UsageCounts.record(.sampleOpened)
         let region = MKCoordinateRegion(center: CLLocationCoordinate2D(latitude: water.latitude, longitude: water.longitude),
                                         span: MKCoordinateSpan(latitudeDelta: 0.25, longitudeDelta: 0.25))
         var spot = spots.first { abs($0.latitude - water.latitude) < 0.01 && abs($0.longitude - water.longitude) < 0.01 }

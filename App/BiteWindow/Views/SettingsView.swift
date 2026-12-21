@@ -124,6 +124,7 @@ struct SettingsView: View {
                 Section {
                     Toggle("Share anonymous usage counts", isOn: Binding(get: { sharesUsageCounts }, set: { UsageCounts.choose($0) }))
                         .accessibilityIdentifier("UsageCountsToggle")
+                        .onAppear { UsageCounts.keepWhatTheSwitchShows() }
                 } footer: {
                     Text(UsageCounts.explanation)
                 }

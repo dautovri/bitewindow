@@ -131,6 +131,46 @@ struct UsageCountsTests {
         #expect(AnonymousEvents.markIfFirstToday("app_opened", defaults: defaults))
     }
 
+    @Test func aServerErrorIsNoCountButARefusalSettlesTheDay() {
+        #expect(AnonymousEvents.isCounted(status: 204))
+        #expect(AnonymousEvents.isCounted(status: 429))
+        #expect(!AnonymousEvents.isCounted(status: 500))
+        #expect(!AnonymousEvents.isCounted(status: 503))
+    }
+
+    @Test func theRequestCarriesFixedHeadersInPlaceOfTheSystemDefaults() {
+        let request = AnonymousEvents.makeRequest(event: "app_opened", config: .init(app: "bitecurve"))
+        #expect(request.value(forHTTPHeaderField: "User-Agent") == "app-events-client")
+        #expect(request.value(forHTTPHeaderField: "Accept-Language") == "en")
+    }
+
+    /// The check had no answer (offline), the person saw the switch off: a later answer must not turn it on.
+    @Test func aSwitchSeenOffBeforeTheCheckAnsweredStaysOff() async {
+        let defaults = defaults()
+        let out = await sent {
+            await UsageCounts.start(wasUsedBefore: false, defaults: defaults, arguments: [], originalVersion: { nil })?.value
+            UsageCounts.record(.appOpened, defaults: defaults)
+            UsageCounts.keepWhatTheSwitchShows(defaults: defaults)
+            await UsageCounts.start(wasUsedBefore: true, defaults: defaults, arguments: [], originalVersion: { "14" })?.value
+            UsageCounts.record(.paywallShown, defaults: defaults)
+        }
+        #expect(out.isEmpty)
+        #expect(defaults.object(forKey: UsageCounts.key) as? Bool == false)
+    }
+
+    @Test func aChoiceAlreadyMadeIsNotTouchedWhenTheSwitchIsShown() {
+        let defaults = defaults()
+        defaults.set(true, forKey: UsageCounts.key)
+        UsageCounts.keepWhatTheSwitchShows(defaults: defaults)
+        #expect(defaults.bool(forKey: UsageCounts.key))
+    }
+
+    /// `firstCountingBuild` only means something if this build is that build or a later one.
+    @Test func thisBuildIsACountingBuild() throws {
+        let build = try #require((Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String).flatMap { Int($0) })
+        #expect(build >= UsageCounts.firstCountingBuild)
+    }
+
     @Test(arguments: ["didOnboard", CrossPromo.launchCountKey, EntitlementManager.cachedProKey])
     func anEarlierVersionLeavesATrace(key: String) {
         let defaults = defaults()

@@ -15,6 +15,8 @@ enum UsageCounts {
         case appOpened = "app_opened"
         /// The first run's welcome screen, not a second look from Settings.
         case onboardingCompleted = "onboarding_completed"
+        /// The sample water on the welcome screen.
+        case sampleOpened = "sample_opened"
         case spotAdded = "spot_added"
         case forecastViewed = "forecast_viewed"
         case tripLogged = "trip_logged"
@@ -90,6 +92,12 @@ enum UsageCounts {
         let steps = waiting
         waiting = []
         if isOn { steps.forEach(send) }
+    }
+
+    /// Call when the switch comes on screen. While the first-version check has no answer the switch
+    /// shows off; what the person saw stays true, so it is kept off and never turns itself on later.
+    static func keepWhatTheSwitchShows(defaults: UserDefaults = .standard) {
+        if defaults.object(forKey: key) == nil { choose(false, defaults: defaults) }
     }
 
     /// The switch in Settings. Steps from before the choice are never sent.

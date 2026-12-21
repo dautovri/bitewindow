@@ -68,12 +68,14 @@ nonisolated public enum AnonymousEvents {
         // Everything else, including the UserDefaults read/write, happens off the caller's thread.
         Task.detached(priority: .background) {
             guard !config.isOptedOut(), markIfFirstToday(event) else { return }
-            if (try? await session.data(for: makeRequest(event: event, config: config))) != nil {
+            let answer = try? await session.data(for: makeRequest(event: event, config: config))
+            if let status = (answer?.1 as? HTTPURLResponse)?.statusCode, isCounted(status: status) {
                 // Back online: what could not be sent earlier in this run goes out now.
                 for waiting in unsent.withLock({ names in defer { names = [] }; return names }) where waiting != event {
                     record(waiting)
                 }
             } else {
+                // No answer, or the server failed: not counted, so it is tried again.
                 clearMark(event)
                 unsent.withLock { _ = $0.insert(event) }
             }
@@ -81,6 +83,10 @@ nonisolated public enum AnonymousEvents {
     }
 
     // MARK: - Internals (internal so tests can reach them)
+
+    /// A server error (5xx) is no count and is tried again; any other answer settles it for today,
+    /// a refusal (4xx) included, so a rejected name is not sent over and over.
+    static func isCounted(status: Int) -> Bool { status < 500 }
 
     /// True the first time `event` is seen on `now`'s local calendar day; records the day.
     static func markIfFirstToday(
@@ -130,10 +136,14 @@ nonisolated public enum AnonymousEvents {
         #endif
     }
 
-    private static func makeRequest(event: String, config: Configuration) -> URLRequest {
+    static func makeRequest(event: String, config: Configuration) -> URLRequest {
         var request = URLRequest(url: config.endpoint, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: config.timeout)
         request.httpMethod = "POST"
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        // Fixed values in place of the system's defaults, which carry the app's build number, the
+        // system's network version and the device's list of languages.
+        request.setValue("app-events-client", forHTTPHeaderField: "User-Agent")
+        request.setValue("en", forHTTPHeaderField: "Accept-Language")
         request.httpShouldHandleCookies = false
         request.httpBody = try? JSONSerialization.data(withJSONObject: body(event: event, app: config.app), options: [.sortedKeys])
         return request
