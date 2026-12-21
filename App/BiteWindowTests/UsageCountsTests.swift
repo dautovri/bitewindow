@@ -131,7 +131,8 @@ struct UsageCountsTests {
         #expect(AnonymousEvents.markIfFirstToday("app_opened", defaults: defaults))
     }
 
-    @Test func aServerErrorIsNoCountButARefusalSettlesTheDay() {
+    /// Only the rule itself; the retry it leads to in `record` needs a network and is not run here.
+    @Test func onlyAnswersBelow500AreTakenAsCounted() {
         #expect(AnonymousEvents.isCounted(status: 204))
         #expect(AnonymousEvents.isCounted(status: 429))
         #expect(!AnonymousEvents.isCounted(status: 500))
