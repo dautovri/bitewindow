@@ -213,3 +213,85 @@ test("web policy: no app budget or per-IP limit, only the 24-hour water answer i
     globalThis.fetch = realFetch;
   }
 });
+
+/** Runs `work` with `fn` as the network. */
+async function withFetch(fn: typeof fetch, work: () => Promise<void>) {
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = fn;
+  try {
+    await work();
+  } finally {
+    globalThis.fetch = realFetch;
+  }
+}
+const down = (async () => new Response("", { status: 500 })) as typeof fetch;
+const unreachable = (async () => {
+  throw new Error("timed out");
+}) as typeof fetch;
+
+test("worker: a refused cache write does not cost the answer", async () => {
+  const env = await envWith({
+    get: async () => null,
+    put: async () => {
+      throw new Error("KV PUT failed: 429 Too Many Requests");
+    },
+  });
+  await withFetch(fakeFetch().fn, async () => {
+    const wx = await worker.fetch(new Request("https://x/wx?gh=u33dc"), env);
+    assert.equal(wx.status, 200);
+    assert.ok((await wx.json()).hours.length > 0);
+    assert.equal((await worker.fetch(new Request("https://x/water?gh=u33dc&kind=fresh"), env)).status, 200);
+  });
+});
+
+test("worker /wx: WeatherKit down or unreachable serves the saved copy to clients that accept one", async () => {
+  for (const fn of [down, unreachable]) {
+    const { kv, puts } = memoryKV([["wxlast:u33dc", '{"gh":"u33dc","fetchedAt":"x","hours":[1]}']]);
+    const env = await envWith(kv);
+    await withFetch(fn, async () => {
+      const stale = await worker.fetch(new Request("https://x/wx?gh=u33dc", { headers: STALE_OK }), env);
+      assert.equal(stale.status, 200);
+      assert.equal(stale.headers.get("x-cache"), "stale");
+      assert.equal((await worker.fetch(new Request("https://x/wx?gh=u33dc"), env)).status, 502);
+      assert.equal((await worker.fetch(new Request("https://x/wx?gh=u33dd", { headers: STALE_OK }), env)).status, 502);
+      assert.ok(puts.every((p) => p.key.startsWith("wkbudget:")));
+    });
+  }
+});
+
+test("worker /water: a failed lookup is not cached as 'no temperature'", async () => {
+  const { kv, store } = memoryKV();
+  const env = await envWith(kv);
+  await withFetch(down, async () => {
+    assert.equal((await worker.fetch(new Request("https://x/water?gh=u33dc&kind=fresh"), env)).status, 502);
+    assert.ok(!store.has("water:fresh:u33dc"));
+  });
+  await withFetch(fakeFetch().fn, async () => {
+    assert.equal((await (await worker.fetch(new Request("https://x/water?gh=u33dc&kind=fresh"), env)).json()).tempC, 12);
+  });
+});
+
+test("worker /water: NOAA down, the last satellite value goes before the air model", async () => {
+  const sst = '{"gh":"u33dc","kind":"salt","tempC":8.5,"source":"sst","asOf":"x"}';
+  const { kv, store, puts } = memoryKV([["waterlast:salt:u33dc", sst]]);
+  const env = await envWith(kv);
+  const { calls, fn } = fakeFetch(); // its NOAA answers 503
+  await withFetch(fn, async () => {
+    const last = await worker.fetch(new Request("https://x/water?gh=u33dc&kind=salt", { headers: STALE_OK }), env);
+    assert.equal((await last.json()).tempC, 8.5);
+    assert.equal(calls.weatherkit, 0);
+    // Without a saved satellite value the air model stands in, briefly, and never replaces one.
+    const air = await worker.fetch(new Request("https://x/water?gh=u33dc&kind=salt"), env);
+    assert.equal((await air.json()).source, "air");
+    assert.equal(puts.find((p) => p.key === "waterair:u33dc")?.ttl, 2 * 3600);
+    assert.equal(store.has("water:salt:u33dc"), false, "never under the key every client reads first");
+    // Asked again: the kept stand-in, at no cost; the apps still get the satellite value.
+    const spent = calls.weatherkit;
+    const again = await worker.fetch(new Request("https://x/water?gh=u33dc&kind=salt"), env);
+    assert.equal((await again.json()).source, "air");
+    assert.equal(calls.weatherkit, spent);
+    const app = await worker.fetch(new Request("https://x/water?gh=u33dc&kind=salt", { headers: STALE_OK }), env);
+    assert.equal((await app.json()).tempC, 8.5);
+    assert.equal(store.get("waterlast:salt:u33dc"), sst);
+  });
+});

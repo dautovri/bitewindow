@@ -86,7 +86,7 @@ export function parseTrip(body: unknown): SharedTrip | null {
   if (!num(b.month, 1, 12) || !Number.isInteger(b.month)) return null;
   if (!(WATERS as readonly unknown[]).includes(b.water) || !(SPECIES as readonly unknown[]).includes(b.species)) return null;
   const temp = b.waterTempC ?? null;
-  if (temp !== null && !num(temp, -2, 40)) return null;
+  if (temp !== null && !num(temp, -3, 40)) return null;
   const source = b.waterSource ?? null;
   if (source !== null && !(WATER_SOURCES as readonly unknown[]).includes(source)) return null;
   if ((temp === null) !== (source === null)) return null;
@@ -99,14 +99,14 @@ export function parseTrip(body: unknown): SharedTrip | null {
   for (const raw of b.slices) {
     if (typeof raw !== "object" || raw === null) return null;
     const s = raw as Record<string, unknown>;
-    if (!num(s.hours, 1e-6, 1.001) || !num(s.catches, 0, 200) || !Number.isInteger(s.catches)) return null;
+    if (!num(s.hours, 1e-6, 1.001) || !num(s.catches, 0, 500) || !Number.isInteger(s.catches)) return null;
     if (!Array.isArray(s.z) || s.z.length !== 6 || !s.z.every((z) => num(z, -2, 2))) return null;
     hours += s.hours;
     catches += s.catches;
     slices.push({ hours: round(s.hours), catches: s.catches, z: (s.z as number[]).map(round) });
   }
   // Under a quarter of an hour is a mis-tap; a full day is a trip nobody ended.
-  if (hours < 0.25 || hours > 24.01 || catches > 200) return null;
+  if (hours < 0.25 || hours > 24.01 || catches > 500) return null;
 
   return {
     v: 2,

@@ -1,13 +1,15 @@
-import { cacheKey, decodeGeohash, importPrivateKey, isGeohash5, slim, weatherKitJwt, weatherKitUrl } from "./lib.ts";
-import { airHistoryUrls, dailyAirMeans, mergeHours, isWaterKind, lakeTemp, nearestSst, sstUrl, type WaterAnswer, type WaterKind } from "./water.ts";
+import { cacheKey, decodeGeohash, importPrivateKey, isGeohash5, slim, type SlimForecast, weatherKitJwt, weatherKitUrl } from "./lib.ts";
+import { airHistoryUrls, dailyAirMeans, mergeHours, isWaterKind, lakeTemp, nearestSst, sstUrl, type Sst, type WaterAnswer, type WaterKind } from "./water.ts";
 import {
   datumsUrl,
   harconUrl,
-  nearestStation,
+  hasDatums,
+  nearestStations,
   parseStationList,
   stationListUrl,
   toTideStation,
   type StationRef,
+  type TideStationJSON,
 } from "./tide.ts";
 import { digest, isAngler, MAX_BODY, parseTrip, totals } from "./trip.ts";
 import { dailyBudget, secondsToReset, spend } from "./budget.ts";
@@ -89,6 +91,29 @@ const tooMany = () => json({ error: "rate limited" }, 429, { "retry-after": "60"
 
 const DAY = 86_400;
 
+/** The apps give up after 10 seconds: a slow upstream must fail in time to answer them. */
+const UPSTREAM_MS = 4500;
+const upstreamFetch = (url: string, headers: Record<string, string>) =>
+  fetch(url, { headers, signal: AbortSignal.timeout(UPSTREAM_MS) });
+
+/**
+ * A cache write must never cost the answer it saves: KV refuses writes past the plan's daily
+ * number, and more than about one a second to the same key.
+ */
+async function keep(env: Env, key: string, value: string, expirationTtl: number): Promise<void> {
+  try {
+    await env.WX_CACHE.put(key, value, { expirationTtl });
+  } catch (e) {
+    console.warn("cache write refused", key.split(":")[0], String(e));
+  }
+}
+
+/** The last good answer under `key`, for clients that accept one; null when there is none. */
+async function savedCopy(env: Env, key: string, policy: Policy): Promise<string | null> {
+  return policy.acceptStale ? await env.WX_CACHE.get(key) : null;
+}
+const staleAnswer = (body: string) => json(body, 200, { "x-cache": "stale", "cache-control": "no-store" });
+
 /**
  * Reserves WeatherKit calls from the account-wide daily budget (budget.ts). Each forecast is
  * one call, a modelled water temperature three.
@@ -108,7 +133,7 @@ const budgetSpent = (now: Date) => {
  */
 const acceptsStale = (req: Request) => req.headers.get("x-accept-stale") === "1";
 
-/** Last good answers, kept past their hourly/daily keys to stand in while the budget is spent. */
+/** Last good answers, kept past their hourly/daily keys to stand in while the budget is spent or the upstream is down. */
 const lastWxKey = (gh: string) => `wxlast:${gh}`;
 const lastWaterKey = (kind: WaterKind, gh: string) => `waterlast:${kind}:${gh}`;
 
@@ -134,25 +159,35 @@ export async function weather(gh: string, env: Env, policy: Policy): Promise<Res
   if (!(await policy.allow())) return tooMany();
   if (!(await policy.spend(1, now))) {
     // The saved copy carries its own `fetchedAt`, so the app can say how old it is.
-    const stale = policy.acceptStale ? await env.WX_CACHE.get(lastWxKey(gh)) : null;
-    if (stale) return json(stale, 200, { "x-cache": "stale", "cache-control": "no-store" });
-    return budgetSpent(now);
+    const stale = await savedCopy(env, lastWxKey(gh), policy);
+    return stale ? staleAnswer(stale) : budgetSpent(now);
   }
 
-  const token = await weatherKitToken(env, now);
-  const upstream = await fetch(weatherKitUrl(gh, now), { headers: { authorization: `Bearer ${token}` } });
-  if (!upstream.ok) return json({ error: "upstream", status: upstream.status }, 502);
-
-  const slimmed = slim(gh, await upstream.json(), now);
-  // An empty forecast is unusable to the app; do not pin it in the cache for an hour.
-  if (slimmed.hours.length === 0) return json({ error: "upstream", status: "empty" }, 502);
+  const slimmed = await freshWeather(gh, env, now);
+  if ("status" in slimmed) {
+    const stale = await savedCopy(env, lastWxKey(gh), policy);
+    return stale ? staleAnswer(stale) : json({ error: "upstream", status: slimmed.status }, 502);
+  }
   const body = JSON.stringify(slimmed);
   if (policy.keepCopies) {
     // Entry is keyed by hour; keep it a little past the hour for slow clocks.
-    await env.WX_CACHE.put(key, body, { expirationTtl: 3900 });
-    await env.WX_CACHE.put(lastWxKey(gh), body, { expirationTtl: 3 * DAY });
+    await Promise.all([keep(env, key, body, 3900), keep(env, lastWxKey(gh), body, 3 * DAY)]);
   }
   return json(body, 200, { "x-cache": "miss", "cache-control": "public, max-age=900" });
+}
+
+/** The forecast from WeatherKit, or why there is none (HTTP status, "empty", "unreachable"). */
+async function freshWeather(gh: string, env: Env, now: Date): Promise<SlimForecast | { status: number | string }> {
+  try {
+    const token = await weatherKitToken(env, now);
+    const upstream = await upstreamFetch(weatherKitUrl(gh, now), { authorization: `Bearer ${token}` });
+    if (!upstream.ok) return { status: upstream.status };
+    const slimmed = slim(gh, await upstream.json(), now);
+    // An empty forecast is unusable to the app; do not pin it in the cache for an hour.
+    return slimmed.hours.length === 0 ? { status: "empty" } : slimmed;
+  } catch {
+    return { status: "unreachable" };
+  }
 }
 
 // NOAA answers 403 to a request with no User-Agent, and Workers send none by default.
@@ -161,15 +196,20 @@ const NOAA_HEADERS = { "user-agent": "BiteCurve/1.0 (+https://apps.dautov.dev/bi
 async function stations(env: Env): Promise<StationRef[] | null> {
   const cached = await env.WX_CACHE.get("tide:stations");
   if (cached) return JSON.parse(cached);
-  const res = await fetch(stationListUrl(), { headers: NOAA_HEADERS });
+  const res = await upstreamFetch(stationListUrl(), NOAA_HEADERS);
   if (!res.ok) return null;
   const list = parseStationList(await res.json());
   // An empty list is a broken response, not "no stations anywhere": caching
   // its consequence would mark every cell as station-less for 30 days.
   if (list.length === 0) return null;
-  await env.WX_CACHE.put("tide:stations", JSON.stringify(list), { expirationTtl: 7 * DAY });
+  await keep(env, "tide:stations", JSON.stringify(list), 7 * DAY);
   return list;
 }
+
+/** Stations tried for one cell: each costs two NOAA requests. */
+const MAX_STATIONS_ASKED = 3;
+/** How much farther than the nearest station a more complete one may stand. */
+const NEIGHBOUR_KM = 5;
 
 /** Why `/tide` answered the way it did. Added after app 1.2.0, which reads `station` only. */
 export type TideStatus = "ok" | "none_in_range" | "no_constituents";
@@ -192,19 +232,51 @@ export async function tide(gh: string, env: Env, policy: Policy): Promise<Respon
   const list = await stations(env);
   if (!list) return json({ error: "upstream" }, 502);
   const { lat, lon } = decodeGeohash(gh);
-  const near = nearestStation(list, lat, lon);
+  const inReach = nearestStations(list, lat, lon);
 
-  let station = null;
-  let status: TideStatus = "none_in_range";
-  if (near) {
-    const [h, d] = await Promise.all([fetch(harconUrl(near.station.id), { headers: NOAA_HEADERS }), fetch(datumsUrl(near.station.id), { headers: NOAA_HEADERS })]);
+  // The nearest station with usable constants. A few stations have constituents but no datums:
+  // their heights sit on a mean level of 0. A complete neighbour is better only when it stands
+  // practically beside it: the times, which the score uses, come from the right bay first.
+  let near = inReach[0] ?? null;
+  let station: TideStationJSON | null = null;
+  let settled = true;
+  const started = Date.now();
+  for (const candidate of inReach.slice(0, MAX_STATIONS_ASKED)) {
+    if (station && near && candidate.km - near.km > NEIGHBOUR_KM) break;
+    // One round may take the whole upstream timeout, and the apps wait 10 s in all.
+    if (Date.now() - started > 4000) {
+      settled = false;
+      break;
+    }
+    const id = candidate.station.id;
+    let h: Response, d: Response, constants: unknown, datums: unknown;
+    try {
+      [h, d] = await Promise.all([upstreamFetch(harconUrl(id), NOAA_HEADERS), upstreamFetch(datumsUrl(id), NOAA_HEADERS)]);
+      if (h.ok && d.ok) [constants, datums] = await Promise.all([h.json(), d.json()]);
+    } catch (e) {
+      // Timed out or unreadable.
+      if (!station) throw e;
+      settled = false;
+      break;
+    }
+    // The station found already is a good answer; its neighbour is asked again tomorrow.
+    if (station && !(h.ok && d.ok)) {
+      settled = false;
+      break;
+    }
+    // Fail now rather than cache a wrong station for 30 days.
     if (!h.ok) return json({ error: "upstream", status: h.status }, 502);
-    // Without datums the mean level falls back to 0 and every height is off;
-    // fail now rather than cache a wrong station for 30 days.
     if (!d.ok) return json({ error: "upstream", status: d.status }, 502);
-    station = toTideStation(near.station, await h.json(), await d.json());
-    status = station ? "ok" : "no_constituents";
+    const usable = toTideStation(candidate.station, constants, datums);
+    const complete = usable !== null && hasDatums(datums);
+    if (usable && (complete || !station)) {
+      station = usable;
+      near = candidate;
+    }
+    if (complete) break;
   }
+  if (!station && !settled) return json({ error: "upstream" }, 502);
+  const status: TideStatus = station ? "ok" : near ? "no_constituents" : "none_in_range";
   const km = near ? Math.round(near.km * 10) / 10 : null;
   const body = JSON.stringify({
     gh,
@@ -214,7 +286,7 @@ export async function tide(gh: string, env: Env, policy: Policy): Promise<Respon
     status,
     ...(status === "no_constituents" && near ? { nearest: { id: near.station.id, name: near.station.name, km } } : {}),
   });
-  await env.WX_CACHE.put(key, body, { expirationTtl: status === "no_constituents" ? DAY : 30 * DAY });
+  await keep(env, key, body, status === "no_constituents" || !settled ? DAY : 30 * DAY);
   return json(body, 200, { ...headers, "x-cache": "miss" });
 }
 
@@ -226,20 +298,40 @@ async function weatherKitToken(env: Env, now: Date): Promise<string> {
   );
 }
 
-/** Lake model: 30 days of air temperature from WeatherKit. Null when there is too little history. */
-async function modelledFromAir(gh: string, env: Env, now: Date): Promise<number | null> {
-  const headers = { authorization: `Bearer ${await weatherKitToken(env, now)}` };
-  const answers = await Promise.all(airHistoryUrls(gh, now).map((u) => fetch(u, { headers })));
-  // A missing stretch would bias the model towards the days that did arrive.
-  if (answers.some((r) => !r.ok)) return null;
-  return lakeTemp(dailyAirMeans(mergeHours(await Promise.all(answers.map((r) => r.json())))));
+/**
+ * Lake model: 30 days of air temperature from WeatherKit. Null when there is too little
+ * history; "failed" when WeatherKit did not answer, which says nothing about the water.
+ */
+async function modelledFromAir(gh: string, env: Env, now: Date): Promise<number | null | "failed"> {
+  try {
+    const headers = { authorization: `Bearer ${await weatherKitToken(env, now)}` };
+    const answers = await Promise.all(airHistoryUrls(gh, now).map((u) => upstreamFetch(u, headers)));
+    // A missing stretch would bias the model towards the days that did arrive.
+    if (answers.some((r) => !r.ok)) return "failed";
+    return lakeTemp(dailyAirMeans(mergeHours(await Promise.all(answers.map((r) => r.json())))));
+  } catch {
+    return "failed";
+  }
+}
+
+/** The satellite value near a cell; null when no sea cell is in reach, "failed" when NOAA did not answer. */
+async function satellite(gh: string): Promise<Sst | null | "failed"> {
+  try {
+    const res = await upstreamFetch(sstUrl(gh), NOAA_HEADERS);
+    if (!res.ok) return "failed";
+    const { lat, lon } = decodeGeohash(gh);
+    return nearestSst(await res.json(), lat, lon);
+  } catch {
+    return "failed";
+  }
 }
 
 /**
  * Estimated water temperature for a cell (see water.ts). Sea cells use the satellite
- * analysis and fall back to the air model when no sea cell is in reach or NOAA does not
- * answer, so one free upstream is never the only source. Changes by tenths of a degree a
- * day: cached 24 hours, 2 hours when there is no estimate.
+ * analysis; when NOAA does not answer, its last value for the cell (a few days old, still
+ * closer than the air), and only then the air model, so one free upstream is never the only
+ * source. Changes by tenths of a degree a day: cached 24 hours, 2 hours when there is no
+ * estimate or the air model only stands in for the satellite. A failed lookup is not cached.
  */
 export async function water(gh: string, kind: WaterKind, env: Env, policy: Policy): Promise<Response> {
   const key = `water:${kind}:${gh}`;
@@ -250,29 +342,36 @@ export async function water(gh: string, kind: WaterKind, env: Env, policy: Polic
 
   const now = new Date();
   const answer: WaterAnswer = { gh, kind, tempC: null, source: null, asOf: now.toISOString() };
+  const lastKey = lastWaterKey(kind, gh);
+  const standInKey = `waterair:${gh}`;
+  let standIn = false;
   if (kind === "salt") {
-    try {
-      const res = await fetch(sstUrl(gh), { headers: NOAA_HEADERS, signal: AbortSignal.timeout(8000) });
-      const { lat, lon } = decodeGeohash(gh);
-      const sst = res.ok ? nearestSst(await res.json(), lat, lon) : null;
-      if (sst) Object.assign(answer, { tempC: sst.tempC, source: "sst", asOf: sst.asOf });
-    } catch {
-      // NOAA slow or down: the air model below stands in.
+    const sst = await satellite(gh);
+    if (sst === "failed") {
+      const last = await savedCopy(env, lastKey, policy);
+      if (last && (JSON.parse(last) as WaterAnswer).source === "sst") return staleAnswer(last);
+      // Kept apart from the real answers, so it never hides a saved satellite reading.
+      const kept = await env.WX_CACHE.get(standInKey);
+      if (kept) return json(kept, 200, { ...headers, "x-cache": "hit" });
+      standIn = true;
+    } else if (sst) {
+      Object.assign(answer, { tempC: sst.tempC, source: "sst", asOf: sst.asOf });
     }
   }
   if (answer.tempC === null) {
     // The air model costs three WeatherKit calls.
-    if (!(await policy.spend(3, now))) {
-      const stale = policy.acceptStale ? await env.WX_CACHE.get(lastWaterKey(kind, gh)) : null;
-      if (stale) return json(stale, 200, { "x-cache": "stale", "cache-control": "no-store" });
-      return budgetSpent(now);
+    const affordable = await policy.spend(3, now);
+    const modelled = affordable ? await modelledFromAir(gh, env, now) : "failed";
+    if (modelled === "failed") {
+      const stale = await savedCopy(env, lastKey, policy);
+      if (stale) return staleAnswer(stale);
+      return affordable ? json({ error: "upstream" }, 502) : budgetSpent(now);
     }
-    const modelled = await modelledFromAir(gh, env, now);
     if (modelled !== null) Object.assign(answer, { tempC: modelled, source: "air" });
   }
   const body = JSON.stringify(answer);
-  await env.WX_CACHE.put(key, body, { expirationTtl: answer.tempC === null ? 2 * 3600 : 24 * 3600 });
-  if (answer.tempC !== null && policy.keepCopies) await env.WX_CACHE.put(lastWaterKey(kind, gh), body, { expirationTtl: 10 * DAY });
+  await keep(env, standIn ? standInKey : key, body, answer.tempC === null || standIn ? 2 * 3600 : 24 * 3600);
+  if (answer.tempC !== null && !standIn && policy.keepCopies) await keep(env, lastKey, body, 10 * DAY);
   return json(body, 200, { ...headers, "x-cache": "miss" });
 }
 

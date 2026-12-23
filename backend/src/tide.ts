@@ -45,19 +45,24 @@ export function haversineKm(aLat: number, aLon: number, bLat: number, bLon: numb
   return 2 * 6371 * Math.asin(Math.min(1, Math.sqrt(h)));
 }
 
-export function nearestStation(
+/** Stations within reach, nearest first. */
+export function nearestStations(
   stations: StationRef[],
   lat: number,
   lon: number,
   maxKm = MAX_STATION_KM,
-): { station: StationRef; km: number } | null {
-  let best: { station: StationRef; km: number } | null = null;
-  for (const s of stations) {
-    const km = haversineKm(lat, lon, s.lat, s.lon);
-    if (km <= maxKm && (!best || km < best.km)) best = { station: s, km };
-  }
-  return best;
+): { station: StationRef; km: number }[] {
+  return stations
+    .map((station) => ({ station, km: haversineKm(lat, lon, station.lat, station.lon) }))
+    .filter((s) => s.km <= maxKm)
+    .sort((a, b) => a.km - b.km);
 }
+
+const datum = (datums: any, name: string): unknown => (datums?.datums ?? []).find((d: any) => d?.name === name)?.value;
+
+/** Whether the mean level is known; without it heights cannot be read like a tide table. */
+export const hasDatums = (datums: any): boolean =>
+  Number.isFinite(datum(datums, "MSL")) && Number.isFinite(datum(datums, "MLLW"));
 
 /**
  * Builds the engine's station record. Amplitudes are metres (units=metric),
@@ -75,10 +80,7 @@ export function toTideStation(ref: StationRef, harcon: any, datums: any): TideSt
     .map((c: any) => ({ name: String(c.name).toUpperCase(), amplitude: c.amplitude, phase: c.phase_GMT }));
   if (constituents.length === 0) return null;
 
-  const datum = (n: string) => (datums?.datums ?? []).find((d: any) => d?.name === n)?.value;
-  const msl = datum("MSL");
-  const mllw = datum("MLLW");
-  const meanLevel = Number.isFinite(msl) && Number.isFinite(mllw) ? msl - mllw : 0;
+  const meanLevel = hasDatums(datums) ? (datum(datums, "MSL") as number) - (datum(datums, "MLLW") as number) : 0;
 
   return { id: ref.id, name: ref.name, meanLevel, constituents };
 }

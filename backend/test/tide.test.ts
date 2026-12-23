@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { haversineKm, nearestStation, parseStationList, toTideStation } from "../src/tide.ts";
+import { haversineKm, nearestStations, parseStationList, toTideStation } from "../src/tide.ts";
 import worker from "../src/index.ts";
 
 // Shapes per CO-OPS mdapi docs; values are illustrative, not real station data.
@@ -32,10 +32,10 @@ test("station list parsing drops entries without coordinates", () => {
 test("haversine and nearest station within range", () => {
   assert.ok(Math.abs(haversineKm(0, 0, 0, 1) - 111.19) < 0.1);
   const list = parseStationList(stationList);
-  assert.equal(nearestStation(list, 37.78, -122.31)?.station.id, "9414750");
-  assert.equal(nearestStation(list, 37.8, -122.47)?.station.id, "9414290");
-  assert.equal(nearestStation(list, 39.5, -122.4), null); // ~190 km inland
-  assert.equal(nearestStation([], 0, 0), null);
+  assert.equal(nearestStations(list, 37.78, -122.31)[0]?.station.id, "9414750");
+  assert.equal(nearestStations(list, 37.8, -122.47)[0]?.station.id, "9414290");
+  assert.equal(nearestStations(list, 39.5, -122.4)[0], undefined); // ~190 km inland
+  assert.equal(nearestStations([], 0, 0)[0], undefined);
 });
 
 test("harcon converts to engine TideStation", () => {
@@ -199,6 +199,59 @@ test("worker /tide: says why there is no station, and keeps a constants gap for 
     assert.equal(ok.station.id, "9414290");
     assert.ok(ok.km < 40);
     assert.equal(ttls.get("tide:9q8zh"), 30 * 86_400);
+  } finally {
+    globalThis.fetch = realFetch;
+  }
+});
+
+test("worker /tide: a station without datums gives way only to a complete one beside it", async () => {
+  let store = new Map<string, string>();
+  const env = {
+    WX_CACHE: { get: async (k: string) => store.get(k) ?? null, put: async (k: string, v: string) => void store.set(k, v) },
+    WEATHERKIT_TEAM_ID: "T",
+    WEATHERKIT_SERVICE_ID: "S",
+    WEATHERKIT_KEY_ID: "K",
+    WEATHERKIT_PRIVATE_KEY: "",
+  };
+  // One without a mean level, a complete one about 2 km on, and the far ones of the list.
+  const beside = { stations: [...stationList.stations, { id: "beside", name: "Beside", lat: 37.79, lng: -122.4659 }] };
+  let list: unknown = beside;
+  let withDatums = ["beside", "9414750"];
+  let brokenId = "";
+  let throws = false;
+  const realFetch = globalThis.fetch;
+  globalThis.fetch = (async (input: any) => {
+    const u = String(input);
+    if (u.includes("stations.json")) return new Response(JSON.stringify(list));
+    if (throws && u.includes(brokenId)) throw new Error("timeout");
+    if (brokenId && u.includes(brokenId)) return new Response("down", { status: 503 });
+    if (u.includes("/harcon.json")) return new Response(JSON.stringify(harcon));
+    return new Response(JSON.stringify(withDatums.some((id) => u.includes(id)) ? datums : { datums: null }));
+  }) as typeof fetch;
+  try {
+    const next = await (await worker.fetch(new Request("https://x/tide?gh=9q8zh"), env)).json();
+    assert.equal(next.station.id, "beside");
+    assert.ok(next.station.meanLevel > 0);
+    // The neighbour does not answer: the first station is served all the same.
+    store = new Map();
+    brokenId = "beside";
+    const alone = await worker.fetch(new Request("https://x/tide?gh=9q8zh"), env);
+    assert.equal(alone.status, 200);
+    assert.equal((await alone.json()).station.id, "9414290");
+    store = new Map();
+    throws = true;
+    const slow = await worker.fetch(new Request("https://x/tide?gh=9q8zh"), env);
+    assert.equal(slow.status, 200);
+    assert.equal((await slow.json()).station.id, "9414290");
+    throws = false;
+    // Complete, but in another bay: its times would be wrong here.
+    store = new Map();
+    brokenId = "";
+    list = stationList;
+    withDatums = ["9414750"];
+    const only = await (await worker.fetch(new Request("https://x/tide?gh=9q8zh"), env)).json();
+    assert.equal(only.station.id, "9414290", "the nearest, for its times");
+    assert.equal(only.status, "ok");
   } finally {
     globalThis.fetch = realFetch;
   }
