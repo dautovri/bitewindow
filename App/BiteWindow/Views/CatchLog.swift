@@ -40,6 +40,29 @@ struct CatchDetail: Codable, Identifiable, Equatable {
     }
 }
 
+/// Numbers as the angler types them, in the digits of any keyboard.
+enum TypedNumber {
+    /// The text with plain digits, "." as the decimal mark and "-" as the minus: Arabic, Persian
+    /// or Hindi digits and their decimal mark come from the keyboard and from formatted numbers.
+    static func ascii(_ text: String) -> String {
+        String(text.compactMap { character -> Character? in
+            switch character {
+            case ",", "\u{066B}": return "."
+            case "\u{2212}": return "-"
+            // Direction marks around numbers in right-to-left languages.
+            case "\u{200E}", "\u{200F}", "\u{061C}": return nil
+            default:
+                guard let digit = character.wholeNumberValue, (0...9).contains(digit) else { return character }
+                return Character(String(digit))
+            }
+        })
+    }
+
+    static func value(_ text: String) -> Double? {
+        Double(ascii(text).trimmingCharacters(in: .whitespaces)).flatMap { $0.isFinite ? $0 : nil }
+    }
+}
+
 /// Lengths and weights as the angler measures them: inches and pounds in the US.
 enum CatchUnits {
     static var isUS: Bool { Locale.current.measurementSystem == .us }
@@ -60,16 +83,24 @@ enum CatchUnits {
 
     /// A typed number in the shown unit, stored in the metric one. Comma and dot both count.
     static func parse(_ text: String, from unit: Dimension, to base: Dimension, range: ClosedRange<Double>) -> Double? {
-        let trimmed = text.trimmingCharacters(in: .whitespaces).replacingOccurrences(of: ",", with: ".")
-        guard let value = Double(trimmed), value > 0 else { return nil }
+        guard let value = TypedNumber.value(text), value > 0 else { return nil }
         let stored = Measurement(value: value, unit: unit).converted(to: base).value
         return range.contains(stored) ? stored : nil
     }
 
-    static func field(_ value: Double?, base: Dimension, shown: Dimension) -> String {
+    /// `decimals`: as many as the size is shown with elsewhere.
+    static func field(_ value: Double?, base: Dimension, shown: Dimension, decimals: Int) -> String {
         guard let value else { return "" }
         return Measurement(value: value, unit: base).converted(to: shown).value
-            .formatted(.number.precision(.fractionLength(0...1)).grouping(.never))
+            .formatted(.number.precision(.fractionLength(0...decimals)).grouping(.never))
+    }
+
+    /// What an edited field stores. The field shows a rounded value, so while its text is
+    /// unchanged the stored one stays exactly as it is.
+    static func edited(_ text: String, stored: Double?, from unit: Dimension, to base: Dimension, decimals: Int,
+                       range: ClosedRange<Double>) -> Double? {
+        if stored != nil, text == field(stored, base: base, shown: unit, decimals: decimals) { return stored }
+        return parse(text, from: unit, to: base, range: range)
     }
 }
 
@@ -347,6 +378,10 @@ struct CatchEditor: View {
     @State private var newPhoto: UIImage?
     @State private var removesPhoto = false
     @State private var pickerItem: PhotosPickerItem?
+    /// The picked photo is still on its way, from iCloud perhaps.
+    @State private var isLoadingPhoto = false
+    /// Why a photo could not be loaded or saved, in the system's words.
+    @State private var photoError: String?
     @State private var showCamera = false
     @State private var confirmsDelete = false
     @FocusState private var focused: Bool
@@ -398,7 +433,7 @@ struct CatchEditor: View {
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) { Button("Cancel") { dismiss() } }
-                ToolbarItem(placement: .confirmationAction) { Button("Save") { save() }.fontWeight(.semibold) }
+                ToolbarItem(placement: .confirmationAction) { Button("Save") { save() }.fontWeight(.semibold).disabled(isLoadingPhoto) }
             }
             .confirmationDialog("Remove the photo and notes of this fish?", isPresented: $confirmsDelete, titleVisibility: .visible) {
                 Button("Remove details", role: .destructive) {
@@ -412,16 +447,32 @@ struct CatchEditor: View {
         }
         .onAppear(perform: load)
         .onChange(of: pickerItem) {
-            guard let pickerItem else { return }
+            guard let item = pickerItem else {
+                isLoadingPhoto = false
+                return
+            }
+            isLoadingPhoto = true
             Task {
-                if let data = try? await pickerItem.loadTransferable(type: Data.self), let image = UIImage(data: data) {
+                let image = (try? await item.loadTransferable(type: Data.self)).flatMap { UIImage(data: $0) }
+                // Another photo was chosen or taken meanwhile, or this one was called off.
+                guard pickerItem == item else { return }
+                isLoadingPhoto = false
+                if let image {
                     newPhoto = image
                     removesPhoto = false
+                } else {
+                    // So that choosing the same photo again is a change.
+                    pickerItem = nil
+                    photoError = CocoaError(.fileReadUnknown).localizedDescription
                 }
             }
         }
+        .alert(Text(verbatim: photoError ?? ""), isPresented: Binding(get: { photoError != nil }, set: { if !$0 { photoError = nil } })) {
+            Button("OK", role: .cancel) {}
+        }
         .fullScreenCover(isPresented: $showCamera) {
             CameraPicker { image in
+                pickerItem = nil
                 newPhoto = image
                 removesPhoto = false
             }
@@ -450,6 +501,13 @@ struct CatchEditor: View {
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
                     .background(Theme.well)
                 }
+                if isLoadingPhoto {
+                    ProgressView()
+                        .controlSize(.large)
+                        .padding(14)
+                        .background(.regularMaterial, in: .circle)
+                        .accessibilityLabel(Text("Loading…"))
+                }
             }
             .frame(maxWidth: .infinity)
             .frame(height: hasPhoto ? 260 : 130)
@@ -466,8 +524,13 @@ struct CatchEditor: View {
                 PhotosPicker(selection: $pickerItem, matching: .images) {
                     Label("Choose photo", systemImage: "photo.on.rectangle").frame(maxWidth: .infinity)
                 }
-                if hasPhoto {
+                if hasPhoto || isLoadingPhoto {
                     Button(role: .destructive) {
+                        // While one loads, this calls it off and nothing else.
+                        if isLoadingPhoto {
+                            pickerItem = nil
+                            return
+                        }
                         newPhoto = nil
                         pickerItem = nil
                         removesPhoto = true
@@ -613,8 +676,8 @@ struct CatchEditor: View {
         if let existing {
             id = existing.id
             species = existing.species.flatMap(Species.init(rawValue:))
-            lengthText = CatchUnits.field(existing.lengthCm, base: UnitLength.centimeters, shown: CatchUnits.lengthUnit)
-            weightText = CatchUnits.field(existing.weightKg, base: UnitMass.kilograms, shown: CatchUnits.weightUnit)
+            lengthText = CatchUnits.field(existing.lengthCm, base: UnitLength.centimeters, shown: CatchUnits.lengthUnit, decimals: 1)
+            weightText = CatchUnits.field(existing.weightKg, base: UnitMass.kilograms, shown: CatchUnits.weightUnit, decimals: 2)
             bait = existing.bait
             note = existing.note
             released = existing.released ?? false
@@ -630,15 +693,24 @@ struct CatchEditor: View {
     private func save() {
         var detail = existing ?? CatchDetail(id: id, time: trip.nextDetailTime)
         detail.species = species?.rawValue
-        detail.lengthCm = CatchUnits.parse(lengthText, from: CatchUnits.lengthUnit, to: UnitLength.centimeters, range: 1...500)
-        detail.weightKg = CatchUnits.parse(weightText, from: CatchUnits.weightUnit, to: UnitMass.kilograms, range: 0.005...1000)
+        detail.lengthCm = CatchUnits.edited(lengthText, stored: detail.lengthCm, from: CatchUnits.lengthUnit, to: UnitLength.centimeters,
+                                            decimals: 1, range: 1...500)
+        detail.weightKg = CatchUnits.edited(weightText, stored: detail.weightKg, from: CatchUnits.weightUnit, to: UnitMass.kilograms,
+                                            decimals: 2, range: 0.005...1000)
         detail.bait = bait.trimmingCharacters(in: .whitespacesAndNewlines)
         detail.note = note.trimmingCharacters(in: .whitespacesAndNewlines)
         detail.released = released ? true : nil
         detail.latitude = place?.latitude
         detail.longitude = place?.longitude
         if let newPhoto {
-            detail.hasPhoto = CatchPhotos.save(newPhoto, for: detail.id)
+            // The earlier photo is still there after a failed write: show it again and say so.
+            guard CatchPhotos.save(newPhoto, for: detail.id) else {
+                self.newPhoto = nil
+                pickerItem = nil
+                photoError = CocoaError(.fileWriteUnknown).localizedDescription
+                return
+            }
+            detail.hasPhoto = true
             detail.photoVersion = (detail.photoVersion ?? 0) + 1
         } else if removesPhoto {
             CatchPhotos.remove(detail.id)

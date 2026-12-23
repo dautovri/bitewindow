@@ -12,6 +12,9 @@ struct SpotEditor: View {
     @State private var waterReading: Spot.WaterReading?
     /// What is typed in the water temperature field (see `storeWaterTemperature`).
     @State private var waterText = ""
+    @FocusState private var editsWater: Bool
+    /// The reading before this edit, which a number out of range goes back to.
+    @State private var earlierWaterTempC: Double?
 
     /// The side of the water the angler stands on, as the bearing from open water to that bank.
     private static let banks: [(degrees: Double, name: LocalizedStringKey)] = [
@@ -24,18 +27,18 @@ struct SpotEditor: View {
 
     /// The measured water temperature as the angler types it, in that unit. Kept as text
     /// while typing ("68." must not lose its dot); every valid state is stored in °C at once,
-    /// and an empty field goes back to the estimate. Comma and dot both count as the decimal mark.
+    /// an empty field goes back to the estimate, and anything else to the reading before the edit
+    /// ("45" °C must not leave the "4" typed on the way). Comma and dot both count as the decimal mark.
     private func storeWaterTemperature(_ text: String) {
         // The shown value is rounded; storing it unchanged would drift the reading.
-        guard text != waterTemperatureString() else { return }
-        let trimmed = text.trimmingCharacters(in: .whitespaces).replacingOccurrences(of: ",", with: ".")
-        if trimmed.isEmpty {
+        guard !spot.isGone, text != waterTemperatureString() else { return }
+        if text.trimmingCharacters(in: .whitespaces).isEmpty {
             spot.waterTempC = nil
-        } else if let value = Double(trimmed) {
-            let celsius = Measurement(value: value, unit: temperatureUnit).converted(to: .celsius).value
-            // Liquid water an angler can fish in.
-            if (-3...40).contains(celsius) { spot.waterTempC = celsius }
+            return
         }
+        let celsius = TypedNumber.value(text).map { Measurement(value: $0, unit: temperatureUnit).converted(to: .celsius).value }
+        // Liquid water an angler can fish in.
+        spot.waterTempC = celsius.flatMap { (-3...40).contains($0) ? $0 : nil } ?? earlierWaterTempC
     }
 
     private func waterTemperatureString() -> String {
@@ -110,6 +113,7 @@ struct SpotEditor: View {
                         Text("Water temperature")
                     }
                     .keyboardType(.decimalPad)
+                    .focused($editsWater)
                     .multilineTextAlignment(.trailing)
                     .foregroundStyle(Theme.accent)
                     .frame(maxWidth: 80)
@@ -140,6 +144,11 @@ struct SpotEditor: View {
             waterReading = spot.waterReading
         }
         .onChange(of: spot.waterTempC) { waterReading = spot.waterReading }
+        .onChange(of: editsWater) {
+            guard !spot.isGone else { return }
+            // Done: the field shows what is stored, not a number that was refused.
+            if editsWater { earlierWaterTempC = spot.waterTempC } else { waterText = waterTemperatureString() }
+        }
         .onChange(of: waterText) { storeWaterTemperature(waterText) }
         .onAppear { waterText = waterTemperatureString() }
     }

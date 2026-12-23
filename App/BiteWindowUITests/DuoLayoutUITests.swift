@@ -10,8 +10,8 @@ final class DuoLayoutUITests: XCTestCase {
         continueAfterFailure = false
         app = XCUIApplication()
         // Debug-only switches: an empty store filled with the three sample spots, no welcome
-        // screen, Pro (so every card is drawn).
-        app.launchArguments += ["-BCFreshStore", "YES", "-BCSeedSpots", "YES", "-BCSkipWelcome", "YES", "-BCPro", "YES",
+        // screen, Pro (so every card is drawn), the Spots tab.
+        app.launchArguments += ["-BCFreshStore", "YES", "-BCSeedSpots", "YES", "-BCSkipWelcome", "YES", "-BCPro", "YES", "-BCTab", "1",
                                 "-AppleLanguages", "(en)", "-AppleLocale", "en_US"]
         app.launch()
         // Back to how the device started, also after a failed assertion (which skips `defer`).
@@ -205,13 +205,14 @@ final class DuoLayoutUITests: XCTestCase {
         openTab("Map")
         XCTAssertTrue(app.textFields["Search lakes, rivers, bays"].waitForExistence(timeout: 30))
         keepScreenshot("map")
-        openTab("Log")
+        openTab("Journal")
         XCTAssertTrue(app.staticTexts["History"].waitForExistence(timeout: 30))
         keepScreenshot("log")
         openTab("Settings")
         XCTAssertTrue(app.switches["Bite alerts"].waitForExistence(timeout: 30))
         keepScreenshot("settings")
-        openTab("Forecast")
+        app.buttons["Done"].tap()
+        openTab("Spots")
         XCTAssertTrue(card("Lake Minnetonka").waitForExistence(timeout: 30))
     }
 

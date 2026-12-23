@@ -370,6 +370,11 @@ final class ForecastService {
         return Self.savedTide(Self.cacheFile("tide-\(gh)"))?.station
     }
 
+    /// Whether the server ever answered for this place, with a station or with "none near".
+    func hasTideAnswer(latitude: Double, longitude: Double) -> Bool {
+        Self.savedTide(Self.cacheFile("tide-\(Geohash.encode(latitude: latitude, longitude: longitude, precision: 5))")) != nil
+    }
+
     private static func savedTide(_ file: URL) -> TidePayload? {
         (try? Data(contentsOf: file)).flatMap { try? JSONDecoder().decode(TidePayload.self, from: $0) }
     }

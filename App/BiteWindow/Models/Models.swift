@@ -19,6 +19,11 @@ enum BiteMigrationPlan: SchemaMigrationPlan {
     static var stages: [MigrationStage] { [] }
 }
 
+extension PersistentModel {
+    /// Deleted, perhaps while a download was awaited: its properties must not be read or written.
+    var isGone: Bool { modelContext == nil || isDeleted }
+}
+
 @Model
 final class Spot {
     var id: UUID = UUID()
@@ -110,6 +115,12 @@ final class Spot {
 
     var isSalt: Bool { water.isSalt }
 
+    /// Changes with everything the angler can set that moves the score or its days, so what
+    /// shows a score is worked out again.
+    var scoreKey: String {
+        "\(id)|\(waterRaw)|\(speciesRaw)|\(waterTempC ?? -999)|\(bankBearingDeg ?? -1)|\(timeZoneID ?? "")"
+    }
+
     /// Times at a spot are shown in the spot's zone, not the phone's: a window at a lake two
     /// zones away is planned on that lake's clock. The phone's zone until the lookup answers.
     var timeZone: TimeZone {
@@ -195,10 +206,16 @@ final class Trip {
         catchCount += 1
     }
 
-    /// Takes back the last fish.
+    /// Takes back the last fish, with its photo and notes when it had any.
     func removeLastCatch() {
         guard catchCount > 0 else { return }
-        if let times = catchTimes, times.count == catchCount { catchTimes = Array(times.dropLast()) }
+        if let times = catchTimes, times.count == catchCount {
+            catchTimes = Array(times.dropLast())
+            // A fish noted on a running trip is counted at the time of its details.
+            if let last = times.last, let detail = catchDetails.last(where: { abs($0.time.timeIntervalSince(last)) < 0.001 }) {
+                removeCatchDetail(detail)
+            }
+        }
         catchCount -= 1
     }
 

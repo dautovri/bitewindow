@@ -156,8 +156,8 @@ struct ScoreTile: View {
 struct BiteCurveChart: View {
     let points: [ScorePoint]
     let window: BiteWindow?
-    var sunrise: Date? = nil
-    var sunset: Date? = nil
+    /// The dark stretches, shaded (see `Daylight`).
+    var nights: [ClosedRange<Date>] = []
     var domain: ClosedRange<Date>? = nil
     var timeZone: TimeZone = .current
     /// Off when a tide chart sits right under it on the same clock: the hours show once, below.
@@ -185,12 +185,9 @@ struct BiteCurveChart: View {
         Chart {
             if let span {
                 // Before sunrise and after sunset, so dawn and dusk peaks read at a glance.
-                if let sunrise, sunrise > span.lowerBound {
-                    RectangleMark(xStart: .value("Night start", span.lowerBound), xEnd: .value("Sunrise", min(sunrise, span.upperBound)))
-                        .foregroundStyle(night)
-                }
-                if let sunset, sunset < span.upperBound {
-                    RectangleMark(xStart: .value("Sunset", max(sunset, span.lowerBound)), xEnd: .value("Night end", span.upperBound))
+                ForEach(nights.filter { $0.overlaps(span) }, id: \.lowerBound) { dark in
+                    RectangleMark(xStart: .value("Night start", max(dark.lowerBound, span.lowerBound)),
+                                  xEnd: .value("Night end", min(dark.upperBound, span.upperBound)))
                         .foregroundStyle(night)
                 }
             }

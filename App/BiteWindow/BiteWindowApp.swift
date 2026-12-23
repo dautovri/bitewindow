@@ -1,5 +1,6 @@
 import BackgroundTasks
 import BiteCore
+import SQLite3
 import SwiftData
 import SwiftUI
 import os
@@ -14,6 +15,7 @@ struct BiteWindowApp: App {
     @UIApplicationDelegateAdaptor private var appDelegate: AppDelegate
     @State private var entitlements = EntitlementManager(listens: !BiteWindowApp.isHostingTests)
     @State private var sampler = PressureSampler()
+    @State private var storeIsOpen = OfflineStore.isOpen
 
     init() {
         // Before anything that leaves a trace of an install in use.
@@ -23,7 +25,13 @@ struct BiteWindowApp: App {
     var body: some Scene {
         WindowGroup {
             Group {
-                if Self.isHostingTests { Color.clear } else { RootView() }
+                if Self.isHostingTests {
+                    Color.clear
+                } else if storeIsOpen {
+                    RootView()
+                } else {
+                    StoreUnavailableView { storeIsOpen = OfflineStore.isOpen }
+                }
             }
                 .environment(entitlements)
                 .environment(sampler)
@@ -85,31 +93,64 @@ enum OfflineStore {
     /// Must match `BGTaskSchedulerPermittedIdentifiers` in project.yml.
     static let refreshTaskID = "com.dautovri.bitecurve.refresh"
 
-    /// Opens the store through `BiteMigrationPlan`. If it still cannot be opened (a failed
-    /// migration, a damaged file), the old files are moved aside, not deleted, and a fresh store
-    /// is opened, so the app starts instead of crashing on every launch. A later version can
-    /// read the moved files back.
-    static let container: ModelContainer = {
-        let schema = Schema(versionedSchema: BiteSchemaV1.self)
-        let configuration = ModelConfiguration(schema: schema)
-        func open() throws -> ModelContainer {
-            try ModelContainer(for: schema, migrationPlan: BiteMigrationPlan.self, configurations: configuration)
+    private static let storeLock = NSLock()
+    nonisolated(unsafe) private static var opened: ModelContainer?
+
+    /// The angler's spots and trips. While the store cannot be opened (`isOpen` is false) this is
+    /// an empty one in memory, so background work finds nothing instead of crashing.
+    static var container: ModelContainer { openIfNeeded() ?? placeholder }
+
+    /// Whether the store is open; tries again when it was not.
+    static var isOpen: Bool { openIfNeeded() != nil }
+
+    private static func openIfNeeded() -> ModelContainer? {
+        storeLock.withLock {
+            if opened == nil { opened = open(ModelConfiguration(schema: Schema(versionedSchema: BiteSchemaV1.self))) }
+            return opened
         }
+    }
+
+    private static let placeholder: ModelContainer = {
+        let schema = Schema(versionedSchema: BiteSchemaV1.self)
         do {
-            return try open()
+            return try ModelContainer(for: schema, configurations: ModelConfiguration(schema: schema, isStoredInMemoryOnly: true))
         } catch {
-            let log = Logger(subsystem: "com.dautovri.bitecurve", category: "store")
-            log.error("store could not be opened, moving it aside: \(error.localizedDescription, privacy: .public)")
-            moveStoreAside(configuration.url)
-            if let container = try? open() { return container }
-            // Last resort: a store in memory. Nothing is saved, but the app runs.
-            do {
-                return try ModelContainer(for: schema, configurations: ModelConfiguration(schema: schema, isStoredInMemoryOnly: true))
-            } catch {
-                fatalError("Cannot open even an in-memory store: \(error)")
-            }
+            fatalError("Cannot open even an in-memory store: \(error)")
         }
     }()
+
+    /// Opens the store through `BiteMigrationPlan`. A damaged file is moved aside, not deleted,
+    /// and a fresh store is opened. After any other error (the phone not unlocked yet, no space, a
+    /// failed migration) the file is left alone and this returns nil: the log is still in it.
+    static func open(_ configuration: ModelConfiguration) -> ModelContainer? {
+        func attempt() throws -> ModelContainer {
+            try ModelContainer(for: Schema(versionedSchema: BiteSchemaV1.self), migrationPlan: BiteMigrationPlan.self,
+                               configurations: configuration)
+        }
+        do {
+            return try attempt()
+        } catch {
+            let damaged = isDamaged(configuration.url)
+            Logger(subsystem: "com.dautovri.bitecurve", category: "store")
+                .error("store could not be opened, damaged: \(damaged): \(error.localizedDescription, privacy: .public)")
+            guard damaged else { return nil }
+            moveStoreAside(configuration.url)
+            return try? attempt()
+        }
+    }
+
+    /// True only when SQLite itself says that the file is not a database or is corrupt.
+    static func isDamaged(_ url: URL) -> Bool {
+        var database: OpaquePointer?
+        defer { sqlite3_close(database) }
+        guard sqlite3_open_v2(url.path, &database, SQLITE_OPEN_READONLY, nil) == SQLITE_OK else { return false }
+        var statement: OpaquePointer?
+        defer { sqlite3_finalize(statement) }
+        var code = sqlite3_prepare_v2(database, "PRAGMA quick_check(1)", -1, &statement, nil)
+        if code == SQLITE_OK { code = sqlite3_step(statement) }
+        if code == SQLITE_ROW { return sqlite3_column_text(statement, 0).map { String(cString: $0) } != "ok" }
+        return code & 0xff == SQLITE_CORRUPT || code & 0xff == SQLITE_NOTADB
+    }
 
     /// Renames the store and its journal files to `<name>.unreadable-<time>`.
     private static func moveStoreAside(_ url: URL) {
@@ -145,6 +186,33 @@ enum OfflineStore {
         let request = BGAppRefreshTaskRequest(identifier: refreshTaskID)
         request.earliestBeginDate = Date().addingTimeInterval(6 * 3600)
         try? BGTaskScheduler.shared.submit(request)
+    }
+}
+
+/// In place of the app while the spots and trips on the phone cannot be read, instead of an empty
+/// log that looks as if they were gone. The text is the system's own.
+private struct StoreUnavailableView: View {
+    let retry: () -> Void
+    @Environment(\.scenePhase) private var scenePhase
+
+    var body: some View {
+        ContentUnavailableView {
+            Label {
+                Text(verbatim: CocoaError(.fileReadUnknown).localizedDescription)
+            } icon: {
+                Image(systemName: "exclamationmark.triangle")
+            }
+        } actions: {
+            Button("Try Again", action: retry)
+                .buttonStyle(.borderedProminent)
+                .foregroundStyle(BiteScale.onSolid)
+                .tint(Theme.accent)
+        }
+        .background(Theme.background.ignoresSafeArea())
+        // A launch before the phone was first unlocked can read the store by now.
+        .onChange(of: scenePhase, initial: true) { _, phase in
+            if phase == .active { retry() }
+        }
     }
 }
 
@@ -206,6 +274,7 @@ struct RootView: View {
         .sheet(isPresented: $router.showSettings) { SettingsView() }
         .sheet(item: $router.guide) { FishGuideView(request: $0) }
         .tint(Theme.accent)
+        .modifier(SpotUpdates())
         .environment(router)
         // The medium widget's Apple Weather mark links the legal page; a widget link always
         // opens the app first, which hands this one on to the browser.
@@ -324,6 +393,21 @@ struct RootView: View {
     private func pruneSamples() {
         let cutoff = Date().addingTimeInterval(-Barometry.sampleRetention)
         try? modelContext.delete(model: PressureSample.self, where: #Predicate { $0.time < cutoff })
+    }
+}
+
+/// A spot added, removed or changed on any tab: the widgets and alerts follow.
+private struct SpotUpdates: ViewModifier {
+    @Query(sort: \Spot.createdAt) private var spots: [Spot]
+
+    func body(content: Content) -> some View {
+        content
+            .task(id: spots.map { "\($0.name)|\($0.scoreKey)" }.joined()) {
+                try? await Task.sleep(for: .seconds(4))
+                guard !Task.isCancelled else { return }
+                await WidgetSnapshotWriter.update()
+                await BiteAlerts.reschedule()
+            }
     }
 }
 

@@ -71,6 +71,8 @@ enum BiteAlerts {
     }
 
     private static func run(now: Date) async {
+        // Spots that cannot be read right now are not gone: their alerts stay.
+        guard OfflineStore.isOpen else { return }
         let center = UNUserNotificationCenter.current()
         let spots = (try? OfflineStore.container.mainContext.fetch(FetchDescriptor<Spot>())) ?? []
         let busy = Set(spots.filter { $0.activeTrip != nil }.map(\.id))
@@ -78,13 +80,12 @@ enum BiteAlerts {
         // An "after" notification whose window was already alerted stays as it is: once the
         // window has begun, today's forecast no longer offers it, so it could not be planned again.
         // Dropped only when that spot now has a running trip or no longer exists.
+        // An alert due in the next five minutes stays too: `plan` starts after those.
         var kept: Set<String> = []
-        for request in await center.pendingNotificationRequests() where request.identifier.hasPrefix(prefix + "after.") {
-            let info = request.content.userInfo
-            guard let start = info["start"] as? Double,
-                  let spot = (info["spotID"] as? String).flatMap(UUID.init(uuidString:)), existing.contains(spot), !busy.contains(spot),
-                  start - 3600 <= now.timeIntervalSince1970 + 300 else { continue }
-            kept.insert(request.identifier)
+        for request in await center.pendingNotificationRequests() where request.identifier.hasPrefix(prefix) {
+            if keeps(String(request.identifier.dropFirst(prefix.count)), info: request.content.userInfo, now: now, spots: existing, busySpots: busy) {
+                kept.insert(request.identifier)
+            }
         }
         let ours = await center.pendingNotificationRequests().map(\.identifier).filter { $0.hasPrefix(prefix) && !kept.contains($0) }
         center.removePendingNotificationRequests(withIdentifiers: ours)
@@ -99,17 +100,17 @@ enum BiteAlerts {
         let plan = plan(inputs: inputs, days: days, threshold: threshold, now: now, busySpots: busy,
                         keptAfterIDs: Set(kept.map { String($0.dropFirst(prefix.count)) }))
         Logger(subsystem: "com.dautovri.bitecurve", category: "alerts")
-            .info("scheduling \(min(plan.count, maxPending)) bite alerts, first: \(plan.first.map { "\($0.fireDate.formatted(.iso8601)) \($0.title) | \($0.body)" } ?? "-", privacy: .public)")
+            .info("scheduling \(min(plan.count, maxPending)) bite alerts, first: \(plan.first.map { "\($0.fireDate.formatted(.iso8601)) \($0.title) | \($0.body)" } ?? "-", privacy: .private)")
         for alert in plan.prefix(max(0, maxPending - kept.count)) {
             let content = UNMutableNotificationContent()
             content.title = alert.title
             content.body = alert.body
             content.sound = .default
+            content.userInfo = ["spotID": alert.spotID.uuidString, "fire": alert.fireDate.timeIntervalSince1970]
             if let window = alert.window {
                 content.categoryIdentifier = afterCategory
-                content.userInfo = ["spotID": window.spotID.uuidString,
-                                    "start": window.start.timeIntervalSince1970,
-                                    "end": window.end.timeIntervalSince1970]
+                content.userInfo["start"] = window.start.timeIntervalSince1970
+                content.userInfo["end"] = window.end.timeIntervalSince1970
             }
             let trigger = UNTimeIntervalNotificationTrigger(timeInterval: max(1, alert.fireDate.timeIntervalSince(Date())), repeats: false)
             try? await center.add(UNNotificationRequest(identifier: prefix + alert.id, content: content, trigger: trigger))
@@ -125,10 +126,24 @@ enum BiteAlerts {
         }
 
         let id: String
+        /// The spot the alert names.
+        let spotID: UUID
         let fireDate: Date
         let title: String
         let body: String
         var window: Window? = nil
+    }
+
+    /// Whether a pending alert stays as it is when the others are laid out again. `id` is the
+    /// alert's own, `info` what was stored with it. Pure, so it can be tested.
+    nonisolated static func keeps(_ id: String, info: [AnyHashable: Any], now: Date, spots: Set<UUID>, busySpots: Set<UUID>) -> Bool {
+        guard let spot = (info["spotID"] as? String).flatMap(UUID.init(uuidString:)), spots.contains(spot) else { return false }
+        let soon = now.timeIntervalSince1970 + 300
+        if id.hasPrefix("after.") {
+            guard let start = info["start"] as? Double else { return false }
+            return !busySpots.contains(spot) && start - 3600 <= soon
+        }
+        return (info["fire"] as? Double).map { $0 <= soon } ?? false
     }
 
     /// The alerts for these forecasts, soonest first. Pure, so it can be tested.
@@ -150,6 +165,7 @@ enum BiteAlerts {
                 let alerted = soon > now.addingTimeInterval(300)
                 if alerted {
                     alerts.append(Alert(id: "soon.\(input.id.uuidString).\(Int(day.date.timeIntervalSince1970))",
+                                        spotID: input.id,
                                         fireDate: soon,
                                         title: input.name,
                                         body: String(localized: "Best window starts in an hour: \(range), bite index \(index).")))
@@ -160,7 +176,7 @@ enum BiteAlerts {
                 let afterID = "after.\(input.id.uuidString).\(Int(day.date.timeIntervalSince1970))"
                 let after = window.end.addingTimeInterval(900)
                 if alerted, !busySpots.contains(input.id), !keptAfterIDs.contains(afterID), after > now.addingTimeInterval(300) {
-                    alerts.append(Alert(id: afterID, fireDate: after, title: input.name,
+                    alerts.append(Alert(id: afterID, spotID: input.id, fireDate: after, title: input.name,
                                         body: String(localized: "How did \(range) go?"),
                                         window: .init(spotID: input.id, start: window.start, end: window.end)))
                 }
@@ -177,6 +193,7 @@ enum BiteAlerts {
             let index = Int(best.window.meanIndex.rounded())
             let range = "\(best.window.start.clock(in: best.input.timeZone)) – \(best.window.end.clock(in: best.input.timeZone))"
             alerts.append(Alert(id: "eve.\(Int(eve.timeIntervalSince1970))",
+                                spotID: best.input.id,
                                 fireDate: eve,
                                 title: String(localized: "Tomorrow looks good for fishing"),
                                 body: String(localized: "\(best.input.name): bite index \(index), best \(range).")))
@@ -203,13 +220,25 @@ final class NotificationHandler: NSObject, UNUserNotificationCenterDelegate {
                                                                  actions: [none, one, more], intentIdentifiers: [])])
     }
 
+    // The completion-handler forms, not the `async` ones: those call UIKit's handler off the main
+    // thread, where it can stop the app ("Call must be made on main thread").
+
     /// Alerts show while the app is open too.
-    func userNotificationCenter(_ center: UNUserNotificationCenter, willPresent notification: UNNotification) async
-        -> UNNotificationPresentationOptions {
-        [.banner, .list, .sound]
+    func userNotificationCenter(_ center: UNUserNotificationCenter, willPresent notification: UNNotification,
+                                withCompletionHandler completionHandler: @escaping (UNNotificationPresentationOptions) -> Void) {
+        completionHandler([.banner, .list, .sound])
     }
 
-    func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse) async {
+    func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse,
+                                withCompletionHandler completionHandler: @escaping () -> Void) {
+        Task { @MainActor in
+            await Self.log(response)
+            completionHandler()
+        }
+    }
+
+    @MainActor
+    private static func log(_ response: UNNotificationResponse) async {
         let info = response.notification.request.content.userInfo
         guard response.notification.request.content.categoryIdentifier == BiteAlerts.afterCategory,
               let id = (info["spotID"] as? String).flatMap(UUID.init(uuidString:)),
@@ -218,15 +247,17 @@ final class NotificationHandler: NSObject, UNUserNotificationCenterDelegate {
         switch response.actionIdentifier {
         case BiteAlerts.actionNoFish: catches = 0
         case BiteAlerts.actionOneFish: catches = 1
-        case BiteAlerts.actionMoreFish:
-            // The first number typed, 2 to 500; 2 when there is none.
-            let text = (response as? UNTextInputNotificationResponse)?.userText ?? ""
-            let digits = text.drop { !$0.isASCII || !$0.isNumber }.prefix { $0.isASCII && $0.isNumber }
-            catches = min(max(Int(digits) ?? 2, 2), 500)
+        case BiteAlerts.actionMoreFish: catches = fishCount(in: (response as? UNTextInputNotificationResponse)?.userText ?? "")
         default: return
         }
         let trip = await TripRecorder.logWindow(spotID: id, start: Date(timeIntervalSince1970: start),
                                                 end: Date(timeIntervalSince1970: end), catches: catches)
-        if trip != nil { await UsageCounts.record(.tripLogged) }
+        if trip != nil { UsageCounts.record(.tripLogged) }
+    }
+
+    /// The first number typed, 2 to 500; 2 when there is none.
+    static func fishCount(in text: String) -> Int {
+        let digits = TypedNumber.ascii(text).drop { !$0.isASCII || !$0.isNumber }.prefix { $0.isASCII && $0.isNumber }
+        return min(max(Int(digits) ?? 2, 2), 500)
     }
 }

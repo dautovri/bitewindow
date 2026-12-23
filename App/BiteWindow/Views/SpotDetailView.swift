@@ -25,6 +25,9 @@ final class SpotDetailState {
     /// On screen at once when the screen is rebuilt, so the scroll position finds its card.
     var forecast: Forecast?
     var tide: TideStation?
+    /// What is known without a station: still asking, none near the spot, or no answer (offline).
+    enum TideLookup { case asking, noStation, noAnswer }
+    var tideLookup = TideLookup.asking
     /// The day the screen explains; nil means today.
     var selectedDay: Date?
     /// The card at the top of the screen.
@@ -93,7 +96,7 @@ struct SpotDetailView: View {
             .map { DaySummary(id: $0.date, window: $0.window, points: $0.points) }
         if !entitlements.isPro {
             for offset in Self.freeDays..<Self.horizonDays {
-                if let date = calendar.date(byAdding: .day, value: offset, to: today) {
+                if let date = calendar.midnight(daysAfter: today, offset) {
                     days.append(DaySummary(id: date, window: nil, points: [], isLocked: true))
                 }
             }
@@ -272,10 +275,18 @@ struct SpotDetailView: View {
             await ForecastService.shared.waterEstimate(latitude: spot.latitude, longitude: spot.longitude, isSalt: isSalt)
             guard !Task.isCancelled else { return }
             waterReading = spot.waterReading
+        }
+        // Apart from the water estimate, whose download can take the full timeout without signal;
+        // again after each forecast download, in case there was no answer before.
+        .task(id: "\(isSalt)|\(lastPrefetch)|\(ObjectIdentifier(state).hashValue)") {
             guard isSalt, state.tide == nil else { return }
-            let station = await ForecastService.shared.tideStation(latitude: spot.latitude, longitude: spot.longitude)
+            let (state, latitude, longitude) = (state, spot.latitude, spot.longitude)
+            // The saved station first, however old.
+            state.tide = ForecastService.shared.cachedTideStation(latitude: latitude, longitude: longitude)
+            let station = await ForecastService.shared.tideStation(latitude: latitude, longitude: longitude)
             guard !Task.isCancelled else { return }
             state.tide = station
+            state.tideLookup = ForecastService.shared.hasTideAnswer(latitude: latitude, longitude: longitude) ? .noStation : .noAnswer
         }
         .onChange(of: spot.waterTempC) { waterReading = spot.waterReading }
         .onAppear {
@@ -477,7 +488,7 @@ struct SpotDetailView: View {
     }
 
     private func dayEnd(_ day: DaySummary) -> Date {
-        spot.calendar.date(byAdding: .day, value: 1, to: day.id) ?? day.id.addingTimeInterval(86_400)
+        spot.calendar.midnight(daysAfter: day.id, 1) ?? day.id.addingTimeInterval(86_400)
     }
 
     /// The moment "now" on the day shown, nil on other days.
@@ -491,8 +502,8 @@ struct SpotDetailView: View {
         let end = dayEnd(day)
         let hours = (forecast?.hours ?? []).filter { $0.time >= day.id && $0.time < end }.sorted { $0.time < $1.time }
         if !hours.isEmpty {
-            HourlyCard(hours: hours, points: entitlements.isPro ? day.points : nil, sunrise: conditions.sunrise,
-                       sunset: conditions.sunset, timeZone: spot.timeZone, now: nowOn(day))
+            HourlyCard(hours: hours, points: entitlements.isPro ? day.points : nil, nights: conditions.nights,
+                       timeZone: spot.timeZone, now: nowOn(day))
         }
     }
 
@@ -503,14 +514,14 @@ struct SpotDetailView: View {
         let dayEnd = dayEnd(day)
         if entitlements.isPro {
             // A slow day shades no window: there is none worth planning around.
-            BiteCurveChart(points: day.points, window: shadedWindow(day), sunrise: conditions.sunrise, sunset: conditions.sunset,
+            BiteCurveChart(points: day.points, window: shadedWindow(day), nights: conditions.nights,
                            timeZone: spot.timeZone, tint: BiteScale.color(day.window?.meanIndex))
                 .frame(height: 190)
         } else {
             Button {
                 presentPaywall()
             } label: {
-                BiteCurveChart(points: [], window: shadedWindow(day), sunrise: conditions.sunrise, sunset: conditions.sunset,
+                BiteCurveChart(points: [], window: shadedWindow(day), nights: conditions.nights,
                                domain: day.id...dayEnd, timeZone: spot.timeZone)
                     .frame(height: 170)
                     .overlay {
@@ -535,14 +546,21 @@ struct SpotDetailView: View {
             if let tide {
                 TideCard(station: tide, dayStart: day.id, dayEnd: dayEnd(day), timeZone: spot.timeZone, now: nowOn(day),
                          showsCurve: entitlements.isPro) { presentPaywall() }
+            } else if state.tideLookup == .asking {
+                ProgressView()
+                    .accessibilityLabel(Text("Loading…"))
+                    .card()
             } else {
                 // Outside NOAA's US stations: say plainly that there is no tide data, so the
                 // moon-phase estimate in the score is not taken for one.
                 VStack(alignment: .leading, spacing: 10) {
                     Label("No tide data here — estimate from moon phase", systemImage: "moon.haze")
                         .font(.subheadline.weight(.semibold))
-                    Text("No tide station found near this spot. The score estimates tide strength from the moon phase: spring tides at new and full moon.")
-                        .foregroundStyle(.secondary)
+                    // Said only when the server answered so, not when it could not be reached.
+                    if state.tideLookup == .noStation {
+                        Text("No tide station found near this spot. The score estimates tide strength from the moon phase: spring tides at new and full moon.")
+                            .foregroundStyle(.secondary)
+                    }
                 }
                 .font(.subheadline)
                 .card()

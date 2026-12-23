@@ -26,6 +26,14 @@ struct SpotSummaryInput: Sendable {
     }
 }
 
+extension Calendar {
+    /// The start of the day `days` after `day`. Where the clocks change at midnight (Chile, Egypt)
+    /// a day can begin at 01:00: adding days alone would keep that 01:00 for every later day.
+    func midnight(daysAfter day: Date, _ days: Int) -> Date? {
+        date(byAdding: .day, value: days, to: day).map { startOfDay(for: $0) }
+    }
+}
+
 enum DayOutlooks {
     /// One scored day: its best window and the curve it came from.
     struct ScoredDay: Sendable {
@@ -42,13 +50,13 @@ enum DayOutlooks {
     static func days(context: SpotContext, hours: [HourConditions], calendar: Calendar, days: Int,
                      pressure: Terms.PressureSeries? = nil, now: Date = Date()) -> [ScoredDay] {
         let today = calendar.startOfDay(for: now)
-        guard days > 0, let end = calendar.date(byAdding: .day, value: days, to: today) else { return [] }
+        guard days > 0, let end = calendar.midnight(daysAfter: today, days) else { return [] }
         let points = Forecaster.curve(context: context, hours: hours, from: today, to: end,
                                       pressure: pressure, fillMissingWeather: true)
         let cutoff = now.addingTimeInterval(-900)
         let byDay = Dictionary(grouping: points.filter { $0.time < end }) { calendar.startOfDay(for: $0.time) }
         return (0..<days).compactMap { offset in
-            guard let day = calendar.date(byAdding: .day, value: offset, to: today) else { return nil }
+            guard let day = calendar.midnight(daysAfter: today, offset) else { return nil }
             let dayPoints = byDay[day] ?? []
             let window = Forecaster.bestWindow(in: dayPoints, notBefore: day == today ? cutoff : nil)
             return ScoredDay(date: day, window: window, points: dayPoints)
@@ -67,7 +75,8 @@ enum DayOutlooks {
     @MainActor
     static func inputs(for spots: [Spot]) async -> [SpotSummaryInput] {
         var out: [SpotSummaryInput] = []
-        for spot in spots {
+        // The caller may have waited since it fetched them, and one may be deleted by now.
+        for spot in spots where !spot.isGone {
             let hours = ForecastService.shared.cached(latitude: spot.latitude, longitude: spot.longitude)?.hours ?? []
             var context = spot.context
             if spot.isSalt {

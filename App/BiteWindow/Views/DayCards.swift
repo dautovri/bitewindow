@@ -10,16 +10,14 @@ struct HourlyCard: View {
     let hours: [HourConditions]
     /// The day's score points; nil hides the index row (free plan).
     let points: [ScorePoint]?
-    let sunrise: Date?
-    let sunset: Date?
+    let nights: [ClosedRange<Date>]
     let timeZone: TimeZone
     /// The hour to start at: the current hour today, the first hour on other days.
     let now: Date?
 
     private func isNight(_ time: Date) -> Bool {
-        if let sunrise, time < sunrise.addingTimeInterval(-1800) { return true }
-        if let sunset, time > sunset { return true }
-        return false
+        // An hour that is mostly after sunrise shows the day's sky.
+        nights.contains { $0.contains(time) && time < $0.upperBound.addingTimeInterval(-1800) }
     }
 
     private func skySymbol(_ hour: HourConditions) -> String {

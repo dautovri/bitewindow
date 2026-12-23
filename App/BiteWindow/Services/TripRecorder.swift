@@ -28,6 +28,11 @@ enum TripRecorder {
                 context?.tide = await ForecastService.shared.tideStation(latitude: c.latitude, longitude: c.longitude)
             }
             let points = await ForecastService.shared.tripPoints(context: context, from: start, to: finish)
+            // Deleted while the forecast was on its way: there is nothing left to file.
+            guard !trip.isGone else {
+                if keepsForecastRecords { await BiteAlerts.reschedule() }
+                return
+            }
             trip.expectedCatch = CatchModel.expectedCatch(points: points, from: start, to: finish)
             if keepsForecastRecords, let times = trip.completeCatchTimes,
                let record = Scorecard.record(points: points, from: start, to: finish, catchTimes: times) {
@@ -88,7 +93,7 @@ enum ReviewPrompt {
 
     /// True when `ended` earns the prompt now; stamps the gate so it is not asked again soon.
     static func isDue(after ended: Trip, now: Date = Date()) -> Bool {
-        guard !BiteWindowApp.isHostingTests, ended.catchCount >= 1,
+        guard !BiteWindowApp.isHostingTests, !ended.isGone, ended.catchCount >= 1,
               (0.25...CatchModel.maxTripHours).contains(ended.hours) else { return false }
         let context = OfflineStore.container.mainContext
         let trips = (try? context.fetch(FetchDescriptor<Trip>())) ?? []

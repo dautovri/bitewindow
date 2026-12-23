@@ -52,6 +52,8 @@ struct SpotMapView: View {
     /// The place last picked in the search, offered as the spot's name when the lookup at
     /// the crosshair finds no water name.
     @State private var searchedName: String?
+    /// A search that found nothing or got no answer, shown until the text changes.
+    @State private var failedSearch: String?
     /// The crosshair position the lookup was made for; the spot is saved exactly there.
     @State private var pendingCoordinate: CLLocationCoordinate2D?
     @State private var showLocationHelp = false
@@ -159,13 +161,15 @@ struct SpotMapView: View {
                     openSample(water)
                 }
             }
-            .task(id: "\(appearances)|\(lastPrefetch)|\(spots.map { "\($0.id)\($0.waterRaw)\($0.speciesRaw)\($0.waterTempC ?? -999)\($0.timeZoneID ?? "")" }.joined())") {
+            .task(id: "\(appearances)|\(lastPrefetch)|\(spots.map(\.scoreKey).joined())") {
                 var fresh: [UUID: Double] = [:]
                 var freshOutlooks: [UUID: SpotOutlook] = [:]
-                for spot in spots {
+                for spot in spots where !spot.isGone {
                     // The tide counts at saltwater spots, as on the Forecast tab (saved station first).
                     let tide = spot.isSalt
                         ? await ForecastService.shared.tideStation(latitude: spot.latitude, longitude: spot.longitude) : nil
+                    // Deleted while its tide was on the way.
+                    if spot.isGone { continue }
                     fresh[spot.id] = currentIndex(for: spot, tide: tide)
                     freshOutlooks[spot.id] = outlook(for: spot, tide: tide)
                 }
@@ -213,12 +217,9 @@ struct SpotMapView: View {
                     selectSuggestion(completion)
                 }, onSubmitText: {
                     searchFocused = false
-                    searchedName = searchCompleter.query.trimmingCharacters(in: .whitespaces)
-                    Task {
-                        if let region = await searchCompleter.resolveTyped() {
-                            withAnimation { position = .region(region) }
-                        }
-                    }
+                    let typed = searchCompleter.query.trimmingCharacters(in: .whitespaces)
+                    guard !typed.isEmpty else { return }
+                    Task { show(await searchCompleter.resolveTyped(), named: typed) }
                 })
                 Button {
                     isHybrid.toggle()
@@ -259,7 +260,13 @@ struct SpotMapView: View {
             }
             .frame(maxWidth: Theme.readableWidth)
 
-            if isShowingSuggestions {
+            if let failedSearch {
+                // The system's own text, in the app's language.
+                ContentUnavailableView.search(text: failedSearch)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .background(.regularMaterial, in: .rect(cornerRadius: Theme.cardRadius, style: .continuous))
+                    .frame(maxWidth: Theme.readableWidth)
+            } else if isShowingSuggestions {
                 SearchSuggestionsList(results: searchCompleter.results) { completion in
                     selectSuggestion(completion)
                 }
@@ -287,18 +294,20 @@ struct SpotMapView: View {
         }
         .padding(.horizontal, 16)
         .padding(.top, 6)
+        .onChange(of: searchCompleter.query) { failedSearch = nil }
     }
 
     private func selectSuggestion(_ completion: MKLocalSearchCompletion) {
         searchFocused = false
-        searchedName = completion.title
-        Task {
-            if let region = await searchCompleter.resolve(completion) {
-                withAnimation {
-                    position = .region(region)
-                }
-            }
-        }
+        Task { show(await searchCompleter.resolve(completion), named: completion.title) }
+    }
+
+    /// Moves the map to a place that was found. Without one the map stays where it is, says so,
+    /// and the name is not kept: the crosshair is not on that place.
+    private func show(_ region: MKCoordinateRegion?, named name: String) {
+        searchedName = region == nil ? nil : name
+        failedSearch = region == nil ? name : nil
+        if let region { withAnimation { position = .region(region) } }
     }
 
     private var bottomBar: some View {
@@ -497,7 +506,7 @@ struct SpotMapView: View {
             let (water, species, latitude, longitude) = (spot.water, spot.species, spot.latitude, spot.longitude)
             Task {
                 guard await ColdWaterHint.isCold(latitude: latitude, longitude: longitude) == true,
-                      !spot.isDeleted, spot.water == water, spot.species == species else { return }
+                      !spot.isGone, spot.water == water, spot.species == species else { return }
                 spot.water = .coldFreshwater
                 spot.species = .rainbowTrout
                 try? modelContext.save()
@@ -945,7 +954,7 @@ private struct SpeciesNowCard: View {
         }
         .modifier(SpotCardChrome(on: chrome))
         .countsForecastViewed(snapshot.hasWeather)
-        .task(id: lastPrefetch) {
+        .task(id: "\(spot.scoreKey)|\(lastPrefetch)") {
             await SpotSnapshot.load(spot) { snapshot = $0; loaded = true }
             loaded = true
         }
@@ -995,7 +1004,8 @@ private struct CrosshairReticle: View {
         let format = FloatingPointFormatStyle<Double>.number.precision(.fractionLength(4...4))
         let lat = abs(center.latitude).formatted(format)
         let lon = abs(center.longitude).formatted(format)
-        return "\(lat)° \(latHemisphere)  \(lon)° \(lonHemisphere)"
+        // Isolated left to right: Arabic and Hebrew lines would move the letters to the wrong number.
+        return "\u{2066}\(lat)° \(latHemisphere)  \(lon)° \(lonHemisphere)\u{2069}"
     }
 
     var body: some View {

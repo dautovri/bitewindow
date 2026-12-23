@@ -25,6 +25,8 @@ enum WidgetSnapshotWriter {
     }
 
     private static func run(now: Date) async {
+        // Spots that cannot be read right now are not gone: the widgets keep what they show.
+        guard OfflineStore.isOpen else { return }
         // The main context outlives this call; models from a throwaway context would dangle.
         let spots = (try? OfflineStore.container.mainContext.fetch(FetchDescriptor<Spot>(sortBy: [SortDescriptor(\.createdAt)]))) ?? []
         let inputs = await DayOutlooks.inputs(for: spots)

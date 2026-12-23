@@ -63,7 +63,7 @@ enum DeviceWeather {
                 failed(gh, now)
                 return nil
             }
-            log.info("Apple Weather on the phone answered for \(gh, privacy: .public): \(hours.count) hours")
+            log.info("Apple Weather on the phone answered for \(gh, privacy: .private): \(hours.count) hours")
             return payload(gh: gh, fetchedAt: now, hours: hours)
         } catch {
             log.info("Apple Weather on the phone failed: \(error.localizedDescription, privacy: .public)")

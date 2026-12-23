@@ -462,6 +462,8 @@ private struct TotalStatCard: View {
 private struct TripHistoryCard: View {
     let trip: Trip
     let onDelete: () -> Void
+    /// Asked first: the trip's photos go with it for good.
+    @State private var confirmsDelete = false
 
     private var spotName: String {
         trip.spot?.name ?? String(localized: "No spot")
@@ -496,11 +498,16 @@ private struct TripHistoryCard: View {
         }
         .card()
         .accessibilityElement(children: .contain)
-        .accessibilityAction(named: Text("Delete"), onDelete)
+        .accessibilityAction(named: Text("Delete")) { confirmsDelete = true }
         .contextMenu {
-            Button(role: .destructive, action: onDelete) {
+            Button(role: .destructive) {
+                confirmsDelete = true
+            } label: {
                 Label("Delete", systemImage: "trash")
             }
+        }
+        .confirmationDialog(Text(verbatim: "\(spotName) · \(dateAndDuration)"), isPresented: $confirmsDelete, titleVisibility: .visible) {
+            Button("Delete", role: .destructive, action: onDelete)
         }
     }
 

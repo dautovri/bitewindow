@@ -13,7 +13,7 @@ import os
 @MainActor
 enum TripSharing {
     static let enabledKey = "tripSharingEnabled"
-    private static let anglerKey = "tripSharingAngler"
+    static let anglerKey = "tripSharingAngler"
     private static let log = Logger(subsystem: "com.dautovri.bitecurve", category: "sharing")
 
     static var isEnabled: Bool { UserDefaults.standard.bool(forKey: enabledKey) }
@@ -77,7 +77,7 @@ enum TripSharing {
         }
         let id = angler
         let trips = (try? context.fetch(FetchDescriptor<Trip>())) ?? []
-        for trip in trips where trip.sharedAt == nil && !trip.isActive {
+        for trip in trips where !trip.isGone && trip.sharedAt == nil && !trip.isActive {
             guard let data = trip.fitRecord, let fit = try? JSONDecoder().decode(TripFitRecord.self, from: data),
                   let spot = trip.spot,
                   let payload = payload(fit: fit, angler: id, latitude: spot.latitude, longitude: spot.longitude,
@@ -88,6 +88,8 @@ enum TripSharing {
             guard isEnabled else { return }
             let status = await ForecastService.shared.post(path: "trip", body: body)
             guard isEnabled else { return }
+            // Deleted during the request: nothing to mark, the other trips go on.
+            if trip.isGone { continue }
             if status == 204 {
                 trip.sharedAt = Date()
             } else if status == 400 {

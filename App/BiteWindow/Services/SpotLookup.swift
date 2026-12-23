@@ -111,7 +111,8 @@ final class LocationCenter: NSObject, @MainActor CLLocationManagerDelegate {
 }
 
 /// Cold or warm fresh water, from the ground's height and the latitude. Asked once in the
-/// background after a spot is added; nil (no answer) keeps the regional default.
+/// background after a spot is added; nil (no answer) keeps the regional default. Only the
+/// centre of the spot's 5 km cell is sent, as for the weather, never the spot itself.
 enum ColdWaterHint {
     /// Mountain lakes (Tahoe, alpine lakes) and the far north hold trout, not walleye or pike.
     static let coldElevationMeters = 1500.0
@@ -119,10 +120,11 @@ enum ColdWaterHint {
 
     static func isCold(latitude: Double, longitude: Double) async -> Bool? {
         if abs(latitude) >= coldLatitude { return true }
+        guard let cell = Geohash.decode(Geohash.encode(latitude: latitude, longitude: longitude, precision: 5)) else { return nil }
         var components = URLComponents(string: "https://api.open-meteo.com/v1/elevation")
         components?.queryItems = [
-            URLQueryItem(name: "latitude", value: String(format: "%.2f", latitude)),
-            URLQueryItem(name: "longitude", value: String(format: "%.2f", longitude)),
+            URLQueryItem(name: "latitude", value: String(format: "%.3f", cell.latitude)),
+            URLQueryItem(name: "longitude", value: String(format: "%.3f", cell.longitude)),
         ]
         guard let url = components?.url else { return nil }
         var request = URLRequest(url: url)

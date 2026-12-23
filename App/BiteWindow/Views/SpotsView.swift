@@ -28,6 +28,8 @@ struct SpotsView: View {
     @State private var showPlanner = false
     /// The spot whose settings sheet is open.
     @State private var editing: Spot?
+    /// The spot whose deletion waits for a confirmation.
+    @State private var deleting: Spot?
     /// "added", "today" or "best": the order of the rows.
     @AppStorage("spotSort") private var sortRaw = "added"
     @State private var sortKeys: [UUID: SortKey] = [:]
@@ -54,7 +56,10 @@ struct SpotsView: View {
         var keys: [UUID: SortKey] = [:]
         for spot in spots {
             guard let saved = ForecastService.shared.cached(latitude: spot.latitude, longitude: spot.longitude) else { continue }
-            let days = DayOutlooks.days(context: spot.context, hours: saved.hours, calendar: spot.calendar, days: count)
+            var context = spot.context
+            // The tide counts at saltwater spots, as on their cards.
+            if spot.isSalt { context.tide = ForecastService.shared.cachedTideStation(latitude: spot.latitude, longitude: spot.longitude) }
+            let days = DayOutlooks.days(context: context, hours: saved.hours, calendar: spot.calendar, days: count)
                 .map { $0.window?.meanIndex ?? 0 }
             keys[spot.id] = SortKey(today: days.first ?? 0, best: days.max() ?? 0)
         }
@@ -96,7 +101,7 @@ struct SpotsView: View {
             if isWide { columns } else { stack }
         }
         .sheet(isPresented: $showPaywall) { PaywallView() }
-        .task(id: "\(sortRaw)|\(spots.count)|\(lastPrefetch)") { loadSortKeys() }
+        .task(id: "\(sortRaw)|\(entitlements.isPro)|\(spots.map(\.scoreKey).joined())|\(lastPrefetch)") { loadSortKeys() }
         .onGeometryChange(for: CGFloat?.self) { Fold.position(in: $0) } action: { foldX = $0 }
         // Folded back to one column: what the forecast column showed is pushed over the list.
         .onChange(of: isWide) { _, wide in
@@ -197,7 +202,6 @@ struct SpotsView: View {
             }
             .navigationDestination(isPresented: $showPlanner) { PlannerView(paywall: $showPaywall) }
             .toolbar { toolbarItems }
-            .modifier(SpotUpdates(spots: spots))
             // Once, for someone who came through the welcome screen: after their first spot
             // has had time to show its forecast, offer the Pro trial.
             .task(id: spots.count) {
@@ -236,7 +240,6 @@ struct SpotsView: View {
             .environment(\.showsBesideList, true)
         }
         .navigationSplitViewStyle(.balanced)
-        .modifier(SpotUpdates(spots: spots))
         // As in one column, but the list is always in view beside the forecast: wait only while
         // the plans are already open or the planner is.
         .task(id: spots.count) {
@@ -272,13 +275,19 @@ struct SpotsView: View {
                             Label("Edit spot", systemImage: "slider.horizontal.3")
                         }
                         Button(role: .destructive) {
-                            delete(spot)
+                            deleting = spot
                         } label: {
                             Label("Delete", systemImage: "trash")
                         }
                     }
                     .accessibilityAction(named: Text("Edit spot")) { editing = spot }
-                    .accessibilityAction(named: Text("Delete")) { delete(spot) }
+                    .accessibilityAction(named: Text("Delete")) { deleting = spot }
+                    .confirmationDialog("Delete this spot?", isPresented: Binding(get: { deleting?.id == spot.id }, set: { if !$0 { deleting = nil } }),
+                                        titleVisibility: .visible) {
+                        Button("Delete spot", role: .destructive) { delete(spot) }
+                    } message: {
+                        Text("Its trips stay in the Journal.")
+                    }
                 }
             }
             .scrollTargetLayout()
@@ -338,6 +347,7 @@ struct SpotsView: View {
         if opened?.id == spot.id { opened = nil }
         if spots.count <= 1 { showPlanner = false }
         modelContext.delete(spot)
+        try? modelContext.save()
     }
 }
 
@@ -354,21 +364,6 @@ enum Fold {
               let fold = proxy.reservedRegions(kind: .division, options: .includeInactive).first,
               fold.frame.height > fold.frame.width else { return nil }
         return fold.frame.midX
-    }
-}
-
-/// A spot added, removed or changed: the widgets and alerts follow.
-private struct SpotUpdates: ViewModifier {
-    let spots: [Spot]
-
-    func body(content: Content) -> some View {
-        content
-            .task(id: spots.map { "\($0.id)\($0.name)\($0.waterRaw)\($0.speciesRaw)\($0.waterTempC ?? -999)" }.joined()) {
-                try? await Task.sleep(for: .seconds(4))
-                guard !Task.isCancelled else { return }
-                await WidgetSnapshotWriter.update()
-                await BiteAlerts.reschedule()
-            }
     }
 }
 
@@ -465,7 +460,7 @@ private struct SpotCard: View {
         .accessibilityElement(children: .combine)
         .accessibilityAddTraits(isShown ? .isSelected : [])
         .countsForecastViewed(snapshot.hasWeather)
-        .task(id: "\(spot.waterRaw)|\(spot.speciesRaw)|\(spot.waterTempC ?? -999)|\(spot.timeZoneID ?? "")|\(lastPrefetch)") { await load() }
+        .task(id: "\(spot.scoreKey)|\(lastPrefetch)") { await load() }
     }
 
     /// Today's best window, or why there is none.
@@ -583,10 +578,13 @@ extension SpotSnapshot {
         async let tideRequest = isSalt ? ForecastService.shared.tideStation(latitude: latitude, longitude: longitude) : nil
         async let forecastRequest = ForecastService.shared.forecast(latitude: latitude, longitude: longitude)
         let (tide, forecast) = await (tideRequest, forecastRequest)
+        // Deleted during the download: there is no card to fill any more.
+        guard !spot.isGone else { return }
         context.tide = tide
         update(SpotSnapshot(spot: spot, context: context, forecast: forecast, calendar: spot.calendar))
         // The water estimate feeds the score; the context is rebuilt once it is in.
         await ForecastService.shared.waterEstimate(latitude: latitude, longitude: longitude, isSalt: isSalt)
+        guard !spot.isGone else { return }
         context = spot.context
         context.tide = tide
         update(SpotSnapshot(spot: spot, context: context, forecast: forecast, calendar: spot.calendar))

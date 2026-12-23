@@ -17,7 +17,10 @@ struct SettingsView: View {
     @AppStorage(BiteAlerts.thresholdKey) private var alertThreshold = BiteAlerts.defaultThreshold
     /// iOS refused notifications: the toggle goes back off and the footer says where to allow them.
     @State private var alertsDenied = false
+    @Environment(\.scenePhase) private var scenePhase
     @AppStorage(TripSharing.enabledKey) private var sharingOn = false
+    /// Set while the server may hold trips from this phone, also when they were deleted from the log.
+    @AppStorage(TripSharing.anglerKey) private var sharingID: String?
     @AppStorage(UsageCounts.key) private var sharesUsageCounts = false
     @Query private var allTrips: [Trip]
     @State private var deletingShared = false
@@ -89,7 +92,7 @@ struct SettingsView: View {
 
                 Section {
                     Toggle("Share my catches", isOn: $sharingOn)
-                    if sharingOn || TripSharing.sharedCount(in: allTrips) > 0 {
+                    if sharingOn || sharingID != nil {
                         LabeledContent("Trips shared", value: "\(TripSharing.sharedCount(in: allTrips))")
                         Button(role: .destructive) {
                             deletingShared = true
@@ -194,6 +197,20 @@ struct SettingsView: View {
                     Link("Terms of Use", destination: Legal.terms)
                 }
                 .listRowBackground(Theme.card)
+            }
+            // On from a restored phone, or refused in iOS Settings since: the switch alone would
+            // promise alerts that never come. Again when coming back from iOS Settings.
+            .task(id: scenePhase) {
+                guard scenePhase == .active else { return }
+                let wasAllowed = await BiteAlerts.isAuthorized()
+                if wasAllowed {
+                    alertsDenied = false
+                } else if alertsOn {
+                    // Asks only when iOS never asked on this phone.
+                    let allowed = await BiteAlerts.requestPermission()
+                    alertsDenied = !allowed
+                    if allowed { await BiteAlerts.reschedule() }
+                }
             }
             .frame(maxWidth: Theme.readableWidth)
             .frame(maxWidth: .infinity)

@@ -131,7 +131,7 @@ struct PlannerView: View {
         .navigationBarTitleDisplayMode(.inline)
         // Pushed over the list: full height. Beside the list (an unfolded iPhone Duo) the tab bar stays.
         .toolbar(besideList ? .automatic : .hidden, for: .tabBar)
-        .task(id: "\(lastPrefetch)|\(entitlements.isPro)|\(spots.map { "\($0.id)\($0.waterRaw)\($0.speciesRaw)\($0.waterTempC ?? -999)" }.joined())") {
+        .task(id: "\(lastPrefetch)|\(entitlements.isPro)|\(spots.map(\.scoreKey).joined())") {
             let inputs = await DayOutlooks.inputs(for: spots)
             rows = await DayOutlooks.compute(inputs, days: Self.horizonDays + 1)
             loaded = true

@@ -72,6 +72,27 @@ struct CardHeader: View {
     }
 }
 
+/// When the sun is down. Worked out from every rise and set in a span: at high latitudes the sun
+/// can set just after midnight and rise again an hour later, or not cross the horizon at all.
+enum Daylight {
+    static func nights(from start: Date, to end: Date, latitude: Double, longitude: Double) -> [ClosedRange<Date>] {
+        let sun = Astro.events(.sun, from: start, to: end, latitude: latitude, longitude: longitude)
+        let changes = (sun.rises.map { (time: $0, isRise: true) } + sun.sets.map { (time: $0, isRise: false) }).sorted { $0.time < $1.time }
+        // Dark at the start when the sun rises next; without any event, by its height.
+        let noChange = start.addingTimeInterval(end.timeIntervalSince(start) / 2)
+        var isDark = changes.first?.isRise ?? (Astro.altitude(.sun, date: noChange, latitude: latitude, longitude: longitude) < -0.833)
+        var nights: [ClosedRange<Date>] = []
+        var since = start
+        for change in changes {
+            if isDark, change.isRise { nights.append(since...change.time) }
+            isDark = !change.isRise
+            since = change.time
+        }
+        if isDark, since < end { nights.append(since...end) }
+        return nights
+    }
+}
+
 /// The weather, sun and moon at one moment at a spot, formatted for the phone's region.
 /// Every value comes from the forecast or from astronomy; nothing here is estimated.
 struct Conditions {
@@ -80,6 +101,9 @@ struct Conditions {
     let pressureDelta: Double?
     let sunrise: Date?
     let sunset: Date?
+    /// The dark stretches of the day (see `Daylight`), one hour past its end, so a night that
+    /// goes on after midnight does not look like it ends there.
+    let nights: [ClosedRange<Date>]
     let moonPhaseAngle: Double
 
     /// The zone the clock times are written in.
@@ -98,10 +122,11 @@ struct Conditions {
             pressureDelta = nil
         }
         let dayStart = calendar.startOfDay(for: time)
-        let dayEnd = calendar.date(byAdding: .day, value: 1, to: dayStart) ?? dayStart.addingTimeInterval(86_400)
+        let dayEnd = calendar.midnight(daysAfter: dayStart, 1) ?? dayStart.addingTimeInterval(86_400)
         let sun = Astro.events(.sun, from: dayStart, to: dayEnd, latitude: latitude, longitude: longitude)
         sunrise = sun.rises.first
         sunset = sun.sets.last
+        nights = Daylight.nights(from: dayStart, to: dayEnd.addingTimeInterval(3600), latitude: latitude, longitude: longitude)
         moonPhaseAngle = Astro.moonPhaseAngle(time)
     }
 
@@ -382,12 +407,13 @@ enum SpotTimeZone {
     static func resolveIfNeeded(_ spot: Spot) async {
         guard spot.timeZoneID == nil, !inFlight.contains(spot.id),
               Date().timeIntervalSince(lastAttempt[spot.id] ?? .distantPast) > 300 else { return }
-        lastAttempt[spot.id] = Date()
-        inFlight.insert(spot.id)
-        defer { inFlight.remove(spot.id) }
+        let id = spot.id
+        lastAttempt[id] = Date()
+        inFlight.insert(id)
+        defer { inFlight.remove(id) }
         let location = CLLocation(latitude: spot.latitude, longitude: spot.longitude)
         guard let placemark = try? await CLGeocoder().reverseGeocodeLocation(location).first,
-              let zone = placemark.timeZone else { return }
+              let zone = placemark.timeZone, !spot.isGone else { return }
         spot.timeZoneID = zone.identifier
         try? spot.modelContext?.save()
     }

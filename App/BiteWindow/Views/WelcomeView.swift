@@ -42,15 +42,14 @@ struct SampleWater: Equatable, Sendable {
 
     /// Today's curve from sun, moon and (at sea) the moon-phase tide only: worked out on the
     /// phone, so it shows with no network, and it never pretends to know the weather.
-    func today(now: Date = Date()) -> (points: [ScorePoint], window: BiteWindow?, sunrise: Date?, sunset: Date?, span: ClosedRange<Date>) {
+    func today(now: Date = Date()) -> (points: [ScorePoint], window: BiteWindow?, nights: [ClosedRange<Date>], span: ClosedRange<Date>) {
         var calendar = Calendar(identifier: .gregorian)
         calendar.timeZone = timeZone
         let start = calendar.startOfDay(for: now)
         let end = start.addingTimeInterval(86_400)
         let context = SpotContext(latitude: latitude, longitude: longitude, water: water, species: species)
         let points = Forecaster.curve(context: context, hours: [], from: start, to: end, fillMissingWeather: true)
-        let sun = Astro.events(.sun, from: start, to: end, latitude: latitude, longitude: longitude)
-        return (points, Forecaster.bestWindow(in: points), sun.rises.first, sun.sets.first, start...end)
+        return (points, Forecaster.bestWindow(in: points), Daylight.nights(from: start, to: end, latitude: latitude, longitude: longitude), start...end)
     }
 }
 
@@ -168,7 +167,7 @@ private struct SampleHero: View {
     var chartHeight: CGFloat = 150
 
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @State private var day: (points: [ScorePoint], window: BiteWindow?, sunrise: Date?, sunset: Date?, span: ClosedRange<Date>)?
+    @State private var day: (points: [ScorePoint], window: BiteWindow?, nights: [ClosedRange<Date>], span: ClosedRange<Date>)?
     /// The instant the dial shows; nil = now (or the best window when now is outside the day).
     @State private var picked: Date?
     @State private var shown = false
@@ -192,7 +191,7 @@ private struct SampleHero: View {
                 Spacer(minLength: 0)
             }
             if let day {
-                BiteCurveChart(points: day.points, window: day.window, sunrise: day.sunrise, sunset: day.sunset,
+                BiteCurveChart(points: day.points, window: day.window, nights: day.nights,
                                domain: day.span, timeZone: sample.timeZone)
                     .frame(height: chartHeight)
                     .chartOverlay { chart in
