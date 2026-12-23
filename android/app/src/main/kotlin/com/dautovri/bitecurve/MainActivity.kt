@@ -195,7 +195,7 @@ private fun Root() {
                         mapTab -> MapScreen(
                             mapRequest, onRequestHandled = { mapRequest = null },
                             // The first spot: straight to its forecast, curve and all.
-                            onFirstSpot = { spot -> tab = spotsTab; stack.add(Pushed.Detail(spot.id, null)) },
+                            onOpenSpot = { spot -> tab = spotsTab; stack.add(Pushed.Detail(spot.id, null)) },
                             onPaywall = { paywall = it },
                             onSettings = { stack.add(Pushed.Settings) },
                             onGuide = { stack.add(Pushed.Guide(it.raw)) },

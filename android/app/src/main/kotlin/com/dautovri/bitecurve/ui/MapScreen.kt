@@ -194,7 +194,7 @@ private fun currentLocation(context: Context, onResult: (LatLng?) -> Unit) {
  * "my location" asks for it only when tapped.
  */
 @Composable
-fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (Spot) -> Unit, onPaywall: (PaywallContext) -> Unit, onSettings: () -> Unit, onGuide: (Species) -> Unit = {}) {
+fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onOpenSpot: (Spot) -> Unit, onPaywall: (PaywallContext) -> Unit, onSettings: () -> Unit, onGuide: (Species) -> Unit = {}) {
     val app = app()
     val context = LocalContext.current
     val colors = Theme.colors
@@ -356,8 +356,8 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (
             timeZoneId = com.dautovri.bitecurve.data.SpotTimeZone.zoneAt(context, at.latitude, at.longitude),
         )
         app.store.addSpot(spot)
-        // The first spot: straight to its forecast.
-        if (isFirst) onFirstSpot(spot)
+        // The first spot: straight to its forecast. Later ones: show the new spot's card, so something happens.
+        if (isFirst) onOpenSpot(spot) else selectedSpotId = spot.id
     }
 
     Box(Modifier.fillMaxSize()) {
@@ -437,7 +437,7 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onFirstSpot: (
         Box(Modifier.align(Alignment.BottomCenter).padding(16.dp).widthIn(max = Theme.readableWidth)) {
             val selected = spots.firstOrNull { it.id == selectedSpotId }
             if (selected != null) {
-                SpeciesNowCard(selected, outlooks[selected.id], onEdit = { editingSpotId = selected.id }, onGuide = onGuide) { selectedSpotId = null }
+                SpeciesNowCard(selected, outlooks[selected.id], onOpen = { selectedSpotId = null; onOpenSpot(selected) }, onEdit = { editingSpotId = selected.id }, onGuide = onGuide) { selectedSpotId = null }
             } else {
                 // Out of the way while a spot's card is open, so the map stays visible.
                 Button(
@@ -689,7 +689,7 @@ private fun SpotPin(name: String, index: Double?, best: SpeciesOutlook?, catches
 
 /** Card for a tapped spot: the fish the water suits right now, with their bite index. */
 @Composable
-private fun SpeciesNowCard(spot: Spot, outlook: SpotOutlook?, onEdit: () -> Unit, onGuide: (Species) -> Unit, onClose: () -> Unit) {
+private fun SpeciesNowCard(spot: Spot, outlook: SpotOutlook?, onOpen: () -> Unit, onEdit: () -> Unit, onGuide: (Species) -> Unit, onClose: () -> Unit) {
     val context = LocalContext.current
     val colors = Theme.colors
     BiteCard(padding = 14.dp) {
@@ -707,6 +707,8 @@ private fun SpeciesNowCard(spot: Spot, outlook: SpotOutlook?, onEdit: () -> Unit
                         Text(text, style = MaterialTheme.typography.bodySmall, color = colors.secondaryText)
                     }
                 }
+                Button(onOpen) { Text(stringResource(R.string.forecast)) }
+                Spacer(Modifier.width(10.dp))
                 Icon(Icons.Filled.Tune, stringResource(R.string.spot_edit_title), Modifier.size(26.dp).clip(CircleShape).clickable(onClick = onEdit).padding(2.dp), tint = colors.accent)
                 Spacer(Modifier.width(10.dp))
                 Icon(Icons.Filled.Cancel, stringResource(R.string.close), Modifier.size(26.dp).clip(CircleShape).clickable(onClick = onClose), tint = colors.secondaryText)
