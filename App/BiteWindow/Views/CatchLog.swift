@@ -703,10 +703,9 @@ struct CatchEditor: View {
         detail.latitude = place?.latitude
         detail.longitude = place?.longitude
         if let newPhoto {
-            // The earlier photo is still there after a failed write: show it again and say so.
+            // The new photo stays on the screen after a failed write: a camera shot is nowhere else,
+            // and Save works again once there is space. The earlier photo is untouched.
             guard CatchPhotos.save(newPhoto, for: detail.id) else {
-                self.newPhoto = nil
-                pickerItem = nil
                 photoError = CocoaError(.fileWriteUnknown).localizedDescription
                 return
             }

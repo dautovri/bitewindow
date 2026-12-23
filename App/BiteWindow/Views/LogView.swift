@@ -142,6 +142,7 @@ private struct ActiveTripRow: View {
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     /// Told when the trip ends (the Log tab may ask for a rating).
     var onEnded: (Trip) -> Void = { _ in }
+    @State private var confirmsTakingBack = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
@@ -189,14 +190,13 @@ private struct ActiveTripRow: View {
                     .accessibilityAdjustableAction { direction in
                         switch direction {
                         case .increment: if trip.catchCount < 500 { trip.logCatch() }
-                        case .decrement: trip.removeLastCatch(); trip.trimCatchDetails()
+                        case .decrement: takeBack()
                         @unknown default: break
                         }
                     }
 
                     Button {
-                        trip.removeLastCatch()
-                        trip.trimCatchDetails()
+                        takeBack()
                     } label: {
                         Image(systemName: "minus")
                             .font(.title3.weight(.bold))
@@ -207,6 +207,10 @@ private struct ActiveTripRow: View {
                     }
                     .buttonStyle(.plain)
                     .disabled(trip.catchCount == 0)
+                    // The photo is gone for good, so one bumped tap must not take it.
+                    .confirmationDialog("Remove the photo and notes of this fish?", isPresented: $confirmsTakingBack, titleVisibility: .visible) {
+                        Button("Remove details", role: .destructive) { removeLast() }
+                    }
                     // The minus symbol carries the system's own spoken label, so Voice Control
                     // and Switch Control reach it too; VoiceOver can also swipe down on the catch button.
                 }
@@ -238,6 +242,15 @@ private struct ActiveTripRow: View {
             .padding(.top, 4)
         }
         .card()
+    }
+
+    private func takeBack() {
+        if trip.takingBackLosesDetails { confirmsTakingBack = true } else { removeLast() }
+    }
+
+    private func removeLast() {
+        trip.removeLastCatch()
+        trip.trimCatchDetails()
     }
 
     private func end() {

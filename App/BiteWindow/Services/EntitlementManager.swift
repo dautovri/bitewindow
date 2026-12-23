@@ -74,6 +74,29 @@ final class EntitlementManager {
         abs(now.timeIntervalSince(purchaseDate)) < 3600
     }
 
+    /// A win-back offer tapped on the App Store comes with the intent and keeps its price.
+    static func options(for intent: PurchaseIntent) -> Set<Product.PurchaseOption> {
+        guard #available(iOS 18.0, *), let offer = intent.offer, offer.type == .winBack else { return [] }
+        return [.winBackOffer(offer)]
+    }
+
+    /// Buys the plan someone tapped on the App Store product page, unless it is
+    /// owned already. Someone on the monthly plan can move up to the yearly one.
+    func buyPromoted(_ product: Product, options: Set<Product.PurchaseOption> = [],
+                     purchase: (Product, Set<Product.PurchaseOption>) async throws -> Product.PurchaseResult) async {
+        await refresh()
+        guard Self.allIDs.contains(product.id) else { return }
+        var owned: Set<String> = []
+        for await case .verified(let transaction) in Transaction.currentEntitlements { owned.insert(transaction.productID) }
+        guard !isPro || (owned.contains(Self.monthly) && owned.isDisjoint(with: [Self.annual, Self.lifetime]) && product.id != Self.monthly) else { return }
+        UsageCounts.record(.purchaseStarted)
+        let result: Result<Product.PurchaseResult, any Error>
+        do { result = .success(try await purchase(product, options)) } catch { result = .failure(error) }
+        if case .success(.success(.verified(let transaction))) = result { await transaction.finish() }
+        Self.countPurchase(result)
+        await refresh()
+    }
+
     /// Recomputes access from verified current entitlements. StoreKit keeps a
     /// subscription in `currentEntitlements` during the billing grace period.
     func refresh() async {

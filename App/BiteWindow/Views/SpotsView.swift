@@ -346,6 +346,9 @@ struct SpotsView: View {
         if spot.id == shownSpot?.id { detail = SpotDetailState() }
         if opened?.id == spot.id { opened = nil }
         if spots.count <= 1 { showPlanner = false }
+        // Nothing on screen may still read the spot once it is gone.
+        editing = nil
+        deleting = nil
         modelContext.delete(spot)
         try? modelContext.save()
     }

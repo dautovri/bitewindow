@@ -321,8 +321,10 @@ final class StructureTests: XCTestCase {
         // A plain fish taken back leaves the notes of an earlier one.
         trip.saveCatchDetail(CatchDetail(time: start.addingTimeInterval(180), bait: "Fly"))
         trip.logCatch(at: start.addingTimeInterval(240))
+        XCTAssertFalse(trip.takingBackLosesDetails)
         trip.removeLastCatch()
         XCTAssertEqual(trip.catchDetails.map(\.bait), ["Fly"])
+        XCTAssertTrue(trip.takingBackLosesDetails, "the fish with notes is the last one now")
     }
 
     // MARK: Houby card

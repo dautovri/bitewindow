@@ -1,6 +1,7 @@
 import BackgroundTasks
 import BiteCore
 import SQLite3
+import StoreKit
 import SwiftData
 import SwiftUI
 import os
@@ -248,6 +249,7 @@ struct RootView: View {
     /// The window's real width class: the tab bar is forced compact, the screens are not.
     @Environment(\.horizontalSizeClass) private var sizeClass
     @Environment(\.openURL) private var openURL
+    @Environment(\.purchase) private var purchase
     @AppStorage(PressureSampler.enabledKey) private var livePressure = false
     @AppStorage(ForecastService.lastPrefetchKey) private var lastPrefetch = 0.0
 
@@ -280,6 +282,12 @@ struct RootView: View {
         // opens the app first, which hands this one on to the browser.
         .onOpenURL { url in
             if url == AppleWeatherAttribution.legalURL { openURL(url) }
+        }
+        // A plan tapped on the App Store product page: the purchase goes on here.
+        .task {
+            for await intent in PurchaseIntent.intents {
+                await entitlements.buyPromoted(intent.product, options: EntitlementManager.options(for: intent)) { try await purchase($0, options: $1) }
+            }
         }
         .task {
             CrossPromo.recordLaunch()

@@ -10,6 +10,8 @@ final class PurchaseTests: XCTestCase {
     private var session: SKTestSession!
 
     override func setUp() async throws {
+        // Interface tests on the same simulator leave the debug switch `-BCPro YES` saved.
+        UserDefaults.standard.removeObject(forKey: "BCPro")
         session = try SKTestSession(configurationFileNamed: "BiteWindow")
         session.resetToDefaultState()
         session.clearTransactions()
@@ -50,6 +52,33 @@ final class PurchaseTests: XCTestCase {
         XCTAssertEqual(monthly.subscriptionPeriod.unit, .month)
         XCTAssertNil(monthly.introductoryOffer)
         XCTAssertEqual(annual.subscriptionGroupID, monthly.subscriptionGroupID, "one group, so a person holds one plan")
+    }
+
+    func testAPlanTappedOnTheStorePageIsBoughtOnceAndNotWhenProIsOpen() async throws {
+        let entitlements = EntitlementManager(listens: false)
+        let products = try await Product.products(for: [EntitlementManager.annual])
+        let annual = try XCTUnwrap(products.first)
+        var asked = 0
+        await entitlements.buyPromoted(annual) { _, _ in asked += 1; return .userCancelled }
+        XCTAssertEqual(asked, 1)
+        XCTAssertFalse(entitlements.isPro)
+
+        _ = try await buy(EntitlementManager.annual)
+        try await waitForPro(true, entitlements)
+        await entitlements.buyPromoted(annual) { _, _ in asked += 1; return .userCancelled }
+        XCTAssertEqual(asked, 1, "Pro is open already")
+    }
+
+    func testAMonthlySubscriberCanMoveUpToTheYearlyPlanFromTheStorePage() async throws {
+        let entitlements = EntitlementManager(listens: false)
+        let products = try await Product.products(for: EntitlementManager.subscriptionIDs)
+        _ = try await buy(EntitlementManager.monthly)
+        try await waitForPro(true, entitlements)
+        var asked: [String] = []
+        for product in products.sorted(by: { $0.id < $1.id }) {
+            await entitlements.buyPromoted(product) { product, _ in asked.append(product.id); return .userCancelled }
+        }
+        XCTAssertEqual(asked, [EntitlementManager.annual])
     }
 
     func testNothingBoughtIsFree() async throws {

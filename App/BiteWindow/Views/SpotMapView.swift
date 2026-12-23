@@ -20,6 +20,7 @@ struct SpotMapView: View {
     @State private var newName = ""
     @State private var showNamePrompt = false
     @State private var showPaywall = false
+    @State private var showZoomIn = false
     /// The spot whose settings sheet is open.
     @State private var editingSpot: Spot?
     @State private var isHybrid = true
@@ -187,6 +188,9 @@ struct SpotMapView: View {
                     Text("No lake, river or sea was found at this point. Move the crosshair onto the water, or save it anyway.")
                 }
             }
+            .alert("Zoom in to your water first.", isPresented: $showZoomIn) {
+                Button("OK", role: .cancel) {}
+            }
             .onChange(of: locationCenter.centerRequests) {
                 withAnimation { position = .userLocation(fallback: .automatic) }
             }
@@ -219,7 +223,7 @@ struct SpotMapView: View {
                     searchFocused = false
                     let typed = searchCompleter.query.trimmingCharacters(in: .whitespaces)
                     guard !typed.isEmpty else { return }
-                    Task { show(await searchCompleter.resolveTyped(), named: typed) }
+                    find(typed) { await searchCompleter.resolveTyped() }
                 })
                 Button {
                     isHybrid.toggle()
@@ -299,7 +303,16 @@ struct SpotMapView: View {
 
     private func selectSuggestion(_ completion: MKLocalSearchCompletion) {
         searchFocused = false
-        Task { show(await searchCompleter.resolve(completion), named: completion.title) }
+        find(completion.title) { await searchCompleter.resolve(completion) }
+    }
+
+    /// A search that fails after the field was changed or cleared has nothing more to say.
+    private func find(_ name: String, _ search: @escaping () async -> MKCoordinateRegion?) {
+        let asked = searchCompleter.query
+        Task {
+            let region = await search()
+            if region != nil || searchCompleter.query == asked { show(region, named: name) }
+        }
     }
 
     /// Moves the map to a place that was found. Without one the map stays where it is, says so,
@@ -367,10 +380,21 @@ struct SpotMapView: View {
     /// The sheet's smallest height: name, score and best window; the Maps logo stays above it.
     private static let peekHeight: CGFloat = 150
 
+    /// Wider than this no single water can be picked out (about 150 km across a phone).
+    static func isTooWide(_ span: MKCoordinateSpan) -> Bool {
+        min(span.latitudeDelta, span.longitudeDelta) > 2.3
+    }
+
     private var addSpotButton: some View {
         Button {
             if !entitlements.isPro && spots.count >= EntitlementManager.freeSpotLimit {
                 showPaywall = true
+            } else if let center, Self.isTooWide(visibleSpan) {
+                // Seen from this far the crosshair covers a whole region: no water is meant yet.
+                showZoomIn = true
+                withAnimation {
+                    position = .region(MKCoordinateRegion(center: center, span: MKCoordinateSpan(latitudeDelta: 0.5, longitudeDelta: 0.5)))
+                }
             } else if let center, !isLookingUp {
                 searchFocused = false
                 // The water's name, salt or fresh, and whether the point is on water at all;

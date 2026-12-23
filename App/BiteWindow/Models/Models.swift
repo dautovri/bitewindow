@@ -206,6 +206,14 @@ final class Trip {
         catchCount += 1
     }
 
+    /// Whether taking back a fish also deletes a photo or notes, so the screen asks first.
+    var takingBackLosesDetails: Bool {
+        guard catchCount > 0, !catchDetails.isEmpty else { return false }
+        if catchDetails.count >= catchCount { return true }
+        guard let times = catchTimes, times.count == catchCount, let last = times.last else { return false }
+        return catchDetails.contains { abs($0.time.timeIntervalSince(last)) < 0.001 }
+    }
+
     /// Takes back the last fish, with its photo and notes when it had any.
     func removeLastCatch() {
         guard catchCount > 0 else { return }
