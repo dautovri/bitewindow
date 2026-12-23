@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">Δεν βρέθηκε τίποτα. Ελέγξτε την ορθογραφία και τη σύνδεσή σας.</string>
+    <string name="zoom_in_first">Κάντε πρώτα ζουμ στα νερά όπου ψαρεύετε.</string>
+    <string name="nothing_to_restore">Δεν βρέθηκαν αγορές σε αυτόν τον λογαριασμό Google.</string>
+    <string name="play_unreachable">Δεν ήταν δυνατή η σύνδεση με το Google Play. Δοκιμάστε ξανά αργότερα.</string>
+    <string name="could_not_save">Δεν ήταν δυνατή η αποθήκευση. Ελέγξτε τον ελεύθερο χώρο στο κινητό σας.</string>
+    <string name="photo_not_added">Δεν ήταν δυνατή η προσθήκη της φωτογραφίας.</string>
+</resources>

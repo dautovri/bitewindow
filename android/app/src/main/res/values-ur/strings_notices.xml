@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">کچھ نہیں ملا۔ ہجے اور انٹرنیٹ کنکشن دیکھیں۔</string>
+    <string name="zoom_in_first">پہلے اپنی مچھلی پکڑنے کی جگہ تک زوم کریں۔</string>
+    <string name="nothing_to_restore">اس Google اکاؤنٹ میں کوئی خریداری نہیں ملی۔</string>
+    <string name="play_unreachable">Google Play سے رابطہ نہیں ہو سکا۔ بعد میں دوبارہ کوشش کریں۔</string>
+    <string name="could_not_save">محفوظ نہیں ہو سکا۔ فون کی خالی جگہ دیکھیں۔</string>
+    <string name="photo_not_added">تصویر شامل نہیں ہو سکی۔</string>
+</resources>

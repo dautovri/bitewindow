@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">Ništa nije pronađeno. Provjerite pravopis i vezu.</string>
+    <string name="zoom_in_first">Najprije približite kartu na svoju vodu.</string>
+    <string name="nothing_to_restore">Za ovaj Google račun nisu pronađene kupnje.</string>
+    <string name="play_unreachable">Google Play nije dostupan. Pokušajte ponovno kasnije.</string>
+    <string name="could_not_save">Spremanje nije uspjelo. Provjerite slobodan prostor na mobitelu.</string>
+    <string name="photo_not_added">Fotografiju nije bilo moguće dodati.</string>
+</resources>

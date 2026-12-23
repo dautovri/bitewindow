@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">কিছু পাওয়া যায়নি। বানান ও ইন্টারনেট সংযোগ দেখুন।</string>
+    <string name="zoom_in_first">আগে আপনার মাছ ধরার জায়গায় জুম করুন।</string>
+    <string name="nothing_to_restore">এই Google অ্যাকাউন্টে কোনো কেনাকাটা পাওয়া যায়নি।</string>
+    <string name="play_unreachable">Google Play-তে পৌঁছানো যায়নি। পরে আবার চেষ্টা করুন।</string>
+    <string name="could_not_save">সেভ করা যায়নি। ফোনের খালি জায়গা দেখুন।</string>
+    <string name="photo_not_added">ছবিটি যোগ করা যায়নি।</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">ఏదీ దొరకలేదు. స్పెల్లింగ్, ఇంటర్నెట్ కనెక్షన్ చూడండి.</string>
+    <string name="zoom_in_first">ముందు మీ చేపలు పట్టే చోటికి జూమ్ చేయండి.</string>
+    <string name="nothing_to_restore">ఈ Google ఖాతాలో కొనుగోళ్లు ఏవీ లేవు.</string>
+    <string name="play_unreachable">Google Playను చేరుకోలేకపోయాము. తర్వాత మళ్లీ ప్రయత్నించండి.</string>
+    <string name="could_not_save">సేవ్ చేయలేకపోయాము. ఫోన్‌లో ఖాళీ స్థలం చూడండి.</string>
+    <string name="photo_not_added">ఫోటోను జోడించలేకపోయాము.</string>
+</resources>

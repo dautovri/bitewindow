@@ -17,6 +17,8 @@ class Conditions(time: Double, hours: List<HourConditions>, latitude: Double, lo
     val pressureDelta: Double?
     val sunrise: Double?
     val sunset: Double?
+    /** South of the equator the moon is seen the other way round. */
+    val southern: Boolean = latitude < 0
     val moonPhaseAngle: Double = Astro.moonPhaseAngle(time)
 
     init {

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">No se encontró nada. Revisa la ortografía y tu conexión.</string>
+    <string name="zoom_in_first">Primero acerca el mapa a tu zona de pesca.</string>
+    <string name="nothing_to_restore">No se encontraron compras en esta cuenta de Google.</string>
+    <string name="play_unreachable">No se pudo conectar con Google Play. Inténtalo más tarde.</string>
+    <string name="could_not_save">No se pudo guardar. Revisa el espacio libre de tu teléfono.</string>
+    <string name="photo_not_added">No se pudo agregar la foto.</string>
+</resources>

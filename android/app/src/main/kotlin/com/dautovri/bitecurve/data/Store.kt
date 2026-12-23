@@ -6,12 +6,22 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.serialization.json.Json
 import java.io.File
+import java.io.FileOutputStream
+import java.io.IOException
+import java.util.concurrent.Executor
+import java.util.concurrent.Executors
 
 /**
  * Spots and trips, on the device only: one JSON file, written whole after every change
  * (a temporary file renamed over the old one, so a crash cannot leave half a file).
  */
-class Store(private val file: File) {
+class Store(
+    private val file: File,
+    /** Where the file is written: a thread of its own in the app, so typing never waits for the disk. */
+    private val writer: Executor = Executor { it.run() },
+    /** Told once when writing starts to fail, not for every change after it. */
+    private val onWriteFailed: () -> Unit = {},
+) {
     private val json = Json { ignoreUnknownKeys = true; encodeDefaults = true }
     private val state = MutableStateFlow(read())
     val data: StateFlow<StoreData> = state
@@ -21,7 +31,9 @@ class Store(private val file: File) {
             // An unreadable store is kept aside rather than overwritten by an empty one.
             if (file.exists()) {
                 Log.e("BiteCurve", "store unreadable, kept as store.bad.json", it)
-                file.copyTo(File(file.parentFile, "store.bad.json"), overwrite = true)
+                // An earlier unreadable copy stays too. A full disk must not stop the app from opening.
+                val first = File(file.parentFile, "store.bad.json")
+                file.renameTo(if (first.exists()) File(file.parentFile, "store.bad-${System.currentTimeMillis()}.json") else first)
             }
             StoreData()
         }
@@ -30,13 +42,38 @@ class Store(private val file: File) {
     fun update(change: (StoreData) -> StoreData) {
         val next = change(state.value)
         if (next == state.value) return
-        val temp = File(file.parentFile, file.name + ".tmp")
-        temp.writeText(json.encodeToString(StoreData.serializer(), next))
-        if (!temp.renameTo(file)) {
-            file.delete()
-            temp.renameTo(file)
-        }
+        // Kept in memory whatever the disk says: the next change writes everything again.
         state.value = next
+        writer.execute(::flush)
+    }
+
+    private val disk = Any()
+    private var written = state.value
+    private var failing = false
+
+    /** Writes what is not on the disk yet, and waits for it. Several quick changes are one write. */
+    fun flush() = synchronized(disk) {
+        val next = state.value
+        if (next === written) return
+        try {
+            write(json.encodeToString(StoreData.serializer(), next))
+            written = next
+            failing = false
+        } catch (e: IOException) {
+            Log.e("BiteCurve", "store could not be written", e)
+            if (!failing) onWriteFailed()
+            failing = true
+        }
+    }
+
+    private fun write(text: String) {
+        val temp = File(file.parentFile, file.name + ".tmp")
+        FileOutputStream(temp).use {
+            it.write(text.toByteArray())
+            // On the disk before the rename, or a power cut could leave an empty file under the real name.
+            it.fd.sync()
+        }
+        if (!temp.renameTo(file)) throw IOException("rename failed")
     }
 
     fun addSpot(spot: Spot) = update { it.copy(spots = it.spots + spot) }
@@ -57,6 +94,7 @@ class Store(private val file: File) {
     fun deleteTrip(id: String) = update { d -> d.copy(trips = d.trips.filter { it.id != id }) }
 
     companion object {
-        fun open(context: Context): Store = Store(File(context.filesDir, "store.json"))
+        fun open(context: Context, onWriteFailed: () -> Unit): Store =
+            Store(File(context.filesDir, "store.json"), Executors.newSingleThreadExecutor(), onWriteFailed)
     }
 }

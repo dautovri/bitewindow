@@ -289,7 +289,7 @@ fun PaywallDialog(context: PaywallContext, onDismiss: () -> Unit) {
                 }
                 // Side by side where they fit; one under the other in longer languages.
                 FlowRow(horizontalArrangement = Arrangement.Center, itemVerticalAlignment = Alignment.CenterVertically) {
-                    TextButton({ app.entitlements.requestRefresh() }) { Text(stringResource(R.string.restore_purchases), style = MaterialTheme.typography.bodySmall) }
+                    TextButton({ app.entitlements.restore(android) }) { Text(stringResource(R.string.restore_purchases), style = MaterialTheme.typography.bodySmall) }
                     TextButton({ open(android, Legal.terms) }) { Text(stringResource(R.string.terms_of_use), style = MaterialTheme.typography.bodySmall) }
                     TextButton({ open(android, Legal.privacy) }) { Text(stringResource(R.string.privacy_policy), style = MaterialTheme.typography.bodySmall) }
                 }

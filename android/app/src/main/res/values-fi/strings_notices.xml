@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">Mitään ei löytynyt. Tarkista kirjoitusasu ja yhteys.</string>
+    <string name="zoom_in_first">Lähennä ensin omalle kalavedellesi.</string>
+    <string name="nothing_to_restore">Tältä Google-tililtä ei löytynyt ostoksia.</string>
+    <string name="play_unreachable">Google Playhin ei saatu yhteyttä. Yritä myöhemmin uudelleen.</string>
+    <string name="could_not_save">Tallennus ei onnistunut. Tarkista puhelimen vapaa tila.</string>
+    <string name="photo_not_added">Kuvaa ei voitu lisätä.</string>
+</resources>

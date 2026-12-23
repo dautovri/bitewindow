@@ -51,7 +51,7 @@ class BiteCurveApp : Application() {
 
     override fun onCreate() {
         super.onCreate()
-        store = Store.open(this)
+        store = Store.open(this) { scope.launch(Dispatchers.Main) { com.dautovri.bitecurve.ui.notice(this@BiteCurveApp, R.string.could_not_save) } }
         prefs = Prefs(this)
         forecasts = ForecastService(File(filesDir, "forecasts"), baseUrl = { apiBaseOverride ?: BuildConfig.API_BASE })
         entitlements = Entitlements(this, scope)

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">Нічого не знайдено. Перевірте написання та з\'єднання.</string>
+    <string name="zoom_in_first">Спочатку наблизьте карту до своєї водойми.</string>
+    <string name="nothing_to_restore">У цьому обліковому записі Google покупок не знайдено.</string>
+    <string name="play_unreachable">Не вдалося зв\'язатися з Google Play. Спробуйте пізніше.</string>
+    <string name="could_not_save">Не вдалося зберегти. Перевірте вільне місце на телефоні.</string>
+    <string name="photo_not_added">Не вдалося додати фото.</string>
+</resources>

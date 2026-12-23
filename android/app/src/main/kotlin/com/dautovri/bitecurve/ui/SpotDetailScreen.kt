@@ -1,5 +1,6 @@
 package com.dautovri.bitecurve.ui
 
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -8,7 +9,9 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
@@ -134,12 +137,13 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
     /** False until the tide lookup has finished, so nothing claims "no tide data" while it runs. */
     var tideLoaded by remember { mutableStateOf(!spot.isSalt) }
     /** The day the screen explains; null means today. */
-    var selectedDay by remember { mutableStateOf(initialDay) }
+    var selectedDay by rememberSaveable { mutableStateOf(initialDay) }
     /** Where the water temperature in the score comes from; set again when an estimate arrives. */
     var waterReading by remember { mutableStateOf(spot.waterReading(service)) }
 
     // Also when forecasts are downloaded again while this screen is open.
-    LaunchedEffect(lastPrefetch) {
+    val quarter = quarterHour()
+    LaunchedEffect(lastPrefetch, quarter) {
         // Saved forecast first, so the screen fills at once with weak or no signal.
         if (forecast == null) forecast = service.saved(spot.latitude, spot.longitude)
         forecast = service.forecast(spot.latitude, spot.longitude)
@@ -167,7 +171,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
     }
 
     // Free: today and tomorrow, then locked dates. Pro: the full 10-day horizon.
-    val days by produceState(emptyList<DaySummary>(), forecast, tide, isPro, spot.timeZoneId, spot.waterRaw, spot.speciesRaw, spot.bankBearingDeg, waterReading, livePressure) {
+    val days by produceState(emptyList<DaySummary>(), forecast, tide, isPro, spot.timeZoneId, spot.waterRaw, spot.speciesRaw, spot.bankBearingDeg, waterReading, livePressure, quarter) {
         val f = forecast ?: return@produceState
         value = withContext(Dispatchers.Default) {
             val now = nowSeconds()
@@ -212,7 +216,8 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
             )
         },
     ) { padding ->
-        Column(Modifier.fillMaxSize().padding(padding).verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally) {
+        // Above the keyboard, or it would cover the water temperature being typed.
+        Column(Modifier.fillMaxSize().padding(padding).consumeWindowInsets(padding).imePadding().verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally) {
             Column(Modifier.widthIn(max = Theme.readableWidth).padding(top = 8.dp, bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(Theme.gap)) {
                 Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     val shown = days.filter { !it.isLocked }
@@ -252,7 +257,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                                     add(Factor(stringResource(R.string.wind), mean { it.contributions.wind }, Icons.Filled.Air, conditions.wind))
                                     add(Factor(stringResource(R.string.pressure_trend), mean { it.contributions.pressure }, Icons.Filled.Speed, conditions.pressure, conditions.pressureTrend))
                                 }
-                                add(Factor(stringResource(R.string.moon), mean { it.contributions.solunar }, moonPhase = conditions.moonPhaseAngle))
+                                add(Factor(stringResource(R.string.moon), mean { it.contributions.solunar }, moonPhase = conditions.moonPhaseAngle, southern = conditions.southern))
                                 // Without a station the tide term still counts: the moon phase stands in for spring and neap tides.
                                 if (spot.isSalt) {
                                     val reading = if (tide == null && tideLoaded) stringResource(R.string.moon_phase_estimate) else null
@@ -294,13 +299,13 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                                 // Today's curve is free: it shows what the index is made of. Other days' curves and the tide curve are Pro.
                                 if (isPro || isToday) {
                                     BiteCurveChart(
-                                        day.points, day.window, conditions.sunrise, conditions.sunset, zone, Modifier.height(190.dp),
+                                        day.points, day.window, spot.latitude, spot.longitude, zone, Modifier.height(190.dp),
                                         entranceKey = "curve:${spot.id}",
                                     )
                                 } else {
                                     // The day's real frame (daylight, best window) with the curve withheld, never a made-up one.
                                     Box(Modifier.clip(RoundedCornerShape(14.dp)).clickable { onPaywall(PaywallContext.CURVE) }, contentAlignment = Alignment.Center) {
-                                        BiteCurveChart(emptyList(), day.window, conditions.sunrise, conditions.sunset, zone, Modifier.height(170.dp), domain = day.date..dayEnd)
+                                        BiteCurveChart(emptyList(), day.window, spot.latitude, spot.longitude, zone, Modifier.height(170.dp), domain = day.date..dayEnd)
                                         Row(
                                             Modifier.padding(horizontal = 24.dp)
                                                 .background(colors.card.copy(alpha = 0.92f), RoundedCornerShape(14.dp))
@@ -370,7 +375,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                             (forecast?.hours ?: emptyList()).filter { it.time >= day.date && it.time < dayEndTime }.sortedBy { it.time }
                         }
                         if (dayHours.isNotEmpty()) {
-                            HourlyCard(dayHours, if (isPro) day.points else null, conditions.sunrise, conditions.sunset, zone, nowOnDay)
+                            HourlyCard(dayHours, if (isPro) day.points else null, spot.latitude, spot.longitude, zone, nowOnDay)
                         }
 
                         // One tap from the forecast to the log, while no trip is running.
@@ -420,7 +425,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                         }
 
                         val solunar = remember(day.date, spot.latitude, spot.longitude) { SolunarDay(day.date, dayEndTime, spot.latitude, spot.longitude) }
-                        SolunarCard(solunar, zone, nowOnDay)
+                        SolunarCard(solunar, zone, nowOnDay, southern = spot.latitude < 0)
 
                         // Everyone: tide times at saltwater spots, and where they come from.
                         val station = tide
@@ -605,6 +610,7 @@ private fun SpotSettingsCard(spot: Spot, waterReading: WaterReading?) {
             // The measured water temperature as the angler types it, in the unit the forecast
             // shows. Kept as text while typing ("68." must not lose its dot); every valid state
             // is stored in °C at once, and an empty field goes back to the estimate.
+            val before = remember(spot.id) { spot.waterTempC }
             var text by remember(spot.id) { mutableStateOf(spot.waterTempC?.let { number(toDisplayTemperature(it), 0, 1) } ?: "") }
             val prompt = waterReading?.takeIf { !it.isMeasured }?.let { "≈ " + number(toDisplayTemperature(it.tempC), 0) } ?: stringResource(R.string.optional)
             val fieldLabel = stringResource(R.string.water_temperature)
@@ -618,19 +624,13 @@ private fun SpotSettingsCard(spot: Spot, waterReading: WaterReading?) {
                         value = text,
                         onValueChange = { typed ->
                             text = typed.take(6)
-                            // Comma and dot both count as the decimal mark.
-                            val trimmed = text.trim().replace(',', '.')
-                            if (trimmed.isEmpty()) {
-                                app.store.updateSpot(spot.id) { it.copy(waterTempC = null) }
-                            } else {
-                                val celsius = trimmed.toDoubleOrNull()?.let { fromDisplayTemperature(it) }
-                                // Liquid water an angler can fish in.
-                                if (celsius != null && celsius >= -3 && celsius <= 40) app.store.updateSpot(spot.id) { it.copy(waterTempC = celsius) }
-                            }
+                            // Unreadable or out of range: back to the reading from before, not the "6" of a "68".
+                            val celsius = if (text.isBlank()) null else parseWaterTemperature(text) ?: before
+                            app.store.updateSpot(spot.id) { it.copy(waterTempC = celsius) }
                         },
                         singleLine = true,
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                        textStyle = TextStyle(color = colors.accent, fontSize = 16.sp, textAlign = TextAlign.End),
+                        textStyle = TextStyle(color = if (text.isBlank() || parseWaterTemperature(text) != null) colors.accent else MaterialTheme.colorScheme.error, fontSize = 16.sp, textAlign = TextAlign.End),
                         cursorBrush = SolidColor(colors.accent),
                         modifier = Modifier.width(72.dp).semantics { contentDescription = fieldLabel },
                         decorationBox = { inner ->

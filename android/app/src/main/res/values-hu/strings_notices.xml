@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">Nincs találat. Ellenőrizd a helyesírást és a kapcsolatot.</string>
+    <string name="zoom_in_first">Előbb nagyíts rá a vizedre.</string>
+    <string name="nothing_to_restore">Ehhez a Google-fiókhoz nem található vásárlás.</string>
+    <string name="play_unreachable">A Google Play nem érhető el. Próbáld újra később.</string>
+    <string name="could_not_save">Nem sikerült menteni. Ellenőrizd a telefon szabad tárhelyét.</string>
+    <string name="photo_not_added">A fotót nem sikerült hozzáadni.</string>
+</resources>

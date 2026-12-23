@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">Inget hittades. Kontrollera stavningen och anslutningen.</string>
+    <string name="zoom_in_first">Zooma först in på ditt fiskevatten.</string>
+    <string name="nothing_to_restore">Inga köp hittades för det här Google-kontot.</string>
+    <string name="play_unreachable">Det gick inte att nå Google Play. Försök igen senare.</string>
+    <string name="could_not_save">Det gick inte att spara. Kontrollera ledigt utrymme i telefonen.</string>
+    <string name="photo_not_added">Det gick inte att lägga till bilden.</string>
+</resources>

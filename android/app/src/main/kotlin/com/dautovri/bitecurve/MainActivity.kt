@@ -1,5 +1,9 @@
 package com.dautovri.bitecurve
 
+import androidx.compose.runtime.toMutableStateList
+import androidx.compose.runtime.snapshots.SnapshotStateList
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
+import androidx.compose.runtime.saveable.listSaver
 import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -66,6 +70,12 @@ import com.dautovri.bitecurve.ui.WelcomeScreen
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
+    /** The last change is on the disk before Android may close the app. */
+    override fun onStop() {
+        super.onStop()
+        (application as BiteCurveApp).store.flush()
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -102,14 +112,44 @@ private sealed interface Pushed {
     data class Guide(val species: String?) : Pushed
 }
 
+private val stackSaver = listSaver<SnapshotStateList<Pushed>, String>(
+    save = { stack ->
+        stack.map {
+            when (it) {
+                is Pushed.Detail -> "detail|${it.spotId}|${it.day ?: ""}"
+                Pushed.Settings -> "settings"
+                Pushed.Planner -> "planner"
+                Pushed.HowItWorks -> "how"
+                is Pushed.Guide -> "guide|${it.species ?: ""}"
+            }
+        }
+    },
+    restore = { saved ->
+        saved.mapNotNull { text ->
+            val parts = text.split('|')
+            when (parts[0]) {
+                "detail" -> Pushed.Detail(parts[1], parts[2].toDoubleOrNull())
+                "settings" -> Pushed.Settings
+                "planner" -> Pushed.Planner
+                "how" -> Pushed.HowItWorks
+                "guide" -> Pushed.Guide(parts[1].ifEmpty { null })
+                else -> null
+            }
+        }.toMutableStateList()
+    },
+)
+
 @Composable
 private fun Root() {
     val app = com.dautovri.bitecurve.ui.app()
     val colors = Theme.colors
     var tab by rememberSaveable { mutableIntStateOf(mapTab) }
-    val stack = remember { mutableStateListOf<Pushed>() }
-    var paywall by remember { mutableStateOf<PaywallContext?>(null) }
-    var mapRequest by remember { mutableStateOf<MapRequest?>(null) }
+    // All of this survives a rotation, a switch to dark mode and the app being closed by Android.
+    val stack = rememberSaveable(saver = stackSaver) { mutableStateListOf() }
+    /** Keeps each tab as it was left (the map where it was) while another tab or a screen is in front. */
+    val tabStates = rememberSaveableStateHolder()
+    var paywall by rememberSaveable { mutableStateOf<PaywallContext?>(null) }
+    var mapRequest by rememberSaveable { mutableStateOf<MapRequest?>(null) }
     val didOnboard by app.prefs.didOnboard.collectAsStateWithLifecycle()
     var showWelcome by remember { mutableStateOf(false) }
 
@@ -200,7 +240,7 @@ private fun Root() {
                         .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
                         .consumeWindowInsets(WindowInsets.navigationBars),
                 ) {
-                    when (tab) {
+                    tabStates.SaveableStateProvider(tab) { when (tab) {
                         mapTab -> MapScreen(
                             mapRequest, onRequestHandled = { mapRequest = null },
                             // The first spot: straight to its forecast, curve and all.
@@ -215,7 +255,7 @@ private fun Root() {
                             onGuide = { stack.add(Pushed.Guide(null)) },
                         )
                         else -> LogScreen(onPaywall = { paywall = it }, onSettings = { stack.add(Pushed.Settings) }, onGuide = { stack.add(Pushed.Guide(null)) })
-                    }
+                    } }
                 }
             } }
         }

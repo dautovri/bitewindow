@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12 and later. Catch photos never go to the cloud backup, as the app says; a direct move to a new phone takes them along. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="catch_photos/" />
+        <exclude domain="file" path="forecasts/" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="forecasts/" />
+    </device-transfer>
+</data-extraction-rules>

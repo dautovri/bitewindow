@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">Niets gevonden. Controleer de spelling en je verbinding.</string>
+    <string name="zoom_in_first">Zoom eerst in op je viswater.</string>
+    <string name="nothing_to_restore">Geen aankopen gevonden voor dit Google-account.</string>
+    <string name="play_unreachable">Google Play is niet bereikbaar. Probeer het later opnieuw.</string>
+    <string name="could_not_save">Opslaan is niet gelukt. Controleer de vrije ruimte op je telefoon.</string>
+    <string name="photo_not_added">De foto kon niet worden toegevoegd.</string>
+</resources>

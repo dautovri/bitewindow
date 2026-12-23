@@ -1,5 +1,6 @@
 package com.dautovri.bitecurve.ui
 
+import androidx.compose.ui.graphics.graphicsLayer
 import android.content.Context
 import androidx.compose.animation.core.Animatable
 import androidx.compose.foundation.Canvas
@@ -217,10 +218,10 @@ fun ScoreTile(index: Double, width: Dp = 46.dp, height: Dp = 40.dp, showsShape: 
 
 /** The moon as it looks: the lit part of the disc for a sun–moon elongation in degrees. */
 @Composable
-fun MoonIcon(phaseAngle: Double, size: Dp = 14.dp) {
+fun MoonIcon(phaseAngle: Double, size: Dp = 14.dp, southern: Boolean = false) {
     val colors = Theme.colors
     val label = stringResource(R.string.moon)
-    Canvas(Modifier.size(size).semantics { contentDescription = label }) {
+    Canvas(Modifier.size(size).graphicsLayer { scaleX = if (southern) -1f else 1f }.semantics { contentDescription = label }) {
         val r = this.size.minDimension / 2
         val c = Offset(this.size.width / 2, this.size.height / 2)
         drawCircle(colors.accent.copy(alpha = 0.25f), r, c)
@@ -247,6 +248,21 @@ private fun pathThrough(points: List<Offset>): Path = Path().apply {
     points.forEachIndexed { i, p -> if (i == 0) moveTo(p.x, p.y) else lineTo(p.x, p.y) }
 }
 
+/** The parts of a time range with the sun down, to five minutes. */
+internal fun nights(span: ClosedFloatingPointRange<Double>, latitude: Double, longitude: Double): List<ClosedFloatingPointRange<Double>> {
+    val out = ArrayList<ClosedFloatingPointRange<Double>>()
+    var start: Double? = null
+    var t = span.start
+    while (t < span.endInclusive) {
+        val night = isNight(t, latitude, longitude)
+        if (night && start == null) start = t
+        if (!night) start?.let { out.add(it..t); start = null }
+        t += 300
+    }
+    start?.let { out.add(it..span.endInclusive) }
+    return out
+}
+
 /**
  * One day's bite curve with night shaded, the best window marked and a line at the current
  * time. With no points it draws the day's frame only (the free tier shows that, never a
@@ -255,7 +271,7 @@ private fun pathThrough(points: List<Offset>): Path = Path().apply {
  */
 @Composable
 fun BiteCurveChart(
-    points: List<ScorePoint>, window: BiteWindow?, sunrise: Double?, sunset: Double?,
+    points: List<ScorePoint>, window: BiteWindow?, latitude: Double, longitude: Double,
     zone: ZoneId, modifier: Modifier = Modifier, domain: ClosedFloatingPointRange<Double>? = null, entranceKey: String? = null,
 ) {
     val colors = Theme.colors
@@ -266,6 +282,7 @@ fun BiteCurveChart(
     val label = stringResource(R.string.bite_index_through_the_day)
     val span = domain ?: if (points.size >= 2 && points.first().time < points.last().time) points.first().time..points.last().time else null
     val axisStyle = TextStyle(fontSize = 10.sp, color = colors.secondaryText)
+    val nights = remember(span?.start, span?.endInclusive, latitude, longitude) { span?.let { nights(it, latitude, longitude) } ?: emptyList() }
     Canvas(modifier.fillMaxWidth().semantics { contentDescription = label }) {
         if (span == null) return@Canvas
         val left = 30.dp.toPx()
@@ -275,13 +292,9 @@ fun BiteCurveChart(
         fun y(v: Double) = plot.bottom - (v / 100).toFloat() * plot.height
 
         clipRect(plot.left, plot.top, plot.right, plot.bottom) {
-            // Before sunrise and after sunset, so dawn and dusk peaks read at a glance.
-            if (sunrise != null && sunrise > span.start) {
-                drawRect(colors.night, Offset(plot.left, plot.top), Size(x(min(sunrise, span.endInclusive)) - plot.left, plot.height))
-            }
-            if (sunset != null && sunset < span.endInclusive) {
-                val from = x(max(sunset, span.start))
-                drawRect(colors.night, Offset(from, plot.top), Size(plot.right - from, plot.height))
+            // Night, so dawn and dusk peaks read at a glance.
+            for (night in nights) {
+                drawRect(colors.night, Offset(x(night.start), plot.top), Size(x(night.endInclusive) - x(night.start), plot.height))
             }
             if (window != null) {
                 drawRect(color.copy(alpha = 0.18f), Offset(x(window.start), plot.top), Size(x(window.end) - x(window.start), plot.height))
@@ -433,7 +446,7 @@ fun ConditionsGrid(conditions: Conditions) {
         Row(horizontalArrangement = Arrangement.spacedBy(14.dp), verticalAlignment = Alignment.CenterVertically) {
             conditions.clock(context, conditions.sunrise)?.let { SmallReading(Icons.Filled.WbTwilight, "↑ $it") }
             conditions.clock(context, conditions.sunset)?.let { SmallReading(Icons.Filled.WbTwilight, "↓ $it") }
-            MoonIcon(conditions.moonPhaseAngle)
+            MoonIcon(conditions.moonPhaseAngle, southern = conditions.southern)
         }
     }
 }
@@ -462,7 +475,7 @@ fun SmallReading(icon: ImageVector, text: String) {
  * How much each factor pushes the index up or down, in words with up to three dots for how
  * hard, with the reading behind each factor.
  */
-class Factor(val name: String, val value: Double, val icon: ImageVector? = null, val reading: String? = null, val trend: Int? = null, val moonPhase: Double? = null)
+class Factor(val name: String, val value: Double, val icon: ImageVector? = null, val reading: String? = null, val trend: Int? = null, val moonPhase: Double? = null, val southern: Boolean = false)
 
 @Composable
 fun FactorBreakdown(factors: List<Factor>, title: String = stringResource(R.string.what_drives_this_window)) {
@@ -481,7 +494,7 @@ fun FactorBreakdown(factors: List<Factor>, title: String = stringResource(R.stri
                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp),
             ) {
                 Box(Modifier.width(22.dp), contentAlignment = Alignment.Center) {
-                    if (factor.moonPhase != null) MoonIcon(factor.moonPhase, 18.dp)
+                    if (factor.moonPhase != null) MoonIcon(factor.moonPhase, 18.dp, factor.southern)
                     else if (factor.icon != null) Icon(factor.icon, null, Modifier.size(20.dp), tint = colors.accent)
                 }
                 Column(Modifier.weight(1f)) {

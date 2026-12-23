@@ -1,5 +1,9 @@
 package com.dautovri.bitecurve.ui
 
+import kotlinx.coroutines.async
+import kotlinx.coroutines.CoroutineScope
+import com.dautovri.bitecurve.BiteCurveApp
+import androidx.compose.runtime.saveable.rememberSaveable
 import android.Manifest
 import android.content.Context
 import android.content.Intent
@@ -144,30 +148,41 @@ private fun places(addresses: List<Address>?): List<Place> = (addresses ?: empty
     Place(title, subtitle, a.latitude, a.longitude)
 }.filter { it.title.isNotEmpty() }
 
+/**
+ * Runs a geocoder call and waits `millis` for it at most. The call blocks its thread and cannot be
+ * interrupted, so it runs apart from the caller: a timeout inside it would wait for it to end.
+ */
+private suspend fun <T> geocode(scope: CoroutineScope, millis: Long, call: () -> T?): T? {
+    if (!Geocoder.isPresent()) return null
+    val answer = scope.async(Dispatchers.IO) { runCatching(call).getOrNull() }
+    return withTimeoutOrNull(millis) { answer.await() }
+}
+
 /** Android's own geocoder: no key and no account. Empty when it does not answer (offline). */
 @Suppress("DEPRECATION")
-private suspend fun search(context: Context, query: String): List<Place> = withContext(Dispatchers.IO) {
-    if (!Geocoder.isPresent()) return@withContext emptyList()
-    runCatching { places(Geocoder(context, Locale.getDefault()).getFromLocationName(query, 5)) }.getOrDefault(emptyList())
-}
+private suspend fun search(app: BiteCurveApp, query: String): List<Place> =
+    places(geocode(app.scope, 8000) { Geocoder(app, Locale.getDefault()).getFromLocationName(query, 5) })
 
 /** What is known about the crosshair: a name to suggest, the country, and the water the map shows. */
 private data class Suggestion(
     val name: String? = null, val regionCode: String? = null, val water: SpotWater = SpotWater(),
     /** Where the pin is, for the fish list: the same coordinates the spot editor uses later. */
     val fishRegion: com.dautovri.bitecurve.core.FishRegion? = null,
-)
+    val latitude: Double = 0.0,
+) : java.io.Serializable
 
 @Suppress("DEPRECATION")
-private suspend fun lookup(context: Context, latitude: Double, longitude: Double): Suggestion =
+private suspend fun lookup(app: BiteCurveApp, latitude: Double, longitude: Double): Suggestion {
     // Three seconds at most, so adding a spot never hangs without signal.
-    withTimeoutOrNull(3000) {
-        withContext(Dispatchers.IO) {
-            if (!Geocoder.isPresent()) return@withContext Suggestion()
-            val a = runCatching { Geocoder(context, Locale.getDefault()).getFromLocation(latitude, longitude, 1)?.firstOrNull() }.getOrNull()
-            Suggestion(a?.locality ?: a?.subAdminArea ?: a?.adminArea, a?.countryCode)
-        }
-    } ?: Suggestion()
+    val a = geocode(app.scope, 3000) { Geocoder(app, Locale.getDefault()).getFromLocation(latitude, longitude, 1)?.firstOrNull() }
+    return Suggestion(a?.locality ?: a?.subAdminArea ?: a?.adminArea, a?.countryCode)
+}
+
+/** From here north (or south) fresh water holds trout, not walleye or pike, as on iPhone. */
+private const val coldLatitude = 55.0
+
+/** Below this zoom the crosshair covers whole counties: nobody means that point. */
+private const val minAddZoom = 8.0
 
 private fun hasLocationPermission(context: Context): Boolean =
     ContextCompat.checkSelfPermission(context, Manifest.permission.ACCESS_COARSE_LOCATION) == PackageManager.PERMISSION_GRANTED ||
@@ -180,13 +195,14 @@ private fun currentLocation(context: Context, onResult: (LatLng?) -> Unit) {
     val providers = manager.getProviders(true)
     val last = providers.mapNotNull { runCatching { manager.getLastKnownLocation(it) }.getOrNull() }.maxByOrNull { it.time }
     if (last != null && System.currentTimeMillis() - last.time < 10 * 60_000) return onResult(LatLng(last.latitude, last.longitude))
-    val provider = listOf(LocationManager.NETWORK_PROVIDER, LocationManager.GPS_PROVIDER).firstOrNull { it in providers }
+    val provider = listOf(LocationManager.FUSED_PROVIDER, LocationManager.NETWORK_PROVIDER, LocationManager.GPS_PROVIDER).firstOrNull { it in providers }
         ?: return onResult(last?.let { LatLng(it.latitude, it.longitude) })
     val signal: android.os.CancellationSignal? = null
-    LocationManagerCompat.getCurrentLocation(manager, provider, signal, ContextCompat.getMainExecutor(context), androidx.core.util.Consumer<android.location.Location?> { location ->
+    // Permission or the provider can go away between the check and the call.
+    runCatching { LocationManagerCompat.getCurrentLocation(manager, provider, signal, ContextCompat.getMainExecutor(context), androidx.core.util.Consumer<android.location.Location?> { location ->
         val best = location ?: last
         onResult(best?.let { LatLng(it.latitude, it.longitude) })
-    })
+    }) }.onFailure { onResult(null) }
 }
 
 /**
@@ -212,19 +228,25 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onOpenSpot: (S
     /** Counts camera moves, so the pins drawn over the map follow it. */
     var cameraTick by remember { mutableIntStateOf(0) }
     var center by remember { mutableStateOf<LatLng?>(null) }
-    var selectedSpotId by remember { mutableStateOf<String?>(null) }
+    var selectedSpotId by rememberSaveable { mutableStateOf<String?>(null) }
+    /** Latitude, longitude and zoom the map was left at. */
+    var camera by rememberSaveable { mutableStateOf<DoubleArray?>(null) }
+    val quarter = quarterHour()
     /** The spot whose settings sheet is open, from the edit button on its card. */
-    var editingSpotId by remember { mutableStateOf<String?>(null) }
+    var editingSpotId by rememberSaveable { mutableStateOf<String?>(null) }
     var myLocation by remember { mutableStateOf<LatLng?>(null) }
     var showLocationHelp by remember { mutableStateOf(false) }
+    var locating by remember { mutableStateOf(false) }
+    /** The last search came back empty, or did not come back. */
+    var notFound by remember { mutableStateOf(false) }
     var query by remember { mutableStateOf("") }
     var results by remember { mutableStateOf<List<Place>>(emptyList()) }
     /** Set while the field shows the chosen place's name, which is not a new search. */
     var showingChoice by remember { mutableStateOf(false) }
     val searchFocus = remember { FocusRequester() }
     /** The crosshair position the lookup was made for; the spot is saved exactly there. */
-    var pending by remember { mutableStateOf<LatLng?>(null) }
-    var suggestion by remember { mutableStateOf(Suggestion()) }
+    var pending by rememberSaveable { mutableStateOf<LatLng?>(null) }
+    var suggestion by rememberSaveable { mutableStateOf(Suggestion()) }
     var lookingUp by remember { mutableStateOf(false) }
     /** Today's best-window index and the fish the water suits, per spot, from saved forecasts. */
     var indices by remember { mutableStateOf<Map<String, Double?>>(emptyMap()) }
@@ -265,10 +287,14 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onOpenSpot: (S
             m.uiSettings.attributionGravity = android.view.Gravity.BOTTOM or android.view.Gravity.END
             val first = app.store.data.value.spots.firstOrNull()
             m.cameraPosition = CameraPosition.Builder()
-                .target(first?.let { LatLng(it.latitude, it.longitude) } ?: LatLng(30.0, 10.0))
-                .zoom(if (first != null) 10.0 else 1.5).build()
+                .target(camera?.let { LatLng(it[0], it[1]) } ?: first?.let { LatLng(it.latitude, it.longitude) } ?: LatLng(30.0, 10.0))
+                .zoom(camera?.get(2) ?: if (first != null) 10.0 else 1.5).build()
             m.addOnCameraMoveListener { cameraTick += 1; center = m.cameraPosition.target }
-            m.addOnCameraIdleListener { cameraTick += 1; center = m.cameraPosition.target }
+            m.addOnCameraIdleListener {
+                cameraTick += 1
+                center = m.cameraPosition.target
+                center?.let { camera = doubleArrayOf(it.latitude, it.longitude, m.cameraPosition.zoom) }
+            }
             m.addOnMapClickListener { selectedSpotId = null; focus.clearFocus(); false }
             center = m.cameraPosition.target
             map = m
@@ -285,11 +311,16 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onOpenSpot: (S
     }
 
     fun centerOnMe() {
+        if (locating) return
+        // Location switched off for the whole phone: no fix would ever come.
+        if (!LocationManagerCompat.isLocationEnabled(context.getSystemService(LocationManager::class.java))) { showLocationHelp = true; return }
+        locating = true
         currentLocation(context) { location ->
+            locating = false
             if (location != null) {
                 myLocation = location
                 flyTo(location, 12.0)
-            }
+            } else notice(context, R.string.catch_no_precise_position)
         }
     }
     val askLocation = rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { granted ->
@@ -316,9 +347,11 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onOpenSpot: (S
     LaunchedEffect(query) {
         val trimmed = query.trim()
         if (showingChoice) return@LaunchedEffect
+        notFound = false
         if (trimmed.length < 2) { results = emptyList(); return@LaunchedEffect }
         delay(400)
-        results = search(context, trimmed)
+        results = search(app, trimmed)
+        notFound = results.isEmpty()
     }
     fun choose(place: Place) {
         focus.clearFocus()
@@ -328,7 +361,7 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onOpenSpot: (S
         flyTo(LatLng(place.latitude, place.longitude), 11.0)
     }
 
-    LaunchedEffect(lastPrefetch, spots.joinToString { "${it.id}${it.waterRaw}${it.speciesRaw}${it.waterTempC}" }) {
+    LaunchedEffect(lastPrefetch, quarter, spots.joinToString { "${it.id}${it.waterRaw}${it.speciesRaw}${it.waterTempC}${it.bankBearingDeg}${it.latitude}${it.longitude}${it.timeZoneId}" }) {
         val service = app.forecasts
         val freshIndices = HashMap<String, Double?>()
         val freshOutlooks = HashMap<String, SpotOutlook?>()
@@ -402,7 +435,10 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onOpenSpot: (S
                     Modifier.size(44.dp).clip(CircleShape).background(colors.card.copy(alpha = 0.94f)).border(1.dp, colors.stroke, CircleShape)
                         .clickable(onClick = ::requestCenter).semantics { contentDescription = label; role = Role.Button },
                     contentAlignment = Alignment.Center,
-                ) { Icon(Icons.Filled.MyLocation, null, Modifier.size(20.dp), tint = colors.accent) }
+                ) {
+                    if (locating) CircularProgressIndicator(Modifier.size(20.dp), strokeWidth = 2.dp, color = colors.accent)
+                    else Icon(Icons.Filled.MyLocation, null, Modifier.size(20.dp), tint = colors.accent)
+                }
                 val settingsLabel = stringResource(R.string.settings)
                 Box(
                     Modifier.size(44.dp).clip(CircleShape).background(colors.card.copy(alpha = 0.94f)).border(1.dp, colors.stroke, CircleShape)
@@ -420,6 +456,12 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onOpenSpot: (S
                         }
                     }
                 }
+            }
+            if (notFound && query.isNotBlank()) {
+                Text(
+                    stringResource(R.string.place_not_found), style = MaterialTheme.typography.bodyMedium, color = colors.primaryText,
+                    modifier = Modifier.fillMaxWidth().background(colors.card.copy(alpha = 0.96f), RoundedCornerShape(14.dp)).border(1.dp, colors.stroke, RoundedCornerShape(14.dp)).padding(horizontal = 12.dp, vertical = 10.dp),
+                )
             }
             if (spots.isNotEmpty()) {
                 Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -445,6 +487,10 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onOpenSpot: (S
                         val at = center
                         if (!unlimitedSpots && spots.size >= Entitlements.freeSpotLimit) {
                             onPaywall(PaywallContext.SPOTS)
+                        } else if (at != null && (map?.cameraPosition?.zoom ?: 0.0) < minAddZoom) {
+                            // Seen from this high the point is a guess: go closer instead of saving it.
+                            notice(context, R.string.zoom_in_first)
+                            flyTo(at, minOf(minAddZoom, (map?.cameraPosition?.zoom ?: 0.0) + 3))
                         } else if (at != null && !lookingUp) {
                             focus.clearFocus()
                             // The water there, read from the map as it is now; then the place's
@@ -453,8 +499,8 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onOpenSpot: (S
                             val water = map?.let { waterAt(it, context.resources.displayMetrics.density, at) } ?: SpotWater()
                             lookingUp = true
                             scope.launch {
-                                suggestion = lookup(context, at.latitude, at.longitude)
-                                    .copy(water = water, fishRegion = com.dautovri.bitecurve.core.FishRegion.of(at.latitude, at.longitude))
+                                suggestion = lookup(app, at.latitude, at.longitude)
+                                    .copy(water = water, fishRegion = com.dautovri.bitecurve.core.FishRegion.of(at.latitude, at.longitude), latitude = at.latitude)
                                 lookingUp = false
                                 pending = at
                             }
@@ -479,7 +525,8 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onOpenSpot: (S
             // Pan the map so the crosshair sits on the new place; the spot jumps there. Its zone
             // is looked up again for the new place.
             onMove = {
-                center?.let { at ->
+                if ((map?.cameraPosition?.zoom ?: 0.0) < minAddZoom) notice(context, R.string.zoom_in_first)
+                else center?.let { at ->
                     app.store.updateSpot(id) { it.copy(latitude = at.latitude, longitude = at.longitude, timeZoneId = null) }
                     editingSpotId = null
                     selectedSpotId = null
@@ -498,7 +545,10 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onOpenSpot: (S
             confirmButton = {
                 TextButton({
                     showLocationHelp = false
-                    context.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", context.packageName, null)))
+                    // The app may, but the phone's own switch is off: that is another page.
+                    val intent = if (hasLocationPermission(context)) Intent(Settings.ACTION_LOCATION_SOURCE_SETTINGS)
+                        else Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", context.packageName, null))
+                    runCatching { context.startActivity(intent) }
                 }) { Text(stringResource(R.string.open_settings)) }
             },
             dismissButton = { TextButton({ showLocationHelp = false }) { Text(stringResource(R.string.cancel)) } },
@@ -545,10 +595,11 @@ private fun outlook(spot: Spot, tide: TideStation?, service: ForecastService): S
 private fun AddSpotDialog(suggestion: Suggestion, onDismiss: () -> Unit, onSave: (String, WaterType, Species) -> Unit) {
     val context = LocalContext.current
     val region = suggestion.regionCode ?: Locale.getDefault().country
-    var name by remember { mutableStateOf((suggestion.water.name ?: suggestion.name ?: "").take(60)) }
-    val found = suggestion.water.water ?: WaterType.WARM_FRESHWATER
-    var water by remember { mutableStateOf(found) }
-    var species by remember { mutableStateOf(Species.defaultSpecies(region, found)) }
+    var name by rememberSaveable { mutableStateOf((suggestion.water.name ?: suggestion.name ?: "").take(60)) }
+    val found = (suggestion.water.water ?: WaterType.WARM_FRESHWATER)
+        .let { if (it == WaterType.WARM_FRESHWATER && abs(suggestion.latitude) >= coldLatitude) WaterType.COLD_FRESHWATER else it }
+    var water by rememberSaveable { mutableStateOf(found) }
+    var species by rememberSaveable { mutableStateOf(Species.defaultSpecies(region, found)) }
     AlertDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.name_this_spot)) },
@@ -757,7 +808,8 @@ private fun Crosshair(center: LatLng?, modifier: Modifier) {
             }
         }
         if (center != null) {
-            val text = "${number(abs(center.latitude), 4)}° ${if (center.latitude >= 0) "N" else "S"}  ${number(abs(center.longitude), 4)}° ${if (center.longitude >= 0) "E" else "W"}"
+            // Isolated left to right: Arabic and Hebrew lines would move the letters to the wrong number.
+            val text = "\u2066${number(abs(center.latitude), 4)}° ${if (center.latitude >= 0) "N" else "S"}  ${number(abs(center.longitude), 4)}° ${if (center.longitude >= 0) "E" else "W"}\u2069"
             Text(
                 text, style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.Medium, color = colors.primaryText, maxLines = 1, softWrap = false,
                 modifier = Modifier.padding(top = 80.dp).background(colors.card.copy(alpha = 0.9f), CircleShape).border(0.5.dp, colors.stroke, CircleShape).padding(horizontal = 8.dp, vertical = 3.dp),

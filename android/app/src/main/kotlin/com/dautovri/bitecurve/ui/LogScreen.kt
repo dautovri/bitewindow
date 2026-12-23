@@ -1,5 +1,6 @@
 package com.dautovri.bitecurve.ui
 
+import androidx.compose.material3.AlertDialog
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.LocalIndication
@@ -485,6 +486,7 @@ private fun TotalStatCard(icon: ImageVector, value: String, label: String, modif
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
 private fun TripHistoryCard(trip: Trip, spot: Spot?, onDelete: () -> Unit) {
+    var confirmsDelete by remember { mutableStateOf(false) }
     val context = LocalContext.current
     val colors = Theme.colors
     val zone = spot?.zone ?: ZoneId.systemDefault()
@@ -506,7 +508,7 @@ private fun TripHistoryCard(trip: Trip, spot: Spot?, onDelete: () -> Unit) {
                 .semantics(mergeDescendants = true) {
                     customActions = listOfNotNull(
                         share?.let { CustomAccessibilityAction(shareLabel) { it(); true } },
-                        CustomAccessibilityAction(delete) { onDelete(); true },
+                        CustomAccessibilityAction(delete) { confirmsDelete = true; true },
                     )
                 },
         ) {
@@ -562,8 +564,18 @@ private fun TripHistoryCard(trip: Trip, spot: Spot?, onDelete: () -> Unit) {
           }
         }
         DropdownMenu(menu, { menu = false }) {
-            DropdownMenuItem(text = { Text(delete) }, leadingIcon = { Icon(Icons.Filled.Delete, null) }, onClick = { menu = false; onDelete() })
+            DropdownMenuItem(text = { Text(delete) }, leadingIcon = { Icon(Icons.Filled.Delete, null) }, onClick = { menu = false; confirmsDelete = true })
         }
+    }
+    if (confirmsDelete) {
+        // Its photos go with it, for good.
+        AlertDialog(
+            onDismissRequest = { confirmsDelete = false },
+            title = { Text(delete) },
+            text = { Text(listOfNotNull(spot?.name, dateAndTime(context, trip.startedAt, zone), stringResource(R.string.fish_caught_x, trip.catchCount)).joinToString("\n")) },
+            confirmButton = { TextButton({ confirmsDelete = false; onDelete() }) { Text(delete, color = MaterialTheme.colorScheme.error) } },
+            dismissButton = { TextButton({ confirmsDelete = false }) { Text(stringResource(R.string.cancel)) } },
+        )
     }
 }
 

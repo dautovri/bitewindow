@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 10 and 11. Catch photos stay on the device, as the app says; forecasts are downloaded again. -->
+<full-backup-content>
+    <exclude domain="file" path="catch_photos/" />
+    <exclude domain="file" path="forecasts/" />
+</full-backup-content>

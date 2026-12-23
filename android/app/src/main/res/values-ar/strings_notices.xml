@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">لم يُعثر على شيء. تحقّق من الكتابة ومن اتصالك.</string>
+    <string name="zoom_in_first">كبّر الخريطة على مكان صيدك أولًا.</string>
+    <string name="nothing_to_restore">لم يُعثر على مشتريات في حساب Google هذا.</string>
+    <string name="play_unreachable">تعذّر الوصول إلى Google Play. حاول لاحقًا.</string>
+    <string name="could_not_save">تعذّر الحفظ. تحقّق من المساحة الخالية في هاتفك.</string>
+    <string name="photo_not_added">تعذّرت إضافة الصورة.</string>
+</resources>

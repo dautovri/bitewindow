@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">לא נמצא דבר. כדאי לבדוק את האיות ואת החיבור.</string>
+    <string name="zoom_in_first">קודם צריך להתקרב במפה אל מקום הדיג.</string>
+    <string name="nothing_to_restore">לא נמצאו רכישות בחשבון Google הזה.</string>
+    <string name="play_unreachable">לא ניתן להתחבר ל-Google Play. אפשר לנסות שוב מאוחר יותר.</string>
+    <string name="could_not_save">לא ניתן לשמור. כדאי לבדוק את המקום הפנוי בטלפון.</string>
+    <string name="photo_not_added">לא ניתן להוסיף את התמונה.</string>
+</resources>

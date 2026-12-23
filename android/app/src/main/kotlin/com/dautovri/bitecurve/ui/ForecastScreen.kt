@@ -125,7 +125,7 @@ fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onPlanner: () 
     val entrance = rememberEntrance("home", Motion.ENTER, ready = spots.isNotEmpty())
 
     // A spot added, removed or changed: the alerts follow.
-    LaunchedEffect(spots.joinToString { "${it.id}${it.name}${it.waterRaw}${it.speciesRaw}${it.waterTempC}" }) {
+    LaunchedEffect(spots.joinToString { "${it.id}${it.name}${it.waterRaw}${it.speciesRaw}${it.waterTempC}${it.bankBearingDeg}${it.latitude}${it.longitude}" }) {
         delay(4000)
         com.dautovri.bitecurve.alerts.BiteAlerts.reschedule(app)
     }
@@ -202,14 +202,20 @@ private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onEdit: () 
     var snapshot by remember(spot.id) { mutableStateOf(SpotSnapshot()) }
     var loaded by remember(spot.id) { mutableStateOf(false) }
     var menu by remember { mutableStateOf(false) }
+    var confirmsDelete by remember { mutableStateOf(false) }
+    /** The spot settings the card was last filled for. */
+    var filledFor by remember { mutableStateOf<List<Any?>?>(null) }
+    val quarter = quarterHour()
 
-    LaunchedEffect(spot.id, spot.waterRaw, spot.speciesRaw, spot.waterTempC, spot.bankBearingDeg, spot.timeZoneId, lastPrefetch) {
+    LaunchedEffect(spot.id, spot.waterRaw, spot.speciesRaw, spot.waterTempC, spot.bankBearingDeg, spot.timeZoneId, lastPrefetch, quarter) {
         val service = app.forecasts
         // Saved forecast first, so the card fills at once with weak or no signal;
         // the network result (up to the 10 s timeout) replaces it.
         val saved = service.saved(spot.latitude, spot.longitude)
+        // A card already filled for this spot stays as it is until the new answer is in.
+        val settings = listOf(spot.waterRaw, spot.speciesRaw, spot.waterTempC, spot.bankBearingDeg, spot.timeZoneId)
         if (saved != null) {
-            snapshot = snapshot(spot, spot.context(service), saved)
+            if (!loaded || filledFor != settings) snapshot = snapshot(spot, spot.context(service), saved)
             loaded = true
         } else if (snapshot.today == null) {
             // Nothing saved yet (a new spot): sun and moon alone until the weather is in, rather
@@ -222,6 +228,7 @@ private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onEdit: () 
         // Shown at once, with its status, before the water request (which can take its full timeout).
         snapshot = snapshot(spot, spot.context(service).copy(tide = tide), forecast)
         loaded = true
+        filledFor = settings
         // The water estimate feeds the score; the context is rebuilt once it is in.
         service.waterEstimate(spot.latitude, spot.longitude, spot.isSalt)
         snapshot = snapshot(spot, spot.context(service).copy(tide = tide), forecast)
@@ -236,7 +243,7 @@ private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onEdit: () 
             Modifier
                 .clip(RoundedCornerShape(Theme.cardRadius))
                 .combinedClickable(onClick = onOpen, onLongClick = { menu = true })
-                .semantics { customActions = listOf(CustomAccessibilityAction(edit) { onEdit(); true }, CustomAccessibilityAction(delete) { onDelete(); true }) },
+                .semantics { customActions = listOf(CustomAccessibilityAction(edit) { onEdit(); true }, CustomAccessibilityAction(delete) { confirmsDelete = true; true }) },
         ) {
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -308,9 +315,10 @@ private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onEdit: () 
             DropdownMenuItem(
                 text = { Text(delete) },
                 leadingIcon = { Icon(Icons.Filled.Delete, null) },
-                onClick = { menu = false; onDelete() },
+                onClick = { menu = false; confirmsDelete = true },
             )
         }
         Spacer(Modifier.width(0.dp))
     }
+    if (confirmsDelete) DeleteSpotDialog(onDismiss = { confirmsDelete = false }, onDelete = onDelete)
 }

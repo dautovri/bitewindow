@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">Nu s-a găsit nimic. Verifică ortografia și conexiunea.</string>
+    <string name="zoom_in_first">Mai întâi mărește harta la apa ta.</string>
+    <string name="nothing_to_restore">Nu s-au găsit achiziții pentru acest cont Google.</string>
+    <string name="play_unreachable">Google Play nu poate fi contactat. Încearcă mai târziu.</string>
+    <string name="could_not_save">Nu s-a putut salva. Verifică spațiul liber din telefon.</string>
+    <string name="photo_not_added">Fotografia nu a putut fi adăugată.</string>
+</resources>

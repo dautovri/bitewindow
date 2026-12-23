@@ -1,5 +1,6 @@
 package com.dautovri.bitecurve.ui
 
+import androidx.lifecycle.compose.LifecycleResumeEffect
 import android.Manifest
 import android.app.Activity
 import android.content.Context
@@ -95,7 +96,14 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
     val isPro by app.entitlements.isPro.collectAsStateWithLifecycle()
     val hasSubscription by app.entitlements.hasSubscription.collectAsStateWithLifecycle()
     val unlimitedSpots by app.entitlements.hasUnlimitedSpots.collectAsStateWithLifecycle()
-    val alertsOn by app.prefs.alertsEnabled.collectAsStateWithLifecycle()
+    val alertsWanted by app.prefs.alertsEnabled.collectAsStateWithLifecycle()
+    // Blocked in Android's settings since: nothing would come, so the switch does not claim it.
+    var alertsAllowed by remember { mutableStateOf(BiteAlerts.isAuthorized(context)) }
+    LifecycleResumeEffect(Unit) {
+        alertsAllowed = BiteAlerts.isAuthorized(context)
+        onPauseOrDispose { }
+    }
+    val alertsOn = alertsWanted && alertsAllowed
     val threshold by app.prefs.alertThreshold.collectAsStateWithLifecycle()
     val lastPrefetch by app.forecasts.lastPrefetch.collectAsStateWithLifecycle()
     /** Android refused notifications: the switch goes back off and the footer says where to allow them. */
@@ -107,7 +115,7 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
     val deletingShared by app.sharing.deleting.collectAsStateWithLifecycle()
     val deleteFailed by app.sharing.deleteFailed.collectAsStateWithLifecycle()
 
-    val turnOnAlerts = rememberTurnOnAlerts { on -> alertsDenied = !on }
+    val turnOnAlerts = rememberTurnOnAlerts { on -> alertsDenied = !on; alertsAllowed = BiteAlerts.isAuthorized(context) }
 
     Scaffold(
         containerColor = colors.background,
@@ -146,7 +154,7 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
                 }
 
                 Section(
-                    footer = stringResource(if (alertsDenied) R.string.notifications_are_off_for_bitecurve_allow_them_i else R.string.a_notification_an_hour_before_a_good_window_at_o),
+                    footer = stringResource(if (alertsDenied || (alertsWanted && !alertsAllowed)) R.string.notifications_are_off_for_bitecurve_allow_them_i else R.string.a_notification_an_hour_before_a_good_window_at_o),
                 ) {
                     SwitchRow(stringResource(R.string.bite_alerts), alertsOn) { on ->
                         if (!on) {
@@ -294,7 +302,7 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
                     LinkRow(stringResource(R.string.terms_of_use)) { open(context, Legal.terms) }
                     Hairline()
                     // A purchase made on another phone, or before a reinstall.
-                    LinkRow(stringResource(R.string.restore_purchases)) { app.entitlements.requestRefresh() }
+                    LinkRow(stringResource(R.string.restore_purchases)) { app.entitlements.restore(context) }
                 }
             }
         }

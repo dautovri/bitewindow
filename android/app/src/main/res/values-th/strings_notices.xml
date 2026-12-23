@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">ไม่พบผลลัพธ์ ตรวจตัวสะกดและการเชื่อมต่อ</string>
+    <string name="zoom_in_first">ซูมเข้าไปที่แหล่งตกปลาของคุณก่อน</string>
+    <string name="nothing_to_restore">ไม่พบการซื้อในบัญชี Google นี้</string>
+    <string name="play_unreachable">ติดต่อ Google Play ไม่ได้ ลองอีกครั้งภายหลัง</string>
+    <string name="could_not_save">บันทึกไม่ได้ ตรวจพื้นที่ว่างในโทรศัพท์</string>
+    <string name="photo_not_added">เพิ่มรูปไม่ได้</string>
+</resources>

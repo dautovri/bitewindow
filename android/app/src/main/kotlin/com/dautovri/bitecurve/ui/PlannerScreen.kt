@@ -95,7 +95,8 @@ fun PlannerScreen(onBack: () -> Unit, onOpen: (Spot, Double) -> Unit, onPaywall:
     // The days in the header: calendar dates, starting with the phone's today.
     val dayLabels = (0 until horizon).map { startOfDay(nowSeconds(), phone, it.toLong()) }
 
-    LaunchedEffect(lastPrefetch, isPro, spots.joinToString { "${it.id}${it.waterRaw}${it.speciesRaw}${it.waterTempC}" }) {
+    val quarter = quarterHour()
+    LaunchedEffect(lastPrefetch, isPro, quarter, spots.joinToString { "${it.id}${it.waterRaw}${it.speciesRaw}${it.waterTempC}${it.bankBearingDeg}${it.timeZoneId}" }) {
         val inputs = DayOutlooks.inputs(spots, app.forecasts)
         rows = DayOutlooks.compute(inputs, horizon + 1)
         // Nothing saved, or a saved copy whose hours have all gone by.

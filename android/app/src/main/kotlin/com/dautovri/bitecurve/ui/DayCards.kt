@@ -122,7 +122,7 @@ private fun tideHeight(metres: Double): String {
  * @param now set on today: the row starts at the current hour and past hours fade.
  */
 @Composable
-fun HourlyCard(hours: List<HourConditions>, points: List<ScorePoint>?, sunrise: Double?, sunset: Double?, zone: java.time.ZoneId, now: Double?) {
+fun HourlyCard(hours: List<HourConditions>, points: List<ScorePoint>?, latitude: Double, longitude: Double, zone: java.time.ZoneId, now: Double?) {
     val colors = Theme.colors
     val hasGusts = hours.any { gustKmh(it) != null }
     val hasPrecip = hours.any { precipShown(it) != null }
@@ -152,15 +152,16 @@ fun HourlyCard(hours: List<HourConditions>, points: List<ScorePoint>?, sunrise: 
             }
             LazyRow(state = state, horizontalArrangement = Arrangement.spacedBy(2.dp)) {
                 items(hours.distinctBy { it.time }, key = { it.time }) { hour ->
-                    HourColumn(hour, points, sunrise, sunset, zone, now, hasGusts, hasPrecip, unit)
+                    HourColumn(hour, points, latitude, longitude, zone, now, hasGusts, hasPrecip, unit)
                 }
             }
         }
     }
 }
 
-private fun isNight(time: Double, sunrise: Double?, sunset: Double?): Boolean =
-    (sunrise != null && time < sunrise - 1800) || (sunset != null && time > sunset)
+/** Whether the sun is down, from its height: right in polar night and where it sets after midnight too. */
+internal fun isNight(time: Double, latitude: Double, longitude: Double): Boolean =
+    Astro.altitude(Astro.Body.SUN, time, latitude, longitude) < -0.833
 
 private fun skyIcon(hour: HourConditions, night: Boolean): ImageVector {
     val chance = hour.precipChance
@@ -174,7 +175,7 @@ private fun skyIcon(hour: HourConditions, night: Boolean): ImageVector {
 
 @Composable
 private fun HourColumn(
-    hour: HourConditions, points: List<ScorePoint>?, sunrise: Double?, sunset: Double?, zone: java.time.ZoneId, now: Double?,
+    hour: HourConditions, points: List<ScorePoint>?, latitude: Double, longitude: Double, zone: java.time.ZoneId, now: Double?,
     hasGusts: Boolean, hasPrecip: Boolean, unit: String,
 ) {
     val context = LocalContext.current
@@ -207,7 +208,8 @@ private fun HourColumn(
                 )
             }
         }
-        Icon(skyIcon(hour, isNight(hour.time, sunrise, sunset)), null, Modifier.size(20.dp), tint = colors.secondaryText)
+        // The middle of the hour stands for it.
+        Icon(skyIcon(hour, remember(hour.time) { isNight(hour.time + 1800, latitude, longitude) }), null, Modifier.size(20.dp), tint = colors.secondaryText)
         if (hasPrecip) {
             Text(precip ?: " ", style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.SemiBold, color = colors.tide, maxLines = 1)
         }
@@ -274,7 +276,7 @@ class SolunarDay(dayStart: Double, dayEnd: Double, latitude: Double, longitude: 
 }
 
 @Composable
-fun SolunarCard(solunar: SolunarDay, zone: java.time.ZoneId, now: Double?) {
+fun SolunarCard(solunar: SolunarDay, zone: java.time.ZoneId, now: Double?, southern: Boolean = false) {
     val colors = Theme.colors
     BiteCard {
         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
@@ -283,7 +285,7 @@ fun SolunarCard(solunar: SolunarDay, zone: java.time.ZoneId, now: Double?) {
                     stringResource(R.string.day_solunar_times), Modifier.weight(1f), style = MaterialTheme.typography.titleSmall,
                     fontWeight = FontWeight.SemiBold, color = colors.secondaryText,
                 )
-                MoonIcon(solunar.phaseAngle, 16.dp)
+                MoonIcon(solunar.phaseAngle, 16.dp, southern)
                 Text(
                     stringResource(solunar.phaseName) + " · " + percent(solunar.illumination),
                     style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Medium, color = colors.secondaryText,

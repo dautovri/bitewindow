@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">Tiada hasil ditemui. Semak ejaan dan sambungan anda.</string>
+    <string name="zoom_in_first">Zum masuk ke kawasan memancing anda dahulu.</string>
+    <string name="nothing_to_restore">Tiada pembelian ditemui untuk akaun Google ini.</string>
+    <string name="play_unreachable">Tidak dapat menghubungi Google Play. Cuba lagi nanti.</string>
+    <string name="could_not_save">Tidak dapat disimpan. Semak ruang kosong pada telefon anda.</string>
+    <string name="photo_not_added">Foto tidak dapat ditambah.</string>
+</resources>

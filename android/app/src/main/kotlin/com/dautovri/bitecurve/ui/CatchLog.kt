@@ -1,5 +1,7 @@
 package com.dautovri.bitecurve.ui
 
+import kotlinx.coroutines.isActive
+import androidx.compose.foundation.layout.navigationBarsPadding
 import android.Manifest
 import android.content.Context
 import android.content.Intent
@@ -112,26 +114,21 @@ object CatchPhotos {
 
     fun file(context: Context, id: String) = File(folder(context), "$id.jpg")
 
-    private fun backup(context: Context, id: String) = File(folder(context), "$id.bak")
+    /**
+     * The id a new picture is kept under while the editor is open. It takes the place of the saved
+     * one only with Save, so neither Cancel nor a full disk can cost the photo that was there.
+     */
+    fun pendingId(id: String) = "$id.new"
 
-    /** Keeps the saved photo before the editor replaces it, so Cancel can bring it back. */
-    fun keepOriginal(context: Context, id: String) {
-        val original = file(context, id)
-        val copy = backup(context, id)
-        if (original.exists() && !copy.exists()) original.copyTo(copy, overwrite = true)
+    /** Save: the new picture becomes the catch's photo. */
+    fun keepPending(context: Context, id: String): Boolean {
+        val pending = file(context, pendingId(id))
+        val kept = !pending.exists() || pending.renameTo(file(context, id))
+        forget(id)
+        return kept
     }
 
-    /** Cancel: the kept photo returns. Save: the kept copy is dropped. */
-    fun restoreOriginal(context: Context, id: String) {
-        val copy = backup(context, id)
-        if (copy.exists()) {
-            copy.copyTo(file(context, id), overwrite = true)
-            copy.delete()
-            synchronized(cache) { cache.snapshot().keys.filter { it.startsWith(id) }.forEach { cache.remove(it) } }
-        }
-    }
-
-    fun dropOriginal(context: Context, id: String) { backup(context, id).delete() }
+    private fun forget(id: String) = synchronized(cache) { cache.snapshot().keys.filter { it.startsWith(id) }.forEach { cache.remove(it) } }
 
     /** A fresh file the camera app may write into (shared through the FileProvider). */
     fun cameraTarget(context: Context): Pair<File, Uri> {
@@ -164,9 +161,14 @@ object CatchPhotos {
             val scale = minOf(1f, 1600f / max(decoded.width, decoded.height))
             val matrix = Matrix().apply { postScale(scale, scale); postRotate(rotation) }
             val out = Bitmap.createBitmap(decoded, 0, 0, decoded.width, decoded.height, matrix, true)
-            file(context, id).outputStream().use { out.compress(Bitmap.CompressFormat.JPEG, 82, it) }
-            synchronized(cache) { cache.snapshot().keys.filter { it.startsWith(id) }.forEach { cache.remove(it) } }
-            true
+            // Written aside and renamed when whole. Cancelled meanwhile: nothing is left behind.
+            val temp = File.createTempFile("photo", null, context.cacheDir)
+            try {
+                val whole = temp.outputStream().use { out.compress(Bitmap.CompressFormat.JPEG, 82, it) }
+                (whole && isActive && temp.renameTo(file(context, id))).also { forget(id) }
+            } finally {
+                temp.delete()
+            }
         }.getOrDefault(false)
     }
 
@@ -226,7 +228,7 @@ object CatchUnits {
 
     /** A typed value in the shown unit to the stored one; null when empty, unreadable or out of range. */
     fun parse(text: String, factor: Double, range: ClosedFloatingPointRange<Double>): Double? {
-        val value = text.trim().replace(',', '.').toDoubleOrNull() ?: return null
+        val value = parseNumber(text) ?: return null
         if (value <= 0) return null
         return (value * factor).takeIf { it in range }
     }
@@ -338,7 +340,8 @@ private fun CatchEditor(trip: Trip, spot: Spot?, existing: CatchDetail?, onDismi
     val context = LocalContext.current
     val colors = Theme.colors
     val scope = rememberCoroutineScope()
-    val id = rememberSaveable { existing?.id ?: java.util.UUID.randomUUID().toString() }
+    // Opened afresh (not after a rotation): a picture left by an editor that was never closed goes.
+    val id = rememberSaveable { (existing?.id ?: java.util.UUID.randomUUID().toString()).also { CatchPhotos.remove(context, CatchPhotos.pendingId(it)) } }
     val time = rememberSaveable { existing?.time ?: trip.nextDetailTime() }
     var species by rememberSaveable { mutableStateOf(existing?.species ?: if (existing == null) spot?.speciesRaw else null) }
     var length by rememberSaveable { mutableStateOf(CatchUnits.lengthField(existing?.lengthCm)) }
@@ -351,6 +354,10 @@ private fun CatchEditor(trip: Trip, spot: Spot?, existing: CatchDetail?, onDismi
     var photoChanged by rememberSaveable { mutableStateOf(false) }
     var latitude by rememberSaveable { mutableStateOf(existing?.latitude) }
     var longitude by rememberSaveable { mutableStateOf(existing?.longitude) }
+    /** The picture being read in. Save waits for it, or the fish would be stored without it; a rotation starts it again. */
+    var incoming by rememberSaveable { mutableStateOf<String?>(null) }
+    val lengthReadable = length.isBlank() || CatchUnits.parseLength(length) != null
+    val weightReadable = weight.isBlank() || CatchUnits.parseWeight(weight) != null
     var locating by remember { mutableStateOf(false) }
     var noFix by remember { mutableStateOf(false) }
     var deniedAlert by remember { mutableStateOf(false) }
@@ -366,11 +373,13 @@ private fun CatchEditor(trip: Trip, spot: Spot?, existing: CatchDetail?, onDismi
         }
     }
 
-    fun takePhotoFrom(uri: Uri) {
-        scope.launch {
-            if (existing?.hasPhoto == true) withContext(Dispatchers.IO) { CatchPhotos.keepOriginal(context, id) }
-            if (CatchPhotos.save(context, uri, id)) { hasPhoto = true; photoVersion += 1; photoChanged = true }
-        }
+    fun takePhotoFrom(uri: Uri) { incoming = uri.toString() }
+
+    LaunchedEffect(incoming) {
+        val source = incoming ?: return@LaunchedEffect
+        if (CatchPhotos.save(context, Uri.parse(source), CatchPhotos.pendingId(id))) { hasPhoto = true; photoVersion += 1; photoChanged = true }
+        else notice(context, R.string.photo_not_added)
+        incoming = null
     }
 
     val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { result ->
@@ -390,8 +399,13 @@ private fun CatchEditor(trip: Trip, spot: Spot?, existing: CatchDetail?, onDismi
     }
 
     fun save() {
-        CatchPhotos.dropOriginal(context, id)
-        if (!hasPhoto && photoChanged) CatchPhotos.remove(context, id)
+        if (!hasPhoto && photoChanged) {
+            CatchPhotos.remove(context, CatchPhotos.pendingId(id))
+            CatchPhotos.remove(context, id)
+        } else if (photoChanged && !CatchPhotos.keepPending(context, id)) {
+            notice(context, R.string.photo_not_added)
+            return
+        }
         onSave(
             CatchDetail(
                 id = id, time = time, species = species,
@@ -403,19 +417,17 @@ private fun CatchEditor(trip: Trip, spot: Spot?, existing: CatchDetail?, onDismi
     }
 
     fun cancel() {
-        // A photo taken for a fish that was never saved is not kept.
-        if (photoChanged && existing?.hasPhoto != true) CatchPhotos.remove(context, id)
-        CatchPhotos.restoreOriginal(context, id)
+        CatchPhotos.remove(context, CatchPhotos.pendingId(id))
         onDismiss()
     }
 
     Dialog(onDismissRequest = ::cancel, properties = DialogProperties(usePlatformDefaultWidth = false)) {
         Surface(Modifier.fillMaxSize(), color = colors.background) {
-            Column(Modifier.fillMaxSize().imePadding()) {
+            Column(Modifier.fillMaxSize().imePadding().navigationBarsPadding()) {
                 TopAppBar(
                     title = { Text(stringResource(if (existing == null) R.string.catch_new_catch else R.string.catch_title)) },
                     navigationIcon = { TextButton(::cancel) { Text(stringResource(R.string.cancel)) } },
-                    actions = { TextButton(::save) { Text(stringResource(R.string.save), fontWeight = FontWeight.SemiBold) } },
+                    actions = { TextButton(::save, enabled = incoming == null && lengthReadable && weightReadable) { Text(stringResource(R.string.save), fontWeight = FontWeight.SemiBold) } },
                 )
                 Column(
                     Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 8.dp)
@@ -423,7 +435,7 @@ private fun CatchEditor(trip: Trip, spot: Spot?, existing: CatchDetail?, onDismi
                     verticalArrangement = Arrangement.spacedBy(14.dp),
                 ) {
                     // Photo
-                    val shown = CatchDetail(id = id, hasPhoto = hasPhoto, photoVersion = photoVersion)
+                    val shown = CatchDetail(id = if (photoChanged) CatchPhotos.pendingId(id) else id, hasPhoto = hasPhoto, photoVersion = photoVersion)
                     if (hasPhoto) {
                         CatchPhoto(shown, Modifier.fillMaxWidth().aspectRatio(4f / 3f).clip(RoundedCornerShape(Theme.cardRadius)), pixels = 1200)
                     } else {
@@ -466,10 +478,10 @@ private fun CatchEditor(trip: Trip, spot: Spot?, existing: CatchDetail?, onDismi
                         }
                     }
                     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                        OutlinedTextField(length, { length = it }, Modifier.weight(1f), label = { Text(stringResource(R.string.catch_length)) },
+                        OutlinedTextField(length, { length = it }, Modifier.weight(1f), isError = !lengthReadable, label = { Text(stringResource(R.string.catch_length)) },
                             placeholder = { Text(stringResource(R.string.catch_optional)) }, suffix = { Text(CatchUnits.lengthSymbol) }, singleLine = true,
                             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal))
-                        OutlinedTextField(weight, { weight = it }, Modifier.weight(1f), label = { Text(stringResource(R.string.catch_weight)) },
+                        OutlinedTextField(weight, { weight = it }, Modifier.weight(1f), isError = !weightReadable, label = { Text(stringResource(R.string.catch_weight)) },
                             placeholder = { Text(stringResource(R.string.catch_optional)) }, suffix = { Text(CatchUnits.weightSymbol) }, singleLine = true,
                             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal))
                     }

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">No s\'ha trobat res. Comprova l\'ortografia i la connexió.</string>
+    <string name="zoom_in_first">Primer amplia el mapa fins a la teva zona de pesca.</string>
+    <string name="nothing_to_restore">No s\'han trobat compres en aquest compte de Google.</string>
+    <string name="play_unreachable">No s\'ha pogut connectar amb Google Play. Torna-ho a provar més tard.</string>
+    <string name="could_not_save">No s\'ha pogut desar. Comprova l\'espai lliure del telèfon.</string>
+    <string name="photo_not_added">No s\'ha pogut afegir la foto.</string>
+</resources>

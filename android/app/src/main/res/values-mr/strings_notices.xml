@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">काहीही सापडले नाही. शुद्धलेखन आणि इंटरनेट कनेक्शन तपासा.</string>
+    <string name="zoom_in_first">आधी तुमच्या मासेमारीच्या ठिकाणी झूम करा.</string>
+    <string name="nothing_to_restore">या Google खात्यावर कोणतीही खरेदी सापडली नाही.</string>
+    <string name="play_unreachable">Google Play शी संपर्क होऊ शकला नाही. नंतर पुन्हा प्रयत्न करा.</string>
+    <string name="could_not_save">सेव्ह करता आले नाही. फोनमधील मोकळी जागा तपासा.</string>
+    <string name="photo_not_added">फोटो जोडता आला नाही.</string>
+</resources>

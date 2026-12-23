@@ -67,7 +67,7 @@ object BiteAlerts {
     data class Window(val spotId: String, val start: Double, val end: Double)
 
     @Serializable
-    data class Alert(val id: String, val fireDate: Double, val title: String, val body: String, val window: Window? = null)
+    data class Alert(val id: String, val fireDate: Double, val title: String, val body: String, val window: Window? = null, val spotId: String? = null)
 
     const val actionNoFish = "com.dautovri.bitecurve.after.0"
     const val actionOneFish = "com.dautovri.bitecurve.after.1"
@@ -95,6 +95,15 @@ object BiteAlerts {
         pending.filter {
             val window = it.window ?: return@filter false
             window.spotId in existingSpots && window.spotId !in busySpots && window.start - 3600 <= now + 300 && now - it.fireDate < staleAfter
+        }
+
+    /**
+     * Heads-ups about to go off, or due and still held back by a sleeping phone. `plan` lays out
+     * nothing that close, so without this, opening the app in those minutes would drop them.
+     */
+    fun keptDue(pending: List<Alert>, existingSpots: Set<String>, now: Double): List<Alert> =
+        pending.filter {
+            it.window == null && it.spotId in existingSpots && it.fireDate <= now + 300 && it.fireDate > now - 1800
         }
 
     /** The wording, so `plan` can be tested without Android. */
@@ -129,7 +138,7 @@ object BiteAlerts {
                 val soon = window.start - 3600
                 val alerted = soon > now + 300
                 if (alerted) {
-                    alerts.add(Alert("soon.${input.id}.${day.date.toLong()}", soon, input.name, wording.startsInAnHour(range, index)))
+                    alerts.add(Alert("soon.${input.id}.${day.date.toLong()}", soon, input.name, wording.startsInAnHour(range, index), spotId = input.id))
                 }
 
                 // A quarter of an hour after the window, one tap logs how it went. Only for
@@ -153,7 +162,7 @@ object BiteAlerts {
         for ((eve, best) in eveBest) {
             val (input, window) = best
             val range = "${wording.clock(window.start, input.zone)} – ${wording.clock(window.end, input.zone)}"
-            alerts.add(Alert("eve.${eve.toLong()}", eve, wording.tomorrowTitle(), wording.tomorrowBody(input.name, window.meanIndex.roundToInt(), range)))
+            alerts.add(Alert("eve.${eve.toLong()}", eve, wording.tomorrowTitle(), wording.tomorrowBody(input.name, window.meanIndex.roundToInt(), range), spotId = input.id))
         }
         return alerts.sortedBy { it.fireDate }
     }
@@ -246,7 +255,9 @@ object BiteAlerts {
                 inputs.filter { it.id in existing }, days, app.prefs.alertThreshold.value, at, wording,
                 busySpots = busy, keptAfterIds = kept.map { it.id }.toSet(),
             ).take(maxOf(0, maxPending - kept.size))
-            val all = (kept + planned).sortedBy { it.fireDate }
+            // A new forecast that moved the window wins over the alert for the old one.
+            val due = keptDue(scheduled(app), existing, at).filter { d -> planned.none { it.id == d.id } }
+            val all = (kept + due + planned).sortedBy { it.fireDate }
             Log.i("BiteCurve", "scheduling ${all.size} bite alerts, first: ${all.firstOrNull()?.let { "${Instant.ofEpochSecond(it.fireDate.toLong())} ${it.title} | ${it.body}" } ?: "-"}")
             cancelAlarms(context)
             val alarms = context.getSystemService(AlarmManager::class.java)
@@ -354,6 +365,8 @@ class AlertActionReceiver : BroadcastReceiver() {
         // replaced by a short confirmation that takes itself away.
         else BiteAlerts.confirm(context, notification, app.store.data.value.spots.firstOrNull { it.id == spotId }?.name, catches.takeIf { job != null })
         if (job == null) return
+        // On the disk before this short-lived process may end.
+        app.store.flush()
         // Held while the trip's forecast is fetched, so Android does not drop the process. The
         // trip is saved already; past the time a receiver may take, it keeps the neutral estimate.
         val result = goAsync()

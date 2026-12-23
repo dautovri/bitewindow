@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">Nic nenalezeno. Zkontrolujte pravopis a připojení.</string>
+    <string name="zoom_in_first">Nejdřív si přibližte svou vodu.</string>
+    <string name="nothing_to_restore">Pro tento účet Google nebyly nalezeny žádné nákupy.</string>
+    <string name="play_unreachable">Google Play není dostupný. Zkuste to později.</string>
+    <string name="could_not_save">Nepodařilo se uložit. Zkontrolujte volné místo v telefonu.</string>
+    <string name="photo_not_added">Fotku se nepodařilo přidat.</string>
+</resources>

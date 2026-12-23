@@ -20,7 +20,10 @@ import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.async
 import kotlinx.coroutines.launch
+import com.dautovri.bitecurve.R
+import com.dautovri.bitecurve.ui.notice
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withTimeoutOrNull
@@ -152,9 +155,9 @@ class Entitlements(context: Context, private val scope: CoroutineScope) : Purcha
      * Runs in the app's scope, not the caller's: a screen that closes because Pro has just
      * been unlocked must not cancel the acknowledgement that follows.
      */
-    suspend fun refresh() = scope.launch {
+    suspend fun refresh(): Boolean = scope.async {
         refreshing.withLock {
-            if (!connect()) return@withLock
+            if (!connect()) return@withLock false
             val subscriptions = purchases(BillingClient.ProductType.SUBS)
             val oneTime = purchases(BillingClient.ProductType.INAPP)
             fun List<Purchase>.owns(id: String) = any { id in it.products && it.purchaseState == Purchase.PurchaseState.PURCHASED }
@@ -169,12 +172,17 @@ class Entitlements(context: Context, private val scope: CoroutineScope) : Purcha
             val all = (subscriptions ?: emptyList()) + (oneTime ?: emptyList())
             if (subscriptions != null && oneTime != null) pending.value = all.any { it.purchaseState == Purchase.PurchaseState.PENDING }
             acknowledge(all.filter { it.purchaseState == Purchase.PurchaseState.PURCHASED })
+            subscriptions != null && oneTime != null
         }
-    }.join()
+    }.await()
 
-    /** `refresh` for a button: returns at once. */
-    fun requestRefresh() {
-        scope.launch { refresh() }
+    /** "Restore purchases": returns at once, and says how it went when Play has answered. */
+    fun restore(context: Context) {
+        val app = context.applicationContext
+        scope.launch {
+            val reached = refresh()
+            notice(app, if (pro.value) R.string.pro_is_active else if (spots.value) R.string.unlimited_spots_unlocked else if (reached) R.string.nothing_to_restore else R.string.play_unreachable)
+        }
     }
 
     private fun store(next: Owned) {
@@ -243,6 +251,12 @@ class Entitlements(context: Context, private val scope: CoroutineScope) : Purcha
     private fun launch(activity: Activity, product: BillingFlowParams.ProductDetailsParams) {
         val result = client.launchBillingFlow(activity, BillingFlowParams.newBuilder().setProductDetailsParamsList(listOf(product)).build())
         Log.i("BiteCurve", "billing flow: code ${result.responseCode} \"${result.debugMessage}\"")
+        // Play shows its own sheet and its own errors, but only once it has opened.
+        when (result.responseCode) {
+            BillingClient.BillingResponseCode.OK, BillingClient.BillingResponseCode.USER_CANCELED -> {}
+            BillingClient.BillingResponseCode.ITEM_ALREADY_OWNED -> restore(activity)
+            else -> notice(activity, R.string.play_unreachable)
+        }
     }
 
     override fun onPurchasesUpdated(result: BillingResult, purchases: MutableList<Purchase>?) {

@@ -118,18 +118,24 @@ fun SpotEditSheet(spotId: String, onDismiss: () -> Unit, onDelete: (() -> Unit)?
         }
     }
     if (confirmsDelete && onDelete != null) {
-        AlertDialog(
-            onDismissRequest = { confirmsDelete = false },
-            title = { Text(stringResource(R.string.spot_edit_delete_confirm)) },
-            text = { Text(stringResource(R.string.spot_edit_trips_stay)) },
-            confirmButton = {
-                TextButton({ confirmsDelete = false; onDismiss(); onDelete() }, colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error)) {
-                    Text(stringResource(R.string.spot_edit_delete))
-                }
-            },
-            dismissButton = { TextButton({ confirmsDelete = false }) { Text(stringResource(R.string.cancel)) } },
-        )
+        DeleteSpotDialog(onDismiss = { confirmsDelete = false }, onDelete = { onDismiss(); onDelete() })
     }
+}
+
+/** Asked before any spot is deleted, wherever that starts. */
+@Composable
+fun DeleteSpotDialog(onDismiss: () -> Unit, onDelete: () -> Unit) {
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.spot_edit_delete_confirm)) },
+        text = { Text(stringResource(R.string.spot_edit_trips_stay)) },
+        confirmButton = {
+            TextButton({ onDismiss(); onDelete() }, colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error)) {
+                Text(stringResource(R.string.spot_edit_delete))
+            }
+        },
+        dismissButton = { TextButton(onDismiss) { Text(stringResource(R.string.cancel)) } },
+    )
 }
 
 /** The editable fields of a spot in one card. */
@@ -188,6 +194,7 @@ private fun SpotEditor(spot: Spot) {
             Hairline()
             // Kept as text while typing ("68." must not lose its dot); every valid state is
             // stored in °C at once, and an empty field goes back to the estimate.
+            val before = remember(spot.id) { spot.waterTempC }
             var text by remember(spot.id) { mutableStateOf(spot.waterTempC?.let { number(toDisplayTemperature(it), 0, 1) } ?: "") }
             val prompt = waterReading?.takeIf { !it.isMeasured }?.let { "≈ " + number(toDisplayTemperature(it.tempC), 0) } ?: stringResource(R.string.optional)
             val fieldLabel = stringResource(R.string.water_temperature)
@@ -200,18 +207,13 @@ private fun SpotEditor(spot: Spot) {
                         value = text,
                         onValueChange = { typed ->
                             text = typed.take(6)
-                            val trimmed = text.trim().replace(',', '.')
-                            if (trimmed.isEmpty()) {
-                                app.store.updateSpot(spot.id) { it.copy(waterTempC = null) }
-                            } else {
-                                val celsius = trimmed.toDoubleOrNull()?.let { fromDisplayTemperature(it) }
-                                // Liquid water an angler can fish in.
-                                if (celsius != null && celsius >= -3 && celsius <= 40) app.store.updateSpot(spot.id) { it.copy(waterTempC = celsius) }
-                            }
+                            // Unreadable or out of range: back to the reading from before, not the "6" of a "68".
+                            val celsius = if (text.isBlank()) null else parseWaterTemperature(text) ?: before
+                            app.store.updateSpot(spot.id) { it.copy(waterTempC = celsius) }
                         },
                         singleLine = true,
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-                        textStyle = TextStyle(color = colors.accent, fontSize = 16.sp, textAlign = TextAlign.End),
+                        textStyle = TextStyle(color = if (text.isBlank() || parseWaterTemperature(text) != null) colors.accent else MaterialTheme.colorScheme.error, fontSize = 16.sp, textAlign = TextAlign.End),
                         cursorBrush = SolidColor(colors.accent),
                         modifier = Modifier.width(72.dp).semantics { contentDescription = fieldLabel },
                         decorationBox = { inner ->

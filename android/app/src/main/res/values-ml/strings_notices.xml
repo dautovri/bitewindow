@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">ഒന്നും കണ്ടെത്തിയില്ല. അക്ഷരവിന്യാസവും ഇന്റർനെറ്റ് കണക്ഷനും പരിശോധിക്കുക.</string>
+    <string name="zoom_in_first">ആദ്യം നിങ്ങളുടെ മീൻപിടിത്ത സ്ഥലത്തേക്ക് സൂം ചെയ്യുക.</string>
+    <string name="nothing_to_restore">ഈ Google അക്കൗണ്ടിൽ വാങ്ങലുകളൊന്നും കണ്ടെത്തിയില്ല.</string>
+    <string name="play_unreachable">Google Play-യിൽ എത്താനായില്ല. പിന്നീട് വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="could_not_save">സേവ് ചെയ്യാനായില്ല. ഫോണിലെ ഒഴിവുള്ള സ്ഥലം പരിശോധിക്കുക.</string>
+    <string name="photo_not_added">ഫോട്ടോ ചേർക്കാനായില്ല.</string>
+</resources>

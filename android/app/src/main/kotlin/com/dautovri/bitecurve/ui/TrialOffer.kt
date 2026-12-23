@@ -34,6 +34,8 @@ fun TrialOfferEffect(spots: Int, listInFront: Boolean, offer: () -> Unit) {
         if (TrialOffer.lapsed(spots)) app.prefs.offerTrialAfterFirstSpot = false
         if (!applies()) return@LaunchedEffect
         delay(8000)
+        // Without plans from Play (offline, no Play Store) there is nothing to offer: next time then.
+        if (app.entitlements.catalog()?.plans.isNullOrEmpty()) return@LaunchedEffect
         combine(snapshotFlow { front }, lifecycle.currentStateFlow) { list, state -> list && state.isAtLeast(Lifecycle.State.RESUMED) }.first { it }
         // Bought meanwhile: never to Pro.
         if (!applies()) return@LaunchedEffect

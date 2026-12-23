@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">ಏನೂ ಸಿಗಲಿಲ್ಲ. ಕಾಗುಣಿತ ಮತ್ತು ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="zoom_in_first">ಮೊದಲು ನಿಮ್ಮ ಮೀನು ಹಿಡಿಯುವ ಸ್ಥಳಕ್ಕೆ ಜೂಮ್ ಮಾಡಿ.</string>
+    <string name="nothing_to_restore">ಈ Google ಖಾತೆಯಲ್ಲಿ ಯಾವುದೇ ಖರೀದಿ ಸಿಗಲಿಲ್ಲ.</string>
+    <string name="play_unreachable">Google Play ತಲುಪಲಾಗಲಿಲ್ಲ. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="could_not_save">ಉಳಿಸಲಾಗಲಿಲ್ಲ. ಫೋನ್‌ನ ಖಾಲಿ ಜಾಗ ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="photo_not_added">ಫೋಟೋ ಸೇರಿಸಲಾಗಲಿಲ್ಲ.</string>
+</resources>

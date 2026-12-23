@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">找不到結果。請檢查拼字和網路連線。</string>
+    <string name="zoom_in_first">請先放大到您的水域。</string>
+    <string name="nothing_to_restore">此 Google 帳戶沒有購買紀錄。</string>
+    <string name="play_unreachable">無法連線至 Google Play。請稍後再試。</string>
+    <string name="could_not_save">無法儲存。請檢查手機的可用空間。</string>
+    <string name="photo_not_added">無法加入照片。</string>
+</resources>

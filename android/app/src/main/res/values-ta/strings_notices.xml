@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">எதுவும் கிடைக்கவில்லை. எழுத்துப்பிழையையும் இணைய இணைப்பையும் சரிபார்க்கவும்.</string>
+    <string name="zoom_in_first">முதலில் உங்கள் மீன்பிடி இடத்துக்கு பெரிதாக்கவும்.</string>
+    <string name="nothing_to_restore">இந்த Google கணக்கில் வாங்கியவை எதுவும் இல்லை.</string>
+    <string name="play_unreachable">Google Play-ஐ அணுக முடியவில்லை. பிறகு மீண்டும் முயலவும்.</string>
+    <string name="could_not_save">சேமிக்க முடியவில்லை. மொபைலில் காலி இடத்தைச் சரிபார்க்கவும்.</string>
+    <string name="photo_not_added">படத்தைச் சேர்க்க முடியவில்லை.</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">見つかりませんでした。入力内容と接続を確認してください。</string>
+    <string name="zoom_in_first">先に釣り場まで地図を拡大してください。</string>
+    <string name="nothing_to_restore">このGoogleアカウントの購入は見つかりませんでした。</string>
+    <string name="play_unreachable">Google Playに接続できませんでした。後でもう一度お試しください。</string>
+    <string name="could_not_save">保存できませんでした。端末の空き容量を確認してください。</string>
+    <string name="photo_not_added">写真を追加できませんでした。</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">Sonuç bulunamadı. Yazımı ve bağlantınızı kontrol edin.</string>
+    <string name="zoom_in_first">Önce haritayı balık tutacağınız suya yakınlaştırın.</string>
+    <string name="nothing_to_restore">Bu Google hesabında satın alma bulunamadı.</string>
+    <string name="play_unreachable">Google Play\'e ulaşılamadı. Daha sonra tekrar deneyin.</string>
+    <string name="could_not_save">Kaydedilemedi. Telefonunuzdaki boş alanı kontrol edin.</string>
+    <string name="photo_not_added">Fotoğraf eklenemedi.</string>
+</resources>

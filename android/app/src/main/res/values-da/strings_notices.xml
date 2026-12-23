@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">Intet fundet. Tjek stavningen og din forbindelse.</string>
+    <string name="zoom_in_first">Zoom først ind på dit fiskevand.</string>
+    <string name="nothing_to_restore">Ingen køb fundet på denne Google-konto.</string>
+    <string name="play_unreachable">Kunne ikke få forbindelse til Google Play. Prøv igen senere.</string>
+    <string name="could_not_save">Kunne ikke gemmes. Tjek den ledige plads på telefonen.</string>
+    <string name="photo_not_added">Billedet kunne ikke tilføjes.</string>
+</resources>

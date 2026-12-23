@@ -11,7 +11,7 @@ data class SpotWater(
     val water: WaterType? = null,
     /** The map is detailed enough here and shows no water at the point. */
     val looksLikeLand: Boolean = false,
-)
+) : java.io.Serializable
 
 /**
  * The counterpart of iOS's `SpotSuggestion` water check. Android's geocoder cannot tell a lake

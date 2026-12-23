@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/notices_strings.py. -->
+<resources>
+    <string name="place_not_found">Nessun risultato. Controlla l\'ortografia e la connessione.</string>
+    <string name="zoom_in_first">Prima ingrandisci la mappa sul tuo specchio d\'acqua.</string>
+    <string name="nothing_to_restore">Nessun acquisto trovato per questo account Google.</string>
+    <string name="play_unreachable">Impossibile raggiungere Google Play. Riprova più tardi.</string>
+    <string name="could_not_save">Impossibile salvare. Controlla lo spazio libero sul telefono.</string>
+    <string name="photo_not_added">Impossibile aggiungere la foto.</string>
+</resources>
