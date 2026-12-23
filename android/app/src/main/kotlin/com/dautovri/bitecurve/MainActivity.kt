@@ -9,6 +9,10 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.consumeWindowInsets
+import androidx.compose.foundation.layout.only
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.layout.WindowInsetsSides
 import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
@@ -190,7 +194,12 @@ private fun Root() {
                 },
             ) { padding ->
                 // The tab bar already covers the system bar at the bottom; the screens inside must not pad for it again.
-                Box(Modifier.fillMaxSize().padding(bottom = padding.calculateBottomPadding()).consumeWindowInsets(WindowInsets.navigationBars)) {
+                // In landscape the system bar (and a camera cutout) is at a side: keep the header buttons clear of it.
+                Box(
+                    Modifier.fillMaxSize().padding(bottom = padding.calculateBottomPadding())
+                        .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
+                        .consumeWindowInsets(WindowInsets.navigationBars),
+                ) {
                     when (tab) {
                         mapTab -> MapScreen(
                             mapRequest, onRequestHandled = { mapRequest = null },
