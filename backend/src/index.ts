@@ -155,10 +155,13 @@ export async function weather(gh: string, env: Env, policy: Policy): Promise<Res
   return json(body, 200, { "x-cache": "miss", "cache-control": "public, max-age=900" });
 }
 
+// NOAA answers 403 to a request with no User-Agent, and Workers send none by default.
+const NOAA_HEADERS = { "user-agent": "BiteCurve/1.0 (+https://apps.dautov.dev/bitecurve/)" };
+
 async function stations(env: Env): Promise<StationRef[] | null> {
   const cached = await env.WX_CACHE.get("tide:stations");
   if (cached) return JSON.parse(cached);
-  const res = await fetch(stationListUrl());
+  const res = await fetch(stationListUrl(), { headers: NOAA_HEADERS });
   if (!res.ok) return null;
   const list = parseStationList(await res.json());
   // An empty list is a broken response, not "no stations anywhere": caching
@@ -194,7 +197,7 @@ export async function tide(gh: string, env: Env, policy: Policy): Promise<Respon
   let station = null;
   let status: TideStatus = "none_in_range";
   if (near) {
-    const [h, d] = await Promise.all([fetch(harconUrl(near.station.id)), fetch(datumsUrl(near.station.id))]);
+    const [h, d] = await Promise.all([fetch(harconUrl(near.station.id), { headers: NOAA_HEADERS }), fetch(datumsUrl(near.station.id), { headers: NOAA_HEADERS })]);
     if (!h.ok) return json({ error: "upstream", status: h.status }, 502);
     // Without datums the mean level falls back to 0 and every height is off;
     // fail now rather than cache a wrong station for 30 days.
@@ -249,7 +252,7 @@ export async function water(gh: string, kind: WaterKind, env: Env, policy: Polic
   const answer: WaterAnswer = { gh, kind, tempC: null, source: null, asOf: now.toISOString() };
   if (kind === "salt") {
     try {
-      const res = await fetch(sstUrl(gh), { signal: AbortSignal.timeout(8000) });
+      const res = await fetch(sstUrl(gh), { headers: NOAA_HEADERS, signal: AbortSignal.timeout(8000) });
       const { lat, lon } = decodeGeohash(gh);
       const sst = res.ok ? nearestSst(await res.json(), lat, lon) : null;
       if (sst) Object.assign(answer, { tempC: sst.tempC, source: "sst", asOf: sst.asOf });

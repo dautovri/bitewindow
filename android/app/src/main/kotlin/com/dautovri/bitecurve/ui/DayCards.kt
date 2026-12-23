@@ -1,7 +1,5 @@
 package com.dautovri.bitecurve.ui
 
-import android.icu.number.NumberFormatter
-import android.icu.number.Precision
 import android.icu.text.MeasureFormat
 import android.icu.util.LocaleData
 import android.icu.util.MeasureUnit
@@ -110,11 +108,8 @@ private fun shortTemperature(celsius: Double): String = number(toDisplayTemperat
 /** Feet where people measure in feet. */
 private fun tideHeight(metres: Double): String {
     val us = measurementSystem() == LocaleData.MeasurementSystem.US
-    return NumberFormatter.withLocale(Locale.getDefault())
-        .unit(if (us) MeasureUnit.FOOT else MeasureUnit.METER)
-        .unitWidth(NumberFormatter.UnitWidth.SHORT)
-        .precision(Precision.fixedFraction(1))
-        .format(if (us) metres * 3.28084 else metres).toString()
+    // `measure`, not `NumberFormatter`: that one needs Android 11 and crashed on Android 10.
+    return measure(if (us) metres * 3.28084 else metres, if (us) MeasureUnit.FOOT else MeasureUnit.METER, 1)
 }
 
 // MARK: Hour by hour
