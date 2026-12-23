@@ -249,6 +249,21 @@ final class BiteCoreTests: XCTestCase {
         XCTAssertEqual(Terms.springTide(phaseAngle: 90), -1, accuracy: 1e-12)
     }
 
+    /// A moment scored alone ("fish now", a short trip) gets the tide it has in the whole day.
+    func testTideScoreDoesNotDependOnTheRangeAskedFor() {
+        let st = TideStation(id: "t", name: "t", meanLevel: 2, constituents: [
+            .init(name: "M2", amplitude: 1.4, phase: 109), .init(name: "S2", amplitude: 0.2, phase: 146),
+        ])
+        let c = SpotContext(latitude: 42.3, longitude: -71, water: .inshoreSalt, species: .stripedBass, tide: st)
+        let day = Forecaster.curve(context: c, hours: [], from: utc(2026, 6, 20), to: utc(2026, 6, 21), fillMissingWeather: true)
+        XCTAssertLessThan(day.map(\.contributions.tide).min()!, 0, "the day has slack water")
+        for p in day {
+            let alone = Forecaster.curve(context: c, hours: [], from: p.time, to: p.time, fillMissingWeather: true)
+            // The spring-neap peak is sampled hourly from the start of the range, hence the tolerance.
+            XCTAssertEqual(alone[0].contributions.tide, p.contributions.tide, accuracy: 0.01)
+        }
+    }
+
     func testSpringTideDayOutscoresNeapTideDay() {
         // M2 and S2 in phase at new moon (6 Jan 2000) and opposed at first quarter (14 Jan 2000).
         let st = TideStation(id: "t", name: "t", meanLevel: 2,

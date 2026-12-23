@@ -140,8 +140,15 @@ public enum Forecaster {
         var t = from
         while t <= to { times.append(t); t = t.addingTimeInterval(step) }
 
-        let tideRates: [Double]? = context.tide.map { station in times.map { station.rate(at: $0) } }
         let halfDaySteps = max(1, Int((12.5 * 3600) / step))
+        // Half a day more on both sides than is scored: "the strongest flow of the day" must not
+        // depend on how much is asked for, or a single moment would always be its own peak.
+        // The rate at `times[i]` is `tideRates[i + halfDaySteps]`.
+        let tideRates: [Double]? = context.tide.map { station in
+            (0..<(times.count + 2 * halfDaySteps)).map {
+                station.rate(at: from.addingTimeInterval(Double($0 - halfDaySteps) * step))
+            }
+        }
         // Strongest flow of the spring-neap cycle (14.8 days) around the scored range, hourly.
         let cyclePeak: Double? = context.tide.map { station in
             let half: TimeInterval = 7.4 * 86400
@@ -174,9 +181,8 @@ public enum Forecaster {
             c.solunar = w.solunar * Terms.solunar(at: time, majors: majors, minors: minors,
                                                   phaseAngle: Astro.moonPhaseAngle(time))
             if let rates = tideRates, w.tide > 0 {
-                let lo = max(0, i - halfDaySteps), hi = min(rates.count - 1, i + halfDaySteps)
-                let peak = rates[lo...hi].map { abs($0) }.max() ?? 0
-                c.tide = w.tide * Terms.tide(rate: rates[i], maxRateOfDay: peak, maxRateOfCycle: cyclePeak)
+                let peak = rates[i...(i + 2 * halfDaySteps)].map { abs($0) }.max() ?? 0
+                c.tide = w.tide * Terms.tide(rate: rates[i + halfDaySteps], maxRateOfDay: peak, maxRateOfCycle: cyclePeak)
             } else if isSalt, w.tide > 0 {
                 // No station: the moon phase stands in for spring and neap tides, at half weight
                 // because the timing of the flow within the day is unknown.

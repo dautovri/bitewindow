@@ -109,8 +109,13 @@ export function curve(context: SpotContext, hoursIn: HourConditions[], from: num
   for (let t = from; t <= to; t += step) times.push(t);
 
   const station = context.tide ?? null;
-  const tideRates = station ? times.map((t) => rate(station, t)) : null;
   const halfDaySteps = Math.max(1, Math.trunc((12.5 * 3600) / step));
+  // Half a day more on both sides than is scored: "the strongest flow of the day" must not
+  // depend on how much is asked for, or a single moment would always be its own peak.
+  // The rate at `times[i]` is `tideRates[i + halfDaySteps]`.
+  const tideRates = station
+    ? Array.from({ length: times.length + 2 * halfDaySteps }, (_, k) => rate(station, from + (k - halfDaySteps) * step))
+    : null;
   let cyclePeak: number | null = null;
   if (station) {
     const half = 7.4 * 86400;
@@ -135,10 +140,9 @@ export function curve(context: SpotContext, hoursIn: HourConditions[], from: num
     }
     c.solunar = w.solunar * Terms.solunar(time, majors, minors, moonPhaseAngle(time));
     if (tideRates && w.tide > 0) {
-      const lo = Math.max(0, i - halfDaySteps), hi = Math.min(tideRates.length - 1, i + halfDaySteps);
       let peak = 0;
-      for (let k = lo; k <= hi; k++) peak = Math.max(peak, Math.abs(tideRates[k]));
-      c.tide = w.tide * Terms.tide(tideRates[i], peak, cyclePeak);
+      for (let k = i; k <= i + 2 * halfDaySteps; k++) peak = Math.max(peak, Math.abs(tideRates[k]));
+      c.tide = w.tide * Terms.tide(tideRates[i + halfDaySteps], peak, cyclePeak);
     } else if (salt && w.tide > 0) {
       c.tide = w.tide * 0.5 * Terms.springTide(moonPhaseAngle(time));
     }

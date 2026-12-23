@@ -3,7 +3,6 @@ package com.dautovri.bitecurve.core
 import kotlin.math.abs
 import kotlin.math.exp
 import kotlin.math.max
-import kotlin.math.min
 
 // Port of Sources/BiteCore/Forecaster.swift.
 
@@ -128,8 +127,11 @@ object Forecaster {
         while (t <= to) { times.add(t); t += step }
 
         val station = context.tide
-        val tideRates: List<Double>? = station?.let { s -> times.map { s.rate(it) } }
         val halfDaySteps = max(1, ((12.5 * 3600) / step).toInt())
+        // Half a day more on both sides than is scored: "the strongest flow of the day" must not
+        // depend on how much is asked for, or a single moment would always be its own peak.
+        // The rate at `times[i]` is `tideRates[i + halfDaySteps]`.
+        val tideRates: List<Double>? = station?.let { s -> List(times.size + 2 * halfDaySteps) { s.rate(from + (it - halfDaySteps) * step) } }
         // Strongest flow of the spring-neap cycle (14.8 days) around the scored range, hourly.
         val cyclePeak: Double? = station?.let { s ->
             val half = 7.4 * 86400
@@ -158,11 +160,9 @@ object Forecaster {
             val solunar = w.solunar * Terms.solunar(time, majors, minors, Astro.moonPhaseAngle(time))
             var tide = 0.0
             if (tideRates != null && w.tide > 0) {
-                val lo = max(0, i - halfDaySteps)
-                val hi = min(tideRates.size - 1, i + halfDaySteps)
                 var peak = 0.0
-                for (k in lo..hi) peak = max(peak, abs(tideRates[k]))
-                tide = w.tide * Terms.tide(tideRates[i], peak, cyclePeak)
+                for (k in i..i + 2 * halfDaySteps) peak = max(peak, abs(tideRates[k]))
+                tide = w.tide * Terms.tide(tideRates[i + halfDaySteps], peak, cyclePeak)
             } else if (isSalt && w.tide > 0) {
                 // No station: the moon phase stands in for spring and neap tides, at half weight
                 // because the timing of the flow within the day is unknown.
