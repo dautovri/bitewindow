@@ -263,6 +263,8 @@ private struct ProBannerCard: View {
                         .background(.white.opacity(0.1), in: .rect(cornerRadius: Theme.wellRadius, style: .continuous))
                 }
             }
+            // Decoration with fixed tiles: at the accessibility sizes the icons ran into each other.
+            .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
             .accessibilityHidden(true)
 
             Button(action: onSeePlans) {
