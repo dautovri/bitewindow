@@ -401,10 +401,10 @@ struct PaywallView: View {
         .modifier(PageSizedSheet())
         .task(id: attempt) {
             await verifyProductsLoad()
-            guard !Task.isCancelled, !loadFailed else { return }
+            guard !Task.isCancelled else { return }
             // Ownership first (Houby's subscription counts too): an owner never saw an offer.
             await entitlements.refresh()
-            if !Task.isCancelled, !entitlements.isPro { UsageCounts.record(.paywallShown) }
+            if !Task.isCancelled, !entitlements.isPro { UsageCounts.record(loadFailed ? .plansLoadFailed : .paywallShown) }
         }
     }
 
