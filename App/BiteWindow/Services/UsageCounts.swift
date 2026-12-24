@@ -27,6 +27,7 @@ enum UsageCounts {
         case purchaseFailed = "purchase_failed"
         case restoreStarted = "restore_started"
         case ratingAsked = "rating_asked"
+        case shareOpened = "share_opened"
     }
 
     nonisolated static let key = "shareUsageCounts"

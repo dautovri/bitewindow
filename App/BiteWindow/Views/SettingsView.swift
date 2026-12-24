@@ -184,19 +184,13 @@ struct SettingsView: View {
                 .listRowBackground(Theme.card)
 
                 Section {
-                    Link("Rate BiteCurve", destination: Legal.writeReview)
-                    Link("Send Feedback", destination: Legal.feedbackMail)
                     // An App Store offer code unlocks Pro like a purchase; EntitlementManager refreshes after.
                     Button("Redeem Offer Code") { showOfferCode = true }
                 }
                 .listRowBackground(Theme.card)
 
-                Section {
-                    Link("Support", destination: Legal.support)
-                    Link("Privacy Policy", destination: Legal.privacy)
-                    Link("Terms of Use", destination: Legal.terms)
-                }
-                .listRowBackground(Theme.card)
+                AppAboutSections(about: .app) { UsageCounts.record(.shareOpened) }
+                    .listRowBackground(Theme.card)
             }
             // On from a restored phone, or refused in iOS Settings since: the switch alone would
             // promise alerts that never come. Again when coming back from iOS Settings.
@@ -494,27 +488,14 @@ enum Legal {
     static let shareURL = URL(string: "https://apps.apple.com/app/id\(appStoreID)?pt=127464313&ct=share")!
     /// The short form printed on the shared pictures.
     static let shortStoreLink = "apps.apple.com/app/id\(appStoreID)"
-    static let writeReview = URL(string: "https://apps.apple.com/app/id\(appStoreID)?action=write-review")!
-    static let feedbackAddress = "dautovri@outlook.com"
-
-    /// A mail the user sends from Mail: the app and OS versions and nothing else.
-    @MainActor
-    static var feedbackMail: URL {
-        let info = Bundle.main.infoDictionary
-        let version = "\(info?["CFBundleShortVersionString"] as? String ?? "–") (\(info?["CFBundleVersion"] as? String ?? "–"))"
-        var components = URLComponents()
-        components.scheme = "mailto"
-        components.path = feedbackAddress
-        components.queryItems = [
-            URLQueryItem(name: "subject", value: "BiteCurve feedback"),
-            URLQueryItem(name: "body", value: "\n\n—\nBiteCurve \(version)\n\(UIDevice.current.systemName) \(UIDevice.current.systemVersion)"),
-        ]
-        // URLComponents leaves "+" alone, which Mail reads as a space.
-        components.percentEncodedQuery = components.percentEncodedQuery?.replacingOccurrences(of: "+", with: "%2B")
-        return components.url!
-    }
-
-    static let support = URL(string: "https://apps.dautov.dev/bitecurve/")!
     static let privacy = URL(string: "https://apps.dautov.dev/bitecurve/privacy/")!
     static let terms = URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!
+}
+
+extension AppAbout {
+    static let app = AppAbout(
+        name: "BiteCurve", appStoreID: "6834430484",
+        support: URL(string: "https://apps.dautov.dev/bitecurve/support/")!,
+        privacy: Legal.privacy,
+        terms: Legal.terms)
 }
