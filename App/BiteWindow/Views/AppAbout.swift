@@ -120,7 +120,8 @@ struct AppAboutContactSection: View {
 
     var body: some View {
         Section {
-            ShareLink(item: about.storeLink(), preview: SharePreview(about.name)) {
+            // No preview of our own: the system loads the App Store card, with the app's icon.
+            ShareLink(item: about.storeLink()) {
                 AppAboutLabel(title: about.named("Share %@"), symbol: "square.and.arrow.up")
             }
             .buttonStyle(AppAboutReportingButtonStyle(onPress: onShare))
