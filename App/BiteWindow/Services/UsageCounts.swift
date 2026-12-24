@@ -21,6 +21,8 @@ enum UsageCounts {
         case forecastViewed = "forecast_viewed"
         case tripLogged = "trip_logged"
         case paywallShown = "paywall_shown"
+        /// The purchase screen was open but the App Store sent no plans or prices.
+        case plansLoadFailed = "plans_load_failed"
         case purchaseStarted = "purchase_started"
         case purchaseCompleted = "purchase_completed"
         case purchaseCancelled = "purchase_cancelled"
