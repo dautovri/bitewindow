@@ -62,6 +62,7 @@ targets:
         BGTaskSchedulerPermittedIdentifiers:
           - com.dautovri.bitecurve.refresh
         NSMotionUsageDescription: Reads your phone's barometer to track the live pressure trend at your spot.
+        NSPhotoLibraryAddUsageDescription: BiteCurve saves the picture to your photo library when you choose Save Image.
         NSCameraUsageDescription: Takes a photo of your catch for your journal. Photos stay on your iPhone.
         NSLocationWhenInUseUsageDescription: Centres the map on where you are and pins a catch where you caught it, when you ask for it. Your location stays on your iPhone.
         # Weather cache worker (see backend/). Set to a URL containing REPLACE to run on sample weather.

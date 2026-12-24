@@ -860,6 +860,292 @@
           }
         }
       }
+    },
+    "NSPhotoLibraryAddUsageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve saves the picture to your photo library when you choose Save Image."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحفظ BiteCurve الصورة في مكتبة الصور عندما تختار حفظ الصورة."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনি ছবি সংরক্ষণ বেছে নিলে BiteCurve ছবিটি আপনার ফটো লাইব্রেরিতে সংরক্ষণ করে।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve desa la imatge a la teva fototeca quan tries desar la imatge."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve uloží obrázek do vaší knihovny fotek, když zvolíte uložení obrázku."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve gemmer billedet i dit fotobibliotek, når du vælger at gemme billedet."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve sichert das Bild in deiner Fotomediathek, wenn du „Bild sichern“ wählst."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το BiteCurve αποθηκεύει την εικόνα στη βιβλιοθήκη φωτογραφιών σας όταν επιλέγετε αποθήκευση εικόνας."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve guarda la imagen en tu fototeca cuando eliges guardar la imagen."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve guarda la imagen en tu fototeca cuando eliges guardar la imagen."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve tallentaa kuvan kuvakirjastoosi, kun valitset kuvan tallentamisen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve enregistre l’image dans votre photothèque lorsque vous choisissez d’enregistrer l’image."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve enregistre l’image dans votre photothèque lorsque vous choisissez d’enregistrer l’image."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "તમે છબી સાચવવાનું પસંદ કરો ત્યારે BiteCurve છબીને તમારી ફોટો લાઇબ્રેરીમાં સાચવે છે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve שומרת את התמונה בספריית התמונות שלך כשבוחרים לשמור את התמונה."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "जब आप इमेज सहेजना चुनते हैं, तो BiteCurve तस्वीर को आपकी फ़ोटो लाइब्रेरी में सहेजता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve sprema sliku u vašu fototeku kada odaberete spremanje slike."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A BiteCurve a képet a fotótáradba menti, amikor a kép mentését választod."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve menyimpan gambar ke perpustakaan foto saat Anda memilih untuk menyimpan gambar."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve salva l’immagine nella tua libreria foto quando scegli di salvare l’immagine."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画像の保存を選ぶと、BiteCurveが画像を写真ライブラリに保存します。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ನೀವು ಚಿತ್ರವನ್ನು ಉಳಿಸಲು ಆಯ್ಕೆ ಮಾಡಿದಾಗ BiteCurve ಚಿತ್ರವನ್ನು ನಿಮ್ಮ ಫೋಟೋ ಲೈಬ್ರರಿಯಲ್ಲಿ ಉಳಿಸುತ್ತದೆ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이미지 저장을 선택하면 BiteCurve 앱이 이미지를 사진 보관함에 저장합니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ചിത്രം സംരക്ഷിക്കാൻ നിങ്ങൾ തിരഞ്ഞെടുക്കുമ്പോൾ BiteCurve ചിത്രം നിങ്ങളുടെ ഫോട്ടോ ലൈബ്രറിയിൽ സംരക്ഷിക്കുന്നു."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तुम्ही प्रतिमा जतन करणे निवडता तेव्हा BiteCurve चित्र तुमच्या फोटो लायब्ररीमध्ये जतन करते."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve menyimpan gambar ke pustaka foto anda apabila anda memilih untuk menyimpan imej."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve arkiverer bildet i bildebiblioteket når du velger å arkivere bildet."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve bewaart de afbeelding in je fotobibliotheek wanneer je kiest voor het bewaren van de afbeelding."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଆପଣ ଛବି ସେଭ୍ କରିବାକୁ ବାଛିଲେ BiteCurve ଛବିକୁ ଆପଣଙ୍କ ଫଟୋ ଲାଇବ୍ରେରୀରେ ସେଭ୍ କରେ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਜਦੋਂ ਤੁਸੀਂ ਤਸਵੀਰ ਸੇਵ ਕਰਨਾ ਚੁਣਦੇ ਹੋ, ਤਾਂ BiteCurve ਤਸਵੀਰ ਨੂੰ ਤੁਹਾਡੀ ਫ਼ੋਟੋ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਸੇਵ ਕਰਦਾ ਹੈ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve zapisuje obraz w bibliotece zdjęć, gdy wybierzesz zachowanie obrazu."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O BiteCurve salva a imagem na sua fototeca quando você escolhe salvar a imagem."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O BiteCurve guarda a imagem na sua fototeca quando escolhe guardar a imagem."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve salvează imaginea în biblioteca ta foto când alegi să salvezi imaginea."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve сохраняет картинку в вашу медиатеку, когда вы выбираете сохранение изображения."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve uloží obrázok do vašej knižnice fotiek, keď zvolíte uloženie obrázka."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve shrani sliko v vašo knjižnico fotografij, ko izberete shranjevanje slike."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve sparar bilden i ditt bildbibliotek när du väljer att spara bilden."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "படத்தைச் சேமிக்க நீங்கள் தேர்ந்தெடுக்கும்போது, BiteCurve படத்தை உங்கள் படத் தொகுப்பில் சேமிக்கும்."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "మీరు చిత్రాన్ని సేవ్ చేయడం ఎంచుకున్నప్పుడు BiteCurve చిత్రాన్ని మీ ఫోటో లైబ్రరీలో సేవ్ చేస్తుంది."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve จะบันทึกภาพไปยังคลังรูปภาพของคุณเมื่อคุณเลือกบันทึกภาพ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve, görüntüyü kaydetmeyi seçtiğinizde resmi fotoğraf arşivinize kaydeder."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve зберігає зображення у вашу фототеку, коли ви вибираєте збереження зображення."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جب آپ تصویر محفوظ کرنا منتخب کرتے ہیں تو BiteCurve تصویر کو آپ کی فوٹو لائبریری میں محفوظ کرتی ہے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BiteCurve lưu hình ảnh vào thư viện ảnh của bạn khi bạn chọn lưu hình ảnh."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当您选择存储图像时，BiteCurve 会将图片保存到您的照片图库。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "當您選擇儲存影像時，BiteCurve 會將圖片儲存到您的照片圖庫。"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

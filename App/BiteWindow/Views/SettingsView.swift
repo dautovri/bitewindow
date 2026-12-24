@@ -484,8 +484,6 @@ struct HowItWorksView: View {
 /// in App Store Connect; terms are Apple's standard EULA.
 enum Legal {
     static let appStoreID = "6834430484"
-    /// The App Store page with a campaign token, sent along with shared pictures.
-    static let shareURL = URL(string: "https://apps.apple.com/app/id\(appStoreID)?pt=127464313&ct=share")!
     /// The short form printed on the shared pictures.
     static let shortStoreLink = "apps.apple.com/app/id\(appStoreID)"
     static let privacy = URL(string: "https://apps.dautov.dev/bitecurve/privacy/")!

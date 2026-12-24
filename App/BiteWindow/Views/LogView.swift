@@ -10,6 +10,10 @@ struct LogView: View {
     @Query(sort: \Spot.createdAt) private var spots: [Spot]
     @Environment(\.modelContext) private var modelContext
     @Environment(\.requestReview) private var requestReview
+    @Environment(\.scenePhase) private var scenePhase
+
+    /// The trip with fish that just ended, offered for sharing for an hour or until the next one starts.
+    @State private var justEnded: Trip?
 
     private var active: Trip? { trips.first { $0.isActive } }
     private var finished: [Trip] { trips.filter { !$0.isActive } }
@@ -43,6 +47,10 @@ struct LogView: View {
                 }
             }
             .screenBackground()
+            .onChange(of: scenePhase) {
+                // Back after more than an hour: the moment to share has passed.
+                if let trip = justEnded, trip.isGone || (trip.endedAt?.timeIntervalSinceNow ?? 0) < -3600 { justEnded = nil }
+            }
             .navigationTitle("Journal")
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) { GuideButton() }
@@ -56,6 +64,7 @@ struct LogView: View {
             VStack(alignment: .leading, spacing: 8) {
                 CardHeader(title: "Current trip")
                 ActiveTripRow(trip: trip) { ended in
+                    justEnded = nil
                     // After the card has moved to the history, never over a running
                     // trip; checked right before asking.
                     Task {
@@ -63,12 +72,21 @@ struct LogView: View {
                         if ReviewPrompt.isDue(after: ended) {
                             requestReview()
                             UsageCounts.record(.ratingAsked)
+                        } else if active == nil, !ended.isGone, ended.catchCount > 0 {
+                            // One ask at a time: a rating request or Share, never both.
+                            withAnimation { justEnded = ended }
                         }
                     }
                 }
             }
         } else {
+            // Waits for the forecast record, which may still be loading when the trip ends.
+            if let trip = justEnded, !trip.isGone, trip.endedAt.map({ $0.timeIntervalSinceNow > -3600 }) == true,
+               let share = TripShare(trip: trip) {
+                EndedTripCard(share: share) { withAnimation { justEnded = nil } }
+            }
             StartTripMenu(spots: spots) { spot in
+                justEnded = nil
                 modelContext.insert(Trip(spot: spot))
                 try? modelContext.save()
                 // No "how did it go?" for this spot while the trip runs.
@@ -110,6 +128,53 @@ struct LogView: View {
                 }
             }
         }
+    }
+}
+
+/// Right after a trip with fish: what it was and one big Share button.
+private struct EndedTripCard: View {
+    let share: TripShare
+    let onClose: () -> Void
+    @State private var thumbnail: Image?
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            HStack(alignment: .top, spacing: 14) {
+                Label {
+                    Text(verbatim: "\(share.catches)").monospacedDigit()
+                } icon: {
+                    Image(systemName: "fish.fill")
+                }
+                .font(.largeTitle.bold())
+                .foregroundStyle(Theme.accent)
+                .accessibilityLabel(Text("Fish caught: \(share.catches)"))
+                Spacer(minLength: 8)
+                Button("Close", systemImage: "xmark", action: onClose)
+                    .labelStyle(.iconOnly)
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(.secondary)
+                    .frame(minWidth: 44, minHeight: 44)
+                    .contentShape(.rect)
+                    .buttonStyle(.plain)
+            }
+            Text("Forecast \(Int(share.index.rounded())) · \(BiteScale.label(share.index))")
+                .font(.subheadline)
+                .foregroundStyle(.secondary)
+            ShareLink(item: share,
+                      message: Text(verbatim: AppAbout.app.storeLink(place: "win").absoluteString),
+                      preview: SharePreview(Text(verbatim: "BiteCurve"), image: thumbnail ?? Image(systemName: "fish.fill"))) {
+                Label("Share", systemImage: "square.and.arrow.up")
+                    .font(.headline)
+                    .padding(.vertical, 6)
+                    .frame(maxWidth: .infinity)
+            }
+            .buttonStyle(CountedShareStyle(style: .bordered))
+            .controlSize(.large)
+            .tint(Theme.accent)
+            .accessibilityIdentifier("ended-trip-share")
+            .task { thumbnail = share.uiImage(scale: 1).map { Image(uiImage: $0) } }
+        }
+        .card()
     }
 }
 
@@ -538,17 +603,19 @@ private struct TripHistoryCard: View {
                         .foregroundStyle(BiteScale.color(index))
                         .accessibilityHidden(true)
                     Text("Forecast \(Int(index.rounded())) · \(BiteScale.label(index))")
-                    ShareLink(item: TripShare(day: trip.startedAt, timeZone: trip.spot?.timeZone ?? .current, index: index,
-                                              catches: trip.catchCount, hours: trip.hours),
-                              message: Text(verbatim: Legal.shareURL.absoluteString),
-                              preview: SharePreview(Text(verbatim: "BiteCurve"))) {
-                        Image(systemName: "square.and.arrow.up")
-                            .frame(minWidth: 44, minHeight: 32)
-                            .contentShape(.rect)
+                    if let share = TripShare(trip: trip) {
+                        ShareLink(item: share,
+                                  message: Text(verbatim: AppAbout.app.storeLink().absoluteString),
+                                  preview: SharePreview(Text(verbatim: "BiteCurve"))) {
+                            Image(systemName: "square.and.arrow.up")
+                                .frame(minWidth: 44, minHeight: 32)
+                                .contentShape(.rect)
+                        }
+                        .buttonStyle(CountedShareStyle(style: .automatic))
+                        .labelStyle(.iconOnly)
+                        // The card reads as one element; this names the button among its actions.
+                        .accessibilityLabel(Text("Share"))
                     }
-                    .labelStyle(.iconOnly)
-                    // The card reads as one element; this names the button among its actions.
-                    .accessibilityLabel(Text("Share"))
                 }
                 .font(.footnote)
                 .foregroundStyle(.secondary)

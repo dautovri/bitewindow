@@ -108,6 +108,16 @@ struct TripShare: Transferable {
     let catches: Int
     let hours: Double
 
+    /// Nil when the trip has no forecast to show.
+    init?(trip: Trip) {
+        guard let index = trip.forecastIndex else { return nil }
+        day = trip.startedAt
+        timeZone = trip.spot?.timeZone ?? .current
+        self.index = index
+        catches = trip.catchCount
+        hours = trip.hours
+    }
+
     static var transferRepresentation: some TransferRepresentation {
         DataRepresentation(exportedContentType: .png) { share in
             try await share.png()
@@ -115,12 +125,18 @@ struct TripShare: Transferable {
         .suggestedFileName { _ in "BiteCurve" }
     }
 
+    /// The card as a picture; at scale 1 it is the preview in the share sheet.
     @MainActor
-    private func png() throws -> Data {
+    func uiImage(scale: CGFloat) -> UIImage? {
         let renderer = ImageRenderer(content: TripShareCard(share: self).environment(\.colorScheme, .dark)
             .environment(\.layoutDirection, ShareLayout.direction))
-        renderer.scale = 3
-        guard let data = renderer.uiImage?.pngData() else { throw ForecastShare.RenderError.failed }
+        renderer.scale = scale
+        return renderer.uiImage
+    }
+
+    @MainActor
+    private func png() throws -> Data {
+        guard let data = uiImage(scale: 3)?.pngData() else { throw ForecastShare.RenderError.failed }
         return data
     }
 }
@@ -186,5 +202,23 @@ private struct ShareBrandLine: View {
             .font(.caption2)
             .foregroundStyle(.tertiary)
             .environment(\.layoutDirection, .leftToRight)
+    }
+}
+
+/// `ShareLink` says nothing when it is pressed. This counts the press, also from VoiceOver or a
+/// keyboard, and then opens the share sheet, in the look of `style`.
+struct CountedShareStyle<Style: PrimitiveButtonStyle>: PrimitiveButtonStyle {
+    let style: Style
+    var onPress: () -> Void = {}
+
+    func makeBody(configuration: Configuration) -> some View {
+        Button {
+            UsageCounts.record(.shareOpened)
+            onPress()
+            configuration.trigger()
+        } label: {
+            configuration.label
+        }
+        .buttonStyle(style)
     }
 }
