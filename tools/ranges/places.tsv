@@ -1,0 +1,100 @@
+# place	lat	lon	s=sea f=fresh	must live here	must not appear	tide: none or yes
+Varna	43.2	28.2	s	bluefish,garfish,whiting	atlanticCod,saithe,pollack,plaice,atlanticSalmon,ballanWrasse	none
+Sochi	43.5	39.6	s	bluefish	atlanticCod,saithe,atlanticSalmon	none
+Burgas lake	42.5	27.3	f	commonCarp,zander,europeanPerch	arcticChar,brookTrout,grayling,burbot,atlanticSalmon
+Antalya	36.8	30.7	s	europeanSeaBass,giltheadBream	atlanticCod,atlanticSalmon,saithe
+Barcelona	41.3	2.3	s	europeanSeaBass,giltheadBream	atlanticCod,atlanticSalmon,plaice	yes
+Kiel	54.4	10.3	s	atlanticCod,flounder,seaTrout,garfish	yellowfinTuna,giltheadBream	none
+Gdansk	54.5	18.8	s	atlanticCod,flounder	pollack,saithe	none
+Berlin	52.4	13.2	f	northernPike,zander,europeanPerch,commonBream	arcticChar,atlanticSalmon,walleye
+Munich	47.9	11.3	f	northernPike,arcticChar	walleye
+Lofoten	68.2	14.3	s	atlanticCod,saithe	bluefish	yes
+Miami	25.7	-80.1	s	tarpon,snook,mahiMahi	atlanticCod,chinookSalmon,cohoSalmon,saithe	yes
+Seattle	47.6	-122.4	s	chinookSalmon,cohoSalmon	atlanticCod,seaTrout,atlanticSalmon,redDrum
+Boston	42.3	-70.8	s	stripedBass,bluefish,atlanticCod	seaTrout,tarpon	yes
+Minnetonka	44.9	-93.5	f	largemouthBass,walleye,northernPike	zander,arcticChar
+Sydney	-33.9	151.3	s	duskyFlathead,yellowfinBream,australasianSnapper	atlanticCod,atlanticSalmon	yes
+Auckland	-36.8	174.9	s	australasianSnapper	atlanticCod,seaTrout
+Tokyo	35.5	139.9	s		atlanticCod,cohoSalmon,redDrum
+Eckernfoerde Bay	54.46	9.88	s	atlanticCod,flounder,seaTrout	yellowfinTuna	none
+Oslofjord	59.8	10.6	s	atlanticCod	tarpon	yes
+Douro river mouth	41.15	-8.66	s	europeanSeaBass	arcticChar
+Odessa	46.4	30.8	s	bluefish	atlanticCod,saithe,pollack,atlanticSalmon,seaTrout	none
+Trabzon	41.1	39.7	s	bluefish	atlanticCod,atlanticSalmon,atlanticMackerel	none
+Istanbul Marmara	40.9	28.9	s	bluefish	atlanticCod,atlanticSalmon	none
+Aarhus	56.1	10.4	s	atlanticCod,flounder	tarpon	none
+Copenhagen	55.7	12.7	s	atlanticCod,flounder	tarpon	none
+Stockholm	59.3	18.9	s	flounder	saithe,ballanWrasse	none
+Husum	54.4	8.7	s	flounder	tarpon	yes
+Esbjerg	55.4	8.2	s	atlanticCod,flounder	tarpon	yes
+Brest	48.3	-4.6	s	europeanSeaBass,pollack,ballanWrasse	redDrum,tarpon	yes
+Galway	53.2	-9.3	s	pollack,atlanticMackerel	giltheadBream,redDrum	yes
+Reykjavik	64.2	-22.2	s	atlanticCod,saithe	giltheadBream,europeanSeaBass	yes
+Athens	37.8	23.6	s	europeanSeaBass,giltheadBream	atlanticCod,saithe,atlanticSalmon	yes
+Split	43.4	16.4	s	europeanSeaBass,giltheadBream	atlanticCod,atlanticSalmon	yes
+Tampa Bay	27.6	-82.7	s	redDrum,snook,spottedSeatrout,tarpon,sheepshead	atlanticCod,chinookSalmon,stripedBass	yes
+Galveston	29.2	-94.8	s	redDrum,spottedSeatrout	atlanticCod	yes
+Chesapeake Bay	37.5	-76.1	s	stripedBass,bluefish,summerFlounder	chinookSalmon,snook	yes
+San Francisco	37.8	-122.6	s	stripedBass,chinookSalmon	atlanticCod,redDrum	yes
+San Diego	32.6	-117.3	s		atlanticCod,atlanticSalmon,redDrum	yes
+Halifax	44.5	-63.5	s	atlanticMackerel,atlanticCod	snook,tarpon	yes
+Cairns	-16.9	145.9	s	barramundi	atlanticSalmon,kingGeorgeWhiting	yes
+Adelaide	-34.9	138.3	s	kingGeorgeWhiting,australasianSnapper	barramundi,duskyFlathead	yes
+Dubai	25.3	55.2	s		atlanticCod,atlanticSalmon,seaTrout	yes
+Cape Town	-34.0	18.3	s		atlanticCod,atlanticSalmon,stripedBass	yes
+Rio	-23.0	-43.2	s	bluefish	atlanticCod,atlanticSalmon	yes
+London	51.5	-0.5	f	northernPike,europeanPerch,roach,commonCarp	arcticChar,walleye,muskellunge
+Loch Lomond	56.1	-4.6	f	brownTrout,northernPike	walleye,welsCatfish,asp
+Inari	68.9	27.9	f	arcticChar,brownTrout,northernPike,grayling	commonCarp,barbel,welsCatfish,largemouthBass
+Volga Samara	53.2	50.0	f	northernPike,zander	walleye,barramundi
+Danube delta	45.2	29.3	f	zander,commonCarp	arcticChar,brookTrout,grayling,lakeTrout
+Madrid	40.4	-4.2	f	commonCarp,largemouthBass	arcticChar,lakeTrout
+Lake Fork	32.8	-95.6	f	largemouthBass,channelCatfish,blueCatfish	northernPike,arcticChar,lakeTrout,zander
+Okeechobee	27.0	-80.8	f	largemouthBass,bluegill,blackCrappie	walleye,northernPike,brownTrout,lakeTrout
+Lake Ontario	43.5	-78.0	f	smallmouthBass,walleye	zander,murrayCod
+Murray	-36.0	146.9	f	murrayCod,goldenPerch	walleye,zander,barramundi,northernPike
+Kakadu	-12.7	132.5	f	barramundi	murrayCod,brownTrout,rainbowTrout
+Taupo	-38.8	175.9	f	rainbowTrout,brownTrout	walleye,northernPike,murrayCod
+Lake Erie	41.7	-82.5	f	walleye,smallmouthBass,yellowPerch	zander
+Tennessee	35.5	-85.0	f	largemouthBass,smallmouthBass,walleye	arcticChar,ide
+Montana	46.5	-112.0	f	brownTrout,rainbowTrout,walleye	barbel,zander
+Oslo	59.9	10.6	f	northernPike,europeanPerch,burbot,zander	largemouthBass,walleye
+Madrid salmon	40.4	-4.2	f	northernPike	atlanticSalmon
+Lake Fork strays	32.8	-95.6	f	whiteBass	ide
+Murray strays	-36.0	146.9	f	commonCarp	crucianCarp
+Norfolk coast	36.9	-75.9	s	stripedBass,redDrum	yellowtailKingfish	yes
+San Diego coast	32.6	-117.3	s	yellowtailKingfish	redDrum	yes
+Iceland flatfish	64.2	-22.2	s	plaice		yes
+Naples	40.7	14.1	s	europeanSeaBass	atlanticCod	yes
+Lake Balaton	46.8	17.7	f	zander,commonCarp,commonBream,welsCatfish	arcticChar,walleye
+Vaettern	58.3	14.5	f	arcticChar,northernPike,europeanPerch	walleye,barbel
+Lake Winnipeg	50.8	-96.9	f	walleye,northernPike	zander,snook
+Columbia River	45.7	-121.0	f	chinookSalmon,smallmouthBass,walleye	zander
+Shannon	52.9	-8.3	f	northernPike,commonBream,brownTrout	walleye,welsCatfish,asp
+Lake Oahe Pierre	44.4	-100.4	f	walleye,northernPike	zander,asp
+Lake Oahe Mobridge	45.5	-100.4	f	walleye	zander
+Minsk	53.9	27.5	f	northernPike,commonBream,zander	walleye
+Yellowknife	62.4	-114.4	f	northernPike,lakeTrout	largemouthBass
+Orellana	39.0	-5.4	f	largemouthBass,northernPike,commonCarp	arcticChar
+Moscow	55.7	37.6	f	zander,northernPike,crucianCarp,rudd	walleye
+Shanghai	31.2	121.0	f	commonCarp	arcticChar
+Mallorca	39.6	3.0	f		northernPike,zander,barbel,arcticChar
+Lower Ebro	41.35	0.3	f	welsCatfish	arcticChar
+Puerto Rico	18.3	-66.5	f		atlanticSalmon
+Falklands	-51.8	-59.0	f	brownTrout	northernPike
+Lulea	65.5	22.3	s		atlanticCod,plaice,whiting,garfish	none
+Eden	-37.1	150.0	s	duskyFlathead	barramundi	yes
+Flensburg	54.8	9.44	s	flounder,atlanticCod	tarpon	none
+Aabenraa	55.04	9.43	s	flounder	tarpon	none
+Canaries	28.1	-15.4	s	bluefish	atlanticCod	yes
+San Diego tuna	32.6	-117.3	s	yellowfinTuna	atlanticCod	yes
+Lake St. Clair	42.5	-82.7	f	muskellunge,smallmouthBass	zander
+Lake Superior	47.0	-91.0	f	lakeTrout,brookTrout	zander
+Missouri River Omaha	41.3	-95.9	f	flatheadCatfish,channelCatfish	zander
+Thames	51.5	-0.9	f	tench,rudd,chub,barbel	walleye,asp
+Oder Frankfurt	52.4	14.5	f	asp,ide,rudd,tench	walleye
+River Tay	56.5	-3.6	f	atlanticSalmon	walleye
+Hawkesbury	-33.5	150.8	f	australianBass	barramundi
+Cape May	38.9	-74.7	s	blackSeaBass,summerFlounder	snook	yes
+Pensacola	30.2	-87.2	s	redSnapper,kingMackerel	atlanticCod	yes
+Hawaii	21.3	-158.0	s	yellowfinTuna,mahiMahi	atlanticCod	yes

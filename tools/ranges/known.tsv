@@ -1,0 +1,12 @@
+# Fish with almost no open sightings there, set by hand.
+# sea, or "sea south,north,west,east", or "fresh south,north,west,east"	species
+Sea of Marmara	bluefish,garfish,whiting,flounder,europeanSeaBass,giltheadBream
+fresh 51.4,55.4,-10.6,-5.4	commonBream
+sea 28,34,-121,-114	yellowfinTuna
+sea 27,29.5,-18.5,-13	bluefish
+fresh 22,50,105,141	commonCarp
+fresh 45,47,73,79.5	commonCarp,zander,commonBream
+fresh 51,57,23.5,50	northernPike,europeanPerch,commonBream,zander,roach,crucianCarp
+fresh 58,67,-120,-105	northernPike
+fresh 38,40.5,-7,-3.5	commonCarp,northernPike,largemouthBass
+fresh -53,-51,-62,-57	brownTrout

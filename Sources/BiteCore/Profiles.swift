@@ -6,19 +6,12 @@ public struct ThermalParameters: Sendable, Equatable {
     public let criticalMax: Double
 }
 
-/// Where a species lives, by broad region. A spot outside all three offers every species.
+/// Where a species lives, by broad region, for the fish guide. What a spot offers comes from its
+/// coordinates (`Species.lives(in:latitude:longitude:)`).
 public enum FishRegion: String, CaseIterable, Codable, Sendable {
     case northAmerica, europe, australia
 
-    /// The region a coordinate falls in, from coarse boxes (New Zealand is outside Australia's).
-    public static func of(latitude: Double, longitude: Double) -> FishRegion? {
-        if (7...84).contains(latitude), (-170 ... -50).contains(longitude) { return .northAmerica }
-        if (34...72).contains(latitude), (-25...45).contains(longitude) { return .europe }
-        if (-45 ... -9).contains(latitude), (112...155).contains(longitude) { return .australia }
-        return nil
-    }
-
-    /// The region of a country code (ISO 3166-1 alpha-2), for spots without coordinates.
+    /// The region of a country code (ISO 3166-1 alpha-2).
     public init?(regionCode: String?) {
         guard let code = regionCode?.uppercased() else { return nil }
         if Species.northAmericanRegions.contains(code) { self = .northAmerica }
@@ -84,17 +77,21 @@ public enum Species: String, CaseIterable, Codable, Sendable {
         }
     }
 
-    /// Whether the species belongs on a spot with this water in this region; a spot outside the
-    /// three regions (`region == nil`) accepts every species of its water.
-    public func lives(in water: WaterType, region: FishRegion?) -> Bool {
+    /// Whether the species is found around this coordinate, in this water. In fresh water that
+    /// is the area (about 130 km), not the single lake or river.
+    public func lives(in water: WaterType, latitude: Double, longitude: Double) -> Bool {
         guard lives(in: water) else { return false }
-        guard let region, self != .general else { return true }
-        return regions[region] != nil
+        return self == .general || FishRanges.lives(self, salt: water.isSalt, latitude: latitude, longitude: longitude)
     }
 
-    /// The fish a spot offers for its water, the general profile first.
-    public static func choices(for water: WaterType, region: FishRegion? = nil) -> [Species] {
-        [.general] + allCases.filter { $0 != .general && $0.lives(in: water, region: region) }
+    /// Every fish of this water anywhere, the general profile first.
+    public static func choices(for water: WaterType) -> [Species] {
+        [.general] + allCases.filter { $0 != .general && $0.lives(in: water) }
+    }
+
+    /// The fish a spot offers: those of its water found around it, the general profile first.
+    public static func choices(for water: WaterType, latitude: Double, longitude: Double) -> [Species] {
+        choices(for: water).filter { $0.lives(in: water, latitude: latitude, longitude: longitude) }
     }
 
     public var displayName: String { entry?.english ?? "Any fish" }
@@ -132,6 +129,12 @@ public enum Species: String, CaseIterable, Codable, Sendable {
         water.isSalt ? .general : defaultSpecies(forRegion: regionCode)
     }
 
+    /// The same for a spot on the map: "Any fish" where the usual fish of the country is not found.
+    public static func defaultSpecies(forRegion regionCode: String?, water: WaterType, latitude: Double, longitude: Double) -> Species {
+        let usual = defaultSpecies(forRegion: regionCode, water: water)
+        return usual.lives(in: water, latitude: latitude, longitude: longitude) ? usual : .general
+    }
+
     /// North America defaults to walleye, Australia to golden perch, New Zealand to brown trout;
     /// everywhere else to northern pike.
     public static func defaultSpecies(forRegion regionCode: String? = Locale.current.region?.identifier) -> Species {
@@ -148,6 +151,12 @@ public enum WaterType: String, CaseIterable, Codable, Sendable {
     case warmFreshwater, coldFreshwater, inshoreSalt, offshore
 
     public var isSalt: Bool { self == .inshoreSalt || self == .offshore }
+
+    /// Salt water whose level follows the moon. In the Black Sea, the Baltic and a few others
+    /// the tide is too small to matter, so nothing about tides is scored or shown.
+    public func hasTide(latitude: Double, longitude: Double) -> Bool {
+        isSalt && !FishRanges.isTideless(latitude: latitude, longitude: longitude)
+    }
 }
 
 /// Prior factor weights. The ordering is evidence-informed; the numbers are heuristic.

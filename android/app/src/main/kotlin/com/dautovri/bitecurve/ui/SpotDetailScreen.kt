@@ -127,6 +127,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
         LaunchedEffect(Unit) { onBack() }
         return
     }
+    val hasTide = spot.water.hasTide(spot.latitude, spot.longitude)
     val service = app.forecasts
     val zone = spot.zone
 
@@ -259,7 +260,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                                 }
                                 add(Factor(stringResource(R.string.moon), mean { it.contributions.solunar }, moonPhase = conditions.moonPhaseAngle, southern = conditions.southern))
                                 // Without a station the tide term still counts: the moon phase stands in for spring and neap tides.
-                                if (spot.isSalt) {
+                                if (hasTide) {
                                     val reading = if (tide == null && tideLoaded) stringResource(R.string.moon_phase_estimate) else null
                                     add(Factor(stringResource(R.string.tide), mean { it.contributions.tide }, Icons.Filled.Waves, reading))
                                 }
@@ -429,9 +430,9 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
 
                         // Everyone: tide times at saltwater spots, and where they come from.
                         val station = tide
-                        if (spot.isSalt && station != null) {
+                        if (hasTide && station != null) {
                             TideCard(station, day.date, dayEndTime, zone, nowOnDay, showsCurve = isPro) { onPaywall(PaywallContext.CURVE) }
-                        } else if (spot.isSalt) {
+                        } else if (hasTide) {
                             BiteCard {
                                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                                     if (station != null) {
@@ -587,7 +588,7 @@ private fun SpotSettingsCard(spot: Spot, waterReading: WaterReading?) {
     BiteCard {
         Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
             LabeledRow(stringResource(R.string.target_species)) {
-                MenuPicker(stringResource(R.string.target_species), spot.species.label(context), speciesChoices(context, spot.water, com.dautovri.bitecurve.core.FishRegion.of(spot.latitude, spot.longitude), spot.species)) { picked ->
+                MenuPicker(stringResource(R.string.target_species), spot.species.label(context), speciesChoices(context, spot.water, spot.latitude, spot.longitude, spot.species)) { picked ->
                     app.store.updateSpot(spot.id) { it.copy(speciesRaw = picked.raw) }
                 }
             }

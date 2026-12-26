@@ -4,7 +4,7 @@
 import { events, moonPhaseAngle, type Events } from "./astro.ts";
 import { isSalt, lives, priorWeights, SPECIES, type Species, type WaterType, type Weights } from "./species.ts";
 import * as Terms from "./terms.ts";
-import { rate, type TideStation } from "./tide.ts";
+import { rate, tideIsAbsent, type TideStation } from "./tide.ts";
 
 /** The scoring model the pages show; matches `Forecaster.modelID` in the app. */
 export const MODEL_ID = "prior-1";
@@ -123,7 +123,8 @@ export function curve(context: SpotContext, hoursIn: HourConditions[], from: num
     for (let u = from - half; u <= to + half; u += 3600) peak = Math.max(peak, Math.abs(rate(station, u)));
     cyclePeak = peak;
   }
-  const salt = isSalt(context.water);
+  // Nothing stands in for a station in a sea with almost no tide.
+  const moonTide = isSalt(context.water) && !tideIsAbsent(context.latitude, context.longitude);
   const waterTemp = context.waterTempC ?? null;
   const bank = context.bankBearingDeg ?? null;
 
@@ -143,7 +144,7 @@ export function curve(context: SpotContext, hoursIn: HourConditions[], from: num
       let peak = 0;
       for (let k = i; k <= i + 2 * halfDaySteps; k++) peak = Math.max(peak, Math.abs(tideRates[k]));
       c.tide = w.tide * Terms.tide(tideRates[i + halfDaySteps], peak, cyclePeak);
-    } else if (salt && w.tide > 0) {
+    } else if (moonTide && w.tide > 0) {
       c.tide = w.tide * 0.5 * Terms.springTide(moonPhaseAngle(time));
     }
     out.push({ time, index: indexFor(c), contributions: c, hasWeather: weather !== null });

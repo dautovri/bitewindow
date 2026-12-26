@@ -517,10 +517,10 @@ final class BiteCoreTests: XCTestCase {
         let now = utc(2026, 7, 1, 12)
         let context = SpotContext(latitude: 52.5, longitude: 13.4, water: .warmFreshwater, species: .northernPike)
         let ranked = Forecaster.speciesNow(context: context, hours: hoursAt(airTempC: 24, around: now), now: now, waterTempC: 24)
-        // Berlin is in Europe: its fresh and sea-run fish, native or introduced, and nothing American only.
-        XCTAssertEqual(ranked.count, 22)
+        // Berlin's own fresh water fish, and none of the sea, America or the Arctic.
+        XCTAssertGreaterThan(ranked.count, 15)
         XCTAssertTrue(ranked.allSatisfy { $0.species.habitat != .salt && $0.species.regions[.europe] != nil })
-        XCTAssertFalse(ranked.contains { $0.species == .walleye })
+        XCTAssertFalse(ranked.contains { [.walleye, .arcticChar, .atlanticSalmon].contains($0.species) })
         XCTAssertEqual(ranked.first?.species, .crucianCarp)
         XCTAssertEqual(ranked.last?.species, .burbot)
         // One-pass re-weighting gives the same index as scoring each species in full.
@@ -532,7 +532,7 @@ final class BiteCoreTests: XCTestCase {
             XCTAssertEqual(item.index, full, accuracy: 1e-9)
         }
         let cold = Forecaster.speciesNow(context: context, hours: hoursAt(airTempC: 12, around: now), now: now, waterTempC: 12)
-        XCTAssertEqual(cold.first?.species, .arcticChar)
+        XCTAssertEqual(cold.first?.species, .burbot)
     }
 
     func testNoSpeciesRankingWithoutWaterTemp() {
@@ -545,14 +545,40 @@ final class BiteCoreTests: XCTestCase {
         let now = utc(2026, 7, 1, 12)
         let salt = SpotContext(latitude: 54.4, longitude: 10.2, water: .inshoreSalt, species: .general)
         let cold = Forecaster.speciesNow(context: salt, hours: hoursAt(airTempC: 10, around: now), now: now, waterTempC: 10)
-        XCTAssertEqual(cold.count, 15)
+        XCTAssertGreaterThan(cold.count, 8)
         XCTAssertTrue(cold.allSatisfy { $0.species.habitat != .fresh && $0.species.regions[.europe] != nil })
         XCTAssertEqual(cold.first?.species, .atlanticCod)
-        let warm = Forecaster.speciesNow(context: salt, hours: hoursAt(airTempC: 24, around: now), now: now, waterTempC: 24)
-        XCTAssertEqual(warm.first?.species, .giltheadBream)
+        XCTAssertFalse(cold.contains { $0.species == .giltheadBream })
     }
 
-    func testRankingKeepsToTheSpotsRegion() {
+    /// Reported by the owner: Arctic and North Atlantic fish were listed in the Black Sea.
+    func testBlackSeaHasNoNorthernFish() {
+        for (latitude, longitude) in [(43.2, 28.0), (43.5, 39.6), (41.1, 39.7), (46.4, 30.8)] {
+            let fish = Set(Species.choices(for: .inshoreSalt, latitude: latitude, longitude: longitude))
+            XCTAssertTrue(fish.isSuperset(of: [.general, .bluefish, .garfish, .whiting, .flounder]), "\(latitude) \(longitude)")
+            XCTAssertTrue(fish.isDisjoint(with: [.atlanticCod, .saithe, .pollack, .plaice, .atlanticSalmon, .arcticChar, .ballanWrasse, .seaTrout, .redDrum]))
+        }
+    }
+
+    /// The moon stands in for a tide station only where the sea has a tide.
+    func testNoMoonTideInSeasWithoutTide() {
+        for (latitude, longitude) in [(43.2, 28.0), (54.4, 10.2), (56.1, 10.4), (59.3, 18.9), (40.9, 28.9), (42.0, 51.0)] {
+            XCTAssertFalse(WaterType.inshoreSalt.hasTide(latitude: latitude, longitude: longitude), "\(latitude) \(longitude)")
+        }
+        for (latitude, longitude) in [(54.4, 8.7), (59.8, 10.6), (41.3, 2.3), (25.7, -80.1), (-33.9, 151.3), (48.3, -4.6)] {
+            XCTAssertTrue(WaterType.offshore.hasTide(latitude: latitude, longitude: longitude), "\(latitude) \(longitude)")
+        }
+        XCTAssertFalse(WaterType.warmFreshwater.hasTide(latitude: 48.3, longitude: -4.6))
+        let newMoon = utc(2000, 1, 6, 18)
+        func tide(_ latitude: Double, _ longitude: Double) -> Double {
+            Forecaster.curve(context: .init(latitude: latitude, longitude: longitude, water: .inshoreSalt, species: .general),
+                             hours: [], from: newMoon, to: newMoon, fillMissingWeather: true).first!.contributions.tide
+        }
+        XCTAssertEqual(tide(43.2, 28.0), 0)
+        XCTAssertEqual(tide(48.3, -4.6), 0.175, accuracy: 0.001)
+    }
+
+    func testRankingKeepsToFishAroundTheSpot() {
         let now = utc(2026, 1, 15, 2)
         let murray = SpotContext(latitude: -36.0, longitude: 146.9, water: .warmFreshwater, species: .goldenPerch)
         let ranked = Forecaster.speciesNow(context: murray, hours: hoursAt(airTempC: 24, around: now), now: now, waterTempC: 24)
@@ -562,22 +588,20 @@ final class BiteCoreTests: XCTestCase {
         let salt = Forecaster.speciesNow(context: texas, hours: hoursAt(airTempC: 26, around: now), now: now, waterTempC: 26)
         XCTAssertTrue(salt.contains { $0.species == .redDrum })
         XCTAssertFalse(salt.contains { $0.species == .europeanSeaBass || $0.species == .duskyFlathead })
-        // Outside the three regions every species of the water takes part.
-        let japan = SpotContext(latitude: 35.6, longitude: 139.7, water: .warmFreshwater, species: .commonCarp)
-        XCTAssertEqual(Forecaster.speciesNow(context: japan, hours: hoursAt(airTempC: 20, around: now), now: now, waterTempC: 20).count,
-                       Species.choices(for: .warmFreshwater).count - 1)
+        // Far from Europe, America and Australia too: not every fish of the guide.
+        XCTAssertFalse(Species.choices(for: .inshoreSalt, latitude: 35.5, longitude: 139.9).contains(.atlanticCod))
+        XCTAssertFalse(Species.choices(for: .inshoreSalt, latitude: 25.3, longitude: 55.2).contains(.atlanticSalmon))
     }
 
     func testRegionsAndDefaults() {
-        XCTAssertEqual(FishRegion.of(latitude: 52.5, longitude: 13.4), .europe)
-        XCTAssertEqual(FishRegion.of(latitude: 44.9, longitude: -93.3), .northAmerica)
-        XCTAssertEqual(FishRegion.of(latitude: -33.9, longitude: 151.2), .australia)
-        XCTAssertNil(FishRegion.of(latitude: -41.3, longitude: 174.8))
+        // The country's usual fish only where it is found.
+        XCTAssertEqual(Species.defaultSpecies(forRegion: "DE", water: .warmFreshwater, latitude: 52.4, longitude: 13.2), .northernPike)
+        XCTAssertEqual(Species.defaultSpecies(forRegion: "AE", water: .warmFreshwater, latitude: 25.3, longitude: 55.3), .general)
         XCTAssertEqual(Species.defaultSpecies(forRegion: "AU", water: .warmFreshwater), .goldenPerch)
         XCTAssertEqual(Species.defaultSpecies(forRegion: "NZ", water: .coldFreshwater), .brownTrout)
-        XCTAssertEqual(Species.choices(for: .inshoreSalt, region: .australia).dropFirst().allSatisfy { $0.regions[.australia] != nil }, true)
-        XCTAssertTrue(Species.choices(for: .warmFreshwater, region: .europe).contains(.atlanticSalmon))
-        XCTAssertTrue(Species.choices(for: .offshore, region: .europe).contains(.atlanticSalmon))
+        XCTAssertEqual(Species.choices(for: .inshoreSalt, latitude: -33.9, longitude: 151.3).dropFirst().allSatisfy { $0.regions[.australia] != nil }, true)
+        XCTAssertTrue(Species.choices(for: .warmFreshwater, latitude: 56.1, longitude: -4.6).contains(.atlanticSalmon))
+        XCTAssertTrue(Species.choices(for: .offshore, latitude: 68.2, longitude: 14.3).contains(.atlanticSalmon))
         // Raw values stored on spots since 1.0 still decode.
         for raw in ["largemouthBass", "walleye", "northernPike", "rainbowTrout", "crucianCarp", "commonCarp", "europeanPerch",
                     "commonBream", "general", "europeanSeaBass", "atlanticCod", "atlanticMackerel", "seaTrout", "flounder",

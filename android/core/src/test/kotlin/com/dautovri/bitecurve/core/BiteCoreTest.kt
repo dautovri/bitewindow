@@ -494,10 +494,10 @@ class BiteCoreTest {
         val now = utc(2026, 7, 1, 12)
         val context = SpotContext(52.5, 13.4, WaterType.WARM_FRESHWATER, Species.NORTHERN_PIKE)
         val ranked = Forecaster.speciesNow(context, hoursAt(24.0, now), now, 24.0)
-        // Berlin is in Europe: its fresh and sea-run fish, native or introduced, and nothing American only.
-        assertEquals(22, ranked.size)
+        // Berlin's own fresh water fish, and none of the sea, America or the Arctic.
+        assertTrue(ranked.size > 15)
         assertTrue(ranked.all { it.species.habitat != Species.Habitat.SALT && it.species.regions.containsKey(FishRegion.EUROPE) })
-        assertFalse(ranked.any { it.species == Species.WALLEYE })
+        assertFalse(ranked.any { it.species in setOf(Species.WALLEYE, Species.ARCTIC_CHAR, Species.ATLANTIC_SALMON) })
         assertEquals(Species.CRUCIAN_CARP, ranked.first().species)
         assertEquals(Species.BURBOT, ranked.last().species)
         // One-pass re-weighting gives the same index as scoring each species in full.
@@ -507,7 +507,7 @@ class BiteCoreTest {
             assertEquals(full, item.index, 1e-9)
         }
         val cold = Forecaster.speciesNow(context, hoursAt(12.0, now), now, 12.0)
-        assertEquals(Species.ARCTIC_CHAR, cold.first().species)
+        assertEquals(Species.BURBOT, cold.first().species)
     }
 
     @Test fun testNoSpeciesRankingWithoutWaterTemp() {
@@ -520,25 +520,31 @@ class BiteCoreTest {
         val now = utc(2026, 7, 1, 12)
         val salt = SpotContext(54.4, 10.2, WaterType.INSHORE_SALT, Species.GENERAL)
         val cold = Forecaster.speciesNow(salt, hoursAt(10.0, now), now, 10.0)
-        assertEquals(15, cold.size)
+        assertTrue(cold.size > 8)
         assertTrue(cold.all { it.species.habitat != Species.Habitat.FRESH && it.species.regions.containsKey(FishRegion.EUROPE) })
         assertEquals(Species.ATLANTIC_COD, cold.first().species)
-        val warm = Forecaster.speciesNow(salt, hoursAt(24.0, now), now, 24.0)
-        assertEquals(Species.GILTHEAD_BREAM, warm.first().species)
+        assertFalse(cold.any { it.species == Species.GILTHEAD_BREAM })
     }
 
-    @Test fun testRankingKeepsToTheSpotsRegion() {
+    /** Reported by the owner: Arctic and North Atlantic fish were listed in the Black Sea. */
+    @Test fun testBlackSeaHasNoNorthernFish() {
+        for ((latitude, longitude) in listOf(43.2 to 28.0, 43.5 to 39.6, 41.1 to 39.7, 46.4 to 30.8)) {
+            val fish = Species.choices(WaterType.INSHORE_SALT, latitude, longitude)
+            assertTrue(fish.containsAll(listOf(Species.GENERAL, Species.BLUEFISH, Species.GARFISH, Species.WHITING, Species.FLOUNDER)))
+            assertFalse(fish.any { it in setOf(Species.ATLANTIC_COD, Species.SAITHE, Species.POLLACK, Species.PLAICE, Species.ATLANTIC_SALMON, Species.ARCTIC_CHAR, Species.SEA_TROUT) })
+        }
+    }
+
+    @Test fun testRankingKeepsToFishAroundTheSpot() {
         val now = utc(2026, 1, 15, 2)
         val murray = SpotContext(-36.0, 146.9, WaterType.WARM_FRESHWATER, Species.GOLDEN_PERCH)
         val ranked = Forecaster.speciesNow(murray, hoursAt(24.0, now), now, 24.0)
         assertTrue(ranked.any { it.species == Species.MURRAY_COD })
         assertFalse(ranked.any { it.species == Species.ZANDER || it.species == Species.WALLEYE })
-        val japan = SpotContext(35.6, 139.7, WaterType.WARM_FRESHWATER, Species.COMMON_CARP)
-        assertEquals(Species.choices(WaterType.WARM_FRESHWATER).size - 1,
-            Forecaster.speciesNow(japan, hoursAt(20.0, now), now, 20.0).size)
+        assertFalse(Species.choices(WaterType.INSHORE_SALT, 35.5, 139.9).contains(Species.ATLANTIC_COD))
+        assertEquals(Species.NORTHERN_PIKE, Species.defaultSpecies("DE", WaterType.WARM_FRESHWATER, 52.4, 13.2))
+        assertEquals(Species.GENERAL, Species.defaultSpecies("AE", WaterType.WARM_FRESHWATER, 25.3, 55.3))
         assertEquals(Species.GOLDEN_PERCH, Species.defaultSpecies("AU", WaterType.WARM_FRESHWATER))
-        assertEquals(FishRegion.EUROPE, FishRegion.of(52.5, 13.4))
-        assertNull(FishRegion.of(-41.3, 174.8))
         // Swift and Kotlin declare the same species in the same order.
         assertEquals(70, Species.entries.size)
         assertEquals("general", Species.entries[8].raw)

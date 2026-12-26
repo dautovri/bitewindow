@@ -143,7 +143,7 @@ object Forecaster {
             }
             peak
         }
-        val isSalt = context.water.isSalt
+        val moonTide = context.water.hasTide(context.latitude, context.longitude)
 
         val out = ArrayList<ScorePoint>()
         for ((i, time) in times.withIndex()) {
@@ -163,9 +163,9 @@ object Forecaster {
                 var peak = 0.0
                 for (k in i..i + 2 * halfDaySteps) peak = max(peak, abs(tideRates[k]))
                 tide = w.tide * Terms.tide(tideRates[i + halfDaySteps], peak, cyclePeak)
-            } else if (isSalt && w.tide > 0) {
+            } else if (moonTide && w.tide > 0) {
                 // No station: the moon phase stands in for spring and neap tides, at half weight
-                // because the timing of the flow within the day is unknown.
+                // because the timing of the flow within the day is unknown. Nothing in a sea with almost no tide.
                 tide = w.tide * 0.5 * Terms.springTide(Astro.moonPhaseAngle(time))
             }
             val c = Contributions(light, thermal, wind, press, solunar, tide)
@@ -214,9 +214,7 @@ object Forecaster {
         val baseSolunarWeight = Weights.prior(context.water, context.species).solunar
         val solunarZ = if (baseSolunarWeight > 0) c.solunar / baseSolunarWeight else 0.0
         val scored = ArrayList<Pair<SpeciesOutlook, Double>>()
-        val region = FishRegion.of(context.latitude, context.longitude)
-        for (species in Species.entries) {
-            if (species == Species.GENERAL || !species.livesIn(context.water, region)) continue
+        for (species in Species.choices(context.water, context.latitude, context.longitude).drop(1)) {
             val w = Weights.prior(context.water, species)
             val fit = Terms.thermal(waterTempC, species)
             val sc = c.copy(thermal = w.thermal * fit, solunar = w.solunar * solunarZ)

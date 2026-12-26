@@ -389,6 +389,10 @@ fun HowItWorksScreen(onBack: () -> Unit) {
                 Section(header = stringResource(R.string.weights)) {
                     Text(stringResource(R.string.the_starting_weights_are_estimates_your_trip_log), color = colors.primaryText)
                 }
+                // Where the fish of a place come from; the licence asks for the credit.
+                Section(header = stringResource(R.string.fish)) {
+                    Text("GBIF.org (CC0, CC BY 4.0) · Natural Earth", color = colors.secondaryText)
+                }
             }
         }
     }

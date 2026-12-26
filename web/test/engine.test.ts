@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import * as Astro from "../src/engine/astro.ts";
 import { bestWindow, curve, geohashEncode, speciesNow, type HourConditions, type SpotContext } from "../src/engine/forecaster.ts";
-import { extremes, height, rate, type TideStation } from "../src/engine/tide.ts";
+import { extremes, height, rate, tideIsAbsent, type TideStation } from "../src/engine/tide.ts";
 import type { Species, WaterType } from "../src/engine/species.ts";
 
 const golden = JSON.parse(readFileSync(new URL("./golden.json", import.meta.url), "utf8"));
@@ -112,8 +112,8 @@ test("bite curves, best windows and species ranking", () => {
     sameWindow(bestWindow(points, 3 * 3600), c.best3h, `${c.name} best3h`);
 
     const ranked = speciesNow(ctx, hours, c.speciesNow.now, c.speciesNow.waterTemp);
-    // The pages never rank species, and this engine keeps the first 22 without the region rule
-    // the apps have since: compared are the species both lists hold, in the same order.
+    // The pages never rank species, and this engine keeps the first species without the
+    // rule by place the apps have: compared are the species both lists hold, in the same order.
     const mine = ranked.filter((r) => c.speciesNow.ranked.some((e: any) => e[0] === r.species));
     const theirs = c.speciesNow.ranked.filter((e: any) => ranked.some((r) => r.species === e[0]));
     compared += theirs.length;
@@ -121,4 +121,8 @@ test("bite curves, best windows and species ranking", () => {
     mine.forEach((r, i) => close(r.index, theirs[i][1], EPS, `${c.name} ranked[${i}] index`));
   }
   assert.ok(compared > 20, "species compared");
+});
+
+test("seas without a tide", () => {
+  for (const r of golden.ranges) assert.equal(!tideIsAbsent(r.lat, r.lon), r.hasTide, `${r.lat},${r.lon}`);
 });

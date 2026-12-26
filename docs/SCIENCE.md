@@ -9,7 +9,7 @@
 | Wind | `0.6·speed + 0.4·direction`; speed peaks at 18 km/h, −1 above 35 km/h | Moderate (Escanaba; pike studies) |
 | Pressure | `0.5·tanh(−Δ6h/3) + 0.35·post-front penalty + 0.15·stability`; proxy for fronts | Weak; absolute pressure is not supported |
 | Solunar | Gaussian kernels at lunar transits (45 min) and moonrise/set (30 min, ×0.6), phase-modulated | Contradicted for trout (Quigley et al. 2023, SN Applied Sciences); modest for muskellunge (Vinson & Angradi 2014) |
-| Tide | `0.7·(2·|dh/dt| / day max − 1) + 0.3·(2·day max / spring-neap max − 1)`, saltwater only; without a station `0.5·cos(2·moon phase)` (spring tides at new and full moon) | Practitioner consensus |
+| Tide | `0.7·(2·|dh/dt| / day max − 1) + 0.3·(2·day max / spring-neap max − 1)`, saltwater only; without a station `0.5·cos(2·moon phase)` (spring tides at new and full moon), and nothing in seas with almost no tide (Black Sea, Marmara, Baltic with the Danish straits, Caspian) | Practitioner consensus |
 
 Stratification drives depth advice only, never the timing score.
 
@@ -28,7 +28,7 @@ The thermal term uses the angler's own reading when there is one. Otherwise the 
 
 ## Fish for the conditions (map)
 
-Species differ only in the thermal term, so the map ranks them by thermal fit at the measured water temperature, or at an estimate (mean air temperature of the last 72 h, 1–30 °C) labelled as such. Fresh and salt water each rank their own species, and only species found in the spot's region take part (North America, Europe or Australia, by coarse coordinate boxes; native or introduced, from `catalog.tsv`). A spot outside the three regions ranks every species of its water. It says which fish the conditions suit, not which live in that particular water.
+Species differ only in the thermal term, so the map ranks them by thermal fit at the measured water temperature, or at an estimate (mean air temperature of the last 72 h, 1–30 °C) labelled as such. Fresh and salt water each rank their own species, and only species found around the spot take part. `tools/ranges/range.py` builds that from open sightings since 1980 (GBIF.org, CC0 and CC BY 4.0) in half-degree cells: at sea by sea area, so the Black Sea never takes fish from the Mediterranean or the Atlantic; inland within about 130 km, farther where sightings are few. Limits set by hand (`review.tsv`, `known.tsv`) correct strays and gaps, and `places.tsv` lists places that must come out right. Inland it says which fish live in the area, not which live in that particular water.
 
 ## Heuristic, to be replaced
 

@@ -55,6 +55,7 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -466,7 +467,7 @@ private fun CatchEditor(trip: Trip, spot: Spot?, existing: CatchDetail?, onDismi
                     // Species
                     Box {
                         val choices = if (spot == null) Species.entries.filter { it != Species.GENERAL }.sortedBy { it.label(context) }
-                            else speciesChoices(context, spot.water, com.dautovri.bitecurve.core.FishRegion.of(spot.latitude, spot.longitude), Species.fromRaw(species)).map { it.first }.filter { it != Species.GENERAL }
+                            else speciesChoices(context, spot.water, spot.latitude, spot.longitude, Species.fromRaw(species)).map { it.first }.filter { it != Species.GENERAL }
                         OutlinedTextField(
                             species?.let { Species.fromRaw(it)?.label(context) } ?: stringResource(R.string.catch_not_set), {},
                             Modifier.fillMaxWidth(), readOnly = true, label = { Text(stringResource(R.string.catch_species)) },
@@ -475,6 +476,11 @@ private fun CatchEditor(trip: Trip, spot: Spot?, existing: CatchDetail?, onDismi
                         DropdownMenu(speciesMenu, { speciesMenu = false }) {
                             DropdownMenuItem(text = { Text(stringResource(R.string.catch_not_set)) }, onClick = { species = null; speciesMenu = false })
                             for (s in choices) DropdownMenuItem(text = { Text(s.label(context)) }, onClick = { species = s.raw; speciesMenu = false })
+                            // Every other fish of this water, below the local ones: a rare catch is still a catch.
+                            val others = if (spot == null) emptyList()
+                                else Species.choices(spot.water).filter { it != Species.GENERAL && it !in choices }.sortedBy { it.label(context) }
+                            if (others.isNotEmpty()) HorizontalDivider()
+                            for (s in others) DropdownMenuItem(text = { Text(s.label(context)) }, onClick = { species = s.raw; speciesMenu = false })
                         }
                     }
                     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {

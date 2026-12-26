@@ -15,6 +15,22 @@ final class StructureTests: XCTestCase {
     private let context = SpotContext(latitude: 52.5, longitude: 13.4, water: .warmFreshwater, species: .largemouthBass,
                                       bankBearingDeg: nil, waterTempC: 18)
 
+    func testSpotsOfferTheFishOfTheirPlace() {
+        let varna = Spot(name: "Varna", latitude: 43.2, longitude: 28.0)
+        varna.water = .inshoreSalt
+        varna.species = .bluefish
+        XCTAssertEqual(varna.speciesChoices.first, .general)
+        XCTAssertTrue(varna.speciesChoices.contains(.flounder))
+        for fish in [Species.atlanticCod, .saithe, .atlanticSalmon] { XCTAssertFalse(varna.speciesChoices.contains(fish)) }
+        // A spot saved earlier keeps its fish, and a new one never starts with a fish not found there.
+        varna.species = .atlanticCod
+        XCTAssertTrue(varna.speciesChoices.contains(.atlanticCod))
+        for code in ["BG", "US", "DE", "AU"] {
+            let fish = Species.defaultSpecies(forRegion: code, water: .inshoreSalt, latitude: 43.2, longitude: 28.0)
+            XCTAssertTrue(fish == .general || fish.lives(in: .inshoreSalt, latitude: 43.2, longitude: 28.0), code)
+        }
+    }
+
     func testDaysStartTodayAndKeepTodaysWindowAhead() {
         let now = calendar.date(from: DateComponents(year: 2026, month: 6, day: 10, hour: 14))!
         let hours = ForecastService.sampleHours(now: now)

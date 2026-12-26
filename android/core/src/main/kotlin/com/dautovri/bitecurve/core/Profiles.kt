@@ -10,24 +10,22 @@ enum class WaterType(val raw: String) {
 
     val isSalt: Boolean get() = this == INSHORE_SALT || this == OFFSHORE
 
+    /**
+     * Salt water whose level follows the moon. In the Black Sea, the Baltic and a few others the
+     * tide is too small to matter, so nothing about tides is scored or shown.
+     */
+    fun hasTide(latitude: Double, longitude: Double): Boolean = isSalt && !FishRanges.isTideless(latitude, longitude)
+
     companion object {
         fun fromRaw(raw: String?): WaterType? = entries.firstOrNull { it.raw == raw }
     }
 }
 
-/** Where a species lives, by broad region. A spot outside all three offers every species. */
+/** Where a species lives, by broad region, for the fish guide. What a spot offers comes from its coordinates (`Species.livesAt`). */
 enum class FishRegion(val raw: String) {
     NORTH_AMERICA("northAmerica"), EUROPE("europe"), AUSTRALIA("australia");
 
     companion object {
-        /** The region a coordinate falls in, from coarse boxes (New Zealand is outside Australia's). */
-        fun of(latitude: Double, longitude: Double): FishRegion? = when {
-            latitude in 7.0..84.0 && longitude in -170.0..-50.0 -> NORTH_AMERICA
-            latitude in 34.0..72.0 && longitude in -25.0..45.0 -> EUROPE
-            latitude in -45.0..-9.0 && longitude in 112.0..155.0 -> AUSTRALIA
-            else -> null
-        }
-
         /** The region of a country code (ISO 3166-1 alpha-2). */
         fun fromRegionCode(regionCode: String?): FishRegion? {
             val code = regionCode?.uppercase() ?: return null
@@ -143,12 +141,12 @@ enum class Species(
         Habitat.FRESH -> !water.isSalt
     }
 
-    /** Whether the species belongs on a spot with this water in this region; no region accepts all. */
-    fun livesIn(water: WaterType, region: FishRegion?): Boolean {
-        if (!livesIn(water)) return false
-        if (region == null || this == GENERAL) return true
-        return regions.containsKey(region)
-    }
+    /**
+     * Whether the species is found around this coordinate, in this water. In fresh water that is
+     * the area (about 130 km), not the single lake or river.
+     */
+    fun livesAt(water: WaterType, latitude: Double, longitude: Double): Boolean =
+        livesIn(water) && (this == GENERAL || FishRanges.lives(this, water.isSalt, latitude, longitude))
 
     /** Carp and their kin, for which no lunar effect is documented. */
     val isCyprinid: Boolean get() = cyprinid
@@ -163,9 +161,13 @@ enum class Species(
     companion object {
         fun fromRaw(raw: String?): Species? = entries.firstOrNull { it.raw == raw }
 
-        /** The fish a spot offers for its water, the general profile first. */
-        fun choices(water: WaterType, region: FishRegion? = null): List<Species> =
-            listOf(GENERAL) + entries.filter { it != GENERAL && it.livesIn(water, region) }
+        /** Every fish of this water anywhere, the general profile first. */
+        fun choices(water: WaterType): List<Species> =
+            listOf(GENERAL) + entries.filter { it != GENERAL && it.livesIn(water) }
+
+        /** The fish a spot offers: those of its water found around it, the general profile first. */
+        fun choices(water: WaterType, latitude: Double, longitude: Double): List<Species> =
+            choices(water).filter { it.livesAt(water, latitude, longitude) }
 
         val northAmericanRegions = setOf(
             "AG", "AI", "AW", "BB", "BL", "BM", "BQ", "BS", "BZ", "CA", "CR", "CU",
@@ -184,6 +186,10 @@ enum class Species(
         /** The fish a new spot starts with: the general profile at sea, else by region. */
         fun defaultSpecies(regionCode: String?, water: WaterType): Species =
             if (water.isSalt) GENERAL else defaultSpecies(regionCode)
+
+        /** The same for a spot on the map: "Any fish" where the usual fish of the country is not found. */
+        fun defaultSpecies(regionCode: String?, water: WaterType, latitude: Double, longitude: Double): Species =
+            defaultSpecies(regionCode, water).takeIf { it.livesAt(water, latitude, longitude) } ?: GENERAL
 
         /** North America: walleye; Australia: golden perch; New Zealand: brown trout; else northern pike. */
         fun defaultSpecies(regionCode: String?): Species {

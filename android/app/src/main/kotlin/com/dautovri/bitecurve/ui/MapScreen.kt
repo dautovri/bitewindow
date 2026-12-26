@@ -167,8 +167,7 @@ private suspend fun search(app: BiteCurveApp, query: String): List<Place> =
 private data class Suggestion(
     val name: String? = null, val regionCode: String? = null, val water: SpotWater = SpotWater(),
     /** Where the pin is, for the fish list: the same coordinates the spot editor uses later. */
-    val fishRegion: com.dautovri.bitecurve.core.FishRegion? = null,
-    val latitude: Double = 0.0,
+    val latitude: Double = 0.0, val longitude: Double = 0.0,
 ) : java.io.Serializable
 
 @Suppress("DEPRECATION")
@@ -500,7 +499,7 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onOpenSpot: (S
                             lookingUp = true
                             scope.launch {
                                 suggestion = lookup(app, at.latitude, at.longitude)
-                                    .copy(water = water, fishRegion = com.dautovri.bitecurve.core.FishRegion.of(at.latitude, at.longitude), latitude = at.latitude)
+                                    .copy(water = water, latitude = at.latitude, longitude = at.longitude)
                                 lookingUp = false
                                 pending = at
                             }
@@ -599,7 +598,7 @@ private fun AddSpotDialog(suggestion: Suggestion, onDismiss: () -> Unit, onSave:
     val found = (suggestion.water.water ?: WaterType.WARM_FRESHWATER)
         .let { if (it == WaterType.WARM_FRESHWATER && abs(suggestion.latitude) >= coldLatitude) WaterType.COLD_FRESHWATER else it }
     var water by rememberSaveable { mutableStateOf(found) }
-    var species by rememberSaveable { mutableStateOf(Species.defaultSpecies(region, found)) }
+    var species by rememberSaveable { mutableStateOf(Species.defaultSpecies(region, found, suggestion.latitude, suggestion.longitude)) }
     AlertDialog(
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.name_this_spot)) },
@@ -617,12 +616,12 @@ private fun AddSpotDialog(suggestion: Suggestion, onDismiss: () -> Unit, onSave:
                     MenuPicker(stringResource(R.string.water), water.label(context), WaterType.entries.map { it to it.label(context) }) { picked ->
                         water = picked
                         // A water changed to another habitat cannot keep its fish.
-                        if (!species.livesIn(picked)) species = Species.defaultSpecies(region, picked)
+                        if (!species.livesIn(picked)) species = Species.defaultSpecies(region, picked, suggestion.latitude, suggestion.longitude)
                     }
                 }
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                     Text(stringResource(R.string.target_species), Modifier.weight(1f))
-                    MenuPicker(stringResource(R.string.target_species), species.label(context), speciesChoices(context, water, suggestion.fishRegion, species)) { species = it }
+                    MenuPicker(stringResource(R.string.target_species), species.label(context), speciesChoices(context, water, suggestion.latitude, suggestion.longitude, species)) { species = it }
                 }
             }
         },
@@ -782,6 +781,8 @@ private fun SpeciesNowCard(spot: Spot, outlook: SpotOutlook?, onOpen: () -> Unit
                     }
                 }
                 Text(stringResource(R.string.conditions_that_suit_each_fish_not_a_survey_of_t), style = MaterialTheme.typography.labelSmall, color = colors.secondaryText)
+            } else if (outlook != null && Species.choices(spot.water, spot.latitude, spot.longitude).size < 2) {
+                // None of the guide's fish is known here: nothing to rank, and no data missing.
             } else if (spot.isSalt && outlook != null) {
                 // Weather is saved but no sea temperature has arrived for this spot yet.
                 Text(stringResource(R.string.no_sea_temperature_for_this_spot_yet_open_it_on), style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)

@@ -141,7 +141,7 @@ class GoldenTest {
     @Test fun curvesWindowsSpeciesAndTripsMatchSwift() {
         var points = 0
         val cases = golden.arr("curves")
-        assertEquals(8, cases.size)
+        assertEquals(9, cases.size)
         for (row in cases) {
             val r = row.jsonObject
             val name = r.getValue("name").jsonPrimitive.content
@@ -220,6 +220,19 @@ class GoldenTest {
         }
         assertTrue(points > 2000)
         println("PARITY curves: $points scored points in ${cases.size} cases, worst difference $worst")
+    }
+
+    @Test fun fishAndTidesByPlaceMatchSwift() {
+        val rows = golden.arr("ranges").map { it.jsonObject }
+        assertTrue(rows.size > 20)
+        for (r in rows) {
+            val lat = r.num("lat")
+            val lon = r.num("lon")
+            assertEquals("$lat,$lon", r.getValue("hasTide").jsonPrimitive.boolean, WaterType.INSHORE_SALT.hasTide(lat, lon))
+            for ((key, water) in listOf("salt" to WaterType.INSHORE_SALT, "fresh" to WaterType.WARM_FRESHWATER)) {
+                assertEquals("$key $lat,$lon", r.arr(key).map { it.jsonPrimitive.content }, Species.choices(water, lat, lon).map { it.raw })
+            }
+        }
     }
 
     @Test fun barometerFusionAndGeohashMatchSwift() {

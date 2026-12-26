@@ -131,7 +131,23 @@ let cases: [Case] = [
     Case(name: "fork-warm-bass-no-watertemp",
          context: SpotContext(latitude: 32.84, longitude: -95.58, water: .warmFreshwater, species: .largemouthBass),
          hours: weather(from: utc(2026, 8, 1, 5), count: 48 + 48, seed: 64), from: utc(2026, 8, 3, 5), to: utc(2026, 8, 5, 5), fill: true, speciesTemp: nil),
+    Case(name: "varna-inshore-no-tide",
+         context: SpotContext(latitude: 43.2, longitude: 28.0, water: .inshoreSalt, species: .flounder, waterTempC: 21),
+         hours: weather(from: utc(2026, 7, 30, 21), count: 48 + 48, seed: 17), from: utc(2026, 8, 1, 21), to: utc(2026, 8, 2, 21), fill: true, speciesTemp: 21),
 ]
+
+// MARK: Fish and tides by place
+
+let waters: [(Double, Double)] = [
+    (43.2, 28.2), (43.5, 39.6), (36.8, 30.7), (54.4, 10.3), (54.5, 18.8), (52.4, 13.2), (54.4, 8.7), (59.8, 10.6), (68.2, 14.3),
+    (25.7, -80.1), (47.6, -122.4), (42.3, -70.8), (44.9, -93.5), (43.5, -78.0), (-33.9, 151.3), (-36.0, 146.9), (-36.8, 174.9),
+    (35.5, 139.9), (25.3, 55.2), (40.9, 28.9), (42.0, 51.0), (90, 180), (-90, -180), (0, 179.99), (0, 180),
+]
+let ranges: [[String: Any]] = waters.map { lat, lon in
+    ["lat": lat, "lon": lon, "hasTide": WaterType.inshoreSalt.hasTide(latitude: lat, longitude: lon),
+     "salt": Species.choices(for: .inshoreSalt, latitude: lat, longitude: lon).map(\.rawValue),
+     "fresh": Species.choices(for: .warmFreshwater, latitude: lat, longitude: lon).map(\.rawValue)]
+}
 
 func window(_ w: BiteWindow?) -> Any {
     w.map { [s($0.start), s($0.end), $0.meanIndex] as Any } ?? NSNull()
@@ -203,7 +219,7 @@ let fuse: [String: Any] = ["forecast": forecastTrace.map { [s($0.time), $0.hPa] 
 let geohash: [[Any]] = [(57.64911, 10.40744, 11), (52.52, 13.405, 5), (-33.87, 151.21, 5), (24.55, -81.8, 5), (0, 0, 7), (89.9, -179.9, 6)]
     .map { [$0.0, $0.1, $0.2, Geohash.encode(latitude: $0.0, longitude: $0.1, precision: $0.2)] }
 
-let root: [String: Any] = ["astro": astro, "events": events, "tides": tides, "curves": curves, "fuse": fuse, "geohash": geohash]
+let root: [String: Any] = ["astro": astro, "events": events, "tides": tides, "curves": curves, "ranges": ranges, "fuse": fuse, "geohash": geohash]
 let data = try JSONSerialization.data(withJSONObject: root, options: [.sortedKeys])
 let path = CommandLine.arguments.count > 1 ? CommandLine.arguments[1] : "golden.json"
 try data.write(to: URL(fileURLWithPath: path))

@@ -8,7 +8,7 @@ let package = Package(
         .library(name: "BiteCore", targets: ["BiteCore"]),
     ],
     targets: [
-        .target(name: "BiteCore"),
+        .target(name: "BiteCore", resources: [.copy("Resources/fish-ranges.bin")]),
         .testTarget(name: "BiteCoreTests", dependencies: ["BiteCore"]),
     ]
 )

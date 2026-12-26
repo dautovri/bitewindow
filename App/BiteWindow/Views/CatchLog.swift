@@ -397,9 +397,17 @@ struct CatchEditor: View {
         var list = (trip.spot?.speciesChoices ?? Species.allCases.sorted {
             $0.localizedName.localizedStandardCompare($1.localizedName) == .orderedAscending
         }).filter { $0 != .general }
-        // A catch logged before the region filter keeps its fish, so the picker never shows blank.
+        // A catch of a fish from elsewhere keeps it, so the picker never shows blank.
         if let species, species != .general, !list.contains(species) { list.insert(species, at: 0) }
         return list
+    }
+
+    /// Every other fish of this water, offered below the local ones: a rare catch is still a catch.
+    private var otherSpecies: [Species] {
+        guard let water else { return [] }
+        let local = Set(speciesChoices)
+        return Species.choices(for: water).filter { $0 != .general && !local.contains($0) }
+            .sorted { $0.localizedName.localizedStandardCompare($1.localizedName) == .orderedAscending }
     }
 
     private var hasPhoto: Bool { newPhoto != nil || (existing?.hasPhoto == true && !removesPhoto) }
@@ -557,6 +565,8 @@ struct CatchEditor: View {
                 Picker("Fish", selection: $species) {
                     Text("Not set").tag(Species?.none)
                     ForEach(speciesChoices, id: \.self) { Text(verbatim: $0.localizedName).tag(Species?.some($0)) }
+                    Divider()
+                    ForEach(otherSpecies, id: \.self) { Text(verbatim: $0.localizedName).tag(Species?.some($0)) }
                 }
                 .labelsHidden()
                 .pickerStyle(.menu)

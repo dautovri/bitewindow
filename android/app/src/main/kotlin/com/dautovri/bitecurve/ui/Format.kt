@@ -189,12 +189,12 @@ fun Species.image(): Int? = when (this) {
 }
 
 /**
- * The fish a picker offers: those of this water found in the region of the coordinates, by name
+ * The fish a picker offers: those of this water found around the coordinates, by name
  * after "Any fish", and the current fish even when it is not one of them.
  */
-fun speciesChoices(context: Context, water: WaterType, region: com.dautovri.bitecurve.core.FishRegion?, current: Species?): List<Pair<Species, String>> {
+fun speciesChoices(context: Context, water: WaterType, latitude: Double, longitude: Double, current: Species?): List<Pair<Species, String>> {
     val collator = java.text.Collator.getInstance()
-    val list = Species.choices(water, region).drop(1).sortedWith(compareBy(collator) { it.label(context) }).toMutableList()
+    val list = Species.choices(water, latitude, longitude).drop(1).sortedWith(compareBy(collator) { it.label(context) }).toMutableList()
     if (current != null && current != Species.GENERAL && current !in list && current.livesIn(water)) list.add(0, current)
     return (listOf(Species.GENERAL) + list).map { it to it.label(context) }
 }

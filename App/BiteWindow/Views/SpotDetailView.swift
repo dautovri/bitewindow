@@ -57,6 +57,7 @@ struct SpotDetailView: View {
     }
     private var forecast: Forecast? { state.forecast }
     private var tide: TideStation? { state.tide }
+    private var hasTide: Bool { spot.water.hasTide(latitude: spot.latitude, longitude: spot.longitude) }
     /// Where the water temperature in the score comes from; set again when an estimate arrives,
     /// which also redraws the screen with it.
     @State private var waterReading: Spot.WaterReading?
@@ -170,7 +171,7 @@ struct SpotDetailView: View {
         out.append(.init(name: String(localized: "Moon"), value: mean { $0.solunar }, symbol: conditions.moonSymbol, reading: nil))
         // Without a station the tide term still counts: the moon phase stands in for spring and neap
         // tides. Its name says so, so the estimate never reads as tide data.
-        if isSalt {
+        if hasTide {
             out.append(.init(name: tide == nil ? String(localized: "Tide (moon-phase estimate)") : String(localized: "Tide"),
                              value: mean { $0.tide }, symbol: tide == nil ? conditions.moonSymbol : "water.waves", reading: nil))
         }
@@ -543,7 +544,7 @@ struct SpotDetailView: View {
     /// Everyone: tide times at saltwater spots, and where they come from.
     @ViewBuilder
     private func tideCard(_ day: DaySummary) -> some View {
-        if isSalt {
+        if hasTide {
             if let tide {
                 TideCard(station: tide, dayStart: day.id, dayEnd: dayEnd(day), timeZone: spot.timeZone, now: nowOn(day),
                          showsCurve: entitlements.isPro) { presentPaywall() }

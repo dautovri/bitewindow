@@ -468,6 +468,13 @@ struct HowItWorksView: View {
                 Text("The starting weights are estimates. Your trip log, blank trips included, already scales the expected catch at each spot. Tuning the weights themselves to your waters is not built yet.")
             }
             .listRowBackground(Theme.card)
+
+            // Where the fish of a place come from; the licence asks for the credit.
+            Section("Fish") {
+                Text(verbatim: "GBIF.org (CC0, CC BY 4.0) · Natural Earth")
+                    .foregroundStyle(.secondary)
+            }
+            .listRowBackground(Theme.card)
         }
         .frame(maxWidth: Theme.readableWidth)
         .frame(maxWidth: .infinity)

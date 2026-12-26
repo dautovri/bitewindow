@@ -1,6 +1,7 @@
 // Port of Sources/BiteCore/Tide.swift: harmonic tide prediction from NOAA station constituents.
 
 import { julianDay } from "./astro.ts";
+import { TIDELESS } from "./tideless.ts";
 
 export interface Constituent {
   name: string;
@@ -117,4 +118,12 @@ export function extremes(station: TideStation, from: number, to: number, step = 
     t0 = t1; r0 = r1;
   }
   return out;
+}
+
+/** Whether the sea at a coordinate has almost no tide (Black Sea, Baltic and a few others). */
+export function tideIsAbsent(latitude: number, longitude: number): boolean {
+  const row = Math.min(359, Math.max(0, Math.floor((90 - latitude) * 2)));
+  const east = (longitude + 180) % 360;
+  const column = Math.min(719, Math.floor((east < 0 ? east + 360 : east) * 2));
+  return TIDELESS.some(([r, from, end]) => r === row && column >= from && column < end);
 }

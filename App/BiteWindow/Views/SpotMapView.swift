@@ -516,7 +516,8 @@ struct SpotMapView: View {
                         latitude: center.latitude, longitude: center.longitude)
         // From the geocoder: sea or inland water, the fish usual in that country, the zone.
         if let water = suggestion.water { spot.water = water }
-        spot.species = Species.defaultSpecies(forRegion: suggestion.regionCode ?? Locale.current.region?.identifier, water: spot.water)
+        spot.species = Species.defaultSpecies(forRegion: suggestion.regionCode ?? Locale.current.region?.identifier, water: spot.water,
+                                                latitude: spot.latitude, longitude: spot.longitude)
         spot.timeZoneID = suggestion.timeZoneID
         suggestion = SpotSuggestion()
         modelContext.insert(spot)
@@ -532,7 +533,8 @@ struct SpotMapView: View {
                 guard await ColdWaterHint.isCold(latitude: latitude, longitude: longitude) == true,
                       !spot.isGone, spot.water == water, spot.species == species else { return }
                 spot.water = .coldFreshwater
-                spot.species = .rainbowTrout
+                let trout = Species.rainbowTrout
+                spot.species = trout.lives(in: .coldFreshwater, latitude: latitude, longitude: longitude) ? trout : .general
                 try? modelContext.save()
                 appearances += 1
             }
@@ -968,6 +970,9 @@ private struct SpeciesNowCard: View {
                 Text("Conditions that suit each fish, not a survey of this water.")
                     .font(.caption2)
                     .foregroundStyle(.secondary)
+                AppleWeatherAttribution()
+            } else if outlook != nil, Species.choices(for: spot.water, latitude: spot.latitude, longitude: spot.longitude).count < 2 {
+                // None of the guide's fish is known here: nothing to rank, and no data missing.
                 AppleWeatherAttribution()
             } else if isSalt, outlook != nil {
                 // Weather is saved but no sea temperature has arrived for this spot yet.

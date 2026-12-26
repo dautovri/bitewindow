@@ -53,15 +53,14 @@ final class Spot {
     /// (after the water was changed) falls back to the default for that water.
     func alignSpeciesWithWater(regionCode: String? = Locale.current.region?.identifier) {
         if !species.lives(in: water) {
-            species = Species.defaultSpecies(forRegion: regionCode, water: water)
+            species = Species.defaultSpecies(forRegion: regionCode, water: water, latitude: latitude, longitude: longitude)
         }
     }
 
-    /// The fish the picker offers: those of this water found in the spot's region, sorted by
+    /// The fish the picker offers: those of this water found around the spot, sorted by
     /// name after "Any fish", and the spot's own fish even when it is not one of them.
     var speciesChoices: [Species] {
-        let region = FishRegion.of(latitude: latitude, longitude: longitude)
-        var list = Species.choices(for: water, region: region).dropFirst()
+        var list = Species.choices(for: water, latitude: latitude, longitude: longitude).dropFirst()
             .sorted { $0.localizedName.localizedStandardCompare($1.localizedName) == .orderedAscending }
         if !list.contains(species), species != .general, species.lives(in: water) { list.insert(species, at: 0) }
         return [.general] + list

@@ -42,7 +42,7 @@ data class Spot(
 
     /** A water changed to another habitat cannot keep its fish. */
     fun withWater(water: WaterType): Spot {
-        val fish = if (species.livesIn(water)) species else Species.defaultSpecies(Locale.getDefault().country, water)
+        val fish = if (species.livesIn(water)) species else Species.defaultSpecies(Locale.getDefault().country, water, latitude, longitude)
         return copy(waterRaw = water.raw, speciesRaw = fish.raw)
     }
 
