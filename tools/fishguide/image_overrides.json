@@ -1,6 +1,12 @@
 {
-  "_why": "Wikidata's own image is wrong (yellowfinBream shows Rhabdosargus sarba), GFDL-only (murrayCod) or missing (australasianSnapper).",
+  "_why": "Wikidata's own image is wrong (yellowfinBream shows Rhabdosargus sarba, orangeSpottedGrouper a flathead, spottedSorubim another sorubim), a poor view (ayu, japaneseHorseMackerel, pacu, atlanticHalibut), GFDL-only (murrayCod) or missing (australasianSnapper).",
   "yellowfinBream": "An adult Yellowfin bream caught recreationally.jpg",
   "murrayCod": "Maccullochella peelii 455355080.jpg",
-  "australasianSnapper": "Pagrus auratus (Snapper; Tāmure) (48740608563).jpg"
+  "australasianSnapper": "Pagrus auratus (Snapper; Tāmure) (48740608563).jpg",
+  "orangeSpottedGrouper": "Epinephelus coioides Thailand.jpg",
+  "ayu": "Ayu 2 yoppy in Komae, Tokyo.jpg",
+  "japaneseHorseMackerel": "Trachurus japonicus Suma 4.jpg",
+  "spottedSorubim": "Surubí (Pseudoplatystoma corruscans), Itá Ibaté.jpg",
+  "pacu": "Piaractus mesopotamicus - Flickr - Dick Culbert.jpg",
+  "atlanticHalibut": "Halibut DSC02249.JPG"
 }
