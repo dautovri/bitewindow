@@ -1,0 +1,29 @@
+{
+  "id": "catla",
+  "summary": "A heavy, big-headed carp of South Asian rivers and tanks.",
+  "identify": "Very large head, wide upturned mouth without barbels, a deep grey-silver body.",
+  "lookAlikes": [
+    {
+      "id": "rohu",
+      "tell": "Rohu has a small head and an underslung mouth with fringed lips."
+    }
+  ],
+  "where": "Reservoirs, tanks and slow rivers, feeding near the surface.",
+  "when": "Warm months, with calm mornings best.",
+  "baits": [
+    "Dough ball with scent",
+    "Bread",
+    "Rice bran"
+  ],
+  "lures": [],
+  "tactics": "Fish a float with soft bait at mid-depth over a cloud of fine feed.",
+  "lengthCm": {
+    "typical": [
+      50,
+      90
+    ],
+    "max": 180
+  },
+  "eating": "Popular food fish.",
+  "care": "Follow closed seasons; support the heavy body when releasing."
+}

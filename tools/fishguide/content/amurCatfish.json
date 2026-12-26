@@ -1,0 +1,33 @@
+{
+  "id": "amurCatfish",
+  "summary": "Namazu, the night catfish of rivers and rice canals in East Asia.",
+  "identify": "Dark, scaleless body, a wide flat head, four barbels in adults and a very long anal fin.",
+  "lookAlikes": [
+    {
+      "id": "welsCatfish",
+      "tell": "Wels catfish has six barbels and grows far larger."
+    }
+  ],
+  "where": "Slow rivers, canals, ponds and weirs.",
+  "when": "Late spring to autumn. Night after rain.",
+  "baits": [
+    "Worm",
+    "Frog",
+    "Fish strip"
+  ],
+  "lures": [
+    "Noisy topwater plug",
+    "Jitterbug",
+    "Spinnerbait"
+  ],
+  "tactics": "Wind a noisy surface lure slowly along the bank after dark and wait to feel the weight.",
+  "lengthCm": {
+    "typical": [
+      40,
+      60
+    ],
+    "max": 120
+  },
+  "eating": "Eaten in many places, often fried.",
+  "care": "Use a grip and return large fish."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "nilePerch",
+  "summary": "The giant of Lake Victoria, Lake Albert and the Nile.",
+  "identify": "Heavy silver-blue body, a dark eye with a yellow ring, a hollow head profile and a rounded tail.",
+  "lookAlikes": [
+    {
+      "id": "barramundi",
+      "tell": "Barramundi lives in Asia and Australia and has a more slender body."
+    }
+  ],
+  "where": "Rocky points and drop-offs in large lakes, and fast pools below falls.",
+  "when": "All year; dry months are most stable.",
+  "baits": [
+    "Live tilapia"
+  ],
+  "lures": [
+    "Large deep-diving plug",
+    "Big soft shad"
+  ],
+  "tactics": "Troll large diving lures along rocky shores, or fish live tilapia in strong eddies below falls.",
+  "lengthCm": {
+    "typical": [
+      70,
+      120
+    ],
+    "max": 200
+  },
+  "eating": "Firm white meat, exported widely.",
+  "care": "Introduced to Lake Victoria, native in the Nile. Support heavy fish in the water."
+}

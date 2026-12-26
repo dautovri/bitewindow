@@ -19,7 +19,22 @@ export const SPECIES = [
   "saithe", "plaice", "giltheadBream", "garfish", "ballanWrasse", "whiting",
   "spottedSeatrout", "snook", "tarpon", "bluefish", "summerFlounder", "blackSeaBass",
   "sheepshead", "redSnapper", "kingMackerel", "mahiMahi", "yellowfinTuna", "australasianSnapper",
-  "duskyFlathead", "yellowfinBream", "kingGeorgeWhiting", "yellowtailKingfish",
+  "duskyFlathead", "yellowfinBream", "kingGeorgeWhiting", "yellowtailKingfish", "japaneseSeabass", "redSeabream",
+  "blackSeabream", "largeheadHairtail", "japaneseHorseMackerel", "japaneseAmberjack", "japaneseSpanishMackerel", "oliveFlounder",
+  "orangeSpottedGrouper", "mangroveJack", "narrowBarredMackerel", "cobia", "giantTrevally", "talangQueenfish",
+  "sailfish", "wahoo", "skipjackTuna", "greaterAmberjack", "bonefish", "permit",
+  "greatBarracuda", "roosterfish", "coralTrout", "mulloway", "australianSalmon", "silverTrevally",
+  "blackBream", "grassCarp", "stripedSnakehead", "northernSnakehead", "giantSnakehead", "goldenMahseer",
+  "rohu", "catla", "mandarinFish", "taimen", "amurPike", "lenok",
+  "ayu", "whiteSpottedChar", "masuSalmon", "gibelCarp", "amurCatfish", "crevalleJack",
+  "leerfish", "galjoen", "whitemouthCroaker", "fineFlounder", "corvinaDrum", "turbot",
+  "horseMackerel", "mediterraneanHorseMackerel", "redMullet", "goldenGreyMullet", "flatheadGreyMullet", "roundGoby",
+  "ponticShad", "atlanticBonito", "commonDentex", "whiteSeabream", "meagre", "haddock",
+  "ling", "atlanticHalibut", "commonDab", "pacificHalibut", "lingcod", "pinkSalmon",
+  "sockeyeSalmon", "chumSalmon", "californiaHalibut", "kelpBass", "pacificCod", "nileTilapia",
+  "nilePerch", "africanTigerfish", "sharptoothCatfish", "smallmouthYellowfish", "mozambiqueTilapia", "peacockBass",
+  "goldenDorado", "pacu", "redBelliedPiranha", "spottedSorubim", "tambaqui", "trahira",
+  "pejerrey", "arapaima",
   // END GENERATED species
 ] as const;
 export const WATER_SOURCES = ["measured", "satellite", "modelled"] as const;

@@ -1,0 +1,27 @@
+{
+  "id": "whitemouthCroaker",
+  "summary": "Corvina or corvina rubia, the everyday catch of beaches from the Caribbean to the River Plate.",
+  "identify": "Silver body with a golden tint, slanting dark lines on the back and tiny barbels under the chin.",
+  "lookAlikes": [],
+  "where": "Surf, estuaries and muddy bays.",
+  "when": "Spring and summer in Argentina and Uruguay, all year farther north.",
+  "baits": [
+    "Shrimp",
+    "Squid",
+    "Fish strip",
+    "Worm"
+  ],
+  "lures": [
+    "Small soft plastic"
+  ],
+  "tactics": "Cast a bottom rig past the first sandbar and hold the rod: bites are clear and quick.",
+  "lengthCm": {
+    "typical": [
+      30,
+      50
+    ],
+    "max": 75
+  },
+  "eating": "Good white meat.",
+  "care": "Return small fish. It makes a croaking sound when landed."
+}

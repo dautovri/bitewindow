@@ -1,0 +1,27 @@
+{
+  "id": "silverTrevally",
+  "summary": "A strong little schooling fish of southern Australian and New Zealand bays.",
+  "identify": "Silver-blue body with a yellow tint and fins, small soft mouth and hard scales near the tail.",
+  "lookAlikes": [],
+  "where": "Bays, jetties, reefs and headlands over sand.",
+  "when": "All year, with the warm months best inshore.",
+  "baits": [
+    "Prawn",
+    "Pilchard piece",
+    "Squid"
+  ],
+  "lures": [
+    "Small soft plastic",
+    "Micro jig"
+  ],
+  "tactics": "Use light line and steady ground bait. Play the fish gently, since the lips tear.",
+  "lengthCm": {
+    "typical": [
+      30,
+      50
+    ],
+    "max": 90
+  },
+  "eating": "Good when bled and eaten fresh.",
+  "care": "Return small fish. Many states set size limits."
+}

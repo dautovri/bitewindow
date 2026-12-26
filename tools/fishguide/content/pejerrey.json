@@ -1,0 +1,24 @@
+{
+  "id": "pejerrey",
+  "summary": "The silverside of Argentine lagoons and the reason for whole winters of float fishing.",
+  "identify": "Slim, bright body with a clear silver band and a small pointed mouth.",
+  "lookAlikes": [],
+  "where": "Pampas lagoons, reservoirs and the River Plate.",
+  "when": "Cool months, about May to September.",
+  "baits": [
+    "Small live fish",
+    "Worm",
+    "Fish strip"
+  ],
+  "lures": [],
+  "tactics": "Fish three small floats in line with baits at different depths and drift with the wind.",
+  "lengthCm": {
+    "typical": [
+      25,
+      35
+    ],
+    "max": 55
+  },
+  "eating": "Delicate white meat, a local favourite.",
+  "care": "Bag limits and closed seasons apply in Buenos Aires Province."
+}

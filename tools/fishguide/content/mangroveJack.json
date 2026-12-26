@@ -1,0 +1,33 @@
+{
+  "id": "mangroveJack",
+  "summary": "Known for the hardest strike for its size in tropical creeks.",
+  "identify": "Reddish-bronze to brick-red body, long canine teeth and a slightly squared tail. Young fish have pale bars.",
+  "lookAlikes": [
+    {
+      "id": "redSnapper",
+      "tell": "Red snapper of the western Atlantic is pinker and lives on deep reefs, not in creeks."
+    }
+  ],
+  "where": "Snags, mangrove roots and rock bars in creeks; adults move to offshore reefs.",
+  "when": "Warm months, with dawn, dusk and the run-out tide best.",
+  "baits": [
+    "Live prawn",
+    "Live mullet",
+    "Fish strip"
+  ],
+  "lures": [
+    "Shallow minnow",
+    "Soft prawn",
+    "Topwater popper"
+  ],
+  "tactics": "Cast tight against timber and lock the drag. The first two metres decide the fight.",
+  "lengthCm": {
+    "typical": [
+      30,
+      55
+    ],
+    "max": 120
+  },
+  "eating": "Very good eating.",
+  "care": "Slow-growing: respect bag limits, and release large reef fish quickly."
+}

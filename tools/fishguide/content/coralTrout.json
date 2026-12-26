@@ -1,0 +1,28 @@
+{
+  "id": "coralTrout",
+  "summary": "The best-known reef fish of the Great Barrier Reef, on both hook and plate.",
+  "identify": "Red to brown body covered in many tiny blue spots, with a square tail and strong canine teeth.",
+  "lookAlikes": [],
+  "where": "Coral reefs and drop-offs, mostly in 5 to 40 m.",
+  "when": "All year; closed seasons protect spawning in parts of Queensland.",
+  "baits": [
+    "Pilchard",
+    "Squid",
+    "Live fish"
+  ],
+  "lures": [
+    "Soft shad",
+    "Slow metal jig",
+    "Topwater popper"
+  ],
+  "tactics": "Drift along the reef edge and lift the fish clear of the coral right away.",
+  "lengthCm": {
+    "typical": [
+      35,
+      60
+    ],
+    "max": 120
+  },
+  "eating": "Superb white meat.",
+  "care": "Strict size, bag and season rules apply. Release undersized fish carefully."
+}

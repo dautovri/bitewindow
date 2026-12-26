@@ -1,0 +1,26 @@
+{
+  "id": "bonefish",
+  "summary": "The grey ghost of tropical flats, famous for its first run on a fly rod.",
+  "identify": "Slim, mirror-silver body, a pointed snout over a small mouth and a deeply forked tail.",
+  "lookAlikes": [],
+  "where": "Shallow sand and grass flats beside channels.",
+  "when": "All year in the tropics. Rising tide on warm flats is best.",
+  "baits": [
+    "Live shrimp",
+    "Small crab"
+  ],
+  "lures": [
+    "Small bonefish fly",
+    "Light skimmer jig"
+  ],
+  "tactics": "Wade quietly, spot tails or shadows, cast ahead and let the bait sink before a short strip.",
+  "lengthCm": {
+    "typical": [
+      40,
+      60
+    ],
+    "max": 100
+  },
+  "eating": "Full of bones and rarely eaten.",
+  "care": "Release at once with wet hands, away from sharks. Many areas are catch and release only."
+}

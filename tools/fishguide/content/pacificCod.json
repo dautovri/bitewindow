@@ -1,0 +1,31 @@
+{
+  "id": "pacificCod",
+  "summary": "The cod of Alaska, Japan and Korea, caught over deep sandy bottoms.",
+  "identify": "Brown-grey mottled body with three back fins, a pale lateral line and a long chin barbel.",
+  "lookAlikes": [
+    {
+      "id": "atlanticCod",
+      "tell": "Atlantic cod lives in the North Atlantic."
+    }
+  ],
+  "where": "Sand and gravel, mostly 50 to 250 m; shallower in winter.",
+  "when": "Winter in Korea and Japan, spring to autumn in Alaska.",
+  "baits": [
+    "Squid",
+    "Herring",
+    "Octopus"
+  ],
+  "lures": [
+    "Heavy metal jig"
+  ],
+  "tactics": "Bounce a jig on the bottom and keep it moving.",
+  "lengthCm": {
+    "typical": [
+      45,
+      65
+    ],
+    "max": 110
+  },
+  "eating": "Mild white meat, popular in winter soups.",
+  "care": "Fish from deep water do not survive well. Stop at what you need."
+}

@@ -1,0 +1,30 @@
+{
+  "id": "taimen",
+  "summary": "The largest salmonid in the world, a wolf of Siberian and Mongolian rivers.",
+  "identify": "Long, slim body with a flat head, grey-green to reddish colour, small dark spots and a red tail.",
+  "lookAlikes": [
+    {
+      "id": "lenok",
+      "tell": "Lenok is much smaller, with a small mouth and dark spots."
+    }
+  ],
+  "where": "Deep pools and fast runs of cold, clean rivers.",
+  "when": "June and September to October. Dusk and night.",
+  "baits": [],
+  "lures": [
+    "Large mouse lure",
+    "Big spoon",
+    "Jointed plug",
+    "Streamer fly"
+  ],
+  "tactics": "Swing a big mouse pattern across the tail of a pool at last light.",
+  "lengthCm": {
+    "typical": [
+      70,
+      110
+    ],
+    "max": 200
+  },
+  "eating": "Do not keep: the species is threatened.",
+  "care": "Threatened. Release every fish, with single barbless hooks. A licence is needed in Mongolia."
+}

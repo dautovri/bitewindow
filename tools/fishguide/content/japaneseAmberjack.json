@@ -1,0 +1,37 @@
+{
+  "id": "japaneseAmberjack",
+  "summary": "Buri or yellowtail, a hard-running winter favourite around Japan and Korea.",
+  "identify": "Torpedo-shaped, blue-green back, silver belly and a yellow stripe from snout to tail.",
+  "lookAlikes": [
+    {
+      "id": "yellowtailKingfish",
+      "tell": "Yellowtail kingfish has a thinner yellow stripe and longer pectoral fins, and grows larger."
+    },
+    {
+      "id": "greaterAmberjack",
+      "tell": "Greater amberjack is deeper and has a dark band through the eye."
+    }
+  ],
+  "where": "Current-swept reefs, headlands and offshore banks.",
+  "when": "Autumn and winter for large fat fish; young fish close to shore in summer.",
+  "baits": [
+    "Live horse mackerel",
+    "Sardine",
+    "Squid"
+  ],
+  "lures": [
+    "Metal jig",
+    "Diving pencil",
+    "Popper"
+  ],
+  "tactics": "Work a metal jig fast from the bottom up. Turn the fish away from the reef early.",
+  "lengthCm": {
+    "typical": [
+      50,
+      90
+    ],
+    "max": 130
+  },
+  "eating": "Rich, fatty meat, best in winter.",
+  "care": "Kill and bleed fish for the table at once; release others quickly."
+}

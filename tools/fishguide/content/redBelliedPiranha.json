@@ -1,0 +1,30 @@
+{
+  "id": "redBelliedPiranha",
+  "summary": "The famous piranha of the Amazon and Pantanal: small, bold and easy to catch.",
+  "identify": "Deep silver-grey body with red throat and belly and a strong, toothed lower jaw.",
+  "lookAlikes": [
+    {
+      "id": "pacu",
+      "tell": "Pacu has flat, crushing teeth and grows far larger."
+    }
+  ],
+  "where": "Slow rivers, lagoons and floodplains.",
+  "when": "Dry season, when fish gather in shrinking pools.",
+  "baits": [
+    "Raw meat",
+    "Fish strip"
+  ],
+  "lures": [
+    "Small metal spoon"
+  ],
+  "tactics": "Use a short wire trace and strike at the first tap.",
+  "lengthCm": {
+    "typical": [
+      15,
+      22
+    ],
+    "max": 35
+  },
+  "eating": "Used for soup.",
+  "care": "The teeth cut deeply. Hold it behind the head and unhook with pliers."
+}

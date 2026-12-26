@@ -1,0 +1,37 @@
+{
+  "id": "horseMackerel",
+  "summary": "Scad, a schooling fish of piers and boats from Norway to West Africa.",
+  "identify": "Slim silver-green body, a big eye, a dark spot on the gill cover and a line of hard scales along the side.",
+  "lookAlikes": [
+    {
+      "id": "atlanticMackerel",
+      "tell": "Mackerel has wavy dark bars on the back and no hard side scales."
+    },
+    {
+      "id": "mediterraneanHorseMackerel",
+      "tell": "Mediterranean horse mackerel has narrower side scales, which stay small in front."
+    }
+  ],
+  "where": "Harbours, piers and open water above sand and reef.",
+  "when": "Summer and autumn, best at dusk and after dark.",
+  "baits": [
+    "Fish strip",
+    "Sandworm",
+    "Shrimp"
+  ],
+  "lures": [
+    "Feather rig",
+    "Micro jig",
+    "Small jig head"
+  ],
+  "tactics": "Drop feathers to mid-water, find the depth of the school and keep to it.",
+  "lengthCm": {
+    "typical": [
+      20,
+      30
+    ],
+    "max": 60
+  },
+  "eating": "Tasty, best smoked or grilled fresh.",
+  "care": "Watch the sharp spines at the anal fin and the hard side scales."
+}

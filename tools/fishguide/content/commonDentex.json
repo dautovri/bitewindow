@@ -1,0 +1,28 @@
+{
+  "id": "commonDentex",
+  "summary": "The strongest bream of Mediterranean reefs and a prize of patient anglers.",
+  "identify": "Deep steel-blue body with small dark spots, pink tint and large fang-like teeth.",
+  "lookAlikes": [],
+  "where": "Rocky slopes, drop-offs and wrecks from 10 to 100 m.",
+  "when": "Spring and autumn.",
+  "baits": [
+    "Live squid",
+    "Live garfish",
+    "Live bogue"
+  ],
+  "lures": [
+    "Slow metal jig",
+    "Inchiku",
+    "Kabura"
+  ],
+  "tactics": "Troll a live squid slowly close to the bottom along a drop-off.",
+  "lengthCm": {
+    "typical": [
+      40,
+      60
+    ],
+    "max": 100
+  },
+  "eating": "Excellent white meat.",
+  "care": "Listed as vulnerable. Keep few and respect local limits."
+}

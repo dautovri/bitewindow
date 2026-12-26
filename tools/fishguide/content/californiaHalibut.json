@@ -1,0 +1,33 @@
+{
+  "id": "californiaHalibut",
+  "summary": "The flatfish of Californian and Mexican beaches and bays.",
+  "identify": "Brown mottled flatfish with a large toothed mouth and a high arch in the lateral line.",
+  "lookAlikes": [
+    {
+      "id": "summerFlounder",
+      "tell": "Summer flounder lives on the Atlantic coast."
+    }
+  ],
+  "where": "Sandy bays, surf and channel edges down to 50 m.",
+  "when": "Spring and summer.",
+  "baits": [
+    "Live anchovy",
+    "Live grunion",
+    "Squid"
+  ],
+  "lures": [
+    "Swimbait",
+    "Jerkbait",
+    "Spoon"
+  ],
+  "tactics": "Drift live bait across sandy slopes, or walk the beach with a slow swimbait.",
+  "lengthCm": {
+    "typical": [
+      50,
+      70
+    ],
+    "max": 150
+  },
+  "eating": "Very good white meat.",
+  "care": "A minimum size applies in California. Use a net."
+}

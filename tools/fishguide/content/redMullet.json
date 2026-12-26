@@ -1,0 +1,24 @@
+{
+  "id": "redMullet",
+  "summary": "Barabulka or barbun, a small, tasty bottom fish of the Mediterranean and Black Sea.",
+  "identify": "Pink to red body, a steep blunt head and two long barbels under the chin.",
+  "lookAlikes": [],
+  "where": "Sand and mud from the beach to deep water.",
+  "when": "Late spring to autumn; close to beaches in early autumn.",
+  "baits": [
+    "Sandworm",
+    "Shrimp",
+    "Mussel"
+  ],
+  "lures": [],
+  "tactics": "Fish small hooks on the bottom with a light lead and move it now and then to raise sand.",
+  "lengthCm": {
+    "typical": [
+      12,
+      20
+    ],
+    "max": 33
+  },
+  "eating": "A delicacy, fried whole.",
+  "care": "Minimum sizes apply. Release the smallest fish."
+}

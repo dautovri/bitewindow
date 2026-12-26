@@ -1,0 +1,33 @@
+{
+  "id": "nileTilapia",
+  "summary": "The most widely farmed tilapia, now wild in warm lakes across the tropics.",
+  "identify": "Deep grey body with thin dark bars, and regular stripes across the tail fin.",
+  "lookAlikes": [
+    {
+      "id": "mozambiqueTilapia",
+      "tell": "Mozambique tilapia has no stripes on the tail, and males turn black."
+    }
+  ],
+  "where": "Shallow lakes, ponds, slow rivers and reservoirs.",
+  "when": "All year in warm water. Mornings and late afternoons.",
+  "baits": [
+    "Worm",
+    "Dough",
+    "Bread",
+    "Algae"
+  ],
+  "lures": [
+    "Tiny jig",
+    "Small nymph"
+  ],
+  "tactics": "Fish a small hook and float beside weed and feed a little.",
+  "lengthCm": {
+    "typical": [
+      20,
+      35
+    ],
+    "max": 60
+  },
+  "eating": "Popular mild white meat.",
+  "care": "Do not move it to other waters, where it pushes out native fish."
+}

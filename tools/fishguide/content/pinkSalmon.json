@@ -1,0 +1,32 @@
+{
+  "id": "pinkSalmon",
+  "summary": "The smallest and most numerous Pacific salmon, with a strict two-year life.",
+  "identify": "Silver with large oval spots on back and tail; spawning males grow a tall hump.",
+  "lookAlikes": [
+    {
+      "id": "chumSalmon",
+      "tell": "Chum salmon has no spots."
+    }
+  ],
+  "where": "North Pacific coasts and rivers; introduced to northern Russia and now seen in Norway and Scotland.",
+  "when": "July to September. Many rivers see strong runs only every second year.",
+  "baits": [
+    "Salmon egg",
+    "Herring strip"
+  ],
+  "lures": [
+    "Small pink spoon",
+    "Spinner",
+    "Pink jig"
+  ],
+  "tactics": "Cast small pink lures to moving schools near river mouths.",
+  "lengthCm": {
+    "typical": [
+      40,
+      50
+    ],
+    "max": 75
+  },
+  "eating": "Mild pale meat; best fresh from the sea.",
+  "care": "In Norway and the UK it is invasive: follow local rules on reporting and killing it."
+}

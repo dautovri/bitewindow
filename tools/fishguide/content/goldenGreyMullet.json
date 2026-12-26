@@ -1,0 +1,31 @@
+{
+  "id": "goldenGreyMullet",
+  "summary": "The most common mullet of Black Sea and Mediterranean beaches.",
+  "identify": "Grey-blue back, silver sides with a gold patch on the gill cover, and thin lips.",
+  "lookAlikes": [
+    {
+      "id": "flatheadGreyMullet",
+      "tell": "Flathead grey mullet has a wide, flat head and fatty eyelids."
+    }
+  ],
+  "where": "Shallow beaches, lagoons, harbours and river mouths.",
+  "when": "Spring to late autumn, with the strongest runs in September and October.",
+  "baits": [
+    "Sandworm",
+    "Bread",
+    "Dough"
+  ],
+  "lures": [
+    "Small spinner tipped with worm"
+  ],
+  "tactics": "Fish a floating sandworm just above the bottom from the beach, or bread under a light float in harbours.",
+  "lengthCm": {
+    "typical": [
+      20,
+      35
+    ],
+    "max": 59
+  },
+  "eating": "Good meat from clean water.",
+  "care": "The soft mouth tears: use a net."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "lenok",
+  "summary": "A trout-like fish of cold rivers from Siberia to Korea.",
+  "identify": "Golden-brown to dark body with many dark spots, reddish patches when spawning and a small mouth.",
+  "lookAlikes": [
+    {
+      "id": "taimen",
+      "tell": "Taimen has a flat, wide head and a much larger mouth."
+    }
+  ],
+  "where": "Cold, stony rivers and mountain lakes.",
+  "when": "Early summer and autumn.",
+  "baits": [
+    "Worm",
+    "Grasshopper"
+  ],
+  "lures": [
+    "Small spinner",
+    "Mouse lure",
+    "Dry fly",
+    "Nymph"
+  ],
+  "tactics": "Fish pool heads and tails with small spinners or a drifting fly.",
+  "lengthCm": {
+    "typical": [
+      35,
+      55
+    ],
+    "max": 85
+  },
+  "eating": "Good, but best released where scarce.",
+  "care": "Protected in South Korea and parts of China."
+}

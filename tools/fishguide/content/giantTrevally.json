@@ -1,0 +1,33 @@
+{
+  "id": "giantTrevally",
+  "summary": "GT, the strongest fish of tropical reef edges and the dream of popper anglers.",
+  "identify": "Deep silver to dark grey body with a steep head, a large eye and hard scales before the tail.",
+  "lookAlikes": [
+    {
+      "id": "crevalleJack",
+      "tell": "Crevalle jack has a dark spot on the pectoral fin and lives in the Atlantic."
+    }
+  ],
+  "where": "Reef passes, channel mouths, flats and lagoons with strong current.",
+  "when": "Warm months, on running tides at dawn and dusk.",
+  "baits": [
+    "Live fish",
+    "Fresh fish head"
+  ],
+  "lures": [
+    "Large popper",
+    "Stickbait",
+    "Metal jig",
+    "Baitfish fly"
+  ],
+  "tactics": "Cast across the current at a reef edge and work the lure hard. Fish with a locked drag and stay away from coral.",
+  "lengthCm": {
+    "typical": [
+      60,
+      110
+    ],
+    "max": 170
+  },
+  "eating": "Edible, but large fish can carry ciguatera poison.",
+  "care": "Almost always released. Use single barbless hooks and support the body."
+}

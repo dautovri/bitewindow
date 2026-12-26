@@ -1,0 +1,24 @@
+{
+  "id": "ponticShad",
+  "summary": "The migrating shad of the Black Sea, known as Danube herring.",
+  "identify": "Slim silver body with a blue-green back, a deep notch in the upper jaw and large teeth.",
+  "lookAlikes": [],
+  "where": "Black Sea and Sea of Azov; runs up the Danube, Dnieper and Don in spring.",
+  "when": "March to June in the rivers.",
+  "baits": [],
+  "lures": [
+    "Small spoon",
+    "Feather rig",
+    "Small spinner"
+  ],
+  "tactics": "Cast small bright lures across the current and let them swing deep.",
+  "lengthCm": {
+    "typical": [
+      20,
+      30
+    ],
+    "max": 45
+  },
+  "eating": "Fatty and prized salted or grilled.",
+  "care": "Protected or closed during parts of the run. Stocks are declining."
+}

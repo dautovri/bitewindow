@@ -1,0 +1,33 @@
+{
+  "id": "mozambiqueTilapia",
+  "summary": "Blue kurper in South Africa, a hardy tilapia of warm rivers and lagoons.",
+  "identify": "Grey-olive deep body; breeding males turn black with a white throat and red fin edges.",
+  "lookAlikes": [
+    {
+      "id": "nileTilapia",
+      "tell": "Nile tilapia has regular stripes across the tail fin."
+    }
+  ],
+  "where": "Weedy margins, slow rivers, dams and brackish lagoons.",
+  "when": "Spring to autumn.",
+  "baits": [
+    "Worm",
+    "Corn",
+    "Dough"
+  ],
+  "lures": [
+    "Small spinner",
+    "Tiny soft plastic",
+    "Nymph"
+  ],
+  "tactics": "Fish a light float close to reeds, or a small spinner near nests in spring.",
+  "lengthCm": {
+    "typical": [
+      18,
+      28
+    ],
+    "max": 40
+  },
+  "eating": "Good white meat.",
+  "care": "Vulnerable at home through crossing with Nile tilapia, but a pest in Australia, where it must not be returned."
+}

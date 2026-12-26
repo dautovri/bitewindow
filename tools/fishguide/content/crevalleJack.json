@@ -1,0 +1,33 @@
+{
+  "id": "crevalleJack",
+  "summary": "A bulldog of a fish that crashes bait against beaches and sea walls on both sides of the Atlantic.",
+  "identify": "Deep silver-yellow body, steep head, dark spot on the gill cover and another on the pectoral fin.",
+  "lookAlikes": [
+    {
+      "id": "giantTrevally",
+      "tell": "Giant trevally lives in the Indian and Pacific Oceans and has no spot on the pectoral fin."
+    }
+  ],
+  "where": "Beaches, inlets, harbours and river mouths.",
+  "when": "Warm months, all year in the tropics. Look for bait jumping.",
+  "baits": [
+    "Live mullet",
+    "Shrimp",
+    "Cut fish"
+  ],
+  "lures": [
+    "Popper",
+    "Metal spoon",
+    "Soft shad"
+  ],
+  "tactics": "Cast into the chase and wind fast. Be ready for a long, stubborn fight.",
+  "lengthCm": {
+    "typical": [
+      40,
+      75
+    ],
+    "max": 120
+  },
+  "eating": "Dark, strong meat; bleed at once.",
+  "care": "Mostly released. Handle around the tail and support the belly."
+}

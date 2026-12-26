@@ -1,0 +1,33 @@
+{
+  "id": "stripedSnakehead",
+  "summary": "Haruan or chevron snakehead, the top surface fish of Asian rice fields and ponds.",
+  "identify": "Round, long dark body with pale belly and slanting bands, and a head like a snake.",
+  "lookAlikes": [
+    {
+      "id": "northernSnakehead",
+      "tell": "Northern snakehead has large dark blotches like a python."
+    }
+  ],
+  "where": "Weedy ponds, rice fields, canals and swamps.",
+  "when": "Warm rainy months. Morning and late afternoon.",
+  "baits": [
+    "Live frog",
+    "Worm",
+    "Small fish"
+  ],
+  "lures": [
+    "Frog lure",
+    "Spinnerbait",
+    "Topwater jump frog"
+  ],
+  "tactics": "Skip a frog lure over weed and count to two before striking.",
+  "lengthCm": {
+    "typical": [
+      30,
+      55
+    ],
+    "max": 100
+  },
+  "eating": "Popular food fish and used in soups for recovery.",
+  "care": "Do not catch parents guarding red fry. Never move live fish to other waters."
+}

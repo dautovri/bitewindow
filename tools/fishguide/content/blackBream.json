@@ -1,0 +1,33 @@
+{
+  "id": "blackBream",
+  "summary": "A clever estuary fish of southern Australia and a favourite of light lure anglers.",
+  "identify": "Deep golden-bronze to dark body with dark fins and a small mouth.",
+  "lookAlikes": [
+    {
+      "id": "yellowfinBream",
+      "tell": "Yellowfin bream has yellow lower fins and lives on the east coast."
+    }
+  ],
+  "where": "Snags, bridge posts, rock walls and flats in estuaries and coastal lakes.",
+  "when": "Spring before spawning and the warm months. Clear, quiet mornings.",
+  "baits": [
+    "Prawn",
+    "Crab",
+    "Sandworm"
+  ],
+  "lures": [
+    "Small hard minnow",
+    "Soft grub",
+    "Blade"
+  ],
+  "tactics": "Cast close to cover with light line and long pauses.",
+  "lengthCm": {
+    "typical": [
+      25,
+      40
+    ],
+    "max": 60
+  },
+  "eating": "Sweet white meat.",
+  "care": "Slow-growing, up to 30 years old. Release the big ones."
+}

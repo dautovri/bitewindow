@@ -1,0 +1,28 @@
+{
+  "id": "goldenDorado",
+  "summary": "The golden tiger of the Paraná and Uruguay rivers, famed for its jumps.",
+  "identify": "Bright gold body with thin dark lines, a strong jaw and an orange tail with a black stripe.",
+  "lookAlikes": [],
+  "where": "Fast water, rock bars and river mouths in the Paraná, Paraguay and Uruguay basins.",
+  "when": "August to November, and into the warm season where open.",
+  "baits": [
+    "Live eel",
+    "Live morenita",
+    "Live sábalo"
+  ],
+  "lures": [
+    "Minnow plug",
+    "Spoon",
+    "Large streamer"
+  ],
+  "tactics": "Cast across fast current close to banks and rocks with a wire trace. Set the hook hard.",
+  "lengthCm": {
+    "typical": [
+      50,
+      75
+    ],
+    "max": 120
+  },
+  "eating": "Good, but release is asked for almost everywhere.",
+  "care": "Catch and release only in many provinces and states. Closed during spawning."
+}

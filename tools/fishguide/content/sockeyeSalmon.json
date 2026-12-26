@@ -1,0 +1,31 @@
+{
+  "id": "sockeyeSalmon",
+  "summary": "The red salmon of Alaska, British Columbia and Kamchatka; landlocked fish are called kokanee.",
+  "identify": "Bright silver with a blue back and almost no spots; spawning fish turn red with a green head.",
+  "lookAlikes": [
+    {
+      "id": "cohoSalmon",
+      "tell": "Coho salmon has black spots on the back and upper tail."
+    }
+  ],
+  "where": "Coast and rivers with lakes upstream; kokanee live in cold lakes.",
+  "when": "June to August in most rivers.",
+  "baits": [
+    "Salmon egg where allowed"
+  ],
+  "lures": [
+    "Sparse fly",
+    "Small spoon",
+    "Small jig"
+  ],
+  "tactics": "Drift a small fly at the level of the fish in shallow edges. Troll slowly with small lures for kokanee.",
+  "lengthCm": {
+    "typical": [
+      50,
+      60
+    ],
+    "max": 80
+  },
+  "eating": "Deep red and rich, one of the best salmon.",
+  "care": "Rules change during the season. Check openings before each trip."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "roundGoby",
+  "summary": "A small bottom fish from the Black Sea and Caspian that has spread to the Baltic, the Rhine and the Great Lakes.",
+  "identify": "Grey-brown mottled body, a large head, a black spot on the first back fin and belly fins joined into a sucker.",
+  "lookAlikes": [],
+  "where": "Stones, harbour walls and mussel beds.",
+  "when": "Spring to autumn, all day long.",
+  "baits": [
+    "Worm",
+    "Shrimp",
+    "Mussel"
+  ],
+  "lures": [
+    "Tiny soft plastic"
+  ],
+  "tactics": "Drop a small hook next to stones and wait seconds.",
+  "lengthCm": {
+    "typical": [
+      10,
+      15
+    ],
+    "max": 25
+  },
+  "eating": "A classic fried or dried snack around the Black Sea.",
+  "care": "Invasive in the Baltic, western Europe and North America: check local rules before release and never use it as live bait."
+}

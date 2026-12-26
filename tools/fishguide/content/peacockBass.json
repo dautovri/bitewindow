@@ -1,0 +1,28 @@
+{
+  "id": "peacockBass",
+  "summary": "Tucunaré, the explosive surface hunter of the Amazon and of canals in Florida.",
+  "identify": "Golden-green body with three dark bars or blotches and a ringed eye spot on the tail.",
+  "lookAlikes": [],
+  "where": "Lagoons, slow rivers, reservoirs and canals near timber.",
+  "when": "Dry season, when water is low and clear.",
+  "baits": [
+    "Live fish",
+    "Shrimp"
+  ],
+  "lures": [
+    "Prop bait",
+    "Topwater walker",
+    "Minnow",
+    "Streamer fly"
+  ],
+  "tactics": "Work a loud surface lure past timber and use strong line. Cast again after a miss.",
+  "lengthCm": {
+    "typical": [
+      30,
+      45
+    ],
+    "max": 75
+  },
+  "eating": "Good white meat; release is common.",
+  "care": "Leave pairs guarding young. Limits apply in many Brazilian states."
+}

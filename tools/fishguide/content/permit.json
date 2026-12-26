@@ -1,0 +1,26 @@
+{
+  "id": "permit",
+  "summary": "The hardest prize of the Caribbean flats: big eyes, sharp senses and great strength.",
+  "identify": "Deep, flat silver body, a blunt head, a black sickle tail and often an orange patch on the belly.",
+  "lookAlikes": [],
+  "where": "Flats, channel edges and wrecks.",
+  "when": "Spring to autumn, with moving tides on warm flats.",
+  "baits": [
+    "Live crab",
+    "Shrimp"
+  ],
+  "lures": [
+    "Crab fly",
+    "Small bucktail jig"
+  ],
+  "tactics": "Cast a crab in front of a feeding fish, let it sink and wait. Move it only a little.",
+  "lengthCm": {
+    "typical": [
+      45,
+      80
+    ],
+    "max": 120
+  },
+  "eating": "Good meat, but most are released.",
+  "care": "Handle little and release strong. Limits apply in Florida and Belize."
+}

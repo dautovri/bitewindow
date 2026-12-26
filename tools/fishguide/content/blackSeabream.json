@@ -1,0 +1,34 @@
+{
+  "id": "blackSeabream",
+  "summary": "Kurodai or chinu, a wary bream of harbours and estuaries from Japan to Taiwan.",
+  "identify": "Deep, dark silver-grey body with faint bars, strong spines and a mouth full of crushing teeth.",
+  "lookAlikes": [
+    {
+      "id": "yellowfinBream",
+      "tell": "Yellowfin bream has yellow lower fins and lives only in eastern Australia."
+    }
+  ],
+  "where": "Harbour walls, oyster beds, breakwaters and brackish river mouths.",
+  "when": "Spring spawning run and early summer are best. Active in murky water and at dusk.",
+  "baits": [
+    "Crab",
+    "Shrimp",
+    "Mussel",
+    "Sandworm"
+  ],
+  "lures": [
+    "Small crank bait",
+    "Bottom crawler",
+    "Topwater popper"
+  ],
+  "tactics": "Lower a crab close to a wall with almost no weight and watch the line. On flats, drag a small lure slowly along the bottom.",
+  "lengthCm": {
+    "typical": [
+      25,
+      45
+    ],
+    "max": 70
+  },
+  "eating": "Good white meat, best in the cold months.",
+  "care": "Many are released. Mind the sharp dorsal spines."
+}

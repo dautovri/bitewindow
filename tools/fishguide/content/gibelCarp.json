@@ -1,0 +1,34 @@
+{
+  "id": "gibelCarp",
+  "summary": "The hardy silver relative of the goldfish, common from Siberia to the Danube and Balkans.",
+  "identify": "Silver-grey, deep body with large scales, no barbels and a straight or slightly hollow dorsal fin.",
+  "lookAlikes": [
+    {
+      "id": "crucianCarp",
+      "tell": "Crucian carp is golden, with a rounded dorsal fin."
+    },
+    {
+      "id": "commonCarp",
+      "tell": "Common carp has barbels."
+    }
+  ],
+  "where": "Ponds, slow rivers, canals and brackish lagoons.",
+  "when": "Spring to autumn. Feeds early and late.",
+  "baits": [
+    "Worm",
+    "Maggot",
+    "Corn",
+    "Dough"
+  ],
+  "lures": [],
+  "tactics": "Fish a light float close to weed and feed little and often.",
+  "lengthCm": {
+    "typical": [
+      20,
+      30
+    ],
+    "max": 45
+  },
+  "eating": "Eaten in Eastern Europe and Asia, but bony.",
+  "care": "Do not move it between waters: it pushes out other fish."
+}

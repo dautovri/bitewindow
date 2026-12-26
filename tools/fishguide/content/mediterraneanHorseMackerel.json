@@ -1,0 +1,32 @@
+{
+  "id": "mediterraneanHorseMackerel",
+  "summary": "Stavrida or istavrit, the most caught fish of Black Sea piers.",
+  "identify": "Small slim body with a grey-green back, silver side and a narrow line of hard scales.",
+  "lookAlikes": [
+    {
+      "id": "horseMackerel",
+      "tell": "Atlantic horse mackerel has wide side scales along the whole line and grows larger."
+    }
+  ],
+  "where": "Piers, harbours and coastal water in dense schools.",
+  "when": "May to November in the Black Sea. Schools come close to the shore in the evening.",
+  "baits": [
+    "Shrimp piece",
+    "Fish strip",
+    "Sandworm"
+  ],
+  "lures": [
+    "Feather rig",
+    "Tiny soft plastic"
+  ],
+  "tactics": "Lift and drop a string of small feather hooks through the water until the school is found.",
+  "lengthCm": {
+    "typical": [
+      12,
+      20
+    ],
+    "max": 45
+  },
+  "eating": "Very good fried or lightly salted.",
+  "care": "Take only what you will eat. Minimum sizes apply in Black Sea countries."
+}

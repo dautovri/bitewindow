@@ -1,0 +1,27 @@
+{
+  "id": "ling",
+  "summary": "A long, strong wreck and reef fish of the north-east Atlantic.",
+  "identify": "Eel-like brown marbled body, a long second back fin, a barbel and strong teeth.",
+  "lookAlikes": [],
+  "where": "Wrecks and rough ground, usually 60 to 400 m.",
+  "when": "Spring to autumn, when boats can reach deep marks.",
+  "baits": [
+    "Whole mackerel",
+    "Squid",
+    "Fish strip"
+  ],
+  "lures": [
+    "Heavy pirk",
+    "Large soft shad"
+  ],
+  "tactics": "Fish a large fish bait on heavy line just above the wreck and lift at once.",
+  "lengthCm": {
+    "typical": [
+      70,
+      110
+    ],
+    "max": 200
+  },
+  "eating": "Firm white meat, also dried and salted.",
+  "care": "Few survive being brought up from depth. Keep only what you need."
+}

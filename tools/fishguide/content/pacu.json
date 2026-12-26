@@ -1,0 +1,32 @@
+{
+  "id": "pacu",
+  "summary": "A round, powerful fruit eater of the Paraná and the Pantanal.",
+  "identify": "Deep, flat grey body with a yellow-orange belly and teeth like molars.",
+  "lookAlikes": [
+    {
+      "id": "tambaqui",
+      "tell": "Tambaqui lives in the Amazon and Orinoco and is darker below."
+    }
+  ],
+  "where": "Flooded forest, river banks with fruit trees and deep bends.",
+  "when": "High water when fruit falls, about November to March, outside closed seasons.",
+  "baits": [
+    "Fruit",
+    "Crab",
+    "Corn",
+    "Dough"
+  ],
+  "lures": [
+    "Fruit-shaped fly"
+  ],
+  "tactics": "Drop fruit or dough quietly under trees and let it sink naturally.",
+  "lengthCm": {
+    "typical": [
+      40,
+      55
+    ],
+    "max": 80
+  },
+  "eating": "Popular food fish.",
+  "care": "Closed during the spawning season (piracema). Minimum sizes apply."
+}

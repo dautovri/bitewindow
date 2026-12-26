@@ -1,0 +1,32 @@
+{
+  "id": "grassCarp",
+  "summary": "A large plant-eating carp from the Amur and Yangtze, stocked in lakes across the world.",
+  "identify": "Long, round olive body with large dark-edged scales, a wide head and no barbels.",
+  "lookAlikes": [
+    {
+      "id": "commonCarp",
+      "tell": "Common carp has four barbels and a long dorsal fin."
+    }
+  ],
+  "where": "Weedy ponds, canals and slow rivers.",
+  "when": "Warm months, when plants grow. Calm sunny days near the surface.",
+  "baits": [
+    "Corn",
+    "Bread",
+    "Fresh grass or reed",
+    "Boilie"
+  ],
+  "lures": [
+    "Bread fly"
+  ],
+  "tactics": "Feed floating bread or corn without noise and cast beside it. Expect a wild fight at the net.",
+  "lengthCm": {
+    "typical": [
+      60,
+      90
+    ],
+    "max": 150
+  },
+  "eating": "Eaten widely in Asia. Many small bones.",
+  "care": "In many western lakes it must be released, and in some places it is protected as weed control."
+}

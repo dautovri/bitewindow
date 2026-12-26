@@ -1,0 +1,32 @@
+{
+  "id": "atlanticHalibut",
+  "summary": "The giant flatfish of Norway, Iceland and Canada, and the dream catch of northern boat fishing.",
+  "identify": "Very large right-eyed flatfish, dark on top, white below, with a hollow-edged tail.",
+  "lookAlikes": [
+    {
+      "id": "pacificHalibut",
+      "tell": "Pacific halibut lives only in the North Pacific."
+    }
+  ],
+  "where": "Sand and slopes beside strong current, 10 to 200 m.",
+  "when": "May to September in Norway. The hours around the tide change.",
+  "baits": [
+    "Whole coalfish",
+    "Mackerel",
+    "Herring"
+  ],
+  "lures": [
+    "Large soft shad",
+    "Heavy jig"
+  ],
+  "tactics": "Drift along a slope with a big shad close to the bottom. Let the fish take line and stay calm at the boat.",
+  "lengthCm": {
+    "typical": [
+      80,
+      140
+    ],
+    "max": 300
+  },
+  "eating": "Superb white meat; medium fish are best.",
+  "care": "Endangered in parts of its range. Norway sets size limits and a closed season: release large breeders."
+}

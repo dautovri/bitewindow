@@ -1,0 +1,37 @@
+{
+  "id": "pacificHalibut",
+  "summary": "The big flatfish of Alaska, British Columbia and the Bering Sea.",
+  "identify": "Large, slim right-eyed flatfish, dark mottled top, white belly and a slightly hollow tail.",
+  "lookAlikes": [
+    {
+      "id": "atlanticHalibut",
+      "tell": "Atlantic halibut lives only in the North Atlantic."
+    },
+    {
+      "id": "californiaHalibut",
+      "tell": "California halibut has a large toothed mouth and lives farther south."
+    }
+  ],
+  "where": "Sand and gravel beside reefs, 10 to 200 m.",
+  "when": "May to September.",
+  "baits": [
+    "Herring",
+    "Salmon belly",
+    "Octopus",
+    "Squid"
+  ],
+  "lures": [
+    "Heavy metal jig",
+    "Large grub"
+  ],
+  "tactics": "Anchor or drift with a circle hook bait on the bottom around slack tide and let the rod load.",
+  "lengthCm": {
+    "typical": [
+      70,
+      110
+    ],
+    "max": 250
+  },
+  "eating": "Firm, mild white meat.",
+  "care": "A licence and yearly rules apply. Release large females gently at the side."
+}

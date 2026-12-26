@@ -546,7 +546,7 @@ class BiteCoreTest {
         assertEquals(Species.GENERAL, Species.defaultSpecies("AE", WaterType.WARM_FRESHWATER, 25.3, 55.3))
         assertEquals(Species.GOLDEN_PERCH, Species.defaultSpecies("AU", WaterType.WARM_FRESHWATER))
         // Swift and Kotlin declare the same species in the same order.
-        assertEquals(70, Species.entries.size)
+        assertEquals(158, Species.entries.size)
         assertEquals("general", Species.entries[8].raw)
     }
 
@@ -579,7 +579,7 @@ class BiteCoreTest {
 
     @Test fun testNamesAndRawValuesMatchSwift() {
         // Not in the Swift suite: the raw values are stored on spots and sent in shared trips.
-        assertEquals(70, Species.entries.size)
+        assertEquals(158, Species.entries.size)
         assertEquals("largemouthBass", Species.entries.first().raw)
         assertEquals(Species.RED_DRUM, Species.fromRaw("redDrum"))
         assertEquals(WaterType.INSHORE_SALT, WaterType.fromRaw("inshoreSalt"))

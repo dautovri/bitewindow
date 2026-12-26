@@ -1,0 +1,26 @@
+{
+  "id": "arapaima",
+  "summary": "Pirarucu, one of the largest freshwater fish of the world, which rises to breathe air.",
+  "identify": "Very long body with huge scales, grey-green in front and red towards the tail, and a flat bony head.",
+  "lookAlikes": [],
+  "where": "Lakes and slow arms of the Amazon and Essequibo; stocked in ponds in Thailand.",
+  "when": "Dry season, when lakes are cut off from the river.",
+  "baits": [
+    "Live fish",
+    "Dead fish"
+  ],
+  "lures": [
+    "Large streamer",
+    "Soft plastic"
+  ],
+  "tactics": "Wait for a fish to roll, cast ahead of it and strike hard several times.",
+  "lengthCm": {
+    "typical": [
+      120,
+      180
+    ],
+    "max": 300
+  },
+  "eating": "A traditional food; only from managed fisheries.",
+  "care": "Protected in most of its range. Fish only with licensed guides, and keep the fish in the water where it can breathe."
+}

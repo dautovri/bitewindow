@@ -1,0 +1,32 @@
+{
+  "id": "flatheadGreyMullet",
+  "summary": "A mullet found on warm coasts all over the world, often seen jumping in harbours and lagoons.",
+  "identify": "Thick grey-silver body, a broad flat head, fatty eyelids and faint stripes along the side.",
+  "lookAlikes": [
+    {
+      "id": "goldenGreyMullet",
+      "tell": "Golden grey mullet has a gold patch on the gill cover and a narrower head."
+    }
+  ],
+  "where": "Estuaries, lagoons, harbours and lower rivers.",
+  "when": "Warm months, with large runs in autumn.",
+  "baits": [
+    "Bread",
+    "Dough",
+    "Algae",
+    "Sandworm"
+  ],
+  "lures": [
+    "Bread fly"
+  ],
+  "tactics": "Feed bread to bring the fish up and present a small hook with very light line.",
+  "lengthCm": {
+    "typical": [
+      30,
+      50
+    ],
+    "max": 100
+  },
+  "eating": "Good fresh; the roe is dried as bottarga or karasumi.",
+  "care": "Net rather than lift. Avoid eating fish from polluted harbours."
+}

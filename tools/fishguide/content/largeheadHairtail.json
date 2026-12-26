@@ -1,0 +1,28 @@
+{
+  "id": "largeheadHairtail",
+  "summary": "A silver ribbon of a fish with fierce teeth, caught in numbers at night from piers and boats.",
+  "identify": "Very long, flat, mirror-silver body without scales, a pointed tail with no fin, and long fangs.",
+  "lookAlikes": [],
+  "where": "Coastal waters and deep bays. Rises towards the surface at night.",
+  "when": "Late summer to early winter. Night and dawn are best.",
+  "baits": [
+    "Fish strip",
+    "Sardine",
+    "Small whole fish"
+  ],
+  "lures": [
+    "Metal jig",
+    "Glow soft plastic",
+    "Tenya jig head"
+  ],
+  "tactics": "Use a short wire trace. Lift the bait slowly and stop: hairtail often follow upwards and hang upright under the bait.",
+  "lengthCm": {
+    "typical": [
+      70,
+      120
+    ],
+    "max": 200
+  },
+  "eating": "Delicate white meat, grilled or fried.",
+  "care": "The teeth cut badly. Hold the fish behind the head with a cloth or grip."
+}

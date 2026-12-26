@@ -1,0 +1,36 @@
+{
+  "id": "meagre",
+  "summary": "The largest croaker of the Mediterranean and eastern Atlantic.",
+  "identify": "Long silver-bronze body, golden mouth inside, a wavy line of pale spots and a square to rounded tail.",
+  "lookAlikes": [
+    {
+      "id": "mulloway",
+      "tell": "Mulloway lives in Australia, southern Africa and East Asia."
+    },
+    {
+      "id": "europeanSeaBass",
+      "tell": "Sea bass has two clearly separate back fins and spines on the gill cover."
+    }
+  ],
+  "where": "River mouths, surf beaches, lagoons and reefs.",
+  "when": "Spring to autumn. Dusk and night around the tide change.",
+  "baits": [
+    "Live mullet",
+    "Cuttlefish",
+    "Squid"
+  ],
+  "lures": [
+    "Large soft shad",
+    "Minnow plug"
+  ],
+  "tactics": "Search estuary channels with a slow, deep soft lure, or fish a live mullet near the bottom.",
+  "lengthCm": {
+    "typical": [
+      60,
+      110
+    ],
+    "max": 200
+  },
+  "eating": "Very good firm white meat.",
+  "care": "Return small fish: meagre matures only at about 60 to 80 cm."
+}

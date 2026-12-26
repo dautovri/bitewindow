@@ -1,0 +1,29 @@
+{
+  "id": "africanTigerfish",
+  "summary": "The striped fighter of the Zambezi and Okavango, with teeth that lock like a trap.",
+  "identify": "Silver body with thin black stripes, red and yellow fins and large, visible teeth.",
+  "lookAlikes": [],
+  "where": "Large, warm rivers and lakes such as Kariba, near current and drop-offs.",
+  "when": "August to November, as the water warms.",
+  "baits": [
+    "Fish fillet",
+    "Live small fish",
+    "Kapenta"
+  ],
+  "lures": [
+    "Spinner",
+    "Spoon",
+    "Minnow plug",
+    "Clouser fly"
+  ],
+  "tactics": "Use a wire trace and sharp hooks, strike hard and expect jumps. Many fish throw the hook.",
+  "lengthCm": {
+    "typical": [
+      40,
+      60
+    ],
+    "max": 105
+  },
+  "eating": "Bony and rarely eaten.",
+  "care": "Delicate out of water: release quickly. Use long pliers."
+}

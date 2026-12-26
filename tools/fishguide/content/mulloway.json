@@ -1,0 +1,33 @@
+{
+  "id": "mulloway",
+  "summary": "Mulloway in Australia, kob in South Africa: the great night fish of surf and river mouths.",
+  "identify": "Silver-bronze body with a line of pearly spots along the side and a rounded tail.",
+  "lookAlikes": [
+    {
+      "id": "meagre",
+      "tell": "Meagre looks much the same but lives in the Mediterranean and eastern Atlantic."
+    }
+  ],
+  "where": "River mouths, deep bends, surf gutters and jetties.",
+  "when": "Night, around the turn of the tide. Warm months after rain are good.",
+  "baits": [
+    "Live mullet",
+    "Squid",
+    "Fish fillet"
+  ],
+  "lures": [
+    "Large soft plastic",
+    "Bibbed minnow",
+    "Vibration lure"
+  ],
+  "tactics": "Fish a big bait in a deep gutter through the tide change, and give line on the first run.",
+  "lengthCm": {
+    "typical": [
+      60,
+      110
+    ],
+    "max": 180
+  },
+  "eating": "Good white meat from medium fish.",
+  "care": "Stocks are low in both countries. Release large breeders and follow local limits."
+}

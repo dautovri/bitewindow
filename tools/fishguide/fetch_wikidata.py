@@ -16,12 +16,12 @@ IUCN = {"Q211005": "LC", "Q719675": "NT", "Q278113": "VU", "Q11394": "EN", "Q219
 
 
 def get(url):
-    for attempt in range(4):
+    for attempt in range(7):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
                 return json.load(r)
         except Exception as e:  # noqa: BLE001
-            time.sleep(2 + attempt * 3)
+            time.sleep(4 + attempt * 10)
             err = e
     raise err
 
@@ -65,7 +65,7 @@ def main():
     names_list = list(files)
     for i in range(0, len(names_list), 20):
         chunk = names_list[i:i + 20]
-        time.sleep(1.5)
+        time.sleep(4)
         info = get("https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo"
                    "&iiprop=url|extmetadata|size&iiurlwidth=900&titles="
                    + urllib.parse.quote("|".join("File:" + f for f in chunk)))

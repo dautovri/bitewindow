@@ -1,0 +1,34 @@
+{
+  "id": "japaneseSeabass",
+  "summary": "Suzuki, the most popular lure fish of Japanese and Korean coasts. Hunts from open surf far up into city rivers.",
+  "identify": "Long silver body with a grey-green back, a large mouth and a forked tail. Young fish often carry small black spots on the back and dorsal fin.",
+  "lookAlikes": [
+    {
+      "id": "europeanSeaBass",
+      "tell": "European sea bass is a fish of the Atlantic and Mediterranean and has no dark spots as an adult."
+    }
+  ],
+  "where": "Harbours, river mouths, surf beaches and tidal rivers, often around bridge lights at night.",
+  "when": "Spring and autumn are best. Feeds on moving tides, at night and in low light.",
+  "baits": [
+    "Live shrimp",
+    "Sandworm",
+    "Small live fish"
+  ],
+  "lures": [
+    "Minnow plug",
+    "Vibration lure",
+    "Soft shad",
+    "Topwater pencil"
+  ],
+  "tactics": "Cast across current seams and light edges and let the lure swing. Keep the line tight, because the fish shakes its head at the surface.",
+  "lengthCm": {
+    "typical": [
+      40,
+      70
+    ],
+    "max": 100
+  },
+  "eating": "Firm white meat, good as sashimi from clean water.",
+  "care": "Large fish are mostly released. Avoid eating fish from polluted harbours."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "commonDab",
+  "summary": "The most numerous flatfish of the North Sea and a friendly target for beginners.",
+  "identify": "Small right-eyed flatfish, sandy brown, rough to the touch, with a sharp curve in the lateral line.",
+  "lookAlikes": [
+    {
+      "id": "flounder",
+      "tell": "Flounder is smooth except for rough patches and has an almost straight lateral line."
+    },
+    {
+      "id": "plaice",
+      "tell": "Plaice has orange spots and smooth skin."
+    }
+  ],
+  "where": "Sand and mud from beach to about 100 m.",
+  "when": "Autumn to spring from beaches, all year from boats.",
+  "baits": [
+    "Sandworm",
+    "Lugworm",
+    "Fish strip"
+  ],
+  "lures": [],
+  "tactics": "Use small hooks with worm on the bottom and add bright beads above.",
+  "lengthCm": {
+    "typical": [
+      18,
+      25
+    ],
+    "max": 42
+  },
+  "eating": "Sweet meat, good fried whole.",
+  "care": "Return fish too small to eat."
+}

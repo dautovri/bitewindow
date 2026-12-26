@@ -1,0 +1,33 @@
+{
+  "id": "greaterAmberjack",
+  "summary": "The heavyweight of wrecks and reefs in warm seas, respected for its first dive.",
+  "identify": "Bronze to silver-blue body with an amber stripe and a dark band running through the eye to the back.",
+  "lookAlikes": [
+    {
+      "id": "yellowtailKingfish",
+      "tell": "Yellowtail kingfish is slimmer, with a clear yellow stripe and yellow tail."
+    }
+  ],
+  "where": "Wrecks, seamounts and steep reefs, mostly in 20 to 100 m.",
+  "when": "Late spring to autumn in the Mediterranean, longer in the tropics.",
+  "baits": [
+    "Live squid",
+    "Live mackerel",
+    "Live garfish"
+  ],
+  "lures": [
+    "Metal jig",
+    "Large stickbait",
+    "Trolled minnow"
+  ],
+  "tactics": "Drop live bait or a jig to the top of the wreck and stop the first run with strong tackle.",
+  "lengthCm": {
+    "typical": [
+      60,
+      110
+    ],
+    "max": 190
+  },
+  "eating": "Very good firm meat. In some tropical areas large fish can carry ciguatera poison.",
+  "care": "Size limits are common. Release deep fish with a descending weight."
+}

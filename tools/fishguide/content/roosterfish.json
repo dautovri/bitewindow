@@ -1,0 +1,27 @@
+{
+  "id": "roosterfish",
+  "summary": "The comb-finned star of Pacific beaches from Baja to Ecuador.",
+  "identify": "Silver body with two dark curved stripes and seven long comb-like spines on the back.",
+  "lookAlikes": [],
+  "where": "Surf beaches, sandy bays and rocky points close to shore.",
+  "when": "Late spring to autumn in Mexico, all year farther south.",
+  "baits": [
+    "Live mullet",
+    "Live sardine"
+  ],
+  "lures": [
+    "Popper",
+    "Stickbait",
+    "Baitfish fly"
+  ],
+  "tactics": "Slow-troll live bait just outside the surf, or cast long from the beach. Wait until the fish has turned with the bait.",
+  "lengthCm": {
+    "typical": [
+      60,
+      110
+    ],
+    "max": 190
+  },
+  "eating": "Poor eating and mostly released.",
+  "care": "Release quickly; the fish fights itself to exhaustion."
+}

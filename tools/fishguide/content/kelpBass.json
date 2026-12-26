@@ -1,0 +1,28 @@
+{
+  "id": "kelpBass",
+  "summary": "Calico bass, the favourite of southern Californian kelp forests.",
+  "identify": "Brown to olive body with pale square blotches and a spiny back fin.",
+  "lookAlikes": [],
+  "where": "Kelp beds, boiler rocks and reefs.",
+  "when": "Spring to autumn.",
+  "baits": [
+    "Live sardine",
+    "Squid",
+    "Anchovy"
+  ],
+  "lures": [
+    "Weedless swimbait",
+    "Surface iron",
+    "Jerkbait"
+  ],
+  "tactics": "Cast into gaps in the kelp and turn the fish at once.",
+  "lengthCm": {
+    "typical": [
+      30,
+      45
+    ],
+    "max": 70
+  },
+  "eating": "Good, but many anglers release it.",
+  "care": "Slow-growing: size and bag limits apply. Release the large ones."
+}

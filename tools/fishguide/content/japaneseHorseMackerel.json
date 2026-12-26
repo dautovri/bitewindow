@@ -1,0 +1,33 @@
+{
+  "id": "japaneseHorseMackerel",
+  "summary": "Aji, the everyday fish of Japanese piers and light tackle anglers.",
+  "identify": "Slim silver-green body with a yellow tint and a row of hard, sharp scales along the side.",
+  "lookAlikes": [
+    {
+      "id": "horseMackerel",
+      "tell": "Atlantic horse mackerel is a fish of Europe and West Africa."
+    }
+  ],
+  "where": "Harbours, piers and bays in schools. Gathers under lights at night.",
+  "when": "Early summer to autumn. Dusk and dawn bring the schools in.",
+  "baits": [
+    "Krill",
+    "Small shrimp",
+    "Fish strip"
+  ],
+  "lures": [
+    "Tiny jig head with worm",
+    "Sabiki rig",
+    "Micro jig"
+  ],
+  "tactics": "Fish a string of small feather hooks beside ground bait, or let a one-gram jig head sink slowly under a light.",
+  "lengthCm": {
+    "typical": [
+      15,
+      30
+    ],
+    "max": 45
+  },
+  "eating": "Excellent raw, fried or dried.",
+  "care": "The mouth tears easily, so lift gently and use a net."
+}

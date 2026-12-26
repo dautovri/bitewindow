@@ -9,7 +9,7 @@ public struct ThermalParameters: Sendable, Equatable {
 /// Where a species lives, by broad region, for the fish guide. What a spot offers comes from its
 /// coordinates (`Species.lives(in:latitude:longitude:)`).
 public enum FishRegion: String, CaseIterable, Codable, Sendable {
-    case northAmerica, europe, australia
+    case northAmerica, europe, australia, asia, africa, southAmerica
 
     /// The region of a country code (ISO 3166-1 alpha-2).
     public init?(regionCode: String?) {
@@ -17,6 +17,9 @@ public enum FishRegion: String, CaseIterable, Codable, Sendable {
         if Species.northAmericanRegions.contains(code) { self = .northAmerica }
         else if code == "AU" { self = .australia }
         else if Species.europeanRegions.contains(code) { self = .europe }
+        else if Species.asianRegions.contains(code) { self = .asia }
+        else if Species.africanRegions.contains(code) { self = .africa }
+        else if Species.southAmericanRegions.contains(code) { self = .southAmerica }
         else { return nil }
     }
 }
@@ -41,7 +44,22 @@ public enum Species: String, CaseIterable, Codable, Sendable {
     case saithe, plaice, giltheadBream, garfish, ballanWrasse, whiting
     case spottedSeatrout, snook, tarpon, bluefish, summerFlounder, blackSeaBass
     case sheepshead, redSnapper, kingMackerel, mahiMahi, yellowfinTuna, australasianSnapper
-    case duskyFlathead, yellowfinBream, kingGeorgeWhiting, yellowtailKingfish
+    case duskyFlathead, yellowfinBream, kingGeorgeWhiting, yellowtailKingfish, japaneseSeabass, redSeabream
+    case blackSeabream, largeheadHairtail, japaneseHorseMackerel, japaneseAmberjack, japaneseSpanishMackerel, oliveFlounder
+    case orangeSpottedGrouper, mangroveJack, narrowBarredMackerel, cobia, giantTrevally, talangQueenfish
+    case sailfish, wahoo, skipjackTuna, greaterAmberjack, bonefish, permit
+    case greatBarracuda, roosterfish, coralTrout, mulloway, australianSalmon, silverTrevally
+    case blackBream, grassCarp, stripedSnakehead, northernSnakehead, giantSnakehead, goldenMahseer
+    case rohu, catla, mandarinFish, taimen, amurPike, lenok
+    case ayu, whiteSpottedChar, masuSalmon, gibelCarp, amurCatfish, crevalleJack
+    case leerfish, galjoen, whitemouthCroaker, fineFlounder, corvinaDrum, turbot
+    case horseMackerel, mediterraneanHorseMackerel, redMullet, goldenGreyMullet, flatheadGreyMullet, roundGoby
+    case ponticShad, atlanticBonito, commonDentex, whiteSeabream, meagre, haddock
+    case ling, atlanticHalibut, commonDab, pacificHalibut, lingcod, pinkSalmon
+    case sockeyeSalmon, chumSalmon, californiaHalibut, kelpBass, pacificCod, nileTilapia
+    case nilePerch, africanTigerfish, sharptoothCatfish, smallmouthYellowfish, mozambiqueTilapia, peacockBass
+    case goldenDorado, pacu, redBelliedPiranha, spottedSorubim, tambaqui, trahira
+    case pejerrey, arapaima
     // END GENERATED species
 
     public enum Habitat: String, Sendable { case fresh, salt, both, any }
@@ -121,6 +139,24 @@ public enum Species: String, CaseIterable, Codable, Sendable {
         "FR", "GB", "GG", "GI", "GR", "HR", "HU", "IE", "IM", "IS", "IT", "JE", "LI", "LT", "LU", "LV",
         "MC", "MD", "ME", "MK", "MT", "NL", "NO", "PL", "PT", "RO", "RS", "RU", "SE", "SI", "SK", "SM",
         "UA", "VA", "XK",
+    ]
+
+    static let asianRegions: Set<String> = [
+        "AE", "AF", "AM", "AZ", "BD", "BH", "BN", "BT", "CN", "GE", "HK", "ID", "IL", "IN", "IQ", "IR",
+        "JO", "JP", "KG", "KH", "KP", "KR", "KW", "KZ", "LA", "LB", "LK", "MM", "MN", "MO", "MV", "MY",
+        "NP", "OM", "PH", "PK", "PS", "QA", "SA", "SG", "SY", "TH", "TJ", "TL", "TM", "TR", "TW", "UZ",
+        "VN", "YE",
+    ]
+
+    static let africanRegions: Set<String> = [
+        "AO", "BF", "BI", "BJ", "BW", "CD", "CF", "CG", "CI", "CM", "CV", "DJ", "DZ", "EG", "EH", "ER",
+        "ET", "GA", "GH", "GM", "GN", "GQ", "GW", "KE", "KM", "LR", "LS", "LY", "MA", "MG", "ML", "MR",
+        "MU", "MW", "MZ", "NA", "NE", "NG", "RE", "RW", "SC", "SD", "SL", "SN", "SO", "SS", "ST", "SZ",
+        "TD", "TG", "TN", "TZ", "UG", "YT", "ZA", "ZM", "ZW",
+    ]
+
+    static let southAmericanRegions: Set<String> = [
+        "AR", "BO", "BR", "CL", "CO", "EC", "FK", "GF", "GY", "PE", "PY", "SR", "UY", "VE",
     ]
 
     /// The fish a new spot starts with: the general profile at sea, else by the region the

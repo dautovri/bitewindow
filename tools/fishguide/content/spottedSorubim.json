@@ -1,0 +1,26 @@
+{
+  "id": "spottedSorubim",
+  "summary": "Pintado or surubí, the great spotted catfish of the Paraná and São Francisco.",
+  "identify": "Long grey body with round black spots, a long flat head and six barbels.",
+  "lookAlikes": [],
+  "where": "Deep channels, river bends and holes.",
+  "when": "Warm months outside the closed season. Night is best.",
+  "baits": [
+    "Live eel",
+    "Live fish",
+    "Fish strip"
+  ],
+  "lures": [
+    "Large deep-diving plug"
+  ],
+  "tactics": "Fish large live bait on the bottom of a deep channel and let the fish move off before striking.",
+  "lengthCm": {
+    "typical": [
+      70,
+      110
+    ],
+    "max": 165
+  },
+  "eating": "Very good, almost boneless meat.",
+  "care": "Stocks are falling. Respect closed seasons and size limits, and release large fish."
+}

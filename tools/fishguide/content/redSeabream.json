@@ -1,0 +1,33 @@
+{
+  "id": "redSeabream",
+  "summary": "Madai, the celebration fish of Japan and a main target of boat anglers across East Asia.",
+  "identify": "Pink to red body with small bright blue spots, a steep forehead and a dark rear edge to the tail.",
+  "lookAlikes": [
+    {
+      "id": "australasianSnapper",
+      "tell": "Australasian snapper looks almost the same but lives around Australia and New Zealand."
+    }
+  ],
+  "where": "Reefs, gravel and sand edges, mostly in 20 to 100 m. Comes shallower in spring.",
+  "when": "Spring, before spawning, is the peak. Autumn brings numbers of smaller fish.",
+  "baits": [
+    "Shrimp",
+    "Krill",
+    "Squid strip"
+  ],
+  "lures": [
+    "Tai rubber jig",
+    "Slow metal jig",
+    "Soft plastic grub"
+  ],
+  "tactics": "Drop a sliding rubber jig to the bottom and wind it up slowly and evenly. Do not strike at the first taps; keep winding until the rod loads.",
+  "lengthCm": {
+    "typical": [
+      30,
+      60
+    ],
+    "max": 100
+  },
+  "eating": "Among the most valued table fish of Asia, raw, grilled or steamed.",
+  "care": "Bring fish up slowly from deep water and follow local size limits."
+}

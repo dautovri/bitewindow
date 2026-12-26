@@ -1,0 +1,32 @@
+{
+  "id": "wahoo",
+  "summary": "A solitary striped sprinter of the open ocean, known for blistering first runs.",
+  "identify": "Very long blue and silver body with bright vertical bars, a beak-like snout and close-set teeth.",
+  "lookAlikes": [
+    {
+      "id": "narrowBarredMackerel",
+      "tell": "Narrow-barred Spanish mackerel has a shorter snout and thinner, duller bars."
+    }
+  ],
+  "where": "Drop-offs, seamounts and floating objects in blue water.",
+  "when": "Warm currents; many islands see the best fish in the cooler months.",
+  "baits": [
+    "Rigged ballyhoo",
+    "Live scad"
+  ],
+  "lures": [
+    "High-speed jet lure",
+    "Deep-diving minnow",
+    "Metal jig"
+  ],
+  "tactics": "Troll fast along the edge with wire. Do not slow the boat after the first bite, as others often follow.",
+  "lengthCm": {
+    "typical": [
+      90,
+      140
+    ],
+    "max": 250
+  },
+  "eating": "Excellent white, firm meat.",
+  "care": "The teeth cut to the bone. Keep it away from feet and hands."
+}

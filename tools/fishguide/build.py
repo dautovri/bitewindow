@@ -31,7 +31,7 @@ IOS_PHOTOS = ROOT / "App/BiteWindow/Assets.xcassets/Guide"
 ANDROID_PHOTOS = ROOT / "android/app/src/main/res/drawable-nodpi"
 BEGIN, END = "// BEGIN GENERATED species (tools/fishguide/build.py)", "// END GENERATED species"
 TEXT_FIELDS = ["summary", "identify", "where", "when", "tactics", "eating", "care"]
-REGIONS = {"na": "northAmerica", "eu": "europe", "au": "australia"}
+REGIONS = {"na": "northAmerica", "eu": "europe", "au": "australia", "as": "asia", "af": "africa", "sa": "southAmerica"}
 
 
 def snake(s):

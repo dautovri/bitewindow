@@ -1,0 +1,28 @@
+{
+  "id": "cobia",
+  "summary": "A curious, powerful fish that follows rays, turtles and buoys and often swims right up to the boat.",
+  "identify": "Long dark brown body with a paler stripe, a flat head and a row of short separate spines on the back.",
+  "lookAlikes": [],
+  "where": "Buoys, wrecks, piers and around large rays in warm coastal water.",
+  "when": "Spring and summer along most coasts.",
+  "baits": [
+    "Live eel",
+    "Live crab",
+    "Squid",
+    "Small fish"
+  ],
+  "lures": [
+    "Bucktail jig",
+    "Large soft plastic"
+  ],
+  "tactics": "Look for fish at the surface and cast ahead of them. Clear the deck before landing one, as they fight hard in the boat.",
+  "lengthCm": {
+    "typical": [
+      70,
+      120
+    ],
+    "max": 200
+  },
+  "eating": "Firm, mild white meat.",
+  "care": "Use a large net or release at the side; a green cobia is dangerous on deck."
+}

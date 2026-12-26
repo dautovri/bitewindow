@@ -1,0 +1,27 @@
+{
+  "id": "greatBarracuda",
+  "summary": "A long, toothy ambusher that hangs still over reefs and strikes at anything that flashes.",
+  "identify": "Long silver body, a pointed head with a jutting lower jaw, large fangs and dark blotches on the lower side.",
+  "lookAlikes": [],
+  "where": "Reefs, flats, wrecks and harbours in warm seas.",
+  "when": "All year in the tropics.",
+  "baits": [
+    "Live needlefish",
+    "Fish strip"
+  ],
+  "lures": [
+    "Tube lure",
+    "Fast metal spoon",
+    "Surface plug"
+  ],
+  "tactics": "Wind the lure as fast as you can and never let it stop. Use a wire trace.",
+  "lengthCm": {
+    "typical": [
+      60,
+      110
+    ],
+    "max": 200
+  },
+  "eating": "Large fish often carry ciguatera poison: do not eat them.",
+  "care": "Use long pliers. Release large fish in the water."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "japaneseSpanishMackerel",
+  "summary": "Sawara, a fast coastal predator of Japan, Korea and the Yellow Sea.",
+  "identify": "Long, slim silver body with several rows of small dark spots and razor teeth.",
+  "lookAlikes": [
+    {
+      "id": "narrowBarredMackerel",
+      "tell": "Narrow-barred Spanish mackerel has thin wavy bars in place of spots."
+    }
+  ],
+  "where": "Bays and open coast near schools of anchovy.",
+  "when": "Spring and autumn. Look for bait showers at the surface in the morning.",
+  "baits": [
+    "Live sardine",
+    "Fish strip"
+  ],
+  "lures": [
+    "Metal jig",
+    "Blade bait",
+    "Fast minnow"
+  ],
+  "tactics": "Cast a compact jig past feeding fish and wind quickly just under the surface. A short wire trace saves lures.",
+  "lengthCm": {
+    "typical": [
+      50,
+      80
+    ],
+    "max": 100
+  },
+  "eating": "Soft, mild meat, best grilled or lightly seared.",
+  "care": "Watch the teeth when unhooking. The meat bruises, so chill it at once."
+}

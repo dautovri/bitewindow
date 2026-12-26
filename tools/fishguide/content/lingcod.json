@@ -1,0 +1,27 @@
+{
+  "id": "lingcod",
+  "summary": "A toothy reef hunter of the Pacific coast, neither ling nor cod.",
+  "identify": "Long mottled body from brown to blue-green, a very large mouth with sharp teeth and one long back fin.",
+  "lookAlikes": [],
+  "where": "Rocky reefs, kelp edges and pinnacles, 10 to 150 m.",
+  "when": "Late spring to autumn; closed in winter in many areas while males guard eggs.",
+  "baits": [
+    "Live greenling",
+    "Herring",
+    "Squid"
+  ],
+  "lures": [
+    "Heavy jig",
+    "Large swimbait"
+  ],
+  "tactics": "Bounce a large bait or jig on top of rocks and lift the fish quickly away from cover.",
+  "lengthCm": {
+    "typical": [
+      60,
+      90
+    ],
+    "max": 150
+  },
+  "eating": "Excellent; raw meat is sometimes blue and turns white when cooked.",
+  "care": "Size limits apply. It has no swim bladder and so survives release well."
+}

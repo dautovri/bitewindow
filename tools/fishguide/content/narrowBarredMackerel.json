@@ -1,0 +1,37 @@
+{
+  "id": "narrowBarredMackerel",
+  "summary": "The great speedster of Indian Ocean and western Pacific coasts, called kanad, tenggiri or Spanish mackerel.",
+  "identify": "Long, steel-blue and silver body with many thin wavy bars and knife-like teeth.",
+  "lookAlikes": [
+    {
+      "id": "wahoo",
+      "tell": "Wahoo has a longer snout, brighter bars and a long, low dorsal fin."
+    },
+    {
+      "id": "kingMackerel",
+      "tell": "King mackerel lives in the western Atlantic and has no bars as an adult."
+    }
+  ],
+  "where": "Reef edges, headlands and current lines, close to the surface.",
+  "when": "Follows bait along the coast; the season changes from place to place, often in the cooler months.",
+  "baits": [
+    "Live mackerel",
+    "Whole garfish",
+    "Squid"
+  ],
+  "lures": [
+    "High-speed trolling minnow",
+    "Metal jig",
+    "Spoon"
+  ],
+  "tactics": "Troll at speed along drop-offs or drift live bait on wire. Let the first run go against a light drag.",
+  "lengthCm": {
+    "typical": [
+      70,
+      120
+    ],
+    "max": 240
+  },
+  "eating": "Excellent steaks. In some reef areas large fish can carry ciguatera poison.",
+  "care": "Fished heavily in many countries. Keep only what you need."
+}

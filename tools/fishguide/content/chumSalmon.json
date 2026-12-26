@@ -1,0 +1,33 @@
+{
+  "id": "chumSalmon",
+  "summary": "A strong late-running salmon and the most important salmon of northern Japan.",
+  "identify": "Silver without clear spots; spawning fish show purple and green bars and large teeth.",
+  "lookAlikes": [
+    {
+      "id": "pinkSalmon",
+      "tell": "Pink salmon is smaller, with large oval spots on the tail."
+    }
+  ],
+  "where": "North Pacific coasts, river mouths and lower rivers.",
+  "when": "September to December.",
+  "baits": [
+    "Salmon egg",
+    "Herring strip",
+    "Squid strip"
+  ],
+  "lures": [
+    "Spoon with float",
+    "Twitching jig",
+    "Fly"
+  ],
+  "tactics": "Fish a jig or spoon under a float along river mouths on the incoming tide.",
+  "lengthCm": {
+    "typical": [
+      55,
+      70
+    ],
+    "max": 100
+  },
+  "eating": "Lean pale meat; the roe is prized.",
+  "care": "In Japan river fishing for salmon is mostly banned; sea fishing has local rules."
+}

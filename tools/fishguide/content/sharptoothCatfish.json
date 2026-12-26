@@ -1,0 +1,28 @@
+{
+  "id": "sharptoothCatfish",
+  "summary": "Barbel in South Africa: a tough, air-breathing catfish found across Africa.",
+  "identify": "Long dark body, a flat bony head, four pairs of barbels and long soft back and belly fins.",
+  "lookAlikes": [],
+  "where": "Dams, slow rivers, swamps and floodplains.",
+  "when": "Warm months, especially after rain and at night.",
+  "baits": [
+    "Fish head",
+    "Chicken liver",
+    "Worm",
+    "Crab"
+  ],
+  "lures": [
+    "Spinnerbait",
+    "Large fly"
+  ],
+  "tactics": "Cast a smelly bait close to reeds and leave it on the bottom.",
+  "lengthCm": {
+    "typical": [
+      50,
+      90
+    ],
+    "max": 150
+  },
+  "eating": "Eaten widely.",
+  "care": "Mind the sharp pectoral spines. It can live long out of water, so return it promptly."
+}

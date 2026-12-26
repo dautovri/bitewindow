@@ -1,0 +1,28 @@
+{
+  "id": "oliveFlounder",
+  "summary": "Hirame, the prized flatfish of sandy East Asian coasts.",
+  "identify": "Left-eyed flatfish, olive-brown with pale and dark spots, a large mouth and clear teeth.",
+  "lookAlikes": [],
+  "where": "Sandy beaches, river mouths and channels down to about 100 m.",
+  "when": "Autumn to spring. First light on a sandy beach is best.",
+  "baits": [
+    "Live sardine",
+    "Live horse mackerel",
+    "Sandworm"
+  ],
+  "lures": [
+    "Minnow plug",
+    "Soft shad on jig head",
+    "Metal jig"
+  ],
+  "tactics": "Search trough edges with slow casts close to the bottom. With live bait, wait after the first bite before lifting.",
+  "lengthCm": {
+    "typical": [
+      35,
+      65
+    ],
+    "max": 100
+  },
+  "eating": "One of the finest fish for sashimi.",
+  "care": "Release small flounder; many regions set a minimum size."
+}

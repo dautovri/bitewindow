@@ -1,0 +1,33 @@
+{
+  "id": "northernSnakehead",
+  "summary": "A cold-hardy predator from China, Russia and Korea, now also in eastern North America.",
+  "identify": "Long brown body with dark python-like blotches, a flat head and long fins on back and belly.",
+  "lookAlikes": [
+    {
+      "id": "stripedSnakehead",
+      "tell": "Striped snakehead has slanting bands, not round blotches."
+    }
+  ],
+  "where": "Shallow weed, backwaters and slow rivers.",
+  "when": "Late spring to early autumn. Hot, still days near cover.",
+  "baits": [
+    "Live fish",
+    "Frog",
+    "Worm"
+  ],
+  "lures": [
+    "Hollow frog",
+    "Chatterbait",
+    "Soft shad"
+  ],
+  "tactics": "Cast on top of weed mats and use strong line to pull the fish out.",
+  "lengthCm": {
+    "typical": [
+      40,
+      70
+    ],
+    "max": 100
+  },
+  "eating": "Firm white meat, very good.",
+  "care": "Invasive in the USA, where rules often tell anglers to kill it. Check before release."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "turbot",
+  "summary": "The king of flatfish, from the North Sea to the Black Sea, where it is called kalkan.",
+  "identify": "Almost round, left-eyed body without scales but with bony lumps, sandy brown with fine spots reaching onto the tail.",
+  "lookAlikes": [
+    {
+      "id": "flounder",
+      "tell": "Flounder has rough patches along the lateral line and no large bony lumps over the body."
+    }
+  ],
+  "where": "Sand, gravel and shell banks, 5 to 70 m.",
+  "when": "Spring in the Black Sea and Baltic, spring to autumn in the North Sea and Channel.",
+  "baits": [
+    "Live sand eel",
+    "Fish strip",
+    "Sprat"
+  ],
+  "lures": [
+    "Soft sand eel",
+    "Baited spoon"
+  ],
+  "tactics": "Drift over sandbank slopes with a long trace and whole small fish. Wait before striking.",
+  "lengthCm": {
+    "typical": [
+      35,
+      55
+    ],
+    "max": 100
+  },
+  "eating": "Among the finest of all sea fish.",
+  "care": "Closed in spring in several Black Sea countries. A minimum size applies almost everywhere."
+}

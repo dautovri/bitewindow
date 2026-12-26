@@ -1,0 +1,33 @@
+{
+  "id": "whiteSpottedChar",
+  "summary": "Iwana, the char of mountain headwaters in Japan and the Russian Far East.",
+  "identify": "Dark body with pale round spots, white-edged lower fins and no black spots.",
+  "lookAlikes": [
+    {
+      "id": "arcticChar",
+      "tell": "Arctic char has smaller, often pink spots and lives farther north."
+    }
+  ],
+  "where": "Cold headwater streams, pools and mountain lakes; some run to the sea.",
+  "when": "Spring to September.",
+  "baits": [
+    "Worm",
+    "Salmon egg",
+    "Insect larva"
+  ],
+  "lures": [
+    "Small spinner",
+    "Sinking minnow",
+    "Dry fly"
+  ],
+  "tactics": "Approach from downstream and drop the bait into small pockets behind rocks.",
+  "lengthCm": {
+    "typical": [
+      20,
+      35
+    ],
+    "max": 75
+  },
+  "eating": "Good grilled with salt.",
+  "care": "Local stocks are small. Release most fish and respect closed seasons."
+}

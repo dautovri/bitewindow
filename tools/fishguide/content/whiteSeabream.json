@@ -1,0 +1,32 @@
+{
+  "id": "whiteSeabream",
+  "summary": "Sargo or sargus, the white-water bream of rocky Mediterranean and Atlantic shores.",
+  "identify": "Oval silver body with thin dark bars, a dark ring before the tail and strong front teeth.",
+  "lookAlikes": [
+    {
+      "id": "giltheadBream",
+      "tell": "Gilthead bream has a gold bar between the eyes and no dark ring at the tail."
+    }
+  ],
+  "where": "Surf-washed rocks, breakwaters and mussel beds.",
+  "when": "All year; rough sea after a storm is best.",
+  "baits": [
+    "Crab",
+    "Mussel",
+    "Shrimp",
+    "Bread"
+  ],
+  "lures": [
+    "Small soft plastic"
+  ],
+  "tactics": "Fish a float or light lead in foaming water close to rocks.",
+  "lengthCm": {
+    "typical": [
+      20,
+      30
+    ],
+    "max": 45
+  },
+  "eating": "Very good grilled.",
+  "care": "Minimum sizes apply. Mind the spines."
+}

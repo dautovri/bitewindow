@@ -1,0 +1,32 @@
+{
+  "id": "haddock",
+  "summary": "A cod relative of cold northern water and a favourite of boat anglers and fish and chip shops.",
+  "identify": "Grey back, black lateral line, a dark thumbprint above the pectoral fin and a tiny barbel.",
+  "lookAlikes": [
+    {
+      "id": "atlanticCod",
+      "tell": "Cod has a pale lateral line and no dark patch on the shoulder."
+    }
+  ],
+  "where": "Sand, gravel and shell bottoms, mostly 40 to 150 m.",
+  "when": "Spring to autumn from boats. Inshore in some fjords all year.",
+  "baits": [
+    "Mussel",
+    "Sandworm",
+    "Squid strip",
+    "Shrimp"
+  ],
+  "lures": [
+    "Small pirk with baited hooks"
+  ],
+  "tactics": "Fish small baited hooks right on the bottom and strike gently.",
+  "lengthCm": {
+    "typical": [
+      35,
+      50
+    ],
+    "max": 100
+  },
+  "eating": "Excellent, fresh or smoked.",
+  "care": "Fish from deep water rarely survive release: stop when you have enough."
+}

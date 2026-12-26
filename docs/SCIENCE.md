@@ -20,7 +20,7 @@ The thermal term uses the angler's own reading when there is one. Otherwise the 
 - Sea: NOAA OISST near-real-time sea-surface analysis (0.25°, daily), nearest sea cell within 0.75°.
 - Lakes and rivers, and sea cells out of reach: first-order lag of the last 30 days of daily mean air temperature, `T ← T + (air − T)/8` per day, kept to 1–32 °C. No ice, no depth, no inflow: a rough figure, a few degrees off in spring and autumn.
 
-"Any fish" has no thermal term. Every other species (69 since the fish guide, listed in `tools/fishguide/catalog.tsv`) carries a heuristic thermal curve set from published preferred and optimum-growth temperatures.
+"Any fish" has no thermal term. Every other species (157 since the worldwide fish guide, listed in `tools/fishguide/catalog.tsv`) carries a heuristic thermal curve set from published preferred and optimum-growth temperatures.
 
 ## Tide engine check
 
@@ -33,7 +33,7 @@ Species differ only in the thermal term, so the map ranks them by thermal fit at
 ## Heuristic, to be replaced
 
 - All numeric weights in `Profiles.swift`. Only the ordering of factors is evidence-informed.
-- Species thermal parameters (optimum, low-side width, critical maximum) for all 69 species in `tools/fishguide/catalog.tsv`.
+- Species thermal parameters (optimum, low-side width, critical maximum) for all 157 species in `tools/fishguide/catalog.tsv`.
 - The air-mean water estimate and the 0.3 spring-neap share of the tide term.
 - Kernel widths and the logistic gain.
 

@@ -1,0 +1,28 @@
+{
+  "id": "trahira",
+  "summary": "Traíra or tararira, a fierce ambush fish of ponds and slow water across South America.",
+  "identify": "Round brown mottled body, a large head with many teeth and no small adipose fin.",
+  "lookAlikes": [],
+  "where": "Weedy ponds, lagoons and slow streams.",
+  "when": "Warm months; hot, calm days.",
+  "baits": [
+    "Fish strip",
+    "Live small fish",
+    "Frog"
+  ],
+  "lures": [
+    "Weedless frog",
+    "Topwater plug",
+    "Spinnerbait"
+  ],
+  "tactics": "Work a weedless frog slowly over plants and use a wire trace.",
+  "lengthCm": {
+    "typical": [
+      25,
+      40
+    ],
+    "max": 60
+  },
+  "eating": "Tasty but full of small bones.",
+  "care": "It bites after landing. Keep fingers away and use pliers."
+}

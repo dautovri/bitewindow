@@ -1,0 +1,27 @@
+{
+  "id": "giantSnakehead",
+  "summary": "Toman, the most aggressive freshwater fish of Southeast Asia.",
+  "identify": "Thick dark blue-black body with a white belly and a broken dark stripe. Young fish are orange with two black stripes.",
+  "lookAlikes": [],
+  "where": "Reservoirs, large rivers and flooded forest.",
+  "when": "All year. Early morning when fish rise to breathe.",
+  "baits": [
+    "Live fish",
+    "Frog"
+  ],
+  "lures": [
+    "Topwater plug",
+    "Deep-diving crank bait",
+    "Large spinner"
+  ],
+  "tactics": "Watch for fish breathing at the surface and cast beyond the ring at once.",
+  "lengthCm": {
+    "typical": [
+      50,
+      80
+    ],
+    "max": 130
+  },
+  "eating": "Eaten in many countries.",
+  "care": "Leave parents with fry balls alone. Mind the strong teeth."
+}

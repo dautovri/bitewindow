@@ -1,0 +1,25 @@
+{
+  "id": "ayu",
+  "summary": "The sweetfish of Japanese rivers, famous for fishing with a live decoy.",
+  "identify": "Slim olive-silver body with a yellow patch behind the gills and a small adipose fin.",
+  "lookAlikes": [],
+  "where": "Clear, stony rivers with algae on the rocks.",
+  "when": "June to September in Japan.",
+  "baits": [
+    "Live decoy ayu"
+  ],
+  "lures": [
+    "Ayu-shaped plug",
+    "Small wet fly"
+  ],
+  "tactics": "A resident ayu attacks the decoy that enters its territory and is hooked on trailing hooks.",
+  "lengthCm": {
+    "typical": [
+      15,
+      22
+    ],
+    "max": 30
+  },
+  "eating": "A summer delicacy, salted and grilled.",
+  "care": "A river ticket is needed in Japan. Seasons are strict."
+}

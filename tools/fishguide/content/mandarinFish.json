@@ -1,0 +1,26 @@
+{
+  "id": "mandarinFish",
+  "summary": "A patterned ambush hunter and one of the most celebrated fish of China.",
+  "identify": "Yellow-brown body with irregular dark blotches, a high back and a large mouth.",
+  "lookAlikes": [],
+  "where": "Rocks, sunken timber and weed edges in lakes and rivers.",
+  "when": "Spring to autumn. Night and overcast days.",
+  "baits": [
+    "Live fish",
+    "Shrimp"
+  ],
+  "lures": [
+    "Soft plastic on jig head",
+    "Small spinner"
+  ],
+  "tactics": "Hop a small soft lure slowly among rocks on the bottom.",
+  "lengthCm": {
+    "typical": [
+      25,
+      45
+    ],
+    "max": 70
+  },
+  "eating": "Highly valued, usually steamed.",
+  "care": "The spines are mildly venomous. Closed seasons apply on the Yangtze and elsewhere."
+}

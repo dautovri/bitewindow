@@ -1,0 +1,25 @@
+{
+  "id": "galjoen",
+  "summary": "The national fish of South Africa, found in white water on wave-beaten rocks.",
+  "identify": "Deep, oval dark body that changes from silver to black, with thick lips and strong fins.",
+  "lookAlikes": [],
+  "where": "Surf over rocks and kelp gullies on the Cape and Namibian coast.",
+  "when": "Open season only, in the cooler months. Rough, foaming water is best.",
+  "baits": [
+    "Red bait",
+    "Mussel",
+    "White mussel",
+    "Sandworm"
+  ],
+  "lures": [],
+  "tactics": "Fish a small, strong hook in foaming water close to the rocks.",
+  "lengthCm": {
+    "typical": [
+      30,
+      40
+    ],
+    "max": 75
+  },
+  "eating": "Rich, dark-veined meat, traditionally grilled over coals.",
+  "care": "A closed season and small bag limit apply, and sale is banned."
+}

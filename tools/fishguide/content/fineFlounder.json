@@ -1,0 +1,27 @@
+{
+  "id": "fineFlounder",
+  "summary": "Lenguado, the most wanted beach fish of Peru and northern Chile.",
+  "identify": "Left-eyed flatfish, brown with pale and dark spots and a wide toothed mouth.",
+  "lookAlikes": [],
+  "where": "Sandy beaches, river mouths and channels between rocks.",
+  "when": "Late spring to autumn, with calm seas and clean water.",
+  "baits": [
+    "Live silverside",
+    "Mole crab"
+  ],
+  "lures": [
+    "Soft shad",
+    "Minnow plug",
+    "Metal spoon"
+  ],
+  "tactics": "Walk the beach and search each trough with a slow retrieve near the bottom.",
+  "lengthCm": {
+    "typical": [
+      30,
+      50
+    ],
+    "max": 80
+  },
+  "eating": "The classic fish for ceviche.",
+  "care": "Respect the minimum size; release small flounder."
+}

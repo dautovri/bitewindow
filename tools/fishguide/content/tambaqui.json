@@ -1,0 +1,32 @@
+{
+  "id": "tambaqui",
+  "summary": "The largest scaled fruit eater of the Amazon.",
+  "identify": "Deep body, dark olive above and black below, with strong nut-cracking teeth.",
+  "lookAlikes": [
+    {
+      "id": "pacu",
+      "tell": "Pacu has a yellow-orange belly and lives farther south."
+    }
+  ],
+  "where": "Flooded forest and lakes of the Amazon and Orinoco.",
+  "when": "High water when fruits and seeds fall.",
+  "baits": [
+    "Fruit",
+    "Seed",
+    "Dough",
+    "Corn"
+  ],
+  "lures": [
+    "Fruit-shaped fly"
+  ],
+  "tactics": "Beat the surface softly with the rod tip like falling fruit, then let the bait drop.",
+  "lengthCm": {
+    "typical": [
+      50,
+      75
+    ],
+    "max": 110
+  },
+  "eating": "One of the best-loved table fish of the Amazon.",
+  "care": "A closed season and minimum size apply in Brazil."
+}

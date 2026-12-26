@@ -129,6 +129,10 @@ extension FishRegion {
         case .northAmerica: return String(localized: "North America")
         case .europe: return String(localized: "Europe")
         case .australia: return String(localized: "Australia")
+        // The system names the continents (UN M49 codes) in every language.
+        case .asia: return Locale.current.localizedString(forRegionCode: "142") ?? "Asia"
+        case .africa: return Locale.current.localizedString(forRegionCode: "002") ?? "Africa"
+        case .southAmerica: return Locale.current.localizedString(forRegionCode: "005") ?? "South America"
         }
     }
 }
@@ -312,8 +316,8 @@ struct FishDetailView: View {
                     if !entry.lookAlikes.isEmpty { lookAlikes(entry) }
                     section("Where to find it", entry.where)
                     section("When to fish", entry.when)
-                    list("Baits", entry.baits)
-                    list("Lures and flies", entry.lures)
+                    if !entry.baits.isEmpty { list("Baits", entry.baits) }
+                    if !entry.lures.isEmpty { list("Lures and flies", entry.lures) }
                     section("How to catch it", entry.tactics)
                     size(entry)
                     section("On the table", entry.eating)

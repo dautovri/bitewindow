@@ -1,0 +1,32 @@
+{
+  "id": "atlanticBonito",
+  "summary": "Palamut in Turkey: a fast small tuna whose autumn run fills the Bosporus.",
+  "identify": "Steel-blue back with slanting dark stripes, silver belly and a large toothed mouth.",
+  "lookAlikes": [
+    {
+      "id": "skipjackTuna",
+      "tell": "Skipjack tuna has stripes on the belly, not on the back."
+    }
+  ],
+  "where": "Open coast, straits and headlands close to the surface.",
+  "when": "September to November in the Black Sea and Bosporus; spring and autumn in the Mediterranean.",
+  "baits": [
+    "Live horse mackerel",
+    "Fish strip"
+  ],
+  "lures": [
+    "Feather rig",
+    "Metal jig",
+    "Trolling spoon"
+  ],
+  "tactics": "Troll or cast small metal lures through the school and wind quickly.",
+  "lengthCm": {
+    "typical": [
+      35,
+      50
+    ],
+    "max": 90
+  },
+  "eating": "Rich meat, grilled or salted as lakerda.",
+  "care": "Bleed and chill at once."
+}

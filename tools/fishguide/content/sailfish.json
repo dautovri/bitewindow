@@ -1,0 +1,27 @@
+{
+  "id": "sailfish",
+  "summary": "One of the fastest fish in the sea and a classic of light offshore tackle.",
+  "identify": "Huge blue sail-like dorsal fin, a long bill and a slender dark blue body with pale bars.",
+  "lookAlikes": [],
+  "where": "Open warm water, current edges and drop-offs, often close to the coast in the tropics.",
+  "when": "When warm currents push bait to the edge of the shelf; the season depends on the coast.",
+  "baits": [
+    "Live scad",
+    "Rigged ballyhoo",
+    "Live sardine"
+  ],
+  "lures": [
+    "Trolled skirt",
+    "Teaser with fly"
+  ],
+  "tactics": "Troll or fly kites with live bait and use circle hooks. Let the fish turn before tightening.",
+  "lengthCm": {
+    "typical": [
+      160,
+      220
+    ],
+    "max": 340
+  },
+  "eating": "Rarely eaten and mostly released.",
+  "care": "Keep the fish in the water for the photo and revive it beside the moving boat."
+}

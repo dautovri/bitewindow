@@ -1,0 +1,27 @@
+{
+  "id": "leerfish",
+  "summary": "Garrick in South Africa, leerfish in the Mediterranean: a sleek surface hunter of river mouths and beaches.",
+  "identify": "Long, flat silver body with a dark, wavy lateral line and no visible scales.",
+  "lookAlikes": [],
+  "where": "River mouths, beaches, harbours and lagoons.",
+  "when": "Autumn and winter in KwaZulu-Natal, late spring to autumn in the Mediterranean.",
+  "baits": [
+    "Live mullet",
+    "Live elf"
+  ],
+  "lures": [
+    "Surface pencil",
+    "Popper",
+    "Large soft shad"
+  ],
+  "tactics": "Swim a live mullet just behind the breakers. Give the fish time to turn the bait.",
+  "lengthCm": {
+    "typical": [
+      50,
+      90
+    ],
+    "max": 180
+  },
+  "eating": "Fair eating, but worth more alive.",
+  "care": "Release large fish; bag limits are strict in South Africa."
+}

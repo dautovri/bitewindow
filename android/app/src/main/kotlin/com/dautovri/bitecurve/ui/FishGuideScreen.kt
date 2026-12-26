@@ -95,13 +95,18 @@ fun Species.photo(context: Context): Int? {
 /** Looked up once per fish, not on every recomposition. */
 private val photoIds = java.util.concurrent.ConcurrentHashMap<Species, Int>()
 
-fun FishRegion.label(context: Context): String = context.getString(
-    when (this) {
-        FishRegion.NORTH_AMERICA -> R.string.north_america
-        FishRegion.EUROPE -> R.string.europe
-        FishRegion.AUSTRALIA -> R.string.australia
-    },
-)
+fun FishRegion.label(context: Context): String {
+    // The system names the continents (UN M49 codes) in every language.
+    fun continent(code: String) = java.util.Locale("", code).getDisplayCountry(context.resources.configuration.locales[0])
+    return when (this) {
+        FishRegion.NORTH_AMERICA -> context.getString(R.string.north_america)
+        FishRegion.EUROPE -> context.getString(R.string.europe)
+        FishRegion.AUSTRALIA -> context.getString(R.string.australia)
+        FishRegion.ASIA -> continent("142")
+        FishRegion.AFRICA -> continent("002")
+        FishRegion.SOUTH_AMERICA -> continent("005")
+    }
+}
 
 /** A fish's picture on a light tile: the painted side view, else the guide photo filling the tile. */
 @Composable
@@ -307,8 +312,8 @@ private fun FishDetail(species: Species, onBack: () -> Unit, onOpen: (Species) -
                 }
                 Section(stringResource(R.string.where_to_find_it), entry.where)
                 Section(stringResource(R.string.when_to_fish), entry.`when`)
-                Bullets(stringResource(R.string.baits), entry.baits)
-                Bullets(stringResource(R.string.lures_and_flies), entry.lures)
+                if (entry.baits.isNotEmpty()) Bullets(stringResource(R.string.baits), entry.baits)
+                if (entry.lures.isNotEmpty()) Bullets(stringResource(R.string.lures_and_flies), entry.lures)
                 Section(stringResource(R.string.how_to_catch_it), entry.tactics)
                 BiteCard {
                     Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {

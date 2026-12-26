@@ -1,0 +1,28 @@
+{
+  "id": "goldenMahseer",
+  "summary": "The tiger of Himalayan rivers and the most famous sport fish of India and Nepal.",
+  "identify": "Golden body with very large scales, thick lips, two pairs of barbels and orange fins.",
+  "lookAlikes": [],
+  "where": "Fast, clear rivers with rocks and deep pools in the Himalayan foothills.",
+  "when": "Before and after the monsoon, about March to May and September to November.",
+  "baits": [
+    "Dough ball",
+    "Small live fish"
+  ],
+  "lures": [
+    "Spoon",
+    "Spinner",
+    "Diving minnow",
+    "Streamer fly"
+  ],
+  "tactics": "Cast across the current above a pool and swing the lure. The first run downstream is long.",
+  "lengthCm": {
+    "typical": [
+      50,
+      90
+    ],
+    "max": 180
+  },
+  "eating": "Do not keep: the species is endangered.",
+  "care": "Endangered. Catch and release only, with single barbless hooks and a permit where required."
+}

@@ -1,0 +1,36 @@
+{
+  "id": "skipjackTuna",
+  "summary": "A small, tireless tuna that feeds in large schools under birds.",
+  "identify": "Dark blue back, silver belly with four to six long dark stripes and no scales on most of the body.",
+  "lookAlikes": [
+    {
+      "id": "yellowfinTuna",
+      "tell": "Yellowfin tuna has yellow fins and no stripes on the belly."
+    },
+    {
+      "id": "atlanticBonito",
+      "tell": "Atlantic bonito has slanting stripes on the back, not on the belly."
+    }
+  ],
+  "where": "Open sea and offshore banks, sometimes close to deep coasts.",
+  "when": "Warm months in temperate seas, all year in the tropics.",
+  "baits": [
+    "Live anchovy",
+    "Fish strip"
+  ],
+  "lures": [
+    "Small metal jig",
+    "Feather",
+    "Trolling spoon"
+  ],
+  "tactics": "Look for birds, stop short of the school and cast small metal lures through its edge.",
+  "lengthCm": {
+    "typical": [
+      40,
+      65
+    ],
+    "max": 110
+  },
+  "eating": "Dark, strong meat, eaten seared, dried or canned.",
+  "care": "Bleed and ice at once: warm tuna can cause poisoning."
+}

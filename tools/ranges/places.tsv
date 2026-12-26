@@ -40,7 +40,6 @@ San Diego	32.6	-117.3	s		atlanticCod,atlanticSalmon,redDrum	yes
 Halifax	44.5	-63.5	s	atlanticMackerel,atlanticCod	snook,tarpon	yes
 Cairns	-16.9	145.9	s	barramundi	atlanticSalmon,kingGeorgeWhiting	yes
 Adelaide	-34.9	138.3	s	kingGeorgeWhiting,australasianSnapper	barramundi,duskyFlathead	yes
-Dubai	25.3	55.2	s		atlanticCod,atlanticSalmon,seaTrout	yes
 Cape Town	-34.0	18.3	s		atlanticCod,atlanticSalmon,stripedBass	yes
 Rio	-23.0	-43.2	s	bluefish	atlanticCod,atlanticSalmon	yes
 London	51.5	-0.5	f	northernPike,europeanPerch,roach,commonCarp	arcticChar,walleye,muskellunge
@@ -98,3 +97,77 @@ Hawkesbury	-33.5	150.8	f	australianBass	barramundi
 Cape May	38.9	-74.7	s	blackSeaBass,summerFlounder	snook	yes
 Pensacola	30.2	-87.2	s	redSnapper,kingMackerel	atlanticCod	yes
 Hawaii	21.3	-158.0	s	yellowfinTuna,mahiMahi	atlanticCod	yes
+Tokyo Bay	35.3	139.7	s	japaneseSeabass,japaneseHorseMackerel,blackSeabream,redSeabream,oliveFlounder	atlanticCod,bonefish	yes
+Busan	35.0	129.1	s	japaneseSeabass,redSeabream,japaneseSpanishMackerel	atlanticCod	yes
+Shanghai sea	30.8	122.4	s	japaneseSeabass,largeheadHairtail	atlanticCod,giantTrevally	yes
+Hong Kong	22.2	114.3	s	blackSeabream,mangroveJack,orangeSpottedGrouper	atlanticCod	yes
+Vladivostok	43.0	131.9	s	pacificCod,chumSalmon	atlanticCod,giantTrevally	yes
+Manila	14.4	120.7	s	giantTrevally,narrowBarredMackerel	atlanticCod	yes
+Singapore	1.2	103.9	s	barramundi,mangroveJack,orangeSpottedGrouper	atlanticCod	yes
+Bali	-8.8	115.1	s	giantTrevally,narrowBarredMackerel,wahoo	atlanticCod	yes
+Phuket	7.8	98.2	s	giantTrevally,narrowBarredMackerel,talangQueenfish,sailfish	atlanticCod	yes
+Mumbai	18.9	72.7	s	cobia,narrowBarredMackerel,barramundi	atlanticCod,bonefish	yes
+Chennai	13.1	80.4	s	cobia,narrowBarredMackerel,barramundi	atlanticCod	yes
+Dubai	25.3	55.2	s	orangeSpottedGrouper,narrowBarredMackerel,cobia,talangQueenfish	atlanticCod,barramundi	yes
+Jeddah	21.5	39.0	s	giantTrevally,narrowBarredMackerel,greatBarracuda	atlanticCod	yes
+Mombasa	-4.1	39.8	s	giantTrevally,sailfish,wahoo,yellowfinTuna	atlanticCod	yes
+Durban	-29.9	31.2	s	bluefish,leerfish,mulloway,giantTrevally	atlanticCod	yes
+Cape Town	-34.0	18.3	s	galjoen,leerfish,yellowtailKingfish	atlanticCod,giantTrevally	yes
+Lagos	6.3	3.4	s	crevalleJack,greatBarracuda,tarpon	atlanticCod,giantTrevally	yes
+Dakar	14.7	-17.6	s	sailfish,bluefish,leerfish	atlanticCod	yes
+Casablanca	33.6	-7.8	s	europeanSeaBass,meagre,whiteSeabream	atlanticCod	yes
+Mar del Plata	-38.1	-57.4	s	whitemouthCroaker,bluefish	atlanticCod,giantTrevally	yes
+Rio coast	-23.1	-43.2	s	bluefish,snook,whitemouthCroaker	atlanticCod,giantTrevally	yes
+Valparaiso	-33.0	-71.8	s	corvinaDrum,fineFlounder	atlanticCod,giantTrevally	yes
+Lima	-12.1	-77.2	s	corvinaDrum,fineFlounder	atlanticCod	yes
+Panama	8.8	-79.5	s	roosterfish	atlanticCod,permit,giantTrevally	yes
+Cabo	22.8	-109.9	s	roosterfish,mahiMahi,wahoo	atlanticCod,crevalleJack	yes
+Belize	17.3	-87.8	s	bonefish,permit,tarpon,snook	giantTrevally	yes
+Fiji	-18.2	178.4	s	giantTrevally,wahoo,mahiMahi	atlanticCod	yes
+Perth	-32.0	115.6	s	bluefish,mulloway,australasianSnapper	galjoen	yes
+Cairns reef	-16.6	146.0	s	coralTrout,giantTrevally,mangroveJack,narrowBarredMackerel	kelpBass	yes
+Darwin	-12.4	130.7	s	barramundi,mangroveJack,talangQueenfish	silverTrevally	yes
+Christchurch	-43.6	172.9	s	australianSalmon	giantTrevally	yes
+Melbourne	-38.0	144.8	s	australianSalmon,blackBream,kingGeorgeWhiting	giantTrevally	yes
+Kodiak	57.7	-152.2	s	pacificHalibut,pacificCod,sockeyeSalmon,pinkSalmon,lingcod	atlanticHalibut,haddock	yes
+Seattle world	47.6	-122.4	s	lingcod,chumSalmon,pinkSalmon	atlanticHalibut	yes
+Los Angeles	33.8	-118.4	s	californiaHalibut,kelpBass	atlanticHalibut	yes
+Aberdeen	57.1	-1.9	s	haddock,ling,commonDab,atlanticCod	giantTrevally	yes
+Tromso	69.7	18.6	s	atlanticHalibut,haddock,atlanticCod	pacificHalibut	yes
+Dutch coast	52.4	4.4	s	turbot,commonDab,horseMackerel	roosterfish	yes
+Marseille	43.2	5.3	s	commonDentex,whiteSeabream,greaterAmberjack,redMullet	atlanticCod	yes
+Alexandria	31.3	29.9	s	whiteSeabream,flatheadGreyMullet,meagre	atlanticCod	yes
+Varna world	43.2	28.2	s	turbot,mediterraneanHorseMackerel,goldenGreyMullet,redMullet,roundGoby,ponticShad,atlanticBonito	giantTrevally,haddock,ling	none
+Istanbul world	40.9	28.9	s	atlanticBonito,mediterraneanHorseMackerel,turbot	haddock	none
+Baku	40.3	50.0	s	roundGoby	atlanticCod,turbot	none
+Yalta	44.4	34.2	s	mediterraneanHorseMackerel,redMullet,roundGoby	haddock	none
+Lake Biwa	35.3	136.1	f	ayu,largemouthBass,amurCatfish	arapaima
+Nagano	36.2	137.8	f	whiteSpottedChar,masuSalmon,ayu	arapaima
+Seoul	37.5	127.2	f	northernSnakehead,mandarinFish,amurCatfish	arapaima
+Beijing	40.4	116.8	f	commonCarp,grassCarp,northernSnakehead	arapaima
+Wuhan	30.5	114.3	f	grassCarp,mandarinFish,northernSnakehead	nilePerch
+Bangkok	14.0	100.5	f	stripedSnakehead,giantSnakehead,barramundi	nilePerch
+Kuala Lumpur	3.2	101.7	f	giantSnakehead,stripedSnakehead	nilePerch
+Delhi	28.6	77.2	f	rohu,catla	nilePerch,brownTrout
+Kolkata	22.6	88.4	f	rohu,catla,stripedSnakehead	goldenMahseer,nilePerch
+Rishikesh	30.1	78.3	f	goldenMahseer	giantSnakehead
+Khabarovsk	48.5	135.0	f	amurPike,taimen,lenok,amurCatfish	nileTilapia
+Mongolia	49.5	100.2	f	taimen,lenok	nileTilapia
+Baikal	52.0	105.5	f	europeanPerch,northernPike,lenok	amurPike
+Almaty	43.9	77.1	f	commonCarp,zander	arapaima
+Tehran	35.8	51.5	f	rainbowTrout,commonCarp	arapaima
+Cairo	30.0	31.2	f	nileTilapia,sharptoothCatfish,nilePerch	arapaima
+Lake Victoria	-0.5	32.9	f	nilePerch,nileTilapia	africanTigerfish
+Kariba	-16.8	28.2	f	africanTigerfish,sharptoothCatfish	nilePerch
+Vaal	-26.9	28.1	f	smallmouthYellowfish,commonCarp,sharptoothCatfish	nilePerch
+Lagos rivers	6.9	3.6	f	sharptoothCatfish	africanTigerfish,arapaima
+Manaus	-3.1	-60.0	f	peacockBass,tambaqui,arapaima,redBelliedPiranha	pacu,goldenDorado
+Pantanal	-17.8	-57.4	f	goldenDorado,pacu,spottedSorubim,redBelliedPiranha	tambaqui,arapaima
+Buenos Aires	-34.3	-58.5	f	pejerrey,goldenDorado,trahira,commonCarp	arapaima
+Miami canals	25.8	-80.4	f	largemouthBass,peacockBass	arapaima
+Danube Ruse	43.8	26.0	f	gibelCarp,zander,welsCatfish	northernSnakehead
+Toyama Bay	36.9	137.2	s	japaneseAmberjack,japaneseHorseMackerel	atlanticCod	yes
+Maldives	4.2	73.5	s	skipjackTuna,yellowfinTuna,wahoo,giantTrevally	atlanticCod	yes
+Sydney jetties	-33.9	151.3	s	silverTrevally,mulloway,australianSalmon	japaneseAmberjack	yes
+Kruger	-24.0	31.6	f	mozambiqueTilapia,africanTigerfish,sharptoothCatfish	nilePerch
+Colon	9.5	-79.9	s	crevalleJack,snook	giantTrevally	yes

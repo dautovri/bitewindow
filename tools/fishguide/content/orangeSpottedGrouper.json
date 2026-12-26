@@ -1,0 +1,28 @@
+{
+  "id": "orangeSpottedGrouper",
+  "summary": "A strong ambush hunter of warm estuaries and reefs from the Gulf to Taiwan.",
+  "identify": "Thick tan body covered in small orange-brown spots, with five faint slanting dark bars and a rounded tail.",
+  "lookAlikes": [],
+  "where": "Mangrove creeks, rocky reefs, wrecks and harbour walls.",
+  "when": "All year in warm water, best on moving tides.",
+  "baits": [
+    "Live prawn",
+    "Live mullet",
+    "Squid"
+  ],
+  "lures": [
+    "Soft shad",
+    "Deep-diving minnow",
+    "Slow jig"
+  ],
+  "tactics": "Use strong tackle and keep the fish off the bottom in the first seconds, before it reaches its hole.",
+  "lengthCm": {
+    "typical": [
+      40,
+      80
+    ],
+    "max": 120
+  },
+  "eating": "Firm white meat, highly valued.",
+  "care": "Stocks are under pressure. Release breeding fish, and vent or weight fish brought up from depth."
+}

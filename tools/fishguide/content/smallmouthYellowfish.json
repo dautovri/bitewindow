@@ -1,0 +1,28 @@
+{
+  "id": "smallmouthYellowfish",
+  "summary": "The classic river fish of the Vaal and Orange, strong for its size.",
+  "identify": "Olive-gold slim body, a small underslung mouth and two pairs of barbels.",
+  "lookAlikes": [],
+  "where": "Fast rapids and runs over stones.",
+  "when": "September to April.",
+  "baits": [
+    "Worm",
+    "Corn",
+    "Crab",
+    "Dough"
+  ],
+  "lures": [
+    "Weighted nymph",
+    "Small spinner"
+  ],
+  "tactics": "Drift nymphs on a short line through rapids and lift at every pause.",
+  "lengthCm": {
+    "typical": [
+      30,
+      45
+    ],
+    "max": 70
+  },
+  "eating": "Mostly released.",
+  "care": "Protected by size and bag limits. Many clubs ask for full release."
+}

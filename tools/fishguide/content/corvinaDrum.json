@@ -1,0 +1,28 @@
+{
+  "id": "corvinaDrum",
+  "summary": "The corvina of Chile and Peru, a strong beach fish taken at night and in foaming water.",
+  "identify": "Silver body with a grey-blue back, a slightly arched profile and a square tail.",
+  "lookAlikes": [],
+  "where": "Surf beaches, rocky points and river mouths.",
+  "when": "Spring and summer. Dusk and night with moderate swell.",
+  "baits": [
+    "Mole crab",
+    "Razor clam",
+    "Fish strip"
+  ],
+  "lures": [
+    "Minnow plug",
+    "Metal jig",
+    "Soft shad"
+  ],
+  "tactics": "Fish a long cast into the trough behind the first wave and keep the line tight.",
+  "lengthCm": {
+    "typical": [
+      40,
+      65
+    ],
+    "max": 120
+  },
+  "eating": "Excellent white meat, popular for ceviche.",
+  "care": "Stocks have been fished hard. Follow size limits."
+}

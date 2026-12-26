@@ -1,70 +1,158 @@
-# id	scientific	english	habitat(fresh|salt|both)	regions(na,eu,au: n=native i=introduced)	optimum	sigmaLow	criticalMax	family-flags
-largemouthBass	Micropterus salmoides	Largemouth bass	fresh	na:n,eu:i	27	8	36	
+# id	scientific	english	habitat(fresh|salt|both)	regions(na,eu,au,as,af,sa: n=native i=introduced)	optimum	sigmaLow	criticalMax	family-flags
+largemouthBass	Micropterus salmoides	Largemouth bass	fresh	na:n,eu:i,as:i,af:i,sa:i	27	8	36	
 walleye	Sander vitreus	Walleye	fresh	na:n	22	7	31	
-northernPike	Esox lucius	Northern pike	fresh	na:n,eu:n	20	7	29	
-rainbowTrout	Oncorhynchus mykiss	Rainbow trout	fresh	na:n,eu:i,au:i	16	6	25	cold
-crucianCarp	Carassius carassius	Crucian carp	fresh	eu:n	24	6	34	cyprinid
-commonCarp	Cyprinus carpio	Common carp	fresh	na:i,eu:n,au:i	26	6	35	cyprinid
-europeanPerch	Perca fluviatilis	Perch	fresh	eu:n,au:i	19	7	28	
-commonBream	Abramis brama	Bream	fresh	eu:n	21	6	30	cyprinid
-europeanSeaBass	Dicentrarchus labrax	Sea bass	salt	eu:n	18	6	28	
+northernPike	Esox lucius	Northern pike	fresh	na:n,eu:n,as:n	20	7	29	
+rainbowTrout	Oncorhynchus mykiss	Rainbow trout	fresh	na:n,eu:i,au:i,as:i,af:i,sa:i	16	6	25	cold
+crucianCarp	Carassius carassius	Crucian carp	fresh	eu:n,as:n	24	6	34	cyprinid
+commonCarp	Cyprinus carpio	Common carp	fresh	na:i,eu:n,au:i,as:n,af:i,sa:i	26	6	35	cyprinid
+europeanPerch	Perca fluviatilis	Perch	fresh	eu:n,au:i,as:n,af:i	19	7	28	
+commonBream	Abramis brama	Bream	fresh	eu:n,as:n	21	6	30	cyprinid
+europeanSeaBass	Dicentrarchus labrax	Sea bass	salt	eu:n,af:n	18	6	28	
 atlanticCod	Gadus morhua	Cod	salt	na:n,eu:n	10	5	18	
-atlanticMackerel	Scomber scombrus	Mackerel	salt	na:n,eu:n	14	5	22	
+atlanticMackerel	Scomber scombrus	Mackerel	salt	na:n,eu:n,af:n	14	5	22	
 seaTrout	Salmo trutta	Sea trout	salt	eu:n	13	6	22	
 flounder	Platichthys flesus	Flounder	salt	eu:n	15	6	25	
 stripedBass	Morone saxatilis	Striped bass	salt	na:n	18	6	27	
 redDrum	Sciaenops ocellatus	Red drum	salt	na:n	24	7	33	
-smallmouthBass	Micropterus dolomieu	Smallmouth bass	fresh	na:n	24	7	33	
+smallmouthBass	Micropterus dolomieu	Smallmouth bass	fresh	na:n,as:i,af:i	24	7	33	
 muskellunge	Esox masquinongy	Muskellunge	fresh	na:n	24	7	33	
 yellowPerch	Perca flavescens	Yellow perch	fresh	na:n	22	7	31	
-bluegill	Lepomis macrochirus	Bluegill	fresh	na:n	28	8	36	
+bluegill	Lepomis macrochirus	Bluegill	fresh	na:n,as:i,af:i	28	8	36	
 blackCrappie	Pomoxis nigromaculatus	Black crappie	fresh	na:n	23	7	32	
-channelCatfish	Ictalurus punctatus	Channel catfish	fresh	na:n	28	8	36	
+channelCatfish	Ictalurus punctatus	Channel catfish	fresh	na:n,as:i,sa:i	28	8	36	
 blueCatfish	Ictalurus furcatus	Blue catfish	fresh	na:n	27	8	36	
 flatheadCatfish	Pylodictis olivaris	Flathead catfish	fresh	na:n	28	8	37	
-brownTrout	Salmo trutta	Brown trout	fresh	na:i,eu:n,au:i	15	6	24	cold
-brookTrout	Salvelinus fontinalis	Brook trout	fresh	na:n,eu:i	14	6	23	cold
+brownTrout	Salmo trutta	Brown trout	fresh	na:i,eu:n,au:i,as:i,af:i,sa:i	15	6	24	cold
+brookTrout	Salvelinus fontinalis	Brook trout	fresh	na:n,eu:i,sa:i,as:i	14	6	23	cold
 lakeTrout	Salvelinus namaycush	Lake trout	fresh	na:n	11	5	20	cold
-chinookSalmon	Oncorhynchus tshawytscha	Chinook salmon	both	na:n	13	5	23	cold
-cohoSalmon	Oncorhynchus kisutch	Coho salmon	both	na:n	13	5	23	cold
+chinookSalmon	Oncorhynchus tshawytscha	Chinook salmon	both	na:n,as:n,sa:i	13	5	23	cold
+cohoSalmon	Oncorhynchus kisutch	Coho salmon	both	na:n,as:n,sa:i	13	5	23	cold
 whiteBass	Morone chrysops	White bass	fresh	na:n	24	7	33	
-zander	Sander lucioperca	Zander	fresh	eu:n	23	7	32	
-tench	Tinca tinca	Tench	fresh	eu:n,au:i	24	7	33	cyprinid
-roach	Rutilus rutilus	Roach	fresh	eu:n	20	7	30	cyprinid
-rudd	Scardinius erythrophthalmus	Rudd	fresh	eu:n	22	7	31	cyprinid
+zander	Sander lucioperca	Zander	fresh	eu:n,as:n	23	7	32	
+tench	Tinca tinca	Tench	fresh	eu:n,au:i,as:n	24	7	33	cyprinid
+roach	Rutilus rutilus	Roach	fresh	eu:n,as:n	20	7	30	cyprinid
+rudd	Scardinius erythrophthalmus	Rudd	fresh	eu:n,as:n	22	7	31	cyprinid
 chub	Squalius cephalus	Chub	fresh	eu:n	20	7	30	cyprinid
 barbel	Barbus barbus	Barbel	fresh	eu:n	19	7	28	cyprinid
-ide	Leuciscus idus	Ide	fresh	eu:n	20	7	29	cyprinid
-asp	Leuciscus aspius	Asp	fresh	eu:n	20	7	29	cyprinid
-welsCatfish	Silurus glanis	Wels catfish	fresh	eu:n	25	8	34	
+ide	Leuciscus idus	Ide	fresh	eu:n,as:n	20	7	29	cyprinid
+asp	Leuciscus aspius	Asp	fresh	eu:n,as:n	20	7	29	cyprinid
+welsCatfish	Silurus glanis	Wels catfish	fresh	eu:n,as:n	25	8	34	
 grayling	Thymallus thymallus	Grayling	fresh	eu:n	14	5	22	cold
 atlanticSalmon	Salmo salar	Atlantic salmon	both	na:n,eu:n	14	5	23	cold
-arcticChar	Salvelinus alpinus	Arctic char	fresh	na:n,eu:n	11	5	20	cold
-burbot	Lota lota	Burbot	fresh	na:n,eu:n	10	5	20	cold
+arcticChar	Salvelinus alpinus	Arctic char	fresh	na:n,eu:n,as:n	11	5	20	cold
+burbot	Lota lota	Burbot	fresh	na:n,eu:n,as:n	10	5	20	cold
 murrayCod	Maccullochella peelii	Murray cod	fresh	au:n	24	7	33	
 goldenPerch	Macquaria ambigua	Golden perch	fresh	au:n	25	7	35	
 australianBass	Percalates novemaculeata	Australian bass	fresh	au:n	23	7	32	
-barramundi	Lates calcarifer	Barramundi	both	au:n	29	7	38	
+barramundi	Lates calcarifer	Barramundi	both	au:n,as:n	29	7	38	
 pollack	Pollachius pollachius	Pollack	salt	eu:n	12	5	20	
 saithe	Pollachius virens	Saithe	salt	na:n,eu:n	9	5	18	
 plaice	Pleuronectes platessa	Plaice	salt	eu:n	12	5	21	
-giltheadBream	Sparus aurata	Gilthead bream	salt	eu:n	22	6	31	
-garfish	Belone belone	Garfish	salt	eu:n	17	5	25	
+giltheadBream	Sparus aurata	Gilthead bream	salt	eu:n,af:n	22	6	31	
+garfish	Belone belone	Garfish	salt	eu:n,af:n	17	5	25	
 ballanWrasse	Labrus bergylta	Ballan wrasse	salt	eu:n	15	5	23	
 whiting	Merlangius merlangus	Whiting	salt	eu:n	11	5	19	
 spottedSeatrout	Cynoscion nebulosus	Spotted seatrout	salt	na:n	24	7	33	
-snook	Centropomus undecimalis	Snook	salt	na:n	26	6	34	
-tarpon	Megalops atlanticus	Tarpon	salt	na:n	28	6	36	
-bluefish	Pomatomus saltatrix	Bluefish	salt	na:n,eu:n,au:n	21	6	29	
+snook	Centropomus undecimalis	Snook	salt	na:n,sa:n	26	6	34	
+tarpon	Megalops atlanticus	Tarpon	salt	na:n,sa:n,af:n	28	6	36	
+bluefish	Pomatomus saltatrix	Bluefish	salt	na:n,eu:n,au:n,af:n,sa:n,as:n	21	6	29	
 summerFlounder	Paralichthys dentatus	Summer flounder	salt	na:n	20	6	28	
 blackSeaBass	Centropristis striata	Black sea bass	salt	na:n	19	6	27	
-sheepshead	Archosargus probatocephalus	Sheepshead	salt	na:n	23	7	32	
+sheepshead	Archosargus probatocephalus	Sheepshead	salt	na:n,sa:n	23	7	32	
 redSnapper	Lutjanus campechanus	Red snapper	salt	na:n	24	6	31	
-kingMackerel	Scomberomorus cavalla	King mackerel	salt	na:n	26	5	32	
-mahiMahi	Coryphaena hippurus	Mahi-mahi	salt	na:n,eu:n,au:n	26	5	32	
-yellowfinTuna	Thunnus albacares	Yellowfin tuna	salt	na:n,au:n	25	5	31	
+kingMackerel	Scomberomorus cavalla	King mackerel	salt	na:n,sa:n	26	5	32	
+mahiMahi	Coryphaena hippurus	Mahi-mahi	salt	na:n,eu:n,au:n,as:n,af:n,sa:n	26	5	32	
+yellowfinTuna	Thunnus albacares	Yellowfin tuna	salt	na:n,au:n,as:n,af:n,sa:n	25	5	31	
 australasianSnapper	Chrysophrys auratus	Snapper	salt	au:n	19	6	27	
 duskyFlathead	Platycephalus fuscus	Dusky flathead	salt	au:n	22	6	30	
 yellowfinBream	Acanthopagrus australis	Yellowfin bream	salt	au:n	22	7	31	
 kingGeorgeWhiting	Sillaginodes punctatus	King George whiting	salt	au:n	18	5	26	
-yellowtailKingfish	Seriola lalandi	Yellowtail kingfish	salt	na:n,au:n	21	5	28	
+yellowtailKingfish	Seriola lalandi	Yellowtail kingfish	salt	na:n,au:n,as:n,af:n,sa:n	21	5	28	
+japaneseSeabass	Lateolabrax japonicus	Japanese sea bass	salt	as:n,au:i	18	6	28	
+redSeabream	Pagrus major	Red seabream	salt	as:n	19	6	28	
+blackSeabream	Acanthopagrus schlegelii	Black seabream	salt	as:n	20	6	30	
+largeheadHairtail	Trichiurus lepturus	Largehead hairtail	salt	as:n,na:n,eu:n,af:n,sa:n,au:n	21	6	29	
+japaneseHorseMackerel	Trachurus japonicus	Japanese horse mackerel	salt	as:n	19	6	27	
+japaneseAmberjack	Seriola quinqueradiata	Japanese amberjack	salt	as:n	20	5	28	
+japaneseSpanishMackerel	Scomberomorus niphonius	Japanese Spanish mackerel	salt	as:n	18	5	26	
+oliveFlounder	Paralichthys olivaceus	Olive flounder	salt	as:n	18	6	27	
+orangeSpottedGrouper	Epinephelus coioides	Orange-spotted grouper	salt	as:n,au:n,af:n	27	6	34	
+mangroveJack	Lutjanus argentimaculatus	Mangrove jack	salt	as:n,au:n,af:n	28	6	35	
+narrowBarredMackerel	Scomberomorus commerson	Narrow-barred Spanish mackerel	salt	as:n,au:n,af:n,eu:i	27	5	32	
+cobia	Rachycentron canadum	Cobia	salt	na:n,as:n,au:n,af:n,sa:n	26	6	32	
+giantTrevally	Caranx ignobilis	Giant trevally	salt	as:n,au:n,af:n,na:n	27	6	33	
+talangQueenfish	Scomberoides commersonnianus	Talang queenfish	salt	as:n,au:n,af:n	28	6	34	
+sailfish	Istiophorus platypterus	Sailfish	salt	na:n,as:n,af:n,sa:n,au:n,eu:n	27	5	32	
+wahoo	Acanthocybium solandri	Wahoo	salt	na:n,as:n,af:n,sa:n,au:n	26	5	31	
+skipjackTuna	Katsuwonus pelamis	Skipjack tuna	salt	na:n,as:n,af:n,sa:n,au:n,eu:n	25	5	31	
+greaterAmberjack	Seriola dumerili	Greater amberjack	salt	na:n,eu:n,as:n,af:n,sa:n,au:n	23	6	30	
+bonefish	Albula vulpes	Bonefish	salt	na:n,sa:n	27	6	34	
+permit	Trachinotus falcatus	Permit	salt	na:n,sa:n	27	6	34	
+greatBarracuda	Sphyraena barracuda	Great barracuda	salt	na:n,as:n,af:n,sa:n,au:n	27	6	34	
+roosterfish	Nematistius pectoralis	Roosterfish	salt	na:n,sa:n	26	5	32	
+coralTrout	Plectropomus leopardus	Coral trout	salt	au:n,as:n	26	5	31	
+mulloway	Argyrosomus japonicus	Mulloway	salt	au:n,af:n,as:n	20	6	28	
+australianSalmon	Arripis trutta	Australian salmon	salt	au:n	17	5	25	
+silverTrevally	Pseudocaranx georgianus	Silver trevally	salt	au:n	18	5	26	
+blackBream	Acanthopagrus butcheri	Black bream	salt	au:n	20	6	30	
+grassCarp	Ctenopharyngodon idella	Grass carp	fresh	as:n,na:i,eu:i	25	6	35	cyprinid
+stripedSnakehead	Channa striata	Striped snakehead	fresh	as:n	28	7	38	
+northernSnakehead	Channa argus	Northern snakehead	fresh	as:n,na:i	24	8	34	
+giantSnakehead	Channa micropeltes	Giant snakehead	fresh	as:n	29	6	37	
+goldenMahseer	Tor putitora	Golden mahseer	fresh	as:n	21	6	29	cyprinid
+rohu	Labeo rohita	Rohu	fresh	as:n	28	6	37	cyprinid
+catla	Labeo catla	Catla	fresh	as:n	28	6	36	cyprinid
+mandarinFish	Siniperca chuatsi	Mandarin fish	fresh	as:n	24	7	33	
+taimen	Hucho taimen	Taimen	fresh	as:n	14	6	22	cold
+amurPike	Esox reichertii	Amur pike	fresh	as:n	19	7	28	
+lenok	Brachymystax lenok	Lenok	fresh	as:n	14	5	22	cold
+ayu	Plecoglossus altivelis	Ayu	fresh	as:n	20	5	27	cold
+whiteSpottedChar	Salvelinus leucomaenis	White-spotted char	fresh	as:n	12	5	20	cold
+masuSalmon	Oncorhynchus masou	Masu salmon	both	as:n	13	5	21	cold
+gibelCarp	Carassius gibelio	Gibel carp	fresh	as:n,eu:i	23	7	35	cyprinid
+amurCatfish	Silurus asotus	Amur catfish	fresh	as:n	24	7	33	
+crevalleJack	Caranx hippos	Crevalle jack	salt	na:n,sa:n,af:n	27	7	34	
+leerfish	Lichia amia	Leerfish	salt	eu:n,af:n	21	6	28	
+galjoen	Dichistius capensis	Galjoen	salt	af:n	16	5	22	
+whitemouthCroaker	Micropogonias furnieri	Whitemouth croaker	salt	sa:n,na:n	21	7	29	
+fineFlounder	Paralichthys adspersus	Fine flounder	salt	sa:n	17	5	24	
+corvinaDrum	Cilus gilberti	Corvina	salt	sa:n	16	5	23	
+turbot	Scophthalmus maximus	Turbot	salt	eu:n	15	6	23	
+horseMackerel	Trachurus trachurus	Horse mackerel	salt	eu:n,af:n	16	6	25	
+mediterraneanHorseMackerel	Trachurus mediterraneus	Mediterranean horse mackerel	salt	eu:n,af:n	20	6	28	
+redMullet	Mullus barbatus	Red mullet	salt	eu:n,af:n	18	6	26	
+goldenGreyMullet	Chelon auratus	Golden grey mullet	salt	eu:n,af:n	21	7	30	
+flatheadGreyMullet	Mugil cephalus	Flathead grey mullet	salt	eu:n,na:n,sa:n,af:n,as:n,au:n	24	8	33	
+roundGoby	Neogobius melanostomus	Round goby	both	eu:n,na:i	19	8	31	
+ponticShad	Alosa immaculata	Pontic shad	both	eu:n	15	5	23	
+atlanticBonito	Sarda sarda	Atlantic bonito	salt	eu:n,na:n,af:n,sa:n	20	5	27	
+commonDentex	Dentex dentex	Common dentex	salt	eu:n,af:n	20	6	28	
+whiteSeabream	Diplodus sargus	White seabream	salt	eu:n,af:n	19	6	28	
+meagre	Argyrosomus regius	Meagre	salt	eu:n,af:n	20	6	28	
+haddock	Melanogrammus aeglefinus	Haddock	salt	eu:n,na:n	8	5	16	
+ling	Molva molva	Ling	salt	eu:n,na:n	9	5	15	
+atlanticHalibut	Hippoglossus hippoglossus	Atlantic halibut	salt	eu:n,na:n	7	4	14	
+commonDab	Limanda limanda	Common dab	salt	eu:n	10	6	20	
+pacificHalibut	Hippoglossus stenolepis	Pacific halibut	salt	na:n,as:n	7	4	14	
+lingcod	Ophiodon elongatus	Lingcod	salt	na:n	11	5	18	
+pinkSalmon	Oncorhynchus gorbuscha	Pink salmon	both	na:n,as:n,eu:i	12	5	20	cold
+sockeyeSalmon	Oncorhynchus nerka	Sockeye salmon	both	na:n,as:n	12	5	20	cold
+chumSalmon	Oncorhynchus keta	Chum salmon	both	na:n,as:n	11	5	19	cold
+californiaHalibut	Paralichthys californicus	California halibut	salt	na:n	17	5	24	
+kelpBass	Paralabrax clathratus	Kelp bass	salt	na:n	18	5	24	
+pacificCod	Gadus macrocephalus	Pacific cod	salt	na:n,as:n	7	5	15	
+nileTilapia	Oreochromis niloticus	Nile tilapia	fresh	af:n,as:i,sa:i,na:i	29	8	39	
+nilePerch	Lates niloticus	Nile perch	fresh	af:n	27	6	35	
+africanTigerfish	Hydrocynus vittatus	African tigerfish	fresh	af:n	27	6	35	
+sharptoothCatfish	Clarias gariepinus	Sharptooth catfish	fresh	af:n,as:i,sa:i	27	8	37	
+smallmouthYellowfish	Labeobarbus aeneus	Smallmouth yellowfish	fresh	af:n	22	7	31	cyprinid
+mozambiqueTilapia	Oreochromis mossambicus	Mozambique tilapia	fresh	af:n,as:i,sa:i,na:i,au:i	28	8	39	
+peacockBass	Cichla ocellaris	Peacock bass	fresh	sa:n,na:i	28	5	35	
+goldenDorado	Salminus brasiliensis	Golden dorado	fresh	sa:n	25	6	33	
+pacu	Piaractus mesopotamicus	Pacu	fresh	sa:n	27	6	36	
+redBelliedPiranha	Pygocentrus nattereri	Red-bellied piranha	fresh	sa:n	27	5	35	
+spottedSorubim	Pseudoplatystoma corruscans	Spotted sorubim	fresh	sa:n	26	6	34	
+tambaqui	Colossoma macropomum	Tambaqui	fresh	sa:n	28	5	37	
+trahira	Hoplias malabaricus	Trahira	fresh	sa:n,na:n	26	8	36	
+pejerrey	Odontesthes bonariensis	Pejerrey	fresh	sa:n,as:i	16	7	26	
+arapaima	Arapaima gigas	Arapaima	fresh	sa:n,as:i	29	4	36	

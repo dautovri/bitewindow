@@ -1,0 +1,33 @@
+{
+  "id": "amurPike",
+  "summary": "The spotted pike of the Amur basin.",
+  "identify": "Silver to pale green body covered with dark round spots, with a duck-like snout.",
+  "lookAlikes": [
+    {
+      "id": "northernPike",
+      "tell": "Northern pike has pale spots on a green body; Amur pike has dark spots on a pale one."
+    }
+  ],
+  "where": "Weedy bays, side arms and slow stretches of the Amur system.",
+  "when": "Spring after spawning and autumn.",
+  "baits": [
+    "Live fish",
+    "Dead fish"
+  ],
+  "lures": [
+    "Spoon",
+    "Spinner",
+    "Jerkbait",
+    "Soft shad"
+  ],
+  "tactics": "Cast along weed edges with a wire trace and vary the speed.",
+  "lengthCm": {
+    "typical": [
+      50,
+      75
+    ],
+    "max": 115
+  },
+  "eating": "Good white meat with forked bones.",
+  "care": "Closed in spring in Russia. Use long pliers."
+}

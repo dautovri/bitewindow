@@ -1,0 +1,32 @@
+{
+  "id": "masuSalmon",
+  "summary": "Yamame in the stream and sakuramasu from the sea: the cherry salmon of Japan.",
+  "identify": "River fish are silver with dark oval bars; sea fish are bright silver with few spots.",
+  "lookAlikes": [
+    {
+      "id": "cohoSalmon",
+      "tell": "Coho salmon has spots on the upper tail and white gums."
+    }
+  ],
+  "where": "Cool rivers and coasts of Japan, Korea and eastern Russia.",
+  "when": "Spring run from the sea around cherry blossom; stream fish until September.",
+  "baits": [
+    "Salmon egg",
+    "Worm"
+  ],
+  "lures": [
+    "Spoon",
+    "Sinking minnow",
+    "Wet fly"
+  ],
+  "tactics": "Swing a spoon slowly through deep runs for sea fish. Use small minnows upstream for yamame.",
+  "lengthCm": {
+    "typical": [
+      25,
+      50
+    ],
+    "max": 70
+  },
+  "eating": "Very fine pink meat.",
+  "care": "Closed seasons and river tickets apply in Japan."
+}

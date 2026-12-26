@@ -1,0 +1,27 @@
+{
+  "id": "talangQueenfish",
+  "summary": "A leaping, silver tropical fish that takes surface lures in shallow bays.",
+  "identify": "Flat, long silver body with five to eight dark blotches along the upper side and a large mouth.",
+  "lookAlikes": [],
+  "where": "Bays, estuary mouths, wharves and beaches.",
+  "when": "Warm months, with the first hours of the flood tide best.",
+  "baits": [
+    "Live sardine",
+    "Fish strip"
+  ],
+  "lures": [
+    "Popper",
+    "Metal slice",
+    "Surface pencil"
+  ],
+  "tactics": "Cast to surface chases and wind fast with pauses. Keep the line tight when the fish jumps.",
+  "lengthCm": {
+    "typical": [
+      50,
+      90
+    ],
+    "max": 120
+  },
+  "eating": "Fair eating when bled and fresh.",
+  "care": "The fin spines can sting. Handle with care."
+}

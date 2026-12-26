@@ -1,0 +1,28 @@
+{
+  "id": "australianSalmon",
+  "summary": "Kahawai in New Zealand: a hard-fighting surf fish that travels in large schools.",
+  "identify": "Slim green-grey back with dark spots, silver belly and a dark-edged forked tail. Not a true salmon.",
+  "lookAlikes": [],
+  "where": "Surf beaches, rocky headlands and river mouths.",
+  "when": "Autumn and winter along Australian beaches, summer at New Zealand river mouths.",
+  "baits": [
+    "Pilchard",
+    "Pipi",
+    "Squid"
+  ],
+  "lures": [
+    "Metal slice",
+    "Popper",
+    "Soft plastic"
+  ],
+  "tactics": "Cast metal lures past the school and wind at a steady pace. Keep pressure on when it jumps.",
+  "lengthCm": {
+    "typical": [
+      40,
+      65
+    ],
+    "max": 95
+  },
+  "eating": "Strong meat, good smoked. Bleed at once.",
+  "care": "Crush barbs for easy release when schools are thick."
+}

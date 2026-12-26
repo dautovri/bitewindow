@@ -1,0 +1,29 @@
+{
+  "id": "rohu",
+  "summary": "A main river carp of South Asia, loved by anglers and cooks in India and Bangladesh.",
+  "identify": "Silver-grey body with reddish scale centres, a small mouth with fringed lips and reddish fins.",
+  "lookAlikes": [
+    {
+      "id": "catla",
+      "tell": "Catla has a much larger head and an upturned mouth."
+    }
+  ],
+  "where": "Rivers, large ponds and reservoirs, feeding near the middle and bottom.",
+  "when": "Warm months. Early morning and evening.",
+  "baits": [
+    "Dough ball",
+    "Bread",
+    "Worm"
+  ],
+  "lures": [],
+  "tactics": "Feed scented dough on one spot and fish a light float or bottom rig. Bites are gentle.",
+  "lengthCm": {
+    "typical": [
+      40,
+      70
+    ],
+    "max": 150
+  },
+  "eating": "One of the most eaten fish of South Asia.",
+  "care": "Closed during the monsoon spawning season in many states."
+}
