@@ -45,8 +45,10 @@ sea 36,55,128,157	masuSalmon
 fresh 22,32,108,122.5	grassCarp,northernSnakehead
 fresh 32,50,108,129.6	grassCarp,northernSnakehead
 fresh 42,50,129,135	grassCarp,northernSnakehead
-fresh 22,32,108,122.5	mandarinFish
-fresh 32,40,108,129.6	mandarinFish
+fresh 22,25.6,108,119.9	mandarinFish
+fresh 25.6,32,108,122.5	mandarinFish
+fresh 32,34,108,123	mandarinFish
+fresh 34,40,108,129.1	mandarinFish
 fresh 40,52,108,131	mandarinFish
 fresh 20,53,105,141	amurCatfish
 fresh 35,55,110,141	gibelCarp
