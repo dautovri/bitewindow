@@ -171,3 +171,57 @@ Maldives	4.2	73.5	s	skipjackTuna,yellowfinTuna,wahoo,giantTrevally	atlanticCod	y
 Sydney jetties	-33.9	151.3	s	silverTrevally,mulloway,australianSalmon	japaneseAmberjack	yes
 Kruger	-24.0	31.6	f	mozambiqueTilapia,africanTigerfish,sharptoothCatfish	nilePerch
 Colon	9.5	-79.9	s	crevalleJack,snook	giantTrevally	yes
+Aberdeen warm	57.1	-2.0	s	haddock	sailfish,wahoo,skipjackTuna,greatBarracuda
+Dublin warm	53.3	-6.0	s	pollack	sailfish,wahoo,skipjackTuna,greatBarracuda
+Trondheim	63.7	9.0	s	saithe	sailfish,wahoo,skipjackTuna,greatBarracuda
+Qinghai Lake	36.8	100.2	f		largemouthBass,bluegill,channelCatfish,walleye
+Dunhuang	40.1	94.7	f		largemouthBass,flatheadCatfish,whiteBass
+Gobi	43.5	104.5	f		largemouthBass,yellowPerch,brownTrout
+Lhasa	29.7	91.1	f		rohu,catla,goldenMahseer,stripedSnakehead
+Shigatse	29.3	88.9	f		rohu,catla,goldenMahseer,stripedSnakehead
+Kailash	30.9	81.3	f		rohu,catla,goldenMahseer
+Titicaca	-15.8	-69.5	f	pejerrey	redBelliedPiranha,trahira
+Cusco	-13.5	-72.0	f		redBelliedPiranha,trahira,tambaqui
+La Paz	-16.5	-68.2	f		redBelliedPiranha,trahira,tambaqui
+Lima rivers	-12.0	-76.9	f		trahira
+Salina Cruz	16.1	-95.2	s	roosterfish	snook,tarpon,sheepshead,redSnapper,kingMackerel,bonefish,crevalleJack,permit,spottedSeatrout
+Puerto Escondido	15.8	-97.1	s	roosterfish	snook,tarpon,sheepshead,redSnapper,kingMackerel
+Colon roosterfish	9.5	-79.9	s		roosterfish
+Limon	10.1	-83.0	s	tarpon,snook	roosterfish
+Bocas del Toro	9.4	-82.2	s		roosterfish
+Bluefields	12.0	-83.6	s		roosterfish
+Coatzacoalcos	18.3	-94.4	s	snook,tarpon	roosterfish
+Halifax	44.5	-63.4	s	atlanticCod,haddock	pacificCod
+Nuuk	64.1	-51.8	s	atlanticCod	pacificCod
+Maldives barramundi	4.2	73.5	s		barramundi
+Cocos	-12.2	96.8	s		barramundi
+Kumamoto	32.8	130.8	f		mandarinFish
+Okinawa rivers	26.4	127.8	f		mandarinFish,northernSnakehead,grassCarp
+Okinawa	26.4	127.8	s	giantTrevally	japaneseSeabass
+Lahore	31.6	74.3	f	rohu	brownTrout
+Srinagar	34.1	74.8	f	brownTrout	rohu
+Adelaide	-35.0	138.3	s	kingGeorgeWhiting	yellowfinBream
+Tahiti	-17.5	-149.7	s	mahiMahi,yellowfinTuna	barramundi
+Marquesas	-9.0	-140.0	s	mahiMahi,wahoo	
+Galapagos	-0.7	-90.4	s	yellowfinTuna	permit
+Guayaquil	-2.6	-80.4	s	roosterfish,sailfish,yellowfinTuna	snook
+Buenaventura	3.8	-77.3	s	roosterfish,sailfish,yellowfinTuna	permit
+Agadir	30.4	-9.8	s	europeanSeaBass,meagre,leerfish,bluefish,whiteSeabream	atlanticCod
+Luanda	-8.8	13.1	s	sailfish,tarpon,crevalleJack,leerfish	giantTrevally
+Muscat	23.7	58.7	s	giantTrevally,yellowfinTuna,mahiMahi,sailfish	
+Jeddah offshore	21.5	39.0	s	sailfish,mahiMahi	
+Karachi	24.7	66.9	s	barramundi	
+Bermuda	32.3	-64.8	s	wahoo,bonefish,greatBarracuda	
+Recife	-8.1	-34.8	s	tarpon,kingMackerel	
+Kamchatka	54.0	158.5	f	sockeyeSalmon,chumSalmon,chinookSalmon,rainbowTrout	
+Astrakhan	46.3	48.0	f	northernPike	
+Yakutsk	62.0	129.7	f	northernPike,europeanPerch,burbot	
+Chengdu	30.7	104.1	f	grassCarp	
+Chongqing	29.6	106.6	f	grassCarp	
+Bangalore	13.0	77.6	f	rohu,catla,commonCarp	
+Iquitos	-3.7	-73.2	f	arapaima,peacockBass	
+Gatun Lake	9.2	-79.9	f	peacockBass	
+Bamako	12.6	-8.0	f	nileTilapia	
+Havana	22.9	-82.3	f	largemouthBass	
+Hawaii lakes	21.4	-157.9	f	largemouthBass	
+Marrakesh	31.6	-8.0	f	commonCarp,largemouthBass	
