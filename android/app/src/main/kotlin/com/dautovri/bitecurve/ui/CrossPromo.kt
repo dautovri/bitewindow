@@ -50,8 +50,8 @@ object SisterApp {
     const val PACKAGE = "com.ruslandautov.houby"
     private const val REFERRER = "utm_source%3Dbitecurve-app%26utm_medium%3Dxpromo"
 
-    /** The one-time card waits for this launch or later, never the first run. */
-    const val FIRST_OFFER_LAUNCH = 3
+    /** The one-time card waits for this launch or later, when BiteCurve is an app they use. */
+    const val FIRST_OFFER_LAUNCH = 20
 
     /** A good window: the bite alerts' "Strong bite" bar (their default), as on iOS. */
     const val GOOD_WINDOW_INDEX = 65.0
@@ -69,7 +69,7 @@ object SisterApp {
 
     /**
      * Whether a spot's forecast shows the one-time card: Houby is on Play, the day's best
-     * window reaches the strong-bite bar, from the third launch on, after the welcome screen,
+     * window reaches the strong-bite bar, from the 20th launch on, after the welcome screen,
      * and never again once it was tapped or dismissed (or the Settings card was tapped).
      */
     fun offersOnSpot(live: Boolean, windowIndex: Double?, launches: Int, didOnboard: Boolean, done: Boolean, anyWindow: Boolean = false): Boolean {

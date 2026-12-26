@@ -85,7 +85,7 @@ class Prefs(context: Context) : SharingSettings {
         get() = store.getBoolean("logProCardDismissed", false)
         set(value) = store.edit().putBoolean("logProCardDismissed", value).apply()
 
-    /** Times the app was opened (this phone only); the Houby card waits for the third. */
+    /** Times the app was opened (this phone only); the Houby card waits for the 20th. */
     val launchCount: Int get() = store.getInt("launchCount", 0)
 
     fun recordLaunch() = store.edit().putInt("launchCount", launchCount + 1).apply()

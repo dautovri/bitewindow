@@ -13,8 +13,8 @@ enum CrossPromo {
     static let launchCountKey = "launchCount"
     /// UserDefaults: the one-time card on a spot was dismissed or tapped; it never comes back.
     static let promoDoneKey = "houbyPromoDone"
-    /// The one-time card waits for the third launch, so a first run never sees it.
-    static let minimumLaunches = 3
+    /// The one-time card waits for the 20th launch, when BiteCurve is an app they use.
+    static let minimumLaunches = 20
 
     /// The App Store sheet for Houby, shown inside the app.
     static var overlayConfiguration: SKOverlay.Configuration {
@@ -25,7 +25,7 @@ enum CrossPromo {
     }
 
     /// Whether the one-time card belongs on a spot's forecast: a good window (the bite alerts'
-    /// default "Strong bite" bar) is on screen, the app was started at least three times, the
+    /// default "Strong bite" bar) is on screen, the app was started at least 20 times, the
     /// welcome screen is behind the angler, and the card was never dismissed or tapped.
     static func offersOnSpot(windowIndex: Double?, launches: Int, didOnboard: Bool, done: Bool) -> Bool {
         guard let windowIndex, !done, didOnboard else { return false }

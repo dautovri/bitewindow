@@ -329,18 +329,18 @@ final class StructureTests: XCTestCase {
 
     // MARK: Houby card
 
-    func testHoubyCardOnlyOnAGoodWindowFromTheThirdLaunch() {
-        // First and second runs never.
+    func testHoubyCardOnlyOnAGoodWindowFromTheTwentiethLaunch() {
+        // Not while the app is still new to them.
         XCTAssertFalse(CrossPromo.offersOnSpot(windowIndex: 80, launches: 1, didOnboard: true, done: false))
-        XCTAssertFalse(CrossPromo.offersOnSpot(windowIndex: 80, launches: 2, didOnboard: true, done: false))
-        XCTAssertTrue(CrossPromo.offersOnSpot(windowIndex: 80, launches: 3, didOnboard: true, done: false))
-        XCTAssertTrue(CrossPromo.offersOnSpot(windowIndex: BiteAlerts.defaultThreshold, launches: 9, didOnboard: true, done: false))
+        XCTAssertFalse(CrossPromo.offersOnSpot(windowIndex: 80, launches: 19, didOnboard: true, done: false))
+        XCTAssertTrue(CrossPromo.offersOnSpot(windowIndex: 80, launches: 20, didOnboard: true, done: false))
+        XCTAssertTrue(CrossPromo.offersOnSpot(windowIndex: BiteAlerts.defaultThreshold, launches: 40, didOnboard: true, done: false))
         // Only on a good window.
-        XCTAssertFalse(CrossPromo.offersOnSpot(windowIndex: 64, launches: 9, didOnboard: true, done: false))
-        XCTAssertFalse(CrossPromo.offersOnSpot(windowIndex: nil, launches: 9, didOnboard: true, done: false))
+        XCTAssertFalse(CrossPromo.offersOnSpot(windowIndex: 64, launches: 40, didOnboard: true, done: false))
+        XCTAssertFalse(CrossPromo.offersOnSpot(windowIndex: nil, launches: 40, didOnboard: true, done: false))
         // Never before the welcome screen is answered, never again once dismissed or tapped.
-        XCTAssertFalse(CrossPromo.offersOnSpot(windowIndex: 80, launches: 9, didOnboard: false, done: false))
-        XCTAssertFalse(CrossPromo.offersOnSpot(windowIndex: 80, launches: 9, didOnboard: true, done: true))
+        XCTAssertFalse(CrossPromo.offersOnSpot(windowIndex: 80, launches: 40, didOnboard: false, done: false))
+        XCTAssertFalse(CrossPromo.offersOnSpot(windowIndex: 80, launches: 40, didOnboard: true, done: true))
     }
 
     func testLaunchesAreCounted() throws {

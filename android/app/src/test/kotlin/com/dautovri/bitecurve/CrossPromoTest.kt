@@ -8,13 +8,13 @@ import org.junit.Test
 
 /** The counterpart of the iOS `CrossPromo.offersOnSpot` tests in StructureTests. */
 class CrossPromoTest {
-    private fun offers(live: Boolean = true, windowIndex: Double? = 80.0, launches: Int = 9, didOnboard: Boolean = true, done: Boolean = false, anyWindow: Boolean = false) =
+    private fun offers(live: Boolean = true, windowIndex: Double? = 80.0, launches: Int = 40, didOnboard: Boolean = true, done: Boolean = false, anyWindow: Boolean = false) =
         SisterApp.offersOnSpot(live, windowIndex, launches, didOnboard, done, anyWindow)
 
-    @Test fun waitsForTheThirdLaunch() {
+    @Test fun waitsForTheTwentiethLaunch() {
         assertFalse(offers(launches = 1))
-        assertFalse(offers(launches = 2))
-        assertTrue(offers(launches = 3))
+        assertFalse(offers(launches = 19))
+        assertTrue(offers(launches = 20))
     }
 
     @Test fun onlyOnAStrongBiteWindow() {
