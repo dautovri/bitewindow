@@ -1792,6 +1792,1878 @@
     "channelCatfish": "Kanalski som ima razcepljen rep in previsno zgornjo čeljust; ploskoglavi som ima kvadraten rep in daljšo spodnjo čeljust.",
     "blueCatfish": "Modri som je sivomoder z razcepljenim repom; ploskoglavi som je marmoriran rumenorjav s kvadratnim repom."
    }
+  },
+  "japaneseSeabass": {
+   "name": "Japonski brancin",
+   "summary": "Suzuki, najbolj priljubljena riba za vijačenje na japonskih in korejskih obalah. Lovi od odprtega valovanja ob obali do rek daleč v mestih.",
+   "identify": "Dolgo srebrno telo s sivozelenim hrbtom, velika usta in razcepljen rep. Mlade ribe imajo na hrbtu in hrbtni plavuti pogosto majhne črne pike.",
+   "where": "Pristanišča, rečna ustja, plaže z valovi in reke s plimovanjem, ponoči pogosto ob lučeh mostov.",
+   "when": "Najboljši sta pomlad in jesen. Hrani se ob premikanju plime, ponoči in pri šibki svetlobi.",
+   "tactics": "Mečite čez meje tokov in robove svetlobe ter pustite, da vaba zaniha s tokom. Vrvica naj bo napeta, ker riba na gladini stresa z glavo.",
+   "eating": "Čvrsto belo meso, iz čiste vode dobro za sašimi.",
+   "care": "Velike ribe večinoma spustijo. Ne jejte rib iz onesnaženih pristanišč.",
+   "baits": [
+    "Žive kozice",
+    "Peščeni črv (sandworm)",
+    "Majhne žive ribe"
+   ],
+   "lures": [
+    "Vaba v obliki ribice",
+    "Vibracijska vaba",
+    "Gumijasti shad",
+    "Površinski pencil"
+   ],
+   "lookAlikes": {
+    "europeanSeaBass": "Brancin je riba Atlantika in Sredozemlja in kot odrasel nima temnih pik."
+   }
+  },
+  "redSeabream": {
+   "name": "Japonski pagar",
+   "summary": "Madai, japonska praznična riba in eden glavnih ciljev ribičev s čolnov po vsej vzhodni Aziji.",
+   "identify": "Rožnato do rdeče telo z majhnimi svetlo modrimi pikami, strmo čelo in temen zadnji rob repa.",
+   "where": "Grebeni ter robovi proda in peska, večinoma na 20 do 100 m. Spomladi se pomakne plitveje.",
+   "when": "Vrhunec je pomlad pred drstjo. Jesen prinese veliko manjših rib.",
+   "tactics": "Spustite gumijasti jig z drsno glavo do dna in ga počasi in enakomerno navijajte. Ne zatikajte ob prvih udarcih; navijajte, dokler se palica ne upogne.",
+   "eating": "Ena najbolj cenjenih namiznih rib Azije: surova, na žaru ali v sopari.",
+   "care": "Ribe iz globine vlecite počasi in upoštevajte lokalne najmanjše mere.",
+   "baits": [
+    "Kozice",
+    "Kril",
+    "Trak lignja"
+   ],
+   "lures": [
+    "Gumijasti jig za tai",
+    "Počasni kovinski jig",
+    "Gumijasti grub"
+   ],
+   "lookAlikes": {
+    "australasianSnapper": "Snapper je skoraj enak, vendar živi ob Avstraliji in Novi Zelandiji."
+   }
+  },
+  "blackSeabream": {
+   "name": "Črni šparelj",
+   "summary": "Kurodai ali chinu, previden šparelj pristanišč in rečnih ustij od Japonske do Tajvana.",
+   "identify": "Visoko temno srebrnosivo telo z bledimi progami, močne bodice in usta, polna drobilnih zob.",
+   "where": "Pristaniški zidovi, ostrigišča, valobrani in brakična rečna ustja.",
+   "when": "Najboljša sta spomladanska drstna selitev in zgodnje poletje. Dejaven je v motni vodi in v mraku.",
+   "tactics": "Spustite raka tik ob zidu skoraj brez obtežbe in opazujte vrvico. Na plitvinah počasi vlecite majhno vabo po dnu.",
+   "eating": "Dobro belo meso, najboljše v hladnih mesecih.",
+   "care": "Veliko rib spustijo. Pazite na ostre hrbtne bodice.",
+   "baits": [
+    "Rak",
+    "Kozice",
+    "Školjke klapavice",
+    "Peščeni črv (sandworm)"
+   ],
+   "lures": [
+    "Majhen crankbait",
+    "Vaba, ki leze po dnu",
+    "Površinski popper"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Rumenoplavuti ploščič ima rumene spodnje plavuti in živi le v vzhodni Avstraliji."
+   }
+  },
+  "largeheadHairtail": {
+   "name": "Lasorepka",
+   "summary": "Srebrn trak z divjimi zobmi, ki ga ponoči množično lovijo s pomolov in čolnov.",
+   "identify": "Zelo dolgo, sploščeno, zrcalno srebrno telo brez lusk, koničast rep brez plavuti in dolgi podočniki.",
+   "where": "Obalne vode in globoki zalivi. Ponoči se dviga proti gladini.",
+   "when": "Od poznega poletja do začetka zime. Najboljša sta noč in svit.",
+   "tactics": "Uporabite kratko jekleno predvrvico. Vabo počasi dvigujte in ustavljajte: te ribe ji pogosto sledijo navzgor in visijo navpično pod njo.",
+   "eating": "Nežno belo meso, pečeno na žaru ali ocvrto.",
+   "care": "Zobje hudo režejo. Ribo držite za glavo s krpo ali prijemalom.",
+   "baits": [
+    "Trak ribe",
+    "Sardela",
+    "Majhna cela riba"
+   ],
+   "lures": [
+    "Kovinski jig",
+    "Svetleča gumijasta vaba",
+    "Jig glava tenya"
+   ],
+   "lookAlikes": {}
+  },
+  "japaneseHorseMackerel": {
+   "name": "Japonski šnjur",
+   "summary": "Aji, vsakdanja riba japonskih pomolov in ribičev z lahkim priborom.",
+   "identify": "Vitko srebrnozeleno telo z rumenim nadihom in vrsto trdih, ostrih lusk vzdolž boka.",
+   "where": "Pristanišča, pomoli in zalivi, v jatah. Ponoči se zbira pod lučmi.",
+   "when": "Od začetka poletja do jeseni. Mrak in svit prineseta jate.",
+   "tactics": "Lovite z nizom majhnih trnkov s peresi ob krmljenju ali pustite, da enogramska jig glava počasi tone pod lučjo.",
+   "eating": "Odličen surov, ocvrt ali posušen.",
+   "care": "Usta se hitro strgajo, zato dvigujte nežno in uporabite podmetalko.",
+   "baits": [
+    "Kril",
+    "Majhne kozice",
+    "Trak ribe"
+   ],
+   "lures": [
+    "Drobcena jig glava s črvom",
+    "Sabiki sistem",
+    "Mikro jig"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Navadni šnjur je riba Evrope in zahodne Afrike."
+   }
+  },
+  "japaneseAmberjack": {
+   "name": "Japonski gof",
+   "summary": "Buri ali yellowtail, zimski priljubljenec ob Japonski in Koreji, ki se silovito bori.",
+   "identify": "Torpedasto telo, modrozelen hrbet, srebrn trebuh in rumena proga od gobca do repa.",
+   "where": "Grebeni v močnem toku, rti in plitvine na odprtem morju.",
+   "when": "Jeseni in pozimi velike mastne ribe; poleti mladice blizu obale.",
+   "tactics": "Kovinski jig hitro vodite od dna navzgor. Ribo zgodaj obrnite stran od grebena.",
+   "eating": "Bogato, mastno meso, najboljše pozimi.",
+   "care": "Ribe za mizo takoj usmrtite in jim spustite kri; druge hitro spustite.",
+   "baits": [
+    "Živ šnjur",
+    "Sardela",
+    "Lignji"
+   ],
+   "lures": [
+    "Kovinski jig",
+    "Potapljajoči pencil",
+    "Popper"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Rumenorepi kingfish ima prsno plavut očitno krajšo od trebušne, kot zgornje čeljusti pa je zaobljen, ne oglat.",
+    "greaterAmberjack": "Gof je višji in ima temen pas skozi oko."
+   }
+  },
+  "japaneseSpanishMackerel": {
+   "name": "Japonska kraljevska skuša",
+   "summary": "Sawara, hitra obalna plenilka Japonske, Koreje in Rumenega morja.",
+   "identify": "Dolgo vitko srebrno telo z več vrstami majhnih temnih pik in zobje kot britve.",
+   "where": "Zalivi in odprta obala blizu jat inčunov.",
+   "when": "Pomlad in jesen. Zjutraj iščite pršenje drobiža na gladini.",
+   "tactics": "Kompakten jig vrzite čez ribe, ki se hranijo, in hitro navijajte tik pod gladino. Kratka jeklena predvrvica reši vabe.",
+   "eating": "Mehko, blago meso, najboljše na žaru ali rahlo opečeno.",
+   "care": "Pri odpenjanju pazite na zobe. Meso se hitro obtolče, zato ga takoj ohladite.",
+   "baits": [
+    "Živa sardela",
+    "Trak ribe"
+   ],
+   "lures": [
+    "Kovinski jig",
+    "Blade bait",
+    "Hitra vaba v obliki ribice"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Progasta kraljevska skuša ima namesto pik tanke valovite proge."
+   }
+  },
+  "oliveFlounder": {
+   "name": "Japonska iverka",
+   "summary": "Hirame, cenjena plošča peščenih obal vzhodne Azije.",
+   "identify": "Plošča z očmi na levi strani, olivno rjava s svetlimi in temnimi pegami, z velikimi usti in izrazitimi zobmi.",
+   "where": "Peščene plaže, rečna ustja in kanali do približno 100 m.",
+   "when": "Od jeseni do pomladi. Najboljši je prvi svit na peščeni plaži.",
+   "tactics": "Robove jarkov preiščite s počasnimi meti tik ob dnu. Pri živi vabi po prvem prijemu počakajte, preden dvignete.",
+   "eating": "Ena najboljših rib za sašimi.",
+   "care": "Majhne iverke spustite; marsikje velja najmanjša mera.",
+   "baits": [
+    "Živa sardela",
+    "Živ šnjur",
+    "Peščeni črv (sandworm)"
+   ],
+   "lures": [
+    "Vaba v obliki ribice",
+    "Gumijasti shad na jig glavi",
+    "Kovinski jig"
+   ],
+   "lookAlikes": {}
+  },
+  "orangeSpottedGrouper": {
+   "name": "Oranžnopikasta kirnja",
+   "summary": "Močan lovec iz zasede v toplih rečnih ustjih in na grebenih od Perzijskega zaliva do Tajvana.",
+   "identify": "Čokato svetlo rjavo telo, posuto z majhnimi oranžnorjavimi pikami, s petimi bledimi poševnimi temnimi progami in zaobljenim repom.",
+   "where": "Mangrovski rokavi, skalnati grebeni, razbitine in pristaniški zidovi.",
+   "when": "Vse leto v topli vodi, najbolje ob premikanju plime.",
+   "tactics": "Uporabite močan pribor in v prvih sekundah ribe ne pustite do dna, preden doseže svojo luknjo.",
+   "eating": "Čvrsto belo meso, zelo cenjeno.",
+   "care": "Staleži so pod pritiskom. Drstnice spustite, ribam iz globine pa izpustite plin ali jih spustite z utežjo.",
+   "baits": [
+    "Žive velike kozice",
+    "Živ cipelj",
+    "Lignji"
+   ],
+   "lures": [
+    "Gumijasti shad",
+    "Globoko potapljajoči wobbler",
+    "Počasni jig"
+   ],
+   "lookAlikes": {}
+  },
+  "mangroveJack": {
+   "name": "Mangrovski hlastač",
+   "summary": "Znan po najsilovitejšem udarcu glede na velikost v tropskih rokavih.",
+   "identify": "Rdečkasto bronasto do opečnato rdeče telo, dolgi podočniki in rahlo oglat rep. Mlade ribe imajo blede proge.",
+   "where": "Potopljena debla, korenine mangrov in skalni pragovi v rokavih; odrasli se preselijo na grebene na morju.",
+   "when": "Topli meseci, najbolje ob svitu, v mraku in ob oseki.",
+   "tactics": "Mečite tik ob les in zategnite zavoro. Prva dva metra odločita boj.",
+   "eating": "Zelo okusna riba. Na grebenih se prepričajte, da ni Lutjanus bohar, podobna riba z velikim tveganjem za ciguatero.",
+   "care": "Raste počasi: upoštevajte dnevne omejitve in velike grebenske ribe hitro spustite.",
+   "baits": [
+    "Žive velike kozice",
+    "Živ cipelj",
+    "Trak ribe"
+   ],
+   "lures": [
+    "Plitvo potopna vaba v obliki ribice",
+    "Gumijasta kozica",
+    "Površinski popper"
+   ],
+   "lookAlikes": {
+    "redSnapper": "Rdeči snapper zahodnega Atlantika je bolj rožnat in živi na globokih grebenih, ne v rokavih."
+   }
+  },
+  "narrowBarredMackerel": {
+   "name": "Progasta kraljevska skuša",
+   "summary": "Velika šprinterka obal Indijskega oceana in zahodnega Pacifika, imenovana kanad, tenggiri ali španska skuša.",
+   "identify": "Dolgo, jekleno modro in srebrno telo s številnimi tankimi valovitimi progami in zobje kot noži.",
+   "where": "Robovi grebenov, rti in tokovne črte, blizu gladine.",
+   "when": "Sledi drobižu vzdolž obale; sezona se od kraja do kraja razlikuje, pogosto v hladnejših mesecih.",
+   "tactics": "Hitro vlecite vabo vzdolž prepadnih robov ali spuščajte živo vabo na jekleni predvrvici. Prvi beg pustite proti rahlo nastavljeni zavori.",
+   "eating": "Odlični zrezki. Na nekaterih grebenskih območjih lahko velike ribe vsebujejo strup ciguatera.",
+   "care": "V številnih državah jo močno lovijo. Obdržite le, kar potrebujete.",
+   "baits": [
+    "Živa skuša",
+    "Cela iglica",
+    "Lignji"
+   ],
+   "lures": [
+    "Hitra vaba za vlečenje",
+    "Kovinski jig",
+    "Žlica"
+   ],
+   "lookAlikes": {
+    "wahoo": "Wahoo ima daljši gobec, svetlejše proge in dolgo, nizko hrbtno plavut.",
+    "kingMackerel": "Kraljevska skuša živi v zahodnem Atlantiku in kot odrasla nima prog."
+   }
+  },
+  "cobia": {
+   "name": "Kobija",
+   "summary": "Radovedna, močna riba, ki sledi skatom, želvam in bojam ter pogosto priplava prav do čolna.",
+   "identify": "Dolgo temno rjavo telo s svetlejšo progo, sploščena glava in vrsta kratkih ločenih bodic na hrbtu.",
+   "where": "Boje, razbitine, pomoli in okolica velikih skatov v topli obalni vodi.",
+   "when": "Pomlad in poletje ob večini obal.",
+   "tactics": "Iščite ribe na gladini in mečite pred njimi. Pred dvigom pospravite krov, saj se v čolnu hudo borijo.",
+   "eating": "Čvrsto, blago belo meso.",
+   "care": "Uporabite veliko podmetalko ali ribo spustite ob boku; živahna kobija je na krovu nevarna.",
+   "baits": [
+    "Živa jegulja",
+    "Živ rak",
+    "Lignji",
+    "Majhne ribe"
+   ],
+   "lures": [
+    "Bucktail jig",
+    "Velika gumijasta vaba"
+   ],
+   "lookAlikes": {}
+  },
+  "giantTrevally": {
+   "name": "Orjaški trnobok",
+   "summary": "GT, najmočnejša riba tropskih grebenskih robov in sanje ribičev s popperji.",
+   "identify": "Visoko srebrno do temno sivo telo s strmo glavo, velikim očesom in trdimi luskami pred repom.",
+   "where": "Prehodi v grebenih, ustja kanalov, plitvine in lagune z močnim tokom.",
+   "when": "Topli meseci, ob tekoči plimi ob svitu in v mraku.",
+   "tactics": "Vrzite čez tok ob robu grebena in vabo vodite silovito. Utrujajte z zategnjeno zavoro in se držite stran od koral.",
+   "eating": "Užiten, vendar lahko velike ribe vsebujejo strup ciguatera.",
+   "care": "Skoraj vedno ga spustijo. Uporabljajte enojne trnke brez zalusti in podpirajte telo.",
+   "baits": [
+    "Žive ribe",
+    "Sveža ribja glava"
+   ],
+   "lures": [
+    "Velik popper",
+    "Stickbait",
+    "Kovinski jig",
+    "Muha v obliki vabne ribe"
+   ],
+   "lookAlikes": {
+    "crevalleJack": "Atlantski trnobok ima temno pego na prsni plavuti in živi v Atlantiku."
+   }
+  },
+  "talangQueenfish": {
+   "name": "Kraljevski trnobok",
+   "summary": "Skačoča srebrna tropska riba, ki prijemlje površinske vabe v plitvih zalivih.",
+   "identify": "Sploščeno, dolgo srebrno telo s petimi do osmimi temnimi lisami vzdolž zgornjega dela boka in velika usta.",
+   "where": "Zalivi, rečna ustja, obrežni pomoli in plaže.",
+   "when": "Topli meseci, najbolje v prvih urah plime.",
+   "tactics": "Mečite tja, kjer ribe lovijo na gladini, in hitro navijajte s premori. Ko riba skoči, naj bo vrvica napeta.",
+   "eating": "Povprečna za jed, če je izkrvavljena in sveža.",
+   "care": "Bodice v plavutih lahko zbodejo. Ravnajte previdno.",
+   "baits": [
+    "Živa sardela",
+    "Trak ribe"
+   ],
+   "lures": [
+    "Popper",
+    "Kovinski slice",
+    "Površinski pencil"
+   ],
+   "lookAlikes": {}
+  },
+  "sailfish": {
+   "name": "Jadrovnica",
+   "summary": "Ena najhitrejših rib v morju in klasika lahkega pribora na odprtem morju.",
+   "identify": "Ogromna modra hrbtna plavut kot jadro, dolg meč in vitko temno modro telo s svetlimi progami.",
+   "where": "Odprta topla voda, robovi tokov in prepadi, v tropih pogosto blizu obale.",
+   "when": "Ko topli tokovi potisnejo drobiž na rob šelfa; sezona je odvisna od obale.",
+   "tactics": "Vlecite živo vabo ali jo spuščajte z zmajem in uporabljajte krožne trnke. Preden napnete, naj se riba obrne.",
+   "eating": "Redko jo jedo in večinoma spustijo.",
+   "care": "Za fotografijo ribo pustite v vodi in jo oživite ob premikajočem se čolnu.",
+   "baits": [
+    "Živ šnjur",
+    "Pripravljen ballyhoo",
+    "Živa sardela"
+   ],
+   "lures": [
+    "Vaba za vlečenje s krilcem",
+    "Teaser z muho"
+   ],
+   "lookAlikes": {}
+  },
+  "wahoo": {
+   "name": "Wahoo",
+   "summary": "Samotarski progasti šprinter odprtega oceana, znan po bliskovitih prvih begih.",
+   "identify": "Zelo dolgo modro in srebrno telo s svetlimi navpičnimi progami, kljunast gobec in gosto nasajeni zobje.",
+   "where": "Prepadi, podmorske gore in plavajoči predmeti v modri vodi.",
+   "when": "Topli tokovi; ob mnogih otokih so najboljše ribe v hladnejših mesecih.",
+   "tactics": "Hitro vlecite vabo ob robu z jekleno predvrvico. Po prvem prijemu čolna ne upočasnite, saj pogosto sledijo še drugi.",
+   "eating": "Odlično belo, čvrsto meso.",
+   "care": "Zobje režejo do kosti. Ribo držite stran od nog in rok.",
+   "baits": [
+    "Pripravljen ballyhoo",
+    "Živ šnjur"
+   ],
+   "lures": [
+    "Hitra vaba jet za vlečenje",
+    "Globoko potapljajoči wobbler",
+    "Kovinski jig"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Progasta kraljevska skuša ima krajši gobec ter tanjše, bolj medle proge."
+   }
+  },
+  "skipjackTuna": {
+   "name": "Črtasti tun",
+   "summary": "Majhen, neutruden tun, ki se hrani v velikih jatah pod pticami.",
+   "identify": "Temno moder hrbet, srebrn trebuh s štirimi do šestimi dolgimi temnimi progami in brez lusk na večini telesa.",
+   "where": "Odprto morje in plitvine na odprtem, včasih blizu globokih obal.",
+   "when": "Topli meseci v zmernih morjih, vse leto v tropih.",
+   "tactics": "Iščite ptice, ustavite pred jato in majhne kovinske vabe mečite čez njen rob.",
+   "eating": "Temno meso močnega okusa, ki ga jedo opečenega, posušenega ali iz konzerve.",
+   "care": "Takoj spustite kri in dajte na led: topel tun lahko povzroči zastrupitev.",
+   "baits": [
+    "Živ inčun",
+    "Trak ribe"
+   ],
+   "lures": [
+    "Majhen kovinski jig",
+    "Pero",
+    "Žlica za vlečenje"
+   ],
+   "lookAlikes": {
+    "yellowfinTuna": "Rumenoplavuti tun ima rumene plavuti in na trebuhu nima prog.",
+    "atlanticBonito": "Palamida ima poševne proge na hrbtu, ne na trebuhu."
+   }
+  },
+  "greaterAmberjack": {
+   "name": "Gof",
+   "summary": "Težkokategornik razbitin in grebenov toplih morij, spoštovan zaradi prvega potopa.",
+   "identify": "Bronasto do srebrnomodro telo z jantarno progo in temnim pasom, ki teče skozi oko proti hrbtu.",
+   "where": "Razbitine, podmorske gore in strmi grebeni, večinoma na 20 do 100 m.",
+   "when": "V Sredozemlju od pozne pomladi do jeseni, v tropih dlje.",
+   "tactics": "Spustite živo vabo ali jig do vrha razbitine in prvi beg ustavite z močnim priborom.",
+   "eating": "Zelo dobro čvrsto meso. Na nekaterih tropskih območjih lahko velike ribe vsebujejo strup ciguatera.",
+   "care": "Pogosto veljajo najmanjše mere. Ribe iz globine spustite s spustno utežjo.",
+   "baits": [
+    "Živ lignj",
+    "Živa skuša",
+    "Živa iglica"
+   ],
+   "lures": [
+    "Kovinski jig",
+    "Velik stickbait",
+    "Vlečena vaba v obliki ribice"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Rumenorepi kingfish je vitkejši, z izrazito rumeno progo in rumenim repom."
+   }
+  },
+  "bonefish": {
+   "name": "Albula",
+   "summary": "Sivi duh tropskih plitvin, slaven po prvem begu na muharski palici.",
+   "identify": "Vitko, zrcalno srebrno telo, koničast gobec nad majhnimi usti in globoko razcepljen rep.",
+   "where": "Plitve peščene in travnate plitvine ob kanalih.",
+   "when": "V tropih vse leto. Najboljša je naraščajoča plima na toplih plitvinah.",
+   "tactics": "Tiho bredite, iščite repe ali sence, vrzite pred ribo in pustite, da vaba potone, preden kratko potegnete.",
+   "eating": "Polna kosti in jo redko jedo.",
+   "care": "Takoj spustite z mokrimi rokami, stran od morskih psov. Marsikje velja samo ujemi in spusti.",
+   "baits": [
+    "Žive kozice",
+    "Majhen rak"
+   ],
+   "lures": [
+    "Majhna muha za albulo",
+    "Lahek jig tipa skimmer"
+   ],
+   "lookAlikes": {}
+  },
+  "permit": {
+   "name": "Permit",
+   "summary": "Najtežja trofeja karibskih plitvin: velike oči, ostri čuti in velika moč.",
+   "identify": "Visoko, sploščeno srebrno telo, topa glava, črn srpast rep in pogosto oranžna lisa na trebuhu.",
+   "where": "Plitvine, robovi kanalov in razbitine.",
+   "when": "Od pomladi do jeseni, ob premikanju plime na toplih plitvinah.",
+   "tactics": "Raka vrzite pred ribo, ki se hrani, pustite ga potoniti in počakajte. Premikajte ga le malo.",
+   "eating": "Dobro meso, vendar večino spustijo.",
+   "care": "Čim manj se je dotikajte in jo spustite pri močeh. Na Floridi in v Belizeju veljajo omejitve.",
+   "baits": [
+    "Živ rak",
+    "Kozice"
+   ],
+   "lures": [
+    "Muha v obliki raka",
+    "Majhen bucktail jig"
+   ],
+   "lookAlikes": {}
+  },
+  "greatBarracuda": {
+   "name": "Velika barakuda",
+   "summary": "Dolg, zobat lovec iz zasede, ki negibno lebdi nad grebeni in napade vse, kar se zablešči.",
+   "identify": "Dolgo srebrno telo, koničasta glava s štrlečo spodnjo čeljustjo, veliki podočniki in temne lise na spodnjem delu boka.",
+   "where": "Grebeni, plitvine, razbitine in pristanišča v toplih morjih.",
+   "when": "V tropih vse leto.",
+   "tactics": "Vabo navijajte, kolikor hitro morete, in je nikoli ne ustavite. Uporabite jekleno predvrvico.",
+   "eating": "Velike ribe pogosto vsebujejo strup ciguatera: ne jejte jih.",
+   "care": "Uporabljajte dolge klešče. Velike ribe spustite v vodi.",
+   "baits": [
+    "Živa morska igla",
+    "Trak ribe"
+   ],
+   "lures": [
+    "Cevasta vaba",
+    "Hitra kovinska žlica",
+    "Površinski plug"
+   ],
+   "lookAlikes": {}
+  },
+  "roosterfish": {
+   "name": "Petelinja riba",
+   "summary": "Zvezda pacifiških plaž od Kalifornijskega polotoka do Ekvadorja z glavnikasto plavutjo.",
+   "identify": "Srebrno telo z dvema temnima ukrivljenima progama in sedmimi dolgimi glavnikastimi bodicami na hrbtu.",
+   "where": "Plaže z valovi, peščeni zalivi in skalnati rtiči blizu obale.",
+   "when": "V Mehiki od pozne pomladi do jeseni, južneje vse leto.",
+   "tactics": "Živo vabo počasi vlecite tik za valovanjem ali mečite daleč s plaže. Počakajte, da se riba z vabo obrne.",
+   "eating": "Slabša za jed in večinoma spuščena.",
+   "care": "Hitro jo spustite; riba se bori do popolne izčrpanosti.",
+   "baits": [
+    "Živ cipelj",
+    "Živa sardela"
+   ],
+   "lures": [
+    "Popper",
+    "Stickbait",
+    "Muha v obliki vabne ribe"
+   ],
+   "lookAlikes": {}
+  },
+  "coralTrout": {
+   "name": "Koralna kirnja",
+   "summary": "Najbolj znana grebenska riba Velikega koralnega grebena, tako na trnku kot na krožniku.",
+   "identify": "Rdeče do rjavo telo, posuto s številnimi drobnimi modrimi pikami, raven rep in močni podočniki.",
+   "where": "Koralni grebeni in prepadi, večinoma na 5 do 40 m.",
+   "when": "Vse leto; v delih Queenslanda drst varujejo lovopusti.",
+   "tactics": "Nosite se s tokom ob robu grebena in ribo takoj dvignite stran od koral.",
+   "eating": "Vrhunsko belo meso, vendar lahko velike ribe vsebujejo ciguatero, strup, ki ga kuhanje ne uniči. Glede velikosti in območja upoštevajte lokalne nasvete.",
+   "care": "Veljajo stroga pravila o meri, številu in sezoni. Podmerske ribe previdno spustite.",
+   "baits": [
+    "Sardela (pilchard)",
+    "Lignji",
+    "Žive ribe"
+   ],
+   "lures": [
+    "Gumijasti shad",
+    "Počasni kovinski jig",
+    "Površinski popper"
+   ],
+   "lookAlikes": {}
+  },
+  "mulloway": {
+   "name": "Japonska grba",
+   "summary": "V Avstraliji mulloway, v Južni Afriki kob: velika nočna riba obalnega valovanja in rečnih ustij.",
+   "identify": "Srebrno bronasto telo z vrsto bisernih pik vzdolž boka in zaobljen rep.",
+   "where": "Rečna ustja, globoki zavoji, jarki v obalnem valovanju in pomoli.",
+   "when": "Noč, ob obratu plime. Dobri so topli meseci po dežju.",
+   "tactics": "V globokem jarku lovite z veliko vabo skozi menjavo plime in ob prvem begu popustite vrvico.",
+   "eating": "Dobro belo meso pri srednje velikih ribah.",
+   "care": "V obeh državah je staležev malo. Velike drstnice spustite in upoštevajte lokalne omejitve.",
+   "baits": [
+    "Živ cipelj",
+    "Lignji",
+    "Ribji filet"
+   ],
+   "lures": [
+    "Velika gumijasta vaba",
+    "Wobbler z lopatico",
+    "Vibracijska vaba"
+   ],
+   "lookAlikes": {
+    "meagre": "Navadna grba je zelo podobna, vendar živi v Sredozemlju in vzhodnem Atlantiku."
+   }
+  },
+  "australianSalmon": {
+   "name": "Avstralski losos",
+   "summary": "Na Novi Zelandiji kahawai: borbena riba obalnega valovanja, ki potuje v velikih jatah.",
+   "identify": "Vitek zelenosiv hrbet s temnimi pikami, srebrn trebuh in razcepljen rep s temnim robom. Ni pravi losos.",
+   "where": "Plaže z valovi, skalnati rti in rečna ustja.",
+   "when": "Jeseni in pozimi ob avstralskih plažah, poleti v novozelandskih rečnih ustjih.",
+   "tactics": "Kovinske vabe mečite čez jato in navijajte enakomerno. Ko skoči, ohranite napetost.",
+   "eating": "Meso močnega okusa, dobro prekajeno. Takoj spustite kri.",
+   "care": "Ko so jate goste, stisnite zalusti za lažje spuščanje.",
+   "baits": [
+    "Sardela (pilchard)",
+    "Pipi",
+    "Lignji"
+   ],
+   "lures": [
+    "Kovinski slice",
+    "Popper",
+    "Gumijasta vaba"
+   ],
+   "lookAlikes": {}
+  },
+  "silverTrevally": {
+   "name": "Srebrni trnobok",
+   "summary": "Močna manjša jatna riba zalivov južne Avstralije in Nove Zelandije.",
+   "identify": "Srebrnomodro telo z rumenim nadihom in rumenimi plavutmi, majhna mehka usta in trde luske ob repu.",
+   "where": "Zalivi, pomoli, grebeni in rti nad peskom.",
+   "when": "Vse leto, ob obali najbolje v toplih mesecih.",
+   "tactics": "Uporabite tanko vrvico in enakomerno krmite. Utrujajte nežno, ker se ustnice trgajo.",
+   "eating": "Dobra, če je izkrvavljena in sveža na mizi.",
+   "care": "Majhne ribe vrnite. Številne zvezne države predpisujejo najmanjše mere.",
+   "baits": [
+    "Kozica (prawn)",
+    "Kos sardele",
+    "Lignji"
+   ],
+   "lures": [
+    "Majhna gumijasta vaba",
+    "Mikro jig"
+   ],
+   "lookAlikes": {}
+  },
+  "blackBream": {
+   "name": "Avstralski črni šparelj",
+   "summary": "Bistra riba rečnih ustij južne Avstralije in priljubljen cilj ribičev z lahkimi vabami.",
+   "identify": "Visoko zlatobronasto do temno telo s temnimi plavutmi in majhnimi usti.",
+   "where": "Potopljen les, mostni stebri, kamniti zidovi in plitvine v rečnih ustjih in obalnih jezerih.",
+   "when": "Pomlad pred drstjo in topli meseci. Jasna, mirna jutra.",
+   "tactics": "Mečite tik ob skrivališča s tanko vrvico in delajte dolge premore.",
+   "eating": "Sladkasto belo meso.",
+   "care": "Raste počasi in doseže do 30 let. Velike spustite.",
+   "baits": [
+    "Kozica (prawn)",
+    "Rak",
+    "Peščeni črv (sandworm)"
+   ],
+   "lures": [
+    "Majhna trda vaba v obliki ribice",
+    "Gumijasti grub",
+    "Blade"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Rumenoplavuti ploščič ima rumene spodnje plavuti in živi na vzhodni obali."
+   }
+  },
+  "grassCarp": {
+   "name": "Beli amur",
+   "summary": "Velik rastlinojed krap iz Amurja in Jangceja, ki so ga naselili v jezera po vsem svetu.",
+   "identify": "Dolgo, okroglo olivno telo z velikimi temno obrobljenimi luskami, široka glava in brez brkov.",
+   "where": "Zarasli ribniki, kanali in počasne reke.",
+   "when": "Topli meseci, ko rastejo rastline. Mirni sončni dnevi pri gladini.",
+   "tactics": "Brez hrupa krmite s plavajočim kruhom ali koruzo in vrzite zraven. Ob podmetalki pričakujte divji boj.",
+   "eating": "V Aziji ga veliko jedo. Ima veliko drobnih koščic.",
+   "care": "V mnogih zahodnih jezerih ga je treba spustiti, ponekod pa je zaščiten, ker zavira zaraščanje.",
+   "baits": [
+    "Koruza",
+    "Kruh",
+    "Sveža trava ali trst",
+    "Boili"
+   ],
+   "lures": [
+    "Muha iz kruha"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Krap ima štiri brke in dolgo hrbtno plavut."
+   }
+  },
+  "stripedSnakehead": {
+   "name": "Progasti kačjeglavec",
+   "summary": "Haruan, najpomembnejša površinska riba azijskih riževih polj in ribnikov.",
+   "identify": "Okroglo, dolgo temno telo s svetlim trebuhom in poševnimi pasovi ter glava kot pri kači.",
+   "where": "Zarasli ribniki, riževa polja, kanali in močvirja.",
+   "when": "Topli deževni meseci. Jutro in pozno popoldne.",
+   "tactics": "Z žabo poskakujte po rastju in pred zatikom preštejte do dve.",
+   "eating": "Priljubljena jedilna riba, uporablja se tudi v juhah za okrevanje.",
+   "care": "Ne lovite staršev, ki varujejo rdeče mladice. Živih rib nikoli ne prenašajte v druge vode.",
+   "baits": [
+    "Živa žaba",
+    "Črv",
+    "Majhne ribe"
+   ],
+   "lures": [
+    "Gumijasta žaba",
+    "Spinnerbait",
+    "Skakajoča površinska žaba"
+   ],
+   "lookAlikes": {
+    "northernSnakehead": "Pegasti kačjeglavec ima velike temne lise kot piton."
+   }
+  },
+  "northernSnakehead": {
+   "name": "Pegasti kačjeglavec",
+   "summary": "Na mraz odporen plenilec iz Kitajske, Rusije in Koreje, zdaj tudi na vzhodu Severne Amerike.",
+   "identify": "Dolgo rjavo telo s temnimi lisami kot pri pitonu, sploščena glava in dolge plavuti na hrbtu in trebuhu.",
+   "where": "Plitvo rastje, mrtvi rokavi in počasne reke.",
+   "when": "Od pozne pomladi do zgodnje jeseni. Vroči, brezvetrni dnevi ob skrivališčih.",
+   "tactics": "Mečite na preproge rastlin in z močno vrvico ribo potegnite ven.",
+   "eating": "Čvrsto belo meso, zelo dobro.",
+   "care": "V ZDA je invazivna vrsta in pravila pogosto velevajo, da jo usmrtite. Preverite pred spustom.",
+   "baits": [
+    "Žive ribe",
+    "Žaba",
+    "Črv"
+   ],
+   "lures": [
+    "Votla žaba",
+    "Chatterbait",
+    "Gumijasti shad"
+   ],
+   "lookAlikes": {
+    "stripedSnakehead": "Progasti kačjeglavec ima poševne pasove, ne okroglih lis."
+   }
+  },
+  "giantSnakehead": {
+   "name": "Orjaški kačjeglavec",
+   "summary": "Toman, najbolj napadalna sladkovodna riba jugovzhodne Azije.",
+   "identify": "Debelo temno modročrno telo z belim trebuhom in prekinjeno temno progo. Mlade ribe so oranžne z dvema črnima progama.",
+   "where": "Zbiralniki, velike reke in poplavljeni gozdovi.",
+   "when": "Vse leto. Zgodaj zjutraj, ko se ribe dvignejo po zrak.",
+   "tactics": "Opazujte ribe, ki zajemajo zrak na gladini, in takoj vrzite čez kolobar.",
+   "eating": "Jedo ga v številnih državah.",
+   "care": "Staršev s kepo mladic ne motite. Pazite na močne zobe.",
+   "baits": [
+    "Žive ribe",
+    "Žaba"
+   ],
+   "lures": [
+    "Površinski plug",
+    "Globoko potopni crankbait",
+    "Velika vrtavka"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenMahseer": {
+   "name": "Zlati mahseer",
+   "summary": "Tiger himalajskih rek in najslavnejša športna riba Indije in Nepala.",
+   "identify": "Zlato telo z zelo velikimi luskami, debele ustnice, dva para brkov in oranžne plavuti.",
+   "where": "Hitre, bistre reke s skalami in globokimi tolmuni v predgorju Himalaje.",
+   "when": "Pred monsunom in po njem, približno od marca do maja in od septembra do novembra.",
+   "tactics": "Mečite čez tok nad tolmunom in pustite, da vaba zaniha. Prvi beg po toku navzdol je dolg.",
+   "eating": "Ne obdržite ga: vrsta je ogrožena.",
+   "care": "Ogrožen. Samo ujemi in spusti, z enojnimi trnki brez zalusti in z dovoljenjem, kjer je potrebno.",
+   "baits": [
+    "Kroglica testa",
+    "Majhne žive ribe"
+   ],
+   "lures": [
+    "Žlica",
+    "Vrtavka",
+    "Potopna vaba v obliki ribice",
+    "Muha streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "rohu": {
+   "name": "Rohu",
+   "summary": "Eden glavnih rečnih krapov južne Azije, ljub ribičem in kuharjem v Indiji in Bangladešu.",
+   "identify": "Srebrnosivo telo z rdečkastimi središči lusk, majhna usta z resastimi ustnicami in rdečkaste plavuti.",
+   "where": "Reke, veliki ribniki in zbiralniki; hrani se v srednji plasti in pri dnu.",
+   "when": "Topli meseci. Zgodaj zjutraj in zvečer.",
+   "tactics": "Na enem mestu krmite z odišavljenim testom in lovite z lahkim plovcem ali talnim sistemom. Prijemi so nežni.",
+   "eating": "Ena najpogosteje uživanih rib južne Azije.",
+   "care": "V mnogih zveznih državah je med monsunsko drstjo lovopust.",
+   "baits": [
+    "Kroglica testa",
+    "Kruh",
+    "Črv"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "catla": "Catla ima precej večjo glavo in navzgor obrnjena usta."
+   }
+  },
+  "catla": {
+   "name": "Catla",
+   "summary": "Težek krap z veliko glavo iz rek in zbiralnikov južne Azije.",
+   "identify": "Zelo velika glava, široka navzgor obrnjena usta brez brkov, visoko sivosrebrno telo.",
+   "where": "Zbiralniki, vodne kotanje in počasne reke; hrani se pri gladini.",
+   "when": "Topli meseci, najbolje mirna jutra.",
+   "tactics": "Lovite s plovcem in mehko vabo na srednji globini nad oblakom drobne krme.",
+   "eating": "Priljubljena jedilna riba.",
+   "care": "Upoštevajte lovopuste; ob spuščanju podprite težko telo.",
+   "baits": [
+    "Kroglica testa z vonjem",
+    "Kruh",
+    "Riževi otrobi"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "rohu": "Rohu ima majhno glavo in podstojna usta z resastimi ustnicami."
+   }
+  },
+  "mandarinFish": {
+   "name": "Kitajski ostriž",
+   "summary": "Vzorčast lovec iz zasede in ena najbolj slavljenih rib Kitajske.",
+   "identify": "Rumenorjavo telo z nepravilnimi temnimi lisami, visok hrbet in velika usta.",
+   "where": "Skale, potopljen les in robovi rastja v jezerih in rekah.",
+   "when": "Od pomladi do jeseni. Noč in oblačni dnevi.",
+   "tactics": "Majhno mehko vabo počasi poskakujte med skalami na dnu.",
+   "eating": "Zelo cenjen, običajno kuhan v sopari.",
+   "care": "Bodice so blago strupene. Na Jangceju in drugod veljajo lovopusti.",
+   "baits": [
+    "Žive ribe",
+    "Kozice"
+   ],
+   "lures": [
+    "Gumijasta vaba na jig glavi",
+    "Majhna vrtavka"
+   ],
+   "lookAlikes": {}
+  },
+  "taimen": {
+   "name": "Sibirski sulec",
+   "summary": "Največja postrvja riba na svetu, volk sibirskih in mongolskih rek.",
+   "identify": "Dolgo, vitko telo s sploščeno glavo, sivozelene do rdečkaste barve, z majhnimi temnimi pikami in rdečim repom.",
+   "where": "Globoki tolmuni in hitri odseki mrzlih, čistih rek.",
+   "when": "Junij in od septembra do oktobra. Mrak in noč.",
+   "tactics": "Ob zadnji svetlobi veliko imitacijo miši vodite v loku čez iztok tolmuna.",
+   "eating": "Ne obdržite ga: vrsta je ogrožena.",
+   "care": "Ogrožen. Vsako ribo spustite in uporabljajte enojne trnke brez zalusti. V Mongoliji je potrebna licenca.",
+   "baits": [],
+   "lures": [
+    "Velika imitacija miši",
+    "Velika žlica",
+    "Členjen wobbler",
+    "Muha streamer"
+   ],
+   "lookAlikes": {
+    "lenok": "Lenok je precej manjši, z majhnimi usti in temnimi pikami."
+   }
+  },
+  "amurPike": {
+   "name": "Amurska ščuka",
+   "summary": "Pikasta ščuka iz porečja Amurja.",
+   "identify": "Srebrno do bledo zeleno telo, pokrito s temnimi okroglimi pikami, in gobec kot račji kljun.",
+   "where": "Zarasli zalivi, stranski rokavi in počasni odseki amurskega sistema.",
+   "when": "Pomlad po drsti in jesen.",
+   "tactics": "Mečite vzdolž robov rastja z jekleno predvrvico in spreminjajte hitrost.",
+   "eating": "Dobro belo meso z viličastimi koščicami.",
+   "care": "V Rusiji je spomladi lovopust. Uporabljajte dolge klešče.",
+   "baits": [
+    "Žive ribe",
+    "Mrtve ribe"
+   ],
+   "lures": [
+    "Žlica",
+    "Vrtavka",
+    "Jerkbait",
+    "Gumijasti shad"
+   ],
+   "lookAlikes": {
+    "northernPike": "Ščuka ima svetle pege na zelenem telesu; amurska ščuka ima temne pike na svetlem."
+   }
+  },
+  "lenok": {
+   "name": "Lenok",
+   "summary": "Postrvi podobna riba mrzlih rek od Sibirije do Koreje.",
+   "identify": "Zlatorjavo do temno telo s številnimi temnimi pikami, z rdečkastimi lisami med drstjo in majhnimi usti.",
+   "where": "Mrzle, kamnite reke in gorska jezera.",
+   "when": "Zgodnje poletje in jesen.",
+   "tactics": "Začetke in konce tolmunov obločite z majhnimi vrtavkami ali plavajočo muho.",
+   "eating": "Dober za jed, a kjer je redek, ga je bolje spustiti.",
+   "care": "Zaščiten v Južni Koreji in delih Kitajske.",
+   "baits": [
+    "Črv",
+    "Kobilica"
+   ],
+   "lures": [
+    "Majhna vrtavka",
+    "Imitacija miši",
+    "Suha muha",
+    "Nimfa"
+   ],
+   "lookAlikes": {
+    "taimen": "Sibirski sulec ima sploščeno, široko glavo in precej večja usta."
+   }
+  },
+  "ayu": {
+   "name": "Aju",
+   "summary": "„Sladka riba“ japonskih rek, slavna po lovu z živo vabnico.",
+   "identify": "Vitko olivnosrebrno telo z rumeno liso za škrgami in majhna tolščena plavut.",
+   "where": "Bistre, kamnite reke z algami na skalah.",
+   "when": "Na Japonskem od junija do septembra.",
+   "tactics": "Ustaljeni aju napade vabnico, ki vstopi na njegovo ozemlje, in se zapne na vlečene trnke.",
+   "eating": "Poletna poslastica, soljena in pečena na žaru.",
+   "care": "Na Japonskem potrebujete rečno dovolilnico. Sezone so stroge.",
+   "baits": [
+    "Živ aju kot vabnica"
+   ],
+   "lures": [
+    "Wobbler v obliki aju",
+    "Majhna mokra muha"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSpottedChar": {
+   "name": "Belopegasta zlatovčica",
+   "summary": "Iwana, zlatovčica gorskih povirij na Japonskem in ruskem Daljnem vzhodu.",
+   "identify": "Temno telo z bledimi okroglimi pikami, spodnje plavuti z belim robom in brez črnih pik.",
+   "where": "Mrzli povirni potoki, tolmuni in gorska jezera; nekatere gredo v morje.",
+   "when": "Od pomladi do septembra.",
+   "tactics": "Približajte se od spodaj in spustite vabo v majhne žepe za skalami.",
+   "eating": "Dobra na žaru s soljo.",
+   "care": "Lokalni staleži so majhni. Večino rib spustite in upoštevajte lovopuste.",
+   "baits": [
+    "Črv",
+    "Lososove ikre",
+    "Ličinka žuželke"
+   ],
+   "lures": [
+    "Majhna vrtavka",
+    "Tonoča vaba v obliki ribice",
+    "Suha muha"
+   ],
+   "lookAlikes": {
+    "arcticChar": "Arktična zlatovčica ima manjše, pogosto rožnate pike in živi severneje."
+   }
+  },
+  "masuSalmon": {
+   "name": "Masu losos",
+   "summary": "Yamame v potoku in sakuramasu iz morja: češnjev losos Japonske.",
+   "identify": "Rečne ribe so srebrne s temnimi ovalnimi progami; morske so svetlo srebrne z malo pikami.",
+   "where": "Hladne reke in obale Japonske, Koreje in vzhodne Rusije.",
+   "when": "Spomladanska selitev iz morja v času cvetenja češenj; potočne ribe do septembra.",
+   "tactics": "Za morske ribe žlico počasi vodite v loku skozi globoke tokove. Za yamame uporabljajte majhne ribice proti toku.",
+   "eating": "Zelo fino rožnato meso.",
+   "care": "Na Japonskem veljajo lovopusti in rečne dovolilnice.",
+   "baits": [
+    "Lososove ikre",
+    "Črv"
+   ],
+   "lures": [
+    "Žlica",
+    "Tonoča vaba v obliki ribice",
+    "Mokra muha"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Srebrni losos ima pike na zgornjem delu repa in bele dlesni."
+   }
+  },
+  "gibelCarp": {
+   "name": "Srebrni koreselj",
+   "summary": "Odporen srebrni sorodnik zlate ribice, pogost od Sibirije do Donave in Balkana.",
+   "identify": "Srebrnosivo visoko telo z velikimi luskami, brez brkov, z ravno ali rahlo vbočeno hrbtno plavutjo.",
+   "where": "Ribniki, počasne reke, kanali in brakične lagune.",
+   "when": "Od pomladi do jeseni. Hrani se zgodaj in pozno.",
+   "tactics": "Lovite z lahkim plovcem blizu rastja in krmite malo in pogosto.",
+   "eating": "V vzhodni Evropi in Aziji ga jedo, a je koščen.",
+   "care": "Ne prenašajte ga med vodami: izpodriva druge ribe.",
+   "baits": [
+    "Črv",
+    "Ličinka muhe",
+    "Koruza",
+    "Testo"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "crucianCarp": "Koreselj je zlatkast in ima zaobljeno hrbtno plavut.",
+    "commonCarp": "Krap ima brke."
+   }
+  },
+  "amurCatfish": {
+   "name": "Amurski som",
+   "summary": "Namazu, nočni som rek in riževih kanalov vzhodne Azije.",
+   "identify": "Temno telo brez lusk, široka sploščena glava, pri odraslih štirje brki in zelo dolga predrepna plavut.",
+   "where": "Počasne reke, kanali, ribniki in jezovi.",
+   "when": "Od pozne pomladi do jeseni. Noč po dežju.",
+   "tactics": "Po temi počasi vlecite hrupno površinsko vabo ob bregu in počakajte, da začutite težo.",
+   "eating": "Marsikje ga jedo, pogosto ocvrtega.",
+   "care": "Uporabite prijemalo in velike ribe vrnite.",
+   "baits": [
+    "Črv",
+    "Žaba",
+    "Trak ribe"
+   ],
+   "lures": [
+    "Hrupen površinski plug",
+    "Jitterbug",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Som ima šest brkov in zraste precej večji."
+   }
+  },
+  "crevalleJack": {
+   "name": "Atlantski trnobok",
+   "summary": "Riba buldožje narave, ki drobiž napada ob plažah in obalnih zidovih na obeh straneh Atlantika.",
+   "identify": "Visoko srebrnorumeno telo, strma glava, temna pega na škržnem poklopcu in druga na prsni plavuti.",
+   "where": "Plaže, morski preliv v lagune, pristanišča in rečna ustja.",
+   "when": "Topli meseci, v tropih vse leto. Iščite skačoč drobiž.",
+   "tactics": "Vrzite v lov in hitro navijajte. Pripravite se na dolg, trmast boj.",
+   "eating": "Temno meso močnega okusa; takoj spustite kri.",
+   "care": "Večinoma ga spustijo. Primite ga ob repu in podprite trebuh.",
+   "baits": [
+    "Živ cipelj",
+    "Kozice",
+    "Narezana riba"
+   ],
+   "lures": [
+    "Popper",
+    "Kovinska žlica",
+    "Gumijasti shad"
+   ],
+   "lookAlikes": {
+    "giantTrevally": "Orjaški trnobok živi v Indijskem in Tihem oceanu in nima pege na prsni plavuti."
+   }
+  },
+  "leerfish": {
+   "name": "Lica",
+   "summary": "V Južni Afriki garrick, v Sredozemlju leerfish: eleganten površinski lovec rečnih ustij in plaž.",
+   "identify": "Dolgo, sploščeno srebrno telo s temno, valovito bočnico in brez vidnih lusk.",
+   "where": "Rečna ustja, plaže, pristanišča in lagune.",
+   "when": "Jeseni in pozimi v KwaZulu-Natalu, od pozne pomladi do jeseni v Sredozemlju.",
+   "tactics": "Živega ciplja vodite tik za lomečimi se valovi. Dajte ribi čas, da vabo obrne.",
+   "eating": "Povprečna za jed, živa je vredna več.",
+   "care": "Velike ribe spustite; v Južni Afriki so omejitve stroge.",
+   "baits": [
+    "Živ cipelj",
+    "Živa skakavka"
+   ],
+   "lures": [
+    "Površinski pencil",
+    "Popper",
+    "Velik gumijasti shad"
+   ],
+   "lookAlikes": {}
+  },
+  "galjoen": {
+   "name": "Galjoen",
+   "summary": "Narodna riba Južne Afrike, ki živi v peneči se vodi na skalah, ob katere butajo valovi.",
+   "identify": "Visoko, ovalno temno telo, ki menja barvo od srebrne do črne, z debelimi ustnicami in močnimi plavutmi.",
+   "where": "Valovanje nad skalami in jarki med algami ob obali Kapske in Namibije.",
+   "when": "Samo v odprti sezoni, v hladnejših mesecih. Najboljša je razburkana, peneča se voda.",
+   "tactics": "Lovite z majhnim močnim trnkom v peneči se vodi tik ob skalah.",
+   "eating": "Bogato meso s temnimi žilami, tradicionalno pečeno na žerjavici.",
+   "care": "Veljata lovopust in majhna dnevna omejitev, prodaja pa je prepovedana.",
+   "baits": [
+    "Rdeča vaba (red bait)",
+    "Školjke klapavice",
+    "Bela klapavica",
+    "Peščeni črv (sandworm)"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "whitemouthCroaker": {
+   "name": "Belousta grba",
+   "summary": "Corvina ali corvina rubia, vsakdanji ulov na plažah od Karibov do La Plate.",
+   "identify": "Srebrno telo z zlatim nadihom, poševne temne črte na hrbtu in drobni brki pod brado.",
+   "where": "Valovanje ob obali, rečna ustja in blatni zalivi.",
+   "when": "Pomlad in poletje v Argentini in Urugvaju, severneje vse leto.",
+   "tactics": "Talni sistem vrzite čez prvi peščeni nasip in palico držite v roki: prijemi so jasni in hitri.",
+   "eating": "Dobro belo meso.",
+   "care": "Majhne ribe vrnite. Ko jo potegnete iz vode, oddaja kruleče zvoke.",
+   "baits": [
+    "Kozice",
+    "Lignji",
+    "Trak ribe",
+    "Črv"
+   ],
+   "lures": [
+    "Majhna gumijasta vaba"
+   ],
+   "lookAlikes": {}
+  },
+  "fineFlounder": {
+   "name": "Perujska iverka",
+   "summary": "Lenguado, najbolj zaželena riba s plaž Peruja in severnega Čila.",
+   "identify": "Plošča z očmi na levi, rjava s svetlimi in temnimi pegami, s širokimi zobatimi usti.",
+   "where": "Peščene plaže, rečna ustja in kanali med skalami.",
+   "when": "Od pozne pomladi do jeseni, ob mirnem morju in čisti vodi.",
+   "tactics": "Hodite po plaži in vsak jarek preiščite s počasnim vodenjem pri dnu.",
+   "eating": "Klasična riba za ceviche.",
+   "care": "Upoštevajte najmanjšo mero; majhne iverke spustite.",
+   "baits": [
+    "Živ gavun",
+    "Peščeni rakec (emerita)"
+   ],
+   "lures": [
+    "Gumijasti shad",
+    "Vaba v obliki ribice",
+    "Kovinska žlica"
+   ],
+   "lookAlikes": {}
+  },
+  "corvinaDrum": {
+   "name": "Čilska korvina",
+   "summary": "Korvina iz Čila in Peruja, močna riba s plaž, ki jo lovijo ponoči in v peneči se vodi.",
+   "identify": "Srebrno telo s sivomodrim hrbtom, rahlo usločen profil in raven rep.",
+   "where": "Plaže z valovi, skalnati rtiči in rečna ustja.",
+   "when": "Pomlad in poletje. Mrak in noč ob zmernem valovanju.",
+   "tactics": "Vrzite daleč v jarek za prvim valom in ohranite napeto vrvico.",
+   "eating": "Odlično belo meso, priljubljeno za ceviche.",
+   "care": "Staleži so bili močno izlovljeni. Upoštevajte najmanjše mere.",
+   "baits": [
+    "Peščeni rakec (emerita)",
+    "Britvica",
+    "Trak ribe"
+   ],
+   "lures": [
+    "Vaba v obliki ribice",
+    "Kovinski jig",
+    "Gumijasti shad"
+   ],
+   "lookAlikes": {}
+  },
+  "turbot": {
+   "name": "Romb",
+   "summary": "Kralj plošč od Severnega do Črnega morja, kjer mu pravijo kalkan.",
+   "identify": "Skoraj okroglo telo z očmi na levi, brez lusk, a s koščenimi grčami, peščeno rjavo z drobnimi pikami, ki segajo na rep.",
+   "where": "Peščene, prodnate in školjčne sipine, 5 do 70 m.",
+   "when": "Spomladi v Črnem morju in Baltiku, od pomladi do jeseni v Severnem morju in Rokavskem prelivu.",
+   "tactics": "Nosite se s tokom po pobočjih peščenih sipin z dolgo predvrvico in celimi majhnimi ribami. Pred zatikom počakajte.",
+   "eating": "Med najboljšimi med vsemi morskimi ribami.",
+   "care": "V več črnomorskih državah je spomladi lovopust. Najmanjša mera velja skoraj povsod.",
+   "baits": [
+    "Živa peščena jegulja",
+    "Trak ribe",
+    "Papalina"
+   ],
+   "lures": [
+    "Gumijasta peščena jegulja",
+    "Žlica z vabo"
+   ],
+   "lookAlikes": {
+    "flounder": "Iverka ima hrapave zaplate vzdolž bočnice in nima velikih koščenih grč po telesu."
+   }
+  },
+  "horseMackerel": {
+   "name": "Navadni šnjur",
+   "summary": "Jatna riba pomolov in čolnov od Norveške do zahodne Afrike.",
+   "identify": "Vitko srebrnozeleno telo, veliko oko, temna pega na škržnem poklopcu in vrsta trdih lusk vzdolž boka.",
+   "where": "Pristanišča, pomoli in odprta voda nad peskom in grebenom.",
+   "when": "Poletje in jesen, najbolje v mraku in po temi.",
+   "tactics": "Peresa spustite v srednjo plast, najdite globino jate in se je držite.",
+   "eating": "Okusen, najboljši prekajen ali svež z žara.",
+   "care": "Pazite na ostre bodice ob predrepni plavuti in trde bočne luske.",
+   "baits": [
+    "Trak ribe",
+    "Peščeni črv (sandworm)",
+    "Kozice"
+   ],
+   "lures": [
+    "Sistem s peresi",
+    "Mikro jig",
+    "Majhna jig glava"
+   ],
+   "lookAlikes": {
+    "atlanticMackerel": "Skuša ima valovite temne proge na hrbtu in nima trdih bočnih lusk.",
+    "mediterraneanHorseMackerel": "Sredozemski šnjur ima ožje bočne luske, ki spredaj ostanejo majhne."
+   }
+  },
+  "mediterraneanHorseMackerel": {
+   "name": "Sredozemski šnjur",
+   "summary": "Stavrida ali istavrit, najpogosteje ujeta riba s črnomorskih pomolov.",
+   "identify": "Majhno vitko telo s sivozelenim hrbtom, srebrnim bokom in ozko vrsto trdih lusk.",
+   "where": "Pomoli, pristanišča in obalna voda, v gostih jatah.",
+   "when": "V Črnem morju od maja do novembra. Zvečer se jate približajo obali.",
+   "tactics": "Niz majhnih trnkov s peresi dvigujte in spuščajte skozi vodo, dokler ne najdete jate.",
+   "eating": "Zelo dober ocvrt ali rahlo nasoljen.",
+   "care": "Vzemite le toliko, kot boste pojedli. V črnomorskih državah veljajo najmanjše mere.",
+   "baits": [
+    "Kos kozice",
+    "Trak ribe",
+    "Peščeni črv (sandworm)"
+   ],
+   "lures": [
+    "Sistem s peresi",
+    "Drobcena gumijasta vaba"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Navadni šnjur ima široke bočne luske vzdolž vse bočnice in zraste večji."
+   }
+  },
+  "redMullet": {
+   "name": "Bradač",
+   "summary": "Barabulka ali barbun, majhna okusna talna riba Sredozemskega in Črnega morja.",
+   "identify": "Rožnato do rdeče telo, strma topa glava in dva dolga brka pod brado.",
+   "where": "Pesek in mulj od plaže do globoke vode.",
+   "when": "Od pozne pomladi do jeseni; zgodaj jeseni blizu plaž.",
+   "tactics": "Lovite z majhnimi trnki na dnu in lahkim svincem ter ga občasno premaknite, da dvignete pesek.",
+   "eating": "Poslastica, ocvrta cela.",
+   "care": "Veljajo najmanjše mere. Najmanjše ribe spustite.",
+   "baits": [
+    "Peščeni črv (sandworm)",
+    "Kozice",
+    "Školjke klapavice"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "goldenGreyMullet": {
+   "name": "Zlati cipelj",
+   "summary": "Najpogostejši cipelj na črnomorskih in sredozemskih plažah.",
+   "identify": "Sivomoder hrbet, srebrni boki z zlato pego na škržnem poklopcu in tanke ustnice.",
+   "where": "Plitve plaže, lagune, pristanišča in rečna ustja.",
+   "when": "Od pomladi do pozne jeseni, z najmočnejšimi selitvami septembra in oktobra.",
+   "tactics": "S plaže ponudite peščenega črva, ki lebdi tik nad dnom, v pristaniščih pa kruh pod lahkim plovcem.",
+   "eating": "Dobro meso iz čiste vode.",
+   "care": "Mehka usta se trgajo: uporabite podmetalko.",
+   "baits": [
+    "Peščeni črv (sandworm)",
+    "Kruh",
+    "Testo"
+   ],
+   "lures": [
+    "Majhna vrtavka s koščkom črva"
+   ],
+   "lookAlikes": {
+    "flatheadGreyMullet": "Glavati cipelj ima široko sploščeno glavo in maščobne veke."
+   }
+  },
+  "flatheadGreyMullet": {
+   "name": "Glavati cipelj",
+   "summary": "Cipelj toplih obal po vsem svetu, ki ga pogosto vidimo skakati v pristaniščih in lagunah.",
+   "identify": "Debelo sivosrebrno telo, široka sploščena glava, maščobne veke in blede proge vzdolž boka.",
+   "where": "Rečna ustja, lagune, pristanišča in spodnji tokovi rek.",
+   "when": "Topli meseci, z velikimi selitvami jeseni.",
+   "tactics": "Krmite s kruhom, da ribe privabite na površje, in ponudite majhen trnek na zelo tanki vrvici.",
+   "eating": "Dober svež; ikre sušijo kot bottargo ali karasumi.",
+   "care": "Raje uporabite podmetalko kot dvigovanje. Ne jejte rib iz onesnaženih pristanišč.",
+   "baits": [
+    "Kruh",
+    "Testo",
+    "Alge",
+    "Peščeni črv (sandworm)"
+   ],
+   "lures": [
+    "Muha iz kruha"
+   ],
+   "lookAlikes": {
+    "goldenGreyMullet": "Zlati cipelj ima zlato pego na škržnem poklopcu in ožjo glavo."
+   }
+  },
+  "roundGoby": {
+   "name": "Črnousti glavoč",
+   "summary": "Majhna talna riba iz Črnega in Kaspijskega morja, ki se je razširila v Baltik, Ren in Velika jezera.",
+   "identify": "Sivorjavo marogasto telo, velika glava, črna pega na prvi hrbtni plavuti in trebušni plavuti, zraščeni v prisesek.",
+   "where": "Kamni, pristaniški zidovi in klapavične plasti.",
+   "when": "Od pomladi do jeseni, ves dan.",
+   "tactics": "Majhen trnek spustite ob kamne in počakajte nekaj sekund.",
+   "eating": "Klasičen ocvrt ali posušen prigrizek ob Črnem morju.",
+   "care": "Invazivna vrsta v Baltiku, zahodni Evropi in Severni Ameriki: pred spustom preverite lokalna pravila in ga nikoli ne uporabljajte kot živo vabo.",
+   "baits": [
+    "Črv",
+    "Kozice",
+    "Školjke klapavice"
+   ],
+   "lures": [
+    "Drobcena gumijasta vaba"
+   ],
+   "lookAlikes": {}
+  },
+  "ponticShad": {
+   "name": "Črnomorska čepa",
+   "summary": "Selivska sledovka Črnega morja, znana kot donavski slanik.",
+   "identify": "Vitko srebrno telo z modrozelenim hrbtom, globoka zareza v zgornji čeljusti in veliki zobje.",
+   "where": "Črno in Azovsko morje; spomladi gre gor po Donavi, Dnepru in Donu.",
+   "when": "V rekah od marca do junija.",
+   "tactics": "Majhne bleščeče vabe mečite čez tok in pustite, da globoko zanihajo.",
+   "eating": "Mastna in cenjena soljena ali pečena na žaru.",
+   "care": "Med delom selitve je zaščitena ali velja lovopust. Staleži upadajo.",
+   "baits": [],
+   "lures": [
+    "Majhna žlica",
+    "Sistem s peresi",
+    "Majhna vrtavka"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticBonito": {
+   "name": "Palamida",
+   "summary": "Palamut v Turčiji: hiter majhen tun, čigar jesenska selitev napolni Bospor.",
+   "identify": "Jekleno moder hrbet s poševnimi temnimi progami, srebrn trebuh in velika zobata usta.",
+   "where": "Odprta obala, ožine in rti, blizu gladine.",
+   "when": "V Črnem morju in Bosporu od septembra do novembra; v Sredozemlju spomladi in jeseni.",
+   "tactics": "Majhne kovinske vabe vlecite ali mečite skozi jato in hitro navijajte.",
+   "eating": "Bogato meso, pečeno na žaru ali nasoljeno kot lakerda.",
+   "care": "Takoj spustite kri in ohladite.",
+   "baits": [
+    "Živ šnjur",
+    "Trak ribe"
+   ],
+   "lures": [
+    "Sistem s peresi",
+    "Kovinski jig",
+    "Žlica za vlečenje"
+   ],
+   "lookAlikes": {
+    "skipjackTuna": "Črtasti tun ima proge na trebuhu, ne na hrbtu."
+   }
+  },
+  "commonDentex": {
+   "name": "Zobatec",
+   "summary": "Najmočnejši šparelj sredozemskih grebenov in trofeja potrpežljivih ribičev.",
+   "identify": "Visoko jekleno modro telo z majhnimi temnimi pikami, rožnatim nadihom in velikimi zobmi kot podočniki.",
+   "where": "Skalnata pobočja, prepadi in razbitine od 10 do 100 m.",
+   "when": "Pomlad in jesen.",
+   "tactics": "Živega lignja počasi vlecite tik ob dnu vzdolž prepada.",
+   "eating": "Odlično belo meso.",
+   "care": "Uvrščen med ranljive vrste. Obdržite jih malo in upoštevajte lokalne omejitve.",
+   "baits": [
+    "Živ lignj",
+    "Živa iglica",
+    "Živa bukva"
+   ],
+   "lures": [
+    "Počasni kovinski jig",
+    "Inchiku",
+    "Kabura"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSeabream": {
+   "name": "Šarg",
+   "summary": "Sargo ali sargus, šparelj peneče se vode ob skalnatih sredozemskih in atlantskih obalah.",
+   "identify": "Ovalno srebrno telo s tankimi temnimi progami, temen obroč pred repom in močni sprednji zobje.",
+   "where": "Skale, ki jih obliva morje, valobrani in klapavične plasti.",
+   "when": "Vse leto; najboljše je razburkano morje po nevihti.",
+   "tactics": "Lovite s plovcem ali lahkim svincem v peneči se vodi blizu skal.",
+   "eating": "Zelo dober na žaru.",
+   "care": "Veljajo najmanjše mere. Pazite na bodice.",
+   "baits": [
+    "Rak",
+    "Školjke klapavice",
+    "Kozice",
+    "Kruh"
+   ],
+   "lures": [
+    "Majhna gumijasta vaba"
+   ],
+   "lookAlikes": {
+    "giltheadBream": "Orada ima zlato progo med očmi in nima temnega obroča pri repu."
+   }
+  },
+  "meagre": {
+   "name": "Navadna grba",
+   "summary": "Največja riba iz družine grb v Sredozemlju in vzhodnem Atlantiku.",
+   "identify": "Dolgo srebrno bronasto telo, zlata notranjost ust, valovita vrsta bledih pik in raven do zaobljen rep.",
+   "where": "Rečna ustja, plaže z valovi, lagune in grebeni.",
+   "when": "Od pomladi do jeseni. Mrak in noč ob menjavi plime.",
+   "tactics": "Kanale v rečnih ustjih preiščite s počasno, globoko mehko vabo ali lovite z živim cipljem pri dnu.",
+   "eating": "Zelo dobro čvrsto belo meso.",
+   "care": "Majhne ribe vrnite: dozori šele pri približno 60 do 80 cm.",
+   "baits": [
+    "Živ cipelj",
+    "Sipa",
+    "Lignji"
+   ],
+   "lures": [
+    "Velik gumijasti shad",
+    "Vaba v obliki ribice"
+   ],
+   "lookAlikes": {
+    "mulloway": "Japonska grba živi v Avstraliji, južni Afriki in vzhodni Aziji.",
+    "europeanSeaBass": "Brancin ima dve jasno ločeni hrbtni plavuti in bodice na škržnem poklopcu."
+   }
+  },
+  "haddock": {
+   "name": "Vahnja",
+   "summary": "Sorodnica trske iz hladnih severnih voda, priljubljena med ribiči na čolnih in v lokalih s fish and chips.",
+   "identify": "Siv hrbet, črna bočnica, temen „prstni odtis“ nad prsno plavutjo in drobcen brček.",
+   "where": "Peščeno, prodnato in školjčno dno, večinoma 40 do 150 m.",
+   "when": "Od pomladi do jeseni s čolnov. V nekaterih fjordih ob obali vse leto.",
+   "tactics": "Lovite z majhnimi trnki z vabo tik ob dnu in zatikajte nežno.",
+   "eating": "Odlična, sveža ali prekajena.",
+   "care": "Ribe iz globine spust redko preživijo: ko imate dovolj, nehajte.",
+   "baits": [
+    "Školjke klapavice",
+    "Peščeni črv (sandworm)",
+    "Trak lignja",
+    "Kozice"
+   ],
+   "lures": [
+    "Majhen pilker s trnki z vabo"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Trska ima svetlo bočnico in nima temne lise na rami."
+   }
+  },
+  "ling": {
+   "name": "Leng",
+   "summary": "Dolga, močna riba razbitin in grebenov severovzhodnega Atlantika.",
+   "identify": "Jegulji podobno rjavo marmorirano telo, dolga druga hrbtna plavut, brk in močni zobje.",
+   "where": "Razbitine in razgibano dno, običajno 60 do 400 m.",
+   "when": "Od pomladi do jeseni, ko lahko čolni dosežejo globoka mesta.",
+   "tactics": "Lovite z veliko ribjo vabo na debeli vrvici tik nad razbitino in takoj dvignite.",
+   "eating": "Čvrsto belo meso, tudi sušeno in soljeno.",
+   "care": "Malo jih preživi dvig iz globine. Obdržite le, kar potrebujete.",
+   "baits": [
+    "Cela skuša",
+    "Lignji",
+    "Trak ribe"
+   ],
+   "lures": [
+    "Težak pilker",
+    "Velik gumijasti shad"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticHalibut": {
+   "name": "Atlantski halibut",
+   "summary": "Orjaška plošča Norveške, Islandije in Kanade ter sanjski ulov severnega ribolova s čolna.",
+   "identify": "Zelo velika plošča z očmi na desni, zgoraj temna, spodaj bela, z vbočenim repom.",
+   "where": "Pesek in pobočja ob močnem toku, 10 do 200 m.",
+   "when": "Od maja do septembra na Norveškem. Ure okoli menjave plime.",
+   "tactics": "Z velikim shadom blizu dna se nosite po pobočju. Pustite ribi jemati vrvico in ob čolnu ostanite mirni.",
+   "eating": "Vrhunsko belo meso; najboljše so srednje velike ribe.",
+   "care": "V delih območja ogrožen. Norveška določa mere in lovopust: velike drstnice spustite.",
+   "baits": [
+    "Cel črni polak",
+    "Skuša",
+    "Slanik"
+   ],
+   "lures": [
+    "Velik gumijasti shad",
+    "Težak jig"
+   ],
+   "lookAlikes": {
+    "pacificHalibut": "Pacifiški halibut živi samo v severnem Pacifiku."
+   }
+  },
+  "commonDab": {
+   "name": "Limanda",
+   "summary": "Najštevilčnejša plošča Severnega morja in prijazen cilj za začetnike.",
+   "identify": "Majhna plošča z očmi na desni, peščeno rjava, hrapava na otip, z ostrim lokom bočnice.",
+   "where": "Pesek in mulj od plaže do približno 100 m.",
+   "when": "Od jeseni do pomladi s plaž, s čolnov vse leto.",
+   "tactics": "Uporabite majhne trnke s črvom na dnu in nad njimi dodajte pisane kroglice.",
+   "eating": "Sladkasto meso, dobra ocvrta cela.",
+   "care": "Ribe, premajhne za jed, vrnite.",
+   "baits": [
+    "Peščeni črv (sandworm)",
+    "Peščeni črv (lugworm)",
+    "Trak ribe"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "flounder": "Iverka je razen hrapavih zaplat gladka in ima skoraj ravno bočnico.",
+    "plaice": "Plošča ima oranžne pege in gladko kožo."
+   }
+  },
+  "pacificHalibut": {
+   "name": "Pacifiški halibut",
+   "summary": "Velika plošča Aljaske, Britanske Kolumbije in Beringovega morja.",
+   "identify": "Velika, vitka plošča z očmi na desni, zgoraj temno marogasta, z belim trebuhom in rahlo vbočenim repom.",
+   "where": "Pesek in prod ob grebenih, 10 do 200 m.",
+   "when": "Od maja do septembra.",
+   "tactics": "Zasidrajte se ali se nosite s tokom z vabo na krožnem trnku na dnu ob mirovanju plime in pustite, da se palica upogne.",
+   "eating": "Čvrsto, blago belo meso.",
+   "care": "Potrebna je dovolilnica in veljajo letna pravila. Velike samice nežno spustite ob boku.",
+   "baits": [
+    "Slanik",
+    "Lososov trebuh",
+    "Hobotnica",
+    "Lignji"
+   ],
+   "lures": [
+    "Težak kovinski jig",
+    "Velik grub"
+   ],
+   "lookAlikes": {
+    "atlanticHalibut": "Atlantski halibut živi samo v severnem Atlantiku.",
+    "californiaHalibut": "Kalifornijska iverka ima velika zobata usta in živi južneje."
+   }
+  },
+  "lingcod": {
+   "name": "Lingcod",
+   "summary": "Zobat grebenski lovec pacifiške obale; kljub imenu ni ne leng ne trska.",
+   "identify": "Dolgo marogasto telo od rjave do modrozelene, zelo velika usta z ostrimi zobmi in ena dolga hrbtna plavut.",
+   "where": "Skalnati grebeni, robovi gozdov rjavih alg in podvodni vrhovi, 10 do 150 m.",
+   "when": "Od pozne pomladi do jeseni; marsikje je pozimi lovopust, ko samci varujejo ikre.",
+   "tactics": "Z veliko vabo ali jigom poskakujte po vrhu skal in ribo hitro dvignite stran od skrivališč.",
+   "eating": "Odličen; surovo meso je včasih modro in ob kuhanju pobeli.",
+   "care": "Veljajo najmanjše mere. Nima zračnega mehurja, zato spust dobro preživi.",
+   "baits": [
+    "Živ terpug",
+    "Slanik",
+    "Lignji"
+   ],
+   "lures": [
+    "Težak jig",
+    "Velik swimbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pinkSalmon": {
+   "name": "Grbavi losos",
+   "summary": "Najmanjši in najštevilčnejši pacifiški losos s strogo dveletnim življenjem.",
+   "identify": "Srebrn z velikimi ovalnimi pegami na hrbtu in repu; samcem ob drsti zraste visoka grba.",
+   "where": "Obale in reke severnega Pacifika; naseljen v severni Rusiji in zdaj opažen na Norveškem in Škotskem.",
+   "when": "Od julija do septembra. V mnogih rekah so močne selitve le vsako drugo leto.",
+   "tactics": "Majhne rožnate vabe mečite v potujoče jate blizu rečnih ustij.",
+   "eating": "Blago bledo meso; najboljše sveže iz morja.",
+   "care": "Na Norveškem in v Veliki Britaniji je invaziven: upoštevajte lokalna pravila o prijavi in usmrtitvi.",
+   "baits": [
+    "Lososove ikre",
+    "Trak slanika"
+   ],
+   "lures": [
+    "Majhna rožnata žlica",
+    "Vrtavka",
+    "Rožnat jig"
+   ],
+   "lookAlikes": {
+    "chumSalmon": "Losos keta nima pik."
+   }
+  },
+  "sockeyeSalmon": {
+   "name": "Rdeči losos",
+   "summary": "Rdeči losos Aljaske, Britanske Kolumbije in Kamčatke; ribam, zaprtim v celini, pravijo kokanee.",
+   "identify": "Svetlo srebrn z modrim hrbtom in skoraj brez pik; ob drsti pordeči, glava pa ozeleni.",
+   "where": "Obala in reke z jezeri v zgornjem toku; kokanee živi v mrzlih jezerih.",
+   "when": "V večini rek od junija do avgusta.",
+   "tactics": "V plitvinah ob robu spuščajte majhno muho na višini rib. Za kokanee počasi vlecite majhne vabe.",
+   "eating": "Temno rdeče in bogato meso, eden najboljših lososov.",
+   "care": "Pravila se med sezono spreminjajo. Pred vsakim izletom preverite, kje in kdaj je lov dovoljen.",
+   "baits": [
+    "Lososove ikre, kjer so dovoljene"
+   ],
+   "lures": [
+    "Redko vezana muha",
+    "Majhna žlica",
+    "Majhen jig"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Srebrni losos ima črne pike na hrbtu in zgornjem delu repa."
+   }
+  },
+  "chumSalmon": {
+   "name": "Losos keta",
+   "summary": "Močan pozni selivski losos in najpomembnejši losos severne Japonske.",
+   "identify": "Srebrn brez izrazitih pik; drsteče se ribe imajo vijolične in zelene proge ter velike zobe.",
+   "where": "Obale severnega Pacifika, rečna ustja in spodnji tokovi rek.",
+   "when": "Od septembra do decembra.",
+   "tactics": "V rečnih ustjih ob plimi lovite z jigom ali žlico pod plovcem.",
+   "eating": "Pusto bledo meso; ikre so cenjene.",
+   "care": "Na Japonskem je rečni lov na lososa večinoma prepovedan; na morju veljajo lokalna pravila.",
+   "baits": [
+    "Lososove ikre",
+    "Trak slanika",
+    "Trak lignja"
+   ],
+   "lures": [
+    "Žlica s plovcem",
+    "Jig za trzanje",
+    "Muha"
+   ],
+   "lookAlikes": {
+    "pinkSalmon": "Grbavi losos je manjši in ima velike ovalne pege na repu."
+   }
+  },
+  "californiaHalibut": {
+   "name": "Kalifornijska iverka",
+   "summary": "Plošča kalifornijskih in mehiških plaž in zalivov.",
+   "identify": "Rjava marogasta plošča z velikimi zobatimi usti in visokim lokom bočnice.",
+   "where": "Peščeni zalivi, obalno valovanje in robovi kanalov do 50 m.",
+   "when": "Pomlad in poletje.",
+   "tactics": "Živo vabo spuščajte po peščenih pobočjih ali hodite po plaži s počasnim swimbaitom.",
+   "eating": "Zelo dobro belo meso.",
+   "care": "V Kaliforniji velja najmanjša mera. Uporabite podmetalko.",
+   "baits": [
+    "Živ inčun",
+    "Živ grunion",
+    "Lignji"
+   ],
+   "lures": [
+    "Swimbait",
+    "Jerkbait",
+    "Žlica"
+   ],
+   "lookAlikes": {
+    "summerFlounder": "Poletna iverka živi na atlantski obali."
+   }
+  },
+  "kelpBass": {
+   "name": "Kelpov brancin",
+   "summary": "Calico bass, priljubljenec južnokalifornijskih gozdov rjavih alg.",
+   "identify": "Rjavo do olivno telo z bledimi oglatimi lisami in bodičasta hrbtna plavut.",
+   "where": "Polja rjavih alg, skale v valovanju in grebeni.",
+   "when": "Od pomladi do jeseni.",
+   "tactics": "Mečite v vrzeli med algami in ribo takoj obrnite.",
+   "eating": "Dober, a veliko ribičev ga spusti.",
+   "care": "Raste počasi: veljajo mere in dnevne omejitve. Velike spustite.",
+   "baits": [
+    "Živa sardela",
+    "Lignji",
+    "Inčun"
+   ],
+   "lures": [
+    "Swimbait proti zatikanju",
+    "Površinska kovinska vaba",
+    "Jerkbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pacificCod": {
+   "name": "Pacifiška trska",
+   "summary": "Trska Aljaske, Japonske in Koreje, ki jo lovijo nad globokim peščenim dnom.",
+   "identify": "Rjavosivo marogasto telo s tremi hrbtnimi plavutmi, svetlo bočnico in dolgim brkom na bradi.",
+   "where": "Pesek in prod, večinoma 50 do 250 m; pozimi plitveje.",
+   "when": "Pozimi v Koreji in na Japonskem, od pomladi do jeseni na Aljaski.",
+   "tactics": "Z jigom poskakujte po dnu in ga stalno premikajte.",
+   "eating": "Blago belo meso, priljubljeno v zimskih juhah.",
+   "care": "Ribe iz globine slabo preživijo. Nehajte, ko imate dovolj.",
+   "baits": [
+    "Lignji",
+    "Slanik",
+    "Hobotnica"
+   ],
+   "lures": [
+    "Težak kovinski jig"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Trska živi v severnem Atlantiku."
+   }
+  },
+  "nileTilapia": {
+   "name": "Nilska tilapija",
+   "summary": "Najbolj razširjena gojena tilapija, zdaj divja v toplih jezerih po vseh tropih.",
+   "identify": "Visoko sivo telo s tankimi temnimi progami in pravilne proge čez repno plavut.",
+   "where": "Plitva jezera, ribniki, počasne reke in zbiralniki.",
+   "when": "Vse leto v topli vodi. Jutra in pozna popoldneva.",
+   "tactics": "Lovite z majhnim trnkom in plovcem ob rastju ter malo krmite.",
+   "eating": "Priljubljeno blago belo meso.",
+   "care": "Ne prenašajte je v druge vode, kjer izriva domorodne ribe.",
+   "baits": [
+    "Črv",
+    "Testo",
+    "Kruh",
+    "Alge"
+   ],
+   "lures": [
+    "Drobcen jig",
+    "Majhna nimfa"
+   ],
+   "lookAlikes": {
+    "mozambiqueTilapia": "Mozambiška tilapija nima prog na repu, samci pa počrnijo."
+   }
+  },
+  "nilePerch": {
+   "name": "Nilski ostriž",
+   "summary": "Velikan Viktorijinega jezera, Albertovega jezera in Nila.",
+   "identify": "Masivno srebrnomodro telo, temno oko z rumenim obročem, vbočen profil glave in zaobljen rep.",
+   "where": "Skalnati rti in prepadi v velikih jezerih ter hitri tolmuni pod slapovi.",
+   "when": "Vse leto; suhi meseci so najbolj stanovitni.",
+   "tactics": "Velike potopne vabe vlecite ob skalnatih obalah ali lovite z živo tilapijo v močnih vrtincih pod slapovi.",
+   "eating": "Čvrsto belo meso, ki ga veliko izvažajo.",
+   "care": "V Viktorijino jezero je naseljen, v Nilu je domoroden. Težke ribe podpirajte v vodi.",
+   "baits": [
+    "Živa tilapija"
+   ],
+   "lures": [
+    "Velik globoko potopni plug",
+    "Velik gumijasti shad"
+   ],
+   "lookAlikes": {
+    "barramundi": "Barramundi živi v Aziji in Avstraliji in ima vitkejše telo."
+   }
+  },
+  "africanTigerfish": {
+   "name": "Afriška tigrasta riba",
+   "summary": "Progasti borec Zambezija in Okavanga z zobmi, ki se zaklenejo kot past.",
+   "identify": "Srebrno telo s tankimi črnimi progami, rdeče in rumene plavuti ter veliki, vidni zobje.",
+   "where": "Velike tople reke in jezera, kot je Kariba, blizu toka in prepadov.",
+   "when": "Od avgusta do novembra, ko se voda segreva.",
+   "tactics": "Uporabite jekleno predvrvico in ostre trnke, zatikajte močno in pričakujte skoke. Mnoge ribe trnek otresejo.",
+   "eating": "Koščena in jo redko jedo.",
+   "care": "Zunaj vode občutljiva: hitro jo spustite. Uporabljajte dolge klešče.",
+   "baits": [
+    "Ribji filet",
+    "Majhne žive ribe",
+    "Kapenta"
+   ],
+   "lures": [
+    "Vrtavka",
+    "Žlica",
+    "Vaba v obliki ribice",
+    "Muha Clouser"
+   ],
+   "lookAlikes": {}
+  },
+  "sharptoothCatfish": {
+   "name": "Afriški som",
+   "summary": "V Južni Afriki barbel: žilav som, ki diha zrak in živi po vsej Afriki.",
+   "identify": "Dolgo temno telo, sploščena koščena glava, štirje pari brkov ter dolgi mehki hrbtna in predrepna plavut.",
+   "where": "Zajezitve, počasne reke, močvirja in poplavne ravnice.",
+   "when": "Topli meseci, zlasti po dežju in ponoči.",
+   "tactics": "Smrdečo vabo vrzite blizu trstja in jo pustite na dnu.",
+   "eating": "Veliko ga jedo.",
+   "care": "Pazite na ostre bodice v prsnih plavutih. V Afriki ga hitro vrnite; kjer je invaziven, na primer v Indiji in Braziliji, upoštevajte lokalna pravila, ki lahko spuščanje prepovedujejo.",
+   "baits": [
+    "Ribja glava",
+    "Piščančja jetra",
+    "Črv",
+    "Rak"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Velika muha"
+   ],
+   "lookAlikes": {}
+  },
+  "smallmouthYellowfish": {
+   "name": "Malousta rumena mrena",
+   "summary": "Klasična rečna riba rek Vaal in Orange, močna za svojo velikost.",
+   "identify": "Olivnozlato vitko telo, majhna podstojna usta in dva para brkov.",
+   "where": "Hitre brzice in tokovi čez kamenje.",
+   "when": "Od septembra do aprila.",
+   "tactics": "Nimfe na kratki vrvici spuščajte skozi brzice in ob vsakem postanku dvignite.",
+   "eating": "Večinoma jo spustijo.",
+   "care": "Varujejo jo mere in dnevne omejitve. Mnogi klubi zahtevajo, da spustite vse ribe.",
+   "baits": [
+    "Črv",
+    "Koruza",
+    "Rak",
+    "Testo"
+   ],
+   "lures": [
+    "Obtežena nimfa",
+    "Majhna vrtavka"
+   ],
+   "lookAlikes": {}
+  },
+  "mozambiqueTilapia": {
+   "name": "Mozambiška tilapija",
+   "summary": "V Južni Afriki blue kurper, odporna tilapija toplih rek in lagun.",
+   "identify": "Sivoolivno visoko telo; samci v drsti počrnijo, imajo belo grlo in rdeče robove plavuti.",
+   "where": "Zarasli robovi, počasne reke, zajezitve in brakične lagune.",
+   "when": "Od pomladi do jeseni.",
+   "tactics": "Lovite z lahkim plovcem ob trstju ali spomladi z majhno vrtavko ob gnezdih.",
+   "eating": "Dobro belo meso.",
+   "care": "Doma je ranljiva zaradi križanja z nilsko tilapijo, v Avstraliji pa je škodljivka, ki je ne smete vrniti v vodo.",
+   "baits": [
+    "Črv",
+    "Koruza",
+    "Testo"
+   ],
+   "lures": [
+    "Majhna vrtavka",
+    "Drobcena gumijasta vaba",
+    "Nimfa"
+   ],
+   "lookAlikes": {
+    "nileTilapia": "Nilska tilapija ima pravilne proge čez repno plavut."
+   }
+  },
+  "peacockBass": {
+   "name": "Pavji ostriž",
+   "summary": "Tucunaré, eksplozivni površinski lovec Amazonije in kanalov na Floridi.",
+   "identify": "Zlatozeleno telo s tremi temnimi progami ali lisami in očesasta pega na repu.",
+   "where": "Lagune, počasne reke, zbiralniki in kanali ob lesu.",
+   "when": "Sušna doba, ko je voda nizka in bistra.",
+   "tactics": "Glasno površinsko vabo vodite mimo lesa in uporabite močno vrvico. Po zgrešenem napadu vrzite znova.",
+   "eating": "Dobro belo meso; spuščanje je običajno.",
+   "care": "Parov, ki varujejo mladice, ne motite. V mnogih brazilskih zveznih državah veljajo omejitve.",
+   "baits": [
+    "Žive ribe",
+    "Kozice"
+   ],
+   "lures": [
+    "Vaba s propelerjem",
+    "Površinski walker",
+    "Vaba v obliki ribice",
+    "Muha streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenDorado": {
+   "name": "Zlati dorado",
+   "summary": "Zlati tiger rek Parana in Urugvaj, slaven po skokih.",
+   "identify": "Svetleče zlato telo s tankimi temnimi črtami, močna čeljust in oranžen rep s črno progo.",
+   "where": "Hitra voda, skalni pragovi in rečna ustja v porečjih Parane, Paragvaja in Urugvaja.",
+   "when": "Od avgusta do novembra in v topli sezoni, kjer je lov odprt.",
+   "tactics": "Z jekleno predvrvico mečite čez hiter tok ob bregovih in skalah. Zatikajte močno.",
+   "eating": "Dober, a skoraj povsod prosijo, da ga spustite.",
+   "care": "V mnogih provincah in zveznih državah samo ujemi in spusti. Med drstjo lovopust.",
+   "baits": [
+    "Živa jegulja",
+    "Živa morenita",
+    "Živ sábalo"
+   ],
+   "lures": [
+    "Vaba v obliki ribice",
+    "Žlica",
+    "Velik streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "pacu": {
+   "name": "Pacu",
+   "summary": "Okrogel, močan sadjejedec iz Parane in Pantanala.",
+   "identify": "Visoko, sploščeno sivo telo z rumenooranžnim trebuhom in zobje kot kočniki.",
+   "where": "Poplavljen gozd, rečni bregovi s sadnim drevjem in globoki zavoji.",
+   "when": "Visoka voda, ko pada sadje, približno od novembra do marca, zunaj lovopustov.",
+   "tactics": "Sadje ali testo tiho spustite pod drevje in pustite, da naravno potone.",
+   "eating": "Priljubljena jedilna riba.",
+   "care": "Med drstjo (piracema) je lovopust. Veljajo najmanjše mere.",
+   "baits": [
+    "Sadje",
+    "Rak",
+    "Koruza",
+    "Testo"
+   ],
+   "lures": [
+    "Muha v obliki sadeža"
+   ],
+   "lookAlikes": {
+    "tambaqui": "Tambaqui živi v Amazonki in Orinoku in je spodaj temnejši."
+   }
+  },
+  "redBelliedPiranha": {
+   "name": "Rdeča piranja",
+   "summary": "Slavna piranja Amazonije in Pantanala: majhna, predrzna in lahka za ulov.",
+   "identify": "Visoko srebrnosivo telo z rdečim grlom in trebuhom ter močna zobata spodnja čeljust.",
+   "where": "Počasne reke, lagune in poplavne ravnice.",
+   "when": "Sušna doba, ko se ribe zberejo v usihajočih kotanjah.",
+   "tactics": "Uporabite kratko jekleno predvrvico in zatikajte ob prvem udarcu.",
+   "eating": "Uporabljajo jo za juho.",
+   "care": "Zobje režejo globoko. Držite jo za glavo in odpnite s kleščami.",
+   "baits": [
+    "Surovo meso",
+    "Trak ribe"
+   ],
+   "lures": [
+    "Majhna kovinska žlica"
+   ],
+   "lookAlikes": {
+    "pacu": "Pacu ima ploske drobilne zobe in zraste precej večji."
+   }
+  },
+  "spottedSorubim": {
+   "name": "Pegasti sorubim",
+   "summary": "Pintado ali surubí, veliki pegasti som rek Parana in São Francisco.",
+   "identify": "Dolgo sivo telo z okroglimi črnimi pegami, dolga sploščena glava in šest brkov.",
+   "where": "Globoke struge, rečni zavoji in jame.",
+   "when": "Topli meseci zunaj lovopusta. Najboljša je noč.",
+   "tactics": "Veliko živo vabo ponudite na dnu globoke struge in pred zatikom pustite, da riba odplava.",
+   "eating": "Zelo dobro meso, skoraj brez kosti.",
+   "care": "Staleži upadajo. Upoštevajte lovopuste in mere ter velike ribe spustite.",
+   "baits": [
+    "Živa jegulja",
+    "Žive ribe",
+    "Trak ribe"
+   ],
+   "lures": [
+    "Velik globoko potopni plug"
+   ],
+   "lookAlikes": {}
+  },
+  "tambaqui": {
+   "name": "Tambaqui",
+   "summary": "Največji luskinasti sadjejedec Amazonije.",
+   "identify": "Visoko telo, zgoraj temno olivno in spodaj črno, z močnimi zobmi za trenje oreščkov.",
+   "where": "Poplavljen gozd in jezera Amazonke in Orinoka.",
+   "when": "Visoka voda, ko padajo sadeži in semena.",
+   "tactics": "Z vrhom palice nežno udarjajte po gladini kot padajoče sadje, nato pustite vabo potoniti.",
+   "eating": "Ena najbolj priljubljenih namiznih rib Amazonije.",
+   "care": "V Braziliji veljata lovopust in najmanjša mera.",
+   "baits": [
+    "Sadje",
+    "Semena",
+    "Testo",
+    "Koruza"
+   ],
+   "lures": [
+    "Muha v obliki sadeža"
+   ],
+   "lookAlikes": {
+    "pacu": "Pacu ima rumenooranžen trebuh in živi južneje."
+   }
+  },
+  "trahira": {
+   "name": "Trahira",
+   "summary": "Traíra ali tararira, divja plenilka iz zasede v ribnikih in počasnih vodah po vsej Južni Ameriki.",
+   "identify": "Okroglo rjavo marogasto telo, velika glava s številnimi zobmi in brez majhne tolščene plavuti.",
+   "where": "Zarasli ribniki, lagune in počasni potoki.",
+   "when": "Topli meseci; vroči, mirni dnevi.",
+   "tactics": "Žabo proti zatikanju počasi vlecite čez rastline in uporabite jekleno predvrvico.",
+   "eating": "Okusna, a polna drobnih koščic.",
+   "care": "Po ulovu grize. Prste držite stran in uporabite klešče.",
+   "baits": [
+    "Trak ribe",
+    "Majhne žive ribe",
+    "Žaba"
+   ],
+   "lures": [
+    "Žaba proti zatikanju",
+    "Površinski plug",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pejerrey": {
+   "name": "Pejerrey",
+   "summary": "Gavun argentinskih lagun in razlog za cele zime ribolova s plovcem.",
+   "identify": "Vitko, svetlo telo z izrazito srebrno progo in majhna koničasta usta.",
+   "where": "Lagune pamp, zbiralniki in La Plata.",
+   "when": "Hladni meseci, približno od maja do septembra.",
+   "tactics": "Lovite s tremi majhnimi plovci v vrsti z vabami na različnih globinah in jih pustite nositi vetru.",
+   "eating": "Nežno belo meso, krajevna poslastica.",
+   "care": "V provinci Buenos Aires veljajo dnevne omejitve in lovopusti.",
+   "baits": [
+    "Majhne žive ribe",
+    "Črv",
+    "Trak ribe"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "arapaima": {
+   "name": "Arapajma",
+   "summary": "Pirarucu, ena največjih sladkovodnih rib na svetu, ki se dviga po zrak.",
+   "identify": "Zelo dolgo telo z ogromnimi luskami, spredaj sivozeleno in proti repu rdeče, ter sploščena koščena glava.",
+   "where": "Jezera in počasni rokavi Amazonke in Essequiba; na Tajskem naseljena v ribnike.",
+   "when": "Sušna doba, ko so jezera odrezana od reke.",
+   "tactics": "Počakajte, da se riba prevali na gladini, vrzite pred njo in večkrat močno zatezite.",
+   "eating": "Tradicionalna hrana; samo iz upravljanega ribolova.",
+   "care": "Zaščitena na večini območja. Lovite le z licenciranimi vodniki in ribo pustite v vodi, kjer lahko diha.",
+   "baits": [
+    "Žive ribe",
+    "Mrtve ribe"
+   ],
+   "lures": [
+    "Velik streamer",
+    "Gumijasta vaba"
+   ],
+   "lookAlikes": {}
   }
  }
 }

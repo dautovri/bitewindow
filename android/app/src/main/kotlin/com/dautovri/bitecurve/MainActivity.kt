@@ -243,11 +243,9 @@ private fun Root() {
                     tabStates.SaveableStateProvider(tab) { when (tab) {
                         mapTab -> MapScreen(
                             mapRequest, onRequestHandled = { mapRequest = null },
-                            // The first spot: straight to its forecast, curve and all.
                             onOpenSpot = { spot -> tab = spotsTab; stack.add(Pushed.Detail(spot.id, null)) },
                             onPaywall = { paywall = it },
                             onSettings = { stack.add(Pushed.Settings) },
-                            onGuide = { stack.add(Pushed.Guide(it.raw)) },
                         )
                         spotsTab -> ForecastScreen(
                             onAddSpot = { tab = mapTab }, onOpen = { stack.add(Pushed.Detail(it.id, null)) },

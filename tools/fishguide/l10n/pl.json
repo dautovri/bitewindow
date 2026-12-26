@@ -1792,6 +1792,1878 @@
     "Jig slow-pitch"
    ],
    "lookAlikes": {}
+  },
+  "japaneseSeabass": {
+   "name": "Labraks japoński",
+   "summary": "Suzuki, najpopularniejsza ryba spinningowa wybrzeży Japonii i Korei. Poluje od otwartej strefy przyboju po odcinki rzek daleko w miastach.",
+   "identify": "Długie srebrzyste ciało z szarozielonym grzbietem, duży pysk i wcięty ogon. Młode ryby często mają małe czarne plamki na grzbiecie i płetwie grzbietowej.",
+   "where": "Porty, ujścia rzek, plaże z przybojem i rzeki pływowe, nocą często przy światłach mostów.",
+   "when": "Najlepsze są wiosna i jesień. Żeruje przy ruchu wody, nocą i przy słabym świetle.",
+   "tactics": "Rzucaj przez granice prądów i krawędzie światła i pozwól przynęcie spływać łukiem. Trzymaj napiętą linkę, bo ryba trzęsie głową przy powierzchni.",
+   "eating": "Zwarte białe mięso, z czystej wody dobre jako sashimi.",
+   "care": "Duże ryby przeważnie się wypuszcza. Unikaj jedzenia ryb z zanieczyszczonych portów.",
+   "baits": [
+    "Żywe krewetki",
+    "Piaskowy robak",
+    "Małe żywe rybki"
+   ],
+   "lures": [
+    "Wobler minnow",
+    "Przynęta wibracyjna",
+    "Gumowy szad",
+    "Pencil powierzchniowy"
+   ],
+   "lookAlikes": {
+    "europeanSeaBass": "Labraks to ryba Atlantyku i Morza Śródziemnego, a dorosłe osobniki nie mają ciemnych plamek."
+   }
+  },
+  "redSeabream": {
+   "name": "Czerwona dorada japońska",
+   "summary": "Madai, świąteczna ryba Japonii i jeden z głównych celów wędkarzy łodziowych w Azji Wschodniej.",
+   "identify": "Różowe do czerwonego ciało z małymi jasnoniebieskimi plamkami, strome czoło i ciemny tylny brzeg ogona.",
+   "where": "Rafy oraz granice żwiru i piasku, głównie na 20 do 100 m. Wiosną podchodzi płycej.",
+   "when": "Szczyt przypada na wiosnę przed tarłem. Jesienią bierze dużo mniejszych ryb.",
+   "tactics": "Opuść na dno gumowy jig z ruchomą główką i zwijaj go powoli i równo. Nie zacinaj przy pierwszych puknięciach; zwijaj, aż wędka się ugnie.",
+   "eating": "Jedna z najbardziej cenionych ryb stołowych Azji: na surowo, z grilla lub na parze.",
+   "care": "Wyciągaj ryby z głębiny powoli i przestrzegaj lokalnych wymiarów ochronnych.",
+   "baits": [
+    "Krewetki",
+    "Kryl",
+    "Pasek kałamarnicy"
+   ],
+   "lures": [
+    "Gumowy jig na tai",
+    "Wolny metalowy jig",
+    "Gumowy grub"
+   ],
+   "lookAlikes": {
+    "australasianSnapper": "Snapper australijski wygląda prawie tak samo, ale żyje wokół Australii i Nowej Zelandii."
+   }
+  },
+  "blackSeabream": {
+   "name": "Kurodai",
+   "summary": "Kurodai, czyli chinu, ostrożna ryba z rodziny prażm, z portów i estuariów od Japonii po Tajwan.",
+   "identify": "Wygrzbiecone ciemnosrebrzystoszare ciało ze słabymi pręgami, mocne kolce i pysk pełen zębów miażdżących.",
+   "where": "Ściany portowe, ławice ostryg, falochrony i słonawe ujścia rzek.",
+   "when": "Najlepsze są wiosenny ciąg tarłowy i początek lata. Aktywna w mętnej wodzie i o zmierzchu.",
+   "tactics": "Opuść kraba tuż przy ścianie prawie bez obciążenia i obserwuj linkę. Na płyciznach powoli ciągnij małą przynętę po dnie.",
+   "eating": "Dobre białe mięso, najlepsze w zimnych miesiącach.",
+   "care": "Wiele ryb się wypuszcza. Uważaj na ostre kolce grzbietowe.",
+   "baits": [
+    "Krab",
+    "Krewetki",
+    "Omułki",
+    "Piaskowy robak"
+   ],
+   "lures": [
+    "Mały crankbait",
+    "Przynęta pełzająca po dnie",
+    "Popper powierzchniowy"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Leszcz morski żółtopłetwy ma żółte dolne płetwy i żyje tylko we wschodniej Australii."
+   }
+  },
+  "largeheadHairtail": {
+   "name": "Pałasz ogoniasty",
+   "summary": "Srebrna wstęga z groźnymi zębami, łowiona licznie nocą z molo i z łodzi.",
+   "identify": "Bardzo długie, płaskie, lustrzanosrebrne ciało bez łusek, spiczasty ogon bez płetwy i długie kły.",
+   "where": "Wody przybrzeżne i głębokie zatoki. Nocą podnosi się ku powierzchni.",
+   "when": "Od późnego lata do początku zimy. Najlepsze są noc i świt.",
+   "tactics": "Użyj krótkiego stalowego przyponu. Unoś przynętę powoli i zatrzymuj: pałasze często płyną za nią w górę i wiszą pionowo pod spodem.",
+   "eating": "Delikatne białe mięso, z grilla lub smażone.",
+   "care": "Zęby mocno tną. Trzymaj rybę za głową przez szmatkę lub chwytakiem.",
+   "baits": [
+    "Pasek ryby",
+    "Sardynka",
+    "Cała mała ryba"
+   ],
+   "lures": [
+    "Metalowy jig",
+    "Świecąca guma",
+    "Główka jigowa tenya"
+   ],
+   "lookAlikes": {}
+  },
+  "japaneseHorseMackerel": {
+   "name": "Ostrobok japoński",
+   "summary": "Aji, codzienna ryba japońskich molo i wędkarzy z lekkim sprzętem.",
+   "identify": "Smukłe srebrzystozielone ciało z żółtym odcieniem i rzędem twardych, ostrych łusek wzdłuż boku.",
+   "where": "Porty, mola i zatoki, w ławicach. Nocą gromadzi się pod światłami.",
+   "when": "Od początku lata do jesieni. Zmierzch i świt sprowadzają ławice.",
+   "tactics": "Łów na zestaw małych haczyków z piórkami obok zanęty albo pozwól jednogramowej główce jigowej powoli opadać pod światłem.",
+   "eating": "Doskonały na surowo, smażony lub suszony.",
+   "care": "Pysk łatwo się rwie, więc podnoś delikatnie i używaj podbieraka.",
+   "baits": [
+    "Kryl",
+    "Małe krewetki",
+    "Pasek ryby"
+   ],
+   "lures": [
+    "Maleńka główka jigowa z robakiem",
+    "Zestaw sabiki",
+    "Mikro jig"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Ostrobok pospolity to ryba Europy i Afryki Zachodniej."
+   }
+  },
+  "japaneseAmberjack": {
+   "name": "Seriola japońska",
+   "summary": "Buri, czyli yellowtail, zimowy ulubieniec wokół Japonii i Korei, walczący długimi, mocnymi odjazdami.",
+   "identify": "Torpedowate ciało, niebieskozielony grzbiet, srebrny brzuch i żółty pas od pyska do ogona.",
+   "where": "Rafy w silnym prądzie, cyple i podwodne ławice z dala od brzegu.",
+   "when": "Jesienią i zimą duże, tłuste ryby; latem młode blisko brzegu.",
+   "tactics": "Prowadź metalowy jig szybko od dna w górę. Od razu odciągaj rybę od rafy.",
+   "eating": "Bogate, tłuste mięso, najlepsze zimą.",
+   "care": "Ryby na stół od razu uśmierć i wykrwaw; pozostałe szybko wypuść.",
+   "baits": [
+    "Żywy ostrobok",
+    "Sardynka",
+    "Kałamarnica"
+   ],
+   "lures": [
+    "Metalowy jig",
+    "Nurkujący pencil",
+    "Popper"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Seriola żółtoogonowa ma płetwę piersiową wyraźnie krótszą od brzusznej, a kącik górnej szczęki jest zaokrąglony, nie kanciasty.",
+    "greaterAmberjack": "Seriola olbrzymia jest bardziej wygrzbiecona i ma ciemny pas przechodzący przez oko."
+   }
+  },
+  "japaneseSpanishMackerel": {
+   "name": "Makrela hiszpańska japońska",
+   "summary": "Sawara, szybki przybrzeżny drapieżnik Japonii, Korei i Morza Żółtego.",
+   "identify": "Długie, smukłe srebrzyste ciało z kilkoma rzędami małych ciemnych plamek i zęby jak brzytwy.",
+   "where": "Zatoki i otwarte wybrzeże w pobliżu ławic sardeli.",
+   "when": "Wiosna i jesień. Rano wypatruj drobnicy tryskającej nad powierzchnię.",
+   "tactics": "Rzuć zwarty jig za żerujące ryby i szybko zwijaj tuż pod powierzchnią. Krótki stalowy przypon ratuje przynęty.",
+   "eating": "Miękkie, łagodne mięso, najlepsze z grilla lub lekko obsmażone.",
+   "care": "Uważaj na zęby przy odhaczaniu. Mięso łatwo się obija, więc od razu je schłódź.",
+   "baits": [
+    "Żywa sardynka",
+    "Pasek ryby"
+   ],
+   "lures": [
+    "Metalowy jig",
+    "Blade bait",
+    "Szybki wobler minnow"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Makrela hiszpańska pręgowana ma cienkie, faliste pręgi zamiast plamek."
+   }
+  },
+  "oliveFlounder": {
+   "name": "Flądra japońska",
+   "summary": "Hirame, ceniona płastuga piaszczystych wybrzeży Azji Wschodniej.",
+   "identify": "Płastuga lewooka, oliwkowobrązowa w jasne i ciemne plamy, z dużym pyskiem i wyraźnymi zębami.",
+   "where": "Piaszczyste plaże, ujścia rzek i rynny do około 100 m.",
+   "when": "Od jesieni do wiosny. Najlepszy jest świt na piaszczystej plaży.",
+   "tactics": "Obławiaj brzegi rynien powolnymi rzutami tuż przy dnie. Na żywca po pierwszym braniu odczekaj, zanim uniesiesz wędkę.",
+   "eating": "Jedna z najlepszych ryb na sashimi.",
+   "care": "Małe flądry wypuszczaj; w wielu regionach obowiązuje wymiar ochronny.",
+   "baits": [
+    "Żywa sardynka",
+    "Żywy ostrobok",
+    "Piaskowy robak"
+   ],
+   "lures": [
+    "Wobler minnow",
+    "Gumowy szad na główce jig",
+    "Metalowy jig"
+   ],
+   "lookAlikes": {}
+  },
+  "orangeSpottedGrouper": {
+   "name": "Granik pomarańczowoplamisty",
+   "summary": "Silny myśliwy z zasadzki w ciepłych estuariach i na rafach od Zatoki Perskiej po Tajwan.",
+   "identify": "Krępe płowe ciało pokryte małymi pomarańczowobrązowymi plamkami, pięć słabych ukośnych ciemnych pręg i zaokrąglony ogon.",
+   "where": "Namorzynowe kanały, skaliste rafy, wraki i ściany portowe.",
+   "when": "Cały rok w ciepłej wodzie, najlepiej przy ruchu wody.",
+   "tactics": "Użyj mocnego sprzętu i w pierwszych sekundach nie pozwól rybie dojść do dna, zanim dotrze do swojej kryjówki.",
+   "eating": "Zwarte białe mięso, bardzo cenione.",
+   "care": "Stada są pod presją. Wypuszczaj tarlaki, a ryby z głębiny odpowietrz lub opuść z obciążeniem.",
+   "baits": [
+    "Żywe krewetki duże",
+    "Żywy cefal",
+    "Kałamarnica"
+   ],
+   "lures": [
+    "Gumowy szad",
+    "Głęboko schodzący wobler",
+    "Wolny jig"
+   ],
+   "lookAlikes": {}
+  },
+  "mangroveJack": {
+   "name": "Lucjan mangrowy",
+   "summary": "Słynie z najmocniejszego brania w tropikalnych kanałach w stosunku do swoich rozmiarów.",
+   "identify": "Ciało od czerwonawobrązowego po ceglaste, długie kły i lekko ścięty ogon. Młode ryby mają jasne pręgi.",
+   "where": "Zatopione drzewa, korzenie namorzynów i skalne progi w kanałach; dorosłe przenoszą się na rafy w morzu.",
+   "when": "Ciepłe miesiące, najlepiej świt, zmierzch i odpływ.",
+   "tactics": "Rzucaj tuż pod zatopione drewno i dokręć hamulec. Pierwsze dwa metry rozstrzygają walkę.",
+   "eating": "Bardzo smaczna ryba. Na rafach upewnij się, że to nie Lutjanus bohar, podobna ryba o wysokim ryzyku ciguatery.",
+   "care": "Rośnie powoli: przestrzegaj limitów, a duże ryby z raf szybko wypuszczaj.",
+   "baits": [
+    "Żywe krewetki duże",
+    "Żywy cefal",
+    "Pasek ryby"
+   ],
+   "lures": [
+    "Płytko schodzący wobler minnow",
+    "Gumowa krewetka",
+    "Popper powierzchniowy"
+   ],
+   "lookAlikes": {
+    "redSnapper": "Lucjan czerwony z zachodniego Atlantyku jest bardziej różowy i żyje na głębokich rafach, nie w kanałach."
+   }
+  },
+  "narrowBarredMackerel": {
+   "name": "Makrela hiszpańska pręgowana",
+   "summary": "Wielki sprinter wybrzeży Oceanu Indyjskiego i zachodniego Pacyfiku, zwany kanad, tenggiri lub makrelą hiszpańską.",
+   "identify": "Długie, stalowoniebiesko-srebrne ciało z wieloma cienkimi falistymi pręgami i zęby jak noże.",
+   "where": "Krawędzie raf, cyple i linie prądów, blisko powierzchni.",
+   "when": "Wędruje za drobnicą wzdłuż wybrzeża; sezon zależy od miejsca, często przypada na chłodniejsze miesiące.",
+   "tactics": "Trolinguj szybko wzdłuż uskoków albo spławiaj żywca na stalowym przyponie. Pierwszy odjazd wytrzymaj na lekko ustawionym hamulcu.",
+   "eating": "Doskonałe steki. W niektórych rejonach raf duże ryby mogą zawierać toksynę ciguatera.",
+   "care": "W wielu krajach mocno odławiana. Zabieraj tylko tyle, ile potrzebujesz.",
+   "baits": [
+    "Żywa makrela",
+    "Cała belona",
+    "Kałamarnica"
+   ],
+   "lures": [
+    "Szybki wobler trollingowy",
+    "Metalowy jig",
+    "Błystka"
+   ],
+   "lookAlikes": {
+    "wahoo": "Wahoo ma dłuższy pysk, jaśniejsze pręgi i długą, niską płetwę grzbietową.",
+    "kingMackerel": "Makrela królewska żyje w zachodnim Atlantyku, a dorosłe osobniki nie mają pręg."
+   }
+  },
+  "cobia": {
+   "name": "Kobia",
+   "summary": "Ciekawska, silna ryba, która pływa za płaszczkami, żółwiami i bojami i często podpływa pod samą łódź.",
+   "identify": "Długie ciemnobrązowe ciało z jaśniejszym pasem, płaska głowa i rząd krótkich, osobnych kolców na grzbiecie.",
+   "where": "Boje, wraki, mola i okolice dużych płaszczek w ciepłej wodzie przybrzeżnej.",
+   "when": "Wiosna i lato na większości wybrzeży.",
+   "tactics": "Wypatruj ryb przy powierzchni i rzucaj przed nie. Przed podebraniem uprzątnij pokład, bo w łodzi mocno walczą.",
+   "eating": "Zwarte, łagodne białe mięso.",
+   "care": "Użyj dużego podbieraka albo wypuść przy burcie; kobia pełna sił jest na pokładzie niebezpieczna.",
+   "baits": [
+    "Żywy węgorz",
+    "Żywy krab",
+    "Kałamarnica",
+    "Małe rybki"
+   ],
+   "lures": [
+    "Jig bucktail",
+    "Duża guma"
+   ],
+   "lookAlikes": {}
+  },
+  "giantTrevally": {
+   "name": "Karanks olbrzymi",
+   "summary": "GT, najsilniejsza ryba tropikalnych krawędzi raf i marzenie łowców na poppery.",
+   "identify": "Wygrzbiecone ciało od srebrnego po ciemnoszare, stroma głowa, duże oko i twarde łuski przed ogonem.",
+   "where": "Przejścia w rafach, ujścia kanałów, płycizny i laguny z silnym prądem.",
+   "when": "Ciepłe miesiące, przy płynącej wodzie o świcie i zmierzchu.",
+   "tactics": "Rzuć w poprzek prądu przy krawędzi rafy i ostro prowadź przynętę. Holuj z dokręconym hamulcem i trzymaj się z dala od korali.",
+   "eating": "Jadalny, ale duże ryby mogą zawierać toksynę ciguatera.",
+   "care": "Prawie zawsze wypuszczany. Używaj pojedynczych haków bezzadziorowych i podtrzymuj ciało.",
+   "baits": [
+    "Żywe ryby",
+    "Świeża głowa ryby"
+   ],
+   "lures": [
+    "Duży popper",
+    "Stickbait",
+    "Metalowy jig",
+    "Mucha imitująca drobnicę"
+   ],
+   "lookAlikes": {
+    "crevalleJack": "Karanks atlantycki ma ciemną plamę na płetwie piersiowej i żyje w Atlantyku."
+   }
+  },
+  "talangQueenfish": {
+   "name": "Queenfish talang",
+   "summary": "Skacząca, srebrna tropikalna ryba, która bierze przynęty powierzchniowe w płytkich zatokach.",
+   "identify": "Płaskie, długie srebrne ciało z pięcioma do ośmiu ciemnymi plamami wzdłuż górnej części boku i duży pysk.",
+   "where": "Zatoki, ujścia estuariów, nabrzeża i plaże.",
+   "when": "Ciepłe miesiące, najlepiej w pierwszych godzinach przypływu.",
+   "tactics": "Rzucaj tam, gdzie ryby gonią przy powierzchni, i zwijaj szybko z pauzami. Trzymaj napiętą linkę, gdy ryba skacze.",
+   "eating": "Przeciętna w smaku, o ile wykrwawiona i świeża.",
+   "care": "Kolce płetw mogą ukłuć. Obchodź się ostrożnie.",
+   "baits": [
+    "Żywa sardynka",
+    "Pasek ryby"
+   ],
+   "lures": [
+    "Popper",
+    "Metalowy slice",
+    "Pencil powierzchniowy"
+   ],
+   "lookAlikes": {}
+  },
+  "sailfish": {
+   "name": "Żaglica",
+   "summary": "Jedna z najszybszych ryb w morzu i klasyk lekkiego sprzętu morskiego.",
+   "identify": "Ogromna niebieska płetwa grzbietowa jak żagiel, długi miecz i smukłe ciemnoniebieskie ciało z jasnymi pręgami.",
+   "where": "Otwarta ciepła woda, krawędzie prądów i uskoki, w tropikach często blisko brzegu.",
+   "when": "Gdy ciepłe prądy spychają drobnicę na skraj szelfu; sezon zależy od wybrzeża.",
+   "tactics": "Trolinguj lub łów z latawca na żywca i używaj haków kołowych. Pozwól rybie się obrócić, zanim napniesz linkę.",
+   "eating": "Rzadko jedzona, przeważnie wypuszczana.",
+   "care": "Do zdjęcia trzymaj rybę w wodzie i ocuć ją przy płynącej łodzi.",
+   "baits": [
+    "Żywy ostrobok",
+    "Uzbrojony ballyhoo",
+    "Żywa sardynka"
+   ],
+   "lures": [
+    "Trollingowa przynęta ze spódniczką",
+    "Teaser i mucha"
+   ],
+   "lookAlikes": {}
+  },
+  "wahoo": {
+   "name": "Wahoo",
+   "summary": "Samotny pręgowany sprinter otwartego oceanu, znany z piorunujących pierwszych odjazdów.",
+   "identify": "Bardzo długie niebiesko-srebrne ciało z jasnymi pionowymi pręgami, dziobaty pysk i gęsto osadzone zęby.",
+   "where": "Uskoki, góry podwodne i pływające obiekty w błękitnej wodzie.",
+   "when": "Ciepłe prądy; przy wielu wyspach najlepsze ryby trafiają się w chłodniejszych miesiącach.",
+   "tactics": "Trolinguj szybko wzdłuż krawędzi ze stalowym przyponem. Po pierwszym braniu nie zwalniaj łodzi, bo często biorą następne.",
+   "eating": "Doskonałe białe, zwarte mięso.",
+   "care": "Zęby tną do kości. Trzymaj rybę z dala od stóp i dłoni.",
+   "baits": [
+    "Uzbrojony ballyhoo",
+    "Żywy ostrobok"
+   ],
+   "lures": [
+    "Szybka przynęta trollingowa jet",
+    "Głęboko schodzący wobler",
+    "Metalowy jig"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Makrela hiszpańska pręgowana ma krótszy pysk oraz cieńsze, bledsze pręgi."
+   }
+  },
+  "skipjackTuna": {
+   "name": "Tuńczyk pasiasty",
+   "summary": "Mały, niestrudzony tuńczyk, żerujący w dużych ławicach pod ptakami.",
+   "identify": "Ciemnoniebieski grzbiet, srebrny brzuch z czterema do sześciu długimi ciemnymi pasami i brak łusek na większości ciała.",
+   "where": "Otwarte morze i podwodne ławice z dala od brzegu, czasem blisko głębokich wybrzeży.",
+   "when": "Ciepłe miesiące w morzach umiarkowanych, cały rok w tropikach.",
+   "tactics": "Wypatruj ptaków, zatrzymaj łódź przed ławicą i rzucaj małe metalowe przynęty przez jej skraj.",
+   "eating": "Ciemne mięso o mocnym smaku, jedzone obsmażone, suszone lub z puszki.",
+   "care": "Od razu wykrwaw i obłóż lodem: ciepły tuńczyk może spowodować zatrucie.",
+   "baits": [
+    "Żywa sardela",
+    "Pasek ryby"
+   ],
+   "lures": [
+    "Mały metalowy jig",
+    "Pióra",
+    "Błystka do trollingu"
+   ],
+   "lookAlikes": {
+    "yellowfinTuna": "Tuńczyk żółtopłetwy ma żółte płetwy i nie ma pasów na brzuchu.",
+    "atlanticBonito": "Pelamida ma ukośne pasy na grzbiecie, a nie na brzuchu."
+   }
+  },
+  "greaterAmberjack": {
+   "name": "Seriola olbrzymia",
+   "summary": "Waga ciężka wraków i raf ciepłych mórz, szanowana za pierwsze zejście w głąb.",
+   "identify": "Ciało od brązowego po srebrzystoniebieskie, z bursztynowym pasem i ciemną smugą biegnącą przez oko ku grzbietowi.",
+   "where": "Wraki, góry podwodne i strome rafy, głównie na 20 do 100 m.",
+   "when": "Od późnej wiosny do jesieni w Morzu Śródziemnym, dłużej w tropikach.",
+   "tactics": "Opuść żywca lub jig do szczytu wraku i mocnym sprzętem zatrzymaj pierwszy odjazd.",
+   "eating": "Bardzo dobre, zwarte mięso. W niektórych rejonach tropików duże ryby mogą zawierać toksynę ciguatera.",
+   "care": "Często obowiązują wymiary ochronne. Ryby z głębiny wypuszczaj z obciążnikiem opuszczającym.",
+   "baits": [
+    "Żywa kałamarnica",
+    "Żywa makrela",
+    "Żywa belona"
+   ],
+   "lures": [
+    "Metalowy jig",
+    "Duży stickbait",
+    "Wobler minnow w trollingu"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Seriola żółtoogonowa jest smuklejsza, z wyraźnym żółtym pasem i żółtym ogonem."
+   }
+  },
+  "bonefish": {
+   "name": "Albula",
+   "summary": "Szary duch tropikalnych płycizn, słynny z pierwszego odjazdu na wędce muchowej.",
+   "identify": "Smukłe, lustrzanosrebrne ciało, spiczasty pysk nad małym otworem gębowym i głęboko wcięty ogon.",
+   "where": "Płytkie łachy piaszczyste i łąki traw morskich obok kanałów.",
+   "when": "Cały rok w tropikach. Najlepszy jest przypływ na ciepłych płyciznach.",
+   "tactics": "Brodź cicho, wypatruj ogonów lub cieni, rzuć przed rybę i pozwól przynęcie opaść, zanim zrobisz krótkie pociągnięcie.",
+   "eating": "Pełna ości i rzadko jedzona.",
+   "care": "Wypuść od razu mokrymi rękami, z dala od rekinów. Na wielu obszarach obowiązuje wyłącznie złów i wypuść.",
+   "baits": [
+    "Żywe krewetki",
+    "Mały krab"
+   ],
+   "lures": [
+    "Mała mucha na albulę",
+    "Lekki jig typu skimmer"
+   ],
+   "lookAlikes": {}
+  },
+  "permit": {
+   "name": "Permit",
+   "summary": "Najtrudniejsza zdobycz karaibskich płycizn: duże oczy, czujne zmysły i wielka siła.",
+   "identify": "Wygrzbiecone, płaskie srebrne ciało, tępa głowa, czarny sierpowaty ogon i często pomarańczowa plama na brzuchu.",
+   "where": "Płycizny, brzegi kanałów i wraki.",
+   "when": "Od wiosny do jesieni, przy ruchu wody na ciepłych płyciznach.",
+   "tactics": "Rzuć kraba przed żerującą rybę, pozwól mu opaść i czekaj. Poruszaj nim tylko trochę.",
+   "eating": "Dobre mięso, ale większość się wypuszcza.",
+   "care": "Jak najmniej dotykaj i wypuść w pełni sił. Na Florydzie i w Belize obowiązują limity.",
+   "baits": [
+    "Żywy krab",
+    "Krewetki"
+   ],
+   "lures": [
+    "Mucha imitująca kraba",
+    "Mały jig bucktail"
+   ],
+   "lookAlikes": {}
+  },
+  "greatBarracuda": {
+   "name": "Barakuda wielka",
+   "summary": "Długi, zębaty łowca z zasadzki, który wisi nieruchomo nad rafą i atakuje wszystko, co błyska.",
+   "identify": "Długie srebrne ciało, spiczasta głowa z wysuniętą dolną szczęką, duże kły i ciemne plamy na dolnej części boku.",
+   "where": "Rafy, płycizny, wraki i porty w ciepłych morzach.",
+   "when": "Cały rok w tropikach.",
+   "tactics": "Zwijaj przynętę tak szybko, jak potrafisz, i nie pozwól jej się zatrzymać. Użyj stalowego przyponu.",
+   "eating": "Duże ryby często zawierają toksynę ciguatera: nie jedz ich.",
+   "care": "Używaj długich szczypiec. Duże ryby wypuszczaj w wodzie.",
+   "baits": [
+    "Żywa belona",
+    "Pasek ryby"
+   ],
+   "lures": [
+    "Przynęta rurkowa",
+    "Szybka metalowa błystka",
+    "Wobler powierzchniowy"
+   ],
+   "lookAlikes": {}
+  },
+  "roosterfish": {
+   "name": "Ryba kogut",
+   "summary": "Gwiazda pacyficznych plaż od Kalifornii Dolnej po Ekwador, z płetwą jak grzebień.",
+   "identify": "Srebrne ciało z dwoma ciemnymi łukowatymi pasami i siedmioma długimi, grzebieniastymi kolcami na grzbiecie.",
+   "where": "Plaże z przybojem, piaszczyste zatoki i skaliste cyple blisko brzegu.",
+   "when": "W Meksyku od późnej wiosny do jesieni, dalej na południe cały rok.",
+   "tactics": "Trolinguj powoli żywca tuż za przybojem albo rzucaj daleko z plaży. Poczekaj, aż ryba obróci się z przynętą.",
+   "eating": "Słaba w smaku i przeważnie wypuszczana.",
+   "care": "Wypuść szybko; ryba walczy aż do wyczerpania.",
+   "baits": [
+    "Żywy cefal",
+    "Żywa sardynka"
+   ],
+   "lures": [
+    "Popper",
+    "Stickbait",
+    "Mucha imitująca drobnicę"
+   ],
+   "lookAlikes": {}
+  },
+  "coralTrout": {
+   "name": "Pstrąg koralowy",
+   "summary": "Najbardziej znana ryba raf Wielkiej Rafy Koralowej, i na haczyku, i na talerzu.",
+   "identify": "Ciało od czerwonego po brązowe, usiane mnóstwem drobnych niebieskich plamek, prosto ścięty ogon i mocne kły.",
+   "where": "Rafy koralowe i uskoki, głównie na 5 do 40 m.",
+   "when": "Cały rok; w części Queensland okresy zamknięte chronią tarło.",
+   "tactics": "Dryfuj wzdłuż krawędzi rafy i od razu podnoś rybę ponad korale.",
+   "eating": "Znakomite białe mięso, ale duże ryby mogą zawierać ciguaterę, toksynę, której gotowanie nie usuwa. Stosuj się do lokalnych zaleceń co do wielkości ryb i łowisk.",
+   "care": "Obowiązują surowe przepisy o wymiarach, limitach i sezonie. Niewymiarowe ryby wypuszczaj ostrożnie.",
+   "baits": [
+    "Sardynka",
+    "Kałamarnica",
+    "Żywe ryby"
+   ],
+   "lures": [
+    "Gumowy szad",
+    "Wolny metalowy jig",
+    "Popper powierzchniowy"
+   ],
+   "lookAlikes": {}
+  },
+  "mulloway": {
+   "name": "Mulloway",
+   "summary": "Mulloway w Australii, kob w RPA: wielka nocna ryba przyboju i ujść rzek.",
+   "identify": "Srebrzystobrązowe ciało z rzędem perłowych plamek wzdłuż boku i zaokrąglony ogon.",
+   "where": "Ujścia rzek, głębokie zakola, rynny w przyboju i pomosty.",
+   "when": "Noc, w okolicach zmiany pływu. Dobre są ciepłe miesiące po deszczu.",
+   "tactics": "Łów na dużą przynętę w głębokiej rynnie przez czas zmiany pływu i przy pierwszym odjeździe oddaj linkę.",
+   "eating": "Dobre białe mięso u średnich ryb.",
+   "care": "W obu krajach stada są nieliczne. Wypuszczaj duże tarlaki i przestrzegaj lokalnych limitów.",
+   "baits": [
+    "Żywy cefal",
+    "Kałamarnica",
+    "Filet z ryby"
+   ],
+   "lures": [
+    "Duża guma",
+    "Wobler ze sterem",
+    "Przynęta wibracyjna"
+   ],
+   "lookAlikes": {
+    "meagre": "Kulbin wygląda bardzo podobnie, ale żyje w Morzu Śródziemnym i wschodnim Atlantyku."
+   }
+  },
+  "australianSalmon": {
+   "name": "Łosoś australijski",
+   "summary": "W Nowej Zelandii kahawai: waleczna ryba przyboju, wędrująca w dużych ławicach.",
+   "identify": "Smukły zielonoszary grzbiet w ciemne plamki, srebrny brzuch i wcięty ogon z ciemnym brzegiem. To nie jest prawdziwy łosoś.",
+   "where": "Plaże z przybojem, skaliste cyple i ujścia rzek.",
+   "when": "Jesienią i zimą przy australijskich plażach, latem przy ujściach rzek Nowej Zelandii.",
+   "tactics": "Rzucaj metalowe przynęty za ławicę i zwijaj w równym tempie. Utrzymuj napięcie, gdy ryba skacze.",
+   "eating": "Mięso o mocnym smaku, dobre wędzone. Od razu wykrwaw.",
+   "care": "Gdy ławice są gęste, przygnieć zadziory, by łatwiej wypuszczać.",
+   "baits": [
+    "Sardynka",
+    "Pipi",
+    "Kałamarnica"
+   ],
+   "lures": [
+    "Metalowy slice",
+    "Popper",
+    "Guma"
+   ],
+   "lookAlikes": {}
+  },
+  "silverTrevally": {
+   "name": "Karanks srebrzysty",
+   "summary": "Silna, mała ryba ławicowa z zatok południowej Australii i Nowej Zelandii.",
+   "identify": "Srebrzystoniebieskie ciało z żółtym odcieniem i żółtymi płetwami, mały miękki pysk i twarde łuski przy ogonie.",
+   "where": "Zatoki, pomosty, rafy i cyple nad piaskiem.",
+   "when": "Cały rok, przy brzegu najlepiej w ciepłych miesiącach.",
+   "tactics": "Użyj cienkiej linki i stale nęć. Holuj delikatnie, bo wargi się rwą.",
+   "eating": "Smaczny, jeśli wykrwawiony i zjedzony świeży.",
+   "care": "Małe ryby wypuszczaj. W wielu stanach obowiązują wymiary ochronne.",
+   "baits": [
+    "Krewetka",
+    "Kawałek sardynki",
+    "Kałamarnica"
+   ],
+   "lures": [
+    "Mała guma",
+    "Mikro jig"
+   ],
+   "lookAlikes": {}
+  },
+  "blackBream": {
+   "name": "Leszcz morski czarny",
+   "summary": "Sprytna ryba estuariów południowej Australii i ulubieniec wędkarzy łowiących na lekkie przynęty.",
+   "identify": "Wygrzbiecone ciało od złotobrązowego po ciemne, ciemne płetwy i mały pysk.",
+   "where": "Zatopione drzewa, filary mostów, skalne opaski i płycizny w estuariach i jeziorach przybrzeżnych.",
+   "when": "Wiosna przed tarłem i ciepłe miesiące. Przejrzyste, spokojne poranki.",
+   "tactics": "Rzucaj blisko kryjówek na cienkiej lince i rób długie pauzy.",
+   "eating": "Słodkawe białe mięso.",
+   "care": "Rośnie powoli i dożywa 30 lat. Duże sztuki wypuszczaj.",
+   "baits": [
+    "Krewetka",
+    "Krab",
+    "Piaskowy robak"
+   ],
+   "lures": [
+    "Mały twardy wobler minnow",
+    "Gumowy grub",
+    "Blade"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Leszcz morski żółtopłetwy ma żółte dolne płetwy i żyje na wschodnim wybrzeżu."
+   }
+  },
+  "grassCarp": {
+   "name": "Amur biały",
+   "summary": "Duży roślinożerny karp z Amuru i Jangcy, wpuszczany do jezior na całym świecie.",
+   "identify": "Długie, walcowate oliwkowe ciało z dużymi, ciemno obrzeżonymi łuskami, szeroka głowa i brak wąsików.",
+   "where": "Zarośnięte stawy, kanały i wolne rzeki.",
+   "when": "Ciepłe miesiące, gdy rosną rośliny. Spokojne, słoneczne dni przy powierzchni.",
+   "tactics": "Po cichu zanęć pływającym chlebem lub kukurydzą i zarzuć obok. Przy podbieraku spodziewaj się dzikiej walki.",
+   "eating": "Powszechnie jedzony w Azji. Dużo drobnych ości.",
+   "care": "Na wielu zachodnich jeziorach trzeba go wypuścić, a miejscami jest chroniony, bo ogranicza zarastanie.",
+   "baits": [
+    "Kukurydza",
+    "Chleb",
+    "Świeża trawa lub trzcina",
+    "Kulki proteinowe"
+   ],
+   "lures": [
+    "Mucha z chleba"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Karp ma cztery wąsiki i długą płetwę grzbietową."
+   }
+  },
+  "stripedSnakehead": {
+   "name": "Żmijogłów paskowany",
+   "summary": "Haruan, najważniejsza ryba powierzchniowa azjatyckich pól ryżowych i stawów.",
+   "identify": "Walcowate, długie ciemne ciało z jasnym brzuchem i ukośnymi pasami oraz głowa jak u węża.",
+   "where": "Zarośnięte stawy, pola ryżowe, kanały i bagna.",
+   "when": "Ciepłe, deszczowe miesiące. Rano i późnym popołudniem.",
+   "tactics": "Prowadź żabę skokami po roślinności i przed zacięciem policz do dwóch.",
+   "eating": "Popularna ryba jadalna, używana też w zupach dla rekonwalescentów.",
+   "care": "Nie łów rodziców pilnujących czerwonego narybku. Nigdy nie przenoś żywych ryb do innych wód.",
+   "baits": [
+    "Żywa żaba",
+    "Robak",
+    "Małe rybki"
+   ],
+   "lures": [
+    "Gumowa żaba",
+    "Spinnerbait",
+    "Skacząca żaba powierzchniowa"
+   ],
+   "lookAlikes": {
+    "northernSnakehead": "Żmijogłów argus ma duże ciemne plamy jak u pytona."
+   }
+  },
+  "northernSnakehead": {
+   "name": "Żmijogłów argus",
+   "summary": "Odporny na zimno drapieżnik z Chin, Rosji i Korei, obecny dziś także na wschodzie Ameryki Północnej.",
+   "identify": "Długie brązowe ciało z ciemnymi plamami jak u pytona, płaska głowa i długie płetwy na grzbiecie i brzuchu.",
+   "where": "Płytkie zarośla, starorzecza i wolne rzeki.",
+   "when": "Od późnej wiosny do wczesnej jesieni. Upalne, bezwietrzne dni przy kryjówkach.",
+   "tactics": "Rzucaj na dywany roślin i użyj mocnej linki, by wyciągnąć rybę.",
+   "eating": "Zwarte białe mięso, bardzo dobre.",
+   "care": "W USA gatunek inwazyjny; przepisy często nakazują go uśmiercić. Sprawdź je przed wypuszczeniem.",
+   "baits": [
+    "Żywe ryby",
+    "Żaba",
+    "Robak"
+   ],
+   "lures": [
+    "Miękka żaba z pustym korpusem",
+    "Chatterbait",
+    "Gumowy szad"
+   ],
+   "lookAlikes": {
+    "stripedSnakehead": "Żmijogłów paskowany ma ukośne pasy, a nie okrągłe plamy."
+   }
+  },
+  "giantSnakehead": {
+   "name": "Żmijogłów olbrzymi",
+   "summary": "Toman, najbardziej agresywna ryba słodkowodna Azji Południowo-Wschodniej.",
+   "identify": "Grube, ciemne, granatowoczarne ciało z białym brzuchem i przerywanym ciemnym pasem. Młode są pomarańczowe z dwoma czarnymi pasami.",
+   "where": "Zbiorniki zaporowe, duże rzeki i zalane lasy.",
+   "when": "Cały rok. Wczesnym rankiem, gdy ryby wynurzają się po powietrze.",
+   "tactics": "Wypatruj ryb łapiących powietrze przy powierzchni i od razu rzucaj za krąg na wodzie.",
+   "eating": "Jedzony w wielu krajach.",
+   "care": "Zostaw w spokoju rodziców z kulą narybku. Uważaj na mocne zęby.",
+   "baits": [
+    "Żywe ryby",
+    "Żaba"
+   ],
+   "lures": [
+    "Wobler powierzchniowy",
+    "Głęboko schodzący crankbait",
+    "Duży spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenMahseer": {
+   "name": "Złoty mahaseer",
+   "summary": "Tygrys himalajskich rzek i najsłynniejsza ryba sportowa Indii i Nepalu.",
+   "identify": "Złote ciało z bardzo dużymi łuskami, grube wargi, dwie pary wąsików i pomarańczowe płetwy.",
+   "where": "Bystre, przejrzyste rzeki z kamieniami i głębokimi dołami na pogórzu Himalajów.",
+   "when": "Przed monsunem i po nim, mniej więcej od marca do maja i od września do listopada.",
+   "tactics": "Rzucaj w poprzek prądu powyżej dołu i pozwól przynęcie spływać łukiem. Pierwszy odjazd z prądem jest długi.",
+   "eating": "Nie zabieraj: gatunek jest zagrożony wyginięciem.",
+   "care": "Zagrożony wyginięciem. Tylko złów i wypuść, na pojedyncze haki bezzadziorowe i z zezwoleniem tam, gdzie jest wymagane.",
+   "baits": [
+    "Kulka z ciasta",
+    "Małe żywe rybki"
+   ],
+   "lures": [
+    "Błystka",
+    "Spinner",
+    "Nurkujący wobler minnow",
+    "Mucha streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "rohu": {
+   "name": "Rohu",
+   "summary": "Jeden z głównych karpi rzecznych Azji Południowej, lubiany przez wędkarzy i kucharzy w Indiach i Bangladeszu.",
+   "identify": "Srebrzystoszare ciało z czerwonawymi środkami łusek, mały pysk z frędzlowatymi wargami i czerwonawe płetwy.",
+   "where": "Rzeki, duże stawy i zbiorniki, żeruje w pobliżu środkowych i dolnych warstw wody.",
+   "when": "Ciepłe miesiące. Wczesnym rankiem i wieczorem.",
+   "tactics": "Nęć pachnącym ciastem w jednym miejscu i łów na lekki spławik lub zestaw denny. Brania są delikatne.",
+   "eating": "Jedna z najczęściej jedzonych ryb Azji Południowej.",
+   "care": "W wielu stanach obowiązuje zakaz w czasie monsunowego tarła.",
+   "baits": [
+    "Kulka z ciasta",
+    "Chleb",
+    "Robak"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "catla": "Catla ma znacznie większą głowę i pysk zwrócony ku górze."
+   }
+  },
+  "catla": {
+   "name": "Catla",
+   "summary": "Ciężki, wielkogłowy karp rzek i zbiorników Azji Południowej.",
+   "identify": "Bardzo duża głowa, szeroki pysk zwrócony ku górze, bez wąsików, wygrzbiecone szarosrebrne ciało.",
+   "where": "Zbiorniki zaporowe, sztuczne stawy i wolne rzeki, żeruje przy powierzchni.",
+   "when": "Ciepłe miesiące, najlepiej w spokojne poranki.",
+   "tactics": "Łów na spławik z miękką przynętą w pół wody nad chmurą drobnej zanęty.",
+   "eating": "Popularna ryba jadalna.",
+   "care": "Przestrzegaj okresów ochronnych; przy wypuszczaniu podtrzymuj ciężkie ciało.",
+   "baits": [
+    "Kulka z ciasta z zapachem",
+    "Chleb",
+    "Otręby ryżowe"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "rohu": "Rohu ma małą głowę i dolny pysk z frędzlowatymi wargami."
+   }
+  },
+  "mandarinFish": {
+   "name": "Okoń chiński",
+   "summary": "Wzorzysty myśliwy z zasadzki i jedna z najsłynniejszych ryb Chin.",
+   "identify": "Żółtobrązowe ciało z nieregularnymi ciemnymi plamami, wysoki grzbiet i duży pysk.",
+   "where": "Kamienie, zatopione drewno i krawędzie roślin w jeziorach i rzekach.",
+   "when": "Od wiosny do jesieni. Noc i pochmurne dni.",
+   "tactics": "Powoli podbijaj małą miękką przynętę wśród kamieni na dnie.",
+   "eating": "Bardzo ceniony, zwykle gotowany na parze.",
+   "care": "Kolce są lekko jadowite. Na Jangcy i w innych miejscach obowiązują okresy ochronne.",
+   "baits": [
+    "Żywe ryby",
+    "Krewetki"
+   ],
+   "lures": [
+    "Guma na główce jig",
+    "Mały spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "taimen": {
+   "name": "Tajmień",
+   "summary": "Największa ryba łososiowata świata, wilk rzek Syberii i Mongolii.",
+   "identify": "Długie, smukłe ciało z płaską głową, ubarwienie od szarozielonego po czerwonawe, drobne ciemne plamki i czerwony ogon.",
+   "where": "Głębokie doły i bystre odcinki zimnych, czystych rzek.",
+   "when": "Czerwiec oraz od września do października. Zmierzch i noc.",
+   "tactics": "O ostatnim świetle prowadź dużą imitację myszy łukiem przez ogon dołu.",
+   "eating": "Nie zabieraj: gatunek jest zagrożony.",
+   "care": "Zagrożony. Wypuść każdą rybę, używaj pojedynczych haków bezzadziorowych. W Mongolii potrzebna jest licencja.",
+   "baits": [],
+   "lures": [
+    "Duża imitacja myszy",
+    "Duża błystka",
+    "Łamany wobler",
+    "Mucha streamer"
+   ],
+   "lookAlikes": {
+    "lenok": "Lenok jest znacznie mniejszy, ma mały pysk i ciemne plamki."
+   }
+  },
+  "amurPike": {
+   "name": "Szczupak amurski",
+   "summary": "Plamisty szczupak z dorzecza Amuru.",
+   "identify": "Ciało od srebrnego po bladozielone, pokryte ciemnymi okrągłymi plamami, i pysk jak kaczy dziób.",
+   "where": "Zarośnięte zatoki, boczne ramiona i wolne odcinki dorzecza Amuru.",
+   "when": "Wiosna po tarle i jesień.",
+   "tactics": "Rzucaj wzdłuż krawędzi roślin ze stalowym przyponem i zmieniaj tempo.",
+   "eating": "Dobre białe mięso z widlastymi ośćmi.",
+   "care": "W Rosji wiosną obowiązuje zakaz. Używaj długich szczypiec.",
+   "baits": [
+    "Żywe ryby",
+    "Martwe rybki"
+   ],
+   "lures": [
+    "Błystka",
+    "Spinner",
+    "Jerkbait",
+    "Gumowy szad"
+   ],
+   "lookAlikes": {
+    "northernPike": "Szczupak ma jasne plamy na zielonym ciele; szczupak amurski ma ciemne plamy na jasnym."
+   }
+  },
+  "lenok": {
+   "name": "Lenok",
+   "summary": "Podobna do pstrąga ryba zimnych rzek od Syberii po Koreę.",
+   "identify": "Ciało od złotobrązowego po ciemne z wieloma ciemnymi plamkami, czerwonawe plamy w czasie tarła i mały pysk.",
+   "where": "Zimne, kamieniste rzeki i górskie jeziora.",
+   "when": "Początek lata i jesień.",
+   "tactics": "Obławiaj początki i ogony dołów małymi spinnerami lub spływającą muchą.",
+   "eating": "Smaczny, ale tam, gdzie jest rzadki, lepiej go wypuścić.",
+   "care": "Chroniony w Korei Południowej i częściach Chin.",
+   "baits": [
+    "Robak",
+    "Konik polny"
+   ],
+   "lures": [
+    "Mały spinner",
+    "Imitacja myszy",
+    "Mucha sucha",
+    "Nimfa"
+   ],
+   "lookAlikes": {
+    "taimen": "Tajmień ma płaską, szeroką głowę i znacznie większy pysk."
+   }
+  },
+  "ayu": {
+   "name": "Ayu",
+   "summary": "„Słodka ryba” japońskich rzek, słynna z połowów na żywego wabika.",
+   "identify": "Smukłe oliwkowosrebrne ciało z żółtą plamą za pokrywami skrzelowymi i mała płetwa tłuszczowa.",
+   "where": "Przejrzyste, kamieniste rzeki z glonami na kamieniach.",
+   "when": "W Japonii od czerwca do września.",
+   "tactics": "Osiadły ayu atakuje wabika, który wpływa na jego terytorium, i zahacza się o wleczone za nim haczyki.",
+   "eating": "Letni przysmak, solony i grillowany.",
+   "care": "W Japonii potrzebne jest zezwolenie na rzekę. Sezony są ściśle określone.",
+   "baits": [
+    "Żywy ayu jako wabik"
+   ],
+   "lures": [
+    "Wobler w kształcie ayu",
+    "Mała mucha mokra"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSpottedChar": {
+   "name": "Palia japońska",
+   "summary": "Iwana, palia z górskich źródłowych potoków Japonii i rosyjskiego Dalekiego Wschodu.",
+   "identify": "Ciemne ciało z bladymi okrągłymi plamkami, dolne płetwy z białym brzegiem i brak czarnych plamek.",
+   "where": "Zimne potoki źródłowe, doły i górskie jeziora; część schodzi do morza.",
+   "when": "Od wiosny do września.",
+   "tactics": "Podchodź od dołu rzeki i opuszczaj przynętę w małe spokojne miejsca za kamieniami.",
+   "eating": "Dobra z grilla z solą.",
+   "care": "Lokalne populacje są małe. Większość ryb wypuszczaj i przestrzegaj okresów ochronnych.",
+   "baits": [
+    "Robak",
+    "Ikra łososia",
+    "Larwa owada"
+   ],
+   "lures": [
+    "Mały spinner",
+    "Tonący wobler minnow",
+    "Mucha sucha"
+   ],
+   "lookAlikes": {
+    "arcticChar": "Golec zwyczajny ma mniejsze, często różowe plamki i żyje dalej na północy."
+   }
+  },
+  "masuSalmon": {
+   "name": "Łosoś masu",
+   "summary": "Yamame w potoku i sakuramasu z morza: wiśniowy łosoś Japonii.",
+   "identify": "Ryby rzeczne są srebrne z ciemnymi owalnymi pręgami; morskie jasnosrebrne z nielicznymi plamkami.",
+   "where": "Chłodne rzeki i wybrzeża Japonii, Korei i wschodniej Rosji.",
+   "when": "Wiosenny ciąg z morza w porze kwitnienia wiśni; ryby potokowe do września.",
+   "tactics": "Na ryby morskie prowadź błystkę powoli łukiem przez głębokie nurty. Na yamame używaj małych woblerków rzucanych pod prąd.",
+   "eating": "Bardzo delikatne różowe mięso.",
+   "care": "W Japonii obowiązują okresy ochronne i zezwolenia na rzekę.",
+   "baits": [
+    "Ikra łososia",
+    "Robak"
+   ],
+   "lures": [
+    "Błystka",
+    "Tonący wobler minnow",
+    "Mucha mokra"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Łosoś kiżucz ma plamki na górnej części ogona i białe dziąsła."
+   }
+  },
+  "gibelCarp": {
+   "name": "Karaś srebrzysty",
+   "summary": "Odporny srebrny krewniak złotej rybki, pospolity od Syberii po Dunaj i Bałkany.",
+   "identify": "Srebrzystoszare, wygrzbiecone ciało z dużymi łuskami, bez wąsików, i płetwa grzbietowa prosta lub lekko wklęsła.",
+   "where": "Stawy, wolne rzeki, kanały i słonawe laguny.",
+   "when": "Od wiosny do jesieni. Żeruje wcześnie rano i późno.",
+   "tactics": "Łów na lekki spławik blisko roślin i nęć mało, a często.",
+   "eating": "Jedzony w Europie Wschodniej i Azji, ale ościsty.",
+   "care": "Nie przenoś go między wodami: wypiera inne ryby.",
+   "baits": [
+    "Robak",
+    "Biały robak",
+    "Kukurydza",
+    "Ciasto"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "crucianCarp": "Karaś jest złocisty i ma zaokrągloną płetwę grzbietową.",
+    "commonCarp": "Karp ma wąsiki."
+   }
+  },
+  "amurCatfish": {
+   "name": "Sum amurski",
+   "summary": "Namazu, nocny sum rzek i kanałów ryżowych Azji Wschodniej.",
+   "identify": "Ciemne ciało bez łusek, szeroka płaska głowa, u dorosłych cztery wąsy i bardzo długa płetwa odbytowa.",
+   "where": "Wolne rzeki, kanały, stawy i jazy.",
+   "when": "Od późnej wiosny do jesieni. Noc po deszczu.",
+   "tactics": "Po zmroku powoli prowadź głośną przynętę powierzchniową wzdłuż brzegu i czekaj, aż poczujesz ciężar.",
+   "eating": "Jedzony w wielu miejscach, często smażony.",
+   "care": "Użyj chwytaka i wypuszczaj duże ryby.",
+   "baits": [
+    "Robak",
+    "Żaba",
+    "Pasek ryby"
+   ],
+   "lures": [
+    "Głośny wobler powierzchniowy",
+    "Jitterbug",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Sum europejski ma sześć wąsów i dorasta do znacznie większych rozmiarów."
+   }
+  },
+  "crevalleJack": {
+   "name": "Karanks atlantycki",
+   "summary": "Ryba o charakterze buldoga, która rozbija drobnicę o plaże i falochrony po obu stronach Atlantyku.",
+   "identify": "Wygrzbiecone srebrzystożółte ciało, stroma głowa, ciemna plama na pokrywie skrzelowej i druga na płetwie piersiowej.",
+   "where": "Plaże, przesmyki, porty i ujścia rzek.",
+   "when": "Ciepłe miesiące, w tropikach cały rok. Wypatruj wyskakującej drobnicy.",
+   "tactics": "Rzuć w środek pogoni i szybko zwijaj. Bądź gotów na długą, zaciętą walkę.",
+   "eating": "Ciemne mięso o mocnym smaku; od razu wykrwaw.",
+   "care": "Przeważnie wypuszczany. Chwytaj przy nasadzie ogona i podtrzymuj brzuch.",
+   "baits": [
+    "Żywy cefal",
+    "Krewetki",
+    "Cięta ryba"
+   ],
+   "lures": [
+    "Popper",
+    "Metalowa błystka",
+    "Gumowy szad"
+   ],
+   "lookAlikes": {
+    "giantTrevally": "Karanks olbrzymi żyje w Oceanie Indyjskim i Spokojnym i nie ma plamy na płetwie piersiowej."
+   }
+  },
+  "leerfish": {
+   "name": "Lichia",
+   "summary": "Garrick w RPA, leerfish w rejonie śródziemnomorskim: smukły łowca powierzchniowy ujść rzek i plaż.",
+   "identify": "Długie, płaskie srebrne ciało z ciemną, falistą linią boczną i bez widocznych łusek.",
+   "where": "Ujścia rzek, plaże, porty i laguny.",
+   "when": "Jesienią i zimą w KwaZulu-Natal, od późnej wiosny do jesieni w Morzu Śródziemnym.",
+   "tactics": "Puść żywego cefala tuż za załamującymi się falami. Daj rybie czas, by obróciła przynętę.",
+   "eating": "Przeciętna w smaku, więcej warta żywa.",
+   "care": "Duże ryby wypuszczaj; w RPA limity są surowe.",
+   "baits": [
+    "Żywy cefal",
+    "Żywy lufar"
+   ],
+   "lures": [
+    "Pencil powierzchniowy",
+    "Popper",
+    "Duży gumowy szad"
+   ],
+   "lookAlikes": {}
+  },
+  "galjoen": {
+   "name": "Galjoen",
+   "summary": "Ryba narodowa RPA, spotykana w spienionej wodzie przy skałach bitych falami.",
+   "identify": "Wygrzbiecone, owalne ciemne ciało o barwie od srebrnej po czarną, grube wargi i mocne płetwy.",
+   "where": "Przybój nad skałami i rynny wśród listownic na wybrzeżu Przylądkowym i namibijskim.",
+   "when": "Tylko w sezonie, w chłodniejszych miesiącach. Najlepsza jest wzburzona, spieniona woda.",
+   "tactics": "Łów na mały, mocny haczyk w spienionej wodzie blisko skał.",
+   "eating": "Bogate mięso z ciemnymi żyłkami, tradycyjnie pieczone nad żarem.",
+   "care": "Obowiązują okres ochronny i mały limit dzienny, a sprzedaż jest zakazana.",
+   "baits": [
+    "Czerwona przynęta (red bait)",
+    "Omułki",
+    "Biały omułek",
+    "Piaskowy robak"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "whitemouthCroaker": {
+   "name": "Kulbin białogęby",
+   "summary": "Corvina lub corvina rubia, codzienna zdobycz na plażach od Karaibów po La Platę.",
+   "identify": "Srebrne ciało ze złotym odcieniem, ukośne ciemne linie na grzbiecie i maleńkie wąsiki pod brodą.",
+   "where": "Przybój, estuaria i muliste zatoki.",
+   "when": "Wiosna i lato w Argentynie i Urugwaju, dalej na północ cały rok.",
+   "tactics": "Zarzuć zestaw denny za pierwszą łachę i trzymaj wędkę w ręku: brania są wyraźne i szybkie.",
+   "eating": "Dobre białe mięso.",
+   "care": "Małe ryby wypuszczaj. Po wyciągnięciu wydaje skrzeczące dźwięki.",
+   "baits": [
+    "Krewetki",
+    "Kałamarnica",
+    "Pasek ryby",
+    "Robak"
+   ],
+   "lures": [
+    "Mała guma"
+   ],
+   "lookAlikes": {}
+  },
+  "fineFlounder": {
+   "name": "Flądra peruwiańska",
+   "summary": "Lenguado, najbardziej pożądana ryba plażowa Peru i północnego Chile.",
+   "identify": "Płastuga lewooka, brązowa w jasne i ciemne plamy, z szerokim, uzębionym pyskiem.",
+   "where": "Piaszczyste plaże, ujścia rzek i rynny między skałami.",
+   "when": "Od późnej wiosny do jesieni, przy spokojnym morzu i czystej wodzie.",
+   "tactics": "Idź wzdłuż plaży i obławiaj każdą rynnę, prowadząc przynętę powoli przy dnie.",
+   "eating": "Klasyczna ryba na ceviche.",
+   "care": "Przestrzegaj wymiaru ochronnego; małe flądry wypuszczaj.",
+   "baits": [
+    "Żywa aterynka",
+    "Krab piaskowy (emerita)"
+   ],
+   "lures": [
+    "Gumowy szad",
+    "Wobler minnow",
+    "Metalowa błystka"
+   ],
+   "lookAlikes": {}
+  },
+  "corvinaDrum": {
+   "name": "Korwina chilijska",
+   "summary": "Corvina z Chile i Peru, silna ryba plażowa łowiona nocą i w spienionej wodzie.",
+   "identify": "Srebrne ciało z szaroniebieskim grzbietem, lekko wypukły profil i prosto ścięty ogon.",
+   "where": "Plaże z przybojem, skaliste cyple i ujścia rzek.",
+   "when": "Wiosna i lato. Zmierzch i noc przy umiarkowanej fali.",
+   "tactics": "Zarzuć daleko, w rynnę za pierwszą falą, i trzymaj napiętą linkę.",
+   "eating": "Doskonałe białe mięso, popularne na ceviche.",
+   "care": "Stada były mocno odławiane. Przestrzegaj wymiarów ochronnych.",
+   "baits": [
+    "Krab piaskowy (emerita)",
+    "Okładniczka",
+    "Pasek ryby"
+   ],
+   "lures": [
+    "Wobler minnow",
+    "Metalowy jig",
+    "Gumowy szad"
+   ],
+   "lookAlikes": {}
+  },
+  "turbot": {
+   "name": "Turbot",
+   "summary": "Król płastug, od Morza Północnego po Morze Czarne, gdzie nazywa się kalkan.",
+   "identify": "Prawie okrągłe, lewooke ciało bez łusek, za to z kostnymi guzami, piaskowobrązowe z drobnymi plamkami sięgającymi na ogon.",
+   "where": "Ławice piasku, żwiru i muszli, od 5 do 70 m.",
+   "when": "Wiosną w Morzu Czarnym i Bałtyku, od wiosny do jesieni w Morzu Północnym i kanale La Manche.",
+   "tactics": "Dryfuj po stokach piaszczystych ławic z długim przyponem i całymi małymi rybami. Poczekaj z zacięciem.",
+   "eating": "Jedna z najlepszych ryb morskich.",
+   "care": "W kilku krajach czarnomorskich wiosną obowiązuje zakaz. Wymiar ochronny obowiązuje niemal wszędzie.",
+   "baits": [
+    "Żywy dobijak (sand eel)",
+    "Pasek ryby",
+    "Szprot"
+   ],
+   "lures": [
+    "Gumowy dobijak",
+    "Błystka z przynętą"
+   ],
+   "lookAlikes": {
+    "flounder": "Stornia ma szorstkie łatki wzdłuż linii bocznej i nie ma dużych guzów na ciele."
+   }
+  },
+  "horseMackerel": {
+   "name": "Ostrobok pospolity",
+   "summary": "Ławicowa ryba molo i łodzi od Norwegii po Afrykę Zachodnią.",
+   "identify": "Smukłe srebrzystozielone ciało, duże oko, ciemna plama na pokrywie skrzelowej i linia twardych łusek wzdłuż boku.",
+   "where": "Porty, mola i otwarta woda nad piaskiem i rafą.",
+   "when": "Lato i jesień, najlepiej o zmierzchu i po zmroku.",
+   "tactics": "Opuść piórka w pół wody, znajdź głębokość ławicy i się jej trzymaj.",
+   "eating": "Smaczny, najlepszy wędzony lub świeży z grilla.",
+   "care": "Uważaj na ostre kolce przy płetwie odbytowej i twarde łuski na boku.",
+   "baits": [
+    "Pasek ryby",
+    "Piaskowy robak",
+    "Krewetki"
+   ],
+   "lures": [
+    "Zestaw z piórkami",
+    "Mikro jig",
+    "Mała główka jigowa"
+   ],
+   "lookAlikes": {
+    "atlanticMackerel": "Makrela ma faliste ciemne pręgi na grzbiecie i nie ma twardych łusek na boku.",
+    "mediterraneanHorseMackerel": "Ostrobok śródziemnomorski ma węższe łuski boczne, które z przodu pozostają małe."
+   }
+  },
+  "mediterraneanHorseMackerel": {
+   "name": "Ostrobok śródziemnomorski",
+   "summary": "Stawrida lub istavrit, najczęściej łowiona ryba z czarnomorskich molo.",
+   "identify": "Małe smukłe ciało z szarozielonym grzbietem, srebrnym bokiem i wąską linią twardych łusek.",
+   "where": "Mola, porty i wody przybrzeżne, w gęstych ławicach.",
+   "when": "Od maja do listopada w Morzu Czarnym. Wieczorem ławice podchodzą blisko brzegu.",
+   "tactics": "Podnoś i opuszczaj zestaw małych haczyków z piórkami, aż znajdziesz ławicę.",
+   "eating": "Bardzo dobry smażony lub lekko solony.",
+   "care": "Bierz tylko tyle, ile zjesz. W krajach czarnomorskich obowiązują wymiary ochronne.",
+   "baits": [
+    "Kawałek krewetki",
+    "Pasek ryby",
+    "Piaskowy robak"
+   ],
+   "lures": [
+    "Zestaw z piórkami",
+    "Maleńka guma"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Ostrobok pospolity ma szerokie łuski boczne na całej linii i dorasta do większych rozmiarów."
+   }
+  },
+  "redMullet": {
+   "name": "Barwena",
+   "summary": "Barabulka lub barbun, mała, smaczna ryba denna Morza Śródziemnego i Czarnego.",
+   "identify": "Różowe do czerwonego ciało, stroma tępa głowa i dwa długie wąsiki pod brodą.",
+   "where": "Piasek i muł od plaży po głęboką wodę.",
+   "when": "Od późnej wiosny do jesieni; wczesną jesienią blisko plaż.",
+   "tactics": "Łów na małe haczyki przy dnie z lekkim ciężarkiem i co jakiś czas poruszaj zestawem, by wzbić piasek.",
+   "eating": "Przysmak, smażony w całości.",
+   "care": "Obowiązują wymiary ochronne. Najmniejsze ryby wypuszczaj.",
+   "baits": [
+    "Piaskowy robak",
+    "Krewetki",
+    "Omułki"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "goldenGreyMullet": {
+   "name": "Cefal złocisty",
+   "summary": "Najpospolitszy cefal plaż Morza Czarnego i Śródziemnego.",
+   "identify": "Szaroniebieski grzbiet, srebrne boki ze złotą plamą na pokrywie skrzelowej i cienkie wargi.",
+   "where": "Płytkie plaże, laguny, porty i ujścia rzek.",
+   "when": "Od wiosny do późnej jesieni, z największymi ciągami we wrześniu i październiku.",
+   "tactics": "Z plaży łów na piaskowego robaka unoszącego się tuż nad dnem, a w portach na chleb pod lekkim spławikiem.",
+   "eating": "Dobre mięso z czystej wody.",
+   "care": "Miękki pysk się rwie: używaj podbieraka.",
+   "baits": [
+    "Piaskowy robak",
+    "Chleb",
+    "Ciasto"
+   ],
+   "lures": [
+    "Mały spinner z kawałkiem robaka"
+   ],
+   "lookAlikes": {
+    "flatheadGreyMullet": "Cefal pospolity ma szeroką, płaską głowę i tłuszczowe powieki."
+   }
+  },
+  "flatheadGreyMullet": {
+   "name": "Cefal pospolity",
+   "summary": "Cefal spotykany na ciepłych wybrzeżach całego świata, często widać, jak skacze w portach i lagunach.",
+   "identify": "Grube szarosrebrne ciało, szeroka płaska głowa, tłuszczowe powieki i słabe pasy wzdłuż boku.",
+   "where": "Estuaria, laguny, porty i dolne odcinki rzek.",
+   "when": "Ciepłe miesiące, z dużymi ciągami jesienią.",
+   "tactics": "Podrzucaj chleb, by zwabić ryby do góry, i podaj mały haczyk na bardzo cienkiej lince.",
+   "eating": "Dobry na świeżo; ikrę suszy się jako bottargę lub karasumi.",
+   "care": "Podbieraj siatką, nie podnoś na lince. Unikaj jedzenia ryb z zanieczyszczonych portów.",
+   "baits": [
+    "Chleb",
+    "Ciasto",
+    "Glony",
+    "Piaskowy robak"
+   ],
+   "lures": [
+    "Mucha z chleba"
+   ],
+   "lookAlikes": {
+    "goldenGreyMullet": "Cefal złocisty ma złotą plamę na pokrywie skrzelowej i węższą głowę."
+   }
+  },
+  "roundGoby": {
+   "name": "Babka bycza",
+   "summary": "Mała ryba denna z Morza Czarnego i Kaspijskiego, która rozprzestrzeniła się do Bałtyku, Renu i Wielkich Jezior.",
+   "identify": "Szarobrązowe nakrapiane ciało, duża głowa, czarna plama na pierwszej płetwie grzbietowej i płetwy brzuszne zrośnięte w przyssawkę.",
+   "where": "Kamienie, ściany portowe i ławice omułków.",
+   "when": "Od wiosny do jesieni, przez cały dzień.",
+   "tactics": "Opuść mały haczyk obok kamieni i poczekaj kilka sekund.",
+   "eating": "Klasyczna przekąska znad Morza Czarnego, smażona lub suszona.",
+   "care": "Gatunek inwazyjny w Bałtyku, zachodniej Europie i Ameryce Północnej: przed wypuszczeniem sprawdź lokalne przepisy i nigdy nie używaj jej jako żywca.",
+   "baits": [
+    "Robak",
+    "Krewetki",
+    "Omułki"
+   ],
+   "lures": [
+    "Maleńka guma"
+   ],
+   "lookAlikes": {}
+  },
+  "ponticShad": {
+   "name": "Alosa czarnomorska",
+   "summary": "Wędrowny śledziowaty Morza Czarnego, znany jako śledź dunajski.",
+   "identify": "Smukłe srebrne ciało z niebieskozielonym grzbietem, głębokie wcięcie w górnej szczęce i duże zęby.",
+   "where": "Morze Czarne i Azowskie; wiosną wstępuje do Dunaju, Dniepru i Donu.",
+   "when": "W rzekach od marca do czerwca.",
+   "tactics": "Rzucaj małe błyszczące przynęty w poprzek prądu i pozwól im głęboko spływać łukiem.",
+   "eating": "Tłusta i ceniona solona lub z grilla.",
+   "care": "Chroniona lub objęta zakazem przez część ciągu. Stada maleją.",
+   "baits": [],
+   "lures": [
+    "Mała błystka",
+    "Zestaw z piórkami",
+    "Mały spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticBonito": {
+   "name": "Pelamida",
+   "summary": "Palamut w Turcji: szybki mały tuńczyk, którego jesienny ciąg wypełnia Bosfor.",
+   "identify": "Stalowoniebieski grzbiet z ukośnymi ciemnymi pasami, srebrny brzuch i duży, uzębiony pysk.",
+   "where": "Otwarte wybrzeże, cieśniny i cyple, blisko powierzchni.",
+   "when": "Od września do listopada w Morzu Czarnym i Bosforze; wiosną i jesienią w Morzu Śródziemnym.",
+   "tactics": "Trolinguj lub rzucaj małe metalowe przynęty przez ławicę i szybko zwijaj.",
+   "eating": "Treściwe mięso, z grilla lub solone jako lakerda.",
+   "care": "Od razu wykrwaw i schłódź.",
+   "baits": [
+    "Żywy ostrobok",
+    "Pasek ryby"
+   ],
+   "lures": [
+    "Zestaw z piórkami",
+    "Metalowy jig",
+    "Błystka do trollingu"
+   ],
+   "lookAlikes": {
+    "skipjackTuna": "Tuńczyk pasiasty ma pasy na brzuchu, a nie na grzbiecie."
+   }
+  },
+  "commonDentex": {
+   "name": "Kielec właściwy",
+   "summary": "Najsilniejsza z prażmowatych na śródziemnomorskich rafach i nagroda dla cierpliwych.",
+   "identify": "Wygrzbiecone stalowoniebieskie ciało z małymi ciemnymi plamkami, różowym odcieniem i dużymi zębami jak kły.",
+   "where": "Skaliste stoki, uskoki i wraki od 10 do 100 m.",
+   "when": "Wiosna i jesień.",
+   "tactics": "Trolinguj powoli żywą kałamarnicę tuż przy dnie wzdłuż uskoku.",
+   "eating": "Doskonałe białe mięso.",
+   "care": "Uznany za gatunek narażony. Zabieraj niewiele i przestrzegaj lokalnych limitów.",
+   "baits": [
+    "Żywa kałamarnica",
+    "Żywa belona",
+    "Żywy bops"
+   ],
+   "lures": [
+    "Wolny metalowy jig",
+    "Inchiku",
+    "Kabura"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSeabream": {
+   "name": "Sargus",
+   "summary": "Sargo, czyli prażma spienionej wody skalistych brzegów Morza Śródziemnego i Atlantyku.",
+   "identify": "Owalne srebrne ciało z cienkimi ciemnymi pręgami, ciemna obrączka przed ogonem i mocne przednie zęby.",
+   "where": "Skały omywane przybojem, falochrony i ławice omułków.",
+   "when": "Cały rok; najlepsze jest wzburzone morze po sztormie.",
+   "tactics": "Łów na spławik lub lekki ciężarek w spienionej wodzie blisko skał.",
+   "eating": "Bardzo dobry z grilla.",
+   "care": "Obowiązują wymiary ochronne. Uważaj na kolce.",
+   "baits": [
+    "Krab",
+    "Omułki",
+    "Krewetki",
+    "Chleb"
+   ],
+   "lures": [
+    "Mała guma"
+   ],
+   "lookAlikes": {
+    "giltheadBream": "Dorada ma złoty pasek między oczami i nie ma ciemnej obrączki przy ogonie."
+   }
+  },
+  "meagre": {
+   "name": "Kulbin",
+   "summary": "Największa kulbinowata ryba Morza Śródziemnego i wschodniego Atlantyku.",
+   "identify": "Długie srebrzystobrązowe ciało, złote wnętrze pyska, falista linia bladych plam i ogon od prosto ściętego po zaokrąglony.",
+   "where": "Ujścia rzek, plaże z przybojem, laguny i rafy.",
+   "when": "Od wiosny do jesieni. Zmierzch i noc w porze zmiany pływu.",
+   "tactics": "Obławiaj kanały estuariów wolno i głęboko prowadzoną gumą albo łów na żywego cefala przy dnie.",
+   "eating": "Bardzo dobre, zwarte białe mięso.",
+   "care": "Małe ryby wypuszczaj: kulbin dojrzewa dopiero przy długości około 60 do 80 cm.",
+   "baits": [
+    "Żywy cefal",
+    "Mątwa",
+    "Kałamarnica"
+   ],
+   "lures": [
+    "Duży gumowy szad",
+    "Wobler minnow"
+   ],
+   "lookAlikes": {
+    "mulloway": "Mulloway żyje w Australii, południowej Afryce i Azji Wschodniej.",
+    "europeanSeaBass": "Labraks ma dwie wyraźnie rozdzielone płetwy grzbietowe i kolce na pokrywie skrzelowej."
+   }
+  },
+  "haddock": {
+   "name": "Plamiak",
+   "summary": "Krewniak dorsza z zimnych północnych wód, ulubieniec wędkarzy łodziowych i barów z fish and chips.",
+   "identify": "Szary grzbiet, czarna linia boczna, ciemny „odcisk kciuka” nad płetwą piersiową i maleńki wąsik.",
+   "where": "Dna piaszczyste, żwirowe i muszlowe, głównie od 40 do 150 m.",
+   "when": "Z łodzi od wiosny do jesieni. W niektórych fiordach przy brzegu cały rok.",
+   "tactics": "Łów na małe haczyki z przynętą tuż przy dnie i zacinaj delikatnie.",
+   "eating": "Doskonały, świeży lub wędzony.",
+   "care": "Ryby z głębiny rzadko przeżywają wypuszczenie: przestań, gdy masz dość.",
+   "baits": [
+    "Omułki",
+    "Piaskowy robak",
+    "Pasek kałamarnicy",
+    "Krewetki"
+   ],
+   "lures": [
+    "Mały pilker z przywieszkami z przynętą"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Dorsz ma jasną linię boczną i nie ma ciemnej plamy na barku."
+   }
+  },
+  "ling": {
+   "name": "Molwa",
+   "summary": "Długa, silna ryba wraków i raf północno-wschodniego Atlantyku.",
+   "identify": "Węgorzowate brązowe marmurkowe ciało, długa druga płetwa grzbietowa, wąsik i mocne zęby.",
+   "where": "Wraki i twarde dno, zwykle od 60 do 400 m.",
+   "when": "Od wiosny do jesieni, gdy łodzie mogą dotrzeć na głębokie miejscówki.",
+   "tactics": "Łów na dużą przynętę rybną na grubej lince tuż nad wrakiem i od razu podnoś.",
+   "eating": "Zwarte białe mięso, także suszone i solone.",
+   "care": "Niewiele przeżywa wyciągnięcie z głębiny. Zabieraj tylko tyle, ile potrzebujesz.",
+   "baits": [
+    "Cała makrela",
+    "Kałamarnica",
+    "Pasek ryby"
+   ],
+   "lures": [
+    "Ciężki pilker",
+    "Duży gumowy szad"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticHalibut": {
+   "name": "Halibut atlantycki",
+   "summary": "Olbrzymia płastuga Norwegii, Islandii i Kanady, wymarzona zdobycz północnego wędkarstwa z łodzi.",
+   "identify": "Bardzo duża płastuga prawooka, ciemna z wierzchu, biała od spodu, z wklęsło wyciętym ogonem.",
+   "where": "Piasek i stoki przy silnym prądzie, od 10 do 200 m.",
+   "when": "W Norwegii od maja do września. Godziny wokół zmiany pływu.",
+   "tactics": "Dryfuj po stoku z dużym szadem przy dnie. Pozwól rybie brać linkę i zachowaj spokój przy łodzi.",
+   "eating": "Znakomite białe mięso; najlepsze są średnie ryby.",
+   "care": "W części zasięgu zagrożony. W Norwegii obowiązują wymiary i okres ochronny: wypuszczaj duże tarlaki.",
+   "baits": [
+    "Cały czarniak",
+    "Makrela",
+    "Śledź"
+   ],
+   "lures": [
+    "Duży gumowy szad",
+    "Ciężki jig"
+   ],
+   "lookAlikes": {
+    "pacificHalibut": "Halibut pacyficzny żyje tylko w północnym Pacyfiku."
+   }
+  },
+  "commonDab": {
+   "name": "Zimnica",
+   "summary": "Najliczniejsza płastuga Morza Północnego i wdzięczny cel dla początkujących.",
+   "identify": "Mała płastuga prawooka, piaskowobrązowa, szorstka w dotyku, z ostrym łukiem linii bocznej.",
+   "where": "Piasek i muł od plaży do około 100 m.",
+   "when": "Z plaży od jesieni do wiosny, z łodzi cały rok.",
+   "tactics": "Użyj małych haczyków z robakiem przy dnie i dodaj nad nimi jaskrawe koraliki.",
+   "eating": "Słodkawe mięso, dobra smażona w całości.",
+   "care": "Ryby zbyt małe do jedzenia wypuszczaj.",
+   "baits": [
+    "Piaskowy robak",
+    "Wieloszczet (lugworm)",
+    "Pasek ryby"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "flounder": "Stornia jest gładka poza szorstkimi łatkami i ma prawie prostą linię boczną.",
+    "plaice": "Gładzica ma pomarańczowe plamy i gładką skórę."
+   }
+  },
+  "pacificHalibut": {
+   "name": "Halibut pacyficzny",
+   "summary": "Wielka płastuga Alaski, Kolumbii Brytyjskiej i Morza Beringa.",
+   "identify": "Duża, smukła płastuga prawooka, z wierzchu ciemna i nakrapiana, z białym brzuchem i lekko wciętym ogonem.",
+   "where": "Piasek i żwir obok raf, od 10 do 200 m.",
+   "when": "Od maja do września.",
+   "tactics": "Na kotwicy lub w dryfie połóż na dnie przynętę na haku kołowym w porze martwej wody i pozwól wędce się ugiąć.",
+   "eating": "Zwarte, łagodne białe mięso.",
+   "care": "Potrzebna jest licencja i obowiązują coroczne przepisy. Duże samice delikatnie wypuszczaj przy burcie.",
+   "baits": [
+    "Śledź",
+    "Brzuch łososia",
+    "Ośmiornica",
+    "Kałamarnica"
+   ],
+   "lures": [
+    "Ciężki metalowy jig",
+    "Duży grub"
+   ],
+   "lookAlikes": {
+    "atlanticHalibut": "Halibut atlantycki żyje tylko w północnym Atlantyku.",
+    "californiaHalibut": "Flądra kalifornijska ma duży, uzębiony pysk i żyje dalej na południu."
+   }
+  },
+  "lingcod": {
+   "name": "Ofiodon",
+   "summary": "Zębaty łowca raf wybrzeża Pacyfiku, który mimo angielskiej nazwy lingcod nie jest ani molwą, ani dorszem.",
+   "identify": "Długie nakrapiane ciało od brązowego po niebieskozielone, bardzo duży pysk z ostrymi zębami i jedna długa płetwa grzbietowa.",
+   "where": "Skaliste rafy, skraje lasów listownic i podwodne iglice, od 10 do 150 m.",
+   "when": "Od późnej wiosny do jesieni; w wielu rejonach zimą obowiązuje zakaz, gdy samce pilnują ikry.",
+   "tactics": "Podbijaj dużą przynętę lub jig po szczytach skał i szybko odciągaj rybę od kryjówek.",
+   "eating": "Doskonały; surowe mięso bywa niebieskie i bieleje po ugotowaniu.",
+   "care": "Obowiązują wymiary ochronne. Nie ma pęcherza pławnego, więc dobrze znosi wypuszczenie.",
+   "baits": [
+    "Żywy terpug",
+    "Śledź",
+    "Kałamarnica"
+   ],
+   "lures": [
+    "Ciężki jig",
+    "Duży swimbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pinkSalmon": {
+   "name": "Gorbusza",
+   "summary": "Najmniejszy i najliczniejszy łosoś pacyficzny, o ściśle dwuletnim życiu.",
+   "identify": "Srebrna z dużymi owalnymi plamami na grzbiecie i ogonie; tarłowym samcom wyrasta wysoki garb.",
+   "where": "Wybrzeża i rzeki północnego Pacyfiku; wprowadzona na północy Rosji, spotykana już w Norwegii i Szkocji.",
+   "when": "Od lipca do września. W wielu rzekach mocne ciągi są tylko co drugi rok.",
+   "tactics": "Rzucaj małe różowe przynęty do płynących ławic przy ujściach rzek.",
+   "eating": "Łagodne blade mięso; najlepsze świeżo z morza.",
+   "care": "W Norwegii i Wielkiej Brytanii gatunek inwazyjny: stosuj się do lokalnych przepisów o zgłaszaniu i uśmiercaniu.",
+   "baits": [
+    "Ikra łososia",
+    "Pasek śledzia"
+   ],
+   "lures": [
+    "Mała różowa błystka",
+    "Spinner",
+    "Różowy jig"
+   ],
+   "lookAlikes": {
+    "chumSalmon": "Keta nie ma plam."
+   }
+  },
+  "sockeyeSalmon": {
+   "name": "Nerka",
+   "summary": "Czerwony łosoś Alaski, Kolumbii Brytyjskiej i Kamczatki; formy odcięte od morza nazywają się kokanee.",
+   "identify": "Jasnosrebrna z niebieskim grzbietem i prawie bez plamek; w czasie tarła czerwienieje, a głowa zielenieje.",
+   "where": "Wybrzeże i rzeki z jeziorami w górnym biegu; kokanee żyje w zimnych jeziorach.",
+   "when": "W większości rzek od czerwca do sierpnia.",
+   "tactics": "Spławiaj małą muchę na wysokości ryb przy płytkich brzegach. Na kokanee trolinguj powoli z małymi przynętami.",
+   "eating": "Ciemnoczerwone, bogate mięso, jeden z najlepszych łososi.",
+   "care": "Przepisy zmieniają się w trakcie sezonu. Przed każdym wyjazdem sprawdź, gdzie wolno łowić.",
+   "baits": [
+    "Ikra łososia, gdzie dozwolona"
+   ],
+   "lures": [
+    "Skąpo wiązana mucha",
+    "Mała błystka",
+    "Mały jig"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Łosoś kiżucz ma czarne plamki na grzbiecie i górnej części ogona."
+   }
+  },
+  "chumSalmon": {
+   "name": "Keta",
+   "summary": "Silny, późno wstępujący łosoś i najważniejszy łosoś północnej Japonii.",
+   "identify": "Srebrna bez wyraźnych plam; w czasie tarła ma fioletowe i zielone pręgi oraz duże zęby.",
+   "where": "Wybrzeża północnego Pacyfiku, ujścia i dolne odcinki rzek.",
+   "when": "Od września do grudnia.",
+   "tactics": "Łów na jig lub błystkę pod spławikiem przy ujściach rzek na przypływie.",
+   "eating": "Chude blade mięso; ikra jest ceniona.",
+   "care": "W Japonii łowienie łososi w rzekach jest w większości zakazane; w morzu obowiązują lokalne przepisy.",
+   "baits": [
+    "Ikra łososia",
+    "Pasek śledzia",
+    "Pasek kałamarnicy"
+   ],
+   "lures": [
+    "Błystka ze spławikiem",
+    "Jig do twitchingu",
+    "Mucha"
+   ],
+   "lookAlikes": {
+    "pinkSalmon": "Gorbusza jest mniejsza i ma duże owalne plamy na ogonie."
+   }
+  },
+  "californiaHalibut": {
+   "name": "Flądra kalifornijska",
+   "summary": "Płastuga plaż i zatok Kalifornii i Meksyku.",
+   "identify": "Brązowa nakrapiana płastuga z dużym, uzębionym pyskiem i wysokim łukiem linii bocznej.",
+   "where": "Piaszczyste zatoki, przybój i brzegi kanałów do 50 m.",
+   "when": "Wiosna i lato.",
+   "tactics": "Spławiaj żywca po piaszczystych stokach albo idź plażą z wolno prowadzonym swimbaitem.",
+   "eating": "Bardzo dobre białe mięso.",
+   "care": "W Kalifornii obowiązuje wymiar ochronny. Używaj podbieraka.",
+   "baits": [
+    "Żywa sardela",
+    "Żywy grunion",
+    "Kałamarnica"
+   ],
+   "lures": [
+    "Swimbait",
+    "Jerkbait",
+    "Błystka"
+   ],
+   "lookAlikes": {
+    "summerFlounder": "Flądra letnia żyje na wybrzeżu atlantyckim."
+   }
+  },
+  "kelpBass": {
+   "name": "Strzępiel kalifornijski",
+   "summary": "Calico bass, ulubieniec lasów listownic południowej Kalifornii.",
+   "identify": "Ciało od brązowego po oliwkowe z bladymi kwadratowymi plamami i kolczasta płetwa grzbietowa.",
+   "where": "Pola listownic, skały w przyboju i rafy.",
+   "when": "Od wiosny do jesieni.",
+   "tactics": "Rzucaj w luki wśród listownic i od razu odciągaj rybę.",
+   "eating": "Smaczny, ale wielu wędkarzy go wypuszcza.",
+   "care": "Rośnie powoli: obowiązują wymiary i limity. Duże sztuki wypuszczaj.",
+   "baits": [
+    "Żywa sardynka",
+    "Kałamarnica",
+    "Sardela"
+   ],
+   "lures": [
+    "Bezzaczepowy swimbait",
+    "Metalowa przynęta powierzchniowa",
+    "Jerkbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pacificCod": {
+   "name": "Dorsz pacyficzny",
+   "summary": "Dorsz Alaski, Japonii i Korei, łowiony nad głębokimi piaszczystymi dnami.",
+   "identify": "Brązowoszare nakrapiane ciało z trzema płetwami grzbietowymi, jasną linią boczną i długim wąsikiem na brodzie.",
+   "where": "Piasek i żwir, głównie od 50 do 250 m; zimą płycej.",
+   "when": "Zimą w Korei i Japonii, od wiosny do jesieni na Alasce.",
+   "tactics": "Podbijaj jig przy dnie i nie przestawaj nim ruszać.",
+   "eating": "Łagodne białe mięso, popularne w zimowych zupach.",
+   "care": "Ryby z głębiny źle znoszą wypuszczenie. Skończ, gdy masz tyle, ile potrzebujesz.",
+   "baits": [
+    "Kałamarnica",
+    "Śledź",
+    "Ośmiornica"
+   ],
+   "lures": [
+    "Ciężki metalowy jig"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Dorsz żyje w północnym Atlantyku."
+   }
+  },
+  "nileTilapia": {
+   "name": "Tilapia nilowa",
+   "summary": "Najpowszechniej hodowana tilapia, dziś żyjąca dziko w ciepłych jeziorach całych tropików.",
+   "identify": "Wygrzbiecone szare ciało z cienkimi ciemnymi pręgami i regularne paski na płetwie ogonowej.",
+   "where": "Płytkie jeziora, stawy, wolne rzeki i zbiorniki zaporowe.",
+   "when": "Cały rok w ciepłej wodzie. Ranki i późne popołudnia.",
+   "tactics": "Łów na mały haczyk ze spławikiem obok roślin i trochę podnęcaj.",
+   "eating": "Popularne łagodne białe mięso.",
+   "care": "Nie przenoś jej do innych wód, bo wypiera rodzime ryby.",
+   "baits": [
+    "Robak",
+    "Ciasto",
+    "Chleb",
+    "Glony"
+   ],
+   "lures": [
+    "Maleńki jig",
+    "Mała nimfa"
+   ],
+   "lookAlikes": {
+    "mozambiqueTilapia": "Tilapia mozambijska nie ma pasków na ogonie, a samce czernieją."
+   }
+  },
+  "nilePerch": {
+   "name": "Okoń nilowy",
+   "summary": "Olbrzym Jeziora Wiktorii, Jeziora Alberta i Nilu.",
+   "identify": "Masywne srebrzystoniebieskie ciało, ciemne oko z żółtą obwódką, wklęsły profil głowy i zaokrąglony ogon.",
+   "where": "Skaliste cyple i uskoki w dużych jeziorach oraz szybkie plosa poniżej wodospadów.",
+   "when": "Cały rok; pora sucha jest najstabilniejsza.",
+   "tactics": "Trolinguj duże nurkujące przynęty wzdłuż skalistych brzegów albo łów na żywą tilapię w silnych wirach poniżej wodospadów.",
+   "eating": "Zwarte białe mięso, szeroko eksportowane.",
+   "care": "Wprowadzony do Jeziora Wiktorii, rodzimy w Nilu. Ciężkie ryby podtrzymuj w wodzie.",
+   "baits": [
+    "Żywa tilapia"
+   ],
+   "lures": [
+    "Duży głęboko schodzący wobler",
+    "Duży gumowy szad"
+   ],
+   "lookAlikes": {
+    "barramundi": "Barramundi żyje w Azji i Australii i ma smuklejsze ciało."
+   }
+  },
+  "africanTigerfish": {
+   "name": "Ryba tygrysia afrykańska",
+   "summary": "Pręgowany wojownik Zambezi i Okawango, z zębami zatrzaskującymi się jak potrzask.",
+   "identify": "Srebrne ciało z cienkimi czarnymi pasami, czerwone i żółte płetwy oraz duże, widoczne zęby.",
+   "where": "Duże, ciepłe rzeki i jeziora, takie jak Kariba, w pobliżu prądu i uskoków.",
+   "when": "Od sierpnia do listopada, gdy woda się ogrzewa.",
+   "tactics": "Użyj stalowego przyponu i ostrych haków, zacinaj mocno i spodziewaj się skoków. Wiele ryb wyrzuca hak.",
+   "eating": "Ościsty i rzadko jedzony.",
+   "care": "Poza wodą delikatny: szybko wypuść. Używaj długich szczypiec.",
+   "baits": [
+    "Filet z ryby",
+    "Małe żywe rybki",
+    "Kapenta"
+   ],
+   "lures": [
+    "Spinner",
+    "Błystka",
+    "Wobler minnow",
+    "Mucha Clouser"
+   ],
+   "lookAlikes": {}
+  },
+  "sharptoothCatfish": {
+   "name": "Sum afrykański",
+   "summary": "W RPA barbel: twardy, oddychający powietrzem sum spotykany w całej Afryce.",
+   "identify": "Długie ciemne ciało, płaska kostna głowa, cztery pary wąsów oraz długie miękkie płetwy grzbietowa i odbytowa.",
+   "where": "Zbiorniki zaporowe, wolne rzeki, bagna i tereny zalewowe.",
+   "when": "Ciepłe miesiące, szczególnie po deszczu i nocą.",
+   "tactics": "Zarzuć cuchnącą przynętę blisko trzcin i zostaw ją na dnie.",
+   "eating": "Powszechnie jedzony.",
+   "care": "Uważaj na ostre kolce płetw piersiowych. W Afryce szybko go wypuść; tam, gdzie jest inwazyjny, jak w Indiach i Brazylii, stosuj się do lokalnych przepisów, które mogą zabraniać wypuszczania.",
+   "baits": [
+    "Głowa ryby",
+    "Kurza wątroba",
+    "Robak",
+    "Krab"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Duża mucha"
+   ],
+   "lookAlikes": {}
+  },
+  "smallmouthYellowfish": {
+   "name": "Brzana żółta małogęba",
+   "summary": "Klasyczna ryba rzek Vaal i Oranje, silna jak na swój rozmiar.",
+   "identify": "Oliwkowozłote smukłe ciało, mały dolny pysk i dwie pary wąsików.",
+   "where": "Szybkie bystrza i nurty nad kamieniami.",
+   "when": "Od września do kwietnia.",
+   "tactics": "Spławiaj nimfy na krótkiej lince przez bystrza i unoś przy każdym zatrzymaniu.",
+   "eating": "Przeważnie wypuszczana.",
+   "care": "Chroniona wymiarami i limitami. Wiele klubów wymaga wypuszczania wszystkich ryb.",
+   "baits": [
+    "Robak",
+    "Kukurydza",
+    "Krab",
+    "Ciasto"
+   ],
+   "lures": [
+    "Obciążona nimfa",
+    "Mały spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "mozambiqueTilapia": {
+   "name": "Tilapia mozambijska",
+   "summary": "W RPA blue kurper, odporna tilapia ciepłych rzek i lagun.",
+   "identify": "Szarooliwkowe wygrzbiecone ciało; tarłowe samce czernieją, mają białe gardło i czerwone brzegi płetw.",
+   "where": "Zarośnięte brzegi, wolne rzeki, zbiorniki zaporowe i słonawe laguny.",
+   "when": "Od wiosny do jesieni.",
+   "tactics": "Łów na lekki spławik blisko trzcin albo wiosną na mały spinner przy gniazdach.",
+   "eating": "Dobre białe mięso.",
+   "care": "W ojczyźnie zagrożona przez krzyżowanie z tilapią nilową, ale w Australii to szkodnik, którego nie wolno wypuszczać.",
+   "baits": [
+    "Robak",
+    "Kukurydza",
+    "Ciasto"
+   ],
+   "lures": [
+    "Mały spinner",
+    "Maleńka guma",
+    "Nimfa"
+   ],
+   "lookAlikes": {
+    "nileTilapia": "Tilapia nilowa ma regularne paski na płetwie ogonowej."
+   }
+  },
+  "peacockBass": {
+   "name": "Okoń pawi",
+   "summary": "Tucunaré, wybuchowy łowca powierzchniowy z Amazonii i kanałów Florydy.",
+   "identify": "Złotozielone ciało z trzema ciemnymi pręgami lub plamami i pawie oczko na ogonie.",
+   "where": "Laguny, wolne rzeki, zbiorniki i kanały w pobliżu zatopionych drzew.",
+   "when": "Pora sucha, gdy woda jest niska i przejrzysta.",
+   "tactics": "Prowadź głośną przynętę powierzchniową obok zatopionych drzew i użyj mocnej linki. Po chybionym ataku rzuć ponownie.",
+   "eating": "Dobre białe mięso; często się wypuszcza.",
+   "care": "Zostaw pary pilnujące młodych. W wielu stanach Brazylii obowiązują limity.",
+   "baits": [
+    "Żywe ryby",
+    "Krewetki"
+   ],
+   "lures": [
+    "Przynęta ze śmigiełkiem",
+    "Powierzchniowy walker",
+    "Wobler minnow",
+    "Mucha streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenDorado": {
+   "name": "Dorado złote",
+   "summary": "Złoty tygrys rzek Parana i Urugwaj, słynący ze skoków.",
+   "identify": "Jaskrawozłote ciało z cienkimi ciemnymi liniami, mocna szczęka i pomarańczowy ogon z czarnym pasem.",
+   "where": "Szybka woda, skalne progi i ujścia rzek w dorzeczach Parany, Paragwaju i Urugwaju.",
+   "when": "Od sierpnia do listopada i w ciepłym sezonie tam, gdzie wolno łowić.",
+   "tactics": "Rzucaj w poprzek szybkiego prądu blisko brzegów i skał, ze stalowym przyponem. Zacinaj mocno.",
+   "eating": "Smaczna, ale niemal wszędzie prosi się o wypuszczanie.",
+   "care": "W wielu prowincjach i stanach tylko złów i wypuść. W czasie tarła obowiązuje zakaz.",
+   "baits": [
+    "Żywy węgorz",
+    "Żywa morenita",
+    "Żywe sábalo"
+   ],
+   "lures": [
+    "Wobler minnow",
+    "Błystka",
+    "Duży streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "pacu": {
+   "name": "Paku",
+   "summary": "Okrągły, silny owocożerca z Parany i Pantanalu.",
+   "identify": "Wygrzbiecone, płaskie szare ciało z żółtopomarańczowym brzuchem i zęby jak trzonowce.",
+   "where": "Zalane lasy, brzegi rzek z drzewami owocowymi i głębokie zakola.",
+   "when": "Wysoka woda, gdy spadają owoce, mniej więcej od listopada do marca, poza okresami ochronnymi.",
+   "tactics": "Po cichu opuść owoc lub ciasto pod drzewa i pozwól mu naturalnie tonąć.",
+   "eating": "Popularna ryba jadalna.",
+   "care": "W porze tarła (piracema) obowiązuje zakaz. Są wymiary ochronne.",
+   "baits": [
+    "Owoce",
+    "Krab",
+    "Kukurydza",
+    "Ciasto"
+   ],
+   "lures": [
+    "Mucha w kształcie owocu"
+   ],
+   "lookAlikes": {
+    "tambaqui": "Tambaqui żyje w dorzeczach Amazonki i Orinoko i ma ciemniejszy spód."
+   }
+  },
+  "redBelliedPiranha": {
+   "name": "Pirania Natterera",
+   "summary": "Słynna pirania Amazonii i Pantanalu: mała, śmiała i łatwa do złowienia.",
+   "identify": "Wygrzbiecone srebrzystoszare ciało z czerwonym gardłem i brzuchem oraz mocna, uzębiona dolna szczęka.",
+   "where": "Wolne rzeki, laguny i tereny zalewowe.",
+   "when": "Pora sucha, gdy ryby gromadzą się w kurczących się zbiornikach.",
+   "tactics": "Użyj krótkiego stalowego przyponu i zacinaj przy pierwszym puknięciu.",
+   "eating": "Używana na zupę.",
+   "care": "Zęby tną głęboko. Trzymaj za głową i odhaczaj szczypcami.",
+   "baits": [
+    "Surowe mięso",
+    "Pasek ryby"
+   ],
+   "lures": [
+    "Mała metalowa błystka"
+   ],
+   "lookAlikes": {
+    "pacu": "Paku ma płaskie zęby miażdżące i dorasta do znacznie większych rozmiarów."
+   }
+  },
+  "spottedSorubim": {
+   "name": "Sum tygrysi plamisty",
+   "summary": "Pintado lub surubí, wielki plamisty sum Parany i São Francisco.",
+   "identify": "Długie szare ciało z okrągłymi czarnymi plamami, długa płaska głowa i sześć wąsów.",
+   "where": "Głębokie koryta, zakola rzek i doły.",
+   "when": "Ciepłe miesiące poza okresem ochronnym. Najlepsza jest noc.",
+   "tactics": "Połóż dużego żywca na dnie głębokiego koryta i przed zacięciem pozwól rybie odpłynąć.",
+   "eating": "Bardzo dobre mięso, prawie bez ości.",
+   "care": "Stada maleją. Przestrzegaj okresów i wymiarów ochronnych, a duże ryby wypuszczaj.",
+   "baits": [
+    "Żywy węgorz",
+    "Żywe ryby",
+    "Pasek ryby"
+   ],
+   "lures": [
+    "Duży głęboko schodzący wobler"
+   ],
+   "lookAlikes": {}
+  },
+  "tambaqui": {
+   "name": "Tambaqui",
+   "summary": "Największy łuskowaty owocożerca Amazonii.",
+   "identify": "Wygrzbiecone ciało, ciemnooliwkowe u góry i czarne u dołu, z mocnymi zębami do kruszenia orzechów.",
+   "where": "Zalane lasy i jeziora dorzeczy Amazonki i Orinoko.",
+   "when": "Wysoka woda, gdy spadają owoce i nasiona.",
+   "tactics": "Uderzaj lekko szczytówką o powierzchnię, naśladując spadające owoce, a potem pozwól przynęcie opaść.",
+   "eating": "Jedna z najbardziej lubianych ryb stołowych Amazonii.",
+   "care": "W Brazylii obowiązują okres i wymiar ochronny.",
+   "baits": [
+    "Owoce",
+    "Nasiona",
+    "Ciasto",
+    "Kukurydza"
+   ],
+   "lures": [
+    "Mucha w kształcie owocu"
+   ],
+   "lookAlikes": {
+    "pacu": "Paku ma żółtopomarańczowy brzuch i żyje dalej na południu."
+   }
+  },
+  "trahira": {
+   "name": "Trahira",
+   "summary": "Traíra lub tararira, zajadły łowca z zasadzki w stawach i wolnych wodach całej Ameryki Południowej.",
+   "identify": "Walcowate brązowe nakrapiane ciało, duża głowa z wieloma zębami i brak małej płetwy tłuszczowej.",
+   "where": "Zarośnięte stawy, laguny i leniwe strumienie.",
+   "when": "Ciepłe miesiące; upalne, bezwietrzne dni.",
+   "tactics": "Powoli prowadź bezzaczepową żabę po roślinach i użyj stalowego przyponu.",
+   "eating": "Smaczna, ale pełna drobnych ości.",
+   "care": "Gryzie po wyciągnięciu. Trzymaj palce z daleka i używaj szczypiec.",
+   "baits": [
+    "Pasek ryby",
+    "Małe żywe rybki",
+    "Żaba"
+   ],
+   "lures": [
+    "Bezzaczepowa żaba",
+    "Wobler powierzchniowy",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pejerrey": {
+   "name": "Pejerrey",
+   "summary": "Aterynka argentyńskich lagun i powód całych zim łowienia na spławik.",
+   "identify": "Smukłe, jasne ciało z wyraźnym srebrnym pasem i mały spiczasty pysk.",
+   "where": "Laguny Pampy, zbiorniki zaporowe i La Plata.",
+   "when": "Chłodne miesiące, mniej więcej od maja do września.",
+   "tactics": "Łów na trzy małe spławiki w linii z przynętami na różnych głębokościach i dryfuj z wiatrem.",
+   "eating": "Delikatne białe mięso, miejscowy przysmak.",
+   "care": "W prowincji Buenos Aires obowiązują limity i okresy ochronne.",
+   "baits": [
+    "Małe żywe rybki",
+    "Robak",
+    "Pasek ryby"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "arapaima": {
+   "name": "Arapaima",
+   "summary": "Pirarucu, jedna z największych ryb słodkowodnych świata, która wynurza się, by oddychać powietrzem.",
+   "identify": "Bardzo długie ciało z ogromnymi łuskami, z przodu szarozielone, ku ogonowi czerwone, i płaska kostna głowa.",
+   "where": "Jeziora i wolne odnogi Amazonki i Essequibo; w Tajlandii wpuszczana do stawów.",
+   "when": "Pora sucha, gdy jeziora są odcięte od rzeki.",
+   "tactics": "Poczekaj, aż ryba pokaże się na powierzchni, rzuć przed nią i zatnij mocno kilka razy.",
+   "eating": "Tradycyjne pożywienie; tylko z łowisk objętych zarządzaniem.",
+   "care": "Chroniona na większości zasięgu. Łów tylko z licencjonowanym przewodnikiem i trzymaj rybę w wodzie, gdzie może oddychać.",
+   "baits": [
+    "Żywe ryby",
+    "Martwe rybki"
+   ],
+   "lures": [
+    "Duży streamer",
+    "Guma"
+   ],
+   "lookAlikes": {}
   }
  }
 }

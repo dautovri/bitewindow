@@ -1792,6 +1792,1878 @@
     "Mồi mềm lớn",
     "Jig chậm"
    ]
+  },
+  "japaneseSeabass": {
+   "name": "Cá vược Nhật Bản",
+   "summary": "Suzuki, loài cá được câu mồi giả nhiều nhất ở vùng biển Nhật Bản và Hàn Quốc. Săn mồi từ vùng sóng ở bờ biển thoáng đến tận sâu trong các con sông thành phố.",
+   "identify": "Thân dài màu bạc, lưng xám xanh, miệng rộng và đuôi chẻ. Cá con thường có những đốm đen nhỏ trên lưng và vây lưng.",
+   "where": "Bến cảng, cửa sông, bãi biển có sóng và sông chịu thủy triều, thường quanh ánh đèn cầu vào ban đêm.",
+   "when": "Mùa xuân và mùa thu tốt nhất. Ăn khi nước triều chảy, vào ban đêm và lúc ánh sáng yếu.",
+   "tactics": "Ném ngang qua đường giáp dòng chảy và ranh giới sáng tối, để mồi giả đung đưa theo dòng. Giữ dây căng, vì cá lắc đầu trên mặt nước.",
+   "eating": "Thịt trắng chắc, làm sashimi ngon nếu cá ở nước sạch.",
+   "care": "Cá lớn đa số được thả lại. Tránh ăn cá từ bến cảng ô nhiễm.",
+   "baits": [
+    "Tôm sống",
+    "Giun biển",
+    "Cá nhỏ sống"
+   ],
+   "lures": [
+    "Minnow cứng",
+    "Mồi rung",
+    "Cá mềm shad",
+    "Pencil nổi"
+   ],
+   "lookAlikes": {
+    "europeanSeaBass": "Cá vược châu Âu là cá của Đại Tây Dương và Địa Trung Hải, khi trưởng thành không có đốm đen."
+   }
+  },
+  "redSeabream": {
+   "name": "Cá tráp đỏ Nhật Bản",
+   "summary": "Madai, loài cá của ngày lễ mừng ở Nhật Bản và là mục tiêu chính của người câu thuyền khắp Đông Á.",
+   "identify": "Thân hồng đến đỏ với những đốm nhỏ xanh sáng, trán dốc và viền sau đuôi sẫm màu.",
+   "where": "Rạn, mép bãi sỏi và cát, chủ yếu ở độ sâu 20 đến 100 m. Vào nông hơn khi xuân đến.",
+   "when": "Mùa xuân, trước khi đẻ, là cao điểm. Mùa thu có nhiều cá nhỏ hơn.",
+   "tactics": "Thả jig cao su trượt xuống đáy rồi thu lên chậm và đều. Đừng giật khi cá mới rỉa; cứ thu tiếp đến khi cần cong tải.",
+   "eating": "Thuộc loại cá ăn được quý nhất châu Á, ăn sống, nướng hoặc hấp.",
+   "care": "Kéo cá từ nước sâu lên chậm và tuân thủ giới hạn kích thước địa phương.",
+   "baits": [
+    "Tôm",
+    "Tép krill",
+    "Dải mực"
+   ],
+   "lures": [
+    "Jig cao su tai",
+    "Jig kim loại chậm",
+    "Mồi mềm dạng ấu trùng"
+   ],
+   "lookAlikes": {
+    "australasianSnapper": "Cá hồng Úc trông gần giống hệt nhưng sống quanh Úc và New Zealand."
+   }
+  },
+  "blackSeabream": {
+   "name": "Cá tráp đen Nhật Bản",
+   "summary": "Kurodai hay chinu, loài cá tráp cảnh giác ở bến cảng và cửa sông từ Nhật Bản đến Đài Loan.",
+   "identify": "Thân cao, xám bạc sẫm với sọc mờ, gai cứng và miệng đầy răng nghiền.",
+   "where": "Tường cảng, bãi nuôi hàu, đê chắn sóng và cửa sông nước lợ.",
+   "when": "Đợt đi đẻ mùa xuân và đầu hè tốt nhất. Hoạt động khi nước đục và lúc chạng vạng.",
+   "tactics": "Thả cua sát tường gần như không chì và theo dõi dây. Ở bãi nông, kéo chậm một mồi giả nhỏ sát đáy.",
+   "eating": "Thịt trắng ngon, ngon nhất vào những tháng lạnh.",
+   "care": "Nhiều con được thả lại. Coi chừng gai lưng sắc.",
+   "baits": [
+    "Cua",
+    "Tôm",
+    "Vẹm",
+    "Giun biển"
+   ],
+   "lures": [
+    "Crankbait nhỏ",
+    "Mồi bò đáy",
+    "Popper nổi"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Cá tráp vây vàng có các vây dưới màu vàng và chỉ sống ở miền đông nước Úc."
+   }
+  },
+  "largeheadHairtail": {
+   "name": "Cá hố",
+   "summary": "Con cá như dải lụa bạc với hàm răng dữ, được câu nhiều vào ban đêm từ cầu cảng và thuyền.",
+   "identify": "Thân rất dài, dẹt, bạc sáng như gương, không vảy, đuôi nhọn không có vây và răng nanh dài.",
+   "where": "Vùng nước ven bờ và vịnh sâu. Đêm xuống nổi lên gần mặt nước.",
+   "when": "Cuối hè đến đầu đông. Ban đêm và bình minh tốt nhất.",
+   "tactics": "Dùng leader dây kẽm ngắn. Nhấc mồi lên chậm rồi dừng: cá hố thường đuổi theo lên và treo mình thẳng đứng dưới mồi.",
+   "eating": "Thịt trắng mềm, nướng hoặc chiên.",
+   "care": "Răng cá cắt rất sâu. Giữ cá phía sau đầu bằng khăn hoặc kẹp.",
+   "baits": [
+    "Dải cá",
+    "Cá mòi",
+    "Cá nhỏ nguyên con"
+   ],
+   "lures": [
+    "Jig kim loại",
+    "Mồi mềm dạ quang",
+    "Đầu jig tenya"
+   ],
+   "lookAlikes": {}
+  },
+  "japaneseHorseMackerel": {
+   "name": "Cá sòng Nhật Bản",
+   "summary": "Aji, loài cá quen thuộc ở các cầu cảng Nhật Bản và của người câu đồ nhẹ.",
+   "identify": "Thân thon xanh bạc pha vàng, có một hàng vảy cứng và sắc dọc hông.",
+   "where": "Bến cảng, cầu tàu và vịnh, đi theo đàn. Tụ dưới ánh đèn vào ban đêm.",
+   "when": "Đầu hè đến mùa thu. Chạng vạng và bình minh đàn cá kéo vào.",
+   "tactics": "Câu một chuỗi lưỡi lông nhỏ cạnh mồi xả, hoặc để đầu jig một gam chìm chậm dưới ánh đèn.",
+   "eating": "Tuyệt ngon khi ăn sống, chiên hoặc phơi khô.",
+   "care": "Miệng cá dễ rách, nên nhấc nhẹ tay và dùng vợt.",
+   "baits": [
+    "Tép krill",
+    "Tôm nhỏ",
+    "Dải cá"
+   ],
+   "lures": [
+    "Đầu jig tí hon gắn giun mềm",
+    "Dây câu sabiki",
+    "Micro jig"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Cá sòng Đại Tây Dương là cá của châu Âu và Tây Phi."
+   }
+  },
+  "japaneseAmberjack": {
+   "name": "Cá cam Nhật Bản",
+   "summary": "Buri hay yellowtail, loài cá chạy khỏe được ưa chuộng vào mùa đông quanh Nhật Bản và Hàn Quốc.",
+   "identify": "Thân hình ngư lôi, lưng xanh lục lam, bụng bạc và một sọc vàng từ mõm đến đuôi.",
+   "where": "Rạn có dòng chảy mạnh, mũi đất và bãi cạn ngoài khơi.",
+   "when": "Mùa thu và đông cho cá lớn béo; cá nhỏ vào gần bờ mùa hè.",
+   "tactics": "Giật jig kim loại nhanh từ đáy lên. Kéo cá ra khỏi rạn sớm.",
+   "eating": "Thịt béo đậm đà, ngon nhất vào mùa đông.",
+   "care": "Cá để ăn thì làm chết và xả máu ngay; cá khác thả lại nhanh.",
+   "baits": [
+    "Cá sòng sống",
+    "Cá mòi",
+    "Mực"
+   ],
+   "lures": [
+    "Jig kim loại",
+    "Pencil lặn",
+    "Popper"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Cá cam vây vàng có vây ngực ngắn hơn rõ rệt so với vây bụng, và góc hàm trên bo tròn chứ không vuông.",
+    "greaterAmberjack": "Cá cam có thân cao hơn và một dải sẫm chạy qua mắt."
+   }
+  },
+  "japaneseSpanishMackerel": {
+   "name": "Cá thu Nhật Bản",
+   "summary": "Sawara, kẻ săn mồi ven bờ nhanh nhẹn của Nhật Bản, Hàn Quốc và Hoàng Hải.",
+   "identify": "Thân dài thon màu bạc với vài hàng đốm sẫm nhỏ và răng sắc như dao cạo.",
+   "where": "Vịnh và bờ biển thoáng gần các đàn cá cơm.",
+   "when": "Mùa xuân và mùa thu. Buổi sáng hãy tìm cá mồi nhảy tung tóe trên mặt nước.",
+   "tactics": "Ném jig nhỏ gọn vượt qua đàn cá đang ăn rồi thu nhanh ngay dưới mặt nước. Leader dây kẽm ngắn giúp giữ mồi.",
+   "eating": "Thịt mềm, vị dịu, ngon nhất khi nướng hoặc áp sơ.",
+   "care": "Coi chừng răng khi gỡ lưỡi. Thịt dễ dập, nên ướp lạnh ngay.",
+   "baits": [
+    "Cá mòi sống",
+    "Dải cá"
+   ],
+   "lures": [
+    "Jig kim loại",
+    "Blade bait",
+    "Minnow chạy nhanh"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Cá thu vạch có các vạch mảnh lượn sóng thay vì đốm."
+   }
+  },
+  "oliveFlounder": {
+   "name": "Cá bơn vỉ",
+   "summary": "Hirame, loài cá bơn quý của các bờ biển cát Đông Á.",
+   "identify": "Cá bơn mắt ở bên trái, màu nâu ô liu với đốm nhạt và sẫm, miệng rộng và răng rõ.",
+   "where": "Bãi cát, cửa sông và lạch sâu đến khoảng 100 m.",
+   "when": "Mùa thu đến mùa xuân. Tia sáng đầu ngày trên bãi cát là tốt nhất.",
+   "tactics": "Dò mép các rãnh cát bằng những đường ném chậm sát đáy. Với mồi sống, sau cú đớp đầu hãy chờ rồi mới nhấc cần.",
+   "eating": "Một trong những loài cá ngon nhất để làm sashimi.",
+   "care": "Thả cá bơn nhỏ; nhiều vùng quy định kích thước tối thiểu.",
+   "baits": [
+    "Cá mòi sống",
+    "Cá sòng sống",
+    "Giun biển"
+   ],
+   "lures": [
+    "Minnow cứng",
+    "Cá mềm shad gắn đầu jig",
+    "Jig kim loại"
+   ],
+   "lookAlikes": {}
+  },
+  "orangeSpottedGrouper": {
+   "name": "Cá mú chấm cam",
+   "summary": "Kẻ săn rình mồi khỏe mạnh ở cửa sông và rạn nước ấm, từ Vịnh Ba Tư đến Đài Loan.",
+   "identify": "Thân dày màu nâu nhạt phủ đầy chấm nhỏ nâu cam, có năm sọc sẫm mờ nằm xiên và đuôi tròn.",
+   "where": "Lạch rừng ngập mặn, rạn đá, xác tàu và tường cảng.",
+   "when": "Quanh năm ở nước ấm, tốt nhất khi nước triều chảy.",
+   "tactics": "Dùng đồ câu khỏe và giữ cá rời đáy trong những giây đầu, trước khi nó kịp chui vào hang.",
+   "eating": "Thịt trắng chắc, được đánh giá rất cao.",
+   "care": "Nguồn cá đang chịu sức ép. Thả cá đang sinh sản, và xả khí hoặc dùng chì thả đáy cho cá kéo từ sâu lên.",
+   "baits": [
+    "Tôm sống",
+    "Cá đối sống",
+    "Mực"
+   ],
+   "lures": [
+    "Cá mềm shad",
+    "Minnow lặn sâu",
+    "Jig chậm"
+   ],
+   "lookAlikes": {}
+  },
+  "mangroveJack": {
+   "name": "Cá hồng bạc",
+   "summary": "Nổi tiếng với cú đớp mạnh nhất so với kích cỡ ở các lạch sông nhiệt đới.",
+   "identify": "Thân màu đồng đỏ đến đỏ gạch, răng nanh dài và đuôi hơi vuông. Cá con có sọc nhạt.",
+   "where": "Gốc cây ngập, rễ đước và ghềnh đá trong lạch; cá trưởng thành ra các rạn ngoài khơi.",
+   "when": "Những tháng ấm, tốt nhất lúc bình minh, chạng vạng và khi triều rút.",
+   "tactics": "Ném sát vào gỗ ngầm và khóa chặt drag. Hai mét đầu tiên quyết định trận đấu.",
+   "eating": "Ăn rất ngon. Ở rạn, hãy chắc đó không phải cá red bass (Lutjanus bohar), loài tương tự có nguy cơ ciguatera cao.",
+   "care": "Lớn chậm: tôn trọng giới hạn số cá, và thả nhanh cá rạn lớn.",
+   "baits": [
+    "Tôm sống",
+    "Cá đối sống",
+    "Dải cá"
+   ],
+   "lures": [
+    "Minnow lặn nông",
+    "Tôm mềm",
+    "Popper nổi"
+   ],
+   "lookAlikes": {
+    "redSnapper": "Cá hồng đỏ Mỹ ở tây Đại Tây Dương có màu hồng hơn và sống ở rạn sâu, không ở lạch sông."
+   }
+  },
+  "narrowBarredMackerel": {
+   "name": "Cá thu vạch",
+   "summary": "Tay đua cự phách của các bờ biển Ấn Độ Dương và tây Thái Bình Dương, còn gọi là kanad, tenggiri hay Spanish mackerel.",
+   "identify": "Thân dài màu xanh thép và bạc với nhiều vạch mảnh lượn sóng và răng như lưỡi dao.",
+   "where": "Mép rạn, mũi đất và đường dòng chảy, gần mặt nước.",
+   "when": "Đi theo cá mồi dọc bờ; mùa thay đổi tùy nơi, thường vào các tháng mát hơn.",
+   "tactics": "Kéo rê nhanh dọc các vách dốc hoặc thả trôi mồi sống với dây kẽm. Để cú chạy đầu tiên rút dây với drag nhẹ.",
+   "eating": "Thịt cắt khoanh tuyệt ngon. Ở một số vùng rạn, cá lớn có thể mang độc tố ciguatera.",
+   "care": "Bị đánh bắt nhiều ở nhiều nước. Chỉ giữ số bạn cần.",
+   "baits": [
+    "Cá thu sống",
+    "Cá nhái nguyên con",
+    "Mực"
+   ],
+   "lures": [
+    "Minnow trolling tốc độ cao",
+    "Jig kim loại",
+    "Muỗng"
+   ],
+   "lookAlikes": {
+    "wahoo": "Cá thu ngàng có mõm dài hơn, vạch sáng hơn và vây lưng dài, thấp.",
+    "kingMackerel": "Cá thu vua sống ở tây Đại Tây Dương và khi trưởng thành không có vạch."
+   }
+  },
+  "cobia": {
+   "name": "Cá bớp",
+   "summary": "Loài cá tò mò, mạnh mẽ, hay bám theo cá đuối, rùa và phao, thường bơi đến sát thuyền.",
+   "identify": "Thân dài nâu sẫm với một sọc nhạt, đầu bẹt và một hàng gai ngắn tách rời trên lưng.",
+   "where": "Phao, xác tàu, cầu cảng và quanh cá đuối lớn ở vùng biển ven bờ ấm.",
+   "when": "Mùa xuân và hè ở hầu hết các bờ biển.",
+   "tactics": "Tìm cá trên mặt nước và ném đón trước mặt chúng. Dọn sạch sàn thuyền trước khi đưa cá lên, vì nó quẫy rất dữ.",
+   "eating": "Thịt trắng chắc, vị dịu.",
+   "care": "Dùng vợt lớn hoặc thả ngay bên mạn; cá bớp còn khỏe rất nguy hiểm trên sàn thuyền.",
+   "baits": [
+    "Lươn biển sống",
+    "Cua sống",
+    "Mực",
+    "Cá nhỏ"
+   ],
+   "lures": [
+    "Jig bucktail",
+    "Mồi mềm lớn"
+   ],
+   "lookAlikes": {}
+  },
+  "giantTrevally": {
+   "name": "Cá vẩu",
+   "summary": "GT, loài cá khỏe nhất ở mép rạn nhiệt đới và là giấc mơ của người câu popper.",
+   "identify": "Thân cao màu bạc đến xám sẫm, đầu dốc, mắt to và vảy cứng trước đuôi.",
+   "where": "Cửa rạn, miệng lạch, bãi nông và đầm phá có dòng chảy mạnh.",
+   "when": "Những tháng ấm, khi nước đang chảy lúc bình minh và chạng vạng.",
+   "tactics": "Ném ngang dòng ở mép rạn và giật mồi thật mạnh. Dìu cá với drag khóa chặt và tránh xa san hô.",
+   "eating": "Ăn được, nhưng cá lớn có thể mang độc tố ciguatera.",
+   "care": "Hầu như luôn được thả. Dùng lưỡi đơn không ngạnh và đỡ thân cá.",
+   "baits": [
+    "Cá sống",
+    "Đầu cá tươi"
+   ],
+   "lures": [
+    "Popper lớn",
+    "Stickbait",
+    "Jig kim loại",
+    "Ruồi giả hình cá mồi"
+   ],
+   "lookAlikes": {
+    "crevalleJack": "Cá khế crevalle có đốm sẫm trên vây ngực và sống ở Đại Tây Dương."
+   }
+  },
+  "talangQueenfish": {
+   "name": "Cá bè xước",
+   "summary": "Loài cá nhiệt đới màu bạc hay nhảy, đớp mồi nổi ở vịnh nông.",
+   "identify": "Thân dẹt, dài, màu bạc với năm đến tám vết sẫm dọc phần trên hông và miệng rộng.",
+   "where": "Vịnh, cửa sông, cầu cảng và bãi biển.",
+   "when": "Những tháng ấm, tốt nhất trong những giờ đầu triều lên.",
+   "tactics": "Ném vào chỗ cá rượt mồi trên mặt và thu nhanh có ngắt quãng. Giữ dây căng khi cá nhảy.",
+   "eating": "Ăn tạm ngon nếu được xả máu và còn tươi.",
+   "care": "Gai vây có thể châm đau. Cầm cẩn thận.",
+   "baits": [
+    "Cá mòi sống",
+    "Dải cá"
+   ],
+   "lures": [
+    "Popper",
+    "Mồi kim loại lát mỏng",
+    "Pencil nổi"
+   ],
+   "lookAlikes": {}
+  },
+  "sailfish": {
+   "name": "Cá cờ buồm",
+   "summary": "Một trong những loài cá nhanh nhất đại dương, mục tiêu kinh điển của câu khơi đồ nhẹ.",
+   "identify": "Vây lưng xanh khổng lồ như cánh buồm, mỏ dài và thân xanh sẫm thon với sọc nhạt.",
+   "where": "Vùng nước ấm ngoài khơi, rìa dòng chảy và vách dốc, ở nhiệt đới thường gần bờ.",
+   "when": "Khi dòng nước ấm đẩy cá mồi đến mép thềm lục địa; mùa tùy theo vùng biển.",
+   "tactics": "Kéo rê hoặc dùng diều mang mồi sống và lưỡi tròn circle. Để cá quay đầu rồi mới căng dây.",
+   "eating": "Hiếm khi ăn, phần lớn được thả.",
+   "care": "Giữ cá trong nước khi chụp ảnh và hồi sức cho cá bên mạn thuyền đang chạy.",
+   "baits": [
+    "Cá nục sống",
+    "Cá kìm ballyhoo đã buộc lưỡi",
+    "Cá mòi sống"
+   ],
+   "lures": [
+    "Mồi tua rua kéo rê",
+    "Mồi nhử kèm ruồi giả"
+   ],
+   "lookAlikes": {}
+  },
+  "wahoo": {
+   "name": "Cá thu ngàng",
+   "summary": "Kẻ bứt tốc có sọc, sống đơn độc ngoài đại dương, nổi tiếng với cú chạy đầu tiên cực gắt.",
+   "identify": "Thân rất dài màu xanh và bạc với các sọc đứng sáng, mõm như mỏ chim và răng khít.",
+   "where": "Vách dốc, núi ngầm và vật trôi nổi ở vùng nước xanh.",
+   "when": "Theo dòng nước ấm; nhiều đảo gặp cá đẹp nhất vào các tháng mát hơn.",
+   "tactics": "Kéo rê nhanh dọc mép vực với dây kẽm. Đừng giảm tốc thuyền sau cú đớp đầu, vì thường có con khác theo sau.",
+   "eating": "Thịt trắng, chắc, tuyệt ngon.",
+   "care": "Răng cắt tới xương. Giữ xa chân và tay.",
+   "baits": [
+    "Cá kìm ballyhoo đã buộc lưỡi",
+    "Cá nục sống"
+   ],
+   "lures": [
+    "Mồi jet tốc độ cao",
+    "Minnow lặn sâu",
+    "Jig kim loại"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Cá thu vạch có mõm ngắn hơn và các vạch mảnh, mờ hơn."
+   }
+  },
+  "skipjackTuna": {
+   "name": "Cá ngừ vằn",
+   "summary": "Loài cá ngừ nhỏ không biết mệt, ăn thành đàn lớn dưới bầy chim.",
+   "identify": "Lưng xanh sẫm, bụng bạc với bốn đến sáu sọc dài sẫm màu và phần lớn thân không vảy.",
+   "where": "Biển khơi và bãi cạn xa bờ, đôi khi gần các bờ nước sâu.",
+   "when": "Những tháng ấm ở biển ôn đới, quanh năm ở nhiệt đới.",
+   "tactics": "Tìm chim, dừng thuyền trước khi tới đàn và ném mồi kim loại nhỏ qua rìa đàn.",
+   "eating": "Thịt sẫm, đậm vị, ăn áp sơ, phơi khô hoặc đóng hộp.",
+   "care": "Xả máu và ướp đá ngay: cá ngừ bị ấm có thể gây ngộ độc.",
+   "baits": [
+    "Cá cơm sống",
+    "Dải cá"
+   ],
+   "lures": [
+    "Jig kim loại nhỏ",
+    "Mồi lông",
+    "Muỗng trolling"
+   ],
+   "lookAlikes": {
+    "yellowfinTuna": "Cá ngừ vây vàng có vây vàng và bụng không có sọc.",
+    "atlanticBonito": "Cá ngừ sọc Đại Tây Dương có sọc xiên trên lưng, không phải ở bụng."
+   }
+  },
+  "greaterAmberjack": {
+   "name": "Cá cam",
+   "summary": "Võ sĩ hạng nặng ở xác tàu và rạn biển ấm, đáng gờm với cú lao xuống đầu tiên.",
+   "identify": "Thân màu đồng đến xanh bạc, có sọc hổ phách và một dải sẫm chạy qua mắt lên lưng.",
+   "where": "Xác tàu, núi ngầm và rạn dốc, chủ yếu ở độ sâu 20 đến 100 m.",
+   "when": "Cuối xuân đến mùa thu ở Địa Trung Hải, lâu hơn ở nhiệt đới.",
+   "tactics": "Thả mồi sống hoặc jig xuống đỉnh xác tàu và chặn cú chạy đầu bằng đồ câu khỏe.",
+   "eating": "Thịt chắc rất ngon. Ở một số vùng nhiệt đới, cá lớn có thể mang độc tố ciguatera.",
+   "care": "Giới hạn kích thước khá phổ biến. Thả cá từ nước sâu bằng chì thả đáy.",
+   "baits": [
+    "Mực sống",
+    "Cá thu sống",
+    "Cá nhái sống"
+   ],
+   "lures": [
+    "Jig kim loại",
+    "Stickbait lớn",
+    "Minnow kéo rê"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Cá cam vây vàng thon hơn, có sọc vàng rõ và đuôi vàng."
+   }
+  },
+  "bonefish": {
+   "name": "Cá mòi đường",
+   "summary": "Bóng ma xám của bãi nông nhiệt đới, nổi tiếng với cú chạy đầu tiên trên cần câu fly.",
+   "identify": "Thân thon bạc như gương, mõm nhọn trên miệng nhỏ và đuôi chẻ sâu.",
+   "where": "Bãi cát và cỏ biển nông cạnh các lạch.",
+   "when": "Quanh năm ở nhiệt đới. Triều lên trên bãi ấm là tốt nhất.",
+   "tactics": "Lội nhẹ nhàng, tìm đuôi hoặc bóng cá, ném đón đầu và để mồi chìm rồi mới giật ngắn.",
+   "eating": "Đầy xương và hiếm khi ăn.",
+   "care": "Thả ngay bằng tay ướt, xa cá mập. Nhiều nơi chỉ cho câu rồi thả.",
+   "baits": [
+    "Tôm sống",
+    "Cua nhỏ"
+   ],
+   "lures": [
+    "Ruồi giả nhỏ câu cá mòi đường",
+    "Jig lướt nhẹ"
+   ],
+   "lookAlikes": {}
+  },
+  "permit": {
+   "name": "Cá chim permit",
+   "summary": "Chiến lợi phẩm khó nhất của bãi nông Caribe: mắt to, giác quan nhạy và sức mạnh lớn.",
+   "identify": "Thân cao, dẹt, màu bạc, đầu tù, đuôi đen hình lưỡi liềm và thường có mảng cam ở bụng.",
+   "where": "Bãi nông, mép lạch và xác tàu.",
+   "when": "Mùa xuân đến mùa thu, khi nước triều chảy trên bãi ấm.",
+   "tactics": "Ném cua trước mặt con cá đang ăn, để chìm và chờ. Chỉ nhích mồi rất ít.",
+   "eating": "Thịt ngon, nhưng đa số được thả.",
+   "care": "Hạn chế cầm nắm và thả khi cá còn khỏe. Florida và Belize có quy định giới hạn.",
+   "baits": [
+    "Cua sống",
+    "Tôm"
+   ],
+   "lures": [
+    "Ruồi giả hình cua",
+    "Jig bucktail nhỏ"
+   ],
+   "lookAlikes": {}
+  },
+  "greatBarracuda": {
+   "name": "Cá nhồng lớn",
+   "summary": "Kẻ phục kích thân dài đầy răng, treo mình bất động trên rạn và đớp bất cứ thứ gì lấp lánh.",
+   "identify": "Thân dài màu bạc, đầu nhọn với hàm dưới nhô ra, răng nanh lớn và các vết sẫm ở nửa dưới hông.",
+   "where": "Rạn, bãi nông, xác tàu và bến cảng ở biển ấm.",
+   "when": "Quanh năm ở nhiệt đới.",
+   "tactics": "Thu mồi nhanh hết mức có thể và đừng bao giờ để nó dừng. Dùng leader dây kẽm.",
+   "eating": "Cá lớn thường mang độc tố ciguatera: đừng ăn.",
+   "care": "Dùng kìm dài. Thả cá lớn ngay dưới nước.",
+   "baits": [
+    "Cá kìm sống",
+    "Dải cá"
+   ],
+   "lures": [
+    "Mồi ống",
+    "Muỗng kim loại nhanh",
+    "Mồi cứng nổi"
+   ],
+   "lookAlikes": {}
+  },
+  "roosterfish": {
+   "name": "Cá gà trống",
+   "summary": "Ngôi sao có vây như mào gà của các bãi biển Thái Bình Dương từ Baja đến Ecuador.",
+   "identify": "Thân bạc với hai sọc cong sẫm màu và bảy tia gai dài như răng lược trên lưng.",
+   "where": "Bãi biển có sóng, vịnh cát và mũi đá gần bờ.",
+   "when": "Cuối xuân đến mùa thu ở Mexico, quanh năm ở xa hơn về phía nam.",
+   "tactics": "Rê chậm mồi sống ngay ngoài đầu sóng, hoặc ném xa từ bãi. Chờ đến khi cá đã quay đầu cùng mồi.",
+   "eating": "Ăn không ngon, phần lớn được thả.",
+   "care": "Thả nhanh; cá vùng vẫy đến kiệt sức.",
+   "baits": [
+    "Cá đối sống",
+    "Cá mòi sống"
+   ],
+   "lures": [
+    "Popper",
+    "Stickbait",
+    "Ruồi giả hình cá mồi"
+   ],
+   "lookAlikes": {}
+  },
+  "coralTrout": {
+   "name": "Cá song da báo",
+   "summary": "Loài cá rạn nổi tiếng nhất của rạn san hô Great Barrier, cả trên lưỡi câu lẫn trên đĩa.",
+   "identify": "Thân đỏ đến nâu phủ nhiều chấm xanh li ti, đuôi vuông và răng nanh khỏe.",
+   "where": "Rạn san hô và vách dốc, chủ yếu ở độ sâu 5 đến 40 m.",
+   "when": "Quanh năm; một số vùng ở Queensland có mùa cấm để bảo vệ sinh sản.",
+   "tactics": "Thả trôi dọc mép rạn và nhấc cá ra khỏi san hô ngay lập tức.",
+   "eating": "Thịt trắng thượng hạng, nhưng cá lớn có thể mang ciguatera, độc tố không mất đi khi nấu. Làm theo khuyến cáo địa phương về kích cỡ và khu vực.",
+   "care": "Áp dụng quy định nghiêm về kích thước, số lượng và mùa vụ. Thả cá chưa đủ cỡ một cách cẩn thận.",
+   "baits": [
+    "Cá mòi pilchard",
+    "Mực",
+    "Cá sống"
+   ],
+   "lures": [
+    "Cá mềm shad",
+    "Jig kim loại chậm",
+    "Popper nổi"
+   ],
+   "lookAlikes": {}
+  },
+  "mulloway": {
+   "name": "Cá đù mulloway",
+   "summary": "Mulloway ở Úc, kob ở Nam Phi: loài cá đêm tuyệt vời của vùng sóng và cửa sông.",
+   "identify": "Thân màu bạc đồng với một hàng chấm như ngọc trai dọc hông và đuôi tròn.",
+   "where": "Cửa sông, khúc quanh sâu, rãnh sóng và cầu tàu.",
+   "when": "Ban đêm, quanh lúc triều đổi. Những tháng ấm sau mưa rất tốt.",
+   "tactics": "Câu mồi lớn ở rãnh sâu suốt thời điểm triều đổi, và nhả dây ở cú chạy đầu.",
+   "eating": "Cá cỡ vừa cho thịt trắng ngon.",
+   "care": "Nguồn cá thấp ở cả hai nước. Thả cá bố mẹ lớn và tuân theo giới hạn địa phương.",
+   "baits": [
+    "Cá đối sống",
+    "Mực",
+    "Phi lê cá"
+   ],
+   "lures": [
+    "Mồi mềm lớn",
+    "Minnow có lưỡi lặn",
+    "Mồi rung"
+   ],
+   "lookAlikes": {
+    "meagre": "Cá sủ Đại Tây Dương trông rất giống nhưng sống ở Địa Trung Hải và đông Đại Tây Dương."
+   }
+  },
+  "australianSalmon": {
+   "name": "Cá hồi Úc",
+   "summary": "Gọi là kahawai ở New Zealand: loài cá vùng sóng chiến đấu dai sức, đi thành đàn lớn.",
+   "identify": "Lưng thon màu xanh xám có đốm sẫm, bụng bạc và đuôi chẻ viền sẫm. Không phải cá hồi thật.",
+   "where": "Bãi biển có sóng, mũi đá và cửa sông.",
+   "when": "Mùa thu và đông dọc các bãi biển Úc, mùa hè ở các cửa sông New Zealand.",
+   "tactics": "Ném mồi kim loại vượt qua đàn và thu đều tay. Giữ áp lực khi cá nhảy.",
+   "eating": "Thịt đậm vị, xông khói ngon. Xả máu ngay.",
+   "care": "Bóp bẹp ngạnh để dễ thả khi đàn cá dày.",
+   "baits": [
+    "Cá mòi pilchard",
+    "Sò pipi",
+    "Mực"
+   ],
+   "lures": [
+    "Mồi kim loại lát mỏng",
+    "Popper",
+    "Mồi mềm"
+   ],
+   "lookAlikes": {}
+  },
+  "silverTrevally": {
+   "name": "Cá khế bạc",
+   "summary": "Loài cá đàn nhỏ mà khỏe ở các vịnh miền nam nước Úc và New Zealand.",
+   "identify": "Thân xanh bạc ánh vàng với vây vàng, miệng nhỏ mềm và vảy cứng gần đuôi.",
+   "where": "Vịnh, cầu tàu, rạn và mũi đất trên nền cát.",
+   "when": "Quanh năm, những tháng ấm tốt nhất ở gần bờ.",
+   "tactics": "Dùng dây mảnh và xả mồi đều đặn. Dìu cá nhẹ nhàng vì môi dễ rách.",
+   "eating": "Ngon nếu xả máu và ăn tươi.",
+   "care": "Thả cá nhỏ. Nhiều bang quy định giới hạn kích thước.",
+   "baits": [
+    "Tôm",
+    "Khúc cá mòi pilchard",
+    "Mực"
+   ],
+   "lures": [
+    "Mồi mềm nhỏ",
+    "Micro jig"
+   ],
+   "lookAlikes": {}
+  },
+  "blackBream": {
+   "name": "Cá tráp đen Úc",
+   "summary": "Loài cá cửa sông khôn ngoan của miền nam nước Úc và là đối tượng ưa thích của người câu mồi giả nhẹ.",
+   "identify": "Thân cao màu đồng vàng đến sẫm, vây sẫm và miệng nhỏ.",
+   "where": "Gốc cây ngập, trụ cầu, kè đá và bãi nông ở cửa sông và hồ ven biển.",
+   "when": "Mùa xuân trước khi đẻ và những tháng ấm. Buổi sáng trong và lặng.",
+   "tactics": "Ném sát chỗ ẩn nấp bằng dây mảnh và ngắt nghỉ lâu.",
+   "eating": "Thịt trắng ngọt.",
+   "care": "Lớn chậm, sống đến 30 tuổi. Thả những con lớn.",
+   "baits": [
+    "Tôm",
+    "Cua",
+    "Giun biển"
+   ],
+   "lures": [
+    "Minnow cứng nhỏ",
+    "Ấu trùng mềm",
+    "Blade"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Cá tráp vây vàng có vây dưới màu vàng và sống ở bờ đông."
+   }
+  },
+  "grassCarp": {
+   "name": "Cá trắm cỏ",
+   "summary": "Loài cá chép ăn thực vật cỡ lớn từ sông Amur và Trường Giang, được thả ở hồ khắp thế giới.",
+   "identify": "Thân dài tròn màu ô liu với vảy lớn viền sẫm, đầu rộng và không có râu.",
+   "where": "Ao nhiều rong, kênh và sông chảy chậm.",
+   "when": "Những tháng ấm, khi cây cỏ phát triển. Ngày nắng lặng gió, gần mặt nước.",
+   "tactics": "Lặng lẽ rải bánh mì nổi hoặc ngô rồi ném lưỡi cạnh đó. Chuẩn bị cho cú vùng dữ dội lúc vớt vợt.",
+   "eating": "Được ăn rộng rãi ở châu Á. Nhiều xương dăm.",
+   "care": "Ở nhiều hồ phương Tây bắt buộc phải thả, và có nơi được bảo vệ để kiểm soát rong cỏ.",
+   "baits": [
+    "Ngô",
+    "Bánh mì",
+    "Cỏ hoặc lau sậy tươi",
+    "Boilie"
+   ],
+   "lures": [
+    "Ruồi giả hình bánh mì"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Cá chép có bốn râu và vây lưng dài."
+   }
+  },
+  "stripedSnakehead": {
+   "name": "Cá lóc",
+   "summary": "Haruan hay cá quả, loài cá đớp mặt số một ở ruộng lúa và ao châu Á.",
+   "identify": "Thân tròn dài sẫm màu, bụng nhạt có sọc xiên, đầu giống đầu rắn.",
+   "where": "Ao nhiều rong, ruộng lúa, kênh và đầm lầy.",
+   "when": "Những tháng mưa ấm. Buổi sáng và chiều muộn.",
+   "tactics": "Cho mồi ếch nhảy trên thảm rong và đếm đến hai rồi mới giật.",
+   "eating": "Cá ăn phổ biến, dùng nấu canh, cháo bồi bổ.",
+   "care": "Đừng bắt cá bố mẹ đang giữ đàn ròng ròng đỏ. Không bao giờ chuyển cá sống sang vùng nước khác.",
+   "baits": [
+    "Ếch sống",
+    "Giun",
+    "Cá nhỏ"
+   ],
+   "lures": [
+    "Mồi ếch",
+    "Spinnerbait",
+    "Ếch nhảy nổi"
+   ],
+   "lookAlikes": {
+    "northernSnakehead": "Cá lóc Trung Quốc có các đốm sẫm lớn như da trăn."
+   }
+  },
+  "northernSnakehead": {
+   "name": "Cá lóc Trung Quốc",
+   "summary": "Kẻ săn mồi chịu lạnh từ Trung Quốc, Nga và Hàn Quốc, nay có cả ở miền đông Bắc Mỹ.",
+   "identify": "Thân dài màu nâu với đốm sẫm như da trăn, đầu bẹt, vây lưng và vây bụng dài.",
+   "where": "Vùng rong nông, nhánh nước tù và sông chảy chậm.",
+   "when": "Cuối xuân đến đầu thu. Ngày nóng, lặng gió, gần chỗ ẩn nấp.",
+   "tactics": "Ném lên mặt thảm rong và dùng dây khỏe để kéo cá ra.",
+   "eating": "Thịt trắng chắc, rất ngon.",
+   "care": "Là loài xâm lấn ở Mỹ, nơi quy định thường yêu cầu người câu giết cá. Kiểm tra trước khi thả.",
+   "baits": [
+    "Cá sống",
+    "Ếch",
+    "Giun"
+   ],
+   "lures": [
+    "Ếch hơi rỗng",
+    "Chatterbait",
+    "Cá mềm shad"
+   ],
+   "lookAlikes": {
+    "stripedSnakehead": "Cá lóc thường có sọc xiên, không phải đốm tròn."
+   }
+  },
+  "giantSnakehead": {
+   "name": "Cá lóc bông",
+   "summary": "Toman, loài cá nước ngọt hung dữ nhất Đông Nam Á.",
+   "identify": "Thân dày màu xanh đen với bụng trắng và một sọc sẫm đứt đoạn. Cá con màu cam với hai sọc đen.",
+   "where": "Hồ chứa, sông lớn và rừng ngập nước.",
+   "when": "Quanh năm. Sáng sớm khi cá ngoi lên thở.",
+   "tactics": "Quan sát cá ngoi lên đớp khí và ném ngay qua bên kia vòng sóng.",
+   "eating": "Được ăn ở nhiều nước.",
+   "care": "Để yên cá bố mẹ đang giữ đàn con. Coi chừng răng khỏe.",
+   "baits": [
+    "Cá sống",
+    "Ếch"
+   ],
+   "lures": [
+    "Mồi cứng nổi",
+    "Crankbait lặn sâu",
+    "Spinner lớn"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenMahseer": {
+   "name": "Cá mahseer vàng",
+   "summary": "Chúa sơn lâm của các sông Himalaya và là loài cá thể thao nổi tiếng nhất Ấn Độ và Nepal.",
+   "identify": "Thân vàng óng với vảy rất lớn, môi dày, hai đôi râu và vây màu cam.",
+   "where": "Sông chảy xiết, trong, nhiều đá với vực sâu ở chân dãy Himalaya.",
+   "when": "Trước và sau gió mùa, khoảng tháng Ba đến tháng Năm và tháng Chín đến tháng Mười một.",
+   "tactics": "Ném ngang dòng phía trên vực và để mồi quét theo dòng. Cú chạy đầu tiên xuôi dòng rất dài.",
+   "eating": "Đừng giữ lại: loài này có nguy cơ tuyệt chủng.",
+   "care": "Nguy cấp. Chỉ câu rồi thả, dùng lưỡi đơn không ngạnh và xin giấy phép nơi yêu cầu.",
+   "baits": [
+    "Viên bột nhào",
+    "Cá nhỏ sống"
+   ],
+   "lures": [
+    "Muỗng",
+    "Spinner",
+    "Minnow lặn",
+    "Streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "rohu": {
+   "name": "Cá trôi Ấn Độ",
+   "summary": "Loài cá chép sông chủ lực của Nam Á, được người câu và đầu bếp Ấn Độ, Bangladesh yêu thích.",
+   "identify": "Thân xám bạc với tâm vảy đỏ nhạt, miệng nhỏ môi có tua và vây đỏ nhạt.",
+   "where": "Sông, ao lớn và hồ chứa, ăn ở tầng giữa và đáy.",
+   "when": "Những tháng ấm. Sáng sớm và chiều tối.",
+   "tactics": "Xả bột thơm vào một điểm và câu phao nhẹ hoặc dây đáy. Cá ăn rất nhẹ.",
+   "eating": "Một trong những loài cá được ăn nhiều nhất Nam Á.",
+   "care": "Nhiều bang cấm câu trong mùa đẻ vào kỳ gió mùa.",
+   "baits": [
+    "Viên bột nhào",
+    "Bánh mì",
+    "Giun"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "catla": "Cá catla có đầu to hơn nhiều và miệng hướng lên."
+   }
+  },
+  "catla": {
+   "name": "Cá catla",
+   "summary": "Loài cá chép nặng, đầu to của sông và hồ trữ nước Nam Á.",
+   "identify": "Đầu rất to, miệng rộng hướng lên không râu, thân cao màu xám bạc.",
+   "where": "Hồ chứa, hồ trữ nước và sông chảy chậm, ăn gần mặt nước.",
+   "when": "Những tháng ấm, tốt nhất vào buổi sáng lặng gió.",
+   "tactics": "Câu phao với mồi mềm ở tầng giữa, trên đám mồi xả mịn.",
+   "eating": "Cá ăn phổ biến.",
+   "care": "Tuân thủ mùa cấm; đỡ thân nặng của cá khi thả.",
+   "baits": [
+    "Viên bột nhào có mùi thơm",
+    "Bánh mì",
+    "Cám gạo"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "rohu": "Cá trôi Ấn Độ có đầu nhỏ và miệng thấp với môi có tua."
+   }
+  },
+  "mandarinFish": {
+   "name": "Cá quế",
+   "summary": "Kẻ săn rình mồi có hoa văn và là một trong những loài cá trứ danh nhất Trung Quốc.",
+   "identify": "Thân nâu vàng với các mảng sẫm không đều, lưng cao và miệng rộng.",
+   "where": "Đá, gỗ chìm và mép rong ở hồ và sông.",
+   "when": "Mùa xuân đến mùa thu. Ban đêm và ngày âm u.",
+   "tactics": "Nhấp một mồi mềm nhỏ chậm rãi giữa các khe đá dưới đáy.",
+   "eating": "Được đánh giá rất cao, thường đem hấp.",
+   "care": "Gai có nọc nhẹ. Trường Giang và một số nơi có mùa cấm.",
+   "baits": [
+    "Cá sống",
+    "Tôm"
+   ],
+   "lures": [
+    "Mồi mềm gắn đầu jig",
+    "Spinner nhỏ"
+   ],
+   "lookAlikes": {}
+  },
+  "taimen": {
+   "name": "Cá hồi taimen",
+   "summary": "Loài lớn nhất họ cá hồi trên thế giới, con sói của các sông Siberia và Mông Cổ.",
+   "identify": "Thân dài thon, đầu bẹt, màu xám xanh đến đỏ nhạt, đốm sẫm nhỏ và đuôi đỏ.",
+   "where": "Vực sâu và đoạn chảy xiết của sông lạnh, sạch.",
+   "when": "Tháng Sáu và tháng Chín đến tháng Mười. Chạng vạng và ban đêm.",
+   "tactics": "Cho mồi chuột cỡ lớn quét ngang đuôi vực vào lúc ánh sáng cuối ngày.",
+   "eating": "Đừng giữ lại: loài này đang bị đe dọa.",
+   "care": "Đang bị đe dọa. Thả mọi con cá, dùng lưỡi đơn không ngạnh. Ở Mông Cổ cần giấy phép.",
+   "baits": [],
+   "lures": [
+    "Mồi chuột lớn",
+    "Muỗng lớn",
+    "Mồi cứng nhiều khúc",
+    "Streamer"
+   ],
+   "lookAlikes": {
+    "lenok": "Cá hồi lenok nhỏ hơn nhiều, miệng nhỏ và có đốm sẫm."
+   }
+  },
+  "amurPike": {
+   "name": "Cá chó Amur",
+   "summary": "Loài cá chó đốm của lưu vực sông Amur.",
+   "identify": "Thân bạc đến xanh nhạt phủ đốm tròn sẫm, mõm giống mỏ vịt.",
+   "where": "Vịnh nhiều rong, nhánh phụ và đoạn chảy chậm của hệ thống sông Amur.",
+   "when": "Mùa xuân sau khi đẻ và mùa thu.",
+   "tactics": "Ném dọc mép rong với leader dây kẽm và thay đổi tốc độ.",
+   "eating": "Thịt trắng ngon nhưng có xương chẻ đôi.",
+   "care": "Ở Nga cấm câu vào mùa xuân. Dùng kìm dài.",
+   "baits": [
+    "Cá sống",
+    "Cá chết"
+   ],
+   "lures": [
+    "Muỗng",
+    "Spinner",
+    "Jerkbait",
+    "Cá mềm shad"
+   ],
+   "lookAlikes": {
+    "northernPike": "Cá chó phương bắc có đốm nhạt trên thân xanh; cá chó Amur có đốm sẫm trên thân nhạt."
+   }
+  },
+  "lenok": {
+   "name": "Cá hồi lenok",
+   "summary": "Loài cá giống cá hồi trout ở các sông lạnh từ Siberia đến Hàn Quốc.",
+   "identify": "Thân nâu vàng đến sẫm với nhiều đốm sẫm, mảng đỏ nhạt khi sinh sản và miệng nhỏ.",
+   "where": "Sông lạnh nhiều đá và hồ trên núi.",
+   "when": "Đầu hè và mùa thu.",
+   "tactics": "Câu ở đầu và đuôi vực bằng spinner nhỏ hoặc ruồi giả thả trôi.",
+   "eating": "Ngon, nhưng nên thả ở nơi cá hiếm.",
+   "care": "Được bảo vệ ở Hàn Quốc và một số vùng Trung Quốc.",
+   "baits": [
+    "Giun",
+    "Châu chấu"
+   ],
+   "lures": [
+    "Spinner nhỏ",
+    "Mồi chuột",
+    "Ruồi khô",
+    "Ruồi nymph"
+   ],
+   "lookAlikes": {
+    "taimen": "Cá hồi taimen có đầu bẹt, rộng và miệng lớn hơn nhiều."
+   }
+  },
+  "ayu": {
+   "name": "Cá ayu",
+   "summary": "Loài cá ngọt của sông Nhật Bản, nổi tiếng với lối câu bằng cá ayu sống làm mồi nhử.",
+   "identify": "Thân thon màu ô liu bạc, có mảng vàng sau mang và một vây mỡ nhỏ.",
+   "where": "Sông trong, nhiều đá có rêu tảo bám.",
+   "when": "Tháng Sáu đến tháng Chín ở Nhật Bản.",
+   "tactics": "Cá ayu giữ lãnh thổ tấn công con mồi nhử xâm nhập và mắc vào lưỡi kéo theo sau.",
+   "eating": "Đặc sản mùa hè, ướp muối nướng.",
+   "care": "Ở Nhật cần vé câu sông. Mùa vụ rất nghiêm ngặt.",
+   "baits": [
+    "Cá ayu sống làm mồi nhử"
+   ],
+   "lures": [
+    "Mồi cứng hình cá ayu",
+    "Ruồi ướt nhỏ"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSpottedChar": {
+   "name": "Cá hồi chấm trắng",
+   "summary": "Iwana, loài cá hồi char ở đầu nguồn suối núi Nhật Bản và Viễn Đông Nga.",
+   "identify": "Thân sẫm với đốm tròn nhạt, vây dưới viền trắng và không có đốm đen.",
+   "where": "Suối đầu nguồn lạnh, vũng sâu và hồ núi; một số con di cư ra biển.",
+   "when": "Mùa xuân đến tháng Chín.",
+   "tactics": "Tiếp cận từ hạ lưu và thả mồi vào các hốc nước nhỏ sau đá.",
+   "eating": "Nướng muối rất ngon.",
+   "care": "Nguồn cá địa phương nhỏ. Thả phần lớn cá và tôn trọng mùa cấm.",
+   "baits": [
+    "Giun",
+    "Trứng cá hồi",
+    "Ấu trùng côn trùng"
+   ],
+   "lures": [
+    "Spinner nhỏ",
+    "Minnow chìm",
+    "Ruồi khô"
+   ],
+   "lookAlikes": {
+    "arcticChar": "Cá hồi chấm Bắc Cực có đốm nhỏ hơn, thường màu hồng, và sống xa hơn về phía bắc."
+   }
+  },
+  "masuSalmon": {
+   "name": "Cá hồi masu",
+   "summary": "Yamame khi ở suối và sakuramasu khi từ biển về: cá hồi anh đào của Nhật Bản.",
+   "identify": "Cá ở sông màu bạc có vệt bầu dục sẫm; cá biển bạc sáng, ít đốm.",
+   "where": "Sông mát và bờ biển Nhật Bản, Hàn Quốc và miền đông nước Nga.",
+   "when": "Đợt cá từ biển về vào mùa hoa anh đào; cá suối câu đến tháng Chín.",
+   "tactics": "Cho muỗng quét chậm qua đoạn sâu chảy mạnh để câu cá biển. Dùng minnow nhỏ ném ngược dòng để câu yamame.",
+   "eating": "Thịt hồng rất ngon.",
+   "care": "Ở Nhật có mùa cấm và phải có vé câu sông.",
+   "baits": [
+    "Trứng cá hồi",
+    "Giun"
+   ],
+   "lures": [
+    "Muỗng",
+    "Minnow chìm",
+    "Ruồi ướt"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Cá hồi coho có đốm ở thùy trên của đuôi và lợi trắng."
+   }
+  },
+  "gibelCarp": {
+   "name": "Cá diếc gibel",
+   "summary": "Họ hàng màu bạc khỏe mạnh của cá vàng, phổ biến từ Siberia đến sông Danube và vùng Balkan.",
+   "identify": "Thân cao màu xám bạc, vảy lớn, không râu, vây lưng thẳng hoặc hơi lõm.",
+   "where": "Ao, sông chảy chậm, kênh và đầm nước lợ.",
+   "when": "Mùa xuân đến mùa thu. Ăn sáng sớm và chiều muộn.",
+   "tactics": "Câu phao nhẹ sát rong và xả mồi ít nhưng thường xuyên.",
+   "eating": "Được ăn ở Đông Âu và châu Á, nhưng nhiều xương.",
+   "care": "Đừng chuyển cá giữa các vùng nước: nó lấn át các loài cá khác.",
+   "baits": [
+    "Giun",
+    "Dòi",
+    "Ngô",
+    "Bột nhào"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "crucianCarp": "Cá diếc có màu vàng và vây lưng tròn.",
+    "commonCarp": "Cá chép có râu."
+   }
+  },
+  "amurCatfish": {
+   "name": "Cá nheo Amur",
+   "summary": "Namazu, cá nheo ăn đêm ở sông và kênh ruộng Đông Á.",
+   "identify": "Thân sẫm không vảy, đầu rộng bẹt, cá trưởng thành có bốn râu và vây hậu môn rất dài.",
+   "where": "Sông chảy chậm, kênh, ao và đập tràn.",
+   "when": "Cuối xuân đến mùa thu. Ban đêm sau mưa.",
+   "tactics": "Khi trời tối, thu chậm một mồi nổi gây tiếng động dọc bờ và chờ đến khi cảm thấy sức nặng.",
+   "eating": "Được ăn ở nhiều nơi, thường đem chiên.",
+   "care": "Dùng kẹp cá và thả cá lớn về.",
+   "baits": [
+    "Giun",
+    "Ếch",
+    "Dải cá"
+   ],
+   "lures": [
+    "Mồi nổi gây tiếng động",
+    "Jitterbug",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Cá nheo châu Âu có sáu râu và lớn hơn rất nhiều."
+   }
+  },
+  "crevalleJack": {
+   "name": "Cá khế crevalle",
+   "summary": "Loài cá lì như chó bulldog, dồn đánh cá mồi vào bãi biển và đê biển ở cả hai bờ Đại Tây Dương.",
+   "identify": "Thân cao màu bạc vàng, đầu dốc, có đốm sẫm trên nắp mang và một đốm nữa ở vây ngực.",
+   "where": "Bãi biển, cửa lạch, bến cảng và cửa sông.",
+   "when": "Những tháng ấm, quanh năm ở nhiệt đới. Tìm chỗ cá mồi nhảy.",
+   "tactics": "Ném vào chỗ cá đang rượt và thu nhanh. Sẵn sàng cho trận dìu dài và lì lợm.",
+   "eating": "Thịt sẫm, đậm vị; xả máu ngay.",
+   "care": "Phần lớn được thả. Cầm ở gốc đuôi và đỡ bụng.",
+   "baits": [
+    "Cá đối sống",
+    "Tôm",
+    "Cá cắt khúc"
+   ],
+   "lures": [
+    "Popper",
+    "Muỗng kim loại",
+    "Cá mềm shad"
+   ],
+   "lookAlikes": {
+    "giantTrevally": "Cá vẩu sống ở Ấn Độ Dương và Thái Bình Dương và không có đốm trên vây ngực."
+   }
+  },
+  "leerfish": {
+   "name": "Cá leerfish",
+   "summary": "Gọi là garrick ở Nam Phi, leerfish ở Địa Trung Hải: thợ săn tầng mặt thon gọn của cửa sông và bãi biển.",
+   "identify": "Thân dài dẹt màu bạc với đường bên sẫm uốn lượn và vảy không thấy rõ.",
+   "where": "Cửa sông, bãi biển, bến cảng và đầm phá.",
+   "when": "Mùa thu và đông ở KwaZulu-Natal, cuối xuân đến mùa thu ở Địa Trung Hải.",
+   "tactics": "Cho cá đối sống bơi ngay sau lớp sóng vỡ. Cho cá đủ thời gian xoay mồi.",
+   "eating": "Ăn tạm được, nhưng đáng giá hơn khi còn sống.",
+   "care": "Thả cá lớn; Nam Phi giới hạn số cá rất chặt.",
+   "baits": [
+    "Cá đối sống",
+    "Cá elf sống"
+   ],
+   "lures": [
+    "Pencil nổi",
+    "Popper",
+    "Cá mềm shad lớn"
+   ],
+   "lookAlikes": {}
+  },
+  "galjoen": {
+   "name": "Cá galjoen",
+   "summary": "Quốc ngư của Nam Phi, sống ở vùng nước sủi bọt trên các tảng đá bị sóng đánh.",
+   "identify": "Thân cao, hình bầu dục, sẫm màu, đổi từ bạc sang đen, môi dày và vây khỏe.",
+   "where": "Vùng sóng trên đá và khe tảo bẹ ở bờ biển Cape và Namibia.",
+   "when": "Chỉ trong mùa mở, vào những tháng mát. Nước động sủi bọt là tốt nhất.",
+   "tactics": "Dùng lưỡi nhỏ, khỏe, câu ở chỗ nước sủi bọt sát đá.",
+   "eating": "Thịt đậm đà có gân sẫm, theo truyền thống nướng trên than.",
+   "care": "Có mùa cấm và giới hạn số cá rất ít, và cấm mua bán.",
+   "baits": [
+    "Mồi đỏ (red bait)",
+    "Vẹm",
+    "Trai trắng",
+    "Giun biển"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "whitemouthCroaker": {
+   "name": "Cá đù miệng trắng",
+   "summary": "Corvina hay corvina rubia, loài cá thường ngày ở các bãi biển từ Caribe đến sông Plate.",
+   "identify": "Thân bạc ánh vàng, các đường sẫm xiên trên lưng và râu tí hon dưới cằm.",
+   "where": "Vùng sóng, cửa sông và vịnh bùn.",
+   "when": "Mùa xuân và hè ở Argentina và Uruguay, quanh năm ở xa hơn về phía bắc.",
+   "tactics": "Ném dây đáy vượt qua cồn cát đầu tiên và cầm cần: cá cắn rõ và nhanh.",
+   "eating": "Thịt trắng ngon.",
+   "care": "Thả cá nhỏ. Cá kêu ộp ộp khi được kéo lên.",
+   "baits": [
+    "Tôm",
+    "Mực",
+    "Dải cá",
+    "Giun"
+   ],
+   "lures": [
+    "Mồi mềm nhỏ"
+   ],
+   "lookAlikes": {}
+  },
+  "fineFlounder": {
+   "name": "Cá bơn lenguado",
+   "summary": "Lenguado, loài cá bãi biển được săn lùng nhất ở Peru và miền bắc Chile.",
+   "identify": "Cá bơn mắt ở bên trái, màu nâu với đốm nhạt và sẫm, miệng rộng đầy răng.",
+   "where": "Bãi cát, cửa sông và lạch giữa các tảng đá.",
+   "when": "Cuối xuân đến mùa thu, khi biển lặng và nước trong.",
+   "tactics": "Đi dọc bãi và dò từng rãnh cát, thu mồi chậm sát đáy.",
+   "eating": "Loài cá kinh điển để làm ceviche.",
+   "care": "Tôn trọng kích thước tối thiểu; thả cá bơn nhỏ.",
+   "baits": [
+    "Cá suốt sống",
+    "Ve sầu biển"
+   ],
+   "lures": [
+    "Cá mềm shad",
+    "Minnow cứng",
+    "Muỗng kim loại"
+   ],
+   "lookAlikes": {}
+  },
+  "corvinaDrum": {
+   "name": "Cá đù corvina",
+   "summary": "Corvina của Chile và Peru, loài cá bãi biển khỏe, câu được vào ban đêm và ở vùng nước sủi bọt.",
+   "identify": "Thân bạc, lưng xám xanh, dáng hơi cong và đuôi vuông.",
+   "where": "Bãi biển có sóng, mũi đá và cửa sông.",
+   "when": "Mùa xuân và hè. Chạng vạng và ban đêm khi sóng lừng vừa phải.",
+   "tactics": "Ném xa vào rãnh sau con sóng đầu tiên và giữ dây căng.",
+   "eating": "Thịt trắng tuyệt ngon, được chuộng để làm ceviche.",
+   "care": "Nguồn cá đã bị khai thác mạnh. Tuân thủ giới hạn kích thước.",
+   "baits": [
+    "Ve sầu biển",
+    "Ốc móng tay",
+    "Dải cá"
+   ],
+   "lures": [
+    "Minnow cứng",
+    "Jig kim loại",
+    "Cá mềm shad"
+   ],
+   "lookAlikes": {}
+  },
+  "turbot": {
+   "name": "Cá bơn turbot",
+   "summary": "Vua của các loài cá bơn, từ Biển Bắc đến Biển Đen, nơi nó được gọi là kalkan.",
+   "identify": "Thân gần tròn, mắt bên trái, không vảy nhưng có u xương, màu nâu cát với đốm mịn lan tới đuôi.",
+   "where": "Bãi cát, sỏi và vỏ sò, sâu 5 đến 70 m.",
+   "when": "Mùa xuân ở Biển Đen và Baltic, mùa xuân đến mùa thu ở Biển Bắc và eo biển Manche.",
+   "tactics": "Thả trôi trên sườn bãi cát với leader dài và cá nhỏ nguyên con. Chờ rồi mới giật.",
+   "eating": "Thuộc hàng ngon nhất trong mọi loài cá biển.",
+   "care": "Một số nước ven Biển Đen cấm câu vào mùa xuân. Gần như mọi nơi đều có kích thước tối thiểu.",
+   "baits": [
+    "Cá lao cát sống",
+    "Dải cá",
+    "Cá trích cơm"
+   ],
+   "lures": [
+    "Cá lao cát mềm",
+    "Muỗng gắn mồi"
+   ],
+   "lookAlikes": {
+    "flounder": "Cá bơn châu Âu có những mảng nhám dọc đường bên và không có u xương lớn trên thân."
+   }
+  },
+  "horseMackerel": {
+   "name": "Cá sòng Đại Tây Dương",
+   "summary": "Còn gọi là scad, loài cá đàn câu từ cầu cảng và thuyền, từ Na Uy đến Tây Phi.",
+   "identify": "Thân thon xanh bạc, mắt to, đốm sẫm trên nắp mang và một hàng vảy cứng dọc hông.",
+   "where": "Bến cảng, cầu tàu và vùng nước thoáng trên nền cát và rạn.",
+   "when": "Mùa hè và thu, tốt nhất lúc chạng vạng và sau khi trời tối.",
+   "tactics": "Thả chuỗi lưỡi lông xuống tầng giữa, tìm đúng độ sâu của đàn và giữ ở đó.",
+   "eating": "Ngon, nhất là xông khói hoặc nướng tươi.",
+   "care": "Coi chừng gai sắc ở vây hậu môn và vảy cứng bên hông.",
+   "baits": [
+    "Dải cá",
+    "Giun biển",
+    "Tôm"
+   ],
+   "lures": [
+    "Chuỗi lưỡi lông",
+    "Micro jig",
+    "Đầu jig nhỏ"
+   ],
+   "lookAlikes": {
+    "atlanticMackerel": "Cá thu Đại Tây Dương có sọc sẫm lượn sóng trên lưng và không có vảy cứng bên hông.",
+    "mediterraneanHorseMackerel": "Cá sòng Địa Trung Hải có vảy bên hẹp hơn, vẫn nhỏ ở phần trước."
+   }
+  },
+  "mediterraneanHorseMackerel": {
+   "name": "Cá sòng Địa Trung Hải",
+   "summary": "Stavrida hay istavrit, loài cá được câu nhiều nhất ở các cầu cảng Biển Đen.",
+   "identify": "Thân nhỏ thon, lưng xám xanh, hông bạc và một đường vảy cứng hẹp.",
+   "where": "Cầu cảng, bến tàu và vùng nước ven bờ, đi thành đàn dày.",
+   "when": "Tháng Năm đến tháng Mười một ở Biển Đen. Chiều tối đàn cá vào sát bờ.",
+   "tactics": "Nhấp lên thả xuống chuỗi lưỡi lông nhỏ trong nước đến khi tìm thấy đàn.",
+   "eating": "Chiên hoặc ướp muối nhẹ rất ngon.",
+   "care": "Chỉ lấy đủ ăn. Các nước ven Biển Đen quy định kích thước tối thiểu.",
+   "baits": [
+    "Mẩu tôm",
+    "Dải cá",
+    "Giun biển"
+   ],
+   "lures": [
+    "Chuỗi lưỡi lông",
+    "Mồi mềm tí hon"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Cá sòng Đại Tây Dương có vảy bên rộng dọc suốt đường bên và lớn hơn."
+   }
+  },
+  "redMullet": {
+   "name": "Cá phèn đỏ",
+   "summary": "Barabulka hay barbun, loài cá đáy nhỏ và ngon của Địa Trung Hải và Biển Đen.",
+   "identify": "Thân hồng đến đỏ, đầu tù dốc và hai râu dài dưới cằm.",
+   "where": "Nền cát và bùn từ sát bãi đến vùng nước sâu.",
+   "when": "Cuối xuân đến mùa thu; đầu thu vào gần bãi.",
+   "tactics": "Câu lưỡi nhỏ sát đáy với chì nhẹ, thỉnh thoảng nhích chì cho cát bốc lên.",
+   "eating": "Đặc sản, chiên nguyên con.",
+   "care": "Có kích thước tối thiểu. Thả những con nhỏ nhất.",
+   "baits": [
+    "Giun biển",
+    "Tôm",
+    "Vẹm"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "goldenGreyMullet": {
+   "name": "Cá đối vàng",
+   "summary": "Loài cá đối phổ biến nhất ở bãi biển Biển Đen và Địa Trung Hải.",
+   "identify": "Lưng xám xanh, hông bạc với một đốm vàng trên nắp mang, môi mỏng.",
+   "where": "Bãi nông, đầm phá, bến cảng và cửa sông.",
+   "when": "Mùa xuân đến cuối thu, đàn đông nhất vào tháng Chín và tháng Mười.",
+   "tactics": "Từ bãi, câu giun biển nổi ngay trên đáy, hoặc ở bến cảng thì câu bánh mì dưới phao nhẹ.",
+   "eating": "Cá ở nước sạch cho thịt ngon.",
+   "care": "Miệng mềm dễ rách: dùng vợt.",
+   "baits": [
+    "Giun biển",
+    "Bánh mì",
+    "Bột nhào"
+   ],
+   "lures": [
+    "Spinner nhỏ móc thêm giun"
+   ],
+   "lookAlikes": {
+    "flatheadGreyMullet": "Cá đối mục có đầu rộng, bẹt và mí mắt mỡ."
+   }
+  },
+  "flatheadGreyMullet": {
+   "name": "Cá đối mục",
+   "summary": "Loài cá đối có ở các bờ biển ấm khắp thế giới, thường thấy nhảy trong bến cảng và đầm phá.",
+   "identify": "Thân dày màu xám bạc, đầu rộng bẹt, mí mắt mỡ và sọc mờ dọc hông.",
+   "where": "Cửa sông, đầm phá, bến cảng và hạ lưu sông.",
+   "when": "Những tháng ấm, đàn lớn vào mùa thu.",
+   "tactics": "Rải bánh mì để dụ cá lên và đưa lưỡi nhỏ với dây rất mảnh.",
+   "eating": "Ăn tươi ngon; trứng phơi khô làm bottarga hay karasumi.",
+   "care": "Dùng vợt thay vì nhấc bằng dây. Tránh ăn cá ở bến cảng ô nhiễm.",
+   "baits": [
+    "Bánh mì",
+    "Bột nhào",
+    "Rong tảo",
+    "Giun biển"
+   ],
+   "lures": [
+    "Ruồi giả hình bánh mì"
+   ],
+   "lookAlikes": {
+    "goldenGreyMullet": "Cá đối vàng có đốm vàng trên nắp mang và đầu hẹp hơn."
+   }
+  },
+  "roundGoby": {
+   "name": "Cá bống tròn",
+   "summary": "Loài cá đáy nhỏ từ Biển Đen và Caspi đã lan sang Baltic, sông Rhine và Ngũ Đại Hồ.",
+   "identify": "Thân lốm đốm xám nâu, đầu to, đốm đen trên vây lưng thứ nhất và vây bụng dính thành giác hút.",
+   "where": "Đá, tường cảng và bãi vẹm.",
+   "when": "Mùa xuân đến mùa thu, cả ngày.",
+   "tactics": "Thả lưỡi nhỏ cạnh đá và chờ vài giây.",
+   "eating": "Món ăn vặt chiên hoặc phơi khô kinh điển quanh Biển Đen.",
+   "care": "Là loài xâm lấn ở Baltic, Tây Âu và Bắc Mỹ: kiểm tra quy định địa phương trước khi thả và không bao giờ dùng làm mồi sống.",
+   "baits": [
+    "Giun",
+    "Tôm",
+    "Vẹm"
+   ],
+   "lures": [
+    "Mồi mềm tí hon"
+   ],
+   "lookAlikes": {}
+  },
+  "ponticShad": {
+   "name": "Cá cháy Biển Đen",
+   "summary": "Loài cá cháy di cư của Biển Đen, còn được gọi là cá trích sông Danube.",
+   "identify": "Thân thon bạc, lưng xanh lục lam, hàm trên có khuyết sâu và răng lớn.",
+   "where": "Biển Đen và biển Azov; mùa xuân ngược sông Danube, Dnieper và Don.",
+   "when": "Tháng Ba đến tháng Sáu trên sông.",
+   "tactics": "Ném mồi nhỏ sáng màu ngang dòng và để mồi quét ở tầng sâu.",
+   "eating": "Béo và được ưa chuộng, ướp muối hoặc nướng.",
+   "care": "Được bảo vệ hoặc cấm câu trong một phần đợt di cư. Nguồn cá đang suy giảm.",
+   "baits": [],
+   "lures": [
+    "Muỗng nhỏ",
+    "Chuỗi lưỡi lông",
+    "Spinner nhỏ"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticBonito": {
+   "name": "Cá ngừ sọc Đại Tây Dương",
+   "summary": "Palamut ở Thổ Nhĩ Kỳ: loài cá ngừ nhỏ bơi nhanh, đợt di cư mùa thu kín eo Bosporus.",
+   "identify": "Lưng xanh thép với sọc sẫm xiên, bụng bạc và miệng rộng có răng.",
+   "where": "Bờ biển thoáng, eo biển và mũi đất, gần mặt nước.",
+   "when": "Tháng Chín đến tháng Mười một ở Biển Đen và Bosporus; mùa xuân và thu ở Địa Trung Hải.",
+   "tactics": "Kéo rê hoặc ném mồi kim loại nhỏ xuyên qua đàn và thu nhanh.",
+   "eating": "Thịt đậm đà, nướng hoặc muối thành lakerda.",
+   "care": "Xả máu và ướp lạnh ngay.",
+   "baits": [
+    "Cá sòng sống",
+    "Dải cá"
+   ],
+   "lures": [
+    "Chuỗi lưỡi lông",
+    "Jig kim loại",
+    "Muỗng trolling"
+   ],
+   "lookAlikes": {
+    "skipjackTuna": "Cá ngừ vằn có sọc ở bụng, không phải trên lưng."
+   }
+  },
+  "commonDentex": {
+   "name": "Cá tráp răng nanh",
+   "summary": "Loài cá tráp khỏe nhất ở rạn Địa Trung Hải và là phần thưởng cho người câu kiên nhẫn.",
+   "identify": "Thân cao màu xanh thép với đốm sẫm nhỏ, ánh hồng và răng lớn như nanh.",
+   "where": "Sườn đá, vách dốc và xác tàu, từ 10 đến 100 m.",
+   "when": "Mùa xuân và mùa thu.",
+   "tactics": "Rê chậm mực sống sát đáy dọc vách dốc.",
+   "eating": "Thịt trắng tuyệt ngon.",
+   "care": "Được xếp loại sắp nguy cấp. Giữ ít thôi và tôn trọng giới hạn địa phương.",
+   "baits": [
+    "Mực sống",
+    "Cá nhái sống",
+    "Cá bogue sống"
+   ],
+   "lures": [
+    "Jig kim loại chậm",
+    "Inchiku",
+    "Kabura"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSeabream": {
+   "name": "Cá tráp trắng",
+   "summary": "Sargo hay sargus, loài cá tráp vùng sóng bạc ở bờ đá Địa Trung Hải và Đại Tây Dương.",
+   "identify": "Thân bầu dục màu bạc với sọc sẫm mảnh, một vòng sẫm trước đuôi và răng cửa khỏe.",
+   "where": "Đá bị sóng đánh, đê chắn sóng và bãi vẹm.",
+   "when": "Quanh năm; biển động sau bão là tốt nhất.",
+   "tactics": "Câu phao hoặc chì nhẹ ở vùng nước sủi bọt sát đá.",
+   "eating": "Nướng rất ngon.",
+   "care": "Có kích thước tối thiểu. Coi chừng gai.",
+   "baits": [
+    "Cua",
+    "Vẹm",
+    "Tôm",
+    "Bánh mì"
+   ],
+   "lures": [
+    "Mồi mềm nhỏ"
+   ],
+   "lookAlikes": {
+    "giltheadBream": "Cá tráp vàng có dải vàng giữa hai mắt và không có vòng sẫm ở đuôi."
+   }
+  },
+  "meagre": {
+   "name": "Cá sủ Đại Tây Dương",
+   "summary": "Loài cá đù lớn nhất Địa Trung Hải và đông Đại Tây Dương.",
+   "identify": "Thân dài màu bạc đồng, trong miệng màu vàng, một đường đốm nhạt lượn sóng và đuôi từ vuông đến tròn.",
+   "where": "Cửa sông, bãi biển có sóng, đầm phá và rạn.",
+   "when": "Mùa xuân đến mùa thu. Chạng vạng và ban đêm quanh lúc triều đổi.",
+   "tactics": "Dò các lạch cửa sông bằng mồi mềm chậm và sâu, hoặc câu cá đối sống sát đáy.",
+   "eating": "Thịt trắng chắc rất ngon.",
+   "care": "Thả cá nhỏ: loài này chỉ trưởng thành khi dài khoảng 60 đến 80 cm.",
+   "baits": [
+    "Cá đối sống",
+    "Mực nang",
+    "Mực"
+   ],
+   "lures": [
+    "Cá mềm shad lớn",
+    "Minnow cứng"
+   ],
+   "lookAlikes": {
+    "mulloway": "Cá đù mulloway sống ở Úc, miền nam châu Phi và Đông Á.",
+    "europeanSeaBass": "Cá vược châu Âu có hai vây lưng tách rời rõ ràng và gai trên nắp mang."
+   }
+  },
+  "haddock": {
+   "name": "Cá tuyết chấm đen",
+   "summary": "Họ hàng của cá tuyết ở vùng biển lạnh phương bắc, được người câu thuyền và các quán fish and chips ưa chuộng.",
+   "identify": "Lưng xám, đường bên đen, một đốm sẫm như dấu ngón tay cái trên vây ngực và râu tí hon.",
+   "where": "Đáy cát, sỏi và vỏ sò, chủ yếu 40 đến 150 m.",
+   "when": "Mùa xuân đến mùa thu từ thuyền. Ở một số vịnh hẹp có cá gần bờ quanh năm.",
+   "tactics": "Câu lưỡi nhỏ gắn mồi ngay sát đáy và giật nhẹ.",
+   "eating": "Tuyệt ngon, ăn tươi hoặc xông khói.",
+   "care": "Cá từ nước sâu hiếm khi sống sót sau khi thả: đủ rồi thì dừng.",
+   "baits": [
+    "Vẹm",
+    "Giun biển",
+    "Dải mực",
+    "Tôm"
+   ],
+   "lures": [
+    "Jig pirk nhỏ kèm lưỡi gắn mồi"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Cá tuyết có đường bên nhạt màu và không có mảng sẫm ở vai."
+   }
+  },
+  "ling": {
+   "name": "Cá tuyết ling",
+   "summary": "Loài cá dài, khỏe ở xác tàu và rạn vùng đông bắc Đại Tây Dương.",
+   "identify": "Thân giống lươn, nâu vân đá, vây lưng thứ hai dài, có một râu và răng khỏe.",
+   "where": "Xác tàu và đáy gồ ghề, thường 60 đến 400 m.",
+   "when": "Mùa xuân đến mùa thu, khi thuyền ra được các điểm sâu.",
+   "tactics": "Câu mồi cá lớn với dây nặng ngay trên xác tàu và nhấc lên ngay.",
+   "eating": "Thịt trắng chắc, cũng được phơi khô và muối.",
+   "care": "Ít cá sống được sau khi kéo từ sâu lên. Chỉ giữ số bạn cần.",
+   "baits": [
+    "Cá thu nguyên con",
+    "Mực",
+    "Dải cá"
+   ],
+   "lures": [
+    "Jig pirk nặng",
+    "Cá mềm shad lớn"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticHalibut": {
+   "name": "Cá bơn halibut Đại Tây Dương",
+   "summary": "Loài cá bơn khổng lồ của Na Uy, Iceland và Canada, chiến tích mơ ước của câu thuyền phương bắc.",
+   "identify": "Cá bơn rất lớn, mắt bên phải, mặt trên sẫm, mặt dưới trắng, đuôi viền lõm.",
+   "where": "Cát và sườn dốc cạnh dòng chảy mạnh, 10 đến 200 m.",
+   "when": "Tháng Năm đến tháng Chín ở Na Uy. Những giờ quanh lúc triều đổi.",
+   "tactics": "Thả trôi dọc sườn dốc với shad lớn sát đáy. Để cá rút dây và giữ bình tĩnh khi cá đến mạn thuyền.",
+   "eating": "Thịt trắng thượng hạng; cá cỡ vừa ngon nhất.",
+   "care": "Nguy cấp ở một phần vùng phân bố. Na Uy quy định kích thước và mùa cấm: hãy thả cá bố mẹ lớn.",
+   "baits": [
+    "Cá saithe nguyên con",
+    "Cá thu",
+    "Cá trích"
+   ],
+   "lures": [
+    "Cá mềm shad lớn",
+    "Jig nặng"
+   ],
+   "lookAlikes": {
+    "pacificHalibut": "Cá bơn halibut Thái Bình Dương chỉ sống ở Bắc Thái Bình Dương."
+   }
+  },
+  "commonDab": {
+   "name": "Cá bơn dab",
+   "summary": "Loài cá bơn đông nhất ở Biển Bắc và là mục tiêu thân thiện cho người mới.",
+   "identify": "Cá bơn nhỏ, mắt bên phải, màu nâu cát, sờ nhám, đường bên có đoạn cong gắt.",
+   "where": "Cát và bùn từ bãi đến khoảng 100 m.",
+   "when": "Mùa thu đến mùa xuân từ bãi biển, quanh năm từ thuyền.",
+   "tactics": "Dùng lưỡi nhỏ mắc giun sát đáy và thêm hạt cườm sáng màu phía trên.",
+   "eating": "Thịt ngọt, chiên nguyên con ngon.",
+   "care": "Thả cá quá nhỏ để ăn.",
+   "baits": [
+    "Giun biển",
+    "Giun cát",
+    "Dải cá"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "flounder": "Cá bơn châu Âu trơn trừ vài mảng nhám và có đường bên gần như thẳng.",
+    "plaice": "Cá bơn plaice có đốm cam và da trơn."
+   }
+  },
+  "pacificHalibut": {
+   "name": "Cá bơn halibut Thái Bình Dương",
+   "summary": "Loài cá bơn lớn của Alaska, British Columbia và biển Bering.",
+   "identify": "Cá bơn lớn, thon, mắt bên phải, mặt trên sẫm lốm đốm, bụng trắng và đuôi hơi lõm.",
+   "where": "Cát và sỏi cạnh rạn, 10 đến 200 m.",
+   "when": "Tháng Năm đến tháng Chín.",
+   "tactics": "Neo hoặc thả trôi với mồi trên lưỡi circle sát đáy quanh lúc nước đứng, để cần tự cong tải.",
+   "eating": "Thịt trắng chắc, vị dịu.",
+   "care": "Cần giấy phép và có quy định theo từng năm. Thả nhẹ cá cái lớn ngay bên mạn.",
+   "baits": [
+    "Cá trích",
+    "Bụng cá hồi",
+    "Bạch tuộc",
+    "Mực"
+   ],
+   "lures": [
+    "Jig kim loại nặng",
+    "Mồi mềm ấu trùng lớn"
+   ],
+   "lookAlikes": {
+    "atlanticHalibut": "Cá bơn halibut Đại Tây Dương chỉ sống ở Bắc Đại Tây Dương.",
+    "californiaHalibut": "Cá bơn California có miệng rộng đầy răng và sống xa hơn về phía nam."
+   }
+  },
+  "lingcod": {
+   "name": "Cá lingcod",
+   "summary": "Thợ săn rạn đầy răng của bờ Thái Bình Dương, không phải cá ling cũng chẳng phải cá tuyết.",
+   "identify": "Thân dài lốm đốm từ nâu đến xanh lam lục, miệng rất rộng với răng sắc và một vây lưng dài.",
+   "where": "Rạn đá, mép tảo bẹ và đỉnh đá ngầm, 10 đến 150 m.",
+   "when": "Cuối xuân đến mùa thu; nhiều vùng cấm câu vào mùa đông khi cá đực canh trứng.",
+   "tactics": "Nhấp mồi lớn hoặc jig trên đỉnh đá và kéo cá nhanh ra khỏi chỗ ẩn.",
+   "eating": "Tuyệt ngon; thịt sống đôi khi màu xanh và chuyển trắng khi nấu.",
+   "care": "Có giới hạn kích thước. Cá không có bong bóng nên dễ sống sau khi thả.",
+   "baits": [
+    "Cá greenling sống",
+    "Cá trích",
+    "Mực"
+   ],
+   "lures": [
+    "Jig nặng",
+    "Swimbait lớn"
+   ],
+   "lookAlikes": {}
+  },
+  "pinkSalmon": {
+   "name": "Cá hồi hồng",
+   "summary": "Loài cá hồi Thái Bình Dương nhỏ nhất và đông nhất, vòng đời đúng hai năm.",
+   "identify": "Màu bạc với đốm bầu dục lớn trên lưng và đuôi; cá đực mùa đẻ mọc bướu cao.",
+   "where": "Bờ biển và sông Bắc Thái Bình Dương; được đưa vào miền bắc nước Nga và nay xuất hiện ở Na Uy, Scotland.",
+   "when": "Tháng Bảy đến tháng Chín. Nhiều sông chỉ có đàn lớn hai năm một lần.",
+   "tactics": "Ném mồi hồng nhỏ vào đàn cá đang di chuyển gần cửa sông.",
+   "eating": "Thịt nhạt màu, vị dịu; ngon nhất khi vừa từ biển lên.",
+   "care": "Ở Na Uy và Anh là loài xâm lấn: làm theo quy định địa phương về báo cáo và tiêu diệt.",
+   "baits": [
+    "Trứng cá hồi",
+    "Dải cá trích"
+   ],
+   "lures": [
+    "Muỗng hồng nhỏ",
+    "Spinner",
+    "Jig màu hồng"
+   ],
+   "lookAlikes": {
+    "chumSalmon": "Cá hồi chum không có đốm."
+   }
+  },
+  "sockeyeSalmon": {
+   "name": "Cá hồi đỏ",
+   "summary": "Cá hồi đỏ của Alaska, British Columbia và Kamchatka; dạng sống trong hồ kín gọi là kokanee.",
+   "identify": "Bạc sáng, lưng xanh và gần như không đốm; mùa đẻ cá chuyển đỏ với đầu xanh lục.",
+   "where": "Vùng ven biển và sông có hồ ở thượng nguồn; kokanee sống ở hồ lạnh.",
+   "when": "Tháng Sáu đến tháng Tám ở hầu hết các sông.",
+   "tactics": "Thả trôi ruồi giả nhỏ ngang tầng cá ở mép nông. Với kokanee, kéo rê chậm mồi nhỏ.",
+   "eating": "Thịt đỏ sẫm, béo ngậy, một trong những loại cá hồi ngon nhất.",
+   "care": "Quy định thay đổi trong mùa. Kiểm tra lịch mở trước mỗi chuyến đi.",
+   "baits": [
+    "Trứng cá hồi nơi được phép"
+   ],
+   "lures": [
+    "Ruồi giả thưa lông",
+    "Muỗng nhỏ",
+    "Jig nhỏ"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Cá hồi coho có đốm đen trên lưng và thùy trên của đuôi."
+   }
+  },
+  "chumSalmon": {
+   "name": "Cá hồi chum",
+   "summary": "Loài cá hồi khỏe, di cư muộn và là cá hồi quan trọng nhất của miền bắc Nhật Bản.",
+   "identify": "Màu bạc không đốm rõ; cá mùa đẻ có vằn tím và xanh, răng lớn.",
+   "where": "Bờ Bắc Thái Bình Dương, cửa sông và hạ lưu.",
+   "when": "Tháng Chín đến tháng Mười hai.",
+   "tactics": "Câu jig hoặc muỗng dưới phao dọc cửa sông khi triều lên.",
+   "eating": "Thịt nhạt, ít mỡ; trứng rất quý.",
+   "care": "Ở Nhật phần lớn cấm câu cá hồi trên sông; câu biển theo quy định địa phương.",
+   "baits": [
+    "Trứng cá hồi",
+    "Dải cá trích",
+    "Dải mực"
+   ],
+   "lures": [
+    "Muỗng kèm phao",
+    "Jig giật",
+    "Ruồi giả"
+   ],
+   "lookAlikes": {
+    "pinkSalmon": "Cá hồi hồng nhỏ hơn, có đốm bầu dục lớn trên đuôi."
+   }
+  },
+  "californiaHalibut": {
+   "name": "Cá bơn California",
+   "summary": "Loài cá bơn của các bãi biển và vịnh California và Mexico.",
+   "identify": "Cá bơn nâu lốm đốm, miệng rộng đầy răng và đường bên có đoạn vòng cao.",
+   "where": "Vịnh cát, vùng sóng và mép lạch sâu đến 50 m.",
+   "when": "Mùa xuân và hè.",
+   "tactics": "Thả trôi mồi sống qua sườn cát, hoặc đi dọc bãi với swimbait chậm.",
+   "eating": "Thịt trắng rất ngon.",
+   "care": "California quy định kích thước tối thiểu. Dùng vợt.",
+   "baits": [
+    "Cá cơm sống",
+    "Cá grunion sống",
+    "Mực"
+   ],
+   "lures": [
+    "Swimbait",
+    "Jerkbait",
+    "Muỗng"
+   ],
+   "lookAlikes": {
+    "summerFlounder": "Cá bơn mùa hè sống ở bờ Đại Tây Dương."
+   }
+  },
+  "kelpBass": {
+   "name": "Cá vược tảo bẹ",
+   "summary": "Calico bass, loài được yêu thích nhất ở các rừng tảo bẹ miền nam California.",
+   "identify": "Thân nâu đến ô liu với các mảng vuông nhạt và vây lưng có gai.",
+   "where": "Bãi tảo bẹ, đá vùng sóng và rạn.",
+   "when": "Mùa xuân đến mùa thu.",
+   "tactics": "Ném vào khe hở giữa tảo bẹ và xoay đầu cá ngay.",
+   "eating": "Ngon, nhưng nhiều người câu thả lại.",
+   "care": "Lớn chậm: có giới hạn kích thước và số lượng. Thả những con lớn.",
+   "baits": [
+    "Cá mòi sống",
+    "Mực",
+    "Cá cơm"
+   ],
+   "lures": [
+    "Swimbait chống vướng",
+    "Jig sắt tầng mặt",
+    "Jerkbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pacificCod": {
+   "name": "Cá tuyết Thái Bình Dương",
+   "summary": "Cá tuyết của Alaska, Nhật Bản và Hàn Quốc, câu ở đáy cát sâu.",
+   "identify": "Thân lốm đốm nâu xám, ba vây lưng, đường bên nhạt và râu cằm dài.",
+   "where": "Cát và sỏi, chủ yếu 50 đến 250 m; mùa đông vào nông hơn.",
+   "when": "Mùa đông ở Hàn Quốc và Nhật Bản, mùa xuân đến mùa thu ở Alaska.",
+   "tactics": "Nhấp jig sát đáy và giữ cho mồi luôn chuyển động.",
+   "eating": "Thịt trắng vị dịu, được chuộng trong các món canh mùa đông.",
+   "care": "Cá từ nước sâu khó sống. Đủ dùng thì dừng.",
+   "baits": [
+    "Mực",
+    "Cá trích",
+    "Bạch tuộc"
+   ],
+   "lures": [
+    "Jig kim loại nặng"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Cá tuyết sống ở Bắc Đại Tây Dương."
+   }
+  },
+  "nileTilapia": {
+   "name": "Cá rô phi vằn",
+   "summary": "Loài rô phi được nuôi rộng rãi nhất, nay sống hoang ở các hồ ấm khắp vùng nhiệt đới.",
+   "identify": "Thân cao màu xám với sọc sẫm mảnh, và các vằn đều trên vây đuôi.",
+   "where": "Hồ nông, ao, sông chảy chậm và hồ chứa.",
+   "when": "Quanh năm ở nước ấm. Buổi sáng và chiều muộn.",
+   "tactics": "Câu lưỡi nhỏ với phao cạnh đám rong và xả ít mồi.",
+   "eating": "Thịt trắng vị dịu, được ưa chuộng.",
+   "care": "Đừng chuyển cá sang vùng nước khác, vì nó lấn át cá bản địa.",
+   "baits": [
+    "Giun",
+    "Bột nhào",
+    "Bánh mì",
+    "Rong tảo"
+   ],
+   "lures": [
+    "Jig tí hon",
+    "Ruồi nymph nhỏ"
+   ],
+   "lookAlikes": {
+    "mozambiqueTilapia": "Cá rô phi đen không có vằn trên đuôi, và cá đực chuyển đen."
+   }
+  },
+  "nilePerch": {
+   "name": "Cá vược sông Nile",
+   "summary": "Gã khổng lồ của hồ Victoria, hồ Albert và sông Nile.",
+   "identify": "Thân nặng màu xanh bạc, mắt sẫm viền vàng, sống đầu lõm và đuôi tròn.",
+   "where": "Mũi đá và vách dốc ở hồ lớn, và vực nước xiết dưới thác.",
+   "when": "Quanh năm; các tháng khô ổn định nhất.",
+   "tactics": "Kéo rê mồi lặn lớn dọc bờ đá, hoặc câu cá rô phi sống ở xoáy nước mạnh dưới thác.",
+   "eating": "Thịt trắng chắc, được xuất khẩu rộng rãi.",
+   "care": "Được du nhập vào hồ Victoria, là loài bản địa của sông Nile. Đỡ cá nặng trong nước.",
+   "baits": [
+    "Cá rô phi sống"
+   ],
+   "lures": [
+    "Mồi cứng lặn sâu cỡ lớn",
+    "Cá mềm shad to"
+   ],
+   "lookAlikes": {
+    "barramundi": "Cá chẽm sống ở châu Á và Úc và có thân thon hơn."
+   }
+  },
+  "africanTigerfish": {
+   "name": "Cá hổ châu Phi",
+   "summary": "Chiến binh có sọc của sông Zambezi và Okavango, với hàm răng khép chặt như bẫy.",
+   "identify": "Thân bạc với sọc đen mảnh, vây đỏ và vàng, răng lớn lộ rõ.",
+   "where": "Sông lớn nước ấm và các hồ như Kariba, gần dòng chảy và vách dốc.",
+   "when": "Tháng Tám đến tháng Mười một, khi nước ấm lên.",
+   "tactics": "Dùng leader dây kẽm và lưỡi sắc, đóng mạnh và chờ cá nhảy. Nhiều con hất được lưỡi ra.",
+   "eating": "Nhiều xương và hiếm khi ăn.",
+   "care": "Yếu khi rời nước: thả nhanh. Dùng kìm dài.",
+   "baits": [
+    "Phi lê cá",
+    "Cá nhỏ sống",
+    "Cá kapenta"
+   ],
+   "lures": [
+    "Spinner",
+    "Muỗng",
+    "Minnow cứng",
+    "Ruồi giả Clouser"
+   ],
+   "lookAlikes": {}
+  },
+  "sharptoothCatfish": {
+   "name": "Cá trê phi",
+   "summary": "Gọi là barbel ở Nam Phi: loài cá trê lì lợm, thở được khí trời, có khắp châu Phi.",
+   "identify": "Thân dài sẫm màu, đầu bẹt cứng xương, bốn đôi râu, vây lưng và vây hậu môn dài, mềm.",
+   "where": "Đập nước, sông chậm, đầm lầy và đồng bằng ngập lũ.",
+   "when": "Những tháng ấm, nhất là sau mưa và ban đêm.",
+   "tactics": "Ném mồi nặng mùi gần đám sậy và để nằm đáy.",
+   "eating": "Được ăn rộng rãi.",
+   "care": "Coi chừng ngạnh ngực sắc. Ở châu Phi, thả về ngay; nơi nó xâm lấn như Ấn Độ và Brazil, làm theo quy định địa phương, có thể cấm thả lại.",
+   "baits": [
+    "Đầu cá",
+    "Gan gà",
+    "Giun",
+    "Cua"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Ruồi giả lớn"
+   ],
+   "lookAlikes": {}
+  },
+  "smallmouthYellowfish": {
+   "name": "Cá yellowfish miệng nhỏ",
+   "summary": "Loài cá sông kinh điển của sông Vaal và Orange, khỏe so với kích cỡ.",
+   "identify": "Thân thon màu vàng ô liu, miệng nhỏ nằm dưới và hai đôi râu.",
+   "where": "Ghềnh xiết và đoạn chảy trên đá.",
+   "when": "Tháng Chín đến tháng Tư.",
+   "tactics": "Thả trôi ruồi nymph với dây ngắn qua ghềnh và nhấc lên mỗi khi dây khựng.",
+   "eating": "Phần lớn được thả.",
+   "care": "Được bảo vệ bằng giới hạn kích thước và số lượng. Nhiều câu lạc bộ yêu cầu thả hết.",
+   "baits": [
+    "Giun",
+    "Ngô",
+    "Cua",
+    "Bột nhào"
+   ],
+   "lures": [
+    "Ruồi nymph có chì",
+    "Spinner nhỏ"
+   ],
+   "lookAlikes": {}
+  },
+  "mozambiqueTilapia": {
+   "name": "Cá rô phi đen",
+   "summary": "Gọi là blue kurper ở Nam Phi, loài rô phi khỏe của sông ấm và đầm phá.",
+   "identify": "Thân cao màu xám ô liu; cá đực mùa sinh sản chuyển đen, họng trắng và viền vây đỏ.",
+   "where": "Ven bờ nhiều rong, sông chậm, đập nước và đầm nước lợ.",
+   "when": "Mùa xuân đến mùa thu.",
+   "tactics": "Câu phao nhẹ gần đám sậy, hoặc dùng spinner nhỏ gần tổ vào mùa xuân.",
+   "eating": "Thịt trắng ngon.",
+   "care": "Ở quê nhà dễ bị tổn thương do lai với rô phi vằn, nhưng là loài gây hại ở Úc, nơi không được thả lại.",
+   "baits": [
+    "Giun",
+    "Ngô",
+    "Bột nhào"
+   ],
+   "lures": [
+    "Spinner nhỏ",
+    "Mồi mềm tí hon",
+    "Ruồi nymph"
+   ],
+   "lookAlikes": {
+    "nileTilapia": "Cá rô phi vằn có các vằn đều trên vây đuôi."
+   }
+  },
+  "peacockBass": {
+   "name": "Cá vược công",
+   "summary": "Tucunaré, thợ săn tầng mặt bùng nổ của Amazon và các kênh ở Florida.",
+   "identify": "Thân vàng lục với ba sọc hoặc đốm sẫm và một đốm mắt có viền ở đuôi.",
+   "where": "Đầm phá, sông chậm, hồ chứa và kênh gần gỗ ngầm.",
+   "when": "Mùa khô, khi nước thấp và trong.",
+   "tactics": "Giật mồi nổi ồn ào ngang qua gỗ ngầm và dùng dây khỏe. Hụt cú đớp thì ném lại.",
+   "eating": "Thịt trắng ngon; thường được thả.",
+   "care": "Để yên cặp cá đang giữ con. Nhiều bang ở Brazil có quy định giới hạn.",
+   "baits": [
+    "Cá sống",
+    "Tôm"
+   ],
+   "lures": [
+    "Mồi chân vịt",
+    "Mồi walker nổi",
+    "Minnow",
+    "Streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenDorado": {
+   "name": "Cá dorado vàng",
+   "summary": "Hổ vàng của sông Paraná và Uruguay, lừng danh với những cú nhảy.",
+   "identify": "Thân vàng rực với đường sẫm mảnh, hàm khỏe và đuôi cam có sọc đen.",
+   "where": "Nước xiết, ghềnh đá và cửa sông trong lưu vực Paraná, Paraguay và Uruguay.",
+   "when": "Tháng Tám đến tháng Mười một, và kéo sang mùa ấm ở nơi còn mở.",
+   "tactics": "Ném ngang dòng xiết gần bờ và đá với leader dây kẽm. Đóng lưỡi thật mạnh.",
+   "eating": "Ngon, nhưng hầu như mọi nơi đều yêu cầu thả.",
+   "care": "Nhiều tỉnh và bang chỉ cho câu rồi thả. Cấm câu trong mùa đẻ.",
+   "baits": [
+    "Lươn sống",
+    "Cá morenita sống",
+    "Cá sábalo sống"
+   ],
+   "lures": [
+    "Minnow cứng",
+    "Muỗng",
+    "Streamer lớn"
+   ],
+   "lookAlikes": {}
+  },
+  "pacu": {
+   "name": "Cá pacu",
+   "summary": "Loài cá ăn quả tròn trịa, mạnh mẽ của sông Paraná và vùng Pantanal.",
+   "identify": "Thân cao, dẹt, màu xám, bụng vàng cam và răng như răng hàm.",
+   "where": "Rừng ngập, bờ sông có cây ăn quả và khúc quanh sâu.",
+   "when": "Mùa nước cao khi quả rụng, khoảng tháng Mười một đến tháng Ba, ngoài mùa cấm.",
+   "tactics": "Thả quả hoặc bột thật khẽ dưới tán cây và để chìm tự nhiên.",
+   "eating": "Cá ăn phổ biến.",
+   "care": "Cấm câu trong mùa sinh sản (piracema). Có kích thước tối thiểu.",
+   "baits": [
+    "Trái cây",
+    "Cua",
+    "Ngô",
+    "Bột nhào"
+   ],
+   "lures": [
+    "Ruồi giả hình quả"
+   ],
+   "lookAlikes": {
+    "tambaqui": "Cá tambaqui sống ở Amazon và Orinoco và phần dưới sẫm hơn."
+   }
+  },
+  "redBelliedPiranha": {
+   "name": "Cá piranha bụng đỏ",
+   "summary": "Loài piranha lừng danh của Amazon và Pantanal: nhỏ, táo tợn và dễ câu.",
+   "identify": "Thân cao màu xám bạc, họng và bụng đỏ, hàm dưới khỏe đầy răng.",
+   "where": "Sông chậm, đầm phá và đồng bằng ngập lũ.",
+   "when": "Mùa khô, khi cá dồn lại trong các vũng đang cạn.",
+   "tactics": "Dùng leader dây kẽm ngắn và giật ngay cú rỉa đầu tiên.",
+   "eating": "Dùng nấu canh.",
+   "care": "Răng cắn rất sâu. Giữ phía sau đầu và gỡ lưỡi bằng kìm.",
+   "baits": [
+    "Thịt sống",
+    "Dải cá"
+   ],
+   "lures": [
+    "Muỗng kim loại nhỏ"
+   ],
+   "lookAlikes": {
+    "pacu": "Cá pacu có răng nghiền phẳng và lớn hơn rất nhiều."
+   }
+  },
+  "spottedSorubim": {
+   "name": "Cá nheo sorubim đốm",
+   "summary": "Pintado hay surubí, loài cá da trơn đốm lớn của sông Paraná và São Francisco.",
+   "identify": "Thân dài màu xám với đốm đen tròn, đầu dài bẹt và sáu râu.",
+   "where": "Lạch sâu, khúc quanh sông và hố sâu.",
+   "when": "Những tháng ấm ngoài mùa cấm. Ban đêm là tốt nhất.",
+   "tactics": "Câu mồi sống lớn ở đáy lạch sâu và để cá tha mồi đi một đoạn rồi mới giật.",
+   "eating": "Thịt rất ngon, gần như không xương.",
+   "care": "Nguồn cá đang giảm. Tôn trọng mùa cấm và giới hạn kích thước, và thả cá lớn.",
+   "baits": [
+    "Lươn sống",
+    "Cá sống",
+    "Dải cá"
+   ],
+   "lures": [
+    "Mồi cứng lặn sâu cỡ lớn"
+   ],
+   "lookAlikes": {}
+  },
+  "tambaqui": {
+   "name": "Cá tambaqui",
+   "summary": "Loài cá có vảy ăn quả lớn nhất Amazon.",
+   "identify": "Thân cao, phía trên xanh ô liu sẫm, phía dưới đen, răng khỏe cắn vỡ hạt cứng.",
+   "where": "Rừng ngập và hồ ở Amazon và Orinoco.",
+   "when": "Mùa nước cao khi quả và hạt rụng.",
+   "tactics": "Vỗ nhẹ mặt nước bằng đầu cần như quả rụng, rồi thả cho mồi rơi xuống.",
+   "eating": "Một trong những loài cá ăn được yêu thích nhất Amazon.",
+   "care": "Brazil có mùa cấm và kích thước tối thiểu.",
+   "baits": [
+    "Trái cây",
+    "Hạt",
+    "Bột nhào",
+    "Ngô"
+   ],
+   "lures": [
+    "Ruồi giả hình quả"
+   ],
+   "lookAlikes": {
+    "pacu": "Cá pacu có bụng vàng cam và sống xa hơn về phía nam."
+   }
+  },
+  "trahira": {
+   "name": "Cá trahira",
+   "summary": "Traíra hay tararira, loài cá phục kích dữ tợn ở ao và vùng nước chậm khắp Nam Mỹ.",
+   "identify": "Thân tròn nâu lốm đốm, đầu to nhiều răng và không có vây mỡ nhỏ.",
+   "where": "Ao nhiều rong, đầm phá và suối chảy chậm.",
+   "when": "Những tháng ấm; ngày nóng và lặng gió.",
+   "tactics": "Kéo ếch chống vướng chậm trên thực vật và dùng leader dây kẽm.",
+   "eating": "Ngon nhưng nhiều xương dăm.",
+   "care": "Lên bờ vẫn cắn. Giữ ngón tay tránh xa và dùng kìm.",
+   "baits": [
+    "Dải cá",
+    "Cá nhỏ sống",
+    "Ếch"
+   ],
+   "lures": [
+    "Ếch chống vướng",
+    "Mồi cứng nổi",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pejerrey": {
+   "name": "Cá pejerrey",
+   "summary": "Loài cá suốt của các đầm ở Argentina, lý do người ta câu phao suốt cả mùa đông.",
+   "identify": "Thân thon sáng màu với dải bạc rõ và miệng nhỏ nhọn.",
+   "where": "Đầm vùng Pampas, hồ chứa và sông Plate.",
+   "when": "Những tháng mát, khoảng tháng Năm đến tháng Chín.",
+   "tactics": "Câu ba phao nhỏ nối hàng với mồi ở các độ sâu khác nhau và để trôi theo gió.",
+   "eating": "Thịt trắng mềm, món được dân địa phương yêu thích.",
+   "care": "Tỉnh Buenos Aires có giới hạn số cá và mùa cấm.",
+   "baits": [
+    "Cá nhỏ sống",
+    "Giun",
+    "Dải cá"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "arapaima": {
+   "name": "Cá hải tượng long",
+   "summary": "Pirarucu, một trong những loài cá nước ngọt lớn nhất thế giới, ngoi lên để thở khí trời.",
+   "identify": "Thân rất dài với vảy khổng lồ, phía trước xám xanh, về đuôi đỏ, đầu bẹt cứng xương.",
+   "where": "Hồ và nhánh nước chậm của sông Amazon và Essequibo; được thả nuôi trong hồ ở Thái Lan.",
+   "when": "Mùa khô, khi các hồ bị tách khỏi sông.",
+   "tactics": "Chờ cá trồi lộn trên mặt, ném đón đầu và đóng mạnh nhiều lần.",
+   "eating": "Thức ăn truyền thống; chỉ dùng cá từ nghề cá được quản lý.",
+   "care": "Được bảo vệ ở phần lớn vùng phân bố. Chỉ câu cùng hướng dẫn viên có giấy phép, và giữ cá dưới nước để nó thở được.",
+   "baits": [
+    "Cá sống",
+    "Cá chết"
+   ],
+   "lures": [
+    "Streamer lớn",
+    "Mồi mềm"
+   ],
+   "lookAlikes": {}
   }
  }
 }

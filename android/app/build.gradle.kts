@@ -12,8 +12,8 @@ android {
         applicationId = "com.dautovri.bitecurve"
         minSdk = 29
         targetSdk = 36
-        versionCode = 8
-        versionName = "1.5.2"
+        versionCode = 9
+        versionName = "1.6.0"
         // The same deployed worker the iOS app uses (backend/).
         // Closed-test builds (BITECURVE_TESTER_PRO=1) unlock Pro for everyone, so testers and Play reviewers see all content.
         buildConfigField("boolean", "TESTER_PRO", (System.getenv("BITECURVE_TESTER_PRO") == "1").toString())
@@ -52,6 +52,8 @@ android {
         buildConfig = true
     }
     androidResources {
+        // The water tiles are read in place, from the installed file.
+        noCompress += "pack"
         localeFilters += listOf(
             "en", "ar", "bn", "ca", "cs", "da", "de", "el", "es", "b+es+419", "fi", "fr", "fr-rCA", "gu", "he", "hi", "hr", "hu", "id", "it",
             "ja", "kn", "ko", "ml", "mr", "ms", "nb", "nl", "or", "pa", "pl", "pt-rBR", "pt-rPT", "ro", "ru", "sk", "sl", "sv", "ta",

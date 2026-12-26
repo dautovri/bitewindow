@@ -387,7 +387,7 @@
    "identify": "Pitkä vartalo, kuparista pronssiin selkä, joka haalistuu valkoiseksi vatsaksi. Yksi tai useampi musta laikku pyrstön tyven lähellä. Alaspäin kääntynyt suu ilman viiksisäikeitä. Suoraksi leikattu pyrstö.",
    "where": "Matalat tasanteet, suoreunat, osteripenkat, purojen suut, laiturit ja murtoaallot. Pienemmät kalat suistoissa ja soissa, usein pyrstö vedenpinnan yläpuolella matalassa vedessä. Isot kutukalat pysyttelevät murtoaalloissa ja salmien lähellä.",
    "when": "Läsnä ympäri vuoden suuressa osassa levinneisyysaluetta. Isot kalat kutevat loppukesästä syksyyn salmien ja väylien lähellä. Paras liikkuvalla vuorovedellä; nousuvesi ajaa kalat tasanteille. Syö päivin ja öin.",
-   "tactics": "Heitä kultalusikka tai pehmytviehe syövän kalan eteen tasanteilla näköhavaintokalastuksessa. Murtoaalloissa ja väylissä kalasta pilkottua muikkua tai rapua pohjalla circle hookilla.",
+   "tactics": "Heitä kultalusikka tai pehmytviehe syövän kalan eteen tasanteilla näköhavaintokalastuksessa. Murtoaalloissa ja väylissä kalasta pilkottua kelttiä tai rapua pohjalla circle hookilla.",
    "eating": "Keskikokoinen kala on erittäin hyvää; isot bull redit ovat karkeita ja yleensä vapautetaan.",
    "care": "Slot-rajat ja saaliskiintiöt ovat yleisiä; isot kutukalat on yleensä vapautettava. Käytä circle hookeja syötin kanssa.",
    "baits": [
@@ -1213,7 +1213,7 @@
    "eating": "Erinomaista valkoista lihaa. Pidä vain laillisen mittaiset kalat ja vapauta isot kutunaaraat.",
    "care": "Kutuajan ympärillä rauhoitusajat koskevat osia Pohjois-Australiasta, lisäksi alamitat ja saaliskiintiöt. Kidussuojukset ovat teräviä, joten käsittele varoen.",
    "baits": [
-    "Elävä muikku",
+    "Elävä keltti",
     "Elävät katkaravut",
     "Cherabin",
     "Kalasuikale"
@@ -1790,6 +1790,1878 @@
     "Popper",
     "Iso pehmytviehe",
     "Slow-pitch-jigi"
+   ],
+   "lookAlikes": {}
+  },
+  "japaneseSeabass": {
+   "name": "Japaninmeribassi",
+   "summary": "Suzuki, Japanin ja Korean rannikoiden suosituin vieheellä kalastettava kala. Saalistaa avoimelta rantatyrskyltä pitkälle ylös kaupunkien jokiin.",
+   "identify": "Pitkä hopeinen vartalo, harmaanvihreä selkä, suuri suu ja haarautunut pyrstö. Nuorilla kaloilla on usein pieniä mustia pilkkuja selässä ja selkäevässä.",
+   "where": "Satamat, jokisuut, tyrskyrannat ja vuorovesijoet, öisin usein siltojen valojen luona.",
+   "when": "Parhaimmillaan keväällä ja syksyllä. Syö veden liikkuessa, yöllä ja hämärässä.",
+   "tactics": "Heitä virran saumojen ja valorajojen yli ja anna vieheen uida kaaressa. Pidä siima kireänä, sillä kala ravistaa päätään pinnassa.",
+   "eating": "Kiinteä valkoinen liha, puhtaasta vedestä hyvä sashimina.",
+   "care": "Suuret kalat yleensä vapautetaan. Vältä syömästä saastuneiden satamien kaloja.",
+   "baits": [
+    "Elävä katkarapu",
+    "Hiekkamato",
+    "Pieni elävä kala"
+   ],
+   "lures": [
+    "Minnow-vaappu",
+    "Lipless-vaappu",
+    "Pehmeä shad-jigi",
+    "Pintakynäviehe"
+   ],
+   "lookAlikes": {
+    "europeanSeaBass": "Meribassi on Atlantin ja Välimeren kala, eikä aikuisella ole tummia pilkkuja."
+   }
+  },
+  "redSeabream": {
+   "name": "Ruusupargo",
+   "summary": "Madai, Japanin juhlakala ja venekalastajien tärkeä saalis koko Itä-Aasiassa.",
+   "identify": "Vaaleanpunainen tai punainen vartalo, pieniä kirkkaansinisiä pilkkuja, jyrkkä otsa ja pyrstössä tumma takareuna.",
+   "where": "Riutat sekä soran ja hiekan rajat, enimmäkseen 20–100 m:ssä. Nousee keväällä matalampaan.",
+   "when": "Huippu on keväällä ennen kutua. Syksy tuo paljon pienempiä kaloja.",
+   "tactics": "Laske liukuva kumihelmainen jigi pohjaan ja kelaa hitaasti ja tasaisesti. Älä vastaiskua ensimmäisiin nykäisyihin, vaan kelaa, kunnes vapa taipuu.",
+   "eating": "Aasian arvostetuimpia ruokakaloja raakana, grillattuna tai höyrytettynä.",
+   "care": "Nosta kalat syvältä hitaasti ja noudata paikallisia alamittoja.",
+   "baits": [
+    "Katkarapu",
+    "Krilli",
+    "Mustekalasuikale"
+   ],
+   "lures": [
+    "Tai-kumijigi",
+    "Hidas metallijigi",
+    "Pehmeä toukkajigi"
+   ],
+   "lookAlikes": {
+    "australasianSnapper": "Snapper näyttää lähes samalta, mutta elää Australian ja Uuden-Seelannin vesillä."
+   }
+  },
+  "blackSeabream": {
+   "name": "Mustapargo",
+   "summary": "Kurodai eli chinu, satamien ja jokisuistojen arka pargo Japanista Taiwaniin.",
+   "identify": "Korkea, tumma hopeanharmaa vartalo, himmeät raidat, vahvat piikit ja suu täynnä murskaavia hampaita.",
+   "where": "Satamamuurit, osterisärkät, aallonmurtajat ja murtovetiset jokisuut.",
+   "when": "Kevään kutunousu ja alkukesä ovat parhaat. Aktiivinen sameassa vedessä ja hämärässä.",
+   "tactics": "Laske rapu lähes ilman painoa muurin viereen ja tarkkaile siimaa. Matalikoilla vedä pientä viehettä hitaasti pohjaa pitkin.",
+   "eating": "Hyvä valkoinen liha, parhaimmillaan kylminä kuukausina.",
+   "care": "Monet vapautetaan. Varo teräviä selkäpiikkejä.",
+   "baits": [
+    "Rapu",
+    "Katkarapu",
+    "Sinisimpukka",
+    "Hiekkamato"
+   ],
+   "lures": [
+    "Pieni crankbait",
+    "Pohjalla ryömivä viehe",
+    "Pintapopper"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Yellowfin breamilla on keltaiset alaevät, ja sitä elää vain Itä-Australiassa."
+   }
+  },
+  "largeheadHairtail": {
+   "name": "Huotrakala",
+   "summary": "Hopeinen nauhamainen kala, jolla on hurjat hampaat; sitä saadaan öisin runsaasti laitureilta ja veneistä.",
+   "identify": "Hyvin pitkä, litteä, peilinhopea vartalo ilman suomuja, suippo evätön pyrstö ja pitkät torahampaat.",
+   "where": "Rannikkovedet ja syvät lahdet. Nousee yöllä kohti pintaa.",
+   "when": "Loppukesästä alkutalveen. Yö ja aamunkoitto ovat parhaat.",
+   "tactics": "Käytä lyhyttä teräsperuketta. Nosta syöttiä hitaasti ja pysäytä: huotrakala seuraa usein ylöspäin ja roikkuu pystyssä syötin alla.",
+   "eating": "Hienostunut valkoinen liha, grillattuna tai paistettuna.",
+   "care": "Hampaat viiltävät pahasti. Ota kalasta kiinni pään takaa liinalla tai kalapihdeillä.",
+   "baits": [
+    "Kalasuikale",
+    "Sardiini",
+    "Pieni kokonainen kala"
+   ],
+   "lures": [
+    "Metallijigi",
+    "Hohtava pehmytviehe",
+    "Tenya-jigipää"
+   ],
+   "lookAlikes": {}
+  },
+  "japaneseHorseMackerel": {
+   "name": "Japaninpiikkimakrilli",
+   "summary": "Aji, japanilaisten laitureiden ja kevyiden välineiden kalastajien arkikala.",
+   "identify": "Solakka hopeanvihreä vartalo kellertävin sävyin ja kylkeä pitkin rivi kovia, teräviä suomuja.",
+   "where": "Satamat, laiturit ja lahdet parvina. Kerääntyy öisin valojen alle.",
+   "when": "Alkukesästä syksyyn. Parvet tulevat illan hämärässä ja aamunkoitteessa.",
+   "tactics": "Kalasta pienten höyhenkoukkujen sarjalla mäskin vierestä tai anna yhden gramman jigipään vajota hitaasti valon alla.",
+   "eating": "Erinomainen raakana, paistettuna tai kuivattuna.",
+   "care": "Suu repeää helposti, joten nosta varovasti ja käytä haavia.",
+   "baits": [
+    "Krilli",
+    "Pieni katkarapu",
+    "Kalasuikale"
+   ],
+   "lures": [
+    "Pikkuruinen jigipää matojigillä",
+    "Sabiki-siima",
+    "Mikrojigi"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Piikkimakrilli on Euroopan ja Länsi-Afrikan kala."
+   }
+  },
+  "japaneseAmberjack": {
+   "name": "Japaninseriola",
+   "summary": "Buri, rajusti vetävä talven suosikki Japanissa ja Koreassa.",
+   "identify": "Torpedon muotoinen vartalo, sinivihreä selkä, hopeinen vatsa ja keltainen raita kuonosta pyrstöön.",
+   "where": "Virran huuhtomat riutat, niemet ja ulkomatalikot.",
+   "when": "Syksyllä ja talvella suuria rasvaisia kaloja; kesällä nuoria kaloja lähellä rantaa.",
+   "tactics": "Uita metallijigiä nopeasti pohjasta ylös. Käännä kala pois riutalta ajoissa.",
+   "eating": "Täyteläinen, rasvainen liha, parhaimmillaan talvella.",
+   "care": "Tapa ja verestä ruokakalat heti; vapauta muut nopeasti.",
+   "baits": [
+    "Elävä piikkimakrilli",
+    "Sardiini",
+    "Mustekala"
+   ],
+   "lures": [
+    "Metallijigi",
+    "Sukeltava kynäviehe",
+    "Popper"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Yellowtail kingfishin rintaevä on selvästi vatsaevää lyhyempi, ja yläleuan kulma on pyöristynyt, ei kulmikas.",
+    "greaterAmberjack": "Isopiikkimakrilli on korkeampi, ja sillä on tumma juova silmän yli."
+   }
+  },
+  "japaneseSpanishMackerel": {
+   "name": "Japaninkuningasmakrilli",
+   "summary": "Sawara, nopea rannikon peto Japanissa, Koreassa ja Keltaisellamerellä.",
+   "identify": "Pitkä, solakka hopeinen vartalo, useita rivejä pieniä tummia täpliä ja partaterävät hampaat.",
+   "where": "Lahdet ja avoin rannikko anjovisparvien lähellä.",
+   "when": "Keväällä ja syksyllä. Katso aamulla pinnasta hyppiviä pikkukaloja.",
+   "tactics": "Heitä tiivis jigi syövien kalojen taakse ja kelaa nopeasti juuri pinnan alla. Lyhyt teräsperuke säästää vieheitä.",
+   "eating": "Pehmeä, mieto liha, parhaimmillaan grillattuna tai kevyesti ruskistettuna.",
+   "care": "Varo hampaita irrottaessasi koukkua. Liha ruhjoutuu helposti, joten jäähdytä heti.",
+   "baits": [
+    "Elävä sardiini",
+    "Kalasuikale"
+   ],
+   "lures": [
+    "Metallijigi",
+    "Bladebait",
+    "Nopea minnow-vaappu"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Seepramakrillilla on täplien sijaan ohuita aaltoilevia raitoja."
+   }
+  },
+  "oliveFlounder": {
+   "name": "Japaninkampela",
+   "summary": "Hirame, Itä-Aasian hiekkarannikoiden arvostettu kampela.",
+   "identify": "Vasensilmäinen kampelakala, oliivinruskea, vaaleita ja tummia täpliä, suuri suu ja selvät hampaat.",
+   "where": "Hiekkarannat, jokisuut ja uomat noin 100 m:iin asti.",
+   "when": "Syksystä kevääseen. Aamun ensivalo hiekkarannalla on paras.",
+   "tactics": "Haravoi kuoppien reunoja hitailla heitoilla läheltä pohjaa. Elävällä syötillä odota ensimmäisen tärpin jälkeen ennen nostoa.",
+   "eating": "Parhaita sashimikaloja.",
+   "care": "Vapauta pienet kampelat; monilla alueilla on alamitta.",
+   "baits": [
+    "Elävä sardiini",
+    "Elävä piikkimakrilli",
+    "Hiekkamato"
+   ],
+   "lures": [
+    "Minnow-vaappu",
+    "Pehmeä shad jigipäässä",
+    "Metallijigi"
+   ],
+   "lookAlikes": {}
+  },
+  "orangeSpottedGrouper": {
+   "name": "Oranssitäplämeriahven",
+   "summary": "Lämpimien jokisuistojen ja riuttojen vahva väijyjä Persianlahdelta Taiwaniin.",
+   "identify": "Tukeva kellanruskea vartalo täynnä pieniä oranssinruskeita täpliä, viisi himmeää vinoa tummaa juovaa ja pyöreä pyrstö.",
+   "where": "Mangrove-uomat, kivikkoriutat, hylyt ja satamamuurit.",
+   "when": "Ympäri vuoden lämpimässä vedessä, parhaiten veden liikkuessa.",
+   "tactics": "Käytä järeitä välineitä ja pidä kala irti pohjasta ensimmäisinä sekunteina, ennen kuin se ehtii koloonsa.",
+   "eating": "Kiinteä valkoinen liha, hyvin arvostettu.",
+   "care": "Kannat ovat paineen alla. Vapauta kutukalat ja poista syvältä nostetuilta kaloilta ylipaine tai laske ne painon avulla.",
+   "baits": [
+    "Elävä iso katkarapu",
+    "Elävä keltti",
+    "Mustekala"
+   ],
+   "lures": [
+    "Pehmeä shad-jigi",
+    "Syvälle sukeltava minnow",
+    "Hidas jigi"
+   ],
+   "lookAlikes": {}
+  },
+  "mangroveJack": {
+   "name": "Mangrovenapsija",
+   "summary": "Tunnettu trooppisten purojen kokoonsa nähden rajuimmasta tärpistä.",
+   "identify": "Punapronssinen tai tiilenpunainen vartalo, pitkät kulmahampaat ja hieman suorareunainen pyrstö. Nuorilla on vaaleita juovia.",
+   "where": "Uppopuut, mangrovejuuret ja kivisärkät puroissa; aikuiset siirtyvät ulkoriutoille.",
+   "when": "Lämpimät kuukaudet; aamunkoitto, hämärä ja laskuvesi ovat parhaat.",
+   "tactics": "Heitä aivan puiden viereen ja lukitse jarru. Kaksi ensimmäistä metriä ratkaisevat taistelun.",
+   "eating": "Erittäin hyvä ruokakala. Varmista riutoilla, ettei se ole Lutjanus bohar, samannäköinen kala, jossa on suuri ciguatera-riski.",
+   "care": "Hidaskasvuinen: noudata saalisrajoja ja vapauta suuret riuttakalat nopeasti.",
+   "baits": [
+    "Elävä iso katkarapu",
+    "Elävä keltti",
+    "Kalasuikale"
+   ],
+   "lures": [
+    "Matalauintinen minnow",
+    "Pehmeä katkarapuviehe",
+    "Pintapopper"
+   ],
+   "lookAlikes": {
+    "redSnapper": "Läntisen Atlantin punanapsija on vaaleanpunaisempi ja elää syvillä riutoilla, ei puroissa."
+   }
+  },
+  "narrowBarredMackerel": {
+   "name": "Seepramakrilli",
+   "summary": "Intian valtameren ja läntisen Tyynenmeren rannikoiden suuri pikajuoksija, jota kutsutaan nimillä kanad, tenggiri tai espanjanmakrilli.",
+   "identify": "Pitkä, teräksensininen ja hopeinen vartalo, paljon ohuita aaltoilevia raitoja ja veitsimäiset hampaat.",
+   "where": "Riuttojen reunat, niemet ja virtarajat lähellä pintaa.",
+   "when": "Seuraa syöttikalaa rannikkoa pitkin; kausi vaihtelee paikasta toiseen, usein viileinä kuukausina.",
+   "tactics": "Uistele vauhdikkaasti penkkojen reunoja tai ajelehdita elävää syöttiä teräsperukkeella. Anna ensimmäisen syöksyn mennä löysää jarrua vastaan.",
+   "eating": "Erinomaisia pihvejä. Joillakin riutta-alueilla suurissa kaloissa voi olla ciguatera-myrkkyä.",
+   "care": "Kalastetaan voimakkaasti monissa maissa. Pidä vain tarvitsemasi.",
+   "baits": [
+    "Elävä makrilli",
+    "Kokonainen nokkakala",
+    "Mustekala"
+   ],
+   "lures": [
+    "Nopea uisteluvaappu",
+    "Metallijigi",
+    "Lusikka"
+   ],
+   "lookAlikes": {
+    "wahoo": "Wahoolla on pidempi kuono, kirkkaammat raidat ja pitkä, matala selkäevä.",
+    "kingMackerel": "Kuningasmakrilli elää läntisellä Atlantilla, eikä aikuisella ole raitoja."
+   }
+  },
+  "cobia": {
+   "name": "Cobia",
+   "summary": "Utelias, voimakas kala, joka seuraa rauskuja, kilpikonnia ja poijuja ja ui usein aivan veneen viereen.",
+   "identify": "Pitkä tummanruskea vartalo, vaaleampi juova, litteä pää ja selässä rivi lyhyitä erillisiä piikkejä.",
+   "where": "Poijut, hylyt, laiturit ja suurten rauskujen ympäristö lämpimissä rannikkovesissä.",
+   "when": "Keväällä ja kesällä useimmilla rannikoilla.",
+   "tactics": "Etsi kalaa pinnasta ja heitä sen eteen. Raivaa kansi ennen nostoa, sillä se taistelee veneessä rajusti.",
+   "eating": "Kiinteä, mieto valkoinen liha.",
+   "care": "Käytä isoa haavia tai vapauta veneen vierellä; väsyttämätön cobia on kannella vaarallinen.",
+   "baits": [
+    "Elävä ankerias",
+    "Elävä rapu",
+    "Mustekala",
+    "Pieni kala"
+   ],
+   "lures": [
+    "Bucktail-jigi",
+    "Iso pehmytviehe"
+   ],
+   "lookAlikes": {}
+  },
+  "giantTrevally": {
+   "name": "Jättipiikkimakrilli",
+   "summary": "GT, trooppisten riutanreunojen vahvin kala ja popperkalastajien unelma.",
+   "identify": "Korkea hopeinen tai tummanharmaa vartalo, jyrkkä pää, suuri silmä ja kovat suomut ennen pyrstöä.",
+   "where": "Riutta-aukot, kanavien suut, matalikot ja laguunit, joissa on voimakas virta.",
+   "when": "Lämpimät kuukaudet, virtaavalla vuorovedellä aamunkoitteessa ja hämärässä.",
+   "tactics": "Heitä virran yli riutan reunalle ja uita viehettä rajusti. Väsytä lukitulla jarrulla ja pidä kala poissa koralleista.",
+   "eating": "Syötävä, mutta suurissa kaloissa voi olla ciguatera-myrkkyä.",
+   "care": "Vapautetaan lähes aina. Käytä väkäsettömiä yksihaarakoukkuja ja tue vartaloa.",
+   "baits": [
+    "Elävä kala",
+    "Tuore kalan pää"
+   ],
+   "lures": [
+    "Iso popper",
+    "Stickbait",
+    "Metallijigi",
+    "Syöttikalaperho"
+   ],
+   "lookAlikes": {
+    "crevalleJack": "Hevospiikkimakrillilla on tumma täplä rintaevässä, ja se elää Atlantissa."
+   }
+  },
+  "talangQueenfish": {
+   "name": "Talang-kuningatarkala",
+   "summary": "Hyppivä hopeinen trooppinen kala, joka iskee pintavieheisiin matalissa lahdissa.",
+   "identify": "Litteä, pitkä hopeinen vartalo, kyljen yläosassa viidestä kahdeksaan tummaa laikkua ja suuri suu.",
+   "where": "Lahdet, jokisuut, satamalaiturit ja rannat.",
+   "when": "Lämpimät kuukaudet, parhaiten nousuveden ensimmäisinä tunteina.",
+   "tactics": "Heitä pintajahtien sekaan ja kelaa nopeasti tauottaen. Pidä siima kireänä, kun kala hyppää.",
+   "eating": "Kohtalainen ruokakala verestettynä ja tuoreena.",
+   "care": "Evien piikit voivat pistää. Käsittele varoen.",
+   "baits": [
+    "Elävä sardiini",
+    "Kalasuikale"
+   ],
+   "lures": [
+    "Popper",
+    "Kapea metallilusikka",
+    "Pintakynäviehe"
+   ],
+   "lookAlikes": {}
+  },
+  "sailfish": {
+   "name": "Purjekala",
+   "summary": "Meren nopeimpia kaloja ja kevyen avomerikalastuksen klassikko.",
+   "identify": "Valtava sininen purjemainen selkäevä, pitkä kärsä ja solakka tummansininen vartalo, jossa on vaaleita juovia.",
+   "where": "Avoin lämmin vesi, virtarajat ja syvänteiden reunat, tropiikissa usein lähellä rannikkoa.",
+   "when": "Kun lämpimät virtaukset painavat syöttikalan mannerjalustan reunalle; kausi riippuu rannikosta.",
+   "tactics": "Uistele tai lennätä leijalla elävää syöttiä ja käytä ympyräkoukkuja. Anna kalan kääntyä ennen kiristämistä.",
+   "eating": "Syödään harvoin, yleensä vapautetaan.",
+   "care": "Pidä kala vedessä kuvan ajan ja elvytä se liikkuvan veneen vierellä.",
+   "baits": [
+    "Elävä pieni piikkimakrilli",
+    "Takiloitu ballyhoo",
+    "Elävä sardiini"
+   ],
+   "lures": [
+    "Uisteltava hapsuviehe",
+    "Teaser ja perho"
+   ],
+   "lookAlikes": {}
+  },
+  "wahoo": {
+   "name": "Wahoo",
+   "summary": "Avomeren yksinäinen raidallinen pikajuoksija, tunnettu hurjista ensisyöksyistään.",
+   "identify": "Hyvin pitkä sinihopeinen vartalo, kirkkaat pystyraidat, nokkamainen kuono ja tiheät hampaat.",
+   "where": "Syvänteiden reunat, merenalaiset vuoret ja kelluvat esineet sinisessä vedessä.",
+   "when": "Lämpimät virtaukset; monilla saarilla parhaat kalat saadaan viileinä kuukausina.",
+   "tactics": "Uistele nopeasti reunaa pitkin teräsperukkeella. Älä hidasta venettä ensimmäisen tärpin jälkeen, sillä muut seuraavat usein.",
+   "eating": "Erinomainen valkoinen, kiinteä liha.",
+   "care": "Hampaat viiltävät luuhun asti. Pidä kala kaukana jaloista ja käsistä.",
+   "baits": [
+    "Takiloitu ballyhoo",
+    "Elävä pieni piikkimakrilli"
+   ],
+   "lures": [
+    "Nopea jet-uistin",
+    "Syvälle sukeltava minnow",
+    "Metallijigi"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Seepramakrillilla on lyhyempi kuono ja ohuemmat, himmeämmät raidat."
+   }
+  },
+  "skipjackTuna": {
+   "name": "Boniitti",
+   "summary": "Pieni väsymätön tonnikala, joka syö suurissa parvissa lintujen alla.",
+   "identify": "Tummansininen selkä, hopeinen vatsa, jossa neljästä kuuteen pitkää tummaa juovaa, eikä suomuja suurimmassa osassa vartaloa.",
+   "where": "Avomeri ja ulkomatalikot, joskus syvien rannikoiden lähellä.",
+   "when": "Lauhkeissa merissä lämpiminä kuukausina, tropiikissa ympäri vuoden.",
+   "tactics": "Etsi lintuja, pysähdy ennen parvea ja heitä pieniä metallivieheitä sen reunan läpi.",
+   "eating": "Tumma, voimakas liha; syödään pintapaistettuna, kuivattuna tai säilykkeenä.",
+   "care": "Verestä ja jäitä heti: lämmennyt tonnikala voi aiheuttaa myrkytyksen.",
+   "baits": [
+    "Elävä anjovis",
+    "Kalasuikale"
+   ],
+   "lures": [
+    "Pieni metallijigi",
+    "Höyhenviehe",
+    "Uistelulusikka"
+   ],
+   "lookAlikes": {
+    "yellowfinTuna": "Keltaevätonnikalalla on keltaiset evät eikä raitoja vatsassa.",
+    "atlanticBonito": "Sardalla on vinot raidat selässä, ei vatsassa."
+   }
+  },
+  "greaterAmberjack": {
+   "name": "Isopiikkimakrilli",
+   "summary": "Lämpimien merien hylkyjen ja riuttojen raskassarjalainen, jota kunnioitetaan ensisukelluksestaan.",
+   "identify": "Pronssinen tai hopeansininen vartalo, meripihkanvärinen juova ja tumma vyö silmän läpi selkään.",
+   "where": "Hylyt, merenalaiset vuoret ja jyrkät riutat, enimmäkseen 20–100 m:ssä.",
+   "when": "Välimerellä loppukeväästä syksyyn, tropiikissa pidempään.",
+   "tactics": "Laske elävä syötti tai jigi hylyn yläosaan ja pysäytä ensimmäinen syöksy järeillä välineillä.",
+   "eating": "Erittäin hyvä kiinteä liha. Joillakin trooppisilla alueilla suurissa kaloissa voi olla ciguatera-myrkkyä.",
+   "care": "Alamitat ovat yleisiä. Vapauta syvän kalat laskupainon avulla.",
+   "baits": [
+    "Elävä mustekala",
+    "Elävä makrilli",
+    "Elävä nokkakala"
+   ],
+   "lures": [
+    "Metallijigi",
+    "Iso stickbait",
+    "Uisteluvaappu"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Yellowtail kingfish on solakampi, ja sillä on selvä keltainen juova ja keltainen pyrstö."
+   }
+  },
+  "bonefish": {
+   "name": "Bonefish",
+   "summary": "Trooppisten matalikoiden harmaa haamu, kuuluisa ensisyöksystään perhovavassa.",
+   "identify": "Solakka, peilinhopea vartalo, suippo kuono pienen suun yllä ja syvään haarautunut pyrstö.",
+   "where": "Matalat hiekka- ja ruohomatalikot uomien vieressä.",
+   "when": "Tropiikissa ympäri vuoden. Nouseva vesi lämpimillä matalikoilla on paras.",
+   "tactics": "Kahlaa hiljaa, etsi pyrstöjä tai varjoja, heitä eteen ja anna syötin vajota ennen lyhyttä vetoa.",
+   "eating": "Täynnä ruotoja ja harvoin syöty.",
+   "care": "Vapauta heti märin käsin, kaukana haista. Monilla alueilla vain pyydystä ja vapauta.",
+   "baits": [
+    "Elävä katkarapu",
+    "Pieni rapu"
+   ],
+   "lures": [
+    "Pieni bonefish-perho",
+    "Kevyt skimmer-jigi"
+   ],
+   "lookAlikes": {}
+  },
+  "permit": {
+   "name": "Permit",
+   "summary": "Karibian matalikoiden vaikein saalis: suuret silmät, tarkat aistit ja valtava voima.",
+   "identify": "Korkea, litteä hopeinen vartalo, tylppä pää, musta sirppipyrstö ja usein oranssi laikku vatsassa.",
+   "where": "Matalikot, uomien reunat ja hylyt.",
+   "when": "Keväästä syksyyn, veden liikkuessa lämpimillä matalikoilla.",
+   "tactics": "Heitä rapu syövän kalan eteen, anna vajota ja odota. Liikuta vain vähän.",
+   "eating": "Hyvä liha, mutta useimmat vapautetaan.",
+   "care": "Käsittele vähän ja vapauta voimissaan. Floridassa ja Belizessä on rajoituksia.",
+   "baits": [
+    "Elävä rapu",
+    "Katkarapu"
+   ],
+   "lures": [
+    "Rapuperho",
+    "Pieni bucktail-jigi"
+   ],
+   "lookAlikes": {}
+  },
+  "greatBarracuda": {
+   "name": "Isobarrakuda",
+   "summary": "Pitkä, hampaikas väijyjä, joka leijuu liikkumatta riuttojen yllä ja iskee kaikkeen välkkyvään.",
+   "identify": "Pitkä hopeinen vartalo, suippo pää ja ulkoneva alaleuka, suuret torahampaat ja tummia laikkuja kyljen alaosassa.",
+   "where": "Riutat, matalikot, hylyt ja satamat lämpimissä merissä.",
+   "when": "Tropiikissa ympäri vuoden.",
+   "tactics": "Kelaa viehettä niin nopeasti kuin pystyt äläkä anna sen pysähtyä. Käytä teräsperuketta.",
+   "eating": "Suurissa kaloissa on usein ciguatera-myrkkyä: älä syö niitä.",
+   "care": "Käytä pitkiä pihtejä. Vapauta suuret kalat vedessä.",
+   "baits": [
+    "Elävä nokkakala",
+    "Kalasuikale"
+   ],
+   "lures": [
+    "Putkiviehe",
+    "Nopea metallilusikka",
+    "Pintavaappu"
+   ],
+   "lookAlikes": {}
+  },
+  "roosterfish": {
+   "name": "Kukkoahven",
+   "summary": "Tyynenmeren rantojen kampaeväinen tähti Baja Californiasta Ecuadoriin.",
+   "identify": "Hopeinen vartalo, kaksi tummaa kaartuvaa raitaa ja selässä seitsemän pitkää kampamaista piikkiä.",
+   "where": "Tyrskyrannat, hiekkalahdet ja kivikkoniemet lähellä rantaa.",
+   "when": "Meksikossa loppukeväästä syksyyn, etelämpänä ympäri vuoden.",
+   "tactics": "Uistele elävää syöttiä hitaasti juuri tyrskyn ulkopuolella tai heitä pitkälle rannalta. Odota, että kala on kääntynyt syötin kanssa.",
+   "eating": "Huono ruokakala, yleensä vapautetaan.",
+   "care": "Vapauta nopeasti; kala taistelee itsensä uuvuksiin.",
+   "baits": [
+    "Elävä keltti",
+    "Elävä sardiini"
+   ],
+   "lures": [
+    "Popper",
+    "Stickbait",
+    "Syöttikalaperho"
+   ],
+   "lookAlikes": {}
+  },
+  "coralTrout": {
+   "name": "Leopardimeriahven",
+   "summary": "Ison valliriutan tunnetuin riuttakala sekä koukussa että lautasella.",
+   "identify": "Punainen tai ruskea vartalo täynnä pikkuruisia sinisiä pilkkuja, suorareunainen pyrstö ja vahvat kulmahampaat.",
+   "where": "Koralliriutat ja jyrkänteet, enimmäkseen 5–40 m:ssä.",
+   "when": "Ympäri vuoden; rauhoitusajat suojaavat kutua osassa Queenslandia.",
+   "tactics": "Ajelehdi riutan reunaa pitkin ja nosta kala heti irti korallista.",
+   "eating": "Loistava valkoinen liha, mutta suurissa kaloissa voi olla ciguateraa, myrkkyä, joka ei häviä kypsentämällä. Noudata paikallisia ohjeita koosta ja alueesta.",
+   "care": "Tiukat koko-, saalis- ja kausisäännöt. Vapauta alamittaiset varovasti.",
+   "baits": [
+    "Sardiini",
+    "Mustekala",
+    "Elävä kala"
+   ],
+   "lures": [
+    "Pehmeä shad-jigi",
+    "Hidas metallijigi",
+    "Pintapopper"
+   ],
+   "lookAlikes": {}
+  },
+  "mulloway": {
+   "name": "Mulloway",
+   "summary": "Australiassa mulloway, Etelä-Afrikassa kob: rantatyrskyn ja jokisuiden suuri yökala.",
+   "identify": "Hopeanpronssinen vartalo, kyljessä rivi helmiäistäpliä ja pyöreä pyrstö.",
+   "where": "Jokisuut, syvät mutkat, tyrskyrannan kourut ja laiturit.",
+   "when": "Yöllä vuoroveden kääntymisen aikoihin. Sateiden jälkeiset lämpimät kuukaudet ovat hyviä.",
+   "tactics": "Kalasta isolla syötillä syvässä kourussa vuoroveden vaihteen yli ja anna siimaa ensimmäisessä syöksyssä.",
+   "eating": "Keskikokoisista kaloista saa hyvää valkoista lihaa.",
+   "care": "Kannat ovat heikot kummassakin maassa. Vapauta suuret kutukalat ja noudata paikallisia rajoituksia.",
+   "baits": [
+    "Elävä keltti",
+    "Mustekala",
+    "Kalafilee"
+   ],
+   "lures": [
+    "Iso pehmytviehe",
+    "Lippavaappu",
+    "Lipless-vaappu"
+   ],
+   "lookAlikes": {
+    "meagre": "Kotkakala näyttää hyvin samalta, mutta elää Välimerellä ja itäisellä Atlantilla."
+   }
+  },
+  "australianSalmon": {
+   "name": "Arripi",
+   "summary": "Uudessa-Seelannissa kahawai: kovaa taisteleva tyrskyrantojen kala, joka liikkuu suurissa parvissa.",
+   "identify": "Solakka vihertävänharmaa selkä, tummia täpliä, hopeinen vatsa ja tummareunainen haarautunut pyrstö. Ei ole aito lohi.",
+   "where": "Tyrskyrannat, kivikkoniemet ja jokisuut.",
+   "when": "Syksyllä ja talvella Australian rannoilla, kesällä Uuden-Seelannin jokisuilla.",
+   "tactics": "Heitä metallivieheet parven taakse ja kelaa tasaisesti. Pidä paine päällä, kun kala hyppää.",
+   "eating": "Voimakas liha, hyvä savustettuna. Verestä heti.",
+   "care": "Purista väkäset, niin vapauttaminen on helppoa tiheissä parvissa.",
+   "baits": [
+    "Sardiini",
+    "Pipi-simpukka",
+    "Mustekala"
+   ],
+   "lures": [
+    "Kapea metallilusikka",
+    "Popper",
+    "Pehmytviehe"
+   ],
+   "lookAlikes": {}
+  },
+  "silverTrevally": {
+   "name": "Hopeapiikkimakrilli",
+   "summary": "Pieni vahva parvikala eteläisen Australian ja Uuden-Seelannin lahdissa.",
+   "identify": "Hopeansininen vartalo, kellertävä sävy ja keltaiset evät, pieni pehmeä suu ja kovia suomuja lähellä pyrstöä.",
+   "where": "Lahdet, laiturit, riutat ja hiekkapohjaiset niemet.",
+   "when": "Ympäri vuoden; lämpimät kuukaudet ovat parhaat lähellä rantaa.",
+   "tactics": "Käytä ohutta siimaa ja mäskää tasaisesti. Väsytä kevyesti, sillä huulet repeävät.",
+   "eating": "Hyvä verestettynä ja tuoreena syötynä.",
+   "care": "Päästä pienet takaisin. Monissa osavaltioissa on alamitta.",
+   "baits": [
+    "Iso katkarapu",
+    "Sardiinin pala",
+    "Mustekala"
+   ],
+   "lures": [
+    "Pieni pehmytviehe",
+    "Mikrojigi"
+   ],
+   "lookAlikes": {}
+  },
+  "blackBream": {
+   "name": "Australianmustapargo",
+   "summary": "Eteläisen Australian nokkela jokisuistokala ja kevyen viehekalastuksen suosikki.",
+   "identify": "Korkea, kullanpronssinen tai tumma vartalo, tummat evät ja pieni suu.",
+   "where": "Uppopuut, siltapilarit, kivimuurit ja matalikot jokisuistoissa ja rannikkojärvissä.",
+   "when": "Keväällä ennen kutua ja lämpiminä kuukausina. Kirkkaat, tyynet aamut.",
+   "tactics": "Heitä lähelle suojaa ohuella siimalla ja pidä pitkiä taukoja.",
+   "eating": "Makeahko valkoinen liha.",
+   "care": "Hidaskasvuinen, elää jopa 30 vuotta. Vapauta isot.",
+   "baits": [
+    "Iso katkarapu",
+    "Rapu",
+    "Hiekkamato"
+   ],
+   "lures": [
+    "Pieni kova minnow",
+    "Pehmeä toukkajigi",
+    "Bladebait"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Yellowfin breamilla on keltaiset alaevät, ja se elää itärannikolla."
+   }
+  },
+  "grassCarp": {
+   "name": "Ruohokarppi",
+   "summary": "Amurista ja Jangtsesta kotoisin oleva suuri kasveja syövä karppikala, jota on istutettu järviin ympäri maailmaa.",
+   "identify": "Pitkä, pyöreä oliivinvärinen vartalo, suuret tummareunaiset suomut, leveä pää eikä viiksisäikeitä.",
+   "where": "Ruohikkoiset lammet, kanavat ja hitaat joet.",
+   "when": "Lämpimät kuukaudet, kun kasvit kasvavat. Tyynet aurinkoiset päivät lähellä pintaa.",
+   "tactics": "Ruoki äänettömästi kelluvalla leivällä tai maissilla ja heitä viereen. Odota rajua taistelua haavilla.",
+   "eating": "Syödään laajasti Aasiassa. Paljon pieniä ruotoja.",
+   "care": "Monissa länsimaiden järvissä se on vapautettava, ja paikoin se on suojeltu kasvillisuuden torjujana.",
+   "baits": [
+    "Maissi",
+    "Leipä",
+    "Tuore ruoho tai ruoko",
+    "Boilie"
+   ],
+   "lures": [
+    "Leipäperho"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Karpilla on neljä viiksisäiettä ja pitkä selkäevä."
+   }
+  },
+  "stripedSnakehead": {
+   "name": "Raitakäärmeenpää",
+   "summary": "Haruan, Aasian riisipeltojen ja lampien tärkein pintakala.",
+   "identify": "Pyöreä, pitkä tumma vartalo, vaalea vatsa, vinoja juovia ja käärmettä muistuttava pää.",
+   "where": "Ruohikkoiset lammet, riisipellot, kanavat ja suot.",
+   "when": "Lämpimät sadekuukaudet. Aamu ja myöhäinen iltapäivä.",
+   "tactics": "Hypitä sammakkoviehettä kasvuston päällä ja laske kahteen ennen vastaiskua.",
+   "eating": "Suosittu ruokakala, josta tehdään myös toipilaiden keittoa.",
+   "care": "Älä pyydä punaisia poikasia vartioivia emoja. Älä koskaan siirrä eläviä kaloja muihin vesiin.",
+   "baits": [
+    "Elävä sammakko",
+    "Mato",
+    "Pieni kala"
+   ],
+   "lures": [
+    "Sammakkoviehe",
+    "Spinnerbait",
+    "Hyppivä pintasammakko"
+   ],
+   "lookAlikes": {
+    "northernSnakehead": "Idänkäärmeenpäällä on suuria tummia laikkuja kuin pytonilla."
+   }
+  },
+  "northernSnakehead": {
+   "name": "Idänkäärmeenpää",
+   "summary": "Kylmää kestävä peto Kiinasta, Venäjältä ja Koreasta, nykyisin myös Pohjois-Amerikan itäosissa.",
+   "identify": "Pitkä ruskea vartalo, tummia pytonmaisia laikkuja, litteä pää ja pitkät selkä- ja peräevät.",
+   "where": "Matalat kasvustot, suvannot ja hitaat joet.",
+   "when": "Loppukeväästä alkusyksyyn. Kuumat, tyynet päivät suojapaikkojen lähellä.",
+   "tactics": "Heitä kasvimattojen päälle ja käytä vahvaa siimaa kalan vetämiseen ulos.",
+   "eating": "Kiinteä valkoinen liha, erittäin hyvä.",
+   "care": "Haitallinen vieraslaji Yhdysvalloissa, missä säännöt usein käskevät tappaa sen. Tarkista ennen vapauttamista.",
+   "baits": [
+    "Elävä kala",
+    "Sammakko",
+    "Mato"
+   ],
+   "lures": [
+    "Ontto sammakkoviehe",
+    "Chatterbait",
+    "Pehmeä shad-jigi"
+   ],
+   "lookAlikes": {
+    "stripedSnakehead": "Raitakäärmeenpäällä on vinoja juovia, ei pyöreitä laikkuja."
+   }
+  },
+  "giantSnakehead": {
+   "name": "Jättikäärmeenpää",
+   "summary": "Toman, Kaakkois-Aasian aggressiivisin makean veden kala.",
+   "identify": "Tukeva tumma sinimusta vartalo, valkoinen vatsa ja katkonainen tumma juova. Nuoret ovat oransseja ja niissä on kaksi mustaa raitaa.",
+   "where": "Tekojärvet, suuret joet ja tulvametsät.",
+   "when": "Ympäri vuoden. Varhain aamulla, kun kalat nousevat haukkaamaan ilmaa.",
+   "tactics": "Tarkkaile pinnassa hengittäviä kaloja ja heitä heti renkaan taakse.",
+   "eating": "Syödään monissa maissa.",
+   "care": "Jätä poikasparvea vartioivat emot rauhaan. Varo vahvoja hampaita.",
+   "baits": [
+    "Elävä kala",
+    "Sammakko"
+   ],
+   "lures": [
+    "Pintavaappu",
+    "Syvälle sukeltava crankbait",
+    "Iso lippa-viehe"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenMahseer": {
+   "name": "Kultamahseer",
+   "summary": "Himalajan jokien tiikeri sekä Intian ja Nepalin kuuluisin urheilukala.",
+   "identify": "Kullanvärinen vartalo, hyvin suuret suomut, paksut huulet, kaksi paria viiksisäikeitä ja oranssit evät.",
+   "where": "Nopeat, kirkkaat joet, joissa on kiviä ja syviä monttuja Himalajan juurella.",
+   "when": "Ennen ja jälkeen monsuunin, noin maaliskuusta toukokuuhun ja syyskuusta marraskuuhun.",
+   "tactics": "Heitä virran yli montun yläpuolella ja anna vieheen uida kaaressa. Ensimmäinen syöksy alavirtaan on pitkä.",
+   "eating": "Älä ota saaliiksi: laji on uhanalainen.",
+   "care": "Uhanalainen. Vain pyydystä ja vapauta, väkäsettömillä yksihaarakoukuilla ja luvalla, missä vaaditaan.",
+   "baits": [
+    "Taikinapallo",
+    "Pieni elävä kala"
+   ],
+   "lures": [
+    "Lusikka",
+    "Lippa-viehe",
+    "Sukeltava minnow",
+    "Streamer-perho"
+   ],
+   "lookAlikes": {}
+  },
+  "rohu": {
+   "name": "Rohu",
+   "summary": "Etelä-Aasian tärkeimpiä jokikarppeja, Intian ja Bangladeshin kalastajien ja kokkien suosikki.",
+   "identify": "Hopeanharmaa vartalo, suomujen keskustat punertavat, pieni suu hapsuhuulineen ja punertavat evät.",
+   "where": "Joet, suuret lammet ja tekojärvet; syö keskivedessä ja pohjan lähellä.",
+   "when": "Lämpimät kuukaudet. Varhainen aamu ja ilta.",
+   "tactics": "Ruoki yhtä kohtaa tuoksutaikinalla ja kalasta kevyellä kohollisella tai pohjaongella. Tärpit ovat hienovaraisia.",
+   "eating": "Etelä-Aasian syödyimpiä kaloja.",
+   "care": "Monissa osavaltioissa rauhoitettu monsuunikauden kudun ajan.",
+   "baits": [
+    "Taikinapallo",
+    "Leipä",
+    "Mato"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "catla": "Catlalla on paljon suurempi pää ja ylöspäin kääntynyt suu."
+   }
+  },
+  "catla": {
+   "name": "Catla",
+   "summary": "Etelä-Aasian jokien ja altaiden painava, isopäinen karppikala.",
+   "identify": "Hyvin suuri pää, leveä ylöspäin kääntynyt suu ilman viiksisäikeitä ja korkea harmaanhopeinen vartalo.",
+   "where": "Tekojärvet, vesialtaat ja hitaat joet; syö lähellä pintaa.",
+   "when": "Lämpimät kuukaudet; tyynet aamut ovat parhaat.",
+   "tactics": "Kalasta koholla ja pehmeällä syötillä välivedessä hienon mäskipilven yllä.",
+   "eating": "Suosittu ruokakala.",
+   "care": "Noudata rauhoitusaikoja; tue painavaa vartaloa vapauttaessasi.",
+   "baits": [
+    "Tuoksutettu taikinapallo",
+    "Leipä",
+    "Riisilese"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "rohu": "Rohulla on pieni pää ja alaspäin suuntautunut suu hapsuhuulineen."
+   }
+  },
+  "mandarinFish": {
+   "name": "Mandariiniahven",
+   "summary": "Kuviollinen väijyjä ja Kiinan ylistetyimpiä kaloja.",
+   "identify": "Kellanruskea vartalo, epäsäännöllisiä tummia laikkuja, korkea selkä ja suuri suu.",
+   "where": "Kivet, uppopuut ja kasvuston reunat järvissä ja joissa.",
+   "when": "Keväästä syksyyn. Yöt ja pilviset päivät.",
+   "tactics": "Pompota pientä pehmytviehettä hitaasti pohjakivien lomassa.",
+   "eating": "Hyvin arvostettu, yleensä höyrytettynä.",
+   "care": "Piikit ovat lievästi myrkyllisiä. Jangtsella ja muualla on rauhoitusaikoja.",
+   "baits": [
+    "Elävä kala",
+    "Katkarapu"
+   ],
+   "lures": [
+    "Pehmytviehe jigipäässä",
+    "Pieni lippa-viehe"
+   ],
+   "lookAlikes": {}
+  },
+  "taimen": {
+   "name": "Siperianjokilohi",
+   "summary": "Maailman suurin lohikala, Siperian ja Mongolian jokien susi.",
+   "identify": "Pitkä, solakka vartalo, litteä pää, väri harmaanvihreästä punertavaan, pieniä tummia täpliä ja punainen pyrstö.",
+   "where": "Kylmien, puhtaiden jokien syvät montut ja nopeat virrat.",
+   "when": "Kesäkuussa sekä syys–lokakuussa. Hämärä ja yö.",
+   "tactics": "Uita isoa hiiriperhoa kaaressa montun niskalla viime valolla.",
+   "eating": "Älä ota saaliiksi: laji on uhattu.",
+   "care": "Uhattu. Vapauta jokainen kala, käytä väkäsettömiä yksihaarakoukkuja. Mongoliassa tarvitaan lupa.",
+   "baits": [],
+   "lures": [
+    "Iso hiiriviehe",
+    "Iso lusikka",
+    "Nivelvaappu",
+    "Streamer-perho"
+   ],
+   "lookAlikes": {
+    "lenok": "Lenokki on paljon pienempi, ja sillä on pieni suu ja tummia täpliä."
+   }
+  },
+  "amurPike": {
+   "name": "Amurinhauki",
+   "summary": "Amurin vesistön täplikäs hauki.",
+   "identify": "Hopeinen tai vaaleanvihreä vartalo täynnä tummia pyöreitä täpliä ja ankanmainen kuono.",
+   "where": "Amurin vesistön ruohikkoiset lahdet, sivu-uomat ja hitaat jaksot.",
+   "when": "Keväällä kudun jälkeen ja syksyllä.",
+   "tactics": "Heitä kasvuston reunoja pitkin teräsperukkeella ja vaihtele nopeutta.",
+   "eating": "Hyvä valkoinen liha, jossa on haarautuneita ruotoja.",
+   "care": "Venäjällä rauhoitettu keväällä. Käytä pitkiä pihtejä.",
+   "baits": [
+    "Elävä kala",
+    "Kuollut kala"
+   ],
+   "lures": [
+    "Lusikka",
+    "Lippa-viehe",
+    "Jerkki",
+    "Pehmeä shad-jigi"
+   ],
+   "lookAlikes": {
+    "northernPike": "Hauella on vaaleita täpliä vihreällä pohjalla; amurinhauella tummia täpliä vaalealla pohjalla."
+   }
+  },
+  "lenok": {
+   "name": "Lenokki",
+   "summary": "Taimenta muistuttava kylmien jokien kala Siperiasta Koreaan.",
+   "identify": "Kullanruskea tai tumma vartalo, paljon tummia täpliä, kutuaikana punertavia laikkuja ja pieni suu.",
+   "where": "Kylmät, kiviset joet ja vuoristojärvet.",
+   "when": "Alkukesä ja syksy.",
+   "tactics": "Kalasta monttujen niskat ja alut pienillä lipoilla tai ajelehtivalla perholla.",
+   "eating": "Hyvä ruokakala, mutta siellä missä se on harvinainen, parempi vapauttaa.",
+   "care": "Suojeltu Etelä-Koreassa ja osassa Kiinaa.",
+   "baits": [
+    "Mato",
+    "Heinäsirkka"
+   ],
+   "lures": [
+    "Pieni lippa-viehe",
+    "Hiiriviehe",
+    "Pintaperho",
+    "Nymfi"
+   ],
+   "lookAlikes": {
+    "taimen": "Siperianjokilohella on litteä, leveä pää ja paljon suurempi suu."
+   }
+  },
+  "ayu": {
+   "name": "Aju",
+   "summary": "Japanin jokien ”makea kala”, kuuluisa elävällä houkutuskalalla kalastamisesta.",
+   "identify": "Solakka oliivinhopeinen vartalo, keltainen laikku kidusten takana ja pieni rasvaevä.",
+   "where": "Kirkkaat, kiviset joet, joiden kivillä kasvaa levää.",
+   "when": "Japanissa kesäkuusta syyskuuhun.",
+   "tactics": "Paikallinen aju hyökkää reviirilleen tulleen houkutuskalan kimppuun ja jää kiinni perässä laahaaviin koukkuihin.",
+   "eating": "Kesän herkku suolattuna ja grillattuna.",
+   "care": "Japanissa tarvitaan jokilupa. Kalastusajat ovat tiukat.",
+   "baits": [
+    "Elävä houkutus-aju"
+   ],
+   "lures": [
+    "Ajun muotoinen vaappu",
+    "Pieni märkäperho"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSpottedChar": {
+   "name": "Valkotäplänieriä",
+   "summary": "Iwana, Japanin ja Venäjän Kaukoidän vuoristopurojen nieriä.",
+   "identify": "Tumma vartalo, vaaleita pyöreitä täpliä, valkoreunaiset alaevät eikä mustia täpliä.",
+   "where": "Kylmät latvapurot, montut ja vuoristojärvet; osa vaeltaa mereen.",
+   "when": "Keväästä syyskuuhun.",
+   "tactics": "Lähesty alavirrasta ja pudota syötti pieniin koloihin kivien taakse.",
+   "eating": "Hyvä suolalla grillattuna.",
+   "care": "Paikalliset kannat ovat pieniä. Vapauta useimmat kalat ja kunnioita rauhoitusaikoja.",
+   "baits": [
+    "Mato",
+    "Lohen mäti",
+    "Hyönteisen toukka"
+   ],
+   "lures": [
+    "Pieni lippa-viehe",
+    "Uppoava minnow",
+    "Pintaperho"
+   ],
+   "lookAlikes": {
+    "arcticChar": "Nieriällä on pienemmät, usein vaaleanpunaiset täplät, ja se elää pohjoisempana."
+   }
+  },
+  "masuSalmon": {
+   "name": "Kirsikkalohi",
+   "summary": "Purossa yamame, merestä tullessaan sakuramasu: Japanin kirsikkalohi.",
+   "identify": "Jokikalat ovat hopeisia ja niissä on tummia soikeita juovia; merikalat kirkkaan hopeisia, täpliä vähän.",
+   "where": "Japanin, Korean ja Itä-Venäjän viileät joet ja rannikot.",
+   "when": "Kevätnousu merestä kirsikankukinnan aikaan; purokalat syyskuuhun asti.",
+   "tactics": "Uita lusikkaa hitaasti syvien virtapaikkojen läpi merikaloille. Yamamelle heitä pientä minnowta ylävirtaan.",
+   "eating": "Erittäin hieno vaaleanpunainen liha.",
+   "care": "Japanissa on rauhoitusaikoja ja jokilupia.",
+   "baits": [
+    "Lohen mäti",
+    "Mato"
+   ],
+   "lures": [
+    "Lusikka",
+    "Uppoava minnow",
+    "Märkäperho"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Hopealohella on täpliä pyrstön yläosassa ja valkoiset ikenet."
+   }
+  },
+  "gibelCarp": {
+   "name": "Hopearuutana",
+   "summary": "Kultakalan sitkeä hopeinen sukulainen, yleinen Siperiasta Tonavalle ja Balkanille.",
+   "identify": "Hopeanharmaa, korkea vartalo, suuret suomut, ei viiksisäikeitä ja suora tai hieman kovera selkäevä.",
+   "where": "Lammet, hitaat joet, kanavat ja murtovetiset laguunit.",
+   "when": "Keväästä syksyyn. Syö aamuin ja illoin.",
+   "tactics": "Kalasta kevyellä koholla kasvuston vieressä ja mäskää vähän kerrallaan mutta usein.",
+   "eating": "Syödään Itä-Euroopassa ja Aasiassa, mutta ruotoinen.",
+   "care": "Älä siirrä vedestä toiseen: se syrjäyttää muita kaloja.",
+   "baits": [
+    "Mato",
+    "Kärpäsentoukka",
+    "Maissi",
+    "Taikina"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "crucianCarp": "Ruutana on kullanvärinen, ja sen selkäevä on pyöreä.",
+    "commonCarp": "Karpilla on viiksisäikeet."
+   }
+  },
+  "amurCatfish": {
+   "name": "Aasianmonni",
+   "summary": "Namazu, Itä-Aasian jokien ja riisikanavien yömonni.",
+   "identify": "Tumma suomuton vartalo, leveä litteä pää, aikuisilla neljä viiksisäiettä ja hyvin pitkä peräevä.",
+   "where": "Hitaat joet, kanavat, lammet ja padot.",
+   "when": "Loppukeväästä syksyyn. Sateen jälkeinen yö.",
+   "tactics": "Kelaa pimeän tultua äänekästä pintaviehettä hitaasti rantaa pitkin ja odota, että tunnet painon.",
+   "eating": "Syödään monin paikoin, usein paistettuna.",
+   "care": "Käytä kalapihtejä ja päästä isot takaisin.",
+   "baits": [
+    "Mato",
+    "Sammakko",
+    "Kalasuikale"
+   ],
+   "lures": [
+    "Äänekäs pintavaappu",
+    "Jitterbug",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Monnilla on kuusi viiksisäiettä, ja se kasvaa paljon suuremmaksi."
+   }
+  },
+  "crevalleJack": {
+   "name": "Hevospiikkimakrilli",
+   "summary": "Härkäpäinen kala, joka ajaa pikkukaloja rantoja ja satamamuureja vasten Atlantin molemmin puolin.",
+   "identify": "Korkea hopeankeltainen vartalo, jyrkkä pää, tumma täplä kiduskannessa ja toinen rintaevässä.",
+   "where": "Rannat, salmet, satamat ja jokisuut.",
+   "when": "Lämpimät kuukaudet, tropiikissa ympäri vuoden. Etsi hyppiviä pikkukaloja.",
+   "tactics": "Heitä jahdin keskelle ja kelaa nopeasti. Varaudu pitkään, sitkeään taisteluun.",
+   "eating": "Tumma, voimakas liha; verestä heti.",
+   "care": "Yleensä vapautetaan. Ota kiinni pyrstön tyvestä ja tue vatsaa.",
+   "baits": [
+    "Elävä keltti",
+    "Katkarapu",
+    "Palakala"
+   ],
+   "lures": [
+    "Popper",
+    "Metallilusikka",
+    "Pehmeä shad-jigi"
+   ],
+   "lookAlikes": {
+    "giantTrevally": "Jättipiikkimakrilli elää Intian valtamerellä ja Tyynellämerellä, eikä sen rintaevässä ole täplää."
+   }
+  },
+  "leerfish": {
+   "name": "Leerfish",
+   "summary": "Etelä-Afrikassa garrick, Välimerellä leerfish: jokisuiden ja rantojen sulava pintasaalistaja.",
+   "identify": "Pitkä, litteä hopeinen vartalo, tumma aaltoileva kylkiviiva eikä näkyviä suomuja.",
+   "where": "Jokisuut, rannat, satamat ja laguunit.",
+   "when": "KwaZulu-Natalissa syksyllä ja talvella, Välimerellä loppukeväästä syksyyn.",
+   "tactics": "Uita elävää kelttiä aivan murtuvien aaltojen takana. Anna kalalle aikaa kääntää syötti.",
+   "eating": "Kohtalainen ruokakala, mutta elävänä arvokkaampi.",
+   "care": "Vapauta suuret kalat; Etelä-Afrikassa saalisrajat ovat tiukat.",
+   "baits": [
+    "Elävä keltti",
+    "Elävä sinikala"
+   ],
+   "lures": [
+    "Pintakynäviehe",
+    "Popper",
+    "Iso pehmeä shad"
+   ],
+   "lookAlikes": {}
+  },
+  "galjoen": {
+   "name": "Galjoen",
+   "summary": "Etelä-Afrikan kansalliskala, joka elää aaltojen piiskaamien kallioiden kuohuissa.",
+   "identify": "Korkea, soikea tumma vartalo, joka vaihtelee hopeisesta mustaan, paksut huulet ja vahvat evät.",
+   "where": "Kivien yllä murtuvat aallot ja ruskolevärotkot Kapin ja Namibian rannikolla.",
+   "when": "Vain avoimella kaudella, viileinä kuukausina. Raju, vaahtoava vesi on paras.",
+   "tactics": "Kalasta pienellä vahvalla koukulla vaahtoavassa vedessä lähellä kallioita.",
+   "eating": "Maukas, tummasuoninen liha, perinteisesti hiillostettuna.",
+   "care": "Rauhoitusaika ja pieni saalisraja, ja myynti on kielletty.",
+   "baits": [
+    "Punasyötti (merituppi)",
+    "Sinisimpukka",
+    "Valkosimpukka",
+    "Hiekkamato"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "whitemouthCroaker": {
+   "name": "Valkosuurumpukala",
+   "summary": "Corvina eli corvina rubia, rantojen arkisaalis Karibialta Río de la Platalle.",
+   "identify": "Hopeinen kullanhohtoinen vartalo, vinoja tummia viivoja selässä ja pikkuruiset viiksisäikeet leuan alla.",
+   "where": "Tyrskyrannat, jokisuistot ja mutapohjaiset lahdet.",
+   "when": "Argentiinassa ja Uruguayssa keväällä ja kesällä, pohjoisempana ympäri vuoden.",
+   "tactics": "Heitä pohjaonki ensimmäisen hiekkasärkän taakse ja pidä vapa kädessä: tärpit ovat selviä ja nopeita.",
+   "eating": "Hyvä valkoinen liha.",
+   "care": "Päästä pienet takaisin. Nostettaessa se pitää kurnuttavaa ääntä.",
+   "baits": [
+    "Katkarapu",
+    "Mustekala",
+    "Kalasuikale",
+    "Mato"
+   ],
+   "lures": [
+    "Pieni pehmytviehe"
+   ],
+   "lookAlikes": {}
+  },
+  "fineFlounder": {
+   "name": "Perunkampela",
+   "summary": "Lenguado, Perun ja Pohjois-Chilen halutuin rantakala.",
+   "identify": "Vasensilmäinen kampelakala, ruskea, vaaleita ja tummia täpliä ja leveä hampaikas suu.",
+   "where": "Hiekkarannat, jokisuut ja kallioiden väliset uomat.",
+   "when": "Loppukeväästä syksyyn, tyynellä merellä ja kirkkaassa vedessä.",
+   "tactics": "Kävele rantaa ja haravoi jokainen kouru hitaalla kelauksella läheltä pohjaa.",
+   "eating": "Cevichen klassikkokala.",
+   "care": "Noudata alamittaa; vapauta pienet kampelat.",
+   "baits": [
+    "Elävä hopeakylki",
+    "Hiekkarapu"
+   ],
+   "lures": [
+    "Pehmeä shad-jigi",
+    "Minnow-vaappu",
+    "Metallilusikka"
+   ],
+   "lookAlikes": {}
+  },
+  "corvinaDrum": {
+   "name": "Chilenrumpukala",
+   "summary": "Chilen ja Perun corvina, vahva rantakala, jota saadaan yöllä ja kuohuvassa vedessä.",
+   "identify": "Hopeinen vartalo, harmaansininen selkä, hieman kaareva profiili ja suorareunainen pyrstö.",
+   "where": "Tyrskyrannat, kivikkoniemet ja jokisuut.",
+   "when": "Keväällä ja kesällä. Hämärä ja yö kohtalaisessa maininkissa.",
+   "tactics": "Heitä pitkälle ensimmäisen aallon takaiseen kouruun ja pidä siima kireänä.",
+   "eating": "Erinomainen valkoinen liha, suosittu ceviche-kala.",
+   "care": "Kantoja on kalastettu rankasti. Noudata alamittoja.",
+   "baits": [
+    "Hiekkarapu",
+    "Veitsisimpukka",
+    "Kalasuikale"
+   ],
+   "lures": [
+    "Minnow-vaappu",
+    "Metallijigi",
+    "Pehmeä shad-jigi"
+   ],
+   "lookAlikes": {}
+  },
+  "turbot": {
+   "name": "Piikkikampela",
+   "summary": "Kampelakalojen kuningas Pohjanmereltä Mustallemerelle, jossa sitä kutsutaan nimellä kalkan.",
+   "identify": "Lähes pyöreä, vasensilmäinen vartalo ilman suomuja mutta luunystyröitä täynnä, hiekanruskea, pienet pilkut ulottuvat pyrstöön.",
+   "where": "Hiekka-, sora- ja simpukkasärkät, 5–70 m.",
+   "when": "Keväällä Mustallamerellä ja Itämerellä, keväästä syksyyn Pohjanmerellä ja Englannin kanaalissa.",
+   "tactics": "Ajelehdi hiekkasärkkien rinteiden yli pitkällä perukkeella ja kokonaisella pikkukalalla. Odota ennen vastaiskua.",
+   "eating": "Parhaimpia kaikista merikaloista.",
+   "care": "Rauhoitettu keväällä useissa Mustanmeren maissa. Alamitta on lähes kaikkialla.",
+   "baits": [
+    "Elävä tuulenkala",
+    "Kalasuikale",
+    "Kilohaili"
+   ],
+   "lures": [
+    "Pehmeä tuulenkalaviehe",
+    "Syötetty lusikka"
+   ],
+   "lookAlikes": {
+    "flounder": "Kampelalla on karheita laikkuja kylkiviivan varrella eikä vartalolla suuria luunystyröitä."
+   }
+  },
+  "horseMackerel": {
+   "name": "Piikkimakrilli",
+   "summary": "Laitureiden ja veneiden parvikala Norjasta Länsi-Afrikkaan.",
+   "identify": "Solakka hopeanvihreä vartalo, suuri silmä, tumma täplä kiduskannessa ja kylkeä pitkin kovien suomujen rivi.",
+   "where": "Satamat, laiturit ja avovesi hiekan ja riutan yllä.",
+   "when": "Kesällä ja syksyllä, parhaiten hämärässä ja pimeän tultua.",
+   "tactics": "Laske höyhensiima välivedeen, etsi parven syvyys ja pysy siinä.",
+   "eating": "Maukas, parhaimmillaan savustettuna tai tuoreena grillattuna.",
+   "care": "Varo peräevän teräviä piikkejä ja kyljen kovia suomuja.",
+   "baits": [
+    "Kalasuikale",
+    "Hiekkamato",
+    "Katkarapu"
+   ],
+   "lures": [
+    "Höyhensiima",
+    "Mikrojigi",
+    "Pieni jigipää"
+   ],
+   "lookAlikes": {
+    "atlanticMackerel": "Makrillilla on selässä aaltoilevia tummia juovia eikä kyljessä kovia suomuja.",
+    "mediterraneanHorseMackerel": "Välimerenpiikkimakrillin kylkisuomut ovat kapeammat ja pysyvät edessä pieninä."
+   }
+  },
+  "mediterraneanHorseMackerel": {
+   "name": "Välimerenpiikkimakrilli",
+   "summary": "Stavrida eli istavrit, Mustanmeren laitureiden yleisin saalis.",
+   "identify": "Pieni solakka vartalo, harmaanvihreä selkä, hopeinen kylki ja kapea kovien suomujen rivi.",
+   "where": "Laiturit, satamat ja rannikkovedet tiheinä parvina.",
+   "when": "Toukokuusta marraskuuhun Mustallamerellä. Parvet tulevat illalla lähelle rantaa.",
+   "tactics": "Nosta ja laske pienten höyhenkoukkujen sarjaa vedessä, kunnes parvi löytyy.",
+   "eating": "Erittäin hyvä paistettuna tai kevyesti suolattuna.",
+   "care": "Ota vain se, minkä syöt. Mustanmeren maissa on alamittoja.",
+   "baits": [
+    "Katkaravun pala",
+    "Kalasuikale",
+    "Hiekkamato"
+   ],
+   "lures": [
+    "Höyhensiima",
+    "Pikkuruinen pehmytviehe"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Piikkimakrillilla on leveät kylkisuomut koko viivan pituudelta, ja se kasvaa suuremmaksi."
+   }
+  },
+  "redMullet": {
+   "name": "Rusomullo",
+   "summary": "Välimeren ja Mustanmeren pieni, maukas pohjakala.",
+   "identify": "Vaaleanpunainen tai punainen vartalo, jyrkkä tylppä pää ja kaksi pitkää viiksisäiettä leuan alla.",
+   "where": "Hiekka ja muta rannalta syvään veteen.",
+   "when": "Loppukeväästä syksyyn; alkusyksyllä lähellä rantoja.",
+   "tactics": "Kalasta pienillä koukuilla pohjasta kevyellä painolla ja liikuta välillä, jotta hiekka pöllähtää.",
+   "eating": "Herkku, paistetaan kokonaisena.",
+   "care": "Alamittoja on. Vapauta pienimmät.",
+   "baits": [
+    "Hiekkamato",
+    "Katkarapu",
+    "Sinisimpukka"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "goldenGreyMullet": {
+   "name": "Kultakeltti",
+   "summary": "Mustanmeren ja Välimeren rantojen yleisin keltti.",
+   "identify": "Harmaansininen selkä, hopeiset kyljet, kultainen laikku kiduskannessa ja ohuet huulet.",
+   "where": "Matalat rannat, laguunit, satamat ja jokisuut.",
+   "when": "Keväästä myöhäissyksyyn; vahvimmat nousut syys- ja lokakuussa.",
+   "tactics": "Kalasta rannalta juuri pohjan yllä kelluvalla hiekkamadolla tai satamissa leivällä kevyen kohon alla.",
+   "eating": "Puhtaasta vedestä hyvä liha.",
+   "care": "Pehmeä suu repeää: käytä haavia.",
+   "baits": [
+    "Hiekkamato",
+    "Leipä",
+    "Taikina"
+   ],
+   "lures": [
+    "Pieni lippa-viehe ja mato"
+   ],
+   "lookAlikes": {
+    "flatheadGreyMullet": "Juovakeltillä on leveä, litteä pää ja rasvaiset silmäluomet."
+   }
+  },
+  "flatheadGreyMullet": {
+   "name": "Juovakeltti",
+   "summary": "Lämpimien rannikoiden keltti kaikkialla maailmassa, nähdään usein hyppimässä satamissa ja laguuneissa.",
+   "identify": "Tukeva harmaanhopeinen vartalo, leveä litteä pää, rasvaiset silmäluomet ja himmeitä juovia kyljessä.",
+   "where": "Jokisuistot, laguunit, satamat ja jokien alajuoksut.",
+   "when": "Lämpimät kuukaudet, syksyllä suuria nousuja.",
+   "tactics": "Houkuttele kalat ylös leivällä ja tarjoa pientä koukkua hyvin ohuella siimalla.",
+   "eating": "Hyvä tuoreena; mäti kuivataan bottargaksi eli karasumiksi.",
+   "care": "Nosta haavilla, älä siimasta. Vältä syömästä saastuneiden satamien kaloja.",
+   "baits": [
+    "Leipä",
+    "Taikina",
+    "Levä",
+    "Hiekkamato"
+   ],
+   "lures": [
+    "Leipäperho"
+   ],
+   "lookAlikes": {
+    "goldenGreyMullet": "Kultakeltillä on kultainen laikku kiduskannessa ja kapeampi pää."
+   }
+  },
+  "roundGoby": {
+   "name": "Mustatäplätokko",
+   "summary": "Pieni pohjakala Mustaltamereltä ja Kaspianmereltä, levinnyt Itämerelle, Reiniin ja Suurille järville.",
+   "identify": "Harmaanruskea kirjava vartalo, suuri pää, musta täplä ensimmäisessä selkäevässä ja imukupiksi kasvaneet vatsaevät.",
+   "where": "Kivikot, satamamuurit ja simpukkapenkit.",
+   "when": "Keväästä syksyyn, koko päivän.",
+   "tactics": "Pudota pieni koukku kivien viereen ja odota muutama sekunti.",
+   "eating": "Klassinen paistettu tai kuivattu suupala Mustanmeren ympärillä.",
+   "care": "Haitallinen vieraslaji Itämerellä, Länsi-Euroopassa ja Pohjois-Amerikassa: tarkista paikalliset säännöt ennen vapauttamista äläkä koskaan käytä elävänä syöttinä.",
+   "baits": [
+    "Mato",
+    "Katkarapu",
+    "Sinisimpukka"
+   ],
+   "lures": [
+    "Pikkuruinen pehmytviehe"
+   ],
+   "lookAlikes": {}
+  },
+  "ponticShad": {
+   "name": "Mustanmerensilli",
+   "summary": "Mustanmeren vaeltava pilkkusilli, joka tunnetaan myös Tonavan sillinä.",
+   "identify": "Solakka hopeinen vartalo, sinivihreä selkä, syvä lovi yläleuassa ja suuret hampaat.",
+   "where": "Mustameri ja Asovanmeri; nousee keväällä Tonavaan, Dnepriin ja Doniin.",
+   "when": "Joissa maaliskuusta kesäkuuhun.",
+   "tactics": "Heitä pieniä kirkkaita vieheitä virran yli ja anna niiden uida syvällä kaaressa.",
+   "eating": "Rasvainen ja arvostettu suolattuna tai grillattuna.",
+   "care": "Suojeltu tai rauhoitettu osan nousuajasta. Kannat heikkenevät.",
+   "baits": [],
+   "lures": [
+    "Pieni lusikka",
+    "Höyhensiima",
+    "Pieni lippa-viehe"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticBonito": {
+   "name": "Sarda",
+   "summary": "Turkissa palamut: nopea pieni tonnikala, jonka syysvaellus täyttää Bosporinsalmen.",
+   "identify": "Teräksensininen selkä, vinoja tummia raitoja, hopeinen vatsa ja suuri hampaikas suu.",
+   "where": "Avoin rannikko, salmet ja niemet lähellä pintaa.",
+   "when": "Syyskuusta marraskuuhun Mustallamerellä ja Bosporilla; keväällä ja syksyllä Välimerellä.",
+   "tactics": "Uistele tai heitä pieniä metallivieheitä parven läpi ja kelaa nopeasti.",
+   "eating": "Täyteläinen liha, grillattuna tai suolattuna lakerdaksi.",
+   "care": "Verestä ja jäähdytä heti.",
+   "baits": [
+    "Elävä piikkimakrilli",
+    "Kalasuikale"
+   ],
+   "lures": [
+    "Höyhensiima",
+    "Metallijigi",
+    "Uistelulusikka"
+   ],
+   "lookAlikes": {
+    "skipjackTuna": "Boniitilla on raidat vatsassa, ei selässä."
+   }
+  },
+  "commonDentex": {
+   "name": "Hammaspargo",
+   "summary": "Välimeren riuttojen vahvin pargo ja kärsivällisen kalastajan palkinto.",
+   "identify": "Korkea teräksensininen vartalo, pieniä tummia täpliä, vaaleanpunainen sävy ja suuret torahammasmaiset hampaat.",
+   "where": "Kivikkorinteet, jyrkänteet ja hylyt 10–100 m:ssä.",
+   "when": "Keväällä ja syksyllä.",
+   "tactics": "Uistele elävää mustekalaa hitaasti lähellä pohjaa jyrkänteen reunaa pitkin.",
+   "eating": "Erinomainen valkoinen liha.",
+   "care": "Luokiteltu vaarantuneeksi. Ota vain harvoja ja noudata paikallisia rajoituksia.",
+   "baits": [
+    "Elävä mustekala",
+    "Elävä nokkakala",
+    "Elävä boops-kala"
+   ],
+   "lures": [
+    "Hidas metallijigi",
+    "Inchiku",
+    "Kabura"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSeabream": {
+   "name": "Valkopargo",
+   "summary": "Sargo eli sargus, Välimeren ja Atlantin kivikkorantojen kuohuvien vesien pargo.",
+   "identify": "Soikea hopeinen vartalo, ohuita tummia juovia, tumma rengas ennen pyrstöä ja vahvat etuhampaat.",
+   "where": "Tyrskyjen huuhtomat kalliot, aallonmurtajat ja simpukkapenkit.",
+   "when": "Ympäri vuoden; myrskyn jälkeinen aallokko on paras.",
+   "tactics": "Kalasta koholla tai kevyellä painolla kuohuvassa vedessä kallioiden lähellä.",
+   "eating": "Erittäin hyvä grillattuna.",
+   "care": "Alamittoja on. Varo piikkejä.",
+   "baits": [
+    "Rapu",
+    "Sinisimpukka",
+    "Katkarapu",
+    "Leipä"
+   ],
+   "lures": [
+    "Pieni pehmytviehe"
+   ],
+   "lookAlikes": {
+    "giltheadBream": "Doradalla on kultainen juova silmien välissä eikä tummaa rengasta pyrstön tyvessä."
+   }
+  },
+  "meagre": {
+   "name": "Kotkakala",
+   "summary": "Välimeren ja itäisen Atlantin suurin rumpukala.",
+   "identify": "Pitkä hopeanpronssinen vartalo, suu sisältä kullanvärinen, aaltoileva rivi vaaleita täpliä ja suorareunainen tai pyöreä pyrstö.",
+   "where": "Jokisuut, tyrskyrannat, laguunit ja riutat.",
+   "when": "Keväästä syksyyn. Hämärä ja yö vuoroveden vaihteen aikoihin.",
+   "tactics": "Haravoi jokisuiston uomia hitaalla, syvällä pehmytvieheellä tai kalasta elävällä keltillä pohjan lähellä.",
+   "eating": "Erittäin hyvä kiinteä valkoinen liha.",
+   "care": "Päästä pienet takaisin: kotkakala tulee sukukypsäksi vasta noin 60–80 cm:n mitassa.",
+   "baits": [
+    "Elävä keltti",
+    "Seepia",
+    "Mustekala"
+   ],
+   "lures": [
+    "Iso pehmeä shad",
+    "Minnow-vaappu"
+   ],
+   "lookAlikes": {
+    "mulloway": "Mulloway elää Australiassa, eteläisessä Afrikassa ja Itä-Aasiassa.",
+    "europeanSeaBass": "Meribassilla on kaksi selvästi erillistä selkäevää ja piikkejä kiduskannessa."
+   }
+  },
+  "haddock": {
+   "name": "Kolja",
+   "summary": "Kylmien pohjoisten vesien turskakala, venekalastajien ja fish and chips -kioskien suosikki.",
+   "identify": "Harmaa selkä, musta kylkiviiva, tumma ”peukalonjälki” rintaevän yllä ja pikkuruinen viiksisäie.",
+   "where": "Hiekka-, sora- ja simpukkapohjat, enimmäkseen 40–150 m.",
+   "when": "Veneestä keväästä syksyyn. Joissakin vuonoissa lähellä rantaa ympäri vuoden.",
+   "tactics": "Kalasta pienillä syötetyillä koukuilla aivan pohjassa ja tee kevyt vastaisku.",
+   "eating": "Erinomainen tuoreena tai savustettuna.",
+   "care": "Syvältä nostetut kalat selviävät vapautuksesta harvoin: lopeta, kun saalista on tarpeeksi.",
+   "baits": [
+    "Sinisimpukka",
+    "Hiekkamato",
+    "Mustekalasuikale",
+    "Katkarapu"
+   ],
+   "lures": [
+    "Pieni pilkki ja syötetyt koukut"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Turskalla on vaalea kylkiviiva eikä tummaa laikkua hartiassa."
+   }
+  },
+  "ling": {
+   "name": "Molva",
+   "summary": "Koillis-Atlantin pitkä, vahva hylkyjen ja riuttojen kala.",
+   "identify": "Ankeriasmainen ruskea marmorikuvioinen vartalo, pitkä toinen selkäevä, viiksisäie ja vahvat hampaat.",
+   "where": "Hylyt ja kivikkopohjat, yleensä 60–400 m.",
+   "when": "Keväästä syksyyn, kun veneet pääsevät syville paikoille.",
+   "tactics": "Kalasta isolla kalasyötillä ja paksulla siimalla juuri hylyn yllä ja nosta heti.",
+   "eating": "Kiinteä valkoinen liha, myös kuivattuna ja suolattuna.",
+   "care": "Harva selviää syvältä nostamisesta. Pidä vain tarvitsemasi.",
+   "baits": [
+    "Kokonainen makrilli",
+    "Mustekala",
+    "Kalasuikale"
+   ],
+   "lures": [
+    "Raskas pilkki",
+    "Iso pehmeä shad"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticHalibut": {
+   "name": "Ruijanpallas",
+   "summary": "Norjan, Islannin ja Kanadan jättikampela ja pohjoisen venekalastuksen unelmasaalis.",
+   "identify": "Hyvin suuri oikeasilmäinen kampelakala, päältä tumma, alta valkoinen, pyrstön reuna kovera.",
+   "where": "Hiekka ja rinteet voimakkaan virran vieressä, 10–200 m.",
+   "when": "Toukokuusta syyskuuhun Norjassa. Vuoroveden vaihteen ympärillä olevat tunnit.",
+   "tactics": "Ajelehdi rinnettä pitkin isolla shad-jigillä lähellä pohjaa. Anna kalan ottaa siimaa ja pysy rauhallisena veneen vierellä.",
+   "eating": "Loistava valkoinen liha; keskikokoiset kalat ovat parhaita.",
+   "care": "Uhanalainen osassa levinneisyysaluettaan. Norjassa on kokorajat ja rauhoitusaika: vapauta suuret kutukalat.",
+   "baits": [
+    "Kokonainen seiti",
+    "Makrilli",
+    "Silli"
+   ],
+   "lures": [
+    "Iso pehmeä shad",
+    "Raskas jigi"
+   ],
+   "lookAlikes": {
+    "pacificHalibut": "Tyynenmerenpallas elää vain pohjoisella Tyynellämerellä."
+   }
+  },
+  "commonDab": {
+   "name": "Hietakampela",
+   "summary": "Pohjanmeren runsaslukuisin kampelakala ja aloittelijalle ystävällinen kohde.",
+   "identify": "Pieni oikeasilmäinen kampelakala, hiekanruskea, karhea koskettaa ja kylkiviivassa jyrkkä kaari.",
+   "where": "Hiekka ja muta rannalta noin 100 m:iin.",
+   "when": "Rannoilta syksystä kevääseen, veneistä ympäri vuoden.",
+   "tactics": "Käytä pieniä koukkuja ja matoa pohjassa ja lisää yläpuolelle kirkkaita helmiä.",
+   "eating": "Makeahko liha, hyvä kokonaisena paistettuna.",
+   "care": "Päästä syötäväksi liian pienet takaisin.",
+   "baits": [
+    "Hiekkamato",
+    "Lieromato",
+    "Kalasuikale"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "flounder": "Kampela on sileä karheita laikkuja lukuun ottamatta, ja sen kylkiviiva on lähes suora.",
+    "plaice": "Punakampelalla on oranssit täplät ja sileä nahka."
+   }
+  },
+  "pacificHalibut": {
+   "name": "Tyynenmerenpallas",
+   "summary": "Alaskan, Brittiläisen Kolumbian ja Beringinmeren suuri kampelakala.",
+   "identify": "Suuri, solakka oikeasilmäinen kampelakala, päältä tumman kirjava, vatsa valkoinen ja pyrstö hieman kovera.",
+   "where": "Hiekka ja sora riuttojen vieressä, 10–200 m.",
+   "when": "Toukokuusta syyskuuhun.",
+   "tactics": "Ankkuroi tai ajelehdi ympyräkoukkusyötti pohjassa seisovan veden aikoihin ja anna vavan taipua.",
+   "eating": "Kiinteä, mieto valkoinen liha.",
+   "care": "Vaatii luvan, ja vuosittaiset säännöt ovat voimassa. Vapauta suuret naaraat varovasti veneen vierellä.",
+   "baits": [
+    "Silli",
+    "Lohen vatsapala",
+    "Meritursas",
+    "Mustekala"
+   ],
+   "lures": [
+    "Raskas metallijigi",
+    "Iso toukkajigi"
+   ],
+   "lookAlikes": {
+    "atlanticHalibut": "Ruijanpallas elää vain pohjoisella Atlantilla.",
+    "californiaHalibut": "Kaliforniankampelalla on suuri hampaikas suu, ja se elää etelämpänä."
+   }
+  },
+  "lingcod": {
+   "name": "Kameleonttisimppu",
+   "summary": "Tyynenmeren rannikon hampaikas riuttasaalistaja, joka ei ole molva eikä turska.",
+   "identify": "Pitkä kirjava vartalo ruskeasta sinivihreään, hyvin suuri suu terävine hampaineen ja yksi pitkä selkäevä.",
+   "where": "Kivikkoriutat, ruskolevän reunat ja vedenalaiset huiput, 10–150 m.",
+   "when": "Loppukeväästä syksyyn; monilla alueilla rauhoitettu talvella, kun koiraat vartioivat mätiä.",
+   "tactics": "Pompota isoa syöttiä tai jigiä kivien päällä ja nosta kala nopeasti pois suojasta.",
+   "eating": "Erinomainen; raaka liha on joskus sinistä ja muuttuu kypsennettäessä valkoiseksi.",
+   "care": "Kokorajoja on. Sillä ei ole uimarakkoa, joten se selviää vapautuksesta hyvin.",
+   "baits": [
+    "Elävä greenling",
+    "Silli",
+    "Mustekala"
+   ],
+   "lures": [
+    "Raskas jigi",
+    "Iso swimbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pinkSalmon": {
+   "name": "Kyttyrälohi",
+   "summary": "Pienin ja runsaslukuisin Tyynenmeren lohi, jonka elinkierto on tasan kaksivuotinen.",
+   "identify": "Hopeinen, selässä ja pyrstössä suuria soikeita täpliä; kutevalle koiraalle kasvaa korkea kyttyrä.",
+   "where": "Pohjoisen Tyynenmeren rannikot ja joet; istutettu Pohjois-Venäjälle ja nähdään nykyisin Norjassa ja Skotlannissa.",
+   "when": "Heinäkuusta syyskuuhun. Monissa joissa nousu on vahva vain joka toinen vuosi.",
+   "tactics": "Heitä pieniä vaaleanpunaisia vieheitä liikkuviin parviin jokisuiden lähellä.",
+   "eating": "Mieto vaalea liha; parhaimmillaan tuoreena merestä.",
+   "care": "Norjassa ja Britanniassa haitallinen vieraslaji: noudata paikallisia ilmoitus- ja lopetussääntöjä.",
+   "baits": [
+    "Lohen mäti",
+    "Sillisuikale"
+   ],
+   "lures": [
+    "Pieni vaaleanpunainen lusikka",
+    "Lippa-viehe",
+    "Vaaleanpunainen jigi"
+   ],
+   "lookAlikes": {
+    "chumSalmon": "Koiralohella ei ole täpliä."
+   }
+  },
+  "sockeyeSalmon": {
+   "name": "Punalohi",
+   "summary": "Alaskan, Brittiläisen Kolumbian ja Kamtšatkan punainen lohi; järviin jääneitä kutsutaan nimellä kokanee.",
+   "identify": "Kirkas hopeinen, sininen selkä ja lähes täplätön; kutuaikana punainen ja pää vihreä.",
+   "where": "Rannikko ja joet, joiden yläjuoksulla on järviä; kokanee elää kylmissä järvissä.",
+   "when": "Kesäkuusta elokuuhun useimmissa joissa.",
+   "tactics": "Ajelehdita pientä perhoa kalan syvyydellä matalilla reunoilla. Uistele kokaneeta hitaasti pienillä vieheillä.",
+   "eating": "Syvän punainen ja täyteläinen, parhaimpia lohia.",
+   "care": "Säännöt muuttuvat kauden aikana. Tarkista ennen jokaista reissua, mikä on avoinna.",
+   "baits": [
+    "Lohen mäti, missä sallittu"
+   ],
+   "lures": [
+    "Niukasti sidottu perho",
+    "Pieni lusikka",
+    "Pieni jigi"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Hopealohella on mustia täpliä selässä ja pyrstön yläosassa."
+   }
+  },
+  "chumSalmon": {
+   "name": "Koiralohi",
+   "summary": "Vahva myöhään nouseva lohi ja Pohjois-Japanin tärkein lohi.",
+   "identify": "Hopeinen ilman selviä täpliä; kutevilla näkyy violetteja ja vihreitä juovia ja suuret hampaat.",
+   "where": "Pohjoisen Tyynenmeren rannikot, jokisuut ja alajuoksut.",
+   "when": "Syyskuusta joulukuuhun.",
+   "tactics": "Kalasta jigillä tai lusikalla kohon alla jokisuilla nousuvedellä.",
+   "eating": "Vähärasvainen vaalea liha; mäti on arvostettua.",
+   "care": "Japanissa lohen kalastus joissa on enimmäkseen kielletty; merikalastuksessa on paikallisia sääntöjä.",
+   "baits": [
+    "Lohen mäti",
+    "Sillisuikale",
+    "Mustekalasuikale"
+   ],
+   "lures": [
+    "Lusikka ja koho",
+    "Nykittävä jigi",
+    "Perho"
+   ],
+   "lookAlikes": {
+    "pinkSalmon": "Kyttyrälohi on pienempi, ja sen pyrstössä on suuria soikeita täpliä."
+   }
+  },
+  "californiaHalibut": {
+   "name": "Kaliforniankampela",
+   "summary": "Kalifornian ja Meksikon rantojen ja lahtien kampelakala.",
+   "identify": "Ruskea kirjava kampelakala, suuri hampaikas suu ja kylkiviivassa korkea kaari.",
+   "where": "Hiekkalahdet, tyrskyt ja uomien reunat 50 m:iin asti.",
+   "when": "Keväällä ja kesällä.",
+   "tactics": "Ajelehdita elävää syöttiä hiekkarinteiden yli tai kävele rantaa hitaan swimbaitin kanssa.",
+   "eating": "Erittäin hyvä valkoinen liha.",
+   "care": "Kaliforniassa on alamitta. Käytä haavia.",
+   "baits": [
+    "Elävä anjovis",
+    "Elävä grunion",
+    "Mustekala"
+   ],
+   "lures": [
+    "Swimbait",
+    "Jerkki",
+    "Lusikka"
+   ],
+   "lookAlikes": {
+    "summerFlounder": "Kesäkampela elää Atlantin rannikolla."
+   }
+  },
+  "kelpBass": {
+   "name": "Leväbassi",
+   "summary": "Calico bass, eteläisen Kalifornian ruskolevämetsien suosikki.",
+   "identify": "Ruskea tai oliivinvärinen vartalo, vaaleita nelikulmaisia laikkuja ja piikikäs selkäevä.",
+   "where": "Levävyöt, kuohuvat karit ja riutat.",
+   "when": "Keväästä syksyyn.",
+   "tactics": "Heitä levän aukkoihin ja käännä kala heti.",
+   "eating": "Hyvä, mutta monet vapauttavat sen.",
+   "care": "Hidaskasvuinen: koko- ja saalisrajat ovat voimassa. Vapauta isot.",
+   "baits": [
+    "Elävä sardiini",
+    "Mustekala",
+    "Anjovis"
+   ],
+   "lures": [
+    "Ruohosuojattu swimbait",
+    "Raskas pintaviehe",
+    "Jerkki"
+   ],
+   "lookAlikes": {}
+  },
+  "pacificCod": {
+   "name": "Tyynenmerenturska",
+   "summary": "Alaskan, Japanin ja Korean turska, jota saadaan syvien hiekkapohjien yltä.",
+   "identify": "Ruskeanharmaa kirjava vartalo, kolme selkäevää, vaalea kylkiviiva ja pitkä leukaviiksi.",
+   "where": "Hiekka ja sora, enimmäkseen 50–250 m; talvella matalammalla.",
+   "when": "Talvella Koreassa ja Japanissa, keväästä syksyyn Alaskassa.",
+   "tactics": "Pompota jigiä pohjassa ja pidä se liikkeessä.",
+   "eating": "Mieto valkoinen liha, suosittu talvikeitoissa.",
+   "care": "Syvältä nostetut kalat eivät selviä hyvin. Lopeta, kun sinulla on tarpeeksi.",
+   "baits": [
+    "Mustekala",
+    "Silli",
+    "Meritursas"
+   ],
+   "lures": [
+    "Raskas metallijigi"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Turska elää pohjoisella Atlantilla."
+   }
+  },
+  "nileTilapia": {
+   "name": "Niilintilapia",
+   "summary": "Maailman viljellyin tilapia, nykyisin villinä lämpimissä järvissä koko tropiikissa.",
+   "identify": "Korkea harmaa vartalo, ohuita tummia juovia ja säännölliset raidat pyrstöevän poikki.",
+   "where": "Matalat järvet, lammet, hitaat joet ja tekojärvet.",
+   "when": "Ympäri vuoden lämpimässä vedessä. Aamut ja myöhäiset iltapäivät.",
+   "tactics": "Kalasta pienellä koukulla ja koholla kasvuston vieressä ja mäskää hieman.",
+   "eating": "Suosittu mieto valkoinen liha.",
+   "care": "Älä siirrä muihin vesiin, joissa se syrjäyttää alkuperäisiä kaloja.",
+   "baits": [
+    "Mato",
+    "Taikina",
+    "Leipä",
+    "Levä"
+   ],
+   "lures": [
+    "Pikkuruinen jigi",
+    "Pieni nymfi"
+   ],
+   "lookAlikes": {
+    "mozambiqueTilapia": "Mosambikintilapialla ei ole raitoja pyrstössä, ja koiraat muuttuvat mustiksi."
+   }
+  },
+  "nilePerch": {
+   "name": "Niilinahven",
+   "summary": "Victoriajärven, Albertjärven ja Niilin jätti.",
+   "identify": "Raskas hopeansininen vartalo, tumma silmä keltaisin renkain, kovera otsaprofiili ja pyöreä pyrstö.",
+   "where": "Suurten järvien kivikkoniemet ja jyrkänteet sekä putousten alapuoliset nopeat montut.",
+   "when": "Ympäri vuoden; kuivat kuukaudet ovat vakaimpia.",
+   "tactics": "Uistele suuria sukeltavia vieheitä kivikkorantoja pitkin tai kalasta elävällä tilapialla putousten alapuolisissa voimakkaissa pyörteissä.",
+   "eating": "Kiinteä valkoinen liha, viedään laajalti.",
+   "care": "Istutettu Victoriajärveen, Niilissä alkuperäinen. Tue painavaa kalaa vedessä.",
+   "baits": [
+    "Elävä tilapia"
+   ],
+   "lures": [
+    "Iso syvälle sukeltava vaappu",
+    "Iso pehmeä shad"
+   ],
+   "lookAlikes": {
+    "barramundi": "Barramundi elää Aasiassa ja Australiassa, ja sen vartalo on solakampi."
+   }
+  },
+  "africanTigerfish": {
+   "name": "Afrikantiikerikala",
+   "summary": "Sambesin ja Okavangon raidallinen taistelija, jonka hampaat lukittuvat kuin ansa.",
+   "identify": "Hopeinen vartalo, ohuet mustat raidat, punaiset ja keltaiset evät ja suuret näkyvät hampaat.",
+   "where": "Suuret lämpimät joet ja järvet kuten Kariba, virran ja jyrkänteiden lähellä.",
+   "when": "Elokuusta marraskuuhun, kun vesi lämpenee.",
+   "tactics": "Käytä teräsperuketta ja teräviä koukkuja, tee voimakas vastaisku ja odota hyppyjä. Moni kala sylkäisee koukun.",
+   "eating": "Ruotoinen ja harvoin syöty.",
+   "care": "Arka kuivalla: vapauta nopeasti. Käytä pitkiä pihtejä.",
+   "baits": [
+    "Kalafilee",
+    "Pieni elävä kala",
+    "Kapenta"
+   ],
+   "lures": [
+    "Lippa-viehe",
+    "Lusikka",
+    "Minnow-vaappu",
+    "Clouser-perho"
+   ],
+   "lookAlikes": {}
+  },
+  "sharptoothCatfish": {
+   "name": "Jättikonnamonni",
+   "summary": "Etelä-Afrikassa barbel: sitkeä, ilmaa hengittävä monni koko Afrikassa.",
+   "identify": "Pitkä tumma vartalo, litteä luinen pää, neljä paria viiksisäikeitä ja pitkät pehmeät selkä- ja peräevät.",
+   "where": "Patoaltaat, hitaat joet, suot ja tulvatasangot.",
+   "when": "Lämpimät kuukaudet, etenkin sateen jälkeen ja yöllä.",
+   "tactics": "Heitä voimakkaasti tuoksuva syötti lähelle kaislikkoa ja jätä pohjaan.",
+   "eating": "Syödään laajasti.",
+   "care": "Varo teräviä rintapiikkejä. Afrikassa vapauta ripeästi; missä se on vieraslaji, kuten Intiassa ja Brasiliassa, noudata paikallisia sääntöjä, jotka voivat kieltää vapauttamisen.",
+   "baits": [
+    "Kalan pää",
+    "Kananmaksa",
+    "Mato",
+    "Rapu"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Iso perho"
+   ],
+   "lookAlikes": {}
+  },
+  "smallmouthYellowfish": {
+   "name": "Pienisuukeltabarbi",
+   "summary": "Vaalin ja Oranjejoen klassinen jokikala, kokoonsa nähden vahva.",
+   "identify": "Solakka oliivinkultainen vartalo, pieni alaspäin suuntautunut suu ja kaksi paria viiksisäikeitä.",
+   "where": "Nopeat kosket ja kivipohjaiset virrat.",
+   "when": "Syyskuusta huhtikuuhun.",
+   "tactics": "Ajelehdita nymfejä lyhyellä siimalla koskien läpi ja nosta jokaisesta pysähdyksestä.",
+   "eating": "Yleensä vapautetaan.",
+   "care": "Suojattu koko- ja saalisrajoilla. Monet seurat pyytävät vapauttamaan kaikki.",
+   "baits": [
+    "Mato",
+    "Maissi",
+    "Rapu",
+    "Taikina"
+   ],
+   "lures": [
+    "Painotettu nymfi",
+    "Pieni lippa-viehe"
+   ],
+   "lookAlikes": {}
+  },
+  "mozambiqueTilapia": {
+   "name": "Mosambikintilapia",
+   "summary": "Etelä-Afrikassa blue kurper, lämpimien jokien ja laguunien sitkeä tilapia.",
+   "identify": "Harmaan oliivinvärinen korkea vartalo; kutevat koiraat muuttuvat mustiksi, kurkku valkoinen ja evien reunat punaiset.",
+   "where": "Kasvustoiset reunat, hitaat joet, patoaltaat ja murtovetiset laguunit.",
+   "when": "Keväästä syksyyn.",
+   "tactics": "Kalasta kevyellä koholla kaislikon lähellä tai pienellä lipalla pesien luona keväällä.",
+   "eating": "Hyvä valkoinen liha.",
+   "care": "Kotiseudullaan vaarantunut risteytymisen vuoksi niilintilapian kanssa, mutta Australiassa haittakala, jota ei saa päästää takaisin.",
+   "baits": [
+    "Mato",
+    "Maissi",
+    "Taikina"
+   ],
+   "lures": [
+    "Pieni lippa-viehe",
+    "Pikkuruinen pehmytviehe",
+    "Nymfi"
+   ],
+   "lookAlikes": {
+    "nileTilapia": "Niilintilapialla on säännölliset raidat pyrstöevän poikki."
+   }
+  },
+  "peacockBass": {
+   "name": "Riikinkukkoahven",
+   "summary": "Tucunaré, Amazonin ja Floridan kanavien räjähtävä pintasaalistaja.",
+   "identify": "Kullanvihreä vartalo, kolme tummaa juovaa tai laikkua ja renkaan ympäröimä silmätäplä pyrstössä.",
+   "where": "Laguunit, hitaat joet, tekojärvet ja kanavat uppopuiden lähellä.",
+   "when": "Kuiva kausi, kun vesi on matalalla ja kirkasta.",
+   "tactics": "Uita äänekästä pintaviehettä puiden ohi ja käytä vahvaa siimaa. Heitä uudelleen ohilyönnin jälkeen.",
+   "eating": "Hyvä valkoinen liha; vapauttaminen on yleistä.",
+   "care": "Jätä poikasia vartioivat parit rauhaan. Monissa Brasilian osavaltioissa on rajoituksia.",
+   "baits": [
+    "Elävä kala",
+    "Katkarapu"
+   ],
+   "lures": [
+    "Potkuriviehe",
+    "Siksak-pintaviehe",
+    "Minnow",
+    "Streamer-perho"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenDorado": {
+   "name": "Kultadorado",
+   "summary": "Paraná- ja Uruguayjokien kultainen tiikeri, kuuluisa hypyistään.",
+   "identify": "Kirkkaan kultainen vartalo, ohuita tummia viivoja, vahvat leuat ja oranssi pyrstö, jossa on musta raita.",
+   "where": "Nopea vesi, kivisärkät ja jokisuut Paraná-, Paraguay- ja Uruguayjoen vesistöissä.",
+   "when": "Elokuusta marraskuuhun ja lämpimälle kaudelle siellä, missä sallittu.",
+   "tactics": "Heitä nopean virran yli rantojen ja kivien lähellä teräsperukkeella. Iske koukku lujasti kiinni.",
+   "eating": "Hyvä, mutta lähes kaikkialla pyydetään vapauttamaan.",
+   "care": "Vain pyydystä ja vapauta monissa maakunnissa ja osavaltioissa. Rauhoitettu kudun ajan.",
+   "baits": [
+    "Elävä ankerias",
+    "Elävä morenita",
+    "Elävä sábalo"
+   ],
+   "lures": [
+    "Minnow-vaappu",
+    "Lusikka",
+    "Iso streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "pacu": {
+   "name": "Paku",
+   "summary": "Paranán ja Pantanalin pyöreä, voimakas hedelmänsyöjä.",
+   "identify": "Korkea, litteä harmaa vartalo, kellanoranssi vatsa ja poskihampaita muistuttavat hampaat.",
+   "where": "Tulvametsä, hedelmäpuiden reunustamat joenrannat ja syvät mutkat.",
+   "when": "Korkean veden aikaan, kun hedelmät putoavat, noin marraskuusta maaliskuuhun rauhoitusaikojen ulkopuolella.",
+   "tactics": "Pudota hedelmä tai taikina hiljaa puiden alle ja anna vajota luonnollisesti.",
+   "eating": "Suosittu ruokakala.",
+   "care": "Rauhoitettu kutuaikana (piracema). Alamittoja on.",
+   "baits": [
+    "Hedelmä",
+    "Rapu",
+    "Maissi",
+    "Taikina"
+   ],
+   "lures": [
+    "Hedelmää jäljittelevä perho"
+   ],
+   "lookAlikes": {
+    "tambaqui": "Mustapaku elää Amazonissa ja Orinocossa ja on alta tummempi."
+   }
+  },
+  "redBelliedPiranha": {
+   "name": "Punapiraija",
+   "summary": "Amazonin ja Pantanalin kuuluisa piraija: pieni, rohkea ja helppo pyytää.",
+   "identify": "Korkea hopeanharmaa vartalo, punainen kurkku ja vatsa sekä vahva hampaikas alaleuka.",
+   "where": "Hitaat joet, laguunit ja tulvatasangot.",
+   "when": "Kuiva kausi, kun kalat kerääntyvät kutistuviin lammikoihin.",
+   "tactics": "Käytä lyhyttä teräsperuketta ja tee vastaisku ensimmäiseen nykäisyyn.",
+   "eating": "Käytetään keittoon.",
+   "care": "Hampaat viiltävät syvälle. Pidä kiinni pään takaa ja irrota koukku pihdeillä.",
+   "baits": [
+    "Raaka liha",
+    "Kalasuikale"
+   ],
+   "lures": [
+    "Pieni metallilusikka"
+   ],
+   "lookAlikes": {
+    "pacu": "Pakulla on litteät murskaavat hampaat, ja se kasvaa paljon suuremmaksi."
+   }
+  },
+  "spottedSorubim": {
+   "name": "Täpläsurubi",
+   "summary": "Pintado eli surubí, Paraná- ja São Franciscojoen suuri täplikäs monni.",
+   "identify": "Pitkä harmaa vartalo, pyöreitä mustia täpliä, pitkä litteä pää ja kuusi viiksisäiettä.",
+   "where": "Syvät uomat, joenmutkat ja montut.",
+   "when": "Lämpimät kuukaudet rauhoitusajan ulkopuolella. Yö on paras.",
+   "tactics": "Kalasta isolla elävällä syötillä syvän uoman pohjassa ja anna kalan lähteä ennen vastaiskua.",
+   "eating": "Erittäin hyvä, lähes ruodoton liha.",
+   "care": "Kannat pienenevät. Kunnioita rauhoitusaikoja ja kokorajoja ja vapauta suuret kalat.",
+   "baits": [
+    "Elävä ankerias",
+    "Elävä kala",
+    "Kalasuikale"
+   ],
+   "lures": [
+    "Iso syvälle sukeltava vaappu"
+   ],
+   "lookAlikes": {}
+  },
+  "tambaqui": {
+   "name": "Mustapaku",
+   "summary": "Amazonin suurin suomupeitteinen hedelmänsyöjä.",
+   "identify": "Korkea vartalo, päältä tumman oliivinvärinen ja alta musta, vahvat pähkinöitä murskaavat hampaat.",
+   "where": "Amazonin ja Orinocon tulvametsät ja järvet.",
+   "when": "Korkean veden aikaan, kun hedelmät ja siemenet putoavat.",
+   "tactics": "Läpsytä pintaa kevyesti vavan kärjellä kuin putoavat hedelmät ja anna sitten syötin vajota.",
+   "eating": "Amazonin rakastetuimpia ruokakaloja.",
+   "care": "Brasiliassa on rauhoitusaika ja alamitta.",
+   "baits": [
+    "Hedelmä",
+    "Siemen",
+    "Taikina",
+    "Maissi"
+   ],
+   "lures": [
+    "Hedelmää jäljittelevä perho"
+   ],
+   "lookAlikes": {
+    "pacu": "Pakulla on kellanoranssi vatsa, ja se elää etelämpänä."
+   }
+  },
+  "trahira": {
+   "name": "Trahira",
+   "summary": "Traíra eli tararira, koko Etelä-Amerikan lampien ja hitaiden vesien raju väijyjä.",
+   "identify": "Pyöreä ruskea kirjava vartalo, suuri pää ja paljon hampaita, ei pientä rasvaevää.",
+   "where": "Ruohikkoiset lammet, laguunit ja hitaat purot.",
+   "when": "Lämpimät kuukaudet; kuumat, tyynet päivät.",
+   "tactics": "Uita ruohosuojattua sammakkoviehettä hitaasti kasvien päällä ja käytä teräsperuketta.",
+   "eating": "Maukas mutta täynnä pieniä ruotoja.",
+   "care": "Puree vielä nostamisen jälkeen. Pidä sormet loitolla ja käytä pihtejä.",
+   "baits": [
+    "Kalasuikale",
+    "Pieni elävä kala",
+    "Sammakko"
+   ],
+   "lures": [
+    "Ruohosuojattu sammakko",
+    "Pintavaappu",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pejerrey": {
+   "name": "Pejerrey",
+   "summary": "Argentiinan laguunien hopeakylkikala ja syy kokonaisiin kohokalastustalviin.",
+   "identify": "Solakka, kirkas vartalo, selvä hopeinen juova ja pieni suippo suu.",
+   "where": "Pampan laguunit, tekojärvet ja Río de la Plata.",
+   "when": "Viileät kuukaudet, noin toukokuusta syyskuuhun.",
+   "tactics": "Kalasta kolmella pienellä peräkkäisellä koholla, syötit eri syvyyksillä, ja ajelehdi tuulen mukana.",
+   "eating": "Hienostunut valkoinen liha, paikallinen suosikki.",
+   "care": "Buenos Airesin maakunnassa on saalisrajat ja rauhoitusajat.",
+   "baits": [
+    "Pieni elävä kala",
+    "Mato",
+    "Kalasuikale"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "arapaima": {
+   "name": "Arapaima",
+   "summary": "Pirarucu, maailman suurimpia makean veden kaloja, joka nousee pintaan hengittämään ilmaa.",
+   "identify": "Hyvin pitkä vartalo, valtavat suomut, edestä harmaanvihreä ja pyrstöä kohti punainen, litteä luinen pää.",
+   "where": "Amazonin ja Essequibon järvet ja hitaat sivuhaarat; istutettu lampiin Thaimaassa.",
+   "when": "Kuiva kausi, kun järvet jäävät erilleen joesta.",
+   "tactics": "Odota, että kala näyttäytyy pinnassa, heitä sen eteen ja iske koukku lujasti useaan kertaan.",
+   "eating": "Perinteinen ruoka; vain säädellystä kalastuksesta.",
+   "care": "Suojeltu suurimmassa osassa levinneisyysaluettaan. Kalasta vain luvallisen oppaan kanssa ja pidä kala vedessä, jossa se voi hengittää.",
+   "baits": [
+    "Elävä kala",
+    "Kuollut kala"
+   ],
+   "lures": [
+    "Iso streamer",
+    "Pehmytviehe"
    ],
    "lookAlikes": {}
   }

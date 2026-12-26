@@ -1792,6 +1792,1878 @@
     "Jig slow-pitch"
    ],
    "lookAlikes": {}
+  },
+  "japaneseSeabass": {
+   "name": "Robalo-japonês",
+   "summary": "O suzuki, o peixe mais procurado com amostra nas costas do Japão e da Coreia. Caça desde a rebentação até bem longe rio acima, dentro das cidades.",
+   "identify": "Corpo longo e prateado com o dorso cinzento-esverdeado, boca grande e cauda bifurcada. Os jovens costumam ter pequenas manchas pretas no dorso e na barbatana dorsal.",
+   "where": "Portos, desembocaduras, praias com ondulação e rios de maré, muitas vezes perto das luzes das pontes à noite.",
+   "when": "Primavera e outono são as melhores épocas. Come com a maré a correr, à noite e com pouca luz.",
+   "tactics": "Lança a cruzar as linhas de corrente e as margens de luz e deixa a amostra derivar. Mantém a linha esticada, porque o peixe sacode a cabeça à superfície.",
+   "eating": "Carne branca e firme, boa como sashimi quando vem de água limpa.",
+   "care": "Os grandes são quase sempre libertados. Evita comer peixes de portos poluídos.",
+   "baits": [
+    "Camarão vivo",
+    "Poliqueta de areia",
+    "Peixinhos vivos"
+   ],
+   "lures": [
+    "Minnow plug",
+    "Amostra vibrante",
+    "Shad macio",
+    "Pencil de superfície"
+   ],
+   "lookAlikes": {
+    "europeanSeaBass": "O robalo-europeu é um peixe do Atlântico e do Mediterrâneo e, adulto, não tem manchas escuras."
+   }
+  },
+  "redSeabream": {
+   "name": "Pargo-japonês",
+   "summary": "O madai, o peixe das comemorações no Japão e um dos principais alvos da pesca de barco em todo o leste da Ásia.",
+   "identify": "Corpo rosado a vermelho com pequenos pontos azul-vivos, testa alta e borda traseira da cauda escura.",
+   "where": "Recifes e bordas de cascalho e areia, principalmente entre 20 e 100 m. Na primavera vem para águas menos fundas.",
+   "when": "A primavera, antes da desova, é o auge. O outono traz muitos peixes menores.",
+   "tactics": "Deixa descer um jig de borracha com cabeça deslizante até ao fundo e recolhe devagar e a ritmo constante. Não ferres nos primeiros toques; continua a recolher até a cana vergar.",
+   "eating": "Um dos peixes de mesa mais valorizados da Ásia, cru, grelhado ou no vapor.",
+   "care": "Traz devagar os peixes de águas fundas e respeita os tamanhos mínimos locais.",
+   "baits": [
+    "Camarão",
+    "Krill",
+    "Tira de lula"
+   ],
+   "lures": [
+    "Tai rubber jig",
+    "Jig de metal lento",
+    "Grub de plástico macio"
+   ],
+   "lookAlikes": {
+    "australasianSnapper": "O pargo-australiano é quase idêntico, mas vive nas águas da Austrália e da Nova Zelândia."
+   }
+  },
+  "blackSeabream": {
+   "name": "Sargo-negro-japonês",
+   "summary": "O kurodai ou chinu, um esparídeo desconfiado de portos e estuários do Japão a Taiwan.",
+   "identify": "Corpo alto, cinzento-prateado escuro, com faixas fracas, espinhos fortes e uma boca cheia de dentes trituradores.",
+   "where": "Muralhas de porto, criadouros de ostras, molhes e barras de rio com água salobra.",
+   "when": "A corrida de desova na primavera e o começo do verão são o melhor. Ativo em água turva e ao entardecer.",
+   "tactics": "Deixa descer um caranguejo rente a uma muralha quase sem peso e vigia a linha. Nos baixios, arrasta devagar uma amostra pequena pelo fundo.",
+   "eating": "Boa carne branca, melhor nos meses frios.",
+   "care": "Muitos são libertados. Cuidado com os espinhos afiados da dorsal.",
+   "baits": [
+    "Caranguejo",
+    "Camarão",
+    "Mexilhão",
+    "Poliqueta de areia"
+   ],
+   "lures": [
+    "Crankbait pequeno",
+    "Amostra rastejante de fundo",
+    "Popper de superfície"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "O sargo-de-barbatanas-amarelas tem as barbatanas inferiores amarelas e só vive no leste da Austrália."
+   }
+  },
+  "largeheadHairtail": {
+   "name": "Peixe-espada",
+   "summary": "Uma fita prateada de dentes ferozes, pescada em quantidade à noite em pontões e barcos.",
+   "identify": "Corpo muito longo, achatado, prateado como espelho e sem escamas, cauda pontuda sem barbatana e presas compridas.",
+   "where": "Águas costeiras e baías fundas. Sobe em direção à superfície à noite.",
+   "when": "Do fim do verão ao começo do inverno. Noite e amanhecer são o melhor.",
+   "tactics": "Usa um terminal curto de aço. Levanta o isco devagar e para: o peixe-espada costuma segui-lo para cima e ficar na vertical por baixo dele.",
+   "eating": "Carne branca e delicada, grelhada ou frita.",
+   "care": "Os dentes cortam a sério. Segura o peixe atrás da cabeça com um pano ou um alicate de preensão.",
+   "baits": [
+    "Tira de peixe",
+    "Sardinha",
+    "Peixe pequeno inteiro"
+   ],
+   "lures": [
+    "Jig de metal",
+    "Plástico macio luminoso",
+    "Cabeça de jig tenya"
+   ],
+   "lookAlikes": {}
+  },
+  "japaneseHorseMackerel": {
+   "name": "Carapau-japonês",
+   "summary": "O aji, o peixe do dia a dia nos pontões japoneses e de quem pesca com material leve.",
+   "identify": "Corpo esguio verde-prateado com um tom amarelado e uma fileira de escamas duras e cortantes na lateral.",
+   "where": "Portos, pontões e baías, em cardumes. Junta-se debaixo das luzes à noite.",
+   "when": "Do começo do verão ao outono. Entardecer e amanhecer trazem os cardumes.",
+   "tactics": "Pesca com uma fieira de anzóis pequenos com pena junto ao engodo, ou deixa uma cabeça de jig de um grama afundar devagar debaixo de uma luz.",
+   "eating": "Excelente cru, frito ou seco.",
+   "care": "A boca rasga-se facilmente, por isso levanta-o com cuidado e usa o camaroeiro.",
+   "baits": [
+    "Krill",
+    "Camarão pequeno",
+    "Tira de peixe"
+   ],
+   "lures": [
+    "Cabeça de jig minúscula com minhoca",
+    "Sabiki",
+    "Micro jig"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "O carapau é um peixe da Europa e da África Ocidental."
+   }
+  },
+  "japaneseAmberjack": {
+   "name": "Lírio-japonês",
+   "summary": "O buri ou hamachi, um favorito do inverno no Japão e na Coreia pelas corridas fortes.",
+   "identify": "Corpo em forma de torpedo, dorso azul-esverdeado, barriga prateada e uma faixa amarela do focinho à cauda.",
+   "where": "Recifes, pontas e baixios de alto-mar varridos pela correnteza.",
+   "when": "Outono e inverno para os grandes e gordos; os jovens perto da costa no verão.",
+   "tactics": "Trabalha um jig de metal depressa do fundo para cima. Afasta cedo o peixe do recife.",
+   "eating": "Carne saborosa e gorda, melhor no inverno.",
+   "care": "Mata e sangra logo os que fores comer; liberta os outros rapidamente.",
+   "baits": [
+    "Carapau vivo",
+    "Sardinha",
+    "Lula"
+   ],
+   "lures": [
+    "Jig de metal",
+    "Pencil de mergulho",
+    "Popper"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "A seriola-de-cauda-amarela tem a barbatana peitoral claramente mais curta que a pélvica, e o canto da maxila superior é arredondado, não quadrado.",
+    "greaterAmberjack": "O lírio é mais alto e tem uma faixa escura que atravessa o olho."
+   }
+  },
+  "japaneseSpanishMackerel": {
+   "name": "Serra-japonesa",
+   "summary": "O sawara, um predador costeiro veloz do Japão, da Coreia e do mar Amarelo.",
+   "identify": "Corpo prateado, longo e esguio, com várias fileiras de pequenas manchas escuras e dentes de navalha.",
+   "where": "Baías e costa aberta perto de cardumes de biqueirão.",
+   "when": "Primavera e outono. De manhã, procura peixes-isco a saltar na superfície.",
+   "tactics": "Lança um jig compacto para lá dos peixes que estão a comer e recolhe depressa mesmo abaixo da superfície. Um terminal curto de aço poupa amostras.",
+   "eating": "Carne macia e suave, melhor grelhada ou levemente selada.",
+   "care": "Atenção aos dentes ao desanzolar. A carne pisa-se com facilidade, por isso refrigera-o logo.",
+   "baits": [
+    "Sardinha viva",
+    "Tira de peixe"
+   ],
+   "lures": [
+    "Jig de metal",
+    "Blade bait",
+    "Minnow rápido"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "A serra-tigre tem barras finas e onduladas no lugar das manchas."
+   }
+  },
+  "oliveFlounder": {
+   "name": "Linguado-japonês",
+   "summary": "O hirame, o cobiçado peixe achatado das costas arenosas do leste da Ásia.",
+   "identify": "Peixe achatado com os olhos do lado esquerdo, castanho-oliva com manchas claras e escuras, boca grande e dentes visíveis.",
+   "where": "Praias de areia, desembocaduras e canais até cerca de 100 m.",
+   "when": "Do outono à primavera. A primeira luz numa praia de areia é o melhor.",
+   "tactics": "Percorre as margens dos regos com lançamentos lentos rente ao fundo. Com isco vivo, espera depois do primeiro toque antes de levantar.",
+   "eating": "Um dos melhores peixes para sashimi.",
+   "care": "Liberta os linguados pequenos; muitas regiões fixam um tamanho mínimo.",
+   "baits": [
+    "Sardinha viva",
+    "Carapau vivo",
+    "Poliqueta de areia"
+   ],
+   "lures": [
+    "Minnow plug",
+    "Shad macio em cabeça de jig",
+    "Jig de metal"
+   ],
+   "lookAlikes": {}
+  },
+  "orangeSpottedGrouper": {
+   "name": "Garoupa-de-pintas-laranja",
+   "summary": "Um forte caçador de emboscada de estuários e recifes quentes, do Golfo Pérsico a Taiwan.",
+   "identify": "Corpo grosso cor de areia coberto de pequenas pintas castanho-alaranjadas, com cinco barras escuras inclinadas e fracas e cauda arredondada.",
+   "where": "Canais de mangal, recifes rochosos, naufrágios e muralhas de porto.",
+   "when": "Todo o ano em água quente, melhor com a maré a correr.",
+   "tactics": "Usa material forte e afasta o peixe do fundo nos primeiros segundos, antes que chegue à toca.",
+   "eating": "Carne branca e firme, muito valorizada.",
+   "care": "As populações estão sob pressão. Liberta os reprodutores e tira o ar ou usa um lastro nos peixes trazidos do fundo.",
+   "baits": [
+    "Camarão vivo",
+    "Tainha viva",
+    "Lula"
+   ],
+   "lures": [
+    "Shad macio",
+    "Minnow de mergulho fundo",
+    "Jig lento"
+   ],
+   "lookAlikes": {}
+  },
+  "mangroveJack": {
+   "name": "Pargo-do-mangal",
+   "summary": "Famoso pelo ataque mais violento para o seu tamanho nos canais tropicais.",
+   "identify": "Corpo bronze-avermelhado a vermelho-tijolo, caninos longos e cauda um pouco reta. Os jovens têm barras claras.",
+   "where": "Troncos submersos, raízes de mangal e lajes nos canais; os adultos vão para recifes de alto-mar.",
+   "when": "Meses quentes, melhor ao amanhecer, ao entardecer e na vazante.",
+   "tactics": "Lança encostado à madeira e fecha o travão. Os dois primeiros metros decidem a luta.",
+   "eating": "Muito bom de comer. Em recifes, certifica-te de que não é o pargo-vermelho do Indo-Pacífico (Lutjanus bohar), um peixe parecido com alto risco de ciguatera.",
+   "care": "Cresce devagar: respeita o limite de capturas e liberta depressa os grandes de recife.",
+   "baits": [
+    "Camarão vivo",
+    "Tainha viva",
+    "Tira de peixe"
+   ],
+   "lures": [
+    "Minnow de meia-água rasa",
+    "Camarão de plástico macio",
+    "Popper de superfície"
+   ],
+   "lookAlikes": {
+    "redSnapper": "O pargo-vermelho do Atlântico Ocidental é mais rosado e vive em recifes fundos, não em canais."
+   }
+  },
+  "narrowBarredMackerel": {
+   "name": "Serra-tigre",
+   "summary": "O grande velocista das costas do Índico e do Pacífico Ocidental, chamado kanad, tenggiri ou Spanish mackerel.",
+   "identify": "Corpo longo, azul-aço e prata, com muitas barras finas e onduladas e dentes como facas.",
+   "where": "Bordas de recife, pontas e linhas de correnteza, perto da superfície.",
+   "when": "Acompanha os peixes-isco ao longo da costa; a época muda de um lugar para outro, muitas vezes nos meses mais frescos.",
+   "tactics": "Faz corrico rápido junto aos declives ou deixa um isco vivo à deriva com aço. Deixa a primeira arrancada correr com o travão leve.",
+   "eating": "Postas excelentes. Em algumas áreas de recife os grandes podem ter ciguatera.",
+   "care": "Muito pescado em vários países. Fica só com o necessário.",
+   "baits": [
+    "Sarda viva",
+    "Agulha inteira",
+    "Lula"
+   ],
+   "lures": [
+    "Minnow de corrico rápido",
+    "Jig de metal",
+    "Colher"
+   ],
+   "lookAlikes": {
+    "wahoo": "A cavala-da-índia tem o focinho mais longo, barras mais vivas e uma barbatana dorsal longa e baixa.",
+    "kingMackerel": "A sarda-rei vive no Atlântico Ocidental e, adulta, não tem barras."
+   }
+  },
+  "cobia": {
+   "name": "Cobia",
+   "summary": "Um peixe curioso e forte que segue arraias, tartarugas e boias e muitas vezes chega até ao barco.",
+   "identify": "Corpo longo castanho-escuro com uma faixa mais clara, cabeça achatada e uma fileira de espinhos curtos e separados no dorso.",
+   "where": "Boias, naufrágios, pontões e à volta de grandes arraias em águas costeiras quentes.",
+   "when": "Primavera e verão na maioria das costas.",
+   "tactics": "Procura os peixes à superfície e lança à frente deles. Desimpede o convés antes de meteres um a bordo, porque lutam muito dentro do barco.",
+   "eating": "Carne branca, firme e suave.",
+   "care": "Usa um camaroeiro grande ou liberta-o junto ao barco; uma cobia ainda com forças é perigosa no convés.",
+   "baits": [
+    "Enguia viva",
+    "Caranguejo vivo",
+    "Lula",
+    "Peixes pequenos"
+   ],
+   "lures": [
+    "Jig bucktail",
+    "Plástico macio grande"
+   ],
+   "lookAlikes": {}
+  },
+  "giantTrevally": {
+   "name": "Xaréu-gigante",
+   "summary": "O GT, o peixe mais forte das bordas de recife tropicais e o sonho de quem pesca com popper.",
+   "identify": "Corpo alto prateado a cinzento-escuro, cabeça íngreme, olho grande e escamas duras antes da cauda.",
+   "where": "Passagens de recife, bocas de canal, baixios e lagunas com correnteza forte.",
+   "when": "Meses quentes, com a maré a correr ao amanhecer e ao entardecer.",
+   "tactics": "Lança a cruzar a corrente na borda do recife e trabalha a amostra com energia. Luta com o travão fechado e mantém-te longe do coral.",
+   "eating": "Comestível, mas os grandes podem ter ciguatera.",
+   "care": "É quase sempre libertado. Usa anzóis simples sem barbela e apoia o corpo.",
+   "baits": [
+    "Peixes vivos",
+    "Cabeça de peixe fresca"
+   ],
+   "lures": [
+    "Popper grande",
+    "Stickbait",
+    "Jig de metal",
+    "Mosca de peixe-isco"
+   ],
+   "lookAlikes": {
+    "crevalleJack": "O xaréu tem uma mancha escura na barbatana peitoral e vive no Atlântico."
+   }
+  },
+  "talangQueenfish": {
+   "name": "Peixe-rainha",
+   "summary": "Um peixe tropical prateado e saltador que ataca amostras de superfície em baías rasas.",
+   "identify": "Corpo achatado, longo e prateado, com cinco a oito manchas escuras na parte de cima da lateral e boca grande.",
+   "where": "Baías, bocas de estuário, ancoradouros e praias.",
+   "when": "Meses quentes, melhor nas primeiras horas da enchente.",
+   "tactics": "Lança para as caçadas à superfície e recolhe depressa com pausas. Mantém a linha esticada quando o peixe saltar.",
+   "eating": "Razoável se sangrado e fresco.",
+   "care": "Os espinhos das barbatanas podem picar. Manuseia com cuidado.",
+   "baits": [
+    "Sardinha viva",
+    "Tira de peixe"
+   ],
+   "lures": [
+    "Popper",
+    "Jig chato de metal",
+    "Pencil de superfície"
+   ],
+   "lookAlikes": {}
+  },
+  "sailfish": {
+   "name": "Veleiro",
+   "summary": "Um dos peixes mais rápidos do mar e um clássico da pesca ao largo com material leve.",
+   "identify": "Enorme barbatana dorsal azul em forma de vela, bico longo e corpo esguio azul-escuro com barras claras.",
+   "where": "Águas quentes abertas, bordas de correnteza e declives, muitas vezes perto da costa nos trópicos.",
+   "when": "Quando as correntes quentes empurram os peixes-isco para a borda da plataforma; a época depende da costa.",
+   "tactics": "Faz corrico ou usa papagaios com isco vivo e anzóis circulares. Deixa o peixe virar antes de esticares a linha.",
+   "eating": "Raramente comido; é quase sempre libertado.",
+   "care": "Mantém o peixe na água para a fotografia e reanima-o ao lado do barco em andamento.",
+   "baits": [
+    "Chicharro vivo",
+    "Ballyhoo montado",
+    "Sardinha viva"
+   ],
+   "lures": [
+    "Saia de corrico",
+    "Teaser com mosca"
+   ],
+   "lookAlikes": {}
+  },
+  "wahoo": {
+   "name": "Cavala-da-índia",
+   "summary": "Um velocista listrado e solitário de mar aberto, conhecido pelas primeiras corridas fulminantes.",
+   "identify": "Corpo muito longo azul e prata com barras verticais vivas, focinho em forma de bico e dentes juntos.",
+   "where": "Declives, montes submarinos e objetos flutuantes em água azul.",
+   "when": "Correntes quentes; em muitas ilhas os melhores aparecem nos meses mais frescos.",
+   "tactics": "Faz corrico rápido junto ao declive com aço. Não abrandes o barco depois do primeiro ataque, porque muitas vezes vêm outros.",
+   "eating": "Carne branca e firme excelente.",
+   "care": "Os dentes cortam até ao osso. Mantém-no longe dos pés e das mãos.",
+   "baits": [
+    "Ballyhoo montado",
+    "Chicharro vivo"
+   ],
+   "lures": [
+    "Amostra jet de alta velocidade",
+    "Minnow de mergulho fundo",
+    "Jig de metal"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "A serra-tigre tem o focinho mais curto e barras mais finas e apagadas."
+   }
+  },
+  "skipjackTuna": {
+   "name": "Gaiado",
+   "summary": "Um atum pequeno e incansável que se alimenta em grandes cardumes debaixo das aves.",
+   "identify": "Dorso azul-escuro, barriga prateada com quatro a seis listras escuras longitudinais e sem escamas na maior parte do corpo.",
+   "where": "Mar aberto e baixios afastados, às vezes perto de costas fundas.",
+   "when": "Meses quentes em mares temperados, todo o ano nos trópicos.",
+   "tactics": "Procura as aves, para antes de chegares ao cardume e lança amostras pequenas de metal pela borda dele.",
+   "eating": "Carne escura e de sabor forte, selada, seca ou em conserva.",
+   "care": "Sangra-o e põe-no logo em gelo: o atum quente pode causar intoxicação.",
+   "baits": [
+    "Biqueirão vivo",
+    "Tira de peixe"
+   ],
+   "lures": [
+    "Jig de metal pequeno",
+    "Pena",
+    "Colher de corrico"
+   ],
+   "lookAlikes": {
+    "yellowfinTuna": "O atum-albacora tem barbatanas amarelas e não tem listras na barriga.",
+    "atlanticBonito": "O sarrajão tem listras inclinadas no dorso, não na barriga."
+   }
+  },
+  "greaterAmberjack": {
+   "name": "Lírio",
+   "summary": "O peso-pesado dos naufrágios e recifes em mares quentes, respeitado pelo primeiro mergulho.",
+   "identify": "Corpo bronze a azul-prateado com uma faixa âmbar e uma listra escura que passa pelo olho até ao dorso.",
+   "where": "Naufrágios, montes submarinos e recifes íngremes, principalmente entre 20 e 100 m.",
+   "when": "Do fim da primavera ao outono no Mediterrâneo, por mais tempo nos trópicos.",
+   "tactics": "Deixa descer um isco vivo ou um jig até ao topo do naufrágio e trava a primeira arrancada com material forte.",
+   "eating": "Carne firme muito boa. Em algumas áreas tropicais os grandes podem ter ciguatera.",
+   "care": "Os tamanhos mínimos são comuns. Liberta os peixes de fundo com um peso de descida.",
+   "baits": [
+    "Lula viva",
+    "Sarda viva",
+    "Agulha viva"
+   ],
+   "lures": [
+    "Jig de metal",
+    "Stickbait grande",
+    "Minnow no corrico"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "A seriola-de-cauda-amarela é mais esguia, com uma faixa amarela nítida e cauda amarela."
+   }
+  },
+  "bonefish": {
+   "name": "Ubarana-focinho-de-rato",
+   "summary": "O fantasma cinzento dos baixios tropicais, famoso pela primeira corrida na pesca à mosca.",
+   "identify": "Corpo esguio prateado como espelho, focinho pontudo sobre uma boca pequena e cauda bem bifurcada.",
+   "where": "Baixios rasos de areia e erva ao lado de canais.",
+   "when": "Todo o ano nos trópicos. Maré a encher em baixios quentes é o melhor.",
+   "tactics": "Anda na água sem fazer barulho, procura caudas ou sombras, lança à frente e deixa o isco afundar antes de um puxão curto.",
+   "eating": "Cheio de espinhas e raramente comido.",
+   "care": "Liberta-o logo com as mãos molhadas, longe dos tubarões. Muitas zonas são só de captura e solta.",
+   "baits": [
+    "Camarão vivo",
+    "Caranguejo pequeno"
+   ],
+   "lures": [
+    "Mosca pequena para ubarana",
+    "Jig leve tipo skimmer"
+   ],
+   "lookAlikes": {}
+  },
+  "permit": {
+   "name": "Sernambiguara",
+   "summary": "O troféu mais difícil dos baixios das Caraíbas: olhos grandes, sentidos aguçados e muita força.",
+   "identify": "Corpo alto, achatado e prateado, cabeça arredondada, cauda preta em foice e muitas vezes uma mancha laranja na barriga.",
+   "where": "Baixios, bordas de canal e naufrágios.",
+   "when": "Da primavera ao outono, com a maré a correr em baixios quentes.",
+   "tactics": "Lança um caranguejo à frente de um peixe que está a comer, deixa afundar e espera. Mexe-o só um pouco.",
+   "eating": "Boa carne, mas a maioria é libertada.",
+   "care": "Manuseia-o pouco e liberta-o com forças. Há limites na Florida e no Belize.",
+   "baits": [
+    "Caranguejo vivo",
+    "Camarão"
+   ],
+   "lures": [
+    "Mosca de caranguejo",
+    "Jig bucktail pequeno"
+   ],
+   "lookAlikes": {}
+  },
+  "greatBarracuda": {
+   "name": "Barracuda-gigante",
+   "summary": "Um caçador de emboscada longo e dentado que fica parado sobre os recifes e ataca tudo o que brilha.",
+   "identify": "Corpo longo e prateado, cabeça pontuda com a mandíbula inferior saliente, presas grandes e manchas escuras na parte de baixo da lateral.",
+   "where": "Recifes, baixios, naufrágios e portos de mares quentes.",
+   "when": "Todo o ano nos trópicos.",
+   "tactics": "Recolhe a amostra o mais depressa que conseguires e não a deixes parar. Usa um terminal de aço.",
+   "eating": "Os grandes costumam ter ciguatera: não os comas.",
+   "care": "Usa um alicate comprido. Liberta os grandes dentro de água.",
+   "baits": [
+    "Peixe-agulha vivo",
+    "Tira de peixe"
+   ],
+   "lures": [
+    "Amostra de tubo",
+    "Colher de metal rápida",
+    "Plug de superfície"
+   ],
+   "lookAlikes": {}
+  },
+  "roosterfish": {
+   "name": "Peixe-galo-do-pacífico",
+   "summary": "A estrela de crista das praias do Pacífico, da Baixa Califórnia ao Equador.",
+   "identify": "Corpo prateado com duas faixas escuras curvas e sete espinhos longos em forma de pente no dorso.",
+   "where": "Praias com ondulação, baías arenosas e pontas rochosas perto da costa.",
+   "when": "Do fim da primavera ao outono no México, todo o ano mais ao sul.",
+   "tactics": "Faz corrico lento com isco vivo logo fora da rebentação, ou lança longe da praia. Espera que o peixe vire o isco.",
+   "eating": "Carne ruim; é quase sempre libertado.",
+   "care": "Liberta-o depressa; o peixe luta até à exaustão.",
+   "baits": [
+    "Tainha viva",
+    "Sardinha viva"
+   ],
+   "lures": [
+    "Popper",
+    "Stickbait",
+    "Mosca de peixe-isco"
+   ],
+   "lookAlikes": {}
+  },
+  "coralTrout": {
+   "name": "Garoupa-coral",
+   "summary": "O peixe de recife mais conhecido da Grande Barreira de Coral, tanto no anzol como no prato.",
+   "identify": "Corpo vermelho a castanho coberto de muitos pontinhos azuis, cauda reta e caninos fortes.",
+   "where": "Recifes de coral e declives, principalmente entre 5 e 40 m.",
+   "when": "Todo o ano; períodos de defeso protegem a desova em partes de Queensland.",
+   "tactics": "Deriva junto à borda do recife e levanta logo o peixe para longe do coral.",
+   "eating": "Carne branca magnífica, mas os grandes podem ter ciguatera, uma toxina que a cozedura não elimina. Segue as orientações locais sobre tamanho e área.",
+   "care": "Há regras rigorosas de tamanho, limite de capturas e época. Liberta com cuidado os que não têm a medida.",
+   "baits": [
+    "Sardinha",
+    "Lula",
+    "Peixes vivos"
+   ],
+   "lures": [
+    "Shad macio",
+    "Jig de metal lento",
+    "Popper de superfície"
+   ],
+   "lookAlikes": {}
+  },
+  "mulloway": {
+   "name": "Corvina-japonesa",
+   "summary": "Mulloway na Austrália, kob na África do Sul: o grande peixe noturno da rebentação e das barras de rio.",
+   "identify": "Corpo prateado-bronzeado com uma linha de pintas peroladas na lateral e cauda arredondada.",
+   "where": "Desembocaduras, curvas fundas, canais de praia e pontões.",
+   "when": "À noite, na viragem da maré. Meses quentes depois de chuva são bons.",
+   "tactics": "Pesca com um isco grande num rego fundo durante a viragem da maré e dá linha na primeira arrancada.",
+   "eating": "Boa carne branca nos peixes médios.",
+   "care": "As populações são escassas nos dois países. Liberta os grandes reprodutores e respeita os limites locais.",
+   "baits": [
+    "Tainha viva",
+    "Lula",
+    "Filete de peixe"
+   ],
+   "lures": [
+    "Plástico macio grande",
+    "Minnow com barbela",
+    "Amostra vibrante"
+   ],
+   "lookAlikes": {
+    "meagre": "A corvina é muito parecida, mas vive no Mediterrâneo e no Atlântico Oriental."
+   }
+  },
+  "australianSalmon": {
+   "name": "Salmão-australiano",
+   "summary": "Kahawai na Nova Zelândia: um peixe de rebentação lutador que anda em grandes cardumes.",
+   "identify": "Corpo esguio, dorso verde-acinzentado com manchas escuras, barriga prateada e cauda bifurcada de borda escura. Não é um salmão de verdade.",
+   "where": "Praias com ondulação, pontas rochosas e desembocaduras.",
+   "when": "Outono e inverno nas praias australianas, verão nas barras de rio da Nova Zelândia.",
+   "tactics": "Lança amostras de metal para lá do cardume e recolhe a ritmo constante. Mantém a pressão quando ele saltar.",
+   "eating": "Carne de sabor forte, boa fumada. Sangra logo.",
+   "care": "Esmaga as barbelas para libertar facilmente quando os cardumes são grandes.",
+   "baits": [
+    "Sardinha",
+    "Pipi",
+    "Lula"
+   ],
+   "lures": [
+    "Jig chato de metal",
+    "Popper",
+    "Plástico macio"
+   ],
+   "lookAlikes": {}
+  },
+  "silverTrevally": {
+   "name": "Xaréu-prateado",
+   "summary": "Um peixe de cardume pequeno e forte das baías do sul da Austrália e da Nova Zelândia.",
+   "identify": "Corpo azul-prateado com tom e barbatanas amarelos, boca pequena e mole e escamas duras perto da cauda.",
+   "where": "Baías, pontões, recifes e pontas sobre areia.",
+   "when": "Todo o ano, e perto da costa melhor nos meses quentes.",
+   "tactics": "Usa linha fina e engodo constante. Trabalha o peixe com suavidade, porque os lábios rasgam-se.",
+   "eating": "Bom quando sangrado e comido fresco.",
+   "care": "Devolve os pequenos. Muitos estados fixam tamanhos mínimos.",
+   "baits": [
+    "Camarão",
+    "Pedaço de sardinha",
+    "Lula"
+   ],
+   "lures": [
+    "Plástico macio pequeno",
+    "Micro jig"
+   ],
+   "lookAlikes": {}
+  },
+  "blackBream": {
+   "name": "Sargo-negro-australiano",
+   "summary": "Um esperto peixe de estuário do sul da Austrália e favorito da pesca ligeira com amostras.",
+   "identify": "Corpo alto de bronze-dourado a escuro, com barbatanas escuras e boca pequena.",
+   "where": "Troncos submersos, pilares de ponte, muros de pedra e baixios em estuários e lagoas costeiras.",
+   "when": "Primavera antes da desova e meses quentes. Manhãs claras e calmas.",
+   "tactics": "Lança perto dos abrigos com linha fina e pausas longas.",
+   "eating": "Carne branca e adocicada.",
+   "care": "Cresce devagar e vive até 30 anos. Liberta os grandes.",
+   "baits": [
+    "Camarão",
+    "Caranguejo",
+    "Poliqueta de areia"
+   ],
+   "lures": [
+    "Minnow duro pequeno",
+    "Grub macio",
+    "Blade"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "O sargo-de-barbatanas-amarelas tem as barbatanas inferiores amarelas e vive na costa leste."
+   }
+  },
+  "grassCarp": {
+   "name": "Carpa-herbívora",
+   "summary": "Uma grande carpa que come plantas, originária do Amur e do Yangtzé, introduzida em lagos de todo o mundo.",
+   "identify": "Corpo longo e roliço cor de oliva, escamas grandes de borda escura, cabeça larga e sem barbilhões.",
+   "where": "Charcas com vegetação, canais e rios lentos.",
+   "when": "Meses quentes, quando as plantas crescem. Dias de sol sem vento, perto da superfície.",
+   "tactics": "Engoda sem barulho com pão a boiar ou milho e lança ao lado. Conta com uma luta violenta junto ao camaroeiro.",
+   "eating": "Muito consumida na Ásia. Muitas espinhas pequenas.",
+   "care": "Em muitos lagos ocidentais é obrigatório libertá-la, e em alguns locais é protegida por controlar a vegetação.",
+   "baits": [
+    "Milho",
+    "Pão",
+    "Erva ou junco fresco",
+    "Boilies"
+   ],
+   "lures": [
+    "Mosca de pão"
+   ],
+   "lookAlikes": {
+    "commonCarp": "A carpa tem quatro barbilhões e uma barbatana dorsal longa."
+   }
+  },
+  "stripedSnakehead": {
+   "name": "Cabeça-de-cobra-listrado",
+   "summary": "O haruan, o principal peixe de superfície dos arrozais e charcas da Ásia.",
+   "identify": "Corpo longo, roliço e escuro, barriga clara, faixas inclinadas e cabeça parecida com a de uma cobra.",
+   "where": "Charcas com vegetação, arrozais, canais e pauis.",
+   "when": "Meses quentes e chuvosos. De manhã e no fim da tarde.",
+   "tactics": "Faz saltar um sapo artificial por cima da vegetação e conta até dois antes de ferrar.",
+   "eating": "Peixe popular na alimentação, usado em sopas para convalescentes.",
+   "care": "Não pesques os progenitores que guardam alevins vermelhos. Nunca leves peixes vivos para outras águas.",
+   "baits": [
+    "Rã viva",
+    "Minhoca",
+    "Peixes pequenos"
+   ],
+   "lures": [
+    "Sapo artificial",
+    "Spinnerbait",
+    "Sapo saltador de superfície"
+   ],
+   "lookAlikes": {
+    "northernSnakehead": "O cabeça-de-cobra-do-norte tem grandes manchas escuras como as de uma píton."
+   }
+  },
+  "northernSnakehead": {
+   "name": "Cabeça-de-cobra-do-norte",
+   "summary": "Um predador resistente ao frio da China, da Rússia e da Coreia, hoje também no leste da América do Norte.",
+   "identify": "Corpo longo castanho com manchas escuras tipo píton, cabeça achatada e barbatanas longas no dorso e na barriga.",
+   "where": "Vegetação rasa, remansos e rios lentos.",
+   "when": "Do fim da primavera ao começo do outono. Dias quentes e calmos perto de estruturas.",
+   "tactics": "Lança para cima dos tapetes de vegetação e usa linha forte para tirar o peixe.",
+   "eating": "Carne branca e firme, muito boa.",
+   "care": "É invasor nos EUA, onde as regras muitas vezes mandam abatê-lo. Informa-te antes de o libertar.",
+   "baits": [
+    "Peixes vivos",
+    "Rã",
+    "Minhoca"
+   ],
+   "lures": [
+    "Sapo oco",
+    "Chatterbait",
+    "Shad macio"
+   ],
+   "lookAlikes": {
+    "stripedSnakehead": "O cabeça-de-cobra-listrado tem faixas inclinadas, não manchas redondas."
+   }
+  },
+  "giantSnakehead": {
+   "name": "Cabeça-de-cobra-gigante",
+   "summary": "O toman, o peixe de água doce mais agressivo do Sudeste Asiático.",
+   "identify": "Corpo grosso azul-escuro quase preto, barriga branca e uma listra escura interrompida. Os jovens são laranja com duas listras pretas.",
+   "where": "Albufeiras, grandes rios e florestas inundadas.",
+   "when": "Todo o ano. De manhã cedo, quando os peixes sobem para respirar.",
+   "tactics": "Observa os peixes a respirar à superfície e lança logo para lá do círculo.",
+   "eating": "Consumido em muitos países.",
+   "care": "Deixa em paz os progenitores com bolas de alevins. Cuidado com os dentes fortes.",
+   "baits": [
+    "Peixes vivos",
+    "Rã"
+   ],
+   "lures": [
+    "Plug de superfície",
+    "Crankbait de mergulho fundo",
+    "Spinner grande"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenMahseer": {
+   "name": "Mahseer-dourado",
+   "summary": "O tigre dos rios do Himalaias e o peixe desportivo mais famoso da Índia e do Nepal.",
+   "identify": "Corpo dourado com escamas muito grandes, lábios grossos, dois pares de barbilhões e barbatanas laranja.",
+   "where": "Rios rápidos e claros com pedras e poços fundos no sopé do Himalaias.",
+   "when": "Antes e depois da monção, mais ou menos de março a maio e de setembro a novembro.",
+   "tactics": "Lança a cruzar a corrente a montante de um pego e deixa a amostra derivar. A primeira arrancada rio abaixo é longa.",
+   "eating": "Não o guardes: a espécie está ameaçada de extinção.",
+   "care": "Em perigo de extinção. Só captura e solta, com anzóis simples sem barbela e com licença onde for exigida.",
+   "baits": [
+    "Bolinha de massa",
+    "Peixinhos vivos"
+   ],
+   "lures": [
+    "Colher",
+    "Spinner",
+    "Minnow de mergulho",
+    "Mosca streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "rohu": {
+   "name": "Rohu",
+   "summary": "Uma das principais carpas de rio do sul da Ásia, muito querida por pescadores e cozinheiros na Índia e em Bangladesh.",
+   "identify": "Corpo cinzento-prateado com o centro das escamas avermelhado, boca pequena com lábios franjados e barbatanas avermelhadas.",
+   "where": "Rios, grandes charcas e albufeiras, comendo no meio e no fundo.",
+   "when": "Meses quentes. De manhã cedo e no fim da tarde.",
+   "tactics": "Engoda um ponto com massa aromatizada e pesca com boia leve ou ao fundo. Os toques são subtis.",
+   "eating": "Um dos peixes mais consumidos do sul da Ásia.",
+   "care": "Em muitos estados há defeso durante a desova da monção.",
+   "baits": [
+    "Bolinha de massa",
+    "Pão",
+    "Minhoca"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "catla": "A catla tem a cabeça bem maior e a boca voltada para cima."
+   }
+  },
+  "catla": {
+   "name": "Catla",
+   "summary": "Uma carpa pesada e cabeçuda dos rios e tanques do sul da Ásia.",
+   "identify": "Cabeça muito grande, boca larga voltada para cima sem barbilhões e corpo alto cinzento-prateado.",
+   "where": "Albufeiras, tanques e rios lentos, comendo perto da superfície.",
+   "when": "Meses quentes, melhor em manhãs calmas.",
+   "tactics": "Pesca à boia com isco macio a meia-água sobre uma nuvem de engodo fino.",
+   "eating": "Peixe popular na alimentação.",
+   "care": "Respeita o defeso; apoia o corpo pesado ao libertar.",
+   "baits": [
+    "Bolinha de massa aromatizada",
+    "Pão",
+    "Sêmea de arroz"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "rohu": "O rohu tem cabeça pequena e boca voltada para baixo com lábios franjados."
+   }
+  },
+  "mandarinFish": {
+   "name": "Perca-mandarim",
+   "summary": "Um caçador de emboscada todo desenhado e um dos peixes mais celebrados da China.",
+   "identify": "Corpo castanho-amarelado com manchas escuras irregulares, dorso alto e boca grande.",
+   "where": "Pedras, madeira submersa e bordas de vegetação em lagos e rios.",
+   "when": "Da primavera ao outono. À noite e em dias nublados.",
+   "tactics": "Faz uma amostra macia pequena dar pequenos saltos lentos entre as pedras do fundo.",
+   "eating": "Muito valorizada, geralmente no vapor.",
+   "care": "Os espinhos são ligeiramente venenosos. Há defeso no Yangtzé e noutros locais.",
+   "baits": [
+    "Peixes vivos",
+    "Camarão"
+   ],
+   "lures": [
+    "Plástico macio em cabeça de jig",
+    "Spinner pequeno"
+   ],
+   "lookAlikes": {}
+  },
+  "taimen": {
+   "name": "Taimen",
+   "summary": "O maior salmonídeo do mundo, um lobo dos rios da Sibéria e da Mongólia.",
+   "identify": "Corpo longo e esguio, cabeça achatada, cor de cinzento-esverdeado a avermelhado, pequenas manchas escuras e cauda vermelha.",
+   "where": "Poços fundos e rápidos de rios frios e limpos.",
+   "when": "Junho e de setembro a outubro. Entardecer e noite.",
+   "tactics": "Deixa uma grande imitação de rato derivar pela cauda de um pego com a última luz.",
+   "eating": "Não o guardes: a espécie está ameaçada.",
+   "care": "Ameaçado. Liberta todos os peixes e usa anzóis simples sem barbela. Na Mongólia é preciso licença.",
+   "baits": [],
+   "lures": [
+    "Rato artificial grande",
+    "Colher grande",
+    "Plug articulado",
+    "Mosca streamer"
+   ],
+   "lookAlikes": {
+    "lenok": "O lenok é bem menor, com boca pequena e manchas escuras."
+   }
+  },
+  "amurPike": {
+   "name": "Lúcio-do-amur",
+   "summary": "O lúcio pintado da bacia do Amur.",
+   "identify": "Corpo prateado a verde-claro coberto de manchas redondas escuras, com focinho de pato.",
+   "where": "Enseadas com vegetação, braços laterais e troços lentos do sistema do Amur.",
+   "when": "Primavera depois da desova e outono.",
+   "tactics": "Lança ao longo das margens da vegetação com um terminal de aço e varia a velocidade.",
+   "eating": "Boa carne branca com espinhas em forquilha.",
+   "care": "Defeso na primavera na Rússia. Usa um alicate comprido.",
+   "baits": [
+    "Peixes vivos",
+    "Peixe morto"
+   ],
+   "lures": [
+    "Colher",
+    "Spinner",
+    "Jerkbaits",
+    "Shad macio"
+   ],
+   "lookAlikes": {
+    "northernPike": "O lúcio tem manchas claras num corpo verde; o lúcio-do-amur tem manchas escuras num corpo claro."
+   }
+  },
+  "lenok": {
+   "name": "Lenok",
+   "summary": "Um peixe parecido com a truta, de rios frios da Sibéria à Coreia.",
+   "identify": "Corpo castanho-dourado a escuro com muitas manchas escuras, áreas avermelhadas na desova e boca pequena.",
+   "where": "Rios frios e pedregosos e lagos de montanha.",
+   "when": "Começo do verão e outono.",
+   "tactics": "Pesca a entrada e a saída dos pegos com colheres rotativas pequenas ou uma mosca à deriva.",
+   "eating": "Bom, mas é melhor libertar onde é escasso.",
+   "care": "Protegido na Coreia do Sul e em partes da China.",
+   "baits": [
+    "Minhoca",
+    "Gafanhoto"
+   ],
+   "lures": [
+    "Spinner pequeno",
+    "Rato artificial",
+    "Mosca seca",
+    "Ninfa"
+   ],
+   "lookAlikes": {
+    "taimen": "O taimen tem cabeça larga e achatada e boca muito maior."
+   }
+  },
+  "ayu": {
+   "name": "Ayu",
+   "summary": "O peixe doce dos rios japoneses, famoso pela pesca com um ayu vivo como chamariz.",
+   "identify": "Corpo esguio oliva-prateado com uma mancha amarela atrás das guelras e uma pequena barbatana adiposa.",
+   "where": "Rios claros e pedregosos com algas nas pedras.",
+   "when": "De junho a setembro no Japão.",
+   "tactics": "O ayu residente ataca o chamariz que entra no seu território e fica preso nos anzóis que este arrasta.",
+   "eating": "Uma iguaria de verão, salgado e grelhado.",
+   "care": "No Japão é preciso licença de rio. As épocas são rigorosas.",
+   "baits": [
+    "Ayu vivo como chamariz"
+   ],
+   "lures": [
+    "Plug em forma de ayu",
+    "Mosca molhada pequena"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSpottedChar": {
+   "name": "Salvelino-de-pintas-brancas",
+   "summary": "O iwana, o salvelino das cabeceiras de montanha do Japão e do Extremo Oriente russo.",
+   "identify": "Corpo escuro com pintas redondas claras, barbatanas inferiores de borda branca e sem pintas pretas.",
+   "where": "Ribeiros frios de cabeceira, poços e lagos de montanha; alguns descem para o mar.",
+   "when": "Da primavera a setembro.",
+   "tactics": "Aproxima-te por jusante e deixa cair o isco nos pequenos recantos atrás das pedras.",
+   "eating": "Bom grelhado com sal.",
+   "care": "As populações locais são pequenas. Liberta a maioria e respeita o defeso.",
+   "baits": [
+    "Minhoca",
+    "Ovas de salmão",
+    "Larva de inseto"
+   ],
+   "lures": [
+    "Spinner pequeno",
+    "Minnow de afundamento",
+    "Mosca seca"
+   ],
+   "lookAlikes": {
+    "arcticChar": "O salvelino-do-ártico tem pintas menores, muitas vezes rosadas, e vive mais ao norte."
+   }
+  },
+  "masuSalmon": {
+   "name": "Salmão-masu",
+   "summary": "Yamame no ribeiro e sakuramasu quando vem do mar: o salmão-cereja do Japão.",
+   "identify": "Os de rio são prateados com barras ovais escuras; os de mar, prata brilhante com poucas manchas.",
+   "where": "Rios frios e costas do Japão, da Coreia e do leste da Rússia.",
+   "when": "Subida do mar na primavera, na época das cerejeiras; os de ribeiro, até setembro.",
+   "tactics": "Passa uma colher devagar pelas correntes fundas para os de mar. Usa minnows pequenos a montante para o yamame.",
+   "eating": "Carne rosada muito fina.",
+   "care": "No Japão há defeso e licenças de rio.",
+   "baits": [
+    "Ovas de salmão",
+    "Minhoca"
+   ],
+   "lures": [
+    "Colher",
+    "Minnow de afundamento",
+    "Mosca molhada"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "O salmão-coho tem manchas na parte de cima da cauda e gengivas brancas."
+   }
+  },
+  "gibelCarp": {
+   "name": "Carássio-prateado",
+   "summary": "O resistente parente prateado do peixe-dourado de aquário, comum da Sibéria ao Danúbio e aos Balcãs.",
+   "identify": "Corpo alto cinzento-prateado com escamas grandes, sem barbilhões e barbatana dorsal reta ou um pouco côncava.",
+   "where": "Charcas, rios lentos, canais e lagunas salobras.",
+   "when": "Da primavera ao outono. Come cedo e no fim do dia.",
+   "tactics": "Pesca com uma boia leve junto à vegetação e engoda pouco e muitas vezes.",
+   "eating": "Consumido no Leste Europeu e na Ásia, mas tem muitas espinhas.",
+   "care": "Não o leves de umas águas para outras: expulsa outros peixes.",
+   "baits": [
+    "Minhoca",
+    "Larva de mosca",
+    "Milho",
+    "Massa"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "crucianCarp": "O carássio é dourado e tem a barbatana dorsal arredondada.",
+    "commonCarp": "A carpa tem barbilhões."
+   }
+  },
+  "amurCatfish": {
+   "name": "Siluro-do-amur",
+   "summary": "O namazu, o bagre noturno dos rios e canais de arrozal do leste da Ásia.",
+   "identify": "Corpo escuro sem escamas, cabeça larga e achatada, quatro barbilhões nos adultos e uma barbatana anal muito longa.",
+   "where": "Rios lentos, canais, charcas e pequenas barragens.",
+   "when": "Do fim da primavera ao outono. À noite depois de chuva.",
+   "tactics": "Recolhe devagar uma amostra de superfície ruidosa junto à margem depois de escurecer e espera até sentires o peso.",
+   "eating": "Consumido em muitos lugares, muitas vezes frito.",
+   "care": "Usa um alicate de preensão e devolve os grandes.",
+   "baits": [
+    "Minhoca",
+    "Rã",
+    "Tira de peixe"
+   ],
+   "lures": [
+    "Plug de superfície barulhento",
+    "Jitterbug",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "O siluro tem seis barbilhões e fica muito maior."
+   }
+  },
+  "crevalleJack": {
+   "name": "Xaréu",
+   "summary": "Um verdadeiro touro que rebenta com os cardumes de peixe miúdo contra praias e muros dos dois lados do Atlântico.",
+   "identify": "Corpo alto prateado-amarelado, cabeça íngreme, mancha escura no opérculo e outra na barbatana peitoral.",
+   "where": "Praias, barras, portos e desembocaduras.",
+   "when": "Meses quentes, todo o ano nos trópicos. Procura peixes-isco a saltar.",
+   "tactics": "Lança para o meio da caçada e recolhe depressa. Prepara-te para uma luta longa e teimosa.",
+   "eating": "Carne escura e forte; sangra logo.",
+   "care": "É quase sempre libertado. Segura-o pela base da cauda e apoia a barriga.",
+   "baits": [
+    "Tainha viva",
+    "Camarão",
+    "Isco cortado"
+   ],
+   "lures": [
+    "Popper",
+    "Colher de metal",
+    "Shad macio"
+   ],
+   "lookAlikes": {
+    "giantTrevally": "O xaréu-gigante vive nos oceanos Índico e Pacífico e não tem mancha na barbatana peitoral."
+   }
+  },
+  "leerfish": {
+   "name": "Palmeta",
+   "summary": "Garrick na África do Sul, palmeta no Mediterrâneo: um elegante caçador de superfície de barras de rio e praias.",
+   "identify": "Corpo longo, achatado e prateado, com a linha lateral escura e ondulada e sem escamas visíveis.",
+   "where": "Desembocaduras, praias, portos e lagunas.",
+   "when": "Outono e inverno em KwaZulu-Natal; do fim da primavera ao outono no Mediterrâneo.",
+   "tactics": "Faz nadar uma tainha viva logo atrás da rebentação. Dá tempo ao peixe para virar o isco.",
+   "eating": "Carne razoável, mas vale mais vivo.",
+   "care": "Liberta os grandes; na África do Sul os limites de capturas são rigorosos.",
+   "baits": [
+    "Tainha viva",
+    "Anchova jovem viva"
+   ],
+   "lures": [
+    "Pencil de superfície",
+    "Popper",
+    "Shad macio grande"
+   ],
+   "lookAlikes": {}
+  },
+  "galjoen": {
+   "name": "Galjoen",
+   "summary": "O peixe nacional da África do Sul, que vive na espuma sobre pedras batidas pelas ondas.",
+   "identify": "Corpo alto, oval e escuro que muda de prateado a preto, com lábios grossos e barbatanas fortes.",
+   "where": "Rebentação sobre pedras e canais de algas na costa do Cabo e da Namíbia.",
+   "when": "Só na época aberta, nos meses mais frescos. Água agitada e espumosa é o melhor.",
+   "tactics": "Pesca com um anzol pequeno e forte na espuma junto às pedras.",
+   "eating": "Carne saborosa com veios escuros, tradicionalmente assada na brasa.",
+   "care": "Há defeso e um limite de capturas baixo, e a venda é proibida.",
+   "baits": [
+    "Red bait",
+    "Mexilhão",
+    "Mexilhão-branco",
+    "Poliqueta de areia"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "whitemouthCroaker": {
+   "name": "Corvina-sul-americana",
+   "summary": "A corvina, o peixe de todos os dias nas praias das Caraíbas ao Rio da Prata.",
+   "identify": "Corpo prateado com tom dourado, linhas escuras inclinadas no dorso e pequenos barbilhões sob o queixo.",
+   "where": "Rebentação, estuários e baías de fundo lodoso.",
+   "when": "Primavera e verão na Argentina e no Uruguai, todo o ano mais ao norte.",
+   "tactics": "Lança um aparelho de fundo para lá do primeiro banco de areia e não largues a cana: os toques são claros e rápidos.",
+   "eating": "Boa carne branca.",
+   "care": "Devolve os pequenos. Ronca quando é tirada da água.",
+   "baits": [
+    "Camarão",
+    "Lula",
+    "Tira de peixe",
+    "Minhoca"
+   ],
+   "lures": [
+    "Plástico macio pequeno"
+   ],
+   "lookAlikes": {}
+  },
+  "fineFlounder": {
+   "name": "Linguado-peruano",
+   "summary": "O lenguado, o peixe de praia mais cobiçado do Peru e do norte do Chile.",
+   "identify": "Peixe achatado com os olhos do lado esquerdo, castanho com manchas claras e escuras e boca larga com dentes.",
+   "where": "Praias de areia, desembocaduras e canais entre pedras.",
+   "when": "Do fim da primavera ao outono, com mar calmo e água limpa.",
+   "tactics": "Percorre a praia e bate cada rego com uma recolha lenta perto do fundo.",
+   "eating": "O peixe clássico do ceviche.",
+   "care": "Respeita o tamanho mínimo; liberta os linguados pequenos.",
+   "baits": [
+    "Peixe-rei vivo",
+    "Toupeira-do-mar"
+   ],
+   "lures": [
+    "Shad macio",
+    "Minnow plug",
+    "Colher de metal"
+   ],
+   "lookAlikes": {}
+  },
+  "corvinaDrum": {
+   "name": "Corvina-chilena",
+   "summary": "A corvina do Chile e do Peru, um peixe de praia forte, pescado à noite e em águas espumosas.",
+   "identify": "Corpo prateado com o dorso cinzento-azulado, perfil um pouco arqueado e cauda reta.",
+   "where": "Praias com ondulação, pontas rochosas e desembocaduras.",
+   "when": "Primavera e verão. Entardecer e noite com ondulação moderada.",
+   "tactics": "Faz um lançamento longo para o rego atrás da primeira onda e mantém a linha esticada.",
+   "eating": "Carne branca excelente, muito usada no ceviche.",
+   "care": "As populações foram muito exploradas. Respeita os tamanhos.",
+   "baits": [
+    "Toupeira-do-mar",
+    "Navalha",
+    "Tira de peixe"
+   ],
+   "lures": [
+    "Minnow plug",
+    "Jig de metal",
+    "Shad macio"
+   ],
+   "lookAlikes": {}
+  },
+  "turbot": {
+   "name": "Pregado",
+   "summary": "O rei dos peixes achatados, do mar do Norte ao mar Negro, onde é chamado kalkan.",
+   "identify": "Corpo quase redondo, olhos do lado esquerdo, sem escamas mas com tubérculos ósseos, cor de areia com pintas finas que chegam até à cauda.",
+   "where": "Fundos de areia, cascalho e conchas, de 5 a 70 m.",
+   "when": "Primavera no mar Negro e no Báltico, da primavera ao outono no mar do Norte e no canal da Mancha.",
+   "tactics": "Deriva sobre as encostas dos bancos de areia com um estralho comprido e peixes pequenos inteiros. Espera antes de ferrar.",
+   "eating": "Está entre os melhores peixes do mar.",
+   "care": "Defeso na primavera em vários países do mar Negro. Há tamanho mínimo em quase todo o lado.",
+   "baits": [
+    "Galeota viva",
+    "Tira de peixe",
+    "Espadilha"
+   ],
+   "lures": [
+    "Galeota de plástico macio",
+    "Colher com isco"
+   ],
+   "lookAlikes": {
+    "flounder": "A solha tem áreas ásperas ao longo da linha lateral e não tem grandes tubérculos ósseos no corpo."
+   }
+  },
+  "horseMackerel": {
+   "name": "Carapau",
+   "summary": "Um peixe de cardume de pontões e barcos, da Noruega à África Ocidental.",
+   "identify": "Corpo esguio verde-prateado, olho grande, mancha escura no opérculo e uma linha de escamas duras na lateral.",
+   "where": "Portos, pontões e águas abertas sobre areia e recife.",
+   "when": "Verão e outono, melhor ao entardecer e à noite.",
+   "tactics": "Desce as penas até meia-água, descobre a profundidade do cardume e mantém-te nela.",
+   "eating": "Saboroso, melhor fumado ou fresco na grelha.",
+   "care": "Cuidado com os espinhos da barbatana anal e as escamas duras dos flancos.",
+   "baits": [
+    "Tira de peixe",
+    "Poliqueta de areia",
+    "Camarão"
+   ],
+   "lures": [
+    "Aparelho de penas",
+    "Micro jig",
+    "Cabeça de jig pequena"
+   ],
+   "lookAlikes": {
+    "atlanticMackerel": "A sarda tem barras escuras onduladas no dorso e não tem escamas duras na lateral.",
+    "mediterraneanHorseMackerel": "O carapau-do-mediterrâneo tem escamas laterais mais estreitas, que continuam pequenas na frente."
+   }
+  },
+  "mediterraneanHorseMackerel": {
+   "name": "Carapau-do-mediterrâneo",
+   "summary": "Stavrida ou istavrit, o peixe mais capturado nos pontões do mar Negro.",
+   "identify": "Corpo pequeno e esguio, dorso cinzento-esverdeado, lateral prateada e uma linha estreita de escamas duras.",
+   "where": "Pontões, portos e águas costeiras, em cardumes densos.",
+   "when": "De maio a novembro no mar Negro. No fim da tarde os cardumes chegam perto da margem.",
+   "tactics": "Sobe e desce uma fieira de anzóis pequenos com pena até encontrares o cardume.",
+   "eating": "Muito bom frito ou levemente salgado.",
+   "care": "Leva só o que fores comer. Há tamanhos mínimos nos países do mar Negro.",
+   "baits": [
+    "Pedaço de camarão",
+    "Tira de peixe",
+    "Poliqueta de areia"
+   ],
+   "lures": [
+    "Aparelho de penas",
+    "Plásticos macios minúsculos"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "O carapau tem escamas laterais largas em toda a linha e cresce mais."
+   }
+  },
+  "redMullet": {
+   "name": "Salmonete-da-vasa",
+   "summary": "Barabulka ou barbun, um peixe de fundo pequeno e saboroso do Mediterrâneo e do mar Negro.",
+   "identify": "Corpo rosado a vermelho, cabeça alta e arredondada e dois barbilhões longos sob o queixo.",
+   "where": "Areia e lama, da praia até águas fundas.",
+   "when": "Do fim da primavera ao outono; perto das praias no começo do outono.",
+   "tactics": "Pesca ao fundo com anzóis pequenos e chumbada leve, mexendo de vez em quando para levantar areia.",
+   "eating": "Uma iguaria, frito inteiro.",
+   "care": "Há tamanhos mínimos. Liberta os mais pequenos.",
+   "baits": [
+    "Poliqueta de areia",
+    "Camarão",
+    "Mexilhão"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "goldenGreyMullet": {
+   "name": "Tainha-garrento",
+   "summary": "A tainha mais comum das praias do mar Negro e do Mediterrâneo.",
+   "identify": "Dorso cinzento-azulado, lados prateados com uma mancha dourada no opérculo e lábios finos.",
+   "where": "Praias rasas, lagunas, portos e desembocaduras.",
+   "when": "Da primavera ao fim do outono, com as maiores entradas em setembro e outubro.",
+   "tactics": "Da praia, pesca com uma poliqueta a flutuar mesmo acima do fundo, ou com pão sob uma boia leve nos portos.",
+   "eating": "Boa carne quando vem de água limpa.",
+   "care": "A boca é mole e rasga-se: usa o camaroeiro.",
+   "baits": [
+    "Poliqueta de areia",
+    "Pão",
+    "Massa"
+   ],
+   "lures": [
+    "Spinner pequeno com um pedaço de minhoca"
+   ],
+   "lookAlikes": {
+    "flatheadGreyMullet": "A tainha-olhalvo tem a cabeça larga e achatada e pálpebras gordurosas."
+   }
+  },
+  "flatheadGreyMullet": {
+   "name": "Tainha-olhalvo",
+   "summary": "Uma tainha de costas quentes de todo o mundo, muitas vezes vista a saltar em portos e lagunas.",
+   "identify": "Corpo grosso cinzento-prateado, cabeça larga e achatada, pálpebras gordurosas e listras fracas na lateral.",
+   "where": "Estuários, lagunas, portos e baixo curso dos rios.",
+   "when": "Meses quentes, com grandes corridas no outono.",
+   "tactics": "Atira pão para os peixes subirem e apresenta um anzol pequeno com linha muito fina.",
+   "eating": "Boa fresca; as ovas são secas como botarga ou karasumi.",
+   "care": "Usa o camaroeiro em vez de o içar. Evita comer peixes de portos poluídos.",
+   "baits": [
+    "Pão",
+    "Massa",
+    "Algas",
+    "Poliqueta de areia"
+   ],
+   "lures": [
+    "Mosca de pão"
+   ],
+   "lookAlikes": {
+    "goldenGreyMullet": "A tainha-garrento tem uma mancha dourada no opérculo e cabeça mais estreita."
+   }
+  },
+  "roundGoby": {
+   "name": "Caboz-redondo",
+   "summary": "Um peixinho de fundo do mar Negro e do Cáspio que se espalhou pelo Báltico, pelo Reno e pelos Grandes Lagos.",
+   "identify": "Corpo mosqueado cinzento-acastanhado, cabeça grande, mancha preta na primeira barbatana dorsal e barbatanas ventrais unidas em ventosa.",
+   "where": "Pedras, muralhas de porto e bancos de mexilhões.",
+   "when": "Da primavera ao outono, todo o dia.",
+   "tactics": "Deixa cair um anzol pequeno junto às pedras e espera uns segundos.",
+   "eating": "Um petisco clássico, frito ou seco, à volta do mar Negro.",
+   "care": "É invasor no Báltico, na Europa Ocidental e na América do Norte: consulta as regras locais antes de o libertar e nunca o uses como isco vivo.",
+   "baits": [
+    "Minhoca",
+    "Camarão",
+    "Mexilhão"
+   ],
+   "lures": [
+    "Plásticos macios minúsculos"
+   ],
+   "lookAlikes": {}
+  },
+  "ponticShad": {
+   "name": "Sável-do-mar-negro",
+   "summary": "O sável migrador do mar Negro, conhecido como arenque do Danúbio.",
+   "identify": "Corpo esguio prateado com dorso azul-esverdeado, um entalhe profundo na maxila superior e dentes grandes.",
+   "where": "Mar Negro e mar de Azov; sobe o Danúbio, o Dniepre e o Don na primavera.",
+   "when": "De março a junho nos rios.",
+   "tactics": "Lança amostras pequenas e brilhantes a cruzar a corrente e deixa-as derivar fundo.",
+   "eating": "Gordo e muito apreciado salgado ou grelhado.",
+   "care": "Protegido ou em defeso durante parte da subida. As populações estão a diminuir.",
+   "baits": [],
+   "lures": [
+    "Colher pequena",
+    "Aparelho de penas",
+    "Spinner pequeno"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticBonito": {
+   "name": "Sarrajão",
+   "summary": "Palamut na Turquia: um pequeno atum veloz cuja corrida de outono enche o Bósforo.",
+   "identify": "Dorso azul-aço com listras escuras inclinadas, barriga prateada e boca grande com dentes.",
+   "where": "Costa aberta, estreitos e pontas, perto da superfície.",
+   "when": "De setembro a novembro no mar Negro e no Bósforo; primavera e outono no Mediterrâneo.",
+   "tactics": "Faz corrico ou lança amostras pequenas de metal para o meio do cardume e recolhe depressa.",
+   "eating": "Carne saborosa, grelhada ou salgada como lakerda.",
+   "care": "Sangra e refrigera logo.",
+   "baits": [
+    "Carapau vivo",
+    "Tira de peixe"
+   ],
+   "lures": [
+    "Aparelho de penas",
+    "Jig de metal",
+    "Colher de corrico"
+   ],
+   "lookAlikes": {
+    "skipjackTuna": "O gaiado tem listras na barriga, não no dorso."
+   }
+  },
+  "commonDentex": {
+   "name": "Capatão",
+   "summary": "O esparídeo mais forte dos recifes do Mediterrâneo e um prémio para pescadores pacientes.",
+   "identify": "Corpo alto azul-aço com pequenas manchas escuras, tom rosado e grandes dentes em forma de presas.",
+   "where": "Encostas rochosas, declives e naufrágios de 10 a 100 m.",
+   "when": "Primavera e outono.",
+   "tactics": "Faz corrico muito lento com uma lula viva perto do fundo ao longo de um declive.",
+   "eating": "Carne branca excelente.",
+   "care": "Classificado como vulnerável. Fica com poucos e respeita os limites locais.",
+   "baits": [
+    "Lula viva",
+    "Agulha viva",
+    "Boga viva"
+   ],
+   "lures": [
+    "Jig de metal lento",
+    "Inchiku",
+    "Kabura"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSeabream": {
+   "name": "Sargo",
+   "summary": "O sargo, o esparídeo da espuma nas costas rochosas do Mediterrâneo e do Atlântico.",
+   "identify": "Corpo oval prateado com barras escuras finas, um anel escuro antes da cauda e dentes da frente fortes.",
+   "where": "Pedras batidas pelas ondas, molhes e bancos de mexilhões.",
+   "when": "Todo o ano; mar agitado depois de uma tempestade é o melhor.",
+   "tactics": "Pesca com boia ou chumbada leve na espuma junto às pedras.",
+   "eating": "Muito bom grelhado.",
+   "care": "Há tamanhos mínimos. Cuidado com os espinhos.",
+   "baits": [
+    "Caranguejo",
+    "Mexilhão",
+    "Camarão",
+    "Pão"
+   ],
+   "lures": [
+    "Plástico macio pequeno"
+   ],
+   "lookAlikes": {
+    "giltheadBream": "A dourada tem uma faixa dourada entre os olhos e não tem anel escuro na cauda."
+   }
+  },
+  "meagre": {
+   "name": "Corvina",
+   "summary": "O maior peixe da família das corvinas no Mediterrâneo e no Atlântico Oriental.",
+   "identify": "Corpo longo prateado-bronzeado, interior da boca dourado, uma linha ondulada de pintas claras e cauda reta a arredondada.",
+   "where": "Desembocaduras, praias com ondulação, lagunas e recifes.",
+   "when": "Da primavera ao outono. Entardecer e noite na viragem da maré.",
+   "tactics": "Explora os canais do estuário com uma amostra macia lenta e funda, ou pesca com tainha viva perto do fundo.",
+   "eating": "Carne branca e firme muito boa.",
+   "care": "Devolve as pequenas: a corvina só atinge a maturidade com cerca de 60 a 80 cm.",
+   "baits": [
+    "Tainha viva",
+    "Choco",
+    "Lula"
+   ],
+   "lures": [
+    "Shad macio grande",
+    "Minnow plug"
+   ],
+   "lookAlikes": {
+    "mulloway": "A corvina-japonesa vive na Austrália, no sul da África e no leste da Ásia.",
+    "europeanSeaBass": "O robalo tem duas barbatanas dorsais bem separadas e espinhos no opérculo."
+   }
+  },
+  "haddock": {
+   "name": "Arinca",
+   "summary": "Um parente do bacalhau das águas frias do norte, favorito da pesca de barco e das lojas de fish and chips.",
+   "identify": "Dorso cinzento, linha lateral preta, uma marca escura como impressão de polegar acima da barbatana peitoral e um barbilhão minúsculo.",
+   "where": "Fundos de areia, cascalho e conchas, principalmente de 40 a 150 m.",
+   "when": "Da primavera ao outono de barco. Perto da costa todo o ano em alguns fiordes.",
+   "tactics": "Pesca com anzóis pequenos iscados mesmo no fundo e ferra com suavidade.",
+   "eating": "Excelente, fresco ou fumado.",
+   "care": "Os peixes de águas fundas raramente sobrevivem à libertação: para quando tiveres o suficiente.",
+   "baits": [
+    "Mexilhão",
+    "Poliqueta de areia",
+    "Tira de lula",
+    "Camarão"
+   ],
+   "lures": [
+    "Pirk pequeno com anzóis iscados"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "O bacalhau tem a linha lateral clara e não tem mancha escura no ombro."
+   }
+  },
+  "ling": {
+   "name": "Maruca",
+   "summary": "Um peixe longo e forte de naufrágios e recifes do Atlântico Nordeste.",
+   "identify": "Corpo castanho marmorizado parecido com enguia, segunda barbatana dorsal longa, um barbilhão e dentes fortes.",
+   "where": "Naufrágios e fundos acidentados, geralmente de 60 a 400 m.",
+   "when": "Da primavera ao outono, quando os barcos alcançam os pontos fundos.",
+   "tactics": "Pesca com um isco grande de peixe em linha grossa mesmo acima do naufrágio e levanta logo.",
+   "eating": "Carne branca e firme, também seca e salgada.",
+   "care": "Poucos sobrevivem a ser trazidos do fundo. Fica só com o necessário.",
+   "baits": [
+    "Sarda inteira",
+    "Lula",
+    "Tira de peixe"
+   ],
+   "lures": [
+    "Pirk pesado",
+    "Shad macio grande"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticHalibut": {
+   "name": "Alabote-do-atlântico",
+   "summary": "O peixe achatado gigante da Noruega, da Islândia e do Canadá, e a captura dos sonhos da pesca de barco no norte.",
+   "identify": "Peixe achatado muito grande com os olhos do lado direito, escuro em cima, branco por baixo, com cauda de borda côncava.",
+   "where": "Areia e encostas ao lado de correnteza forte, de 10 a 200 m.",
+   "when": "De maio a setembro na Noruega. As horas à volta da viragem da maré.",
+   "tactics": "Deriva ao longo de uma encosta com um shad grande rente ao fundo. Deixa o peixe levar linha e mantém a calma junto ao barco.",
+   "eating": "Carne branca magnífica; os médios são os melhores.",
+   "care": "Ameaçado em parte da sua área. A Noruega fixa tamanhos e um defeso: liberta os grandes reprodutores.",
+   "baits": [
+    "Escamudo inteiro",
+    "Cavala",
+    "Arenque"
+   ],
+   "lures": [
+    "Shad macio grande",
+    "Jig pesado"
+   ],
+   "lookAlikes": {
+    "pacificHalibut": "O alabote-do-pacífico só vive no Pacífico Norte."
+   }
+  },
+  "commonDab": {
+   "name": "Limanda",
+   "summary": "O peixe achatado mais numeroso do mar do Norte e um alvo simpático para iniciantes.",
+   "identify": "Pequeno peixe achatado com os olhos do lado direito, cor de areia, áspero ao toque e com uma curva acentuada na linha lateral.",
+   "where": "Areia e lama, da praia até cerca de 100 m.",
+   "when": "Do outono à primavera na praia, todo o ano de barco.",
+   "tactics": "Usa anzóis pequenos com minhoca no fundo e junta missangas brilhantes por cima.",
+   "eating": "Carne adocicada, boa frita inteira.",
+   "care": "Devolve os demasiado pequenos para comer.",
+   "baits": [
+    "Poliqueta de areia",
+    "Poliqueta (lugworm)",
+    "Tira de peixe"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "flounder": "A solha é lisa, fora algumas áreas ásperas, e tem a linha lateral quase reta.",
+    "plaice": "A solha-europeia tem pintas laranja e pele lisa."
+   }
+  },
+  "pacificHalibut": {
+   "name": "Alabote-do-pacífico",
+   "summary": "O grande peixe achatado do Alasca, da Colúmbia Britânica e do mar de Bering.",
+   "identify": "Peixe achatado grande e esguio com os olhos do lado direito, parte de cima escura e mosqueada, barriga branca e cauda um pouco côncava.",
+   "where": "Areia e cascalho ao lado de recifes, de 10 a 200 m.",
+   "when": "De maio a setembro.",
+   "tactics": "Fundeia ou deriva com um isco em anzol circular no fundo perto do estofo da maré e deixa a cana vergar.",
+   "eating": "Carne branca, firme e suave.",
+   "care": "É preciso licença e há regras que mudam todos os anos. Liberta com cuidado as fêmeas grandes junto ao barco.",
+   "baits": [
+    "Arenque",
+    "Barriga de salmão",
+    "Polvo",
+    "Lula"
+   ],
+   "lures": [
+    "Jig de metal pesado",
+    "Grub grande"
+   ],
+   "lookAlikes": {
+    "atlanticHalibut": "O alabote-do-atlântico só vive no Atlântico Norte.",
+    "californiaHalibut": "O linguado-da-califórnia tem boca grande com dentes e vive mais ao sul."
+   }
+  },
+  "lingcod": {
+   "name": "Lingcod",
+   "summary": "Um caçador de recife dentado da costa do Pacífico que não é nem maruca nem bacalhau.",
+   "identify": "Corpo longo mosqueado de castanho a verde-azulado, boca muito grande com dentes afiados e uma única barbatana dorsal longa.",
+   "where": "Recifes rochosos, bordas de algas e pináculos, de 10 a 150 m.",
+   "when": "Do fim da primavera ao outono; em defeso no inverno em muitas áreas enquanto os machos guardam as posturas.",
+   "tactics": "Faz saltar um isco grande ou um jig no cimo das rochas e afasta depressa o peixe do abrigo.",
+   "eating": "Excelente; a carne crua às vezes é azulada e fica branca ao cozinhar.",
+   "care": "Há limites de tamanho. Não tem bexiga natatória e por isso sobrevive bem à libertação.",
+   "baits": [
+    "Greenling vivo",
+    "Arenque",
+    "Lula"
+   ],
+   "lures": [
+    "Jig pesado",
+    "Swimbait grande"
+   ],
+   "lookAlikes": {}
+  },
+  "pinkSalmon": {
+   "name": "Salmão-rosa",
+   "summary": "O menor e mais numeroso salmão do Pacífico, com um ciclo de vida rígido de dois anos.",
+   "identify": "Prateado com grandes manchas ovais no dorso e na cauda; na desova os machos ganham uma corcunda alta.",
+   "where": "Costas e rios do Pacífico Norte; introduzido no norte da Rússia e hoje visto na Noruega e na Escócia.",
+   "when": "De julho a setembro. Em muitos rios as grandes corridas só vêm ano sim, ano não.",
+   "tactics": "Lança amostras cor-de-rosa pequenas aos cardumes em movimento perto das fozes.",
+   "eating": "Carne clara e suave; melhor recém-saído do mar.",
+   "care": "Na Noruega e no Reino Unido é invasor: segue as regras locais sobre comunicar a captura e abater.",
+   "baits": [
+    "Ovas de salmão",
+    "Tira de arenque"
+   ],
+   "lures": [
+    "Colher rosa pequena",
+    "Spinner",
+    "Jig rosa"
+   ],
+   "lookAlikes": {
+    "chumSalmon": "O salmão-keta não tem pintas."
+   }
+  },
+  "sockeyeSalmon": {
+   "name": "Salmão-vermelho",
+   "summary": "O salmão vermelho do Alasca, da Colúmbia Britânica e de Kamchatka; os que não vão para o mar são chamados de kokanee.",
+   "identify": "Prata brilhante com dorso azul e quase sem manchas; na desova fica vermelho com a cabeça verde.",
+   "where": "Costa e rios com lagos rio acima; o kokanee vive em lagos frios.",
+   "when": "De junho a agosto na maioria dos rios.",
+   "tactics": "Deixa uma mosca pequena derivar à altura dos peixes nas margens baixas. Faz corrico lento com amostras pequenas para o kokanee.",
+   "eating": "Vermelho intenso e saboroso, um dos melhores salmões.",
+   "care": "As regras mudam durante a época. Confirma as aberturas antes de cada saída.",
+   "baits": [
+    "Ovas de salmão onde for permitido"
+   ],
+   "lures": [
+    "Mosca pouco volumosa",
+    "Colher pequena",
+    "Jig pequeno"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "O salmão-coho tem pintas pretas no dorso e na parte de cima da cauda."
+   }
+  },
+  "chumSalmon": {
+   "name": "Salmão-keta",
+   "summary": "Um salmão forte de corrida tardia e o mais importante do norte do Japão.",
+   "identify": "Prateado sem manchas nítidas; na desova mostra barras roxas e verdes e dentes grandes.",
+   "where": "Costas do Pacífico Norte, desembocaduras e baixo curso dos rios.",
+   "when": "De setembro a dezembro.",
+   "tactics": "Pesca com um jig ou uma colher sob uma boia nas fozes com a maré a encher.",
+   "eating": "Carne clara e magra; as ovas são muito apreciadas.",
+   "care": "No Japão a pesca do salmão em rio é quase toda proibida; no mar há regras locais.",
+   "baits": [
+    "Ovas de salmão",
+    "Tira de arenque",
+    "Tira de lula"
+   ],
+   "lures": [
+    "Colher com boia",
+    "Jig de tranco",
+    "Mosca"
+   ],
+   "lookAlikes": {
+    "pinkSalmon": "O salmão-rosa é menor, com grandes manchas ovais na cauda."
+   }
+  },
+  "californiaHalibut": {
+   "name": "Linguado-da-califórnia",
+   "summary": "O peixe achatado das praias e baías da Califórnia e do México.",
+   "identify": "Peixe achatado castanho mosqueado, com boca grande cheia de dentes e um arco alto na linha lateral.",
+   "where": "Baías arenosas, rebentação e bordas de canal até 50 m.",
+   "when": "Primavera e verão.",
+   "tactics": "Deriva com isco vivo sobre encostas de areia, ou percorre a praia com um swimbait lento.",
+   "eating": "Carne branca muito boa.",
+   "care": "Há tamanho mínimo na Califórnia. Usa o camaroeiro.",
+   "baits": [
+    "Biqueirão vivo",
+    "Grunion vivo",
+    "Lula"
+   ],
+   "lures": [
+    "Swimbait",
+    "Jerkbaits",
+    "Colher"
+   ],
+   "lookAlikes": {
+    "summerFlounder": "O linguado-de-verão vive na costa atlântica."
+   }
+  },
+  "kelpBass": {
+   "name": "Serrano-das-algas",
+   "summary": "O calico bass, o favorito das florestas de algas do sul da Califórnia.",
+   "identify": "Corpo castanho a oliva com manchas quadradas claras e barbatana dorsal espinhosa.",
+   "where": "Florestas de algas, pedras batidas e recifes.",
+   "when": "Da primavera ao outono.",
+   "tactics": "Lança para as abertas entre as algas e vira logo o peixe.",
+   "eating": "Bom, mas muitos pescadores libertam-no.",
+   "care": "Cresce devagar: há limites de tamanho e de capturas. Liberta os grandes.",
+   "baits": [
+    "Sardinha viva",
+    "Lula",
+    "Biqueirão"
+   ],
+   "lures": [
+    "Swimbait antienrosco",
+    "Jig de metal de superfície",
+    "Jerkbaits"
+   ],
+   "lookAlikes": {}
+  },
+  "pacificCod": {
+   "name": "Bacalhau-do-pacífico",
+   "summary": "O bacalhau do Alasca, do Japão e da Coreia, pescado em fundos de areia profundos.",
+   "identify": "Corpo mosqueado cinzento-acastanhado com três barbatanas dorsais, linha lateral clara e um barbilhão longo no queixo.",
+   "where": "Areia e cascalho, principalmente de 50 a 250 m; mais raso no inverno.",
+   "when": "Inverno na Coreia e no Japão, da primavera ao outono no Alasca.",
+   "tactics": "Faz saltar um jig no fundo e mantém-no em movimento.",
+   "eating": "Carne branca e suave, muito usada em sopas de inverno.",
+   "care": "Os peixes de águas fundas não sobrevivem bem. Para no que precisas.",
+   "baits": [
+    "Lula",
+    "Arenque",
+    "Polvo"
+   ],
+   "lures": [
+    "Jig de metal pesado"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "O bacalhau vive no Atlântico Norte."
+   }
+  },
+  "nileTilapia": {
+   "name": "Tilápia-do-nilo",
+   "summary": "A tilápia mais criada do mundo, hoje assilvestrada em lagos quentes de todos os trópicos.",
+   "identify": "Corpo alto cinzento com barras escuras finas e listras regulares na barbatana caudal.",
+   "where": "Lagos rasos, charcas, rios lentos e albufeiras.",
+   "when": "Todo o ano em água quente. De manhã e no fim da tarde.",
+   "tactics": "Pesca com anzol pequeno e boia junto à vegetação e engoda um pouco.",
+   "eating": "Carne branca, suave e popular.",
+   "care": "Não a leves para outras águas, onde expulsa os peixes autóctones.",
+   "baits": [
+    "Minhoca",
+    "Massa",
+    "Pão",
+    "Algas"
+   ],
+   "lures": [
+    "Jig minúsculo",
+    "Ninfa pequena"
+   ],
+   "lookAlikes": {
+    "mozambiqueTilapia": "A tilápia-de-moçambique não tem listras na cauda, e os machos ficam pretos."
+   }
+  },
+  "nilePerch": {
+   "name": "Perca-do-nilo",
+   "summary": "O gigante do lago Vitória, do lago Alberto e do Nilo.",
+   "identify": "Corpo robusto azul-prateado, olho escuro com anel amarelo, perfil da cabeça côncavo e cauda arredondada.",
+   "where": "Pontas rochosas e declives em grandes lagos, e poços de correnteza abaixo de quedas de água.",
+   "when": "Todo o ano; os meses secos são os mais estáveis.",
+   "tactics": "Faz corrico com grandes amostras de profundidade junto a margens rochosas, ou pesca com tilápia viva nos remoinhos fortes abaixo das quedas de água.",
+   "eating": "Carne branca e firme, muito exportada.",
+   "care": "Introduzida no lago Vitória, autóctone no Nilo. Apoia os peixes pesados dentro de água.",
+   "baits": [
+    "Tilápia viva"
+   ],
+   "lures": [
+    "Plug grande de mergulho fundo",
+    "Shad macio grande"
+   ],
+   "lookAlikes": {
+    "barramundi": "O barramundi vive na Ásia e na Austrália e tem o corpo mais esguio."
+   }
+  },
+  "africanTigerfish": {
+   "name": "Peixe-tigre-africano",
+   "summary": "O lutador listrado do Zambeze e do Okavango, com dentes que se fecham como uma armadilha.",
+   "identify": "Corpo prateado com listras pretas finas, barbatanas vermelhas e amarelas e dentes grandes à mostra.",
+   "where": "Rios e lagos grandes e quentes como o Kariba, perto de correnteza e declives.",
+   "when": "De agosto a novembro, quando a água aquece.",
+   "tactics": "Usa um terminal de aço e anzóis afiados, ferra com força e conta com saltos. Muitos peixes cospem o anzol.",
+   "eating": "Cheio de espinhas e raramente comido.",
+   "care": "Frágil fora de água: liberta-o depressa. Usa um alicate comprido.",
+   "baits": [
+    "Filete de peixe",
+    "Peixinhos vivos",
+    "Kapenta"
+   ],
+   "lures": [
+    "Spinner",
+    "Colher",
+    "Minnow plug",
+    "Mosca Clouser"
+   ],
+   "lookAlikes": {}
+  },
+  "sharptoothCatfish": {
+   "name": "Bagre-africano",
+   "summary": "Barbel na África do Sul: um bagre resistente que respira ar e vive em toda a África.",
+   "identify": "Corpo longo e escuro, cabeça óssea e achatada, quatro pares de barbilhões e barbatanas moles e longas no dorso e na barriga.",
+   "where": "Albufeiras, rios lentos, pauis e planícies aluviais.",
+   "when": "Meses quentes, especialmente depois de chuva e à noite.",
+   "tactics": "Lança um isco com cheiro forte junto aos caniços e deixa-o no fundo.",
+   "eating": "Muito consumido.",
+   "care": "Cuidado com os espinhos afiados das peitorais. Em África, devolve-o depressa; onde é invasor, como na Índia e no Brasil, segue as regras locais, que podem proibir a libertação.",
+   "baits": [
+    "Cabeça de peixe",
+    "Fígado de frango",
+    "Minhoca",
+    "Caranguejo"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Mosca grande"
+   ],
+   "lookAlikes": {}
+  },
+  "smallmouthYellowfish": {
+   "name": "Peixe-amarelo-de-boca-pequena",
+   "summary": "O clássico peixe de rio do Vaal e do Orange, forte para o seu tamanho.",
+   "identify": "Corpo esguio oliva-dourado, boca pequena voltada para baixo e dois pares de barbilhões.",
+   "where": "Rápidos sobre pedras.",
+   "when": "De setembro a abril.",
+   "tactics": "Deriva ninfas com linha curta pelos rápidos e levanta a cada paragem.",
+   "eating": "É quase sempre libertado.",
+   "care": "Protegido por limites de tamanho e de capturas. Muitos clubes pedem a libertação total.",
+   "baits": [
+    "Minhoca",
+    "Milho",
+    "Caranguejo",
+    "Massa"
+   ],
+   "lures": [
+    "Ninfa com peso",
+    "Spinner pequeno"
+   ],
+   "lookAlikes": {}
+  },
+  "mozambiqueTilapia": {
+   "name": "Tilápia-de-moçambique",
+   "summary": "Blue kurper na África do Sul, uma tilápia resistente de rios e lagunas quentes.",
+   "identify": "Corpo alto cinzento-oliva; os machos reprodutores ficam pretos com a garganta branca e as bordas das barbatanas vermelhas.",
+   "where": "Margens com vegetação, rios lentos, albufeiras e lagunas salobras.",
+   "when": "Da primavera ao outono.",
+   "tactics": "Pesca com uma boia leve junto aos caniços, ou com uma colher rotativa pequena perto dos ninhos na primavera.",
+   "eating": "Boa carne branca.",
+   "care": "Vulnerável na área de origem pelo cruzamento com a tilápia-do-nilo, mas uma praga na Austrália, onde não pode ser devolvida à água.",
+   "baits": [
+    "Minhoca",
+    "Milho",
+    "Massa"
+   ],
+   "lures": [
+    "Spinner pequeno",
+    "Plásticos macios minúsculos",
+    "Ninfa"
+   ],
+   "lookAlikes": {
+    "nileTilapia": "A tilápia-do-nilo tem listras regulares na barbatana caudal."
+   }
+  },
+  "peacockBass": {
+   "name": "Tucunaré",
+   "summary": "O explosivo caçador de superfície da Amazónia e dos canais da Flórida.",
+   "identify": "Corpo verde-dourado com três barras ou manchas escuras e um ocelo na cauda.",
+   "where": "Lagoas, rios lentos, albufeiras e canais perto de troncos.",
+   "when": "Estação seca, com água baixa e clara.",
+   "tactics": "Trabalha uma amostra de superfície ruidosa junto aos troncos e usa linha forte. Volta a lançar depois de uma falha.",
+   "eating": "Boa carne branca; é comum libertá-lo.",
+   "care": "Deixa em paz os casais que guardam crias. Há limites em muitos estados brasileiros.",
+   "baits": [
+    "Peixes vivos",
+    "Camarão"
+   ],
+   "lures": [
+    "Amostra de hélice",
+    "Walker de superfície",
+    "Minnow",
+    "Mosca streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenDorado": {
+   "name": "Dourado-do-rio",
+   "summary": "O tigre dourado dos rios Paraná e Uruguai, famoso pelos saltos.",
+   "identify": "Corpo dourado brilhante com linhas escuras finas, mandíbula forte e cauda laranja com uma faixa preta.",
+   "where": "Rápidos, lajes e barras de rio nas bacias do Paraná, do Paraguai e do Uruguai.",
+   "when": "De agosto a novembro, e até à estação quente onde estiver liberado.",
+   "tactics": "Lança a cruzar a corrente forte perto das margens e das rochas com um terminal de aço. Ferra com força.",
+   "eating": "Bom, mas quase em todo o lado se pede a libertação.",
+   "care": "Só captura e solta em muitas províncias e estados. Defeso durante a desova.",
+   "baits": [
+    "Enguia viva",
+    "Tuvira viva",
+    "Curimbatá vivo"
+   ],
+   "lures": [
+    "Minnow plug",
+    "Colher",
+    "Streamer grande"
+   ],
+   "lookAlikes": {}
+  },
+  "pacu": {
+   "name": "Pacu",
+   "summary": "Um comedor de frutas redondo e forte do Paraná e do Pantanal.",
+   "identify": "Corpo alto, achatado e cinzento, barriga amarelo-alaranjada e dentes como molares.",
+   "where": "Floresta alagada, margens com árvores frutíferas e curvas fundas.",
+   "when": "Na cheia, quando as frutas caem, mais ou menos de novembro a março, fora do defeso.",
+   "tactics": "Deixa cair fruta ou massa sem barulho debaixo das árvores e que afunde naturalmente.",
+   "eating": "Peixe popular na mesa.",
+   "care": "Defeso durante a desova (piracema). Há tamanhos mínimos.",
+   "baits": [
+    "Fruta",
+    "Caranguejo",
+    "Milho",
+    "Massa"
+   ],
+   "lures": [
+    "Mosca em forma de fruta"
+   ],
+   "lookAlikes": {
+    "tambaqui": "O tambaqui vive na Amazónia e no Orinoco e é mais escuro por baixo."
+   }
+  },
+  "redBelliedPiranha": {
+   "name": "Piranha-vermelha",
+   "summary": "A famosa piranha da Amazónia e do Pantanal: pequena, atrevida e fácil de pescar.",
+   "identify": "Corpo alto cinzento-prateado, garganta e barriga vermelhas e mandíbula inferior forte e dentada.",
+   "where": "Rios lentos, lagoas e planícies aluviais.",
+   "when": "Na seca, quando os peixes se concentram em poças cada vez menores.",
+   "tactics": "Usa um terminal curto de aço e ferra ao primeiro toque.",
+   "eating": "Usada em caldo.",
+   "care": "Os dentes fazem cortes fundos. Segura-a atrás da cabeça e desanzola com um alicate.",
+   "baits": [
+    "Carne crua",
+    "Tira de peixe"
+   ],
+   "lures": [
+    "Colher de metal pequena"
+   ],
+   "lookAlikes": {
+    "pacu": "O pacu tem dentes chatos de triturar e cresce muito mais."
+   }
+  },
+  "spottedSorubim": {
+   "name": "Pintado",
+   "summary": "O pintado ou surubim, o grande bagre pintado do Paraná e do São Francisco.",
+   "identify": "Corpo longo cinza com pintas pretas redondas, cabeça longa e achatada e seis barbilhões.",
+   "where": "Canais fundos, curvas de rio e poços.",
+   "when": "Meses quentes fora do defeso. A noite é a melhor.",
+   "tactics": "Pesca com um isco vivo grande no fundo de um canal fundo e deixa o peixe afastar-se antes de ferrar.",
+   "eating": "Carne muito boa, quase sem espinhas.",
+   "care": "As populações estão a diminuir. Respeita o defeso e os tamanhos e liberta os grandes.",
+   "baits": [
+    "Enguia viva",
+    "Peixes vivos",
+    "Tira de peixe"
+   ],
+   "lures": [
+    "Plug grande de mergulho fundo"
+   ],
+   "lookAlikes": {}
+  },
+  "tambaqui": {
+   "name": "Tambaqui",
+   "summary": "O maior peixe de escamas comedor de frutas da Amazónia.",
+   "identify": "Corpo alto, oliva-escuro em cima e preto por baixo, com dentes fortes que quebram castanhas.",
+   "where": "Floresta alagada e lagos da Amazónia e do Orinoco.",
+   "when": "Na cheia, quando caem frutos e sementes.",
+   "tactics": "Bate ao de leve com a ponteira na água, a imitar fruta a cair, e deixa cair o isco.",
+   "eating": "Um dos peixes de mesa mais queridos da Amazónia.",
+   "care": "No Brasil há defeso e tamanho mínimo.",
+   "baits": [
+    "Fruta",
+    "Sementes",
+    "Massa",
+    "Milho"
+   ],
+   "lures": [
+    "Mosca em forma de fruta"
+   ],
+   "lookAlikes": {
+    "pacu": "O pacu tem a barriga amarelo-alaranjada e vive mais ao sul."
+   }
+  },
+  "trahira": {
+   "name": "Traíra",
+   "summary": "A traíra ou tararira, um feroz peixe de emboscada de charcas e águas paradas de toda a América do Sul.",
+   "identify": "Corpo roliço castanho mosqueado, cabeça grande com muitos dentes e sem a pequena barbatana adiposa.",
+   "where": "Charcas com vegetação, lagoas e ribeiros lentos.",
+   "when": "Meses quentes; dias de calor sem vento.",
+   "tactics": "Trabalha devagar um sapo antienrosco por cima das plantas e usa um terminal de aço.",
+   "eating": "Saborosa, mas cheia de espinhas pequenas.",
+   "care": "Morde depois de sair da água. Afasta os dedos e usa um alicate.",
+   "baits": [
+    "Tira de peixe",
+    "Peixinhos vivos",
+    "Rã"
+   ],
+   "lures": [
+    "Sapo antienrosco",
+    "Plug de superfície",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pejerrey": {
+   "name": "Peixe-rei",
+   "summary": "O peixe prateado das lagoas argentinas e o motivo de invernos inteiros de pesca com boia.",
+   "identify": "Corpo esguio e brilhante com uma faixa prateada nítida e boca pequena e pontuda.",
+   "where": "Lagoas dos pampas, albufeiras e o Rio da Prata.",
+   "when": "Meses frios, mais ou menos de maio a setembro.",
+   "tactics": "Pesca com três boias pequenas em linha, com iscos a profundidades diferentes, e deriva com o vento.",
+   "eating": "Carne branca e delicada, muito apreciada na região.",
+   "care": "Há limites de capturas e defeso na província de Buenos Aires.",
+   "baits": [
+    "Peixinhos vivos",
+    "Minhoca",
+    "Tira de peixe"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "arapaima": {
+   "name": "Pirarucu",
+   "summary": "O pirarucu, um dos maiores peixes de água doce do mundo, que sobe para respirar ar.",
+   "identify": "Corpo muito longo com escamas enormes, cinzento-esverdeado na frente e vermelho em direção à cauda, e cabeça óssea e achatada.",
+   "where": "Lagos e braços lentos da Amazónia e do Essequibo; criado em tanques na Tailândia.",
+   "when": "Na seca, quando os lagos ficam isolados do rio.",
+   "tactics": "Espera que um peixe venha rolar à superfície, lança à frente dele e ferra com força várias vezes.",
+   "eating": "Alimento tradicional; apenas de pesca gerida.",
+   "care": "Protegido na maior parte da sua área. Pesca só com guias autorizados e mantém o peixe na água, onde possa respirar.",
+   "baits": [
+    "Peixes vivos",
+    "Peixe morto"
+   ],
+   "lures": [
+    "Streamer grande",
+    "Plástico macio"
+   ],
+   "lookAlikes": {}
   }
  }
 }

@@ -164,4 +164,18 @@ class ForecastServiceTest {
         service(worker).waterEstimate(lat, lon, false)
         assertEquals(14.5, service(worker).cachedWaterEstimate(lat, lon, false)!!.tempC, 0.0)
     }
+
+    /** The map saves every area looked at: old ones go at the next start, tide stations stay. */
+    @Test fun expiredForecastsAreRemovedOnStart() {
+        val folder = java.nio.file.Files.createTempDirectory("forecasts").toFile()
+        fun file(name: String, days: Long) = java.io.File(folder, name).apply { writeText("{}"); setLastModified(System.currentTimeMillis() - days * 86_400_000L) }
+        val old = listOf(file("forecast-aaaaa.json", 15), file("water-salt-aaaaa.json", 15))
+        val kept = listOf(file("forecast-bbbbb.json", 9), file("tide-aaaaa.json", 40))
+        ForecastService(folder, { "http://worker.invalid" })
+        val end = System.currentTimeMillis() + 5000
+        while (old.any { it.exists() } && System.currentTimeMillis() < end) Thread.sleep(20)
+        org.junit.Assert.assertTrue(old.none { it.exists() })
+        org.junit.Assert.assertTrue(kept.all { it.exists() })
+        folder.deleteRecursively()
+    }
 }

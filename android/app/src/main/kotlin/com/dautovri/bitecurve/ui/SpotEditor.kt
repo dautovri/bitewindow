@@ -18,7 +18,6 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Delete
-import androidx.compose.material.icons.filled.MyLocation
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -66,11 +65,11 @@ private val banks = listOf(
 
 /**
  * Name, fish, water, bank and water temperature of one spot, saved as they change.
- * [onDelete] null hides delete; [onMove] null hides "Move to crosshair" (only the map has one).
+ * [onDelete] null hides delete.
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun SpotEditSheet(spotId: String, onDismiss: () -> Unit, onDelete: (() -> Unit)? = null, onMove: (() -> Unit)? = null) {
+fun SpotEditSheet(spotId: String, onDismiss: () -> Unit, onDelete: (() -> Unit)? = null) {
     val app = app()
     val data by app.store.data.collectAsStateWithLifecycle()
     val spot = data.spots.firstOrNull { it.id == spotId }
@@ -96,14 +95,6 @@ fun SpotEditSheet(spotId: String, onDismiss: () -> Unit, onDelete: (() -> Unit)?
                     TextButton(close) { Text(stringResource(R.string.spot_edit_done), fontWeight = FontWeight.SemiBold) }
                 }
                 SpotEditor(spot)
-                if (onMove != null) {
-                    OutlinedButton(onMove, Modifier.fillMaxWidth()) {
-                        Icon(Icons.Filled.MyLocation, null, Modifier.size(18.dp))
-                        Spacer(Modifier.width(8.dp))
-                        Text(stringResource(R.string.spot_edit_move))
-                    }
-                    Text(stringResource(R.string.spot_edit_move_note), style = MaterialTheme.typography.bodySmall, color = Theme.colors.secondaryText)
-                }
                 if (onDelete != null) {
                     OutlinedButton(
                         { confirmsDelete = true }, Modifier.fillMaxWidth(),

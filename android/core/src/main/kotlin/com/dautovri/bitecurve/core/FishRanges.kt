@@ -8,10 +8,10 @@ import kotlin.math.floor
  * cells, sea and fresh water apart, and which seas have almost no tide. The file is built by
  * tools/ranges/range.py, which describes its format.
  */
-internal object FishRanges {
+object FishRanges {
     private class Table(
         val bytes: ByteArray, val bit: Map<Species, Int>, val maskBytes: Int, val recordBytes: Int,
-        val recordCount: Int, val tideless: Set<Int>,
+        val recordCount: Int, val seas: List<String>, val tideless: Set<Int>,
     ) {
         /** Where the record of a coordinate's cell starts. */
         fun record(latitude: Double, longitude: Double): Int {
@@ -51,7 +51,7 @@ internal object FishRanges {
         val still = setOf("Black Sea", "Sea of Marmara", "Baltic Sea", "Western Baltic", "Caspian Sea")
         return Table(
             raw, species.withIndex().mapNotNull { (i, raw) -> Species.fromRaw(raw)?.let { it to i } }.toMap(),
-            maskBytes, recordBytes, count, seas.split("|").withIndex().filter { it.value in still }.map { it.index }.toSet(),
+            maskBytes, recordBytes, count, seas.split("|"), seas.split("|").withIndex().filter { it.value in still }.map { it.index }.toSet(),
         )
     }
 
@@ -60,6 +60,25 @@ internal object FishRanges {
         val i = t.bit[species] ?: return false
         val at = t.record(latitude, longitude) + if (salt) 0 else t.maskBytes
         return (t.bytes[at + i / 8].toInt() shr (i % 8)) and 1 == 1
+    }
+
+    /** What the map needs to know about one cell. */
+    class Water(
+        val species: Set<Species>,
+        /** Few sightings of any fish around here, so the list may miss some. */
+        val isUncertain: Boolean,
+        /** The enclosed sea the cell is in, e.g. "Black Sea"; null in the open ocean and on land. */
+        val sea: String?,
+    )
+
+    fun water(latitude: Double, longitude: Double, salt: Boolean): Water {
+        val t = table ?: return Water(emptySet(), true, null)
+        val record = t.record(latitude, longitude)
+        val at = record + if (salt) 0 else t.maskBytes
+        val found = t.bit.filterValues { i -> (t.bytes[at + i / 8].toInt() shr (i % 8)) and 1 == 1 }.keys
+        val flags = t.bytes[record + t.maskBytes * 2].toInt()
+        val sea = t.seas[t.bytes[record + t.maskBytes * 2 + 1].toInt() and 0xff]
+        return Water(found, flags and (if (salt) 1 else 2) != 0, sea.takeIf { it.isNotEmpty() && it != "Open ocean" })
     }
 
     fun isTideless(latitude: Double, longitude: Double): Boolean {

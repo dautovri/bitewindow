@@ -67,11 +67,16 @@ SwiftData, local only, with a versioned schema (`BiteSchemaV1`, `BiteMigrationPl
 - A saved forecast covers about 10 days from download. Beyond it, or with nothing saved, `Forecaster.curve(fillMissingWeather:)` scores from sun, moon, tide and the entered water temperature, with wind, pressure and cloud neutral. Those days are labelled in the UI.
 - Tide constants are saved indefinitely once fetched. Trips, spots and the log are local (SwiftData).
 - Trips ended without weather count as neutral in the personal fit, as before.
-- Not covered: map tiles (MapKit has no offline pack API; spots can still be added at the crosshair on a blank map), and the paywall, which needs the App Store.
+- Not covered: map tiles (MapKit has no offline pack API; the coloured water and saving a spot still work on a blank map, because the water tiles are in the app), and the paywall, which needs the App Store.
+
+## Map
+
+- `App/BiteWindow/WaterMap` (iOS) and `android/app/.../map` show the same map: water from two tile packs (`water75.pack` worldwide coarse, `water750.pack` fine, built by `tools/ranges/water.py` and `pack.py`), coloured by the bite index at the chosen hour. Android links to the iOS copies of the packs.
+- Its texts live in `tools/mapstrings`; run `build.py` there after a change.
 
 ## Languages
 
-English plus 17 translations in `App/BiteWindow/Localizable.xcstrings` (109 strings) and `InfoPlist.xcstrings`: de, nl, sv, nb, da, es, fr, it, pt-BR, fi, pl, ru, uk, tr, ja, ko, zh-Hans. Machine-translated, not reviewed by native speakers; species names for walleye and muskellunge are the least certain. Dates, times and numbers follow the device locale. Species names in `BiteCore` stay English; the app uses `Species.localizedName`. Tide station names come from NOAA in English.
+English plus 46 translations. Interface: `App/BiteWindow/Localizable.xcstrings`, also the source for Android (`android/tools/xcstrings_to_android.py`). Fish guide and fish names: `tools/fishguide/l10n`, written into both apps by `tools/fishguide/build.py`. Machine-translated and checked by a second model, not by native speakers.
 
 ## Not built yet
 

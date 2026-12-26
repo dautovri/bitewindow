@@ -410,6 +410,17 @@ final class ForecastService {
         return (hours, fetchedAt.map { min($0, Date()) })
     }
 
+    /// The map saves weather for every area looked at. After two weeks none of its hours are left
+    /// to show. Only this service's own files: the spots and trips are kept in the same folder.
+    static func removeExpired(in dir: URL = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0], now: Date = Date()) {
+        let files = (try? FileManager.default.contentsOfDirectory(at: dir, includingPropertiesForKeys: [.contentModificationDateKey])) ?? []
+        for file in files where file.pathExtension == "json" && ["forecast-", "water-fresh-", "water-salt-"].contains(where: file.lastPathComponent.hasPrefix) {
+            guard let saved = try? file.resourceValues(forKeys: [.contentModificationDateKey]).contentModificationDate,
+                  now.timeIntervalSince(saved) > 14 * 86_400 else { continue }
+            try? FileManager.default.removeItem(at: file)
+        }
+    }
+
     private static func cacheFile(_ gh: String) -> URL {
         let dir = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
         try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)

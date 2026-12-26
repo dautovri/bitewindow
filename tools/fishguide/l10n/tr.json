@@ -1792,6 +1792,1878 @@
     "Yavaş atma (slow-pitch) jig"
    ],
    "lookAlikes": {}
+  },
+  "japaneseSeabass": {
+   "name": "Japon levreği",
+   "summary": "Suzuki; Japonya ve Kore kıyılarının sahte yemle en çok avlanan balığı. Açık sörften şehir nehirlerinin iç kesimlerine kadar avlanır.",
+   "identify": "Gri yeşil sırtlı uzun gümüşi gövde, büyük ağız ve çatallı kuyruk. Genç balıkların sırtında ve sırt yüzgecinde çoğu zaman küçük siyah benekler olur.",
+   "where": "Limanlar, nehir ağızları, dalgalı kumsallar ve gelgit nehirleri; geceleri çoğunlukla köprü ışıklarının çevresi.",
+   "when": "İlkbahar ve sonbahar en iyisidir. Akıntılı gelgitte, geceleri ve loş ışıkta beslenir.",
+   "tactics": "Akıntı çizgilerinin ve ışık sınırlarının üzerinden atıp yemin yay çizerek süzülmesine izin verin. Balık yüzeyde başını salladığı için misinayı gergin tutun.",
+   "eating": "Sıkı beyaz et; temiz sudan çıkanı sashimi için iyidir.",
+   "care": "Büyük balıklar çoğunlukla salınır. Kirli limanlardan çıkan balığı yemekten kaçının.",
+   "baits": [
+    "Canlı karides",
+    "Kum solucanı",
+    "Küçük canlı balık"
+   ],
+   "lures": [
+    "Minnow plug",
+    "Vibe yem",
+    "Silikon shad",
+    "Yüzey kalemi (pencil)"
+   ],
+   "lookAlikes": {
+    "europeanSeaBass": "Levrek Atlantik ve Akdeniz balığıdır ve ergin halinde koyu benekleri yoktur."
+   }
+  },
+  "redSeabream": {
+   "name": "Japon mercanı",
+   "summary": "Madai; Japonya’nın kutlama balığı ve Doğu Asya genelinde tekne avcılarının başlıca hedefi.",
+   "identify": "Küçük parlak mavi benekli pembe-kırmızı gövde, dik alın ve kuyruğun koyu arka kenarı.",
+   "where": "Resifler, çakıl ve kum kenarları; çoğunlukla 20 ile 100 m arası. İlkbaharda daha sığa gelir.",
+   "when": "Zirve dönemi üreme öncesi ilkbahardır. Sonbaharda küçük balıklar bol çıkar.",
+   "tactics": "Kayar lastik jig’i dibe indirip yavaş ve düzenli sarın. İlk vuruşlarda tasma atmayın; kamış yüklenene kadar sarmaya devam edin.",
+   "eating": "Çiğ, ızgara veya buharda, Asya’nın en değerli sofra balıklarındandır.",
+   "care": "Balığı derinden yavaşça çıkarın ve yerel boy sınırlarına uyun.",
+   "baits": [
+    "Karides",
+    "Kril",
+    "Kalamar şeridi"
+   ],
+   "lures": [
+    "Tai lastik jig",
+    "Yavaş metal jig",
+    "Silikon grub"
+   ],
+   "lookAlikes": {
+    "australasianSnapper": "Snapper neredeyse aynı görünür ama Avustralya ve Yeni Zelanda çevresinde yaşar."
+   }
+  },
+  "blackSeabream": {
+   "name": "Japon kara çiprası",
+   "summary": "Kurodai ya da chinu; Japonya’dan Tayvan’a liman ve haliçlerin tedbirli çiprası.",
+   "identify": "Soluk bantlı, yüksek, koyu gümüşi gri gövde; güçlü dikenler ve ezici dişlerle dolu bir ağız.",
+   "where": "Liman duvarları, istiridye yatakları, dalgakıranlar ve acısu nehir ağızları.",
+   "when": "İlkbahar üreme göçü ve yaz başı en iyisidir. Bulanık suda ve alacakaranlıkta hareketlidir.",
+   "tactics": "Yengeci neredeyse ağırlıksız olarak duvar dibine indirip misinayı izleyin. Sığ düzlüklerde küçük bir sahte yemi dipte yavaşça sürükleyin.",
+   "eating": "İyi beyaz et; en lezzetlisi soğuk aylardadır.",
+   "care": "Birçoğu salınır. Keskin sırt dikenlerine dikkat edin.",
+   "baits": [
+    "Yengeç",
+    "Karides",
+    "Midye",
+    "Kum solucanı"
+   ],
+   "lures": [
+    "Küçük crankbait",
+    "Dipte yürüyen yem",
+    "Yüzey popper’ı"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Sarı yüzgeçli çipuranın alt yüzgeçleri sarıdır ve yalnızca Doğu Avustralya’da yaşar."
+   }
+  },
+  "largeheadHairtail": {
+   "name": "Kılkuyruk",
+   "summary": "Sert dişli, gümüş şerit gibi bir balık; geceleri iskelelerden ve teknelerden bol miktarda tutulur.",
+   "identify": "Çok uzun, yassı, ayna gibi gümüşi ve pulsuz gövde; yüzgeçsiz sivri kuyruk ve uzun köpek dişleri.",
+   "where": "Kıyı suları ve derin körfezler. Geceleri yüzeye doğru yükselir.",
+   "when": "Yaz sonundan kış başına kadar. Gece ve şafak en iyisidir.",
+   "tactics": "Kısa bir çelik tel köstek kullanın. Yemi yavaşça kaldırıp durdurun: kılkuyruk sık sık yukarı doğru takip eder ve yemin altında dik asılı kalır.",
+   "eating": "Narin beyaz et; ızgarada veya tavada.",
+   "care": "Dişleri fena keser. Balığı bez veya balık tutucuyla başının arkasından tutun.",
+   "baits": [
+    "Balık şeridi",
+    "Sardalya",
+    "Küçük bütün balık"
+   ],
+   "lures": [
+    "Metal jig",
+    "Fosforlu silikon yem",
+    "Tenya jig başı"
+   ],
+   "lookAlikes": {}
+  },
+  "japaneseHorseMackerel": {
+   "name": "Japon istavriti",
+   "summary": "Aji; Japon iskelelerinin ve hafif takım avcılarının günlük balığı.",
+   "identify": "Sarımsı tonlu ince gümüşi yeşil gövde ve yan boyunca bir sıra sert, keskin pul.",
+   "where": "Limanlar, iskeleler ve körfezlerde sürü halinde. Geceleri ışıkların altında toplanır.",
+   "when": "Yaz başından sonbahara. Akşam ve şafak sürüleri getirir.",
+   "tactics": "Yemlemenin yanında küçük tüylü iğnelerden bir çapari kullanın ya da bir gramlık jig başını ışığın altında yavaşça batırın.",
+   "eating": "Çiğ, kızartma veya kurutulmuş halde mükemmeldir.",
+   "care": "Ağzı kolay yırtılır; nazikçe kaldırın ve kepçe kullanın.",
+   "baits": [
+    "Kril",
+    "Küçük karides",
+    "Balık şeridi"
+   ],
+   "lures": [
+    "Solucanlı minik jig başı",
+    "Sabiki takımı",
+    "Mikro jig"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Karagöz istavrit Avrupa ve Batı Afrika balığıdır."
+   }
+  },
+  "japaneseAmberjack": {
+   "name": "Japon sarıkuyruğu",
+   "summary": "Buri (yellowtail); Japonya ve Kore çevresinde sert mücadele eden, sevilen bir kış balığı.",
+   "identify": "Torpido biçimli; mavi yeşil sırt, gümüşi karın ve burundan kuyruğa uzanan sarı çizgi.",
+   "where": "Akıntılı resifler, burunlar ve açık deniz sığlıkları.",
+   "when": "İri ve yağlı balık için sonbahar ve kış; yazın genç balıklar kıyıya yakındır.",
+   "tactics": "Metal jig’i dipten yukarıya hızlı çalıştırın. Balığı erkenden resiften uzağa çevirin.",
+   "eating": "Zengin, yağlı et; en iyisi kışındır.",
+   "care": "Sofralık balığı hemen öldürüp kanını akıtın; diğerlerini çabucak salın.",
+   "baits": [
+    "Canlı istavrit",
+    "Sardalya",
+    "Kalamar"
+   ],
+   "lures": [
+    "Metal jig",
+    "Dalan pencil",
+    "Popper"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Sarı kuyruklu kral balığının göğüs yüzgeci karın yüzgecinden belirgin biçimde kısadır ve üst çenesinin köşesi köşeli değil yuvarlaktır.",
+    "greaterAmberjack": "Sarıkuyruk daha yüksek gövdelidir ve gözünden geçen koyu bir bandı vardır."
+   }
+  },
+  "japaneseSpanishMackerel": {
+   "name": "Japon kral uskumrusu",
+   "summary": "Sawara; Japonya, Kore ve Sarı Deniz’in hızlı kıyı avcısı.",
+   "identify": "Birkaç sıra küçük koyu benekli uzun, ince gümüşi gövde ve ustura gibi dişler.",
+   "where": "Hamsi sürülerine yakın körfezler ve açık kıyılar.",
+   "when": "İlkbahar ve sonbahar. Sabahları yüzeyde sıçrayan yem balıklarını arayın.",
+   "tactics": "Beslenen balıkların ötesine kompakt bir jig atıp yüzeyin hemen altında hızlı sarın. Kısa bir çelik tel yem kaybını önler.",
+   "eating": "Yumuşak, hafif et; ızgarada veya hafif mühürlenmiş en iyisidir.",
+   "care": "İğneyi çıkarırken dişlere dikkat edin. Eti kolay ezilir, hemen buza koyun.",
+   "baits": [
+    "Canlı sardalya",
+    "Balık şeridi"
+   ],
+   "lures": [
+    "Metal jig",
+    "Blade bait",
+    "Hızlı minnow"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Ceylan balığında benek yerine ince dalgalı bantlar bulunur."
+   }
+  },
+  "oliveFlounder": {
+   "name": "Japon pisisi",
+   "summary": "Hirame; Doğu Asya’nın kumlu kıyılarının değerli yassı balığı.",
+   "identify": "Gözleri solda, açık ve koyu benekli zeytin kahvesi yassı balık; büyük ağız ve belirgin dişler.",
+   "where": "Kumsallar, nehir ağızları ve yaklaşık 100 m’ye kadar kanallar.",
+   "when": "Sonbahardan ilkbahara. Kumsalda ilk ışık en iyisidir.",
+   "tactics": "Çukur kenarlarını dibe yakın yavaş atışlarla tarayın. Canlı yemde ilk vuruştan sonra kaldırmadan önce bekleyin.",
+   "eating": "Sashimi için en iyi balıklardan biridir.",
+   "care": "Küçük balıkları salın; birçok bölgede asgari boy sınırı vardır.",
+   "baits": [
+    "Canlı sardalya",
+    "Canlı istavrit",
+    "Kum solucanı"
+   ],
+   "lures": [
+    "Minnow plug",
+    "Jig başlı silikon shad",
+    "Metal jig"
+   ],
+   "lookAlikes": {}
+  },
+  "orangeSpottedGrouper": {
+   "name": "Turuncu benekli lahos",
+   "summary": "Körfez’den Tayvan’a sıcak haliç ve resiflerin güçlü pusu avcısı.",
+   "identify": "Küçük turuncu kahve beneklerle kaplı kalın açık kahve gövde, beş soluk eğik koyu bant ve yuvarlak kuyruk.",
+   "where": "Mangrov dereleri, kayalık resifler, batıklar ve liman duvarları.",
+   "when": "Sıcak suda tüm yıl; en iyisi akıntılı gelgitte.",
+   "tactics": "Güçlü takım kullanın ve balığı ilk saniyelerde, kovuğuna ulaşmadan dipten uzak tutun.",
+   "eating": "Çok değerli, sıkı beyaz et.",
+   "care": "Stoklar baskı altında. Üreyen balıkları salın; derinden çıkanların havasını alın veya ağırlıkla indirin.",
+   "baits": [
+    "Canlı karides (prawn)",
+    "Canlı kefal",
+    "Kalamar"
+   ],
+   "lures": [
+    "Silikon shad",
+    "Derin dalan minnow",
+    "Yavaş jig"
+   ],
+   "lookAlikes": {}
+  },
+  "mangroveJack": {
+   "name": "Mangrov snapperı",
+   "summary": "Tropik derelerde boyuna göre en sert vuruşu yapan balık olarak bilinir.",
+   "identify": "Kızıl bronzdan tuğla kırmızısına gövde, uzun köpek dişleri ve hafif köşeli kuyruk. Genç balıklarda açık renkli bantlar olur.",
+   "where": "Derelerde batık dallar, mangrov kökleri ve kaya sıraları; erginler açıktaki resiflere geçer.",
+   "when": "Sıcak aylar; şafak, akşam ve çekilen su en iyisidir.",
+   "tactics": "Ağaç parçalarının dibine atın ve drag’ı kilitleyin. Mücadeleyi ilk iki metre belirler.",
+   "eating": "Yemesi çok iyidir. Resiflerde, ciguatera riski yüksek benzer bir balık olan red bass (Lutjanus bohar) olmadığından emin olun.",
+   "care": "Yavaş büyür: av limitlerine uyun ve büyük resif balıklarını çabuk salın.",
+   "baits": [
+    "Canlı karides (prawn)",
+    "Canlı kefal",
+    "Balık şeridi"
+   ],
+   "lures": [
+    "Sığ minnow",
+    "Silikon karides",
+    "Yüzey popper’ı"
+   ],
+   "lookAlikes": {
+    "redSnapper": "Batı Atlantik’teki kırmızı snapper daha pembedir ve derelerde değil derin resiflerde yaşar."
+   }
+  },
+  "narrowBarredMackerel": {
+   "name": "Ceylan balığı",
+   "summary": "Hint Okyanusu ve Batı Pasifik kıyılarının büyük hız ustası; kanad, tenggiri veya İspanyol uskumrusu diye de anılır.",
+   "identify": "Çok sayıda ince dalgalı bantlı, uzun çelik mavisi ve gümüşi gövde; bıçak gibi dişler.",
+   "where": "Resif kenarları, burunlar ve akıntı çizgileri; yüzeye yakın.",
+   "when": "Kıyı boyunca yem balığını izler; mevsimi yerden yere değişir, çoğu zaman serin aylardadır.",
+   "tactics": "Derinlik kırıklarında hızlı sırtı çekin veya tel üzerinde canlı yemi sürükletin. İlk kaçışı hafif drag ile karşılayın.",
+   "eating": "Mükemmel dilimler verir. Bazı resif bölgelerinde büyük balıklar ciguatera zehri taşıyabilir.",
+   "care": "Birçok ülkede yoğun avlanır. Yalnızca ihtiyacınız kadarını alın.",
+   "baits": [
+    "Canlı uskumru",
+    "Bütün zargana",
+    "Kalamar"
+   ],
+   "lures": [
+    "Yüksek hızlı trolling minnow’u",
+    "Metal jig",
+    "Kaşık"
+   ],
+   "lookAlikes": {
+    "wahoo": "Vahunun burnu daha uzun, bantları daha parlaktır ve sırt yüzgeci uzun ve alçaktır.",
+    "kingMackerel": "Kral uskumru Batı Atlantik’te yaşar ve ergin halinde bantsızdır."
+   }
+  },
+  "cobia": {
+   "name": "Kobia",
+   "summary": "Vatozları, kaplumbağaları ve şamandıraları izleyen, sık sık tekneye kadar gelen meraklı ve güçlü balık.",
+   "identify": "Açık renk çizgili uzun koyu kahve gövde, yassı baş ve sırtta kısa, ayrık dikenler sırası.",
+   "where": "Sıcak kıyı sularında şamandıralar, batıklar, iskeleler ve büyük vatozların çevresi.",
+   "when": "Çoğu kıyıda ilkbahar ve yaz.",
+   "tactics": "Yüzeydeki balığı arayın ve önüne atın. Tekneye almadan önce güverteyi boşaltın; içeride sert çırpınır.",
+   "eating": "Sıkı, hafif beyaz et.",
+   "care": "Büyük bir kepçe kullanın veya teknenin yanında salın; yorulmamış kobia güvertede tehlikelidir.",
+   "baits": [
+    "Canlı yılanbalığı",
+    "Canlı yengeç",
+    "Kalamar",
+    "Küçük balık"
+   ],
+   "lures": [
+    "Bucktail jig",
+    "Büyük silikon yem"
+   ],
+   "lookAlikes": {}
+  },
+  "giantTrevally": {
+   "name": "Dev trevally",
+   "summary": "GT; tropik resif kenarlarının en güçlü balığı ve popper avcılarının hayali.",
+   "identify": "Dik başlı, büyük gözlü, yüksek gümüşi-koyu gri gövde ve kuyruk önünde sert pullar.",
+   "where": "Resif geçitleri, kanal ağızları, sığ düzlükler ve güçlü akıntılı lagünler.",
+   "when": "Sıcak aylarda, şafak ve akşam akan gelgitte.",
+   "tactics": "Resif kenarında akıntıya çapraz atıp yemi sert çalıştırın. Drag kilitli avlanın ve mercandan uzak durun.",
+   "eating": "Yenebilir ama büyük balıklar ciguatera zehri taşıyabilir.",
+   "care": "Neredeyse her zaman salınır. Tek, barbsız iğne kullanın ve gövdeyi destekleyin.",
+   "baits": [
+    "Canlı balık",
+    "Taze balık kafası"
+   ],
+   "lures": [
+    "Büyük popper",
+    "Stickbait",
+    "Metal jig",
+    "Yem balığı sineği"
+   ],
+   "lookAlikes": {
+    "crevalleJack": "Crevalle jack’in göğüs yüzgecinde koyu bir benek vardır ve Atlantik’te yaşar."
+   }
+  },
+  "talangQueenfish": {
+   "name": "Talang queenfish",
+   "summary": "Sığ körfezlerde yüzey yemlerine saldıran, sıçrayan gümüşi tropik balık.",
+   "identify": "Yanın üst kısmında beş ile sekiz koyu leke bulunan yassı, uzun gümüşi gövde ve büyük ağız.",
+   "where": "Körfezler, dere ağızları, rıhtımlar ve kumsallar.",
+   "when": "Sıcak aylar; en iyisi yükselen suyun ilk saatleri.",
+   "tactics": "Yüzeydeki kovalamacalara atın ve duraklayarak hızlı sarın. Balık sıçrarken misinayı gergin tutun.",
+   "eating": "Kanı akıtılıp taze yenirse idare eder.",
+   "care": "Yüzgeç dikenleri batabilir. Dikkatli tutun.",
+   "baits": [
+    "Canlı sardalya",
+    "Balık şeridi"
+   ],
+   "lures": [
+    "Popper",
+    "Yassı metal kaşık",
+    "Yüzey pencil’ı"
+   ],
+   "lookAlikes": {}
+  },
+  "sailfish": {
+   "name": "Yelken balığı",
+   "summary": "Denizin en hızlı balıklarından biri ve hafif açık deniz takımının klasiği.",
+   "identify": "Yelkeni andıran dev mavi sırt yüzgeci, uzun gaga ve açık bantlı ince koyu mavi gövde.",
+   "where": "Açık sıcak sular, akıntı sınırları ve derinlik kırıkları; tropiklerde çoğu zaman kıyıya yakın.",
+   "when": "Sıcak akıntılar yem balığını kıta sahanlığı kenarına ittiğinde; mevsim kıyıya göre değişir.",
+   "tactics": "Canlı yemle sırtı çekin veya uçurtma kullanın ve daire iğne takın. Misinayı germeden önce balığın dönmesine izin verin.",
+   "eating": "Nadiren yenir ve çoğunlukla salınır.",
+   "care": "Fotoğraf için balığı suda tutun ve hareket eden teknenin yanında canlandırın.",
+   "baits": [
+    "Canlı scad",
+    "Hazırlanmış ballyhoo",
+    "Canlı sardalya"
+   ],
+   "lures": [
+    "Etekli trolling yemi",
+    "Sinekli teaser"
+   ],
+   "lookAlikes": {}
+  },
+  "wahoo": {
+   "name": "Vahu",
+   "summary": "Açık okyanusun yalnız gezen çizgili sprinteri; yakıcı ilk kaçışlarıyla ünlüdür.",
+   "identify": "Parlak dikey bantlı, çok uzun mavi ve gümüşi gövde; gaga gibi burun ve sık dişler.",
+   "where": "Mavi suda derinlik kırıkları, deniz dağları ve yüzen cisimler.",
+   "when": "Sıcak akıntılar; birçok adada en iyi balıklar serin aylarda çıkar.",
+   "tactics": "Çelik telle kırık boyunca hızlı sırtı çekin. İlk vuruştan sonra tekneyi yavaşlatmayın, çoğu zaman diğerleri de gelir.",
+   "eating": "Mükemmel, sıkı beyaz et.",
+   "care": "Dişleri kemiğe kadar keser. Ayaklardan ve ellerden uzak tutun.",
+   "baits": [
+    "Hazırlanmış ballyhoo",
+    "Canlı scad"
+   ],
+   "lures": [
+    "Yüksek hızlı jet yem",
+    "Derin dalan minnow",
+    "Metal jig"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Ceylan balığının burnu daha kısa, bantları daha ince ve soluktur."
+   }
+  },
+  "skipjackTuna": {
+   "name": "Yazılı orkinos",
+   "summary": "Kuşların altında büyük sürüler halinde beslenen küçük, yorulmak bilmez orkinos.",
+   "identify": "Koyu mavi sırt, dört ile altı uzun koyu çizgili gümüşi karın; gövdenin büyük kısmı pulsuz.",
+   "where": "Açık deniz ve açık sığlıklar; bazen derin kıyıların yakını.",
+   "when": "Ilıman denizlerde sıcak aylar, tropiklerde tüm yıl.",
+   "tactics": "Kuşları arayın, sürüye varmadan durun ve küçük metal yemleri sürünün kenarından geçirin.",
+   "eating": "Koyu, güçlü tatlı et; mühürlenmiş, kurutulmuş veya konserve yenir.",
+   "care": "Hemen kanını akıtıp buzlayın: ısınmış orkinos zehirlenmeye yol açabilir.",
+   "baits": [
+    "Canlı hamsi",
+    "Balık şeridi"
+   ],
+   "lures": [
+    "Küçük metal jig",
+    "Tüylü yem",
+    "Trolling kaşığı"
+   ],
+   "lookAlikes": {
+    "yellowfinTuna": "Sarı yüzgeçli orkinosun yüzgeçleri sarıdır ve karnında çizgi yoktur.",
+    "atlanticBonito": "Palamudun eğik çizgileri karnında değil sırtındadır."
+   }
+  },
+  "greaterAmberjack": {
+   "name": "Sarıkuyruk",
+   "summary": "Sıcak denizlerde batık ve resiflerin ağır sıkleti; ilk dalışıyla saygı uyandırır.",
+   "identify": "Bronzdan gümüşi maviye gövde, kehribar çizgi ve gözden sırta uzanan koyu bant.",
+   "where": "Batıklar, deniz dağları ve dik resifler; çoğunlukla 20 ile 100 m arası.",
+   "when": "Akdeniz’de ilkbahar sonundan sonbahara; tropiklerde daha uzun.",
+   "tactics": "Canlı yemi veya jig’i batığın üstüne indirin ve güçlü takımla ilk kaçışı durdurun.",
+   "eating": "Çok iyi, sıkı et. Bazı tropik bölgelerde büyük balıklar ciguatera zehri taşıyabilir.",
+   "care": "Boy sınırları yaygındır. Derinden çıkan balığı indirme ağırlığıyla salın.",
+   "baits": [
+    "Canlı kalamar",
+    "Canlı uskumru",
+    "Canlı zargana"
+   ],
+   "lures": [
+    "Metal jig",
+    "Büyük stickbait",
+    "Trolling minnow’u"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Sarı kuyruklu kral balığı daha incedir; belirgin sarı çizgisi ve sarı kuyruğu vardır."
+   }
+  },
+  "bonefish": {
+   "name": "Bonefish",
+   "summary": "Tropik sığlıkların gri hayaleti; sinek kamışındaki ilk kaçışıyla ünlüdür.",
+   "identify": "İnce, ayna gümüşü gövde, küçük ağzın üzerinde sivri burun ve derin çatallı kuyruk.",
+   "where": "Kanalların yanındaki sığ kum ve deniz çayırı düzlükleri.",
+   "when": "Tropiklerde tüm yıl. Sıcak sığlıklarda yükselen su en iyisidir.",
+   "tactics": "Suda sessizce yürüyün, kuyrukları veya gölgeleri seçin, önüne atın ve kısa bir çekişten önce yemin batmasını bekleyin.",
+   "eating": "Çok kılçıklıdır ve nadiren yenir.",
+   "care": "Islak elle, köpekbalıklarından uzakta hemen salın. Birçok bölgede yalnızca tut-bırak serbesttir.",
+   "baits": [
+    "Canlı karides",
+    "Küçük yengeç"
+   ],
+   "lures": [
+    "Küçük bonefish sineği",
+    "Hafif kayan jig"
+   ],
+   "lookAlikes": {}
+  },
+  "permit": {
+   "name": "Permit",
+   "summary": "Karayip sığlıklarının en zor ödülü: iri gözler, keskin duyular ve büyük güç.",
+   "identify": "Yüksek, yassı gümüşi gövde, küt baş, orak biçimli siyah kuyruk ve çoğu zaman karında turuncu leke.",
+   "where": "Sığ düzlükler, kanal kenarları ve batıklar.",
+   "when": "İlkbahardan sonbahara, sıcak sığlıklarda akıntılı gelgitte.",
+   "tactics": "Beslenen balığın önüne bir yengeç atın, batmasını bekleyin. Yalnızca çok az oynatın.",
+   "eating": "Eti iyidir ama çoğu salınır.",
+   "care": "Az elleyin ve gücü yerindeyken salın. Florida ve Belize’de sınırlamalar vardır.",
+   "baits": [
+    "Canlı yengeç",
+    "Karides"
+   ],
+   "lures": [
+    "Yengeç sineği",
+    "Küçük bucktail jig"
+   ],
+   "lookAlikes": {}
+  },
+  "greatBarracuda": {
+   "name": "Büyük barakuda",
+   "summary": "Resiflerin üzerinde kıpırdamadan asılı duran ve parlayan her şeye saldıran uzun, dişli pusu avcısı.",
+   "identify": "Uzun gümüşi gövde, öne çıkık alt çeneli sivri baş, iri dişler ve yanın alt kısmında koyu lekeler.",
+   "where": "Sıcak denizlerde resifler, sığlıklar, batıklar ve limanlar.",
+   "when": "Tropiklerde tüm yıl.",
+   "tactics": "Yemi olabildiğince hızlı sarın ve asla durdurmayın. Çelik tel kullanın.",
+   "eating": "Büyük balıklar çoğu zaman ciguatera zehri taşır: yemeyin.",
+   "care": "Uzun pense kullanın. Büyük balıkları suda salın.",
+   "baits": [
+    "Canlı iğne balığı",
+    "Balık şeridi"
+   ],
+   "lures": [
+    "Tüp yem",
+    "Hızlı metal kaşık",
+    "Yüzey plug"
+   ],
+   "lookAlikes": {}
+  },
+  "roosterfish": {
+   "name": "Horoz balığı",
+   "summary": "Baja’dan Ekvador’a Pasifik kumsallarının tarak yüzgeçli yıldızı.",
+   "identify": "İki koyu kavisli çizgili gümüşi gövde ve sırtta yedi uzun, tarak gibi diken.",
+   "where": "Dalgalı kumsallar, kumlu koylar ve kıyıya yakın kayalık burunlar.",
+   "when": "Meksika’da ilkbahar sonundan sonbahara, daha güneyde tüm yıl.",
+   "tactics": "Canlı yemi sörfün hemen dışında yavaşça sürütün veya kumsaldan uzağa atın. Balık yemi çevirene kadar bekleyin.",
+   "eating": "Lezzeti zayıftır ve çoğunlukla salınır.",
+   "care": "Çabuk salın; balık bitkin düşene kadar mücadele eder.",
+   "baits": [
+    "Canlı kefal",
+    "Canlı sardalya"
+   ],
+   "lures": [
+    "Popper",
+    "Stickbait",
+    "Yem balığı sineği"
+   ],
+   "lookAlikes": {}
+  },
+  "coralTrout": {
+   "name": "Mercan lahosu",
+   "summary": "Büyük Set Resifi’nin hem oltada hem tabakta en tanınmış resif balığı.",
+   "identify": "Çok sayıda minik mavi benekle kaplı kırmızı-kahve gövde, köşeli kuyruk ve güçlü köpek dişleri.",
+   "where": "Mercan resifleri ve derinlik kırıkları; çoğunlukla 5 ile 40 m arası.",
+   "when": "Tüm yıl; Queensland’in bazı kesimlerinde kapalı sezonlar üremeyi korur.",
+   "tactics": "Resif kenarı boyunca sürüklenin ve balığı hemen mercanın üstüne kaldırın.",
+   "eating": "Enfes beyaz et, ancak büyük balıklar pişirmeyle yok olmayan ciguatera zehrini taşıyabilir. Boy ve bölge konusunda yerel tavsiyeye uyun.",
+   "care": "Sıkı boy, adet ve sezon kuralları vardır. Küçük balıkları dikkatle salın.",
+   "baits": [
+    "Pilchard",
+    "Kalamar",
+    "Canlı balık"
+   ],
+   "lures": [
+    "Silikon shad",
+    "Yavaş metal jig",
+    "Yüzey popper’ı"
+   ],
+   "lookAlikes": {}
+  },
+  "mulloway": {
+   "name": "Mulloway",
+   "summary": "Avustralya’da mulloway, Güney Afrika’da kob: sörf ve nehir ağızlarının büyük gece balığı.",
+   "identify": "Yan boyunca sedefli benek sırası olan gümüşi bronz gövde ve yuvarlak kuyruk.",
+   "where": "Nehir ağızları, derin kıvrımlar, sörf olukları ve iskeleler.",
+   "when": "Gece, gelgit dönüşü civarı. Yağmur sonrası sıcak aylar iyidir.",
+   "tactics": "Gelgit değişimi boyunca derin bir olukta büyük yemle bekleyin ve ilk kaçışta misina verin.",
+   "eating": "Orta boy balıkların beyaz eti iyidir.",
+   "care": "Her iki ülkede de stoklar düşük. Büyük anaçları salın ve yerel sınırlara uyun.",
+   "baits": [
+    "Canlı kefal",
+    "Kalamar",
+    "Balık fileto"
+   ],
+   "lures": [
+    "Büyük silikon yem",
+    "Dilli minnow",
+    "Vibe yem"
+   ],
+   "lookAlikes": {
+    "meagre": "Sarıağız çok benzer ama Akdeniz’de ve Doğu Atlantik’te yaşar."
+   }
+  },
+  "australianSalmon": {
+   "name": "Avustralya somonu",
+   "summary": "Yeni Zelanda’da kahawai: büyük sürüler halinde gezen, sert mücadele eden bir sörf balığı.",
+   "identify": "Koyu benekli ince yeşil gri sırt, gümüşi karın ve koyu kenarlı çatal kuyruk. Gerçek bir somon değildir.",
+   "where": "Dalgalı kumsallar, kayalık burunlar ve nehir ağızları.",
+   "when": "Avustralya kumsallarında sonbahar ve kış, Yeni Zelanda nehir ağızlarında yaz.",
+   "tactics": "Metal yemleri sürünün ötesine atıp sabit hızda sarın. Sıçradığında baskıyı sürdürün.",
+   "eating": "Güçlü tatlı et; tütsülenince iyidir. Hemen kanını akıtın.",
+   "care": "Sürüler yoğunken kolay salmak için iğne barblarını ezin.",
+   "baits": [
+    "Pilchard",
+    "Pipi",
+    "Kalamar"
+   ],
+   "lures": [
+    "Yassı metal kaşık",
+    "Popper",
+    "Silikon yem"
+   ],
+   "lookAlikes": {}
+  },
+  "silverTrevally": {
+   "name": "Gümüş trevally",
+   "summary": "Güney Avustralya ve Yeni Zelanda körfezlerinin güçlü küçük sürü balığı.",
+   "identify": "Sarımsı tonlu ve sarı yüzgeçli gümüşi mavi gövde, küçük yumuşak ağız ve kuyruk yakınında sert pullar.",
+   "where": "Körfezler, iskeleler, resifler ve kum üzerindeki burunlar.",
+   "when": "Tüm yıl; kıyıda en iyisi sıcak aylardır.",
+   "tactics": "İnce misina ve sürekli yemleme kullanın. Dudakları yırtıldığı için balığı yumuşak yorun.",
+   "eating": "Kanı akıtılıp taze yendiğinde iyidir.",
+   "care": "Küçük balıkları geri bırakın. Birçok eyalette boy sınırı vardır.",
+   "baits": [
+    "Karides (prawn)",
+    "Pilchard parçası",
+    "Kalamar"
+   ],
+   "lures": [
+    "Küçük silikon yem",
+    "Mikro jig"
+   ],
+   "lookAlikes": {}
+  },
+  "blackBream": {
+   "name": "Avustralya kara çiprası",
+   "summary": "Güney Avustralya haliçlerinin kurnaz balığı ve hafif sahte yem avcılarının gözdesi.",
+   "identify": "Koyu yüzgeçli, küçük ağızlı, altın bronzdan koyuya yüksek gövde.",
+   "where": "Haliçlerde ve kıyı göllerinde batık dallar, köprü ayakları, kaya duvarları ve sığlıklar.",
+   "when": "Üreme öncesi ilkbahar ve sıcak aylar. Berrak, sakin sabahlar.",
+   "tactics": "İnce misina ve uzun duraklamalarla barınakların yakınına atın.",
+   "eating": "Tatlımsı beyaz et.",
+   "care": "Yavaş büyür, 30 yaşa kadar yaşar. İrilerini salın.",
+   "baits": [
+    "Karides (prawn)",
+    "Yengeç",
+    "Kum solucanı"
+   ],
+   "lures": [
+    "Küçük sert minnow",
+    "Silikon grub",
+    "Blade"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Sarı yüzgeçli çipuranın alt yüzgeçleri sarıdır ve doğu kıyısında yaşar."
+   }
+  },
+  "grassCarp": {
+   "name": "Ot sazanı",
+   "summary": "Amur ve Yangtze kökenli, dünyanın her yanında göllere salınmış, bitkiyle beslenen iri sazan.",
+   "identify": "Koyu kenarlı iri pullu, uzun yuvarlak zeytin rengi gövde; geniş baş, bıyık yok.",
+   "where": "Otlu göletler, kanallar ve ağır akan nehirler.",
+   "when": "Bitkilerin büyüdüğü sıcak aylar. Yüzeye yakın sakin güneşli günler.",
+   "tactics": "Gürültü yapmadan yüzen ekmek veya mısır serpip yanına atın. Kepçede sert bir mücadele bekleyin.",
+   "eating": "Asya’da yaygın olarak yenir. Çok küçük kılçığı vardır.",
+   "care": "Birçok Batı gölünde salınması zorunludur; bazı yerlerde ot kontrolü için korunur.",
+   "baits": [
+    "Mısır",
+    "Ekmek",
+    "Taze ot veya kamış",
+    "Boilie"
+   ],
+   "lures": [
+    "Ekmek sineği"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Sazanın dört bıyığı ve uzun bir sırt yüzgeci vardır."
+   }
+  },
+  "stripedSnakehead": {
+   "name": "Çizgili yılanbaş",
+   "summary": "Haruan; Asya’nın pirinç tarlaları ve göletlerinin bir numaralı yüzey balığı.",
+   "identify": "Açık karınlı, eğik bantlı, yuvarlak uzun koyu gövde ve yılanı andıran baş.",
+   "where": "Otlu göletler, pirinç tarlaları, kanallar ve bataklıklar.",
+   "when": "Sıcak yağışlı aylar. Sabah ve ikindi.",
+   "tactics": "Kurbağa yemi otların üzerinde sektirin ve tasmadan önce ikiye kadar sayın.",
+   "eating": "Sevilen bir sofra balığıdır; iyileşme çorbalarında kullanılır.",
+   "care": "Kırmızı yavruları koruyan ebeveynleri tutmayın. Canlı balığı asla başka sulara taşımayın.",
+   "baits": [
+    "Canlı kurbağa",
+    "Solucan",
+    "Küçük balık"
+   ],
+   "lures": [
+    "Kurbağa yem",
+    "Spinnerbait",
+    "Yüzeyde sıçrayan kurbağa"
+   ],
+   "lookAlikes": {
+    "northernSnakehead": "Kuzey yılanbaşında piton gibi iri koyu lekeler vardır."
+   }
+  },
+  "northernSnakehead": {
+   "name": "Kuzey yılanbaşı",
+   "summary": "Çin, Rusya ve Kore kökenli, soğuğa dayanıklı avcı; artık Kuzey Amerika’nın doğusunda da bulunur.",
+   "identify": "Piton benzeri koyu lekeli uzun kahve gövde, yassı baş ve sırtta ve karında uzun yüzgeçler.",
+   "where": "Sığ otlar, durgun kollar ve ağır akan nehirler.",
+   "when": "İlkbahar sonundan sonbahar başına. Barınak yakınında sıcak, durgun günler.",
+   "tactics": "Ot örtüsünün üstüne atın ve balığı çıkarmak için güçlü misina kullanın.",
+   "eating": "Sıkı beyaz et, çok iyi.",
+   "care": "ABD’de istilacıdır; kurallar çoğu zaman avcılardan öldürmelerini ister. Salmadan önce kontrol edin.",
+   "baits": [
+    "Canlı balık",
+    "Kurbağa",
+    "Solucan"
+   ],
+   "lures": [
+    "İçi boş kurbağa",
+    "Chatterbait",
+    "Silikon shad"
+   ],
+   "lookAlikes": {
+    "stripedSnakehead": "Çizgili yılanbaşta yuvarlak lekeler değil eğik bantlar vardır."
+   }
+  },
+  "giantSnakehead": {
+   "name": "Dev yılanbaş",
+   "summary": "Toman; Güneydoğu Asya’nın en saldırgan tatlı su balığı.",
+   "identify": "Beyaz karınlı ve kesik koyu çizgili kalın, koyu mavi-siyah gövde. Yavrular turuncu ve iki siyah çizgilidir.",
+   "where": "Baraj gölleri, büyük nehirler ve su basmış ormanlar.",
+   "when": "Tüm yıl. Balıkların nefes almaya çıktığı sabahın erken saatleri.",
+   "tactics": "Yüzeyde nefes alan balığı kollayın ve hemen halkanın ötesine atın.",
+   "eating": "Birçok ülkede yenir.",
+   "care": "Yavru topunun başındaki ebeveynleri rahat bırakın. Güçlü dişlere dikkat edin.",
+   "baits": [
+    "Canlı balık",
+    "Kurbağa"
+   ],
+   "lures": [
+    "Yüzey plug",
+    "Derin crankbait",
+    "Büyük spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenMahseer": {
+   "name": "Altın mahseer",
+   "summary": "Himalaya nehirlerinin kaplanı ve Hindistan ile Nepal’in en ünlü sportif balığı.",
+   "identify": "Çok iri pullu altın gövde, kalın dudaklar, iki çift bıyık ve turuncu yüzgeçler.",
+   "where": "Himalaya eteklerinde kayalı ve derin göbekli, hızlı ve berrak nehirler.",
+   "when": "Muson öncesi ve sonrası; yaklaşık marttan mayısa ve eylülden kasıma.",
+   "tactics": "Bir göbeğin üstünde akıntıya çapraz atın ve yemi yay çizdirin. Akıntı aşağı ilk kaçış uzundur.",
+   "eating": "Alıkoymayın: tür nesli tehlike altındadır.",
+   "care": "Nesli tehlikede. Yalnızca tut-bırak; tek barbsız iğneyle ve gereken yerlerde izinle.",
+   "baits": [
+    "Hamur topu",
+    "Küçük canlı balık"
+   ],
+   "lures": [
+    "Kaşık",
+    "Spinner",
+    "Dalan minnow",
+    "Streamer sinek"
+   ],
+   "lookAlikes": {}
+  },
+  "rohu": {
+   "name": "Rohu",
+   "summary": "Güney Asya’nın başlıca nehir sazanlarından; Hindistan ve Bangladeş’te avcıların ve aşçıların gözdesi.",
+   "identify": "Pul ortaları kızılımsı gümüşi gri gövde, saçaklı dudaklı küçük ağız ve kızılımsı yüzgeçler.",
+   "where": "Nehirler, büyük göletler ve barajlar; orta suda ve dibe yakın beslenir.",
+   "when": "Sıcak aylar. Sabah erken ve akşam.",
+   "tactics": "Tek bir noktaya kokulu hamur serpin ve hafif şamandıra veya dip takımıyla avlanın. Vuruşlar naziktir.",
+   "eating": "Güney Asya’da en çok yenen balıklardandır.",
+   "care": "Birçok eyalette muson üreme döneminde av yasaktır.",
+   "baits": [
+    "Hamur topu",
+    "Ekmek",
+    "Solucan"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "catla": "Katlanın başı çok daha büyüktür ve ağzı yukarı dönüktür."
+   }
+  },
+  "catla": {
+   "name": "Katla",
+   "summary": "Güney Asya nehir ve havuzlarının ağır, iri başlı sazanı.",
+   "identify": "Çok büyük baş, yukarı dönük geniş ve bıyıksız ağız, yüksek gri gümüşi gövde.",
+   "where": "Barajlar, havuzlar ve ağır akan nehirler; yüzeye yakın beslenir.",
+   "when": "Sıcak aylar; en iyisi sakin sabahlar.",
+   "tactics": "İnce yem bulutunun üzerinde orta derinlikte yumuşak yemli şamandıra kullanın.",
+   "eating": "Sevilen bir sofra balığıdır.",
+   "care": "Kapalı sezonlara uyun; salarken ağır gövdeyi destekleyin.",
+   "baits": [
+    "Kokulu hamur topu",
+    "Ekmek",
+    "Pirinç kepeği"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "rohu": "Rohunun başı küçüktür ve saçaklı dudaklı ağzı alta dönüktür."
+   }
+  },
+  "mandarinFish": {
+   "name": "Mandarin levreği",
+   "summary": "Desenli bir pusu avcısı ve Çin’in en ünlü balıklarından biri.",
+   "identify": "Düzensiz koyu lekeli sarı kahve gövde, yüksek sırt ve büyük ağız.",
+   "where": "Göl ve nehirlerde kayalar, batık ağaçlar ve ot kenarları.",
+   "when": "İlkbahardan sonbahara. Gece ve bulutlu günler.",
+   "tactics": "Küçük yumuşak bir yemi dipte kayaların arasında yavaşça sektirin.",
+   "eating": "Çok değerlidir; genellikle buharda pişirilir.",
+   "care": "Dikenleri hafif zehirlidir. Yangtze ve başka yerlerde kapalı sezon uygulanır.",
+   "baits": [
+    "Canlı balık",
+    "Karides"
+   ],
+   "lures": [
+    "Jig başında silikon yem",
+    "Küçük spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "taimen": {
+   "name": "Taymen",
+   "summary": "Dünyanın en büyük alabalıkgili; Sibirya ve Moğolistan nehirlerinin kurdu.",
+   "identify": "Yassı başlı uzun ince gövde, gri yeşilden kızıla renk, küçük koyu benekler ve kırmızı kuyruk.",
+   "where": "Soğuk, temiz nehirlerin derin göbekleri ve hızlı akıntıları.",
+   "when": "Haziran ve eylülden ekime. Akşam ve gece.",
+   "tactics": "Son ışıkta iri bir fare taklidini göbeğin çıkışı boyunca yay çizdirin.",
+   "eating": "Alıkoymayın: tür tehdit altındadır.",
+   "care": "Tehdit altında. Her balığı salın; tek barbsız iğne kullanın. Moğolistan’da lisans gerekir.",
+   "baits": [],
+   "lures": [
+    "Büyük fare yemi",
+    "Büyük kaşık",
+    "Eklemli plug",
+    "Streamer sinek"
+   ],
+   "lookAlikes": {
+    "lenok": "Lenok çok daha küçüktür; küçük ağzı ve koyu benekleri vardır."
+   }
+  },
+  "amurPike": {
+   "name": "Amur turnası",
+   "summary": "Amur havzasının benekli turnası.",
+   "identify": "Koyu yuvarlak beneklerle kaplı gümüşiden açık yeşile gövde ve ördek gagası gibi burun.",
+   "where": "Amur sisteminin otlu koyları, yan kolları ve ağır akan kesimleri.",
+   "when": "Üreme sonrası ilkbahar ve sonbahar.",
+   "tactics": "Çelik telle ot kenarları boyunca atın ve hızı değiştirin.",
+   "eating": "Çatal kılçıklı, iyi beyaz et.",
+   "care": "Rusya’da ilkbaharda av yasaktır. Uzun pense kullanın.",
+   "baits": [
+    "Canlı balık",
+    "Ölü balık"
+   ],
+   "lures": [
+    "Kaşık",
+    "Spinner",
+    "Jerkbait",
+    "Silikon shad"
+   ],
+   "lookAlikes": {
+    "northernPike": "Turnanın yeşil gövdesinde açık benekler vardır; Amur turnasının ise açık gövdede koyu benekleri."
+   }
+  },
+  "lenok": {
+   "name": "Lenok",
+   "summary": "Sibirya’dan Kore’ye soğuk nehirlerin alabalığa benzeyen balığı.",
+   "identify": "Çok sayıda koyu benekli altın kahveden koyuya gövde, üreme döneminde kızıl lekeler ve küçük ağız.",
+   "where": "Soğuk, taşlı nehirler ve dağ gölleri.",
+   "when": "Yaz başı ve sonbahar.",
+   "tactics": "Göbek girişlerinde ve çıkışlarında küçük spinner veya süzülen sinekle avlanın.",
+   "eating": "İyidir ama az bulunduğu yerde salmak en iyisidir.",
+   "care": "Güney Kore’de ve Çin’in bazı bölgelerinde korunur.",
+   "baits": [
+    "Solucan",
+    "Çekirge"
+   ],
+   "lures": [
+    "Küçük spinner",
+    "Fare yemi",
+    "Kuru sinek",
+    "Nimf"
+   ],
+   "lookAlikes": {
+    "taimen": "Taymenin başı yassı ve geniş, ağzı çok daha büyüktür."
+   }
+  },
+  "ayu": {
+   "name": "Ayu",
+   "summary": "Japon nehirlerinin tatlı balığı; canlı tuzak balıkla avlanmasıyla ünlüdür.",
+   "identify": "Solungaç arkasında sarı lekeli ince zeytin gümüşü gövde ve küçük yağ yüzgeci.",
+   "where": "Kayaları yosunlu, berrak ve taşlı nehirler.",
+   "when": "Japonya’da hazirandan eylüle.",
+   "tactics": "Bölgesini sahiplenen ayu, alanına giren tuzak balığa saldırır ve arkadaki iğnelere takılır.",
+   "eating": "Tuzlanıp ızgara edilen bir yaz lezzeti.",
+   "care": "Japonya’da nehir bileti gerekir. Sezonlar katıdır.",
+   "baits": [
+    "Canlı tuzak ayu"
+   ],
+   "lures": [
+    "Ayu biçimli plug",
+    "Küçük ıslak sinek"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSpottedChar": {
+   "name": "Beyaz benekli alabalık",
+   "summary": "Iwana; Japonya ve Rusya Uzak Doğusu’nda dağ kaynak sularının alabalığı.",
+   "identify": "Açık yuvarlak benekli koyu gövde, beyaz kenarlı alt yüzgeçler; siyah benek yok.",
+   "where": "Soğuk kaynak dereleri, göbekler ve dağ gölleri; bazıları denize iner.",
+   "when": "İlkbahardan eylüle.",
+   "tactics": "Akıntının aşağısından yaklaşın ve yemi kayaların arkasındaki küçük ceplere bırakın.",
+   "eating": "Tuzla ızgarası iyidir.",
+   "care": "Yerel stoklar küçüktür. Çoğunu salın ve kapalı sezona uyun.",
+   "baits": [
+    "Solucan",
+    "Somon yumurtası",
+    "Böcek larvası"
+   ],
+   "lures": [
+    "Küçük spinner",
+    "Batan minnow",
+    "Kuru sinek"
+   ],
+   "lookAlikes": {
+    "arcticChar": "Arktik alabalığının benekleri daha küçük, çoğu zaman pembedir ve daha kuzeyde yaşar."
+   }
+  },
+  "masuSalmon": {
+   "name": "Japon sombalığı",
+   "summary": "Derede yamame, denizden gelince sakuramasu: Japonya’nın kiraz somonu.",
+   "identify": "Nehir balıkları koyu oval bantlı gümüşidir; deniz balıkları az benekli parlak gümüştür.",
+   "where": "Japonya, Kore ve Doğu Rusya’nın serin nehirleri ve kıyıları.",
+   "when": "Kiraz çiçeği zamanı denizden ilkbahar göçü; dere balıkları eylüle kadar.",
+   "tactics": "Deniz balığı için kaşığı derin akıntılardan yavaşça geçirin. Yamame için akıntı yukarı küçük minnow’lar kullanın.",
+   "eating": "Çok seçkin pembe et.",
+   "care": "Japonya’da kapalı sezonlar ve nehir biletleri uygulanır.",
+   "baits": [
+    "Somon yumurtası",
+    "Solucan"
+   ],
+   "lures": [
+    "Kaşık",
+    "Batan minnow",
+    "Islak sinek"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Coho somonunun kuyruğunun üst kısmında benekler ve beyaz diş etleri vardır."
+   }
+  },
+  "gibelCarp": {
+   "name": "Prusya sazanı",
+   "summary": "Japon balığının dayanıklı gümüşi akrabası; Sibirya’dan Tuna’ya ve Balkanlar’a kadar yaygındır.",
+   "identify": "İri pullu, yüksek gümüşi gri gövde; bıyık yok, düz veya hafif çukur sırt yüzgeci.",
+   "where": "Göletler, ağır akan nehirler, kanallar ve acısu lagünleri.",
+   "when": "İlkbahardan sonbahara. Sabah erken ve akşam geç beslenir.",
+   "tactics": "Otların yakınında hafif şamandıra kullanın, azar azar ve sık yemleyin.",
+   "eating": "Doğu Avrupa ve Asya’da yenir ama kılçıklıdır.",
+   "care": "Sular arasında taşımayın: diğer balıkları yerinden eder.",
+   "baits": [
+    "Solucan",
+    "Kurtçuk (maggot)",
+    "Mısır",
+    "Hamur yem"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "crucianCarp": "Havuz balığı altın rengidir ve sırt yüzgeci yuvarlaktır.",
+    "commonCarp": "Sazanın bıyıkları vardır."
+   }
+  },
+  "amurCatfish": {
+   "name": "Amur yayın balığı",
+   "summary": "Namazu; Doğu Asya’nın nehir ve pirinç kanallarının gece yayını.",
+   "identify": "Koyu pulsuz gövde, geniş yassı baş, erginlerde dört bıyık ve çok uzun anal yüzgeç.",
+   "where": "Ağır akan nehirler, kanallar, göletler ve küçük bentler.",
+   "when": "İlkbahar sonundan sonbahara. Yağmur sonrası gece.",
+   "tactics": "Karanlık bastıktan sonra gürültülü bir yüzey yemini kıyı boyunca yavaşça sarın ve ağırlığı hissedene kadar bekleyin.",
+   "eating": "Birçok yerde, çoğu zaman tavada yenir.",
+   "care": "Balık tutucu kullanın ve büyük balıkları geri bırakın.",
+   "baits": [
+    "Solucan",
+    "Kurbağa",
+    "Balık şeridi"
+   ],
+   "lures": [
+    "Gürültülü yüzey plug",
+    "Jitterbug",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Yayın balığının altı bıyığı vardır ve çok daha fazla büyür."
+   }
+  },
+  "crevalleJack": {
+   "name": "Crevalle jack",
+   "summary": "Atlantik’in iki yakasında yem balıklarını kumsal ve rıhtım duvarlarına sıkıştıran buldog gibi bir balık.",
+   "identify": "Yüksek gümüşi sarı gövde, dik baş, solungaç kapağında ve göğüs yüzgecinde birer koyu benek.",
+   "where": "Kumsallar, boğaz girişleri, limanlar ve nehir ağızları.",
+   "when": "Sıcak aylar, tropiklerde tüm yıl. Sıçrayan yem balığını arayın.",
+   "tactics": "Kovalamacanın içine atın ve hızlı sarın. Uzun, inatçı bir mücadeleye hazır olun.",
+   "eating": "Koyu, güçlü tatlı et; hemen kanını akıtın.",
+   "care": "Çoğunlukla salınır. Kuyruk dibinden tutun ve karnını destekleyin.",
+   "baits": [
+    "Canlı kefal",
+    "Karides",
+    "Kesilmiş balık"
+   ],
+   "lures": [
+    "Popper",
+    "Metal kaşık",
+    "Silikon shad"
+   ],
+   "lookAlikes": {
+    "giantTrevally": "Dev trevally Hint ve Pasifik okyanuslarında yaşar ve göğüs yüzgecinde benek yoktur."
+   }
+  },
+  "leerfish": {
+   "name": "Akya",
+   "summary": "Güney Afrika’da garrick, Akdeniz’de akya: nehir ağızlarının ve kumsalların süzülen yüzey avcısı.",
+   "identify": "Koyu dalgalı yan çizgili, uzun yassı gümüşi gövde; görünür pul yok.",
+   "where": "Nehir ağızları, kumsallar, limanlar ve lagünler.",
+   "when": "KwaZulu-Natal’da sonbahar ve kış, Akdeniz’de ilkbahar sonundan sonbahara.",
+   "tactics": "Canlı kefali kırılan dalgaların hemen arkasında yüzdürün. Balığa yemi çevirmesi için zaman tanıyın.",
+   "eating": "Yemesi idare eder ama canlı daha değerlidir.",
+   "care": "Büyük balıkları salın; Güney Afrika’da av limitleri sıkıdır.",
+   "baits": [
+    "Canlı kefal",
+    "Canlı elf"
+   ],
+   "lures": [
+    "Yüzey pencil’ı",
+    "Popper",
+    "Büyük silikon shad"
+   ],
+   "lookAlikes": {}
+  },
+  "galjoen": {
+   "name": "Galjoen",
+   "summary": "Güney Afrika’nın ulusal balığı; dalgaların dövdüğü kayalarda köpüklü suda bulunur.",
+   "identify": "Gümüşiden siyaha dönebilen yüksek, oval koyu gövde; kalın dudaklar ve güçlü yüzgeçler.",
+   "where": "Cape ve Namibya kıyılarında kayalar ve yosun olukları üzerindeki sörf.",
+   "when": "Yalnızca açık sezonda, serin aylarda. Sert, köpüklü su en iyisidir.",
+   "tactics": "Kayaların dibinde köpüklü suda küçük, sağlam bir iğneyle avlanın.",
+   "eating": "Koyu damarlı zengin et; geleneksel olarak kor üstünde pişirilir.",
+   "care": "Kapalı sezon ve düşük adet limiti vardır; satışı yasaktır.",
+   "baits": [
+    "Red bait",
+    "Midye",
+    "Beyaz midye",
+    "Kum solucanı"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "whitemouthCroaker": {
+   "name": "Beyaz ağızlı kötek",
+   "summary": "Corvina ya da corvina rubia; Karayipler’den Río de la Plata’ya kumsalların günlük avı.",
+   "identify": "Altın tonlu gümüşi gövde, sırtta eğik koyu çizgiler ve çene altında minik bıyıklar.",
+   "where": "Sörf, haliçler ve çamurlu körfezler.",
+   "when": "Arjantin ve Uruguay’da ilkbahar ve yaz, daha kuzeyde tüm yıl.",
+   "tactics": "Dip takımını ilk kum setinin ötesine atın ve kamışı elde tutun: vuruşlar net ve hızlıdır.",
+   "eating": "İyi beyaz et.",
+   "care": "Küçük balıkları geri bırakın. Sudan çıkınca gurultu sesi çıkarır.",
+   "baits": [
+    "Karides",
+    "Kalamar",
+    "Balık şeridi",
+    "Solucan"
+   ],
+   "lures": [
+    "Küçük silikon yem"
+   ],
+   "lookAlikes": {}
+  },
+  "fineFlounder": {
+   "name": "Peru pisisi",
+   "summary": "Lenguado; Peru ve Kuzey Şili’nin en çok aranan kumsal balığı.",
+   "identify": "Gözleri solda, açık ve koyu benekli kahverengi yassı balık; geniş dişli ağız.",
+   "where": "Kumsallar, nehir ağızları ve kayalar arasındaki kanallar.",
+   "when": "İlkbahar sonundan sonbahara; sakin deniz ve temiz su.",
+   "tactics": "Kumsal boyunca yürüyüp her çukuru dibe yakın yavaş sarımla tarayın.",
+   "eating": "Ceviche’nin klasik balığı.",
+   "care": "Asgari boya uyun; küçük pisileri salın.",
+   "baits": [
+    "Canlı gümüş balığı",
+    "Köstebek yengeci"
+   ],
+   "lures": [
+    "Silikon shad",
+    "Minnow plug",
+    "Metal kaşık"
+   ],
+   "lookAlikes": {}
+  },
+  "corvinaDrum": {
+   "name": "Şili kötesi",
+   "summary": "Şili ve Peru’nun corvina’sı; geceleri ve köpüklü suda tutulan güçlü bir kumsal balığı.",
+   "identify": "Gri mavi sırtlı gümüşi gövde, hafif kavisli profil ve köşeli kuyruk.",
+   "where": "Dalgalı kumsallar, kayalık burunlar ve nehir ağızları.",
+   "when": "İlkbahar ve yaz. Orta şiddette dalgada akşam ve gece.",
+   "tactics": "İlk dalganın arkasındaki çukura uzak atış yapın ve misinayı gergin tutun.",
+   "eating": "Mükemmel beyaz et; ceviche’de sevilir.",
+   "care": "Stoklar yoğun avlanmıştır. Boy sınırlarına uyun.",
+   "baits": [
+    "Köstebek yengeci",
+    "Jilet midyesi",
+    "Balık şeridi"
+   ],
+   "lures": [
+    "Minnow plug",
+    "Metal jig",
+    "Silikon shad"
+   ],
+   "lookAlikes": {}
+  },
+  "turbot": {
+   "name": "Kalkan",
+   "summary": "Kuzey Denizi’nden Karadeniz’e yassı balıkların kralı.",
+   "identify": "Neredeyse yuvarlak, gözleri solda, pulsuz ama kemiksi düğmeli gövde; kuyruğa kadar uzanan ince benekli kumlu kahve renk.",
+   "where": "Kum, çakıl ve kabuk yatakları; 5 ile 70 m.",
+   "when": "Karadeniz ve Baltık’ta ilkbahar, Kuzey Denizi ve Manş’ta ilkbahardan sonbahara.",
+   "tactics": "Uzun köstek ve bütün küçük balıkla kum sırtlarının yamaçlarında sürüklenin. Tasmadan önce bekleyin.",
+   "eating": "Tüm deniz balıklarının en iyilerindendir.",
+   "care": "Birçok Karadeniz ülkesinde ilkbaharda av yasaktır. Hemen her yerde asgari boy sınırı vardır.",
+   "baits": [
+    "Canlı kum yılanbalığı",
+    "Balık şeridi",
+    "Çaça"
+   ],
+   "lures": [
+    "Silikon sandeel",
+    "Yemli kaşık"
+   ],
+   "lookAlikes": {
+    "flounder": "Dere pisisinin yan çizgisi boyunca pürüzlü lekeler vardır ve gövdesinde iri kemiksi düğmeler yoktur."
+   }
+  },
+  "horseMackerel": {
+   "name": "Karagöz istavrit",
+   "summary": "Norveç’ten Batı Afrika’ya iskele ve teknelerin sürü balığı.",
+   "identify": "İnce gümüşi yeşil gövde, iri göz, solungaç kapağında koyu benek ve yan boyunca sert pul çizgisi.",
+   "where": "Limanlar, iskeleler ve kum ile resif üzerindeki açık su.",
+   "when": "Yaz ve sonbahar; en iyisi alacakaranlıkta ve hava karardıktan sonra.",
+   "tactics": "Çapariyi orta suya indirin, sürünün derinliğini bulup orada kalın.",
+   "eating": "Lezzetlidir; tütsülenmiş veya taze ızgara en iyisidir.",
+   "care": "Anal yüzgeçteki keskin dikenlere ve sert yan pullara dikkat edin.",
+   "baits": [
+    "Balık şeridi",
+    "Kum solucanı",
+    "Karides"
+   ],
+   "lures": [
+    "Tüylü çapari",
+    "Mikro jig",
+    "Küçük jig başı"
+   ],
+   "lookAlikes": {
+    "atlanticMackerel": "Uskumrunun sırtında dalgalı koyu bantlar vardır ve sert yan pulları yoktur.",
+    "mediterraneanHorseMackerel": "Sarıkuyruk istavritin yan pulları daha dardır ve ön kısımda küçük kalır."
+   }
+  },
+  "mediterraneanHorseMackerel": {
+   "name": "Sarıkuyruk istavrit",
+   "summary": "Stavrida ya da istavrit; Karadeniz iskelelerinde en çok tutulan balık.",
+   "identify": "Gri yeşil sırtlı, gümüşi yanlı küçük ince gövde ve dar bir sert pul çizgisi.",
+   "where": "İskeleler, limanlar ve kıyı suları; yoğun sürüler halinde.",
+   "when": "Karadeniz’de mayıstan kasıma. Akşam sürüler kıyıya yaklaşır.",
+   "tactics": "Küçük tüylü iğnelerden oluşan çapariyi sürüyü bulana kadar suda indirip kaldırın.",
+   "eating": "Tavada veya hafif tuzlanmış çok iyidir.",
+   "care": "Yalnızca yiyeceğiniz kadarını alın. Karadeniz ülkelerinde asgari boy sınırı vardır.",
+   "baits": [
+    "Karides parçası",
+    "Balık şeridi",
+    "Kum solucanı"
+   ],
+   "lures": [
+    "Tüylü çapari",
+    "Minik silikon yem"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Karagöz istavritin yan pulları tüm çizgi boyunca geniştir ve daha fazla büyür."
+   }
+  },
+  "redMullet": {
+   "name": "Barbunya",
+   "summary": "Akdeniz ve Karadeniz’in küçük, lezzetli dip balığı.",
+   "identify": "Pembe-kırmızı gövde, dik küt baş ve çene altında iki uzun bıyık.",
+   "where": "Kumsaldan derin suya kum ve çamur.",
+   "when": "İlkbahar sonundan sonbahara; sonbahar başında kumsallara yakın.",
+   "tactics": "Hafif kurşunla dipte küçük iğneler kullanın ve kum kaldırmak için ara sıra oynatın.",
+   "eating": "Bütün kızartılan bir lezzet.",
+   "care": "Asgari boy sınırları uygulanır. En küçükleri salın.",
+   "baits": [
+    "Kum solucanı",
+    "Karides",
+    "Midye"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "goldenGreyMullet": {
+   "name": "Altınbaş kefal",
+   "summary": "Karadeniz ve Akdeniz kumsallarının en yaygın kefali.",
+   "identify": "Gri mavi sırt, solungaç kapağında altın lekeli gümüşi yanlar ve ince dudaklar.",
+   "where": "Sığ kumsallar, lagünler, limanlar ve nehir ağızları.",
+   "when": "İlkbahardan sonbahar sonuna; en güçlü göçler eylül ve ekimde.",
+   "tactics": "Kumsaldan dibin hemen üstünde yüzen kum solucanıyla, limanlarda ise hafif şamandıra altında ekmekle avlanın.",
+   "eating": "Temiz sudan çıkanın eti iyidir.",
+   "care": "Yumuşak ağzı yırtılır: kepçe kullanın.",
+   "baits": [
+    "Kum solucanı",
+    "Ekmek",
+    "Hamur yem"
+   ],
+   "lures": [
+    "Solucanlı küçük spinner"
+   ],
+   "lookAlikes": {
+    "flatheadGreyMullet": "Has kefalin başı geniş ve yassıdır, yağlı göz kapakları vardır."
+   }
+  },
+  "flatheadGreyMullet": {
+   "name": "Has kefal",
+   "summary": "Dünyanın tüm sıcak kıyılarında bulunan, liman ve lagünlerde sık sık sıçrarken görülen kefal.",
+   "identify": "Kalın gri gümüşi gövde, geniş yassı baş, yağlı göz kapakları ve yan boyunca soluk çizgiler.",
+   "where": "Haliçler, lagünler, limanlar ve nehirlerin aşağı kesimleri.",
+   "when": "Sıcak aylar; sonbaharda büyük göçler.",
+   "tactics": "Balığı yukarı çekmek için ekmek serpin ve çok ince misinayla küçük bir iğne sunun.",
+   "eating": "Tazesi iyidir; yumurtası kurutulup bottarga veya karasumi yapılır.",
+   "care": "Misinayla kaldırmak yerine kepçe kullanın. Kirli limanlardan çıkan balığı yemekten kaçının.",
+   "baits": [
+    "Ekmek",
+    "Hamur yem",
+    "Yosun",
+    "Kum solucanı"
+   ],
+   "lures": [
+    "Ekmek sineği"
+   ],
+   "lookAlikes": {
+    "goldenGreyMullet": "Altınbaş kefalin solungaç kapağında altın bir leke vardır ve başı daha dardır."
+   }
+  },
+  "roundGoby": {
+   "name": "Yuvarlak kaya balığı",
+   "summary": "Karadeniz ve Hazar kökenli, Baltık’a, Ren’e ve Büyük Göller’e yayılmış küçük dip balığı.",
+   "identify": "Gri kahve alacalı gövde, büyük baş, ilk sırt yüzgecinde siyah benek ve birleşip vantuz olmuş karın yüzgeçleri.",
+   "where": "Taşlar, liman duvarları ve midye yatakları.",
+   "when": "İlkbahardan sonbahara, gün boyu.",
+   "tactics": "Taşların yanına küçük bir iğne indirin ve birkaç saniye bekleyin.",
+   "eating": "Karadeniz çevresinde tavası veya kurutulmuşu klasik bir atıştırmalıktır.",
+   "care": "Baltık, Batı Avrupa ve Kuzey Amerika’da istilacıdır: salmadan önce yerel kurallara bakın ve asla canlı yem olarak kullanmayın.",
+   "baits": [
+    "Solucan",
+    "Karides",
+    "Midye"
+   ],
+   "lures": [
+    "Minik silikon yem"
+   ],
+   "lookAlikes": {}
+  },
+  "ponticShad": {
+   "name": "Karadeniz tirsisi",
+   "summary": "Karadeniz’in göçmen tirsisi; Tuna ringası olarak bilinir.",
+   "identify": "Mavi yeşil sırtlı ince gümüşi gövde, üst çenede derin çentik ve iri dişler.",
+   "where": "Karadeniz ve Azak Denizi; ilkbaharda Tuna, Dinyeper ve Don nehirlerine çıkar.",
+   "when": "Nehirlerde marttan hazirana.",
+   "tactics": "Küçük parlak yemleri akıntıya çapraz atın ve derinde yay çizdirin.",
+   "eating": "Yağlıdır; tuzlaması ve ızgarası makbuldür.",
+   "care": "Göçün bazı dönemlerinde korunur veya avı kapalıdır. Stoklar azalıyor.",
+   "baits": [],
+   "lures": [
+    "Küçük kaşık",
+    "Tüylü çapari",
+    "Küçük spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticBonito": {
+   "name": "Palamut",
+   "summary": "Sonbahar göçü İstanbul Boğazı’nı dolduran hızlı, küçük bir orkinosgil.",
+   "identify": "Eğik koyu çizgili çelik mavisi sırt, gümüşi karın ve büyük dişli ağız.",
+   "where": "Açık kıyılar, boğazlar ve burunlar; yüzeye yakın.",
+   "when": "Karadeniz ve Boğaz’da eylülden kasıma; Akdeniz’de ilkbahar ve sonbahar.",
+   "tactics": "Küçük metal yemleri sırtı çekerek veya atarak sürünün içinden geçirin ve hızlı sarın.",
+   "eating": "Zengin et; ızgarası veya lakerdası yapılır.",
+   "care": "Hemen kanını akıtıp soğutun.",
+   "baits": [
+    "Canlı istavrit",
+    "Balık şeridi"
+   ],
+   "lures": [
+    "Tüylü çapari",
+    "Metal jig",
+    "Trolling kaşığı"
+   ],
+   "lookAlikes": {
+    "skipjackTuna": "Yazılı orkinosun çizgileri sırtında değil karnındadır."
+   }
+  },
+  "commonDentex": {
+   "name": "Sinarit",
+   "summary": "Akdeniz resiflerinin en güçlü çipuragili ve sabırlı avcıların ödülü.",
+   "identify": "Küçük koyu benekli, pembe tonlu yüksek çelik mavisi gövde ve iri köpek dişleri.",
+   "where": "10 ile 100 m arası kayalık yamaçlar, derinlik kırıkları ve batıklar.",
+   "when": "İlkbahar ve sonbahar.",
+   "tactics": "Canlı kalamarı bir yamaç boyunca dibe yakın yavaşça sürütün.",
+   "eating": "Mükemmel beyaz et.",
+   "care": "Hassas tür olarak listelenmiştir. Az alıkoyun ve yerel sınırlara uyun.",
+   "baits": [
+    "Canlı kalamar",
+    "Canlı zargana",
+    "Canlı kupes"
+   ],
+   "lures": [
+    "Yavaş metal jig",
+    "Inchiku",
+    "Kabura"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSeabream": {
+   "name": "Sargos",
+   "summary": "Akdeniz ve Atlantik’in kayalık kıyılarında köpüklü suların balığı.",
+   "identify": "İnce koyu bantlı oval gümüşi gövde, kuyruk önünde koyu halka ve güçlü ön dişler.",
+   "where": "Dalgaların yıkadığı kayalar, dalgakıranlar ve midye yatakları.",
+   "when": "Tüm yıl; fırtına sonrası çalkantılı deniz en iyisidir.",
+   "tactics": "Kayaların dibinde köpüklü suda şamandıra veya hafif kurşunla avlanın.",
+   "eating": "Izgarası çok iyidir.",
+   "care": "Asgari boy sınırları uygulanır. Dikenlere dikkat edin.",
+   "baits": [
+    "Yengeç",
+    "Midye",
+    "Karides",
+    "Ekmek"
+   ],
+   "lures": [
+    "Küçük silikon yem"
+   ],
+   "lookAlikes": {
+    "giltheadBream": "Çipuranın gözleri arasında altın bir bant vardır ve kuyruk dibinde koyu halka yoktur."
+   }
+  },
+  "meagre": {
+   "name": "Sarıağız",
+   "summary": "Akdeniz ve Doğu Atlantik’in en büyük köteğigili.",
+   "identify": "Uzun gümüşi bronz gövde, ağız içi altın sarısı, dalgalı soluk benek çizgisi ve köşeliden yuvarlağa kuyruk.",
+   "where": "Nehir ağızları, dalgalı kumsallar, lagünler ve resifler.",
+   "when": "İlkbahardan sonbahara. Gelgit değişimi civarında akşam ve gece.",
+   "tactics": "Haliç kanallarını yavaş, derin bir silikon yemle tarayın veya dibe yakın canlı kefal kullanın.",
+   "eating": "Çok iyi, sıkı beyaz et.",
+   "care": "Küçükleri geri bırakın: sarıağız ancak yaklaşık 60 ile 80 cm boyda erginleşir.",
+   "baits": [
+    "Canlı kefal",
+    "Sübye",
+    "Kalamar"
+   ],
+   "lures": [
+    "Büyük silikon shad",
+    "Minnow plug"
+   ],
+   "lookAlikes": {
+    "mulloway": "Mulloway Avustralya, Güney Afrika ve Doğu Asya’da yaşar.",
+    "europeanSeaBass": "Levreğin belirgin biçimde ayrı iki sırt yüzgeci ve solungaç kapağında dikenleri vardır."
+   }
+  },
+  "haddock": {
+   "name": "Haddock",
+   "summary": "Soğuk kuzey sularının morina akrabası; tekne avcılarının ve fish and chips dükkânlarının gözdesi.",
+   "identify": "Gri sırt, siyah yan çizgi, göğüs yüzgecinin üstünde parmak izi gibi koyu leke ve minik bıyık.",
+   "where": "Kum, çakıl ve kabuklu dipler; çoğunlukla 40 ile 150 m.",
+   "when": "Tekneden ilkbahardan sonbahara. Bazı fiyortlarda kıyıya yakın tüm yıl.",
+   "tactics": "Küçük yemli iğneleri tam dipte kullanın ve yumuşak tasma atın.",
+   "eating": "Taze veya tütsülenmiş mükemmeldir.",
+   "care": "Derinden çıkan balık salınınca nadiren yaşar: yeterince tutunca bırakın.",
+   "baits": [
+    "Midye",
+    "Kum solucanı",
+    "Kalamar şeridi",
+    "Karides"
+   ],
+   "lures": [
+    "Yemli iğneli küçük pirk"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Morinanın yan çizgisi açık renklidir ve omzunda koyu leke yoktur."
+   }
+  },
+  "ling": {
+   "name": "Molva",
+   "summary": "Kuzeydoğu Atlantik’in batık ve resiflerinde yaşayan uzun, güçlü balık.",
+   "identify": "Yılanbalığını andıran ebrulu kahve gövde, uzun ikinci sırt yüzgeci, çene bıyığı ve güçlü dişler.",
+   "where": "Batıklar ve engebeli dipler; genellikle 60 ile 400 m.",
+   "when": "Teknelerin derin noktalara ulaşabildiği ilkbahar-sonbahar arası.",
+   "tactics": "Kalın misinayla büyük bir balık yemini batığın hemen üstünde tutun ve hemen kaldırın.",
+   "eating": "Sıkı beyaz et; kurutulup tuzlanır da.",
+   "care": "Derinden çıkarılanların azı yaşar. Yalnızca ihtiyacınız kadarını alın.",
+   "baits": [
+    "Bütün uskumru",
+    "Kalamar",
+    "Balık şeridi"
+   ],
+   "lures": [
+    "Ağır pirk",
+    "Büyük silikon shad"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticHalibut": {
+   "name": "Atlantik halibutu",
+   "summary": "Norveç, İzlanda ve Kanada’nın dev yassı balığı; kuzey tekne avcılığının rüya avı.",
+   "identify": "Gözleri sağda, üstü koyu altı beyaz, içbükey kenarlı kuyruklu çok büyük yassı balık.",
+   "where": "Güçlü akıntı yanındaki kum ve yamaçlar; 10 ile 200 m.",
+   "when": "Norveç’te mayıstan eylüle. Gelgit dönüşü civarındaki saatler.",
+   "tactics": "Dibe yakın büyük bir shad ile yamaç boyunca sürüklenin. Balığın misina almasına izin verin ve tekne yanında sakin kalın.",
+   "eating": "Enfes beyaz et; orta boy balıklar en iyisidir.",
+   "care": "Yayılışının bazı bölümlerinde nesli tehlikededir. Norveç boy sınırı ve kapalı sezon uygular: büyük anaçları salın.",
+   "baits": [
+    "Bütün saithe",
+    "Uskumru",
+    "Ringa"
+   ],
+   "lures": [
+    "Büyük silikon shad",
+    "Ağır jig"
+   ],
+   "lookAlikes": {
+    "pacificHalibut": "Pasifik halibutu yalnızca Kuzey Pasifik’te yaşar."
+   }
+  },
+  "commonDab": {
+   "name": "Limanda",
+   "summary": "Kuzey Denizi’nin en bol yassı balığı ve yeni başlayanlar için kolay bir hedef.",
+   "identify": "Gözleri sağda küçük yassı balık; kumlu kahve, dokununca pürüzlü, yan çizgisinde keskin kavis.",
+   "where": "Kumsaldan yaklaşık 100 m’ye kum ve çamur.",
+   "when": "Kumsallardan sonbahardan ilkbahara, teknelerden tüm yıl.",
+   "tactics": "Dipte solucanlı küçük iğneler kullanın ve üstüne parlak boncuklar ekleyin.",
+   "eating": "Tatlımsı et; bütün kızartması iyidir.",
+   "care": "Yemek için çok küçük olanları geri bırakın.",
+   "baits": [
+    "Kum solucanı",
+    "Kum solucanı (lugworm)",
+    "Balık şeridi"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "flounder": "Dere pisisi pürüzlü lekeler dışında düzdür ve yan çizgisi neredeyse düz uzanır.",
+    "plaice": "Pisi balığının turuncu benekleri ve pürüzsüz derisi vardır."
+   }
+  },
+  "pacificHalibut": {
+   "name": "Pasifik halibutu",
+   "summary": "Alaska, Britanya Kolumbiyası ve Bering Denizi’nin büyük yassı balığı.",
+   "identify": "Gözleri sağda, koyu alacalı üstlü, beyaz karınlı ve hafif içbükey kuyruklu iri, ince yassı balık.",
+   "where": "Resif yanlarındaki kum ve çakıl; 10 ile 200 m.",
+   "when": "Mayıstan eylüle.",
+   "tactics": "Durgun su civarında demirleyin veya sürüklenin, daire iğneli yemi dipte tutun ve kamışın yüklenmesine izin verin.",
+   "eating": "Sıkı, hafif beyaz et.",
+   "care": "Lisans ve yıllık kurallar uygulanır. Büyük dişileri teknenin yanında nazikçe salın.",
+   "baits": [
+    "Ringa",
+    "Somon karnı",
+    "Ahtapot",
+    "Kalamar"
+   ],
+   "lures": [
+    "Ağır metal jig",
+    "Büyük grub"
+   ],
+   "lookAlikes": {
+    "atlanticHalibut": "Atlantik halibutu yalnızca Kuzey Atlantik’te yaşar.",
+    "californiaHalibut": "Kaliforniya halibutunun büyük dişli bir ağzı vardır ve daha güneyde yaşar."
+   }
+  },
+  "lingcod": {
+   "name": "Lingcod",
+   "summary": "Pasifik kıyısının dişli resif avcısı; ne molva ne morina.",
+   "identify": "Kahveden mavi yeşile uzun alacalı gövde, keskin dişli çok büyük ağız ve tek uzun sırt yüzgeci.",
+   "where": "Kayalık resifler, yosun ormanı kenarları ve sualtı tepeleri; 10 ile 150 m.",
+   "when": "İlkbahar sonundan sonbahara; birçok bölgede erkekler yumurtaları korurken kışın av kapalıdır.",
+   "tactics": "Büyük bir yemi veya jig’i kayaların tepesinde sektirin ve balığı barınaktan hızla uzaklaştırın.",
+   "eating": "Mükemmel; çiğ eti bazen mavidir ve pişince beyazlaşır.",
+   "care": "Boy sınırları uygulanır. Yüzme kesesi olmadığı için salındıktan sonra iyi yaşar.",
+   "baits": [
+    "Canlı greenling",
+    "Ringa",
+    "Kalamar"
+   ],
+   "lures": [
+    "Ağır jig",
+    "Büyük swimbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pinkSalmon": {
+   "name": "Pembe somon",
+   "summary": "Kesin iki yıllık ömrüyle en küçük ve en kalabalık Pasifik somonu.",
+   "identify": "Sırt ve kuyrukta iri oval benekli gümüşi gövde; üreyen erkeklerde yüksek bir kambur çıkar.",
+   "where": "Kuzey Pasifik kıyıları ve nehirleri; Kuzey Rusya’ya aşılandı, artık Norveç ve İskoçya’da da görülüyor.",
+   "when": "Temmuzdan eylüle. Birçok nehirde güçlü göç yalnızca iki yılda bir olur.",
+   "tactics": "Nehir ağızlarına yakın hareket eden sürülere küçük pembe yemler atın.",
+   "eating": "Hafif, açık renkli et; denizden taze en iyisidir.",
+   "care": "Norveç ve Birleşik Krallık’ta istilacıdır: bildirme ve öldürme konusunda yerel kurallara uyun.",
+   "baits": [
+    "Somon yumurtası",
+    "Ringa şeridi"
+   ],
+   "lures": [
+    "Küçük pembe kaşık",
+    "Spinner",
+    "Pembe jig"
+   ],
+   "lookAlikes": {
+    "chumSalmon": "Keta somonunda benek yoktur."
+   }
+  },
+  "sockeyeSalmon": {
+   "name": "Kızıl somon",
+   "summary": "Alaska, Britanya Kolumbiyası ve Kamçatka’nın kırmızı somonu; göllerde kapalı kalanlara kokanee denir.",
+   "identify": "Mavi sırtlı, neredeyse beneksiz parlak gümüş; üreyen balıklar yeşil başlı kırmızıya döner.",
+   "where": "Kıyılar ve yukarısında göl bulunan nehirler; kokanee soğuk göllerde yaşar.",
+   "when": "Çoğu nehirde hazirandan ağustosa.",
+   "tactics": "Sığ kenarlarda küçük bir sineği balığın seviyesinde süzdürün. Kokanee için küçük yemlerle yavaş sırtı çekin.",
+   "eating": "Koyu kırmızı ve zengin; en iyi somonlardandır.",
+   "care": "Kurallar sezon içinde değişir. Her av öncesi açık olup olmadığını kontrol edin.",
+   "baits": [
+    "İzin verilen yerlerde somon yumurtası"
+   ],
+   "lures": [
+    "Seyrek tüylü sinek",
+    "Küçük kaşık",
+    "Küçük jig"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Coho somonunun sırtında ve kuyruğun üst kısmında siyah benekler vardır."
+   }
+  },
+  "chumSalmon": {
+   "name": "Keta somonu",
+   "summary": "Geç göç eden güçlü bir somon ve Kuzey Japonya’nın en önemli somonu.",
+   "identify": "Belirgin beneği olmayan gümüşi gövde; üreyen balıklarda mor ve yeşil bantlar ve iri dişler görülür.",
+   "where": "Kuzey Pasifik kıyıları, nehir ağızları ve aşağı nehirler.",
+   "when": "Eylülden aralığa.",
+   "tactics": "Yükselen suda nehir ağızlarında şamandıra altında jig veya kaşık kullanın.",
+   "eating": "Yağsız, açık renkli et; yumurtası değerlidir.",
+   "care": "Japonya’da nehirde somon avı çoğunlukla yasaktır; deniz avcılığında yerel kurallar vardır.",
+   "baits": [
+    "Somon yumurtası",
+    "Ringa şeridi",
+    "Kalamar şeridi"
+   ],
+   "lures": [
+    "Şamandıralı kaşık",
+    "Çekiştirmeli jig",
+    "Sinek"
+   ],
+   "lookAlikes": {
+    "pinkSalmon": "Pembe somon daha küçüktür ve kuyruğunda iri oval benekler vardır."
+   }
+  },
+  "californiaHalibut": {
+   "name": "Kaliforniya halibutu",
+   "summary": "Kaliforniya ve Meksika kumsal ve körfezlerinin yassı balığı.",
+   "identify": "Büyük dişli ağızlı ve yan çizgisinde yüksek bir kavis olan kahve alacalı yassı balık.",
+   "where": "Kumlu körfezler, sörf ve 50 m’ye kadar kanal kenarları.",
+   "when": "İlkbahar ve yaz.",
+   "tactics": "Canlı yemi kumlu yamaçlarda sürükletin veya yavaş bir swimbait ile kumsalda yürüyün.",
+   "eating": "Çok iyi beyaz et.",
+   "care": "Kaliforniya’da asgari boy sınırı vardır. Kepçe kullanın.",
+   "baits": [
+    "Canlı hamsi",
+    "Canlı grunion",
+    "Kalamar"
+   ],
+   "lures": [
+    "Swimbait",
+    "Jerkbait",
+    "Kaşık"
+   ],
+   "lookAlikes": {
+    "summerFlounder": "Yazlık pisi Atlantik kıyısında yaşar."
+   }
+  },
+  "kelpBass": {
+   "name": "Yosun levreği",
+   "summary": "Calico bass; Güney Kaliforniya yosun ormanlarının gözdesi.",
+   "identify": "Açık renkli köşeli lekeli kahveden zeytine gövde ve dikenli sırt yüzgeci.",
+   "where": "Yosun yatakları, sığ kayalar ve resifler.",
+   "when": "İlkbahardan sonbahara.",
+   "tactics": "Yosunlar arasındaki boşluklara atın ve balığı hemen çevirin.",
+   "eating": "İyidir ama birçok avcı salar.",
+   "care": "Yavaş büyür: boy ve adet sınırları uygulanır. İrilerini salın.",
+   "baits": [
+    "Canlı sardalya",
+    "Kalamar",
+    "Hamsi"
+   ],
+   "lures": [
+    "Takılmaz swimbait",
+    "Yüzey metali",
+    "Jerkbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pacificCod": {
+   "name": "Pasifik morinası",
+   "summary": "Alaska, Japonya ve Kore’nin derin kumlu diplerde tutulan morinası.",
+   "identify": "Üç sırt yüzgeçli kahve gri alacalı gövde, açık yan çizgi ve uzun çene bıyığı.",
+   "where": "Kum ve çakıl; çoğunlukla 50 ile 250 m; kışın daha sığda.",
+   "when": "Kore ve Japonya’da kış, Alaska’da ilkbahardan sonbahara.",
+   "tactics": "Jig’i dipte sektirin ve hareket halinde tutun.",
+   "eating": "Hafif beyaz et; kış çorbalarında sevilir.",
+   "care": "Derinden çıkan balık iyi yaşamaz. İhtiyacınız kadarında durun.",
+   "baits": [
+    "Kalamar",
+    "Ringa",
+    "Ahtapot"
+   ],
+   "lures": [
+    "Ağır metal jig"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Morina (Atlantik) Kuzey Atlantik’te yaşar."
+   }
+  },
+  "nileTilapia": {
+   "name": "Nil tilapyası",
+   "summary": "En yaygın yetiştirilen tilapya; artık tropiklerin sıcak göllerinde yabani olarak da yaşıyor.",
+   "identify": "İnce koyu bantlı yüksek gri gövde ve kuyruk yüzgecinde düzenli çizgiler.",
+   "where": "Sığ göller, göletler, ağır akan nehirler ve barajlar.",
+   "when": "Sıcak suda tüm yıl. Sabah ve ikindi.",
+   "tactics": "Otların yanında küçük iğne ve şamandıra kullanın, biraz yemleyin.",
+   "eating": "Sevilen, hafif beyaz et.",
+   "care": "Başka sulara taşımayın; yerli balıkları yerinden eder.",
+   "baits": [
+    "Solucan",
+    "Hamur yem",
+    "Ekmek",
+    "Yosun"
+   ],
+   "lures": [
+    "Minik jig",
+    "Küçük nimf"
+   ],
+   "lookAlikes": {
+    "mozambiqueTilapia": "Mozambik tilapyasının kuyruğunda çizgi yoktur ve erkekleri siyahlaşır."
+   }
+  },
+  "nilePerch": {
+   "name": "Nil levreği",
+   "summary": "Victoria Gölü, Albert Gölü ve Nil’in devi.",
+   "identify": "Ağır gümüşi mavi gövde, sarı halkalı koyu göz, içbükey baş profili ve yuvarlak kuyruk.",
+   "where": "Büyük göllerde kayalık burunlar ve derinlik kırıkları, şelale altlarındaki hızlı göbekler.",
+   "when": "Tüm yıl; en istikrarlısı kurak aylardır.",
+   "tactics": "Kayalık kıyılar boyunca büyük dalan yemlerle sırtı çekin veya şelale altındaki güçlü girdaplarda canlı tilapya kullanın.",
+   "eating": "Sıkı beyaz et; yaygın olarak ihraç edilir.",
+   "care": "Victoria Gölü’ne sonradan salındı, Nil’de yerlidir. Ağır balığı suda destekleyin.",
+   "baits": [
+    "Canlı tilapya"
+   ],
+   "lures": [
+    "Büyük derin dalan plug",
+    "Büyük silikon shad"
+   ],
+   "lookAlikes": {
+    "barramundi": "Barramundi Asya ve Avustralya’da yaşar ve gövdesi daha incedir."
+   }
+  },
+  "africanTigerfish": {
+   "name": "Afrika kaplan balığı",
+   "summary": "Zambezi ve Okavango’nun çizgili savaşçısı; dişleri kapan gibi kenetlenir.",
+   "identify": "İnce siyah çizgili gümüşi gövde, kırmızı ve sarı yüzgeçler ve görünen iri dişler.",
+   "where": "Kariba gibi büyük, sıcak nehir ve göller; akıntı ve derinlik kırıkları yakını.",
+   "when": "Suyun ısındığı ağustostan kasıma.",
+   "tactics": "Çelik tel ve keskin iğneler kullanın, sert tasma atın ve sıçramalara hazır olun. Birçok balık iğneyi atar.",
+   "eating": "Kılçıklıdır ve nadiren yenir.",
+   "care": "Sudan çıkınca hassastır: çabuk salın. Uzun pense kullanın.",
+   "baits": [
+    "Balık fileto",
+    "Küçük canlı balık",
+    "Kapenta"
+   ],
+   "lures": [
+    "Spinner",
+    "Kaşık",
+    "Minnow plug",
+    "Clouser sineği"
+   ],
+   "lookAlikes": {}
+  },
+  "sharptoothCatfish": {
+   "name": "Karabalık",
+   "summary": "Güney Afrika’da barbel: Afrika genelinde bulunan, hava soluyan dayanıklı bir yayın.",
+   "identify": "Uzun koyu gövde, yassı kemikli baş, dört çift bıyık ve uzun yumuşak sırt ve karın altı yüzgeçleri.",
+   "where": "Barajlar, ağır akan nehirler, bataklıklar ve taşkın ovaları.",
+   "when": "Sıcak aylar; özellikle yağmur sonrası ve geceleri.",
+   "tactics": "Kokulu bir yemi sazlıkların yakınına atıp dipte bekletin.",
+   "eating": "Yaygın olarak yenir.",
+   "care": "Keskin göğüs dikenlerine dikkat edin. Afrika’da hemen geri bırakın; Hindistan ve Brezilya gibi istilacı olduğu yerlerde salmayı yasaklayabilen yerel kurallara uyun.",
+   "baits": [
+    "Balık kafası",
+    "Tavuk ciğeri",
+    "Solucan",
+    "Yengeç"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Büyük sinek"
+   ],
+   "lookAlikes": {}
+  },
+  "smallmouthYellowfish": {
+   "name": "Küçük ağızlı sarı balık",
+   "summary": "Vaal ve Orange’ın klasik nehir balığı; boyuna göre güçlüdür.",
+   "identify": "Zeytin altın rengi ince gövde, alta dönük küçük ağız ve iki çift bıyık.",
+   "where": "Taşların üzerindeki hızlı akıntılar ve ivintiler.",
+   "when": "Eylülden nisana.",
+   "tactics": "İvintilerde kısa misinayla nimf süzdürün ve her duraklamada kaldırın.",
+   "eating": "Çoğunlukla salınır.",
+   "care": "Boy ve adet sınırlarıyla korunur. Birçok kulüp tamamının salınmasını ister.",
+   "baits": [
+    "Solucan",
+    "Mısır",
+    "Yengeç",
+    "Hamur yem"
+   ],
+   "lures": [
+    "Ağırlıklı nimf",
+    "Küçük spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "mozambiqueTilapia": {
+   "name": "Mozambik tilapyası",
+   "summary": "Güney Afrika’da blue kurper; sıcak nehir ve lagünlerin dayanıklı tilapyası.",
+   "identify": "Gri zeytin rengi yüksek gövde; üreyen erkekler beyaz boğazlı ve kırmızı yüzgeç kenarlı siyaha döner.",
+   "where": "Otlu kenarlar, ağır akan nehirler, barajlar ve acısu lagünleri.",
+   "when": "İlkbahardan sonbahara.",
+   "tactics": "Sazlıkların yanında hafif şamandıra, ilkbaharda yuvaların yanında küçük spinner kullanın.",
+   "eating": "İyi beyaz et.",
+   "care": "Anavatanında Nil tilapyasıyla melezleşme nedeniyle hassastır, ancak Avustralya’da zararlıdır ve geri bırakılması yasaktır.",
+   "baits": [
+    "Solucan",
+    "Mısır",
+    "Hamur yem"
+   ],
+   "lures": [
+    "Küçük spinner",
+    "Minik silikon yem",
+    "Nimf"
+   ],
+   "lookAlikes": {
+    "nileTilapia": "Nil tilapyasının kuyruk yüzgecinde düzenli çizgiler vardır."
+   }
+  },
+  "peacockBass": {
+   "name": "Tavus levreği",
+   "summary": "Tucunaré; Amazon’un ve Florida kanallarının patlayıcı yüzey avcısı.",
+   "identify": "Üç koyu bant veya lekeli altın yeşili gövde ve kuyrukta halkalı göz beneği.",
+   "where": "Lagünler, ağır akan nehirler, barajlar ve ağaç döküntülü kanallar.",
+   "when": "Suyun alçak ve berrak olduğu kurak mevsim.",
+   "tactics": "Gürültülü bir yüzey yemini ağaçların yanından geçirin ve güçlü misina kullanın. Iskalarsa tekrar atın.",
+   "eating": "İyi beyaz et; salmak yaygındır.",
+   "care": "Yavru koruyan çiftleri rahat bırakın. Birçok Brezilya eyaletinde sınırlamalar vardır.",
+   "baits": [
+    "Canlı balık",
+    "Karides"
+   ],
+   "lures": [
+    "Pervaneli yem",
+    "Yüzey walker",
+    "Minnow",
+    "Streamer sinek"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenDorado": {
+   "name": "Altın dorado",
+   "summary": "Paraná ve Uruguay nehirlerinin sıçramalarıyla ünlü altın kaplanı.",
+   "identify": "İnce koyu çizgili parlak altın gövde, güçlü çene ve siyah çizgili turuncu kuyruk.",
+   "where": "Paraná, Paraguay ve Uruguay havzalarında hızlı sular, kaya sıraları ve nehir ağızları.",
+   "when": "Ağustostan kasıma, avın açık olduğu yerlerde sıcak mevsime kadar.",
+   "tactics": "Çelik telle kıyı ve kayalara yakın hızlı akıntıya çapraz atın. Tasmayı sert vurun.",
+   "eating": "İyidir ama hemen her yerde salınması istenir.",
+   "care": "Birçok il ve eyalette yalnızca tut-bırak. Üreme döneminde av kapalıdır.",
+   "baits": [
+    "Canlı yılanbalığı",
+    "Canlı morenita",
+    "Canlı sábalo"
+   ],
+   "lures": [
+    "Minnow plug",
+    "Kaşık",
+    "Büyük streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "pacu": {
+   "name": "Pacu",
+   "summary": "Paraná ve Pantanal’ın yuvarlak, güçlü meyve yiyicisi.",
+   "identify": "Sarı turuncu karınlı yüksek, yassı gri gövde ve azı gibi dişler.",
+   "where": "Su basmış ormanlar, meyve ağaçlı nehir kıyıları ve derin kıvrımlar.",
+   "when": "Meyvelerin döküldüğü yüksek su; kapalı sezon dışında yaklaşık kasımdan marta.",
+   "tactics": "Meyve veya hamuru ağaçların altına sessizce bırakın ve doğal biçimde batmasını sağlayın.",
+   "eating": "Sevilen bir sofra balığıdır.",
+   "care": "Üreme döneminde (piracema) av kapalıdır. Asgari boy sınırı vardır.",
+   "baits": [
+    "Meyve",
+    "Yengeç",
+    "Mısır",
+    "Hamur yem"
+   ],
+   "lures": [
+    "Meyve biçimli sinek"
+   ],
+   "lookAlikes": {
+    "tambaqui": "Tambaqui Amazon ve Orinoco’da yaşar ve alt tarafı daha koyudur."
+   }
+  },
+  "redBelliedPiranha": {
+   "name": "Kırmızı karınlı pirana",
+   "summary": "Amazon ve Pantanal’ın ünlü piranası: küçük, cesur ve tutması kolay.",
+   "identify": "Kırmızı boğaz ve karınlı yüksek gümüşi gri gövde; güçlü, dişli alt çene.",
+   "where": "Ağır akan nehirler, lagünler ve taşkın ovaları.",
+   "when": "Balıkların küçülen gölcüklerde toplandığı kurak mevsim.",
+   "tactics": "Kısa bir çelik tel kullanın ve ilk vuruşta tasma atın.",
+   "eating": "Çorbada kullanılır.",
+   "care": "Dişleri derin keser. Başının arkasından tutun ve iğneyi penseyle çıkarın.",
+   "baits": [
+    "Çiğ et",
+    "Balık şeridi"
+   ],
+   "lures": [
+    "Küçük metal kaşık"
+   ],
+   "lookAlikes": {
+    "pacu": "Pacunun yassı, ezici dişleri vardır ve çok daha fazla büyür."
+   }
+  },
+  "spottedSorubim": {
+   "name": "Benekli sorubim",
+   "summary": "Pintado ya da surubí; Paraná ve São Francisco’nun büyük benekli yayını.",
+   "identify": "Yuvarlak siyah benekli uzun gri gövde, uzun yassı baş ve altı bıyık.",
+   "where": "Derin kanallar, nehir kıvrımları ve çukurlar.",
+   "when": "Kapalı sezon dışındaki sıcak aylar. En iyisi gecedir.",
+   "tactics": "Derin bir kanalın dibine büyük canlı yem bırakın ve tasmadan önce balığın yemi götürmesine izin verin.",
+   "eating": "Çok iyi, neredeyse kılçıksız et.",
+   "care": "Stoklar düşüyor. Kapalı sezon ve boy sınırlarına uyun, büyük balıkları salın.",
+   "baits": [
+    "Canlı yılanbalığı",
+    "Canlı balık",
+    "Balık şeridi"
+   ],
+   "lures": [
+    "Büyük derin dalan plug"
+   ],
+   "lookAlikes": {}
+  },
+  "tambaqui": {
+   "name": "Tambaqui",
+   "summary": "Amazon’un pullu en büyük meyve yiyicisi.",
+   "identify": "Üstü koyu zeytin, altı siyah yüksek gövde ve sert yemişleri kıran güçlü dişler.",
+   "where": "Amazon ve Orinoco’nun su basmış ormanları ve gölleri.",
+   "when": "Meyve ve tohumların döküldüğü yüksek su.",
+   "tactics": "Kamış ucuyla yüzeye düşen meyve gibi hafifçe vurun, sonra yemi bırakın.",
+   "eating": "Amazon’un en sevilen sofra balıklarından.",
+   "care": "Brezilya’da kapalı sezon ve asgari boy uygulanır.",
+   "baits": [
+    "Meyve",
+    "Tohum",
+    "Hamur yem",
+    "Mısır"
+   ],
+   "lures": [
+    "Meyve biçimli sinek"
+   ],
+   "lookAlikes": {
+    "pacu": "Pacunun karnı sarı turuncudur ve daha güneyde yaşar."
+   }
+  },
+  "trahira": {
+   "name": "Traira",
+   "summary": "Traíra ya da tararira; Güney Amerika genelinde göletlerin ve durgun suların yırtıcı pusu balığı.",
+   "identify": "Yuvarlak kahve alacalı gövde, çok dişli büyük baş; küçük yağ yüzgeci yoktur.",
+   "where": "Otlu göletler, lagünler ve ağır akan dereler.",
+   "when": "Sıcak aylar; sıcak, sakin günler.",
+   "tactics": "Takılmaz bir kurbağayı bitkilerin üzerinde yavaşça çalıştırın ve çelik tel kullanın.",
+   "eating": "Lezzetlidir ama küçük kılçık doludur.",
+   "care": "Sudan çıktıktan sonra ısırır. Parmaklarınızı uzak tutun ve pense kullanın.",
+   "baits": [
+    "Balık şeridi",
+    "Küçük canlı balık",
+    "Kurbağa"
+   ],
+   "lures": [
+    "Takılmaz kurbağa",
+    "Yüzey plug",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pejerrey": {
+   "name": "Pejerrey",
+   "summary": "Arjantin lagünlerinin gümüş balığı ve bütün kışları şamandırayla avlanarak geçirmenin nedeni.",
+   "identify": "Belirgin gümüşi bantlı ince, parlak gövde ve küçük sivri ağız.",
+   "where": "Pampa lagünleri, barajlar ve Río de la Plata.",
+   "when": "Serin aylar; yaklaşık mayıstan eylüle.",
+   "tactics": "Farklı derinliklerde yemlenmiş, art arda üç küçük şamandıra kullanın ve rüzgârla sürüklenin.",
+   "eating": "Narin beyaz et; yerel bir favori.",
+   "care": "Buenos Aires Eyaleti’nde adet limitleri ve kapalı sezonlar uygulanır.",
+   "baits": [
+    "Küçük canlı balık",
+    "Solucan",
+    "Balık şeridi"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "arapaima": {
+   "name": "Arapayma",
+   "summary": "Pirarucu; hava solumak için yüzeye çıkan, dünyanın en büyük tatlı su balıklarından biri.",
+   "identify": "Dev pullu çok uzun gövde; önde gri yeşil, kuyruğa doğru kırmızı; yassı kemikli baş.",
+   "where": "Amazon ve Essequibo’nun gölleri ve durgun kolları; Tayland’da göletlere de salınmıştır.",
+   "when": "Göllerin nehirden koptuğu kurak mevsim.",
+   "tactics": "Bir balığın yüzeyde dönmesini bekleyin, önüne atın ve birkaç kez sertçe tasma vurun.",
+   "eating": "Geleneksel bir besin; yalnızca yönetilen balıkçılıktan.",
+   "care": "Yayılışının büyük bölümünde korunur. Yalnızca lisanslı rehberlerle avlanın ve balığı nefes alabileceği suda tutun.",
+   "baits": [
+    "Canlı balık",
+    "Ölü balık"
+   ],
+   "lures": [
+    "Büyük streamer",
+    "Silikon yem"
+   ],
+   "lookAlikes": {}
   }
  }
 }

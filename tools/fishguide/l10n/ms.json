@@ -1792,6 +1792,1878 @@
     "Jig slow-pitch"
    ],
    "lookAlikes": {}
+  },
+  "japaneseSeabass": {
+   "name": "Siakap Jepun",
+   "summary": "Suzuki, ikan sasaran casting paling popular di pantai Jepun dan Korea. Memburu dari ombak terbuka hingga jauh ke hulu sungai bandar.",
+   "identify": "Badan panjang keperakan dengan belakang kelabu kehijauan, mulut besar dan ekor bercabang. Anak ikan sering mempunyai bintik hitam kecil pada belakang dan sirip dorsal.",
+   "where": "Pelabuhan, kuala sungai, pantai berombak dan sungai pasang surut, selalunya sekitar lampu jambatan pada waktu malam.",
+   "when": "Musim bunga dan luruh paling baik. Makan ketika air bergerak, pada waktu malam dan cahaya malap.",
+   "tactics": "Baling melintasi garisan arus dan sempadan cahaya, biarkan gewang berhayun. Pastikan tali tegang, kerana ikan ini menggeleng kepala di permukaan.",
+   "eating": "Isi putih yang pejal, sedap dibuat sashimi jika dari air bersih.",
+   "care": "Ikan besar kebanyakannya dilepaskan. Elakkan makan ikan dari pelabuhan yang tercemar.",
+   "baits": [
+    "Udang hidup",
+    "Sandworm",
+    "Ikan kecil hidup"
+   ],
+   "lures": [
+    "Plug minnow",
+    "Umpan getar",
+    "Shad soft plastic",
+    "Pencil permukaan"
+   ],
+   "lookAlikes": {
+    "europeanSeaBass": "Siakap Eropah ialah ikan Atlantik dan Mediterranean, dan tidak mempunyai bintik gelap apabila dewasa."
+   }
+  },
+  "redSeabream": {
+   "name": "Bream merah",
+   "summary": "Madai, ikan perayaan di Jepun dan sasaran utama pemancing bot di seluruh Asia Timur.",
+   "identify": "Badan merah jambu hingga merah dengan bintik biru terang kecil, dahi curam dan tepi belakang ekor yang gelap.",
+   "where": "Terumbu, pinggir batu kerikil dan pasir, kebanyakannya pada kedalaman 20 hingga 100 m. Naik ke air lebih cetek pada musim bunga.",
+   "when": "Musim bunga, sebelum bertelur, ialah kemuncaknya. Musim luruh membawa banyak ikan yang lebih kecil.",
+   "tactics": "Turunkan jig getah gelongsor ke dasar dan gulung naik perlahan-lahan dan sekata. Jangan sentap pada ragutan pertama; teruskan menggulung sehingga joran membengkok.",
+   "eating": "Antara ikan hidangan paling dihargai di Asia, dimakan mentah, dibakar atau dikukus.",
+   "care": "Naikkan ikan dari air dalam secara perlahan dan patuhi had saiz tempatan.",
+   "baits": [
+    "Udang kecil",
+    "Krill",
+    "Hirisan sotong"
+   ],
+   "lures": [
+    "Jig getah tai",
+    "Jig logam perlahan",
+    "Grub soft plastic"
+   ],
+   "lookAlikes": {
+    "australasianSnapper": "Snapper kelihatan hampir sama tetapi hidup di sekitar Australia dan New Zealand."
+   }
+  },
+  "blackSeabream": {
+   "name": "Bream hitam Jepun",
+   "summary": "Kurodai atau chinu, bream pelabuhan dan muara yang berhati-hati, dari Jepun hingga Taiwan.",
+   "identify": "Badan tinggi kelabu perak gelap dengan jalur samar, duri kuat dan mulut penuh gigi penghancur.",
+   "where": "Tembok pelabuhan, bangsal tiram, pemecah ombak dan kuala sungai berair payau.",
+   "when": "Larian bertelur musim bunga dan awal musim panas paling baik. Aktif dalam air keruh dan waktu senja.",
+   "tactics": "Turunkan ketam dekat tembok hampir tanpa pemberat dan perhatikan tali. Di kawasan cetek rata, tarik gewang kecil perlahan-lahan di dasar.",
+   "eating": "Isi putih yang sedap, terbaik pada bulan-bulan sejuk.",
+   "care": "Banyak yang dilepaskan. Berhati-hati dengan duri dorsal yang tajam.",
+   "baits": [
+    "Ketam",
+    "Udang kecil",
+    "Kupang",
+    "Sandworm"
+   ],
+   "lures": [
+    "Crankbait kecil",
+    "Bottom crawler",
+    "Popper permukaan"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Bream sirip kuning mempunyai sirip bawah berwarna kuning dan hanya hidup di timur Australia."
+   }
+  },
+  "largeheadHairtail": {
+   "name": "Selayur",
+   "summary": "Ikan seperti reben perak dengan gigi garang, ditangkap dengan banyak pada waktu malam dari jeti dan bot.",
+   "identify": "Badan sangat panjang, leper, perak berkilat tanpa sisik, ekor tirus tanpa sirip dan taring panjang.",
+   "where": "Perairan pantai dan teluk dalam. Naik ke arah permukaan pada waktu malam.",
+   "when": "Lewat musim panas hingga awal musim sejuk. Malam dan subuh paling baik.",
+   "tactics": "Guna perambut dawai pendek. Angkat umpan perlahan dan berhenti: selayur sering mengikut ke atas dan tergantung tegak di bawah umpan.",
+   "eating": "Isi putih yang halus, dibakar atau digoreng.",
+   "care": "Giginya boleh melukakan dengan teruk. Pegang ikan di belakang kepala dengan kain atau pencengkam.",
+   "baits": [
+    "Hirisan ikan",
+    "Sardin",
+    "Ikan kecil utuh"
+   ],
+   "lures": [
+    "Jig logam",
+    "Soft plastic bercahaya",
+    "Kepala jig tenya"
+   ],
+   "lookAlikes": {}
+  },
+  "japaneseHorseMackerel": {
+   "name": "Selar Jepun",
+   "summary": "Aji, ikan harian di jeti Jepun dan bagi pemancing tackle ringan.",
+   "identify": "Badan langsing hijau keperakan dengan rona kuning dan sebaris sisik keras serta tajam di sisi.",
+   "where": "Pelabuhan, jeti dan teluk secara berkawan. Berkumpul di bawah lampu pada waktu malam.",
+   "when": "Awal musim panas hingga musim luruh. Senja dan subuh membawa kawanan masuk.",
+   "tactics": "Gunakan rangkaian mata kail bulu kecil di sebelah umpan tabur, atau biarkan kepala jig satu gram tenggelam perlahan di bawah lampu.",
+   "eating": "Sangat sedap dimakan mentah, digoreng atau dikeringkan.",
+   "care": "Mulutnya mudah koyak, jadi angkat dengan lembut dan guna penceduk.",
+   "baits": [
+    "Krill",
+    "Udang kecil",
+    "Hirisan ikan"
+   ],
+   "lures": [
+    "Kepala jig mini dengan cacing",
+    "Sabiki rig",
+    "Jig mikro"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Selar Atlantik ialah ikan Eropah dan Afrika Barat."
+   }
+  },
+  "japaneseAmberjack": {
+   "name": "Amberjack Jepun",
+   "summary": "Buri atau yellowtail, kegemaran musim sejuk yang kuat larian di sekitar Jepun dan Korea.",
+   "identify": "Berbentuk torpedo, belakang biru kehijauan, perut perak dan jalur kuning dari muncung ke ekor.",
+   "where": "Terumbu dilanda arus, tanjung dan beting luar pantai.",
+   "when": "Musim luruh dan sejuk untuk ikan besar berlemak; anak ikan dekat pantai pada musim panas.",
+   "tactics": "Mainkan jig logam dengan laju dari dasar ke atas. Pusingkan ikan menjauhi terumbu dengan awal.",
+   "eating": "Isi yang kaya berlemak, terbaik pada musim sejuk.",
+   "care": "Ikan untuk dimakan terus dimatikan dan dibuang darah; yang lain dilepaskan cepat.",
+   "baits": [
+    "Selar hidup",
+    "Sardin",
+    "Sotong"
+   ],
+   "lures": [
+    "Jig logam",
+    "Diving pencil",
+    "Popper"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Yellowtail kingfish mempunyai sirip dada yang jelas lebih pendek daripada sirip pelvik, dan sudut rahang atasnya bulat, bukan bersegi.",
+    "greaterAmberjack": "Amberjack besar lebih tinggi badannya dan mempunyai jalur gelap melalui mata."
+   }
+  },
+  "japaneseSpanishMackerel": {
+   "name": "Tenggiri Jepun",
+   "summary": "Sawara, pemangsa pantai yang pantas di Jepun, Korea dan Laut Kuning.",
+   "identify": "Badan panjang langsing keperakan dengan beberapa baris bintik gelap kecil dan gigi setajam pisau cukur.",
+   "where": "Teluk dan pantai terbuka berhampiran kawanan ikan bilis.",
+   "when": "Musim bunga dan luruh. Cari ikan umpan yang bertaburan di permukaan pada waktu pagi.",
+   "tactics": "Baling jig padat melepasi ikan yang sedang makan dan gulung cepat betul-betul di bawah permukaan. Perambut dawai pendek menyelamatkan gewang.",
+   "eating": "Isi lembut dengan rasa sederhana, terbaik dibakar atau dipanggang sekejap.",
+   "care": "Awas giginya ketika menanggalkan mata kail. Isinya mudah lebam, jadi sejukkan segera.",
+   "baits": [
+    "Sardin hidup",
+    "Hirisan ikan"
+   ],
+   "lures": [
+    "Jig logam",
+    "Blade bait",
+    "Minnow laju"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Tenggiri batang mempunyai jalur beralun nipis, bukan bintik."
+   }
+  },
+  "oliveFlounder": {
+   "name": "Sebelah zaitun",
+   "summary": "Hirame, ikan sebelah berharga di pantai berpasir Asia Timur.",
+   "identify": "Ikan sebelah bermata di kiri, coklat zaitun dengan bintik cerah dan gelap, mulut besar dan gigi yang jelas.",
+   "where": "Pantai berpasir, kuala sungai dan alur sehingga kira-kira 100 m.",
+   "when": "Musim luruh hingga bunga. Cahaya pertama di pantai berpasir paling baik.",
+   "tactics": "Cari di tepi lurah pasir dengan balingan perlahan dekat dasar. Dengan umpan hidup, tunggu selepas ragutan pertama sebelum mengangkat.",
+   "eating": "Antara ikan terbaik untuk sashimi.",
+   "care": "Lepaskan yang kecil; banyak kawasan menetapkan saiz minimum.",
+   "baits": [
+    "Sardin hidup",
+    "Selar hidup",
+    "Sandworm"
+   ],
+   "lures": [
+    "Plug minnow",
+    "Shad soft plastic pada kepala jig",
+    "Jig logam"
+   ],
+   "lookAlikes": {}
+  },
+  "orangeSpottedGrouper": {
+   "name": "Kerapu lumpur",
+   "summary": "Pemburu serang hendap yang kuat di muara dan terumbu panas, dari Teluk Parsi hingga Taiwan.",
+   "identify": "Badan tebal coklat muda penuh bintik kecil jingga kecoklatan, dengan lima jalur gelap senget yang samar dan ekor bulat.",
+   "where": "Alur bakau, terumbu berbatu, bangkai kapal dan tembok pelabuhan.",
+   "when": "Sepanjang tahun di air panas, terbaik ketika air bergerak.",
+   "tactics": "Guna peralatan kuat dan jauhkan ikan dari dasar pada saat-saat pertama, sebelum ia sampai ke lubangnya.",
+   "eating": "Isi putih pejal, sangat dihargai.",
+   "care": "Stoknya tertekan. Lepaskan induk, dan cucuk pundi udara atau guna pemberat penurun untuk ikan yang dinaikkan dari kedalaman.",
+   "baits": [
+    "Udang hidup",
+    "Belanak hidup",
+    "Sotong"
+   ],
+   "lures": [
+    "Shad soft plastic",
+    "Minnow menyelam dalam",
+    "Jig perlahan"
+   ],
+   "lookAlikes": {}
+  },
+  "mangroveJack": {
+   "name": "Siakap merah",
+   "summary": "Terkenal dengan ragutan paling ganas berbanding saiznya di sungai-sungai tropika.",
+   "identify": "Badan gangsa kemerahan hingga merah bata, gigi taring panjang dan ekor agak persegi. Anak ikan mempunyai jalur pucat.",
+   "where": "Tunggul, akar bakau dan gugusan batu di sungai; ikan dewasa berpindah ke terumbu luar pantai.",
+   "when": "Bulan-bulan panas, dengan subuh, senja dan air surut paling baik.",
+   "tactics": "Baling rapat ke kayu dan kunci drag. Dua meter pertama menentukan pertarungan.",
+   "eating": "Sangat sedap dimakan. Di terumbu, pastikan ia bukan red bass (Lutjanus bohar), ikan serupa dengan risiko ciguatera yang tinggi.",
+   "care": "Lambat membesar: hormati had tangkapan, dan lepaskan ikan terumbu besar dengan cepat.",
+   "baits": [
+    "Udang hidup",
+    "Belanak hidup",
+    "Hirisan ikan"
+   ],
+   "lures": [
+    "Minnow cetek",
+    "Udang soft plastic",
+    "Popper permukaan"
+   ],
+   "lookAlikes": {
+    "redSnapper": "Red snapper di Atlantik barat lebih merah jambu dan hidup di terumbu dalam, bukan di sungai."
+   }
+  },
+  "narrowBarredMackerel": {
+   "name": "Tenggiri batang",
+   "summary": "Pemecut hebat di pantai Lautan Hindi dan Pasifik barat, dipanggil kanad, tenggiri atau Spanish mackerel.",
+   "identify": "Badan panjang biru keluli dan perak dengan banyak jalur beralun nipis dan gigi seperti pisau.",
+   "where": "Pinggir terumbu, tanjung dan garisan arus, dekat permukaan.",
+   "when": "Mengikut ikan umpan di sepanjang pantai; musimnya berbeza mengikut tempat, selalunya pada bulan-bulan lebih sejuk.",
+   "tactics": "Tunda dengan laju di sepanjang tubir atau hanyutkan umpan hidup dengan dawai. Biarkan larian pertama melawan drag yang ringan.",
+   "eating": "Stik yang sangat sedap. Di sesetengah kawasan terumbu, ikan besar boleh membawa racun ciguatera.",
+   "care": "Ditangkap secara besar-besaran di banyak negara. Simpan yang diperlukan sahaja.",
+   "baits": [
+    "Makerel hidup",
+    "Garfish utuh",
+    "Sotong"
+   ],
+   "lures": [
+    "Minnow tunda laju",
+    "Jig logam",
+    "Spoon"
+   ],
+   "lookAlikes": {
+    "wahoo": "Wahoo mempunyai muncung lebih panjang, jalur lebih terang dan sirip dorsal yang panjang serta rendah.",
+    "kingMackerel": "King mackerel hidup di Atlantik barat dan tidak berjalur apabila dewasa."
+   }
+  },
+  "cobia": {
+   "name": "Aruan tasik",
+   "summary": "Ikan bertenaga yang suka ingin tahu, mengikut pari, penyu dan boya serta sering berenang terus ke bot.",
+   "identify": "Badan panjang coklat gelap dengan jalur lebih pucat, kepala leper dan sebaris duri pendek berasingan di belakang.",
+   "where": "Boya, bangkai kapal, jeti dan sekitar pari besar di perairan pantai yang panas.",
+   "when": "Musim bunga dan panas di kebanyakan pantai.",
+   "tactics": "Cari ikan di permukaan dan baling di hadapannya. Kemaskan dek sebelum menaikkannya, kerana ia melawan dengan kuat di dalam bot.",
+   "eating": "Isi putih pejal dengan rasa sederhana.",
+   "care": "Guna penceduk besar atau lepaskan di sisi bot; aruan tasik yang masih segar merbahaya di atas dek.",
+   "baits": [
+    "Belut hidup",
+    "Ketam hidup",
+    "Sotong",
+    "Ikan kecil"
+   ],
+   "lures": [
+    "Jig bucktail",
+    "Soft plastic besar"
+   ],
+   "lookAlikes": {}
+  },
+  "giantTrevally": {
+   "name": "Gerepoh",
+   "summary": "GT, ikan paling kuat di pinggir terumbu tropika dan idaman pemancing popping.",
+   "identify": "Badan tinggi perak hingga kelabu gelap dengan kepala curam, mata besar dan sisik keras sebelum ekor.",
+   "where": "Celah terumbu, mulut alur, kawasan cetek dan lagun berarus kuat.",
+   "when": "Bulan-bulan panas, ketika air mengalir pada waktu subuh dan senja.",
+   "tactics": "Baling melintasi arus di pinggir terumbu dan mainkan gewang dengan kuat. Bertarung dengan drag dikunci dan jauhi karang.",
+   "eating": "Boleh dimakan, tetapi ikan besar boleh membawa racun ciguatera.",
+   "care": "Hampir sentiasa dilepaskan. Guna mata kail tunggal tanpa cangkuk balik dan sokong badannya.",
+   "baits": [
+    "Ikan hidup",
+    "Kepala ikan segar"
+   ],
+   "lures": [
+    "Popper besar",
+    "Stickbait",
+    "Jig logam",
+    "Lalat ikan umpan"
+   ],
+   "lookAlikes": {
+    "crevalleJack": "Trevally crevalle mempunyai tompok gelap pada sirip dada dan hidup di Atlantik."
+   }
+  },
+  "talangQueenfish": {
+   "name": "Talang",
+   "summary": "Ikan tropika perak yang suka melompat dan menyambar gewang permukaan di teluk cetek.",
+   "identify": "Badan leper panjang perak dengan lima hingga lapan tompok gelap di bahagian atas sisi dan mulut besar.",
+   "where": "Teluk, mulut muara, dermaga dan pantai.",
+   "when": "Bulan-bulan panas, dengan jam-jam pertama air pasang paling baik.",
+   "tactics": "Baling ke arah ikan yang mengejar di permukaan dan gulung laju dengan jeda. Pastikan tali tegang apabila ikan melompat.",
+   "eating": "Sederhana sedap jika dibuang darah dan masih segar.",
+   "care": "Duri siripnya boleh menyengat. Pegang dengan berhati-hati.",
+   "baits": [
+    "Sardin hidup",
+    "Hirisan ikan"
+   ],
+   "lures": [
+    "Popper",
+    "Slug logam",
+    "Pencil permukaan"
+   ],
+   "lookAlikes": {}
+  },
+  "sailfish": {
+   "name": "Layaran",
+   "summary": "Antara ikan terpantas di laut dan klasik untuk pancingan laut lepas dengan tackle ringan.",
+   "identify": "Sirip dorsal biru besar seperti layar, muncung panjang dan badan biru gelap langsing dengan jalur pucat.",
+   "where": "Perairan panas terbuka, sempadan arus dan tubir, selalunya dekat pantai di kawasan tropika.",
+   "when": "Apabila arus panas menolak ikan umpan ke pinggir pelantar; musimnya bergantung pada pantai.",
+   "tactics": "Tunda atau terbangkan layang-layang dengan umpan hidup dan guna mata kail bulat. Biarkan ikan berpusing sebelum menegangkan tali.",
+   "eating": "Jarang dimakan dan kebanyakannya dilepaskan.",
+   "care": "Biarkan ikan di dalam air ketika bergambar dan pulihkannya di sisi bot yang bergerak.",
+   "baits": [
+    "Selar hidup",
+    "Ballyhoo siap rig",
+    "Sardin hidup"
+   ],
+   "lures": [
+    "Umpan tarikan berskirt",
+    "Teaser dengan lalat"
+   ],
+   "lookAlikes": {}
+  },
+  "wahoo": {
+   "name": "Wahoo",
+   "summary": "Pemecut berjalur yang hidup bersendirian di lautan terbuka, terkenal dengan larian pertama yang amat laju.",
+   "identify": "Badan sangat panjang biru dan perak dengan jalur menegak terang, muncung seperti paruh dan gigi rapat.",
+   "where": "Tubir, gunung laut dan objek terapung di air biru.",
+   "when": "Arus panas; di banyak pulau ikan terbaik muncul pada bulan-bulan lebih sejuk.",
+   "tactics": "Tunda laju di sepanjang pinggir dengan dawai. Jangan perlahankan bot selepas sambaran pertama, kerana yang lain sering menyusul.",
+   "eating": "Isi putih pejal yang sangat sedap.",
+   "care": "Giginya memotong sampai ke tulang. Jauhkan daripada kaki dan tangan.",
+   "baits": [
+    "Ballyhoo siap rig",
+    "Selar hidup"
+   ],
+   "lures": [
+    "Gewang jet laju",
+    "Minnow menyelam dalam",
+    "Jig logam"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Tenggiri batang mempunyai muncung lebih pendek dan jalur yang lebih nipis serta pudar."
+   }
+  },
+  "skipjackTuna": {
+   "name": "Aya Jepun",
+   "summary": "Tuna kecil yang tidak kenal penat, makan dalam kawanan besar di bawah burung.",
+   "identify": "Belakang biru gelap, perut perak dengan empat hingga enam jalur gelap panjang dan tiada sisik pada kebanyakan badan.",
+   "where": "Laut terbuka dan beting luar pantai, kadangkala dekat pantai yang dalam.",
+   "when": "Bulan-bulan panas di laut beriklim sederhana, sepanjang tahun di kawasan tropika.",
+   "tactics": "Cari burung, berhenti sebelum sampai ke kawanan dan baling gewang logam kecil melalui tepinya.",
+   "eating": "Isi gelap berperisa kuat, dimakan dibakar sekejap, dikeringkan atau ditinkan.",
+   "care": "Buang darah dan letak ais segera: tuna yang panas boleh menyebabkan keracunan.",
+   "baits": [
+    "Ikan bilis hidup",
+    "Hirisan ikan"
+   ],
+   "lures": [
+    "Jig logam kecil",
+    "Bulu",
+    "Spoon tarikan"
+   ],
+   "lookAlikes": {
+    "yellowfinTuna": "Tuna sirip kuning mempunyai sirip kuning dan tiada jalur pada perut.",
+    "atlanticBonito": "Bonito Atlantik mempunyai jalur senget pada belakang, bukan pada perut."
+   }
+  },
+  "greaterAmberjack": {
+   "name": "Amberjack besar",
+   "summary": "Jaguh berat di bangkai kapal dan terumbu laut panas, digeruni kerana terjunan pertamanya.",
+   "identify": "Badan gangsa hingga biru perak dengan jalur kuning ambar dan jalur gelap melalui mata ke belakang.",
+   "where": "Bangkai kapal, gunung laut dan terumbu curam, kebanyakannya pada 20 hingga 100 m.",
+   "when": "Lewat musim bunga hingga luruh di Mediterranean, lebih lama di kawasan tropika.",
+   "tactics": "Turunkan umpan hidup atau jig ke puncak bangkai kapal dan hentikan larian pertama dengan peralatan kuat.",
+   "eating": "Isi pejal yang sangat sedap. Di sesetengah kawasan tropika, ikan besar boleh membawa racun ciguatera.",
+   "care": "Had saiz lazim dikuatkuasakan. Lepaskan ikan dari kedalaman dengan pemberat penurun.",
+   "baits": [
+    "Sotong hidup",
+    "Makerel hidup",
+    "Garfish hidup"
+   ],
+   "lures": [
+    "Jig logam",
+    "Stickbait besar",
+    "Minnow tunda"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Yellowtail kingfish lebih langsing, dengan jalur kuning yang jelas dan ekor kuning."
+   }
+  },
+  "bonefish": {
+   "name": "Bonefish",
+   "summary": "Hantu kelabu kawasan cetek tropika, terkenal dengan larian pertamanya pada joran lalat.",
+   "identify": "Badan langsing perak berkilat, muncung tirus di atas mulut kecil dan ekor bercabang dalam.",
+   "where": "Kawasan cetek berpasir dan berumput laut di sebelah alur.",
+   "when": "Sepanjang tahun di kawasan tropika. Air pasang di kawasan cetek yang panas paling baik.",
+   "tactics": "Mengharung dengan senyap, cari ekor atau bayang, baling di hadapannya dan biarkan umpan tenggelam sebelum tarikan pendek.",
+   "eating": "Penuh tulang dan jarang dimakan.",
+   "care": "Lepaskan segera dengan tangan basah, jauh daripada jerung. Banyak kawasan hanya membenarkan tangkap dan lepas.",
+   "baits": [
+    "Udang hidup",
+    "Ketam kecil"
+   ],
+   "lures": [
+    "Lalat bonefish kecil",
+    "Jig skimmer ringan"
+   ],
+   "lookAlikes": {}
+  },
+  "permit": {
+   "name": "Permit",
+   "summary": "Buruan paling sukar di kawasan cetek Caribbean: mata besar, deria tajam dan tenaga yang hebat.",
+   "identify": "Badan tinggi leper perak, kepala tumpul, ekor hitam berbentuk sabit dan selalunya tompok jingga di perut.",
+   "where": "Kawasan cetek, pinggir alur dan bangkai kapal.",
+   "when": "Musim bunga hingga luruh, ketika air bergerak di kawasan cetek yang panas.",
+   "tactics": "Baling ketam di hadapan ikan yang sedang makan, biarkan tenggelam dan tunggu. Gerakkan sedikit sahaja.",
+   "eating": "Isinya sedap, tetapi kebanyakannya dilepaskan.",
+   "care": "Kurangkan memegangnya dan lepaskan dalam keadaan kuat. Had dikenakan di Florida dan Belize.",
+   "baits": [
+    "Ketam hidup",
+    "Udang kecil"
+   ],
+   "lures": [
+    "Lalat ketam",
+    "Jig bucktail kecil"
+   ],
+   "lookAlikes": {}
+  },
+  "greatBarracuda": {
+   "name": "Alu-alu besar",
+   "summary": "Penghendap panjang bergigi yang terapung diam di atas terumbu dan menyambar apa sahaja yang berkilat.",
+   "identify": "Badan panjang perak, kepala tirus dengan rahang bawah menonjol, taring besar dan tompok gelap di bahagian bawah sisi.",
+   "where": "Terumbu, kawasan cetek, bangkai kapal dan pelabuhan di laut panas.",
+   "when": "Sepanjang tahun di kawasan tropika.",
+   "tactics": "Gulung gewang selaju mungkin dan jangan biarkan ia berhenti. Guna perambut dawai.",
+   "eating": "Ikan besar sering membawa racun ciguatera: jangan makan.",
+   "care": "Guna playar panjang. Lepaskan ikan besar di dalam air.",
+   "baits": [
+    "Ikan todak hidup",
+    "Hirisan ikan"
+   ],
+   "lures": [
+    "Gewang tiub",
+    "Spoon logam laju",
+    "Plug permukaan"
+   ],
+   "lookAlikes": {}
+  },
+  "roosterfish": {
+   "name": "Roosterfish",
+   "summary": "Bintang bersirip balung di pantai Pasifik dari Baja hingga Ecuador.",
+   "identify": "Badan perak dengan dua jalur gelap melengkung dan tujuh duri panjang seperti sikat di belakang.",
+   "where": "Pantai berombak, teluk berpasir dan tanjung berbatu dekat pantai.",
+   "when": "Lewat musim bunga hingga luruh di Mexico, sepanjang tahun lebih jauh ke selatan.",
+   "tactics": "Tunda perlahan umpan hidup sedikit di luar ombak, atau baling jauh dari pantai. Tunggu sehingga ikan berpusing membawa umpan.",
+   "eating": "Kurang sedap dan kebanyakannya dilepaskan.",
+   "care": "Lepaskan cepat; ikan ini melawan sehingga keletihan.",
+   "baits": [
+    "Belanak hidup",
+    "Sardin hidup"
+   ],
+   "lures": [
+    "Popper",
+    "Stickbait",
+    "Lalat ikan umpan"
+   ],
+   "lookAlikes": {}
+  },
+  "coralTrout": {
+   "name": "Kerapu sunuh",
+   "summary": "Ikan terumbu paling terkenal di Great Barrier Reef, sama ada di mata kail mahupun di pinggan.",
+   "identify": "Badan merah hingga coklat penuh bintik biru halus, dengan ekor persegi dan gigi taring kuat.",
+   "where": "Terumbu karang dan tubir, kebanyakannya pada 5 hingga 40 m.",
+   "when": "Sepanjang tahun; musim tutup melindungi pembiakan di sebahagian Queensland.",
+   "tactics": "Hanyut di sepanjang pinggir terumbu dan terus angkat ikan menjauhi karang.",
+   "eating": "Isi putih yang hebat, tetapi ikan besar boleh membawa ciguatera, racun yang tidak hilang dengan memasak. Ikut nasihat tempatan tentang saiz dan kawasan.",
+   "care": "Peraturan ketat tentang saiz, had tangkapan dan musim dikuatkuasakan. Lepaskan ikan bawah saiz dengan berhati-hati.",
+   "baits": [
+    "Pilchard",
+    "Sotong",
+    "Ikan hidup"
+   ],
+   "lures": [
+    "Shad soft plastic",
+    "Jig logam perlahan",
+    "Popper permukaan"
+   ],
+   "lookAlikes": {}
+  },
+  "mulloway": {
+   "name": "Mulloway",
+   "summary": "Mulloway di Australia, kob di Afrika Selatan: ikan malam yang hebat di ombak pantai dan kuala sungai.",
+   "identify": "Badan perak gangsa dengan sebaris bintik seperti mutiara di sisi dan ekor bulat.",
+   "where": "Kuala sungai, selekoh dalam, lurah ombak dan jeti.",
+   "when": "Waktu malam, sekitar pertukaran air pasang surut. Bulan-bulan panas selepas hujan adalah baik.",
+   "tactics": "Pasang umpan besar di lurah dalam sepanjang pertukaran air, dan hulur tali pada larian pertama.",
+   "eating": "Isi putih yang sedap daripada ikan bersaiz sederhana.",
+   "care": "Stok rendah di kedua-dua negara. Lepaskan induk besar dan patuhi had tempatan.",
+   "baits": [
+    "Belanak hidup",
+    "Sotong",
+    "Fillet ikan"
+   ],
+   "lures": [
+    "Soft plastic besar",
+    "Minnow berlidah",
+    "Umpan getar"
+   ],
+   "lookAlikes": {
+    "meagre": "Meagre hampir serupa tetapi hidup di Mediterranean dan Atlantik timur."
+   }
+  },
+  "australianSalmon": {
+   "name": "Salmon Australia",
+   "summary": "Kahawai di New Zealand: ikan ombak pantai yang kuat melawan dan bergerak dalam kawanan besar.",
+   "identify": "Belakang langsing kelabu kehijauan dengan bintik gelap, perut perak dan ekor bercabang bertepi gelap. Bukan salmon sebenar.",
+   "where": "Pantai berombak, tanjung berbatu dan kuala sungai.",
+   "when": "Musim luruh dan sejuk di pantai Australia, musim panas di kuala sungai New Zealand.",
+   "tactics": "Baling gewang logam melepasi kawanan dan gulung dengan kadar yang tetap. Kekalkan tekanan apabila ia melompat.",
+   "eating": "Isi berperisa kuat, sedap disalai. Buang darah segera.",
+   "care": "Penyekkan cangkuk balik supaya mudah dilepaskan apabila kawanan padat.",
+   "baits": [
+    "Pilchard",
+    "Pipi",
+    "Sotong"
+   ],
+   "lures": [
+    "Slug logam",
+    "Popper",
+    "Soft plastic"
+   ],
+   "lookAlikes": {}
+  },
+  "silverTrevally": {
+   "name": "Trevally perak",
+   "summary": "Ikan berkawan kecil yang kuat di teluk selatan Australia dan New Zealand.",
+   "identify": "Badan biru perak dengan rona dan sirip kuning, mulut kecil lembut dan sisik keras dekat ekor.",
+   "where": "Teluk, jeti, terumbu dan tanjung di atas pasir.",
+   "when": "Sepanjang tahun, dengan bulan-bulan panas paling baik dekat pantai.",
+   "tactics": "Guna tali halus dan umpan tabur yang konsisten. Lawan ikan dengan lembut, kerana bibirnya mudah koyak.",
+   "eating": "Sedap jika dibuang darah dan dimakan segar.",
+   "care": "Lepaskan ikan kecil. Banyak negeri menetapkan had saiz.",
+   "baits": [
+    "Udang",
+    "Potongan pilchard",
+    "Sotong"
+   ],
+   "lures": [
+    "Soft plastic kecil",
+    "Jig mikro"
+   ],
+   "lookAlikes": {}
+  },
+  "blackBream": {
+   "name": "Bream hitam",
+   "summary": "Ikan muara yang cerdik di selatan Australia dan kegemaran pemancing gewang ringan.",
+   "identify": "Badan tinggi gangsa keemasan hingga gelap dengan sirip gelap dan mulut kecil.",
+   "where": "Tunggul, tiang jambatan, tembok batu dan kawasan cetek di muara serta tasik pantai.",
+   "when": "Musim bunga sebelum bertelur dan bulan-bulan panas. Pagi yang jernih dan tenang.",
+   "tactics": "Baling dekat tempat berlindung dengan tali halus dan jeda panjang.",
+   "eating": "Isi putih yang manis.",
+   "care": "Lambat membesar, hidup sehingga 30 tahun. Lepaskan yang besar.",
+   "baits": [
+    "Udang",
+    "Ketam",
+    "Sandworm"
+   ],
+   "lures": [
+    "Minnow keras kecil",
+    "Grub lembut",
+    "Blade"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Bream sirip kuning mempunyai sirip bawah kuning dan hidup di pantai timur."
+   }
+  },
+  "grassCarp": {
+   "name": "Kap rumput",
+   "summary": "Kap besar pemakan tumbuhan dari Amur dan Yangtze, dilepaskan di tasik di seluruh dunia.",
+   "identify": "Badan panjang bulat berwarna zaitun dengan sisik besar bertepi gelap, kepala lebar dan tiada sesungut.",
+   "where": "Kolam berumpai, terusan dan sungai perlahan.",
+   "when": "Bulan-bulan panas, ketika tumbuhan membesar. Hari cerah yang tenang dekat permukaan.",
+   "tactics": "Tabur roti terapung atau jagung tanpa bunyi dan baling di sebelahnya. Bersedia untuk perlawanan liar ketika hendak diceduk.",
+   "eating": "Dimakan secara meluas di Asia. Banyak tulang halus.",
+   "care": "Di banyak tasik di Barat ia mesti dilepaskan, dan di sesetengah tempat ia dilindungi sebagai pengawal rumpai.",
+   "baits": [
+    "Jagung",
+    "Roti",
+    "Rumput atau buluh segar",
+    "Boilie"
+   ],
+   "lures": [
+    "Lalat roti"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Kap biasa mempunyai empat sesungut dan sirip dorsal yang panjang."
+   }
+  },
+  "stripedSnakehead": {
+   "name": "Haruan",
+   "summary": "Haruan, ikan permukaan utama di sawah dan kolam Asia.",
+   "identify": "Badan bulat panjang gelap dengan perut pucat dan jalur senget, serta kepala seperti ular.",
+   "where": "Kolam berumpai, sawah, terusan dan paya.",
+   "when": "Bulan-bulan panas musim hujan. Pagi dan lewat petang.",
+   "tactics": "Lompatkan gewang katak di atas rumpai dan kira sampai dua sebelum menyentap.",
+   "eating": "Ikan makanan yang popular dan digunakan dalam sup untuk memulihkan tenaga.",
+   "care": "Jangan tangkap induk yang menjaga anak merah. Jangan sekali-kali pindahkan ikan hidup ke perairan lain.",
+   "baits": [
+    "Katak hidup",
+    "Cacing",
+    "Ikan kecil"
+   ],
+   "lures": [
+    "Gewang katak",
+    "Spinnerbait",
+    "Katak lompat permukaan"
+   ],
+   "lookAlikes": {
+    "northernSnakehead": "Haruan utara mempunyai tompok gelap besar seperti ular sawa."
+   }
+  },
+  "northernSnakehead": {
+   "name": "Haruan utara",
+   "summary": "Pemangsa tahan sejuk dari China, Rusia dan Korea, kini turut terdapat di timur Amerika Utara.",
+   "identify": "Badan panjang coklat dengan tompok gelap seperti ular sawa, kepala leper dan sirip panjang di belakang serta perut.",
+   "where": "Rumpai cetek, air takung tepi sungai dan sungai perlahan.",
+   "when": "Lewat musim bunga hingga awal luruh. Hari panas yang tenang dekat tempat berlindung.",
+   "tactics": "Baling ke atas hamparan rumpai dan guna tali kuat untuk menarik ikan keluar.",
+   "eating": "Isi putih pejal, sangat sedap.",
+   "care": "Spesies invasif di AS, di mana peraturan sering meminta pemancing membunuhnya. Semak sebelum melepaskan.",
+   "baits": [
+    "Ikan hidup",
+    "Katak",
+    "Cacing"
+   ],
+   "lures": [
+    "Katak berongga",
+    "Chatterbait",
+    "Shad soft plastic"
+   ],
+   "lookAlikes": {
+    "stripedSnakehead": "Haruan mempunyai jalur senget, bukan tompok bulat."
+   }
+  },
+  "giantSnakehead": {
+   "name": "Toman",
+   "summary": "Toman, ikan air tawar paling agresif di Asia Tenggara.",
+   "identify": "Badan tebal biru kehitaman dengan perut putih dan jalur gelap terputus-putus. Anak ikan berwarna jingga dengan dua jalur hitam.",
+   "where": "Empangan, sungai besar dan hutan banjir.",
+   "when": "Sepanjang tahun. Awal pagi ketika ikan naik bernafas.",
+   "tactics": "Perhatikan ikan yang bernafas di permukaan dan terus baling melepasi riaknya.",
+   "eating": "Dimakan di banyak negara.",
+   "care": "Jangan ganggu induk yang menjaga kawanan anak. Awas giginya yang kuat.",
+   "baits": [
+    "Ikan hidup",
+    "Katak"
+   ],
+   "lures": [
+    "Plug permukaan",
+    "Crankbait menyelam dalam",
+    "Spinner besar"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenMahseer": {
+   "name": "Kelah emas",
+   "summary": "Harimau sungai Himalaya dan ikan sukan paling terkenal di India dan Nepal.",
+   "identify": "Badan keemasan dengan sisik sangat besar, bibir tebal, dua pasang sesungut dan sirip jingga.",
+   "where": "Sungai deras dan jernih berbatu dengan lubuk dalam di kaki banjaran Himalaya.",
+   "when": "Sebelum dan selepas monsun, kira-kira Mac hingga Mei dan September hingga November.",
+   "tactics": "Baling melintasi arus di atas lubuk dan biarkan gewang berhayun. Larian pertama ke hilir sangat panjang.",
+   "eating": "Jangan simpan: spesies ini terancam pupus.",
+   "care": "Terancam pupus. Tangkap dan lepas sahaja, dengan mata kail tunggal tanpa cangkuk balik dan permit jika diperlukan.",
+   "baits": [
+    "Bebola doh",
+    "Ikan kecil hidup"
+   ],
+   "lures": [
+    "Spoon",
+    "Spinner",
+    "Minnow menyelam",
+    "Lalat streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "rohu": {
+   "name": "Rohu",
+   "summary": "Ikan kap sungai utama di Asia Selatan, disukai pemancing dan tukang masak di India dan Bangladesh.",
+   "identify": "Badan kelabu perak dengan bahagian tengah sisik kemerahan, mulut kecil berbibir berjumbai dan sirip kemerahan.",
+   "where": "Sungai, kolam besar dan empangan, makan di lapisan tengah dan dasar.",
+   "when": "Bulan-bulan panas. Awal pagi dan petang.",
+   "tactics": "Tabur doh berbau di satu tempat dan pancing dengan pelampung ringan atau rig dasar. Ragutannya lembut.",
+   "eating": "Antara ikan yang paling banyak dimakan di Asia Selatan.",
+   "care": "Ditutup semasa musim bertelur monsun di banyak negeri.",
+   "baits": [
+    "Bebola doh",
+    "Roti",
+    "Cacing"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "catla": "Catla mempunyai kepala yang jauh lebih besar dan mulut menghala ke atas."
+   }
+  },
+  "catla": {
+   "name": "Catla",
+   "summary": "Kap berat berkepala besar di sungai dan kolam takungan Asia Selatan.",
+   "identify": "Kepala sangat besar, mulut lebar menghala ke atas tanpa sesungut, badan tinggi kelabu perak.",
+   "where": "Empangan, kolam takungan dan sungai perlahan, makan dekat permukaan.",
+   "when": "Bulan-bulan panas, dengan pagi yang tenang paling baik.",
+   "tactics": "Pancing dengan pelampung dan umpan lembut di pertengahan air di atas awan umpan tabur halus.",
+   "eating": "Ikan makanan yang popular.",
+   "care": "Patuhi musim tutup; sokong badannya yang berat ketika melepaskan.",
+   "baits": [
+    "Bebola doh berbau",
+    "Roti",
+    "Dedak padi"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "rohu": "Rohu mempunyai kepala kecil dan mulut di bawah dengan bibir berjumbai."
+   }
+  },
+  "mandarinFish": {
+   "name": "Perch mandarin",
+   "summary": "Pemburu serang hendap bercorak dan antara ikan paling diraikan di China.",
+   "identify": "Badan coklat kekuningan dengan tompok gelap tidak sekata, belakang tinggi dan mulut besar.",
+   "where": "Batu, kayu tenggelam dan pinggir rumpai di tasik dan sungai.",
+   "when": "Musim bunga hingga luruh. Waktu malam dan hari mendung.",
+   "tactics": "Lompatkan gewang lembut kecil perlahan-lahan di celah batu di dasar.",
+   "eating": "Sangat dihargai, biasanya dikukus.",
+   "care": "Durinya berbisa ringan. Musim tutup dikenakan di Yangtze dan tempat lain.",
+   "baits": [
+    "Ikan hidup",
+    "Udang kecil"
+   ],
+   "lures": [
+    "Soft plastic pada kepala jig",
+    "Spinner kecil"
+   ],
+   "lookAlikes": {}
+  },
+  "taimen": {
+   "name": "Taimen",
+   "summary": "Salmonid terbesar di dunia, serigala sungai-sungai Siberia dan Mongolia.",
+   "identify": "Badan panjang langsing berkepala leper, warna kelabu kehijauan hingga kemerahan, bintik gelap kecil dan ekor merah.",
+   "where": "Lubuk dalam dan jeram laju di sungai sejuk yang bersih.",
+   "when": "Jun dan September hingga Oktober. Senja dan malam.",
+   "tactics": "Hayunkan gewang tikus besar melintasi hujung lubuk ketika cahaya terakhir.",
+   "eating": "Jangan simpan: spesies ini terancam.",
+   "care": "Terancam. Lepaskan setiap ikan, guna mata kail tunggal tanpa cangkuk balik. Lesen diperlukan di Mongolia.",
+   "baits": [],
+   "lures": [
+    "Gewang tikus besar",
+    "Spoon besar",
+    "Plug bersendi",
+    "Lalat streamer"
+   ],
+   "lookAlikes": {
+    "lenok": "Lenok jauh lebih kecil, dengan mulut kecil dan bintik gelap."
+   }
+  },
+  "amurPike": {
+   "name": "Pike Amur",
+   "summary": "Pike berbintik di lembangan Amur.",
+   "identify": "Badan perak hingga hijau pucat penuh bintik bulat gelap, dengan muncung seperti itik.",
+   "where": "Teluk berumpai, cabang sisi dan bahagian perlahan sistem Amur.",
+   "when": "Musim bunga selepas bertelur dan musim luruh.",
+   "tactics": "Baling di sepanjang pinggir rumpai dengan perambut dawai dan ubah kelajuan.",
+   "eating": "Isi putih yang sedap dengan tulang bercabang.",
+   "care": "Ditutup pada musim bunga di Rusia. Guna playar panjang.",
+   "baits": [
+    "Ikan hidup",
+    "Ikan mati"
+   ],
+   "lures": [
+    "Spoon",
+    "Spinner",
+    "Jerkbait",
+    "Shad soft plastic"
+   ],
+   "lookAlikes": {
+    "northernPike": "Northern pike mempunyai bintik pucat pada badan hijau; Pike Amur mempunyai bintik gelap pada badan pucat."
+   }
+  },
+  "lenok": {
+   "name": "Lenok",
+   "summary": "Ikan seperti trout di sungai sejuk dari Siberia hingga Korea.",
+   "identify": "Badan coklat keemasan hingga gelap dengan banyak bintik gelap, tompok kemerahan ketika bertelur dan mulut kecil.",
+   "where": "Sungai sejuk berbatu dan tasik gunung.",
+   "when": "Awal musim panas dan musim luruh.",
+   "tactics": "Pancing di kepala dan hujung lubuk dengan spinner kecil atau lalat yang dihanyutkan.",
+   "eating": "Sedap, tetapi lebih baik dilepaskan di tempat ia jarang.",
+   "care": "Dilindungi di Korea Selatan dan sebahagian China.",
+   "baits": [
+    "Cacing",
+    "Belalang"
+   ],
+   "lures": [
+    "Spinner kecil",
+    "Gewang tikus",
+    "Lalat kering",
+    "Nimfa"
+   ],
+   "lookAlikes": {
+    "taimen": "Taimen mempunyai kepala leper lebar dan mulut yang jauh lebih besar."
+   }
+  },
+  "ayu": {
+   "name": "Ayu",
+   "summary": "Ikan manis sungai Jepun, terkenal dipancing menggunakan ayu hidup sebagai pemikat.",
+   "identify": "Badan langsing zaitun perak dengan tompok kuning di belakang insang dan sirip lemak kecil.",
+   "where": "Sungai jernih berbatu dengan alga pada batu.",
+   "when": "Jun hingga September di Jepun.",
+   "tactics": "Ayu penghuni menyerang pemikat yang memasuki wilayahnya lalu tersangkut pada mata kail yang mengekori.",
+   "eating": "Juadah istimewa musim panas, digaram dan dibakar.",
+   "care": "Tiket sungai diperlukan di Jepun. Musimnya ketat.",
+   "baits": [
+    "Ayu pemikat hidup"
+   ],
+   "lures": [
+    "Plug berbentuk ayu",
+    "Lalat basah kecil"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSpottedChar": {
+   "name": "Char bintik putih",
+   "summary": "Iwana, char di hulu sungai pergunungan di Jepun dan Timur Jauh Rusia.",
+   "identify": "Badan gelap dengan bintik bulat pucat, sirip bawah bertepi putih dan tiada bintik hitam.",
+   "where": "Anak sungai hulu yang sejuk, lubuk dan tasik gunung; sebahagiannya berhijrah ke laut.",
+   "when": "Musim bunga hingga September.",
+   "tactics": "Hampiri dari hilir dan jatuhkan umpan ke dalam kantung air kecil di belakang batu.",
+   "eating": "Sedap dibakar dengan garam.",
+   "care": "Stok tempatan kecil. Lepaskan kebanyakan ikan dan hormati musim tutup.",
+   "baits": [
+    "Cacing",
+    "Telur salmon",
+    "Larva serangga"
+   ],
+   "lures": [
+    "Spinner kecil",
+    "Minnow tenggelam",
+    "Lalat kering"
+   ],
+   "lookAlikes": {
+    "arcticChar": "Char artik mempunyai bintik lebih kecil, selalunya merah jambu, dan hidup lebih jauh ke utara."
+   }
+  },
+  "masuSalmon": {
+   "name": "Salmon masu",
+   "summary": "Yamame di anak sungai dan sakuramasu dari laut: salmon sakura Jepun.",
+   "identify": "Ikan sungai berwarna perak dengan jalur bujur gelap; ikan laut perak terang dengan sedikit bintik.",
+   "where": "Sungai dingin dan pantai Jepun, Korea dan timur Rusia.",
+   "when": "Larian dari laut pada musim bunga ketika sakura mekar; ikan anak sungai sehingga September.",
+   "tactics": "Hayunkan spoon perlahan melalui aliran dalam untuk ikan laut. Guna minnow kecil ke arah hulu untuk yamame.",
+   "eating": "Isi merah jambu yang sangat halus.",
+   "care": "Musim tutup dan tiket sungai dikenakan di Jepun.",
+   "baits": [
+    "Telur salmon",
+    "Cacing"
+   ],
+   "lures": [
+    "Spoon",
+    "Minnow tenggelam",
+    "Lalat basah"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Salmon coho mempunyai bintik pada bahagian atas ekor dan gusi putih."
+   }
+  },
+  "gibelCarp": {
+   "name": "Kap gibel",
+   "summary": "Saudara perak ikan emas yang lasak, biasa dari Siberia hingga Danube dan Balkan.",
+   "identify": "Badan tinggi kelabu perak bersisik besar, tiada sesungut dan sirip dorsal lurus atau sedikit cekung.",
+   "where": "Kolam, sungai perlahan, terusan dan lagun payau.",
+   "when": "Musim bunga hingga luruh. Makan awal pagi dan lewat petang.",
+   "tactics": "Pancing dengan pelampung ringan dekat rumpai dan tabur umpan sedikit tetapi kerap.",
+   "eating": "Dimakan di Eropah Timur dan Asia, tetapi banyak tulang.",
+   "care": "Jangan pindahkannya antara perairan: ia menyingkirkan ikan lain.",
+   "baits": [
+    "Cacing",
+    "Ulat lalat",
+    "Jagung",
+    "Doh"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "crucianCarp": "Kap crucian berwarna keemasan dengan sirip dorsal bulat.",
+    "commonCarp": "Kap biasa mempunyai sesungut."
+   }
+  },
+  "amurCatfish": {
+   "name": "Keli Amur",
+   "summary": "Namazu, ikan keli malam di sungai dan terusan sawah Asia Timur.",
+   "identify": "Badan gelap tanpa sisik, kepala lebar leper, empat sesungut pada ikan dewasa dan sirip dubur yang sangat panjang.",
+   "where": "Sungai perlahan, terusan, kolam dan empang.",
+   "when": "Lewat musim bunga hingga luruh. Malam selepas hujan.",
+   "tactics": "Selepas gelap, gulung perlahan gewang permukaan yang bising di sepanjang tebing dan tunggu sehingga terasa beratnya.",
+   "eating": "Dimakan di banyak tempat, selalunya digoreng.",
+   "care": "Guna pencengkam dan lepaskan semula ikan besar.",
+   "baits": [
+    "Cacing",
+    "Katak",
+    "Hirisan ikan"
+   ],
+   "lures": [
+    "Plug permukaan bising",
+    "Jitterbug",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Tapah wels mempunyai enam sesungut dan membesar jauh lebih besar."
+   }
+  },
+  "crevalleJack": {
+   "name": "Trevally crevalle",
+   "summary": "Ikan segarang anjing bulldog yang membedal ikan umpan ke pantai dan tembok laut di kedua-dua belah Atlantik.",
+   "identify": "Badan tinggi perak kekuningan, kepala curam, tompok gelap pada penutup insang dan satu lagi pada sirip dada.",
+   "where": "Pantai, serokan, pelabuhan dan kuala sungai.",
+   "when": "Bulan-bulan panas, sepanjang tahun di kawasan tropika. Cari ikan umpan yang melompat.",
+   "tactics": "Baling ke tengah kejaran dan gulung laju. Bersedia untuk perlawanan yang panjang dan degil.",
+   "eating": "Isi gelap berperisa kuat; buang darah segera.",
+   "care": "Kebanyakannya dilepaskan. Pegang di pangkal ekor dan sokong perutnya.",
+   "baits": [
+    "Belanak hidup",
+    "Udang kecil",
+    "Ikan potong"
+   ],
+   "lures": [
+    "Popper",
+    "Spoon logam",
+    "Shad soft plastic"
+   ],
+   "lookAlikes": {
+    "giantTrevally": "Gerepoh hidup di Lautan Hindi dan Pasifik dan tiada tompok pada sirip dada."
+   }
+  },
+  "leerfish": {
+   "name": "Leerfish",
+   "summary": "Garrick di Afrika Selatan, leerfish di Mediterranean: pemburu permukaan yang ramping di kuala sungai dan pantai.",
+   "identify": "Badan panjang leper perak dengan garisan sisi gelap beralun dan sisik yang tidak kelihatan.",
+   "where": "Kuala sungai, pantai, pelabuhan dan lagun.",
+   "when": "Musim luruh dan sejuk di KwaZulu-Natal, lewat musim bunga hingga luruh di Mediterranean.",
+   "tactics": "Renangkan belanak hidup betul-betul di belakang pecahan ombak. Beri masa kepada ikan untuk memusingkan umpan.",
+   "eating": "Sederhana sedap, tetapi lebih bernilai jika hidup.",
+   "care": "Lepaskan ikan besar; had tangkapan ketat di Afrika Selatan.",
+   "baits": [
+    "Belanak hidup",
+    "Ikan elf hidup"
+   ],
+   "lures": [
+    "Pencil permukaan",
+    "Popper",
+    "Shad lembut besar"
+   ],
+   "lookAlikes": {}
+  },
+  "galjoen": {
+   "name": "Galjoen",
+   "summary": "Ikan kebangsaan Afrika Selatan, terdapat di air berbuih di batu yang dipukul ombak.",
+   "identify": "Badan tinggi bujur gelap yang bertukar daripada perak ke hitam, dengan bibir tebal dan sirip kuat.",
+   "where": "Ombak di atas batu dan lurah kelp di pantai Cape dan Namibia.",
+   "when": "Musim dibuka sahaja, pada bulan-bulan lebih sejuk. Air bergelora dan berbuih paling baik.",
+   "tactics": "Guna mata kail kecil yang kuat di air berbuih dekat batu.",
+   "eating": "Isi yang kaya rasa dengan urat gelap, secara tradisi dibakar di atas bara.",
+   "care": "Musim tutup dan had tangkapan kecil dikenakan, dan jualannya diharamkan.",
+   "baits": [
+    "Umpan merah (red bait)",
+    "Kupang",
+    "Kupang putih",
+    "Sandworm"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "whitemouthCroaker": {
+   "name": "Gelama mulut putih",
+   "summary": "Corvina atau corvina rubia, tangkapan harian di pantai dari Caribbean hingga River Plate.",
+   "identify": "Badan perak dengan rona keemasan, garisan gelap senget di belakang dan sesungut halus di bawah dagu.",
+   "where": "Ombak pantai, muara dan teluk berlumpur.",
+   "when": "Musim bunga dan panas di Argentina dan Uruguay, sepanjang tahun lebih jauh ke utara.",
+   "tactics": "Baling rig dasar melepasi beting pasir pertama dan pegang joran: ragutannya jelas dan pantas.",
+   "eating": "Isi putih yang sedap.",
+   "care": "Lepaskan ikan kecil. Ia mengeluarkan bunyi berkeruk apabila dinaikkan.",
+   "baits": [
+    "Udang kecil",
+    "Sotong",
+    "Hirisan ikan",
+    "Cacing"
+   ],
+   "lures": [
+    "Soft plastic kecil"
+   ],
+   "lookAlikes": {}
+  },
+  "fineFlounder": {
+   "name": "Lenguado",
+   "summary": "Lenguado, ikan pantai paling diburu di Peru dan utara Chile.",
+   "identify": "Ikan sebelah bermata di kiri, coklat dengan bintik cerah dan gelap serta mulut lebar bergigi.",
+   "where": "Pantai berpasir, kuala sungai dan alur di celah batu.",
+   "when": "Lewat musim bunga hingga luruh, ketika laut tenang dan air bersih.",
+   "tactics": "Susuri pantai dan cari di setiap lurah dengan tarikan perlahan dekat dasar.",
+   "eating": "Ikan klasik untuk ceviche.",
+   "care": "Hormati saiz minimum; lepaskan yang kecil.",
+   "baits": [
+    "Ikan silverside hidup",
+    "Ketam tikus"
+   ],
+   "lures": [
+    "Shad soft plastic",
+    "Plug minnow",
+    "Spoon logam"
+   ],
+   "lookAlikes": {}
+  },
+  "corvinaDrum": {
+   "name": "Corvina",
+   "summary": "Corvina dari Chile dan Peru, ikan pantai yang kuat, ditangkap pada waktu malam dan di air berbuih.",
+   "identify": "Badan perak dengan belakang biru kelabu, profil sedikit melengkung dan ekor persegi.",
+   "where": "Pantai berombak, tanjung berbatu dan kuala sungai.",
+   "when": "Musim bunga dan panas. Senja dan malam dengan alun sederhana.",
+   "tactics": "Buat balingan jauh ke lurah di belakang ombak pertama dan pastikan tali tegang.",
+   "eating": "Isi putih yang sangat sedap, popular untuk ceviche.",
+   "care": "Stoknya telah banyak dieksploitasi. Patuhi had saiz.",
+   "baits": [
+    "Ketam tikus",
+    "Kerang pisau",
+    "Hirisan ikan"
+   ],
+   "lures": [
+    "Plug minnow",
+    "Jig logam",
+    "Shad soft plastic"
+   ],
+   "lookAlikes": {}
+  },
+  "turbot": {
+   "name": "Turbot",
+   "summary": "Raja ikan sebelah, dari Laut Utara ke Laut Hitam, di mana ia dipanggil kalkan.",
+   "identify": "Badan hampir bulat, mata di kiri, tanpa sisik tetapi berbonggol tulang, coklat pasir dengan bintik halus sampai ke ekor.",
+   "where": "Beting pasir, kerikil dan cengkerang, 5 hingga 70 m.",
+   "when": "Musim bunga di Laut Hitam dan Baltik, musim bunga hingga luruh di Laut Utara dan Selat Inggeris.",
+   "tactics": "Hanyut di atas cerun beting pasir dengan perambut panjang dan ikan kecil utuh. Tunggu sebelum menyentap.",
+   "eating": "Antara ikan laut yang paling sedap.",
+   "care": "Ditutup pada musim bunga di beberapa negara Laut Hitam. Saiz minimum dikenakan hampir di semua tempat.",
+   "baits": [
+    "Sand eel hidup",
+    "Hirisan ikan",
+    "Sprat"
+   ],
+   "lures": [
+    "Sand eel lembut",
+    "Spoon berumpan"
+   ],
+   "lookAlikes": {
+    "flounder": "Flounder mempunyai tompok kasar di sepanjang garisan sisi dan tiada bonggol tulang besar pada badan."
+   }
+  },
+  "horseMackerel": {
+   "name": "Selar Atlantik",
+   "summary": "Scad, ikan berkawan yang dipancing dari jeti dan bot dari Norway hingga Afrika Barat.",
+   "identify": "Badan langsing hijau perak, mata besar, tompok gelap pada penutup insang dan sebaris sisik keras di sisi.",
+   "where": "Pelabuhan, jeti dan air terbuka di atas pasir dan terumbu.",
+   "when": "Musim panas dan luruh, terbaik pada waktu senja dan selepas gelap.",
+   "tactics": "Turunkan rangkaian bulu ke pertengahan air, cari kedalaman kawanan dan kekal di situ.",
+   "eating": "Lazat, terbaik disalai atau dibakar segar.",
+   "care": "Awas duri tajam di sirip dubur dan sisik sisi yang keras.",
+   "baits": [
+    "Hirisan ikan",
+    "Sandworm",
+    "Udang kecil"
+   ],
+   "lures": [
+    "Rig bulu",
+    "Jig mikro",
+    "Kepala jig kecil"
+   ],
+   "lookAlikes": {
+    "atlanticMackerel": "Makerel mempunyai jalur gelap beralun di belakang dan tiada sisik sisi yang keras.",
+    "mediterraneanHorseMackerel": "Selar Mediterranean mempunyai sisik sisi yang lebih sempit, yang kekal kecil di bahagian hadapan."
+   }
+  },
+  "mediterraneanHorseMackerel": {
+   "name": "Selar Mediterranean",
+   "summary": "Stavrida atau istavrit, ikan paling banyak ditangkap di jeti Laut Hitam.",
+   "identify": "Badan kecil langsing dengan belakang kelabu kehijauan, sisi perak dan garisan sempit sisik keras.",
+   "where": "Jeti, pelabuhan dan perairan pantai dalam kawanan padat.",
+   "when": "Mei hingga November di Laut Hitam. Kawanan datang dekat ke pantai pada waktu petang.",
+   "tactics": "Angkat dan jatuhkan rangkaian mata kail bulu kecil di dalam air sehingga kawanan ditemui.",
+   "eating": "Sangat sedap digoreng atau digaram sedikit.",
+   "care": "Ambil hanya yang akan dimakan. Saiz minimum dikenakan di negara-negara Laut Hitam.",
+   "baits": [
+    "Cebisan udang",
+    "Hirisan ikan",
+    "Sandworm"
+   ],
+   "lures": [
+    "Rig bulu",
+    "Soft plastic sangat kecil"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Selar Atlantik mempunyai sisik sisi lebar di sepanjang garisan dan membesar lebih besar."
+   }
+  },
+  "redMullet": {
+   "name": "Biji nangka merah",
+   "summary": "Barabulka atau barbun, ikan dasar kecil yang lazat di Mediterranean dan Laut Hitam.",
+   "identify": "Badan merah jambu hingga merah, kepala tumpul yang curam dan dua sesungut panjang di bawah dagu.",
+   "where": "Pasir dan lumpur dari pantai hingga air dalam.",
+   "when": "Lewat musim bunga hingga luruh; dekat pantai pada awal musim luruh.",
+   "tactics": "Pancing dengan mata kail kecil di dasar dengan ladung ringan dan gerakkan sekali-sekala untuk menaikkan pasir.",
+   "eating": "Juadah istimewa, digoreng utuh.",
+   "care": "Saiz minimum dikenakan. Lepaskan ikan paling kecil.",
+   "baits": [
+    "Sandworm",
+    "Udang kecil",
+    "Kupang"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "goldenGreyMullet": {
+   "name": "Belanak emas",
+   "summary": "Belanak paling biasa di pantai Laut Hitam dan Mediterranean.",
+   "identify": "Belakang biru kelabu, sisi perak dengan tompok emas pada penutup insang dan bibir nipis.",
+   "where": "Pantai cetek, lagun, pelabuhan dan kuala sungai.",
+   "when": "Musim bunga hingga lewat luruh, dengan larian paling kuat pada September dan Oktober.",
+   "tactics": "Dari pantai, pancing dengan sandworm terapung sedikit di atas dasar, atau dengan roti di bawah pelampung ringan di pelabuhan.",
+   "eating": "Isinya sedap jika dari air bersih.",
+   "care": "Mulutnya lembut dan mudah koyak: guna penceduk.",
+   "baits": [
+    "Sandworm",
+    "Roti",
+    "Doh"
+   ],
+   "lures": [
+    "Spinner kecil dihias cacing"
+   ],
+   "lookAlikes": {
+    "flatheadGreyMullet": "Belanak kelabu mempunyai kepala lebar leper dan kelopak mata berlemak."
+   }
+  },
+  "flatheadGreyMullet": {
+   "name": "Belanak kelabu",
+   "summary": "Belanak yang terdapat di pantai panas seluruh dunia, sering kelihatan melompat di pelabuhan dan lagun.",
+   "identify": "Badan tebal kelabu perak, kepala lebar leper, kelopak mata berlemak dan jalur samar di sisi.",
+   "where": "Muara, lagun, pelabuhan dan hilir sungai.",
+   "when": "Bulan-bulan panas, dengan larian besar pada musim luruh.",
+   "tactics": "Tabur roti untuk menaikkan ikan dan hulurkan mata kail kecil dengan tali yang sangat halus.",
+   "eating": "Sedap ketika segar; telurnya dikeringkan menjadi bottarga atau karasumi.",
+   "care": "Ceduk, jangan angkat dengan tali. Elakkan makan ikan dari pelabuhan yang tercemar.",
+   "baits": [
+    "Roti",
+    "Doh",
+    "Alga",
+    "Sandworm"
+   ],
+   "lures": [
+    "Lalat roti"
+   ],
+   "lookAlikes": {
+    "goldenGreyMullet": "Belanak emas mempunyai tompok emas pada penutup insang dan kepala lebih sempit."
+   }
+  },
+  "roundGoby": {
+   "name": "Goby bulat",
+   "summary": "Ikan dasar kecil dari Laut Hitam dan Caspian yang telah merebak ke Baltik, Sungai Rhine dan Tasik-Tasik Besar.",
+   "identify": "Badan berbelang kelabu coklat, kepala besar, bintik hitam pada sirip belakang pertama dan sirip perut bercantum menjadi penghisap.",
+   "where": "Batu, tembok pelabuhan dan hamparan kupang.",
+   "when": "Musim bunga hingga luruh, sepanjang hari.",
+   "tactics": "Jatuhkan mata kail kecil di sebelah batu dan tunggu beberapa saat.",
+   "eating": "Snek klasik goreng atau kering di sekitar Laut Hitam.",
+   "care": "Invasif di Baltik, Eropah barat dan Amerika Utara: semak peraturan tempatan sebelum melepaskan dan jangan sekali-kali guna sebagai umpan hidup.",
+   "baits": [
+    "Cacing",
+    "Udang kecil",
+    "Kupang"
+   ],
+   "lures": [
+    "Soft plastic sangat kecil"
+   ],
+   "lookAlikes": {}
+  },
+  "ponticShad": {
+   "name": "Terubuk Pontik",
+   "summary": "Terubuk yang berhijrah di Laut Hitam, dikenali sebagai herring Danube.",
+   "identify": "Badan langsing perak dengan belakang biru kehijauan, takuk dalam pada rahang atas dan gigi besar.",
+   "where": "Laut Hitam dan Laut Azov; mudik Sungai Danube, Dnieper dan Don pada musim bunga.",
+   "when": "Mac hingga Jun di sungai.",
+   "tactics": "Baling gewang kecil terang melintasi arus dan biarkan ia berhayun dalam.",
+   "eating": "Berlemak dan digemari, digaram atau dibakar.",
+   "care": "Dilindungi atau ditutup pada sebahagian tempoh larian. Stok semakin merosot.",
+   "baits": [],
+   "lures": [
+    "Spoon kecil",
+    "Rig bulu",
+    "Spinner kecil"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticBonito": {
+   "name": "Bonito Atlantik",
+   "summary": "Palamut di Turki: tuna kecil pantas yang larian musim luruhnya memenuhi Selat Bosporus.",
+   "identify": "Belakang biru keluli dengan jalur gelap senget, perut perak dan mulut besar bergigi.",
+   "where": "Pantai terbuka, selat dan tanjung dekat permukaan.",
+   "when": "September hingga November di Laut Hitam dan Bosporus; musim bunga dan luruh di Mediterranean.",
+   "tactics": "Tunda atau baling gewang logam kecil melalui kawanan dan gulung cepat.",
+   "eating": "Isi yang kaya rasa, dibakar atau digaram sebagai lakerda.",
+   "care": "Buang darah dan sejukkan segera.",
+   "baits": [
+    "Selar hidup",
+    "Hirisan ikan"
+   ],
+   "lures": [
+    "Rig bulu",
+    "Jig logam",
+    "Spoon tarikan"
+   ],
+   "lookAlikes": {
+    "skipjackTuna": "Aya Jepun mempunyai jalur pada perut, bukan pada belakang."
+   }
+  },
+  "commonDentex": {
+   "name": "Dentex",
+   "summary": "Bream paling kuat di terumbu Mediterranean dan ganjaran bagi pemancing yang sabar.",
+   "identify": "Badan tinggi biru keluli dengan bintik gelap kecil, rona merah jambu dan gigi besar seperti taring.",
+   "where": "Cerun berbatu, tubir dan bangkai kapal dari 10 hingga 100 m.",
+   "when": "Musim bunga dan luruh.",
+   "tactics": "Tunda sotong hidup perlahan-lahan dekat dasar di sepanjang tubir.",
+   "eating": "Isi putih yang sangat sedap.",
+   "care": "Disenaraikan sebagai terdedah. Simpan sedikit sahaja dan hormati had tempatan.",
+   "baits": [
+    "Sotong hidup",
+    "Garfish hidup",
+    "Ikan bogue hidup"
+   ],
+   "lures": [
+    "Jig logam perlahan",
+    "Inchiku",
+    "Kabura"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSeabream": {
+   "name": "Sargo",
+   "summary": "Sargo atau sargus, bream air berbuih di pantai berbatu Mediterranean dan Atlantik.",
+   "identify": "Badan bujur perak dengan jalur gelap nipis, gelang gelap sebelum ekor dan gigi hadapan yang kuat.",
+   "where": "Batu dibasahi ombak, pemecah ombak dan hamparan kupang.",
+   "when": "Sepanjang tahun; laut bergelora selepas ribut paling baik.",
+   "tactics": "Pancing dengan pelampung atau ladung ringan di air berbuih dekat batu.",
+   "eating": "Sangat sedap dibakar.",
+   "care": "Saiz minimum dikenakan. Awas durinya.",
+   "baits": [
+    "Ketam",
+    "Kupang",
+    "Udang kecil",
+    "Roti"
+   ],
+   "lures": [
+    "Soft plastic kecil"
+   ],
+   "lookAlikes": {
+    "giltheadBream": "Bream gilthead mempunyai jalur emas di antara mata dan tiada gelang gelap pada ekor."
+   }
+  },
+  "meagre": {
+   "name": "Meagre",
+   "summary": "Ikan gelama terbesar di Mediterranean dan Atlantik timur.",
+   "identify": "Badan panjang perak gangsa, bahagian dalam mulut keemasan, barisan bintik pucat beralun dan ekor persegi hingga bulat.",
+   "where": "Kuala sungai, pantai berombak, lagun dan terumbu.",
+   "when": "Musim bunga hingga luruh. Senja dan malam sekitar pertukaran air.",
+   "tactics": "Cari di alur muara dengan gewang lembut yang perlahan dan dalam, atau pancing dengan belanak hidup dekat dasar.",
+   "eating": "Isi putih pejal yang sangat sedap.",
+   "care": "Lepaskan ikan kecil: meagre hanya matang pada saiz kira-kira 60 hingga 80 cm.",
+   "baits": [
+    "Belanak hidup",
+    "Sotong katak",
+    "Sotong"
+   ],
+   "lures": [
+    "Shad lembut besar",
+    "Plug minnow"
+   ],
+   "lookAlikes": {
+    "mulloway": "Mulloway hidup di Australia, selatan Afrika dan Asia Timur.",
+    "europeanSeaBass": "Siakap Eropah mempunyai dua sirip belakang yang jelas berasingan dan duri pada penutup insang."
+   }
+  },
+  "haddock": {
+   "name": "Haddock",
+   "summary": "Saudara ikan kod dari perairan utara yang sejuk dan kegemaran pemancing bot serta kedai fish and chips.",
+   "identify": "Belakang kelabu, garisan sisi hitam, tompok gelap seperti cap ibu jari di atas sirip dada dan sesungut halus.",
+   "where": "Dasar pasir, kerikil dan cengkerang, kebanyakannya 40 hingga 150 m.",
+   "when": "Musim bunga hingga luruh dari bot. Dekat pantai di sesetengah fjord sepanjang tahun.",
+   "tactics": "Pancing dengan mata kail kecil berumpan betul-betul di dasar dan sentap dengan lembut.",
+   "eating": "Sangat sedap, segar atau disalai.",
+   "care": "Ikan dari air dalam jarang terselamat apabila dilepaskan: berhenti apabila sudah cukup.",
+   "baits": [
+    "Kupang",
+    "Sandworm",
+    "Hirisan sotong",
+    "Udang kecil"
+   ],
+   "lures": [
+    "Pirk kecil dengan mata kail berumpan"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Kod mempunyai garisan sisi pucat dan tiada tompok gelap pada bahu."
+   }
+  },
+  "ling": {
+   "name": "Ling",
+   "summary": "Ikan bangkai kapal dan terumbu yang panjang dan kuat di Atlantik timur laut.",
+   "identify": "Badan coklat bercorak marmar seperti belut, sirip belakang kedua yang panjang, sesungut dan gigi kuat.",
+   "where": "Bangkai kapal dan dasar kasar, biasanya 60 hingga 400 m.",
+   "when": "Musim bunga hingga luruh, apabila bot boleh sampai ke lubuk dalam.",
+   "tactics": "Pancing dengan umpan ikan besar pada tali berat betul-betul di atas bangkai kapal dan angkat segera.",
+   "eating": "Isi putih pejal, juga dikeringkan dan digaram.",
+   "care": "Sedikit yang terselamat selepas dinaikkan dari kedalaman. Simpan yang diperlukan sahaja.",
+   "baits": [
+    "Makerel utuh",
+    "Sotong",
+    "Hirisan ikan"
+   ],
+   "lures": [
+    "Pirk berat",
+    "Shad lembut besar"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticHalibut": {
+   "name": "Halibut Atlantik",
+   "summary": "Ikan sebelah gergasi di Norway, Iceland dan Kanada, dan tangkapan idaman pancingan bot utara.",
+   "identify": "Ikan sebelah sangat besar bermata di kanan, gelap di atas, putih di bawah, dengan ekor bertepi cekung.",
+   "where": "Pasir dan cerun di sebelah arus kuat, 10 hingga 200 m.",
+   "when": "Mei hingga September di Norway. Jam-jam sekitar pertukaran air.",
+   "tactics": "Hanyut di sepanjang cerun dengan shad besar dekat dasar. Biarkan ikan menarik tali dan bertenang di sisi bot.",
+   "eating": "Isi putih yang hebat; ikan sederhana paling sedap.",
+   "care": "Terancam pupus di sebahagian kawasan taburannya. Norway menetapkan had saiz dan musim tutup: lepaskan induk besar.",
+   "baits": [
+    "Saithe utuh",
+    "Makerel",
+    "Herring"
+   ],
+   "lures": [
+    "Shad lembut besar",
+    "Jig berat"
+   ],
+   "lookAlikes": {
+    "pacificHalibut": "Halibut Pasifik hanya hidup di Pasifik Utara."
+   }
+  },
+  "commonDab": {
+   "name": "Dab",
+   "summary": "Ikan sebelah paling banyak di Laut Utara dan sasaran mesra untuk pemancing baharu.",
+   "identify": "Ikan sebelah kecil bermata di kanan, coklat pasir, kasar apabila disentuh, dengan lengkung tajam pada garisan sisi.",
+   "where": "Pasir dan lumpur dari pantai hingga kira-kira 100 m.",
+   "when": "Musim luruh hingga bunga dari pantai, sepanjang tahun dari bot.",
+   "tactics": "Guna mata kail kecil dengan cacing di dasar dan tambah manik terang di atasnya.",
+   "eating": "Isi manis, sedap digoreng utuh.",
+   "care": "Lepaskan ikan yang terlalu kecil untuk dimakan.",
+   "baits": [
+    "Sandworm",
+    "Lugworm",
+    "Hirisan ikan"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "flounder": "Flounder licin kecuali tompok kasar dan mempunyai garisan sisi yang hampir lurus.",
+    "plaice": "Plaice mempunyai bintik jingga dan kulit licin."
+   }
+  },
+  "pacificHalibut": {
+   "name": "Halibut Pasifik",
+   "summary": "Ikan sebelah besar di Alaska, British Columbia dan Laut Bering.",
+   "identify": "Ikan sebelah besar langsing bermata di kanan, atas gelap berbelang, perut putih dan ekor sedikit cekung.",
+   "where": "Pasir dan kerikil di sebelah terumbu, 10 hingga 200 m.",
+   "when": "Mei hingga September.",
+   "tactics": "Berlabuh atau hanyut dengan umpan pada mata kail bulat di dasar ketika air mati, dan biarkan joran membengkok sendiri.",
+   "eating": "Isi putih pejal dengan rasa sederhana.",
+   "care": "Lesen dan peraturan tahunan dikenakan. Lepaskan betina besar dengan lembut di sisi bot.",
+   "baits": [
+    "Herring",
+    "Perut salmon",
+    "Sotong kurita",
+    "Sotong"
+   ],
+   "lures": [
+    "Jig logam berat",
+    "Grub besar"
+   ],
+   "lookAlikes": {
+    "atlanticHalibut": "Halibut Atlantik hanya hidup di Atlantik Utara.",
+    "californiaHalibut": "Halibut California mempunyai mulut besar bergigi dan hidup lebih jauh ke selatan."
+   }
+  },
+  "lingcod": {
+   "name": "Lingcod",
+   "summary": "Pemburu terumbu bergigi di pantai Pasifik, bukan ling dan bukan kod.",
+   "identify": "Badan panjang berbelang daripada coklat hingga biru hijau, mulut sangat besar dengan gigi tajam dan satu sirip belakang yang panjang.",
+   "where": "Terumbu berbatu, pinggir kelp dan puncak batu, 10 hingga 150 m.",
+   "when": "Lewat musim bunga hingga luruh; ditutup pada musim sejuk di banyak kawasan ketika jantan menjaga telur.",
+   "tactics": "Lantunkan umpan besar atau jig di puncak batu dan angkat ikan cepat menjauhi tempat berlindung.",
+   "eating": "Sangat sedap; isi mentahnya kadangkala biru dan menjadi putih apabila dimasak.",
+   "care": "Had saiz dikenakan. Ia tiada pundi renang, jadi mudah terselamat selepas dilepaskan.",
+   "baits": [
+    "Ikan greenling hidup",
+    "Herring",
+    "Sotong"
+   ],
+   "lures": [
+    "Jig berat",
+    "Swimbait besar"
+   ],
+   "lookAlikes": {}
+  },
+  "pinkSalmon": {
+   "name": "Salmon merah jambu",
+   "summary": "Salmon Pasifik paling kecil dan paling banyak, dengan hayat tepat dua tahun.",
+   "identify": "Perak dengan bintik bujur besar pada belakang dan ekor; jantan yang mengawan menumbuhkan bonggol tinggi.",
+   "where": "Pantai dan sungai Pasifik Utara; diperkenalkan di utara Rusia dan kini dilihat di Norway dan Scotland.",
+   "when": "Julai hingga September. Banyak sungai hanya mengalami larian besar setiap dua tahun.",
+   "tactics": "Baling gewang merah jambu kecil ke kawanan yang bergerak dekat kuala sungai.",
+   "eating": "Isi pucat berperisa sederhana; terbaik segar dari laut.",
+   "care": "Di Norway dan UK ia invasif: ikut peraturan tempatan tentang melapor dan membunuhnya.",
+   "baits": [
+    "Telur salmon",
+    "Hirisan herring"
+   ],
+   "lures": [
+    "Spoon merah jambu kecil",
+    "Spinner",
+    "Jig merah jambu"
+   ],
+   "lookAlikes": {
+    "chumSalmon": "Salmon chum tiada bintik."
+   }
+  },
+  "sockeyeSalmon": {
+   "name": "Salmon sockeye",
+   "summary": "Salmon merah di Alaska, British Columbia dan Kamchatka; ikan yang terperangkap di daratan dipanggil kokanee.",
+   "identify": "Perak terang dengan belakang biru dan hampir tiada bintik; ikan yang mengawan bertukar merah dengan kepala hijau.",
+   "where": "Pantai dan sungai yang mempunyai tasik di hulu; kokanee hidup di tasik sejuk.",
+   "when": "Jun hingga Ogos di kebanyakan sungai.",
+   "tactics": "Hanyutkan lalat kecil pada paras ikan di pinggir cetek. Tunda perlahan dengan gewang kecil untuk kokanee.",
+   "eating": "Merah pekat dan kaya rasa, antara salmon terbaik.",
+   "care": "Peraturan berubah sepanjang musim. Semak waktu pembukaan sebelum setiap trip.",
+   "baits": [
+    "Telur salmon jika dibenarkan"
+   ],
+   "lures": [
+    "Lalat jarang",
+    "Spoon kecil",
+    "Jig kecil"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Salmon coho mempunyai bintik hitam pada belakang dan bahagian atas ekor."
+   }
+  },
+  "chumSalmon": {
+   "name": "Salmon chum",
+   "summary": "Salmon kuat yang mudik lewat dan salmon terpenting di utara Jepun.",
+   "identify": "Perak tanpa bintik jelas; ikan yang mengawan menunjukkan jalur ungu dan hijau serta gigi besar.",
+   "where": "Pantai Pasifik Utara, kuala sungai dan hilir sungai.",
+   "when": "September hingga Disember.",
+   "tactics": "Pancing dengan jig atau spoon di bawah pelampung di kuala sungai ketika air pasang.",
+   "eating": "Isi pucat kurang lemak; telurnya sangat dihargai.",
+   "care": "Di Jepun memancing salmon di sungai kebanyakannya diharamkan; memancing di laut tertakluk pada peraturan tempatan.",
+   "baits": [
+    "Telur salmon",
+    "Hirisan herring",
+    "Hirisan sotong"
+   ],
+   "lures": [
+    "Spoon dengan pelampung",
+    "Jig sentak",
+    "Lalat"
+   ],
+   "lookAlikes": {
+    "pinkSalmon": "Salmon merah jambu lebih kecil, dengan bintik bujur besar pada ekor."
+   }
+  },
+  "californiaHalibut": {
+   "name": "Halibut California",
+   "summary": "Ikan sebelah di pantai dan teluk California dan Mexico.",
+   "identify": "Ikan sebelah coklat berbelang dengan mulut besar bergigi dan lengkung tinggi pada garisan sisi.",
+   "where": "Teluk berpasir, ombak pantai dan pinggir alur sehingga 50 m.",
+   "when": "Musim bunga dan panas.",
+   "tactics": "Hanyutkan umpan hidup melintasi cerun pasir, atau susuri pantai dengan swimbait perlahan.",
+   "eating": "Isi putih yang sangat sedap.",
+   "care": "Saiz minimum dikenakan di California. Guna penceduk.",
+   "baits": [
+    "Ikan bilis hidup",
+    "Ikan grunion hidup",
+    "Sotong"
+   ],
+   "lures": [
+    "Swimbait",
+    "Jerkbait",
+    "Spoon"
+   ],
+   "lookAlikes": {
+    "summerFlounder": "Summer flounder hidup di pantai Atlantik."
+   }
+  },
+  "kelpBass": {
+   "name": "Bass kelp",
+   "summary": "Calico bass, kegemaran di hutan kelp selatan California.",
+   "identify": "Badan coklat hingga zaitun dengan tompok segi empat pucat dan sirip belakang berduri.",
+   "where": "Hamparan kelp, batu di kawasan ombak dan terumbu.",
+   "when": "Musim bunga hingga luruh.",
+   "tactics": "Baling ke celah kelp dan pusingkan ikan serta-merta.",
+   "eating": "Sedap, tetapi ramai pemancing melepaskannya.",
+   "care": "Lambat membesar: had saiz dan tangkapan dikenakan. Lepaskan yang besar.",
+   "baits": [
+    "Sardin hidup",
+    "Sotong",
+    "Ikan bilis"
+   ],
+   "lures": [
+    "Swimbait tanpa rumpai",
+    "Jig logam permukaan",
+    "Jerkbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pacificCod": {
+   "name": "Kod Pasifik",
+   "summary": "Ikan kod di Alaska, Jepun dan Korea, ditangkap di dasar berpasir yang dalam.",
+   "identify": "Badan berbelang coklat kelabu dengan tiga sirip belakang, garisan sisi pucat dan sesungut dagu yang panjang.",
+   "where": "Pasir dan kerikil, kebanyakannya 50 hingga 250 m; lebih cetek pada musim sejuk.",
+   "when": "Musim sejuk di Korea dan Jepun, musim bunga hingga luruh di Alaska.",
+   "tactics": "Lantunkan jig di dasar dan pastikan ia terus bergerak.",
+   "eating": "Isi putih berperisa sederhana, popular dalam sup musim sejuk.",
+   "care": "Ikan dari air dalam kurang dapat bertahan hidup. Berhenti apabila sudah cukup.",
+   "baits": [
+    "Sotong",
+    "Herring",
+    "Sotong kurita"
+   ],
+   "lures": [
+    "Jig logam berat"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Kod hidup di Atlantik Utara."
+   }
+  },
+  "nileTilapia": {
+   "name": "Tilapia Nil",
+   "summary": "Tilapia yang paling banyak diternak, kini hidup liar di tasik panas di seluruh kawasan tropika.",
+   "identify": "Badan tinggi kelabu dengan jalur gelap nipis dan belang sekata pada sirip ekor.",
+   "where": "Tasik cetek, kolam, sungai perlahan dan empangan.",
+   "when": "Sepanjang tahun di air panas. Waktu pagi dan lewat petang.",
+   "tactics": "Pancing dengan mata kail kecil dan pelampung di sebelah rumpai serta tabur sedikit umpan.",
+   "eating": "Isi putih sederhana rasa yang popular.",
+   "care": "Jangan pindahkan ke perairan lain, di mana ia menyingkirkan ikan asli.",
+   "baits": [
+    "Cacing",
+    "Doh",
+    "Roti",
+    "Alga"
+   ],
+   "lures": [
+    "Jig mini",
+    "Nimfa kecil"
+   ],
+   "lookAlikes": {
+    "mozambiqueTilapia": "Tilapia Mozambique tiada belang pada ekor, dan jantannya bertukar hitam."
+   }
+  },
+  "nilePerch": {
+   "name": "Perch Nil",
+   "summary": "Gergasi Tasik Victoria, Tasik Albert dan Sungai Nil.",
+   "identify": "Badan berat biru perak, mata gelap bergelang kuning, profil kepala cekung dan ekor bulat.",
+   "where": "Tanjung berbatu dan tubir di tasik besar, serta lubuk deras di bawah air terjun.",
+   "when": "Sepanjang tahun; bulan-bulan kering paling stabil.",
+   "tactics": "Tunda gewang menyelam besar di sepanjang pantai berbatu, atau pancing dengan tilapia hidup di pusaran kuat bawah air terjun.",
+   "eating": "Isi putih pejal, dieksport secara meluas.",
+   "care": "Diperkenalkan di Tasik Victoria, asli di Sungai Nil. Sokong ikan berat di dalam air.",
+   "baits": [
+    "Tilapia hidup"
+   ],
+   "lures": [
+    "Plug menyelam dalam besar",
+    "Shad lembut besar"
+   ],
+   "lookAlikes": {
+    "barramundi": "Siakap putih hidup di Asia dan Australia dan badannya lebih langsing."
+   }
+  },
+  "africanTigerfish": {
+   "name": "Ikan harimau Afrika",
+   "summary": "Petarung berjalur di Zambezi dan Okavango, dengan gigi yang terkatup seperti perangkap.",
+   "identify": "Badan perak dengan jalur hitam nipis, sirip merah dan kuning serta gigi besar yang kelihatan.",
+   "where": "Sungai besar yang panas dan tasik seperti Kariba, dekat arus dan tubir.",
+   "when": "Ogos hingga November, ketika air semakin panas.",
+   "tactics": "Guna perambut dawai dan mata kail tajam, sentap dengan kuat dan jangkakan lompatan. Banyak ikan berjaya melepaskan mata kail.",
+   "eating": "Banyak tulang dan jarang dimakan.",
+   "care": "Lemah di luar air: lepaskan cepat. Guna playar panjang.",
+   "baits": [
+    "Fillet ikan",
+    "Ikan kecil hidup",
+    "Kapenta"
+   ],
+   "lures": [
+    "Spinner",
+    "Spoon",
+    "Plug minnow",
+    "Lalat Clouser"
+   ],
+   "lookAlikes": {}
+  },
+  "sharptoothCatfish": {
+   "name": "Keli Afrika",
+   "summary": "Barbel di Afrika Selatan: keli lasak yang bernafas udara, terdapat di seluruh Afrika.",
+   "identify": "Badan panjang gelap, kepala leper bertulang, empat pasang sesungut serta sirip belakang dan perut yang panjang dan lembut.",
+   "where": "Empangan, sungai perlahan, paya dan dataran banjir.",
+   "when": "Bulan-bulan panas, terutama selepas hujan dan pada waktu malam.",
+   "tactics": "Baling umpan berbau kuat dekat buluh air dan biarkan di dasar.",
+   "eating": "Dimakan secara meluas.",
+   "care": "Awas duri dada yang tajam. Di Afrika, lepaskan segera; di tempat ia invasif, seperti di India dan Brazil, ikut peraturan tempatan yang mungkin melarang pelepasan.",
+   "baits": [
+    "Kepala ikan",
+    "Hati ayam",
+    "Cacing",
+    "Ketam"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Lalat besar"
+   ],
+   "lookAlikes": {}
+  },
+  "smallmouthYellowfish": {
+   "name": "Yellowfish mulut kecil",
+   "summary": "Ikan sungai klasik di Vaal dan Orange, kuat berbanding saiznya.",
+   "identify": "Badan langsing zaitun keemasan, mulut kecil di bahagian bawah dan dua pasang sesungut.",
+   "where": "Jeram deras dan aliran laju di atas batu.",
+   "when": "September hingga April.",
+   "tactics": "Hanyutkan nimfa dengan tali pendek melalui jeram dan angkat pada setiap jeda.",
+   "eating": "Kebanyakannya dilepaskan.",
+   "care": "Dilindungi oleh had saiz dan tangkapan. Banyak kelab meminta semua ikan dilepaskan.",
+   "baits": [
+    "Cacing",
+    "Jagung",
+    "Ketam",
+    "Doh"
+   ],
+   "lures": [
+    "Nimfa berbeban",
+    "Spinner kecil"
+   ],
+   "lookAlikes": {}
+  },
+  "mozambiqueTilapia": {
+   "name": "Tilapia Mozambique",
+   "summary": "Blue kurper di Afrika Selatan, tilapia lasak di sungai panas dan lagun.",
+   "identify": "Badan tinggi kelabu zaitun; jantan yang mengawan bertukar hitam dengan kerongkong putih dan tepi sirip merah.",
+   "where": "Tepian berumpai, sungai perlahan, empangan dan lagun payau.",
+   "when": "Musim bunga hingga luruh.",
+   "tactics": "Pancing dengan pelampung ringan dekat buluh air, atau spinner kecil dekat sarang pada musim bunga.",
+   "eating": "Isi putih yang sedap.",
+   "care": "Terancam di habitat asal akibat kacukan dengan tilapia Nil, tetapi menjadi perosak di Australia, di mana ia tidak boleh dilepaskan semula.",
+   "baits": [
+    "Cacing",
+    "Jagung",
+    "Doh"
+   ],
+   "lures": [
+    "Spinner kecil",
+    "Soft plastic sangat kecil",
+    "Nimfa"
+   ],
+   "lookAlikes": {
+    "nileTilapia": "Tilapia Nil mempunyai belang sekata pada sirip ekor."
+   }
+  },
+  "peacockBass": {
+   "name": "Peacock bass",
+   "summary": "Tucunaré, pemburu permukaan yang meletup di Amazon dan di terusan Florida.",
+   "identify": "Badan hijau keemasan dengan tiga jalur atau tompok gelap dan bintik mata bergelang pada ekor.",
+   "where": "Lagun, sungai perlahan, empangan dan terusan dekat kayu.",
+   "when": "Musim kemarau, ketika air rendah dan jernih.",
+   "tactics": "Mainkan gewang permukaan yang bising melepasi kayu dan guna tali kuat. Baling semula selepas sambaran terlepas.",
+   "eating": "Isi putih yang sedap; melepaskannya perkara biasa.",
+   "care": "Biarkan pasangan yang menjaga anak. Had dikenakan di banyak negeri Brazil.",
+   "baits": [
+    "Ikan hidup",
+    "Udang kecil"
+   ],
+   "lures": [
+    "Umpan berkipas",
+    "Walker permukaan",
+    "Minnow",
+    "Lalat streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenDorado": {
+   "name": "Dorado emas",
+   "summary": "Harimau emas sungai Paraná dan Uruguay, terkenal dengan lompatannya.",
+   "identify": "Badan emas terang dengan garisan gelap nipis, rahang kuat dan ekor jingga berjalur hitam.",
+   "where": "Air deras, gugusan batu dan kuala sungai di lembangan Paraná, Paraguay dan Uruguay.",
+   "when": "Ogos hingga November, dan sepanjang musim panas di tempat yang dibuka.",
+   "tactics": "Baling melintasi arus deras dekat tebing dan batu dengan perambut dawai. Sentap mata kail dengan kuat.",
+   "eating": "Sedap, tetapi hampir di semua tempat diminta melepaskannya.",
+   "care": "Tangkap dan lepas sahaja di banyak wilayah dan negeri. Ditutup semasa musim bertelur.",
+   "baits": [
+    "Belut hidup",
+    "Morenita hidup",
+    "Sábalo hidup"
+   ],
+   "lures": [
+    "Plug minnow",
+    "Spoon",
+    "Streamer besar"
+   ],
+   "lookAlikes": {}
+  },
+  "pacu": {
+   "name": "Pacu",
+   "summary": "Pemakan buah yang bulat dan bertenaga di Paraná dan Pantanal.",
+   "identify": "Badan tinggi leper kelabu dengan perut kuning jingga dan gigi seperti geraham.",
+   "where": "Hutan banjir, tebing sungai dengan pokok buah dan selekoh dalam.",
+   "when": "Ketika air tinggi dan buah gugur, kira-kira November hingga Mac, di luar musim tutup.",
+   "tactics": "Jatuhkan buah atau doh secara senyap di bawah pokok dan biarkan ia tenggelam secara semula jadi.",
+   "eating": "Ikan makanan yang popular.",
+   "care": "Ditutup semasa musim bertelur (piracema). Saiz minimum dikenakan.",
+   "baits": [
+    "Buah",
+    "Ketam",
+    "Jagung",
+    "Doh"
+   ],
+   "lures": [
+    "Lalat berbentuk buah"
+   ],
+   "lookAlikes": {
+    "tambaqui": "Bawal air tawar hidup di Amazon dan Orinoco dan lebih gelap di bahagian bawah."
+   }
+  },
+  "redBelliedPiranha": {
+   "name": "Piranha perut merah",
+   "summary": "Piranha terkenal di Amazon dan Pantanal: kecil, berani dan mudah ditangkap.",
+   "identify": "Badan tinggi kelabu perak dengan kerongkong dan perut merah serta rahang bawah kuat bergigi.",
+   "where": "Sungai perlahan, lagun dan dataran banjir.",
+   "when": "Musim kemarau, ketika ikan berkumpul di lopak yang semakin mengecil.",
+   "tactics": "Guna perambut dawai pendek dan sentap pada ragutan pertama.",
+   "eating": "Digunakan untuk sup.",
+   "care": "Giginya melukakan dengan dalam. Pegang di belakang kepala dan tanggalkan mata kail dengan playar.",
+   "baits": [
+    "Daging mentah",
+    "Hirisan ikan"
+   ],
+   "lures": [
+    "Spoon logam kecil"
+   ],
+   "lookAlikes": {
+    "pacu": "Pacu mempunyai gigi penghancur yang rata dan membesar jauh lebih besar."
+   }
+  },
+  "spottedSorubim": {
+   "name": "Sorubim bintik",
+   "summary": "Pintado atau surubí, keli berbintik besar di Paraná dan São Francisco.",
+   "identify": "Badan panjang kelabu dengan bintik hitam bulat, kepala panjang leper dan enam sesungut.",
+   "where": "Alur dalam, selekoh sungai dan lubuk.",
+   "when": "Bulan-bulan panas di luar musim tutup. Waktu malam paling baik.",
+   "tactics": "Pancing dengan umpan hidup besar di dasar alur dalam dan biarkan ikan membawanya pergi sebelum menyentap.",
+   "eating": "Isi yang sangat sedap, hampir tiada tulang.",
+   "care": "Stok semakin merosot. Hormati musim tutup dan had saiz, dan lepaskan ikan besar.",
+   "baits": [
+    "Belut hidup",
+    "Ikan hidup",
+    "Hirisan ikan"
+   ],
+   "lures": [
+    "Plug menyelam dalam besar"
+   ],
+   "lookAlikes": {}
+  },
+  "tambaqui": {
+   "name": "Bawal air tawar",
+   "summary": "Pemakan buah bersisik terbesar di Amazon.",
+   "identify": "Badan tinggi, zaitun gelap di atas dan hitam di bawah, dengan gigi kuat pemecah biji keras.",
+   "where": "Hutan banjir dan tasik di Amazon dan Orinoco.",
+   "when": "Ketika air tinggi dan buah serta biji gugur.",
+   "tactics": "Pukul permukaan dengan lembut menggunakan hujung joran seperti buah jatuh, kemudian biarkan umpan turun.",
+   "eating": "Antara ikan hidangan yang paling digemari di Amazon.",
+   "care": "Musim tutup dan saiz minimum dikenakan di Brazil.",
+   "baits": [
+    "Buah",
+    "Biji",
+    "Doh",
+    "Jagung"
+   ],
+   "lures": [
+    "Lalat berbentuk buah"
+   ],
+   "lookAlikes": {
+    "pacu": "Pacu mempunyai perut kuning jingga dan hidup lebih jauh ke selatan."
+   }
+  },
+  "trahira": {
+   "name": "Traira",
+   "summary": "Traíra atau tararira, ikan serang hendap yang garang di kolam dan air perlahan di seluruh Amerika Selatan.",
+   "identify": "Badan bulat coklat berbelang, kepala besar dengan banyak gigi dan tiada sirip lemak kecil.",
+   "where": "Kolam berumpai, lagun dan anak sungai perlahan.",
+   "when": "Bulan-bulan panas; hari yang panas dan tenang.",
+   "tactics": "Mainkan katak tanpa rumpai perlahan-lahan di atas tumbuhan dan guna perambut dawai.",
+   "eating": "Lazat tetapi penuh tulang halus.",
+   "care": "Ia menggigit selepas dinaikkan. Jauhkan jari dan guna playar.",
+   "baits": [
+    "Hirisan ikan",
+    "Ikan kecil hidup",
+    "Katak"
+   ],
+   "lures": [
+    "Katak tanpa rumpai",
+    "Plug permukaan",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pejerrey": {
+   "name": "Pejerrey",
+   "summary": "Ikan silverside di lagun Argentina dan sebab orang memancing pelampung sepanjang musim sejuk.",
+   "identify": "Badan langsing cerah dengan jalur perak jelas dan mulut kecil tirus.",
+   "where": "Lagun Pampas, empangan dan River Plate.",
+   "when": "Bulan-bulan sejuk, kira-kira Mei hingga September.",
+   "tactics": "Pancing dengan tiga pelampung kecil sebaris dengan umpan pada kedalaman berbeza dan hanyut mengikut angin.",
+   "eating": "Isi putih yang halus, kegemaran tempatan.",
+   "care": "Had tangkapan dan musim tutup dikenakan di Wilayah Buenos Aires.",
+   "baits": [
+    "Ikan kecil hidup",
+    "Cacing",
+    "Hirisan ikan"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "arapaima": {
+   "name": "Arapaima",
+   "summary": "Pirarucu, antara ikan air tawar terbesar di dunia, yang timbul untuk bernafas udara.",
+   "identify": "Badan sangat panjang bersisik besar, kelabu hijau di hadapan dan merah ke arah ekor, serta kepala leper bertulang.",
+   "where": "Tasik dan cabang perlahan Amazon dan Essequibo; dilepaskan di kolam di Thailand.",
+   "when": "Musim kemarau, ketika tasik terputus daripada sungai.",
+   "tactics": "Tunggu ikan bergolek di permukaan, baling di hadapannya dan sentap kuat beberapa kali.",
+   "eating": "Makanan tradisi; hanya daripada perikanan yang diurus.",
+   "care": "Dilindungi di kebanyakan kawasan taburannya. Memancing hanya dengan pemandu berlesen, dan biarkan ikan di dalam air supaya ia boleh bernafas.",
+   "baits": [
+    "Ikan hidup",
+    "Ikan mati"
+   ],
+   "lures": [
+    "Streamer besar",
+    "Soft plastic"
+   ],
+   "lookAlikes": {}
   }
  }
 }

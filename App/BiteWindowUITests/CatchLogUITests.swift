@@ -69,12 +69,12 @@ final class CatchLogUITests: XCTestCase {
         XCTAssertFalse(app.navigationBars["New catch"].waitForExistence(timeout: 3))
 
         app.tabBars.buttons["Map"].tap()
-        let pin = app.descendants(matching: .any).matching(NSPredicate(format: "label == 'Catch'")).firstMatch
-        XCTAssertTrue(pin.waitForExistence(timeout: 15))
-        // Fly to the phone's position (allowed above) to see the pin apart from the spot's.
-        let me = app.buttons.matching(NSPredicate(format: "label CONTAINS[c] 'location'")).firstMatch
-        if me.waitForExistence(timeout: 3) { me.tap() }
-        sleep(4)
+        // The map opens where it was left: go to the phone's position (allowed above).
+        let me = app.buttons["My location"]
+        XCTAssertTrue(me.waitForExistence(timeout: 15))
+        me.tap()
+        let pin = app.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH 'Catch'")).firstMatch
+        XCTAssertTrue(pin.waitForExistence(timeout: 20))
         attach("catch pin on map")
     }
 

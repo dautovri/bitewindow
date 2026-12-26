@@ -68,11 +68,15 @@ struct SpotSuggestion: Sendable {
 @Observable
 final class LocationCenter: NSObject, @MainActor CLLocationManagerDelegate {
     private let manager = CLLocationManager()
-    /// Counts up each time the map should fly to the phone's position.
+    /// Counts up each time the map should fly to `position`.
     private(set) var centerRequests = 0
+    @ObservationIgnored private(set) var position: CLLocationCoordinate2D?
     /// True after the user refused: the button then explains where to allow it.
     private(set) var isDenied = false
     @ObservationIgnored private var wantsCenter = false
+    /// The position the map was last centred on.
+    @ObservationIgnored private var shown: CLLocation?
+    @ObservationIgnored var seenByMap: CLLocation?
 
     override init() {
         super.init()
@@ -96,8 +100,34 @@ final class LocationCenter: NSObject, @MainActor CLLocationManagerDelegate {
         case .denied, .restricted:
             isDenied = true
         default:
-            centerRequests += 1
+            find()
         }
+    }
+
+    /// The last known position at once; an old or missing one is also asked for again.
+    private func find() {
+        // The map's own dot often knows the place before this manager does.
+        shown = [manager.location, seenByMap].compactMap { $0 }.max { $0.timestamp < $1.timestamp }
+        if let shown {
+            position = shown.coordinate
+            centerRequests += 1
+            if shown.timestamp.timeIntervalSinceNow > -300 { return }
+        }
+        // Coarse is enough to centre a map, and much quicker.
+        manager.desiredAccuracy = kCLLocationAccuracyKilometer
+        manager.requestLocation()
+    }
+
+    func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
+        // The map is there already: do not pull it back from where the user has panned meanwhile.
+        guard let found = locations.last, shown.map({ $0.distance(from: found) > 2000 }) ?? true else { return }
+        shown = found
+        position = found.coordinate
+        centerRequests += 1
+    }
+
+    func locationManager(_ manager: CLLocationManager, didFailWithError error: any Error) {
+        // Nothing to move to; the button can be tapped again.
     }
 
     func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
@@ -105,7 +135,7 @@ final class LocationCenter: NSObject, @MainActor CLLocationManagerDelegate {
         isAuthorized = statusAllows
         if wantsCenter, isAuthorized {
             wantsCenter = false
-            centerRequests += 1
+            find()
         }
     }
 }

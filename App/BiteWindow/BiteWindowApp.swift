@@ -256,7 +256,7 @@ struct RootView: View {
     var body: some View {
         @Bindable var router = router
         TabView(selection: $router.selectedTab) {
-            SpotMapView()
+            WaterMapView()
                 .environment(\.horizontalSizeClass, sizeClass)
                 .tabItem { Label("Map", systemImage: "map") }
                 .tag(AppRouter.Tab.map)
@@ -292,6 +292,7 @@ struct RootView: View {
         .task {
             CrossPromo.recordLaunch()
             pruneSamples()
+            Task.detached(priority: .utility) { ForecastService.removeExpired() }
             #if DEBUG
             seedSampleSpotsIfAsked()
             // `-BCTab 1` opens a tab, `-BCSettings YES` the settings (UI checks without taps).

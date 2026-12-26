@@ -1792,6 +1792,1878 @@
     "Jig slow-pitch"
    ],
    "lookAlikes": {}
+  },
+  "japaneseSeabass": {
+   "name": "Llobarro japonès",
+   "summary": "El suzuki, el peix més popular amb senyol a les costes del Japó i Corea. Caça des de l’onatge fins molt amunt als rius urbans.",
+   "identify": "Cos llarg i platejat amb el dors gris verdós, boca gran i cua forcada. Els joves sovint tenen petites taques negres al dors i a l’aleta dorsal.",
+   "where": "Ports, desembocadures, platges amb onatge i rius amb marea, sovint al voltant dels llums dels ponts a la nit.",
+   "when": "La primavera i la tardor són el millor. Menja amb la marea en moviment, de nit i amb poca llum.",
+   "tactics": "Llança travessant les línies de corrent i les vores de llum i deixa que el senyol derivi. Mantén la línia tibant, perquè el peix sacseja el cap a la superfície.",
+   "eating": "Carn blanca i ferma, bona com a sashimi si és d’aigües netes.",
+   "care": "Els exemplars grossos gairebé sempre s’alliberen. Evita menjar peixos de ports contaminats.",
+   "baits": [
+    "Gamba viva",
+    "Cuc de sorra",
+    "Petits peixos vius"
+   ],
+   "lures": [
+    "Senyol tipus minnow",
+    "Senyol vibrant",
+    "Shad de vinil",
+    "Pencil de superfície"
+   ],
+   "lookAlikes": {
+    "europeanSeaBass": "El llobarro europeu és un peix de l’Atlàntic i la Mediterrània i d’adult no té taques fosques."
+   }
+  },
+  "redSeabream": {
+   "name": "Pagre japonès",
+   "summary": "El madai, el peix de les celebracions al Japó i un dels principals objectius dels pescadors amb barca a tot l’est d’Àsia.",
+   "identify": "Cos de rosa a vermell amb petits punts blau viu, front abrupte i la vora posterior de la cua fosca.",
+   "where": "Esculls i vores de grava i sorra, sobretot entre 20 i 100 m. A la primavera puja a menys fondària.",
+   "when": "La primavera, abans de la fresa, és el millor moment. La tardor porta molts peixos més petits.",
+   "tactics": "Baixa un jig amb faldilla lliscant fins al fons i recull-lo a poc a poc i de manera uniforme. No clavis als primers tocs; continua recollint fins que la canya es carregui.",
+   "eating": "Un dels peixos de taula més apreciats d’Àsia, cru, a la brasa o al vapor.",
+   "care": "Puja a poc a poc els peixos d’aigües fondes i respecta les mides mínimes locals.",
+   "baits": [
+    "Gambes",
+    "Krill",
+    "Tira de calamar"
+   ],
+   "lures": [
+    "Tai rubber jig",
+    "Jig metàl·lic lent",
+    "Grub de vinil"
+   ],
+   "lookAlikes": {
+    "australasianSnapper": "El pagre australià és gairebé igual, però viu a les aigües d’Austràlia i Nova Zelanda."
+   }
+  },
+  "blackSeabream": {
+   "name": "Sard negre japonès",
+   "summary": "El kurodai o chinu, un espàrid desconfiat de ports i estuaris des del Japó fins a Taiwan.",
+   "identify": "Cos alt, gris platejat fosc, amb bandes tènues, espines fortes i una boca plena de dents trituradores.",
+   "where": "Murs de port, vivers d’ostres, espigons i desembocadures salobres.",
+   "when": "La pujada de fresa a la primavera i l’inici de l’estiu són el millor. Actiu en aigües tèrboles i al capvespre.",
+   "tactics": "Baixa un cranc arran d’un mur gairebé sense pes i vigila la línia. Als fons soms, arrossega a poc a poc un senyol petit pel fons.",
+   "eating": "Bona carn blanca, millor als mesos freds.",
+   "care": "Molts s’alliberen. Compte amb les espines afilades de la dorsal.",
+   "baits": [
+    "Cranc",
+    "Gambes",
+    "Musclo",
+    "Cuc de sorra"
+   ],
+   "lures": [
+    "Crankbait petit",
+    "Senyol reptant de fons",
+    "Popper de superfície"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "L’orada d’aleta groga té les aletes inferiors grogues i només viu a l’est d’Austràlia."
+   }
+  },
+  "largeheadHairtail": {
+   "name": "Sabre cuafí",
+   "summary": "Una cinta platejada amb dents ferotges que es pesca en quantitat de nit des de molls i barques.",
+   "identify": "Cos molt llarg, pla, platejat com un mirall i sense escates, cua en punta sense aleta i ullals llargs.",
+   "where": "Aigües costaneres i badies fondes. De nit puja cap a la superfície.",
+   "when": "Del final de l’estiu a l’inici de l’hivern. La nit i l’alba són el millor.",
+   "tactics": "Fes servir un terminal curt d’acer. Aixeca l’esca a poc a poc i atura’t: el sabre sovint la segueix cap amunt i es queda vertical a sota.",
+   "eating": "Carn blanca i delicada, a la brasa o fregida.",
+   "care": "Les dents tallen molt. Agafa’l per darrere del cap amb un drap o una pinça.",
+   "baits": [
+    "Tira de peix",
+    "Sardina",
+    "Peix petit sencer"
+   ],
+   "lures": [
+    "Jig metàl·lic",
+    "Vinil fosforescent",
+    "Cap plomat tenya"
+   ],
+   "lookAlikes": {}
+  },
+  "japaneseHorseMackerel": {
+   "name": "Sorell japonès",
+   "summary": "L’aji, el peix de cada dia als molls japonesos i per als pescadors d’equip lleuger.",
+   "identify": "Cos esvelt verd platejat amb un to groguenc i una filera d’escates dures i tallants al flanc.",
+   "where": "Ports, molls i badies, en moles. S’aplega sota els llums de nit.",
+   "when": "De l’inici de l’estiu a la tardor. El capvespre i l’alba acosten les moles.",
+   "tactics": "Pesca amb un reguitzell d’hams petits amb ploma al costat de l’esquer, o deixa que un cap plomat d’un gram s’enfonsi a poc a poc sota un llum.",
+   "eating": "Excel·lent cru, fregit o assecat.",
+   "care": "La boca s’esquinça amb facilitat: aixeca’l amb suavitat i fes servir salabre.",
+   "baits": [
+    "Krill",
+    "Gambetes",
+    "Tira de peix"
+   ],
+   "lures": [
+    "Cap plomat minúscul amb cuc",
+    "Sabiki",
+    "Micro jig"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "El sorell atlàntic és un peix d’Europa i l’Àfrica occidental."
+   }
+  },
+  "japaneseAmberjack": {
+   "name": "Círvia japonesa",
+   "summary": "El buri o hamachi, un favorit de l’hivern al Japó i Corea per les seves corregudes potents.",
+   "identify": "Cos en forma de torpede, dors blau verdós, ventre platejat i una franja groga del morro a la cua.",
+   "where": "Esculls, caps i bancs de mar oberta escombrats pel corrent.",
+   "when": "Tardor i hivern per als peixos grossos i greixosos; els joves, a prop de la costa a l’estiu.",
+   "tactics": "Treballa un jig metàl·lic ràpid des del fons cap amunt. Aparta aviat el peix de l’escull.",
+   "eating": "Carn saborosa i greixosa, millor a l’hivern.",
+   "care": "Mata i dessagna de seguida els que t’hagis de menjar; allibera els altres ràpidament.",
+   "baits": [
+    "Sorell viu",
+    "Sardina",
+    "Calamar"
+   ],
+   "lures": [
+    "Jig metàl·lic",
+    "Pencil de bussejada",
+    "Popper"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "La seriola de cua groga té l’aleta pectoral clarament més curta que la pèlvica, i la cantonada de la mandíbula superior és arrodonida, no quadrada.",
+    "greaterAmberjack": "La círvia és més alta i té una banda fosca que li travessa l’ull."
+   }
+  },
+  "japaneseSpanishMackerel": {
+   "name": "Verat reial japonès",
+   "summary": "El sawara, un ràpid depredador costaner del Japó, Corea i el mar Groc.",
+   "identify": "Cos platejat, llarg i esvelt, amb diverses fileres de petites taques fosques i dents com navalles.",
+   "where": "Badies i costa oberta a prop de moles d’anxova.",
+   "when": "Primavera i tardor. Al matí, busca salts de peix farratge a la superfície.",
+   "tactics": "Llança un jig compacte més enllà dels peixos que mengen i recull ràpid just sota la superfície. Un terminal curt d’acer estalvia senyols.",
+   "eating": "Carn tendra i suau, millor a la brasa o lleugerament marcada.",
+   "care": "Compte amb les dents en desclavar. La carn es macula, així que refreda’l de seguida.",
+   "baits": [
+    "Sardina viva",
+    "Tira de peix"
+   ],
+   "lures": [
+    "Jig metàl·lic",
+    "Blade bait",
+    "Minnow ràpid"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "El verat reial ratllat té barres fines i ondulades en lloc de taques."
+   }
+  },
+  "oliveFlounder": {
+   "name": "Llenguado japonès",
+   "summary": "L’hirame, el preuat peix pla de les costes sorrenques de l’est d’Àsia.",
+   "identify": "Peix pla amb els ulls a l’esquerra, marró oliva amb taques clares i fosques, boca gran i dents visibles.",
+   "where": "Platges de sorra, desembocadures i canals fins a uns 100 m.",
+   "when": "De la tardor a la primavera. La primera llum en una platja de sorra és el millor.",
+   "tactics": "Rastreja les vores dels solcs amb llançaments lents arran de fons. Amb peix viu, espera després de la primera picada abans d’aixecar.",
+   "eating": "Un dels millors peixos per a sashimi.",
+   "care": "Allibera els llenguados petits; moltes regions fixen una mida mínima.",
+   "baits": [
+    "Sardina viva",
+    "Sorell viu",
+    "Cuc de sorra"
+   ],
+   "lures": [
+    "Senyol tipus minnow",
+    "Shad de vinil amb cap plomat",
+    "Jig metàl·lic"
+   ],
+   "lookAlikes": {}
+  },
+  "orangeSpottedGrouper": {
+   "name": "Mero de taques taronges",
+   "summary": "Un potent caçador a l’aguait d’estuaris i esculls càlids, des del golf Pèrsic fins a Taiwan.",
+   "identify": "Cos gruixut de color canyella cobert de petites taques marró ataronjades, amb cinc barres fosques inclinades i tènues i cua arrodonida.",
+   "where": "Canals de manglar, esculls rocosos, derelictes i murs de port.",
+   "when": "Tot l’any en aigües càlides, millor amb la marea en moviment.",
+   "tactics": "Fes servir un equip fort i allunya el peix del fons els primers segons, abans que arribi al cau.",
+   "eating": "Carn blanca i ferma, molt valorada.",
+   "care": "Les poblacions estan sota pressió. Allibera els reproductors, i treu l’aire o llasta els peixos pujats de la fondària.",
+   "baits": [
+    "Gamba viva",
+    "Mújol viu",
+    "Calamar"
+   ],
+   "lures": [
+    "Shad de vinil",
+    "Minnow de gran fondària",
+    "Jig lent"
+   ],
+   "lookAlikes": {}
+  },
+  "mangroveJack": {
+   "name": "Pargo de manglar",
+   "summary": "Famós per tenir la picada més violenta per la seva mida als canals tropicals.",
+   "identify": "Cos de bronze vermellós a vermell maó, ullals llargs i cua una mica recta. Els joves tenen barres clares.",
+   "where": "Troncs submergits, arrels de manglar i barres de roca als canals; els adults passen a esculls de mar oberta.",
+   "when": "Mesos càlids, millor a l’alba, al capvespre i amb la marea baixant.",
+   "tactics": "Llança arran de la fusta i tanca el fre. Els dos primers metres decideixen la lluita.",
+   "eating": "Molt bo de menjar. Als esculls, assegura’t que no sigui el pargo vermell indopacífic (Lutjanus bohar), un peix semblant amb alt risc de ciguatera.",
+   "care": "Creix a poc a poc: respecta la quota i allibera aviat els grossos d’escull.",
+   "baits": [
+    "Gamba viva",
+    "Mújol viu",
+    "Tira de peix"
+   ],
+   "lures": [
+    "Minnow de poca fondària",
+    "Gamba de vinil",
+    "Popper de superfície"
+   ],
+   "lookAlikes": {
+    "redSnapper": "El pargo vermell de l’Atlàntic occidental és més rosat i viu en esculls fondos, no als canals."
+   }
+  },
+  "narrowBarredMackerel": {
+   "name": "Verat reial ratllat",
+   "summary": "El gran velocista de les costes de l’Índic i el Pacífic occidental, anomenat kanad, tenggiri o Spanish mackerel.",
+   "identify": "Cos llarg, blau acer i platejat, amb moltes barres fines i ondulades i dents com ganivets.",
+   "where": "Vores d’escull, caps i línies de corrent, a prop de la superfície.",
+   "when": "Segueix el peix farratge al llarg de la costa; la temporada canvia d’un lloc a l’altre, sovint als mesos més frescos.",
+   "tactics": "Pesca al curricà ràpid pels talussos o deixa derivar un peix viu amb terminal d’acer. Deixa fer la primera correguda amb el fre fluix.",
+   "eating": "Rodanxes excel·lents. En algunes zones d’escull els grossos poden tenir ciguatera.",
+   "care": "Molt pescat a molts països. Queda’t només el que necessitis.",
+   "baits": [
+    "Verat viu",
+    "Agulla sencera",
+    "Calamar"
+   ],
+   "lures": [
+    "Minnow de curricà ràpid",
+    "Jig metàl·lic",
+    "Cullera"
+   ],
+   "lookAlikes": {
+    "wahoo": "El wahoo té el morro més llarg, barres més vives i una aleta dorsal llarga i baixa.",
+    "kingMackerel": "El verat rei viu a l’Atlàntic occidental i d’adult no té barres."
+   }
+  },
+  "cobia": {
+   "name": "Còbia",
+   "summary": "Un peix curiós i potent que segueix rajades, tortugues i boies i sovint s’acosta fins a la barca.",
+   "identify": "Cos llarg marró fosc amb una franja més clara, cap pla i una filera d’espines curtes i separades al dors.",
+   "where": "Boies, derelictes, molls i al voltant de grans rajades en aigües costaneres càlides.",
+   "when": "Primavera i estiu a la majoria de costes.",
+   "tactics": "Busca peixos a la superfície i llança per davant d’ells. Aparta trastos de la coberta abans de pujar-ne un, perquè lluiten fort dins la barca.",
+   "eating": "Carn blanca, ferma i suau.",
+   "care": "Fes servir un salabre gran o allibera’l al costat de la barca; una còbia encara amb forces és perillosa a coberta.",
+   "baits": [
+    "Anguila viva",
+    "Cranc viu",
+    "Calamar",
+    "Peixets"
+   ],
+   "lures": [
+    "Jig bucktail",
+    "Vinil gran"
+   ],
+   "lookAlikes": {}
+  },
+  "giantTrevally": {
+   "name": "Sorell gegant",
+   "summary": "El GT, el peix més fort de les vores d’escull tropicals i el somni de qui pesca amb popper.",
+   "identify": "Cos alt de platejat a gris fosc, cap abrupte, ull gran i escates dures abans de la cua.",
+   "where": "Passos d’escull, boques de canal, fons soms i llacunes amb corrent fort.",
+   "when": "Mesos càlids, amb la marea corrent a l’alba i al capvespre.",
+   "tactics": "Llança travessant el corrent a la vora d’un escull i treballa el senyol amb energia. Lluita amb el fre tancat i allunya’t del corall.",
+   "eating": "Comestible, però els grossos poden tenir ciguatera.",
+   "care": "Gairebé sempre s’allibera. Fes servir hams simples sense mort i sosté bé el cos.",
+   "baits": [
+    "Peix viu",
+    "Cap de peix fresc"
+   ],
+   "lures": [
+    "Popper gran",
+    "Stickbait",
+    "Jig metàl·lic",
+    "Mosca imitació de peix farratge"
+   ],
+   "lookAlikes": {
+    "crevalleJack": "El sorell cavall té una taca fosca a l’aleta pectoral i viu a l’Atlàntic."
+   }
+  },
+  "talangQueenfish": {
+   "name": "Peix reina",
+   "summary": "Un peix tropical platejat i saltador que ataca senyols de superfície en badies somes.",
+   "identify": "Cos pla, llarg i platejat, amb de cinc a vuit taques fosques a la part alta del flanc i boca gran.",
+   "where": "Badies, boques d’estuari, embarcadors i platges.",
+   "when": "Mesos càlids, millor les primeres hores de la marea que puja.",
+   "tactics": "Llança a les caceres de superfície i recull ràpid amb pauses. Mantén la línia tibant quan salti.",
+   "eating": "Acceptable si es dessagna i és fresc.",
+   "care": "Les espines de les aletes poden punxar. Manipula’l amb compte.",
+   "baits": [
+    "Sardina viva",
+    "Tira de peix"
+   ],
+   "lures": [
+    "Popper",
+    "Jig pla metàl·lic",
+    "Pencil de superfície"
+   ],
+   "lookAlikes": {}
+  },
+  "sailfish": {
+   "name": "Peix vela",
+   "summary": "Un dels peixos més ràpids del mar i un clàssic de la pesca d’altura amb equip lleuger.",
+   "identify": "Enorme aleta dorsal blava com una vela, un bec llarg i un cos esvelt blau fosc amb barres clares.",
+   "where": "Aigües càlides obertes, vores de corrent i talussos, sovint a prop de la costa als tròpics.",
+   "when": "Quan els corrents càlids empenyen el peix farratge a la vora de la plataforma; la temporada depèn de la costa.",
+   "tactics": "Pesca al curricà o fes volar estels amb peix viu i hams circulars. Deixa que el peix giri abans de tibar.",
+   "eating": "Es menja poc i gairebé sempre s’allibera.",
+   "care": "Deixa el peix a l’aigua per a la foto i reanima’l al costat de la barca en marxa.",
+   "baits": [
+    "Sorell petit viu",
+    "Ballyhoo muntat",
+    "Sardina viva"
+   ],
+   "lures": [
+    "Faldilla al curricà",
+    "Teaser amb mosca"
+   ],
+   "lookAlikes": {}
+  },
+  "wahoo": {
+   "name": "Wahoo",
+   "summary": "Un velocista ratllat i solitari de mar oberta, conegut per les primeres corregudes fulminants.",
+   "identify": "Cos molt llarg blau i platejat amb barres verticals vives, morro en forma de bec i dents juntes.",
+   "where": "Talussos, muntanyes submarines i objectes flotants en aigües blaves.",
+   "when": "Corrents càlids; a moltes illes els millors arriben als mesos més frescos.",
+   "tactics": "Pesca al curricà ràpid per la vora amb terminal d’acer. No alentis la barca després de la primera picada, perquè sovint en segueixen d’altres.",
+   "eating": "Carn blanca i ferma excel·lent.",
+   "care": "Les dents tallen fins a l’os. Mantén-lo lluny de peus i mans.",
+   "baits": [
+    "Ballyhoo muntat",
+    "Sorell petit viu"
+   ],
+   "lures": [
+    "Senyol jet d’alta velocitat",
+    "Minnow de gran fondària",
+    "Jig metàl·lic"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "El verat reial ratllat té el morro més curt i barres més fines i apagades."
+   }
+  },
+  "skipjackTuna": {
+   "name": "Bonítol ratllat",
+   "summary": "Una tonyina petita i incansable que menja en grans moles sota els ocells.",
+   "identify": "Dors blau fosc, ventre platejat amb de quatre a sis franges fosques longitudinals i sense escates a gairebé tot el cos.",
+   "where": "Mar oberta i bancs allunyats, de vegades a prop de costes fondes.",
+   "when": "Mesos càlids en mars temperats, tot l’any als tròpics.",
+   "tactics": "Busca els ocells, atura’t abans d’arribar a la mola i llança senyols metàl·lics petits a través de la vora.",
+   "eating": "Carn fosca i de gust fort, marcada, assecada o en conserva.",
+   "care": "Dessagna’l i posa’l en gel de seguida: la tonyina calenta pot causar intoxicació.",
+   "baits": [
+    "Anxova viva",
+    "Tira de peix"
+   ],
+   "lures": [
+    "Jig metàl·lic petit",
+    "Ploma",
+    "Cullera de curricà"
+   ],
+   "lookAlikes": {
+    "yellowfinTuna": "La tonyina d’aleta groga té les aletes grogues i no té franges al ventre.",
+    "atlanticBonito": "El bonítol té franges inclinades al dors, no al ventre."
+   }
+  },
+  "greaterAmberjack": {
+   "name": "Círvia",
+   "summary": "El pes pesant de derelictes i esculls en mars càlids, respectat per la seva primera capbussada.",
+   "identify": "Cos de bronze a blau platejat amb una franja ambre i una banda fosca que travessa l’ull fins al dors.",
+   "where": "Derelictes, muntanyes submarines i esculls abruptes, sobretot entre 20 i 100 m.",
+   "when": "Del final de la primavera a la tardor a la Mediterrània, més temps als tròpics.",
+   "tactics": "Baixa un peix viu o un jig fins a dalt del derelicte i atura la primera correguda amb un equip fort.",
+   "eating": "Carn ferma molt bona. En algunes zones tropicals els grossos poden tenir ciguatera.",
+   "care": "Les mides mínimes són habituals. Allibera els de fondària amb un pes de descens.",
+   "baits": [
+    "Calamar viu",
+    "Verat viu",
+    "Agulla viva"
+   ],
+   "lures": [
+    "Jig metàl·lic",
+    "Stickbait gran",
+    "Minnow al curricà"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "La seriola de cua groga és més esvelta, amb una franja groga clara i la cua groga."
+   }
+  },
+  "bonefish": {
+   "name": "Macabí",
+   "summary": "El fantasma gris dels fons soms tropicals, famós per la primera correguda amb mosca.",
+   "identify": "Cos esvelt platejat com un mirall, morro punxegut sobre una boca petita i cua molt forcada.",
+   "where": "Fons soms de sorra i herba al costat de canals.",
+   "when": "Tot l’any als tròpics. La marea pujant sobre fons soms càlids és el millor.",
+   "tactics": "Camina per l’aigua en silenci, localitza cues o ombres, llança per davant i deixa que l’esca s’enfonsi abans d’una estirada curta.",
+   "eating": "Ple d’espines i rarament es menja.",
+   "care": "Allibera’l de seguida amb les mans molles, lluny dels taurons. Moltes zones són només de captura i alliberament.",
+   "baits": [
+    "Gamba viva",
+    "Cranc petit"
+   ],
+   "lures": [
+    "Mosca petita per a macabí",
+    "Jig lleuger tipus skimmer"
+   ],
+   "lookAlikes": {}
+  },
+  "permit": {
+   "name": "Palometa del Carib",
+   "summary": "El trofeu més difícil dels fons soms del Carib: ulls grans, sentits aguts i molta força.",
+   "identify": "Cos alt, pla i platejat, cap rom, cua negra en forma de falç i sovint una taca taronja al ventre.",
+   "where": "Fons soms, vores de canal i derelictes.",
+   "when": "De la primavera a la tardor, amb la marea en moviment sobre fons soms càlids.",
+   "tactics": "Llança un cranc davant d’un peix que menja, deixa que s’enfonsi i espera. Mou-lo només una mica.",
+   "eating": "Bona carn, però la majoria s’alliberen.",
+   "care": "Manipula’l poc i allibera’l amb forces. Hi ha límits a Florida i Belize.",
+   "baits": [
+    "Cranc viu",
+    "Gambes"
+   ],
+   "lures": [
+    "Mosca de cranc",
+    "Jig bucktail petit"
+   ],
+   "lookAlikes": {}
+  },
+  "greatBarracuda": {
+   "name": "Barracuda gran",
+   "summary": "Un caçador llarg i dentut que es queda immòbil sobre els esculls i ataca tot el que llampega.",
+   "identify": "Cos llarg i platejat, cap punxegut amb la mandíbula inferior sortint, ullals grans i taques fosques a la part baixa del flanc.",
+   "where": "Esculls, fons soms, derelictes i ports de mars càlids.",
+   "when": "Tot l’any als tròpics.",
+   "tactics": "Recull el senyol tan de pressa com puguis i no deixis que s’aturi. Fes servir un terminal d’acer.",
+   "eating": "Els grossos sovint tenen ciguatera: no te’ls mengis.",
+   "care": "Fes servir alicates llargues. Allibera els grossos dins l’aigua.",
+   "baits": [
+    "Peix agulla viu",
+    "Tira de peix"
+   ],
+   "lures": [
+    "Senyol de tub",
+    "Cullera metàl·lica ràpida",
+    "Plug de superfície"
+   ],
+   "lookAlikes": {}
+  },
+  "roosterfish": {
+   "name": "Peix gall americà",
+   "summary": "L’estrella amb cresta de les platges del Pacífic, des de la Baixa Califòrnia fins a l’Equador.",
+   "identify": "Cos platejat amb dues franges fosques corbades i set espines llargues en forma de pinta al dors.",
+   "where": "Platges amb onatge, badies sorrenques i puntes rocoses a prop de la costa.",
+   "when": "Del final de la primavera a la tardor a Mèxic, tot l’any més al sud.",
+   "tactics": "Pesca al curricà a poc a poc amb un peix viu just fora de la rompent, o llança lluny des de la platja. Espera que el peix s’hagi girat amb l’esca.",
+   "eating": "Carn dolenta i gairebé sempre s’allibera.",
+   "care": "Allibera’l ràpid; el peix lluita fins a esgotar-se.",
+   "baits": [
+    "Mújol viu",
+    "Sardina viva"
+   ],
+   "lures": [
+    "Popper",
+    "Stickbait",
+    "Mosca imitació de peix farratge"
+   ],
+   "lookAlikes": {}
+  },
+  "coralTrout": {
+   "name": "Mero de corall",
+   "summary": "El peix d’escull més conegut de la Gran Barrera de Corall, tant a l’ham com al plat.",
+   "identify": "Cos de vermell a marró cobert de molts punts blaus minúsculs, cua recta i ullals forts.",
+   "where": "Esculls de corall i talussos, sobretot entre 5 i 40 m.",
+   "when": "Tot l’any; les vedes protegeixen la fresa en parts de Queensland.",
+   "tactics": "Deriva per la vora de l’escull i aixeca el peix del corall de seguida.",
+   "eating": "Carn blanca magnífica, però els grossos poden tenir ciguatera, una toxina que la cocció no elimina. Segueix els consells locals sobre mida i zona.",
+   "care": "S’apliquen normes estrictes de mida, quota i temporada. Allibera amb compte els que no fan la mida.",
+   "baits": [
+    "Sardina",
+    "Calamar",
+    "Peix viu"
+   ],
+   "lures": [
+    "Shad de vinil",
+    "Jig metàl·lic lent",
+    "Popper de superfície"
+   ],
+   "lookAlikes": {}
+  },
+  "mulloway": {
+   "name": "Reig japonès",
+   "summary": "Mulloway a Austràlia, kob a Sud-àfrica: el gran peix nocturn de l’onatge i les desembocadures.",
+   "identify": "Cos platejat bronzat amb una línia de taques nacrades al flanc i cua arrodonida.",
+   "where": "Desembocadures, revolts fondos, solcs de la platja i molls.",
+   "when": "De nit, al voltant del canvi de marea. Els mesos càlids després de la pluja són bons.",
+   "tactics": "Pesca amb una esca grossa en un solc fondo durant el canvi de marea i deixa línia a la primera correguda.",
+   "eating": "Bona carn blanca en els exemplars mitjans.",
+   "care": "Les poblacions són escasses a tots dos països. Allibera els grans reproductors i respecta els límits locals.",
+   "baits": [
+    "Mújol viu",
+    "Calamar",
+    "Filet de peix"
+   ],
+   "lures": [
+    "Vinil gran",
+    "Minnow amb pala",
+    "Senyol vibrant"
+   ],
+   "lookAlikes": {
+    "meagre": "El reig és molt semblant, però viu a la Mediterrània i l’Atlàntic oriental."
+   }
+  },
+  "australianSalmon": {
+   "name": "Salmó australià",
+   "summary": "Kahawai a Nova Zelanda: un lluitador de l’onatge que es mou en grans moles.",
+   "identify": "Cos esvelt, dors verd grisós amb taques fosques, ventre platejat i cua forcada de vora fosca. No és un salmó de veritat.",
+   "where": "Platges amb onatge, caps rocosos i desembocadures.",
+   "when": "Tardor i hivern a les platges australianes, estiu a les desembocadures de Nova Zelanda.",
+   "tactics": "Llança senyols metàl·lics més enllà de la mola i recull a ritme constant. Mantén la tensió quan salti.",
+   "eating": "Carn de gust fort, bona fumada. Dessagna’l de seguida.",
+   "care": "Aixafa les llengüetes dels hams per alliberar-los fàcilment quan les moles són denses.",
+   "baits": [
+    "Sardina",
+    "Pipi",
+    "Calamar"
+   ],
+   "lures": [
+    "Jig pla metàl·lic",
+    "Popper",
+    "Vinil"
+   ],
+   "lookAlikes": {}
+  },
+  "silverTrevally": {
+   "name": "Sorell platejat",
+   "summary": "Un peix de mola petit i fort de les badies del sud d’Austràlia i de Nova Zelanda.",
+   "identify": "Cos blau platejat amb to i aletes grocs, boca petita i tova i escates dures a prop de la cua.",
+   "where": "Badies, molls, esculls i caps sobre sorra.",
+   "when": "Tot l’any, i a prop de la costa millor als mesos càlids.",
+   "tactics": "Fes servir línia fina i esquer constant. Treballa el peix amb suavitat, perquè els llavis s’esquincen.",
+   "eating": "Bo si es dessagna i es menja fresc.",
+   "care": "Torna els petits a l’aigua. Molts estats fixen mides mínimes.",
+   "baits": [
+    "Gamba",
+    "Tros de sardina",
+    "Calamar"
+   ],
+   "lures": [
+    "Petit vinil",
+    "Micro jig"
+   ],
+   "lookAlikes": {}
+  },
+  "blackBream": {
+   "name": "Sard negre australià",
+   "summary": "Un peix d’estuari astut del sud d’Austràlia i favorit de la pesca lleugera amb senyol.",
+   "identify": "Cos alt de bronze daurat a fosc, amb aletes fosques i boca petita.",
+   "where": "Troncs submergits, pilars de pont, murs de roca i fons soms en estuaris i llacunes costaneres.",
+   "when": "La primavera abans de la fresa i els mesos càlids. Matins clars i tranquils.",
+   "tactics": "Llança arran dels refugis amb línia fina i pauses llargues.",
+   "eating": "Carn blanca i dolça.",
+   "care": "Creix a poc a poc i viu fins a 30 anys. Allibera els grossos.",
+   "baits": [
+    "Gamba",
+    "Cranc",
+    "Cuc de sorra"
+   ],
+   "lures": [
+    "Minnow dur petit",
+    "Grub tou",
+    "Blade"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "L’orada d’aleta groga té les aletes inferiors grogues i viu a la costa est."
+   }
+  },
+  "grassCarp": {
+   "name": "Carpa herbívora",
+   "summary": "Una gran carpa que menja plantes, originària de l’Amur i el Iang-Tsé, introduïda en llacs de tot el món.",
+   "identify": "Cos llarg i rodó de color oliva, escates grans de vora fosca, cap ample i sense barbellons.",
+   "where": "Basses amb vegetació, canals i rius lents.",
+   "when": "Mesos càlids, quan creixen les plantes. Dies assolellats i calmats, a prop de la superfície.",
+   "tactics": "Fes l’esquer sense soroll amb pa flotant o blat de moro i llança al costat. Espera una lluita salvatge al salabre.",
+   "eating": "Molt consumida a Àsia. Moltes espines petites.",
+   "care": "En molts llacs occidentals és obligatori alliberar-la, i en alguns llocs està protegida perquè controla la vegetació.",
+   "baits": [
+    "Blat de moro",
+    "Pa",
+    "Herba o canya fresca",
+    "Boilies"
+   ],
+   "lures": [
+    "Mosca de pa"
+   ],
+   "lookAlikes": {
+    "commonCarp": "La carpa té quatre barbellons i una aleta dorsal llarga."
+   }
+  },
+  "stripedSnakehead": {
+   "name": "Cap de serp estriat",
+   "summary": "L’haruan, el peix de superfície per excel·lència dels arrossars i basses d’Àsia.",
+   "identify": "Cos llarg, rodó i fosc, amb ventre clar, bandes inclinades i un cap semblant al d’una serp.",
+   "where": "Basses amb vegetació, arrossars, canals i aiguamolls.",
+   "when": "Mesos càlids i plujosos. Al matí i a última hora de la tarda.",
+   "tactics": "Fes saltar una granota artificial sobre la vegetació i compta fins a dos abans de clavar.",
+   "eating": "Peix de consum popular, usat en sopes per a la convalescència.",
+   "care": "No pesquis els pares que guarden alevins vermells. No traslladis mai peixos vius a altres aigües.",
+   "baits": [
+    "Granota viva",
+    "Cuc",
+    "Peixets"
+   ],
+   "lures": [
+    "Granota artificial",
+    "Spinnerbait",
+    "Granota saltadora de superfície"
+   ],
+   "lookAlikes": {
+    "northernSnakehead": "El cap de serp del nord té grans taques fosques com les d’una pitó."
+   }
+  },
+  "northernSnakehead": {
+   "name": "Cap de serp del nord",
+   "summary": "Un depredador resistent al fred de la Xina, Rússia i Corea, ara també present a l’est d’Amèrica del Nord.",
+   "identify": "Cos llarg marró amb taques fosques com de pitó, cap pla i aletes llargues al dors i al ventre.",
+   "where": "Vegetació soma, braços morts i rius lents.",
+   "when": "Del final de la primavera a l’inici de la tardor. Dies calorosos i sense vent, a prop de refugis.",
+   "tactics": "Llança damunt les catifes de vegetació i fes servir una línia forta per treure’n el peix.",
+   "eating": "Carn blanca i ferma, molt bona.",
+   "care": "És invasor als Estats Units, on les normes sovint demanen sacrificar-lo. Informa’t abans d’alliberar-lo.",
+   "baits": [
+    "Peix viu",
+    "Granota",
+    "Cuc"
+   ],
+   "lures": [
+    "Granota buida",
+    "Chatterbait",
+    "Shad de vinil"
+   ],
+   "lookAlikes": {
+    "stripedSnakehead": "El cap de serp estriat té bandes inclinades, no taques rodones."
+   }
+  },
+  "giantSnakehead": {
+   "name": "Cap de serp gegant",
+   "summary": "El toman, el peix d’aigua dolça més agressiu del sud-est asiàtic.",
+   "identify": "Cos gruixut blau negrós amb ventre blanc i una franja fosca discontínua. Els joves són taronges amb dues franges negres.",
+   "where": "Embassaments, grans rius i bosc inundat.",
+   "when": "Tot l’any. A primera hora, quan els peixos pugen a respirar.",
+   "tactics": "Vigila els peixos que respiren a la superfície i llança de seguida més enllà del cercle.",
+   "eating": "Es menja en molts països.",
+   "care": "Deixa en pau els pares amb boles d’alevins. Compte amb les dents fortes.",
+   "baits": [
+    "Peix viu",
+    "Granota"
+   ],
+   "lures": [
+    "Plug de superfície",
+    "Crankbait fondo",
+    "Cullereta gran"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenMahseer": {
+   "name": "Mahseer daurat",
+   "summary": "El tigre dels rius de l’Himàlaia i el peix esportiu més famós de l’Índia i el Nepal.",
+   "identify": "Cos daurat amb escates molt grans, llavis gruixuts, dos parells de barbellons i aletes taronges.",
+   "where": "Rius ràpids i clars amb roques i gorgs fondos als contraforts de l’Himàlaia.",
+   "when": "Abans i després del monsó, aproximadament de març a maig i de setembre a novembre.",
+   "tactics": "Llança travessant el corrent aigües amunt d’un gorg i deixa derivar el senyol. La primera correguda riu avall és llarga.",
+   "eating": "No te’l quedis: l’espècie està en perill.",
+   "care": "En perill d’extinció. Només captura i alliberament, amb hams simples sense mort i amb permís on calgui.",
+   "baits": [
+    "Bola de pasta",
+    "Petits peixos vius"
+   ],
+   "lures": [
+    "Cullera",
+    "Cullereta giratòria",
+    "Minnow de fondària",
+    "Mosca streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "rohu": {
+   "name": "Rohu",
+   "summary": "Una de les principals carpes de riu del sud d’Àsia, molt estimada per pescadors i cuiners a l’Índia i Bangla Desh.",
+   "identify": "Cos gris platejat amb el centre de les escates vermellós, boca petita amb llavis amb serrell i aletes vermelloses.",
+   "where": "Rius, basses grans i embassaments, menjant a mitja aigua i al fons.",
+   "when": "Mesos càlids. Primera hora del matí i capvespre.",
+   "tactics": "Fes l’esquer amb pasta aromàtica en un punt i pesca amb un suro lleuger o a fons. Les picades són suaus.",
+   "eating": "Un dels peixos més consumits del sud d’Àsia.",
+   "care": "En molts estats hi ha veda durant la fresa del monsó.",
+   "baits": [
+    "Bola de pasta",
+    "Pa",
+    "Cuc"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "catla": "La catla té el cap molt més gran i la boca cap amunt."
+   }
+  },
+  "catla": {
+   "name": "Catla",
+   "summary": "Una carpa pesada i capgrossa dels rius i estanys del sud d’Àsia.",
+   "identify": "Cap molt gran, boca ampla cap amunt sense barbellons i cos alt gris platejat.",
+   "where": "Embassaments, estanys i rius lents, menjant a prop de la superfície.",
+   "when": "Mesos càlids, millor els matins calmats.",
+   "tactics": "Pesca amb suro i esca tova a mitja aigua damunt d’un núvol d’esquer fi.",
+   "eating": "Peix de consum popular.",
+   "care": "Respecta les vedes; sosté bé el cos pesant quan l’alliberis.",
+   "baits": [
+    "Bola de pasta aromatitzada",
+    "Pa",
+    "Segó d’arròs"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "rohu": "El rohu té el cap petit i la boca inferior amb llavis amb serrell."
+   }
+  },
+  "mandarinFish": {
+   "name": "Perca mandarí",
+   "summary": "Un caçador a l’aguait amb la pell jaspiada i un dels peixos més celebrats de la Xina.",
+   "identify": "Cos marró groguenc amb taques fosques irregulars, dors alt i boca gran.",
+   "where": "Roques, fusta submergida i vores de vegetació en llacs i rius.",
+   "when": "De la primavera a la tardor. De nit i en dies ennuvolats.",
+   "tactics": "Fes fer saltets lents a un petit senyol tou entre les roques del fons.",
+   "eating": "Molt apreciada, normalment al vapor.",
+   "care": "Les espines són lleument verinoses. Hi ha vedes al Iang-Tsé i en altres llocs.",
+   "baits": [
+    "Peix viu",
+    "Gambes"
+   ],
+   "lures": [
+    "Vinil sobre cap plomat",
+    "Cullereta petita"
+   ],
+   "lookAlikes": {}
+  },
+  "taimen": {
+   "name": "Taimen",
+   "summary": "El salmònid més gran del món, un llop dels rius de Sibèria i Mongòlia.",
+   "identify": "Cos llarg i esvelt, cap pla, color de verd grisós a vermellós, petites taques fosques i cua vermella.",
+   "where": "Gorgs fondos i corrents ràpids de rius freds i nets.",
+   "when": "Juny i de setembre a octubre. Al capvespre i de nit.",
+   "tactics": "Fes derivar una gran imitació de ratolí per la cua d’un gorg amb l’última llum.",
+   "eating": "No te’l quedis: l’espècie està amenaçada.",
+   "care": "Amenaçat. Allibera tots els peixos i fes servir hams simples sense mort. A Mongòlia cal llicència.",
+   "baits": [],
+   "lures": [
+    "Ratolí artificial gran",
+    "Cullera gran",
+    "Plug articulat",
+    "Mosca streamer"
+   ],
+   "lookAlikes": {
+    "lenok": "El lenok és molt més petit, amb boca petita i taques fosques."
+   }
+  },
+  "amurPike": {
+   "name": "Luci de l’Amur",
+   "summary": "El luci tacat de la conca de l’Amur.",
+   "identify": "Cos de platejat a verd clar cobert de taques rodones fosques, amb musell com d’ànec.",
+   "where": "Badies amb vegetació, braços laterals i trams lents del sistema de l’Amur.",
+   "when": "La primavera després de la fresa i la tardor.",
+   "tactics": "Llança per les vores de la vegetació amb un terminal d’acer i varia la velocitat.",
+   "eating": "Bona carn blanca amb espines forcades.",
+   "care": "Vedat a la primavera a Rússia. Fes servir alicates llargues.",
+   "baits": [
+    "Peix viu",
+    "Peix mort"
+   ],
+   "lures": [
+    "Cullera",
+    "Cullereta giratòria",
+    "Jerkbaits",
+    "Shad de vinil"
+   ],
+   "lookAlikes": {
+    "northernPike": "El luci té taques clares sobre un cos verd; el luci de l’Amur, taques fosques sobre un cos clar."
+   }
+  },
+  "lenok": {
+   "name": "Lenok",
+   "summary": "Un peix semblant a la truita dels rius freds des de Sibèria fins a Corea.",
+   "identify": "Cos de marró daurat a fosc amb moltes taques fosques, clapes vermelloses a l’època de fresa i boca petita.",
+   "where": "Rius freds i pedregosos i llacs de muntanya.",
+   "when": "Inici de l’estiu i tardor.",
+   "tactics": "Pesca els caps i les cues dels gorgs amb culleretes petites o una mosca a la deriva.",
+   "eating": "Bo, però millor alliberar-lo on és escàs.",
+   "care": "Protegit a Corea del Sud i en parts de la Xina.",
+   "baits": [
+    "Cuc",
+    "Saltamartí"
+   ],
+   "lures": [
+    "Cullereta petita",
+    "Ratolí artificial",
+    "Mosca seca",
+    "Nimfa"
+   ],
+   "lookAlikes": {
+    "taimen": "El taimen té el cap pla i ample i una boca molt més gran."
+   }
+  },
+  "ayu": {
+   "name": "Ayu",
+   "summary": "El peix dolç dels rius japonesos, famós per pescar-se amb un reclam viu de la mateixa espècie.",
+   "identify": "Cos esvelt platejat olivaci amb una taca groga darrere les brànquies i una petita aleta adiposa.",
+   "where": "Rius clars i pedregosos amb algues a les roques.",
+   "when": "De juny a setembre al Japó.",
+   "tactics": "Un ayu resident ataca el reclam que entra al seu territori i queda enganxat als hams que aquest arrossega.",
+   "eating": "Una delícia d’estiu, a la sal i a la brasa.",
+   "care": "Al Japó cal un permís de riu. Les temporades són estrictes.",
+   "baits": [
+    "Ayu viu de reclam"
+   ],
+   "lures": [
+    "Plug amb forma d’ayu",
+    "Mosca humida petita"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSpottedChar": {
+   "name": "Truita de taques blanques",
+   "summary": "L’iwana, el salvelí de les capçaleres de muntanya del Japó i l’Extrem Orient rus.",
+   "identify": "Cos fosc amb taques rodones clares, aletes inferiors amb la vora blanca i sense taques negres.",
+   "where": "Torrents freds de capçalera, gorgs i llacs de muntanya; alguns baixen al mar.",
+   "when": "De la primavera al setembre.",
+   "tactics": "Acosta’t des d’aigües avall i deixa caure l’esca als petits racons darrere les roques.",
+   "eating": "Bona a la brasa amb sal.",
+   "care": "Les poblacions locals són petites. Allibera’n la majoria i respecta les vedes.",
+   "baits": [
+    "Cuc",
+    "Ous de salmó",
+    "Larva d’insecte"
+   ],
+   "lures": [
+    "Cullereta petita",
+    "Minnow enfonsador",
+    "Mosca seca"
+   ],
+   "lookAlikes": {
+    "arcticChar": "La truita àrtica té taques més petites, sovint rosades, i viu més al nord."
+   }
+  },
+  "masuSalmon": {
+   "name": "Salmó masu",
+   "summary": "Yamame al torrent i sakuramasu quan ve del mar: el salmó cirerer del Japó.",
+   "identify": "Els de riu són platejats amb barres ovalades fosques; els de mar, platejat brillant amb poques taques.",
+   "where": "Rius frescos i costes del Japó, Corea i l’est de Rússia.",
+   "when": "Pujada de primavera des del mar quan floreixen els cirerers; els de torrent, fins al setembre.",
+   "tactics": "Passa a poc a poc una cullera pels corrents fondos per als de mar. Fes servir minnows petits riu amunt per al yamame.",
+   "eating": "Carn rosada molt fina.",
+   "care": "Al Japó hi ha vedes i permisos de riu.",
+   "baits": [
+    "Ous de salmó",
+    "Cuc"
+   ],
+   "lures": [
+    "Cullera",
+    "Minnow enfonsador",
+    "Mosca humida"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "El salmó platejat té taques a la part superior de la cua i les genives blanques."
+   }
+  },
+  "gibelCarp": {
+   "name": "Carpí platejat",
+   "summary": "El parent platejat i resistent del peix vermell, comú des de Sibèria fins al Danubi i els Balcans.",
+   "identify": "Cos alt gris platejat amb escates grans, sense barbellons i aleta dorsal recta o una mica enfonsada.",
+   "where": "Basses, rius lents, canals i llacunes salobres.",
+   "when": "De la primavera a la tardor. Menja d’hora i tard.",
+   "tactics": "Pesca amb un suro lleuger arran de la vegetació i posa esquer poc i sovint.",
+   "eating": "Es menja a l’Europa de l’Est i a Àsia, però té moltes espines.",
+   "care": "No el traslladis d’unes aigües a unes altres: desplaça altres peixos.",
+   "baits": [
+    "Cuc",
+    "Larva",
+    "Blat de moro",
+    "Pasta"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "crucianCarp": "El carpí és daurat i té l’aleta dorsal arrodonida.",
+    "commonCarp": "La carpa té barbellons."
+   }
+  },
+  "amurCatfish": {
+   "name": "Silur de l’Amur",
+   "summary": "El namazu, el silur nocturn dels rius i canals d’arrossar de l’est d’Àsia.",
+   "identify": "Cos fosc sense escates, cap ample i pla, quatre barbellons en els adults i una aleta anal molt llarga.",
+   "where": "Rius lents, canals, basses i rescloses.",
+   "when": "Del final de la primavera a la tardor. De nit després de la pluja.",
+   "tactics": "Recull a poc a poc un senyol de superfície sorollós arran de la riba quan és fosc i espera a notar el pes.",
+   "eating": "Es menja en molts llocs, sovint fregit.",
+   "care": "Fes servir una pinça de subjecció i torna els grossos a l’aigua.",
+   "baits": [
+    "Cuc",
+    "Granota",
+    "Tira de peix"
+   ],
+   "lures": [
+    "Plug de superfície sorollós",
+    "Jitterbug",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "El silur té sis barbellons i es fa molt més gros."
+   }
+  },
+  "crevalleJack": {
+   "name": "Sorell cavall",
+   "summary": "Un autèntic brau que arrasa el peix farratge contra platges i murs a les dues bandes de l’Atlàntic.",
+   "identify": "Cos alt platejat groguenc, cap abrupte, una taca fosca a l’opercle i una altra a l’aleta pectoral.",
+   "where": "Platges, bocanes, ports i desembocadures.",
+   "when": "Mesos càlids, tot l’any als tròpics. Busca peix farratge saltant.",
+   "tactics": "Llança al mig de la cacera i recull ràpid. Prepara’t per a una lluita llarga i tossuda.",
+   "eating": "Carn fosca i forta; dessagna’l de seguida.",
+   "care": "Gairebé sempre s’allibera. Agafa’l per la base de la cua i aguanta-li el ventre.",
+   "baits": [
+    "Mújol viu",
+    "Gambes",
+    "Peix a trossos"
+   ],
+   "lures": [
+    "Popper",
+    "Cullera metàl·lica",
+    "Shad de vinil"
+   ],
+   "lookAlikes": {
+    "giantTrevally": "El sorell gegant viu als oceans Índic i Pacífic i no té cap taca a l’aleta pectoral."
+   }
+  },
+  "leerfish": {
+   "name": "Palomida",
+   "summary": "Garrick a Sud-àfrica, palomida a la Mediterrània: un caçador de superfície estilitzat de desembocadures i platges.",
+   "identify": "Cos llarg, pla i platejat, amb la línia lateral fosca i ondulada i sense escates visibles.",
+   "where": "Desembocadures, platges, ports i llacunes.",
+   "when": "Tardor i hivern a KwaZulu-Natal; del final de la primavera a la tardor a la Mediterrània.",
+   "tactics": "Fes nedar un mújol viu just darrere les rompents. Dona temps al peix perquè giri l’esca.",
+   "eating": "Carn acceptable, però val més viu.",
+   "care": "Allibera els grossos; a Sud-àfrica les quotes són estrictes.",
+   "baits": [
+    "Mújol viu",
+    "Tallahams jove viu"
+   ],
+   "lures": [
+    "Pencil de superfície",
+    "Popper",
+    "Shad gran de vinil"
+   ],
+   "lookAlikes": {}
+  },
+  "galjoen": {
+   "name": "Galjoen",
+   "summary": "El peix nacional de Sud-àfrica, que viu a l’escuma sobre les roques batudes per les onades.",
+   "identify": "Cos alt, ovalat i fosc que canvia de platejat a negre, amb llavis gruixuts i aletes fortes.",
+   "where": "Onatge sobre roques i canals d’algues a la costa del Cap i de Namíbia.",
+   "when": "Només en temporada oberta, als mesos més frescos. L’aigua brava i escumosa és el millor.",
+   "tactics": "Pesca amb un ham petit i fort a l’escuma arran de les roques.",
+   "eating": "Carn saborosa amb vetes fosques, tradicionalment a la brasa.",
+   "care": "Hi ha veda i una quota petita, i se’n prohibeix la venda.",
+   "baits": [
+    "Red bait",
+    "Musclo",
+    "Musclo blanc",
+    "Cuc de sorra"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "whitemouthCroaker": {
+   "name": "Corbina rossa",
+   "summary": "La corvina rubia, la captura de cada dia a les platges des del Carib fins al Riu de la Plata.",
+   "identify": "Cos platejat amb un to daurat, línies fosques inclinades al dors i barbellons minúsculs sota la barbeta.",
+   "where": "Onatge, estuaris i badies fangoses.",
+   "when": "Primavera i estiu a l’Argentina i l’Uruguai, tot l’any més al nord.",
+   "tactics": "Llança un muntatge de fons més enllà de la primera barra de sorra i no deixis la canya: les picades són clares i ràpides.",
+   "eating": "Bona carn blanca.",
+   "care": "Torna els petits a l’aigua. Quan la treus fa un roncament.",
+   "baits": [
+    "Gambes",
+    "Calamar",
+    "Tira de peix",
+    "Cuc"
+   ],
+   "lures": [
+    "Petit vinil"
+   ],
+   "lookAlikes": {}
+  },
+  "fineFlounder": {
+   "name": "Llenguado del Perú",
+   "summary": "El lenguado, el peix de platja més buscat del Perú i el nord de Xile.",
+   "identify": "Peix pla amb els ulls a l’esquerra, marró amb taques clares i fosques i una boca ampla amb dents.",
+   "where": "Platges de sorra, desembocadures i canals entre roques.",
+   "when": "Del final de la primavera a la tardor, amb la mar calmada i l’aigua neta.",
+   "tactics": "Recorre la platja i escombra cada solc amb una recollida lenta a prop del fons.",
+   "eating": "El peix clàssic per al ceviche.",
+   "care": "Respecta la mida mínima; allibera els llenguados petits.",
+   "baits": [
+    "Pejerrey viu",
+    "Talp de mar"
+   ],
+   "lures": [
+    "Shad de vinil",
+    "Senyol tipus minnow",
+    "Cullera metàl·lica"
+   ],
+   "lookAlikes": {}
+  },
+  "corvinaDrum": {
+   "name": "Corbina de Xile",
+   "summary": "La corvina de Xile i el Perú, un peix de platja fort que es pesca de nit i en aigües escumoses.",
+   "identify": "Cos platejat amb el dors gris blavós, perfil una mica arquejat i cua recta.",
+   "where": "Platges amb onatge, puntes rocoses i desembocadures.",
+   "when": "Primavera i estiu. Capvespre i nit amb onatge moderat.",
+   "tactics": "Llança lluny al solc de darrere la primera onada i mantén la línia tibant.",
+   "eating": "Carn blanca excel·lent, molt usada per a ceviche.",
+   "care": "Les poblacions s’han pescat molt. Respecta les mides.",
+   "baits": [
+    "Talp de mar",
+    "Navalla",
+    "Tira de peix"
+   ],
+   "lures": [
+    "Senyol tipus minnow",
+    "Jig metàl·lic",
+    "Shad de vinil"
+   ],
+   "lookAlikes": {}
+  },
+  "turbot": {
+   "name": "Rèmol empetxinat",
+   "summary": "El rei dels peixos plans, del mar del Nord a la mar Negra, on l’anomenen kalkan.",
+   "identify": "Cos gairebé rodó, ulls a l’esquerra, sense escates però amb tubercles ossis, color sorra amb punts fins que arriben fins a la cua.",
+   "where": "Fons de sorra, grava i petxines, de 5 a 70 m.",
+   "when": "La primavera a la mar Negra i el Bàltic, de la primavera a la tardor al mar del Nord i el canal de la Mànega.",
+   "tactics": "Deriva sobre els pendents dels bancs de sorra amb un terminal llarg i peixos petits sencers. Espera abans de clavar.",
+   "eating": "Entre els millors peixos de mar.",
+   "care": "Vedat a la primavera en diversos països de la mar Negra. Gairebé arreu hi ha mida mínima.",
+   "baits": [
+    "Llanç viu",
+    "Tira de peix",
+    "Amploia"
+   ],
+   "lures": [
+    "Llanç de vinil",
+    "Cullera amb esca"
+   ],
+   "lookAlikes": {
+    "flounder": "La plana té zones aspres al llarg de la línia lateral i no té grans tubercles ossis al cos."
+   }
+  },
+  "horseMackerel": {
+   "name": "Sorell",
+   "summary": "Un peix de mola de molls i barques des de Noruega fins a l’Àfrica occidental.",
+   "identify": "Cos esvelt verd platejat, ull gros, una taca fosca a l’opercle i una línia d’escates dures al flanc.",
+   "where": "Ports, molls i aigües obertes sobre sorra i escull.",
+   "when": "Estiu i tardor, millor al capvespre i de nit.",
+   "tactics": "Baixa plomes a mitja aigua, troba la fondària de la mola i mantén-t’hi.",
+   "eating": "Saborós, millor fumat o fresc a la brasa.",
+   "care": "Compte amb les espines de l’aleta anal i les escates dures del flanc.",
+   "baits": [
+    "Tira de peix",
+    "Cuc de sorra",
+    "Gambes"
+   ],
+   "lures": [
+    "Muntatge de plomes",
+    "Micro jig",
+    "Cap plomat petit"
+   ],
+   "lookAlikes": {
+    "atlanticMackerel": "El verat té barres fosques ondulades al dors i no té escates dures al flanc.",
+    "mediterraneanHorseMackerel": "El sorell blancal té les escates laterals més estretes, que a la part de davant són petites."
+   }
+  },
+  "mediterraneanHorseMackerel": {
+   "name": "Sorell blancal",
+   "summary": "Stavrida o istavrit, el peix més capturat als molls de la mar Negra.",
+   "identify": "Cos petit i esvelt, dors gris verdós, flanc platejat i una línia estreta d’escates dures.",
+   "where": "Molls, ports i aigües costaneres, en moles denses.",
+   "when": "De maig a novembre a la mar Negra. Al vespre les moles s’acosten a la riba.",
+   "tactics": "Puja i baixa un reguitzell d’hams petits amb plomes fins a trobar la mola.",
+   "eating": "Molt bo fregit o lleugerament salat.",
+   "care": "Emporta’t només el que et menjaràs. Als països de la mar Negra hi ha mides mínimes.",
+   "baits": [
+    "Tros de gamba",
+    "Tira de peix",
+    "Cuc de sorra"
+   ],
+   "lures": [
+    "Muntatge de plomes",
+    "Minúsculs vinils"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "El sorell atlàntic té les escates laterals amples en tota la línia i es fa més gros."
+   }
+  },
+  "redMullet": {
+   "name": "Moll de fang",
+   "summary": "Barabulka o barbun, un peix de fons petit i saborós de la Mediterrània i la mar Negra.",
+   "identify": "Cos de rosa a vermell, cap rom i abrupte i dos barbellons llargs sota la barbeta.",
+   "where": "Sorra i fang, des de la platja fins a aigües fondes.",
+   "when": "Del final de la primavera a la tardor; a prop de les platges a començaments de tardor.",
+   "tactics": "Pesca a fons amb hams petits i un plom lleuger, i mou-lo de tant en tant per aixecar sorra.",
+   "eating": "Una delícia, fregit sencer.",
+   "care": "Hi ha mides mínimes. Allibera els més petits.",
+   "baits": [
+    "Cuc de sorra",
+    "Gambes",
+    "Musclo"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "goldenGreyMullet": {
+   "name": "Llissa daurada",
+   "summary": "La llissa més comuna de les platges de la mar Negra i la Mediterrània.",
+   "identify": "Dors gris blavós, flancs platejats amb una taca daurada a l’opercle i llavis prims.",
+   "where": "Platges somes, llacunes, ports i desembocadures.",
+   "when": "De la primavera al final de la tardor, amb les entrades més fortes al setembre i l’octubre.",
+   "tactics": "Des de la platja, pesca amb un cuc de sorra flotant just per damunt del fons, o amb pa sota un suro lleuger als ports.",
+   "eating": "Bona carn si és d’aigües netes.",
+   "care": "La boca és tova i s’esquinça: fes servir salabre.",
+   "baits": [
+    "Cuc de sorra",
+    "Pa",
+    "Pasta"
+   ],
+   "lures": [
+    "Cullereta petita amb un tros de cuc"
+   ],
+   "lookAlikes": {
+    "flatheadGreyMullet": "La llissa llobarrera té el cap ample i pla i parpelles adiposes."
+   }
+  },
+  "flatheadGreyMullet": {
+   "name": "Llissa llobarrera",
+   "summary": "Una llissa de les costes càlides de tot el món, que sovint es veu saltar en ports i llacunes.",
+   "identify": "Cos gruixut gris platejat, cap ample i pla, parpelles adiposes i franges tènues al flanc.",
+   "where": "Estuaris, llacunes, ports i trams baixos dels rius.",
+   "when": "Mesos càlids, amb grans entrades a la tardor.",
+   "tactics": "Tira pa per fer pujar els peixos i presenta’ls un ham petit amb línia molt fina.",
+   "eating": "Bona fresca; els ous s’assequen com a botarga o karasumi.",
+   "care": "Treu-la amb salabre en lloc d’aixecar-la. Evita menjar peixos de ports contaminats.",
+   "baits": [
+    "Pa",
+    "Pasta",
+    "Algues",
+    "Cuc de sorra"
+   ],
+   "lures": [
+    "Mosca de pa"
+   ],
+   "lookAlikes": {
+    "goldenGreyMullet": "La llissa daurada té una taca daurada a l’opercle i el cap més estret."
+   }
+  },
+  "roundGoby": {
+   "name": "Gòbit rodó",
+   "summary": "Un peix de fons petit de la mar Negra i la Càspia que s’ha estès al Bàltic, el Rin i els Grans Llacs.",
+   "identify": "Cos jaspiat gris marró, cap gros, una taca negra a la primera aleta dorsal i les aletes ventrals unides en una ventosa.",
+   "where": "Pedres, murs de port i bancs de musclos.",
+   "when": "De la primavera a la tardor, tot el dia.",
+   "tactics": "Deixa caure un ham petit al costat de les pedres i espera uns segons.",
+   "eating": "Un aperitiu clàssic, fregit o assecat, al voltant de la mar Negra.",
+   "care": "És invasor al Bàltic, a l’Europa occidental i a Amèrica del Nord: consulta les normes locals abans d’alliberar-lo i no el facis servir mai com a esca viva.",
+   "baits": [
+    "Cuc",
+    "Gambes",
+    "Musclo"
+   ],
+   "lures": [
+    "Minúsculs vinils"
+   ],
+   "lookAlikes": {}
+  },
+  "ponticShad": {
+   "name": "Saboga del Pont",
+   "summary": "La saboga migradora de la mar Negra, coneguda com a arengada del Danubi.",
+   "identify": "Cos esvelt platejat amb el dors blau verdós, una osca profunda a la mandíbula superior i dents grans.",
+   "where": "Mar Negra i mar d’Azov; a la primavera remunta el Danubi, el Dnièper i el Don.",
+   "when": "De març a juny als rius.",
+   "tactics": "Llança senyols petits i brillants travessant el corrent i deixa que derivin en fondària.",
+   "eating": "Greixosa i molt apreciada salada o a la brasa.",
+   "care": "Protegida o vedada durant part de la remuntada. Les poblacions disminueixen.",
+   "baits": [],
+   "lures": [
+    "Cullera petita",
+    "Muntatge de plomes",
+    "Cullereta petita"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticBonito": {
+   "name": "Bonítol",
+   "summary": "Palamut a Turquia: una tonyina petita i veloç que a la tardor omple el Bòsfor al seu pas.",
+   "identify": "Dors blau acer amb franges fosques inclinades, ventre platejat i boca gran amb dents.",
+   "where": "Costa oberta, estrets i caps, a prop de la superfície.",
+   "when": "De setembre a novembre a la mar Negra i el Bòsfor; primavera i tardor a la Mediterrània.",
+   "tactics": "Pesca al curricà o llança senyols metàl·lics petits a través de la mola i recull de pressa.",
+   "eating": "Carn saborosa, a la brasa o salada com a lakerda.",
+   "care": "Dessagna’l i refreda’l de seguida.",
+   "baits": [
+    "Sorell viu",
+    "Tira de peix"
+   ],
+   "lures": [
+    "Muntatge de plomes",
+    "Jig metàl·lic",
+    "Cullera de curricà"
+   ],
+   "lookAlikes": {
+    "skipjackTuna": "El bonítol ratllat té les franges al ventre, no al dors."
+   }
+  },
+  "commonDentex": {
+   "name": "Déntol",
+   "summary": "L’espàrid més fort dels esculls mediterranis i un premi per als pescadors pacients.",
+   "identify": "Cos alt blau acer amb petites taques fosques, to rosat i grans dents com ullals.",
+   "where": "Pendents rocosos, talussos i derelictes de 10 a 100 m.",
+   "when": "Primavera i tardor.",
+   "tactics": "Pesca al curricà a poc a poc amb un calamar viu a prop del fons al llarg d’un talús.",
+   "eating": "Carn blanca excel·lent.",
+   "care": "Catalogat com a vulnerable. Queda’n pocs i respecta els límits locals.",
+   "baits": [
+    "Calamar viu",
+    "Agulla viva",
+    "Boga viva"
+   ],
+   "lures": [
+    "Jig metàl·lic lent",
+    "Inchiku",
+    "Kabura"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSeabream": {
+   "name": "Sard",
+   "summary": "El sard, l’espàrid de l’escuma a les costes rocoses de la Mediterrània i l’Atlàntic.",
+   "identify": "Cos ovalat platejat amb barres fosques fines, un anell fosc abans de la cua i dents davanteres fortes.",
+   "where": "Roques batudes per l’onatge, espigons i bancs de musclos.",
+   "when": "Tot l’any; la mar moguda després d’un temporal és el millor.",
+   "tactics": "Pesca amb suro o plom lleuger a l’escuma arran de les roques.",
+   "eating": "Molt bo a la brasa.",
+   "care": "Hi ha mides mínimes. Compte amb les espines.",
+   "baits": [
+    "Cranc",
+    "Musclo",
+    "Gambes",
+    "Pa"
+   ],
+   "lures": [
+    "Petit vinil"
+   ],
+   "lookAlikes": {
+    "giltheadBream": "L’orada té una franja daurada entre els ulls i no té anell fosc a la cua."
+   }
+  },
+  "meagre": {
+   "name": "Reig",
+   "summary": "L’esciènid més gran de la Mediterrània i l’Atlàntic oriental.",
+   "identify": "Cos llarg platejat bronzat, interior de la boca daurat, una línia ondulada de taques clares i cua de recta a arrodonida.",
+   "where": "Desembocadures, platges amb onatge, llacunes i esculls.",
+   "when": "De la primavera a la tardor. Capvespre i nit al voltant del canvi de marea.",
+   "tactics": "Rastreja els canals de l’estuari amb un senyol tou lent i fondo, o pesca amb un mújol viu a prop del fons.",
+   "eating": "Carn blanca i ferma molt bona.",
+   "care": "Torna els petits a l’aigua: el reig no madura fins als 60 a 80 cm.",
+   "baits": [
+    "Mújol viu",
+    "Sípia",
+    "Calamar"
+   ],
+   "lures": [
+    "Shad gran de vinil",
+    "Senyol tipus minnow"
+   ],
+   "lookAlikes": {
+    "mulloway": "El reig japonès viu a Austràlia, el sud d’Àfrica i l’est d’Àsia.",
+    "europeanSeaBass": "El llobarro té dues aletes dorsals clarament separades i espines a l’opercle."
+   }
+  },
+  "haddock": {
+   "name": "Eglefí",
+   "summary": "Un parent del bacallà de les aigües fredes del nord, favorit dels pescadors amb barca i de les botigues de fish and chips.",
+   "identify": "Dors gris, línia lateral negra, una taca fosca com l’empremta d’un polze damunt l’aleta pectoral i un barbelló minúscul.",
+   "where": "Fons de sorra, grava i petxines, sobretot de 40 a 150 m.",
+   "when": "De la primavera a la tardor des de barca. A prop de la costa tot l’any en alguns fiords.",
+   "tactics": "Pesca amb hams petits amb esca arran de fons i clava amb suavitat.",
+   "eating": "Excel·lent, fresc o fumat.",
+   "care": "Els peixos d’aigües fondes rarament sobreviuen si s’alliberen: para quan en tinguis prou.",
+   "baits": [
+    "Musclo",
+    "Cuc de sorra",
+    "Tira de calamar",
+    "Gambes"
+   ],
+   "lures": [
+    "Pirk petit amb hams amb esca"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "El bacallà té la línia lateral clara i no té cap taca fosca a l’espatlla."
+   }
+  },
+  "ling": {
+   "name": "Maruca",
+   "summary": "Un peix llarg i fort de derelictes i esculls de l’Atlàntic nord-oriental.",
+   "identify": "Cos marró jaspiat semblant a una anguila, segona aleta dorsal llarga, un barbelló i dents fortes.",
+   "where": "Derelictes i fons abruptes, normalment de 60 a 400 m.",
+   "when": "De la primavera a la tardor, quan les barques poden arribar als punts fondos.",
+   "tactics": "Pesca amb una esca grossa de peix amb línia gruixuda just damunt del derelicte i aixeca de seguida.",
+   "eating": "Carn blanca i ferma, també assecada i salada.",
+   "care": "Pocs sobreviuen quan es pugen de la fondària. Queda’t només el que necessitis.",
+   "baits": [
+    "Verat sencer",
+    "Calamar",
+    "Tira de peix"
+   ],
+   "lures": [
+    "Pirk pesat",
+    "Shad gran de vinil"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticHalibut": {
+   "name": "Halibut de l’Atlàntic",
+   "summary": "El peix pla gegant de Noruega, Islàndia i el Canadà, i la captura somiada de la pesca amb barca al nord.",
+   "identify": "Peix pla molt gran amb els ulls a la dreta, fosc per dalt, blanc per baix, amb la cua de vora còncava.",
+   "where": "Sorra i pendents al costat de corrents forts, de 10 a 200 m.",
+   "when": "De maig a setembre a Noruega. Les hores al voltant del canvi de marea.",
+   "tactics": "Deriva per un pendent amb un shad gran arran de fons. Deixa que el peix tregui línia i mantén la calma al costat de la barca.",
+   "eating": "Carn blanca magnífica; els mitjans són els millors.",
+   "care": "En perill en part de la seva àrea. Noruega fixa mides i una veda: allibera els grans reproductors.",
+   "baits": [
+    "Peix carboner sencer",
+    "Verat",
+    "Arengada"
+   ],
+   "lures": [
+    "Shad gran de vinil",
+    "Jig pesat"
+   ],
+   "lookAlikes": {
+    "pacificHalibut": "L’halibut del Pacífic només viu al Pacífic nord."
+   }
+  },
+  "commonDab": {
+   "name": "Limanda",
+   "summary": "El peix pla més abundant del mar del Nord i un objectiu agraït per als principiants.",
+   "identify": "Peix pla petit amb els ulls a la dreta, color sorra, aspre al tacte i amb una corba marcada a la línia lateral.",
+   "where": "Sorra i fang des de la platja fins a uns 100 m.",
+   "when": "De la tardor a la primavera des de la platja, tot l’any des de barca.",
+   "tactics": "Fes servir hams petits amb cuc al fons i afegeix comptes brillants per damunt.",
+   "eating": "Carn dolça, bona fregida sencera.",
+   "care": "Torna a l’aigua els massa petits per menjar.",
+   "baits": [
+    "Cuc de mar",
+    "Cuc de sorra",
+    "Tira de peix"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "flounder": "La plana és llisa excepte per algunes zones aspres i té la línia lateral gairebé recta.",
+    "plaice": "La palaia anglesa té taques taronges i la pell llisa."
+   }
+  },
+  "pacificHalibut": {
+   "name": "Halibut del Pacífic",
+   "summary": "El gran peix pla d’Alaska, la Colúmbia Britànica i el mar de Bering.",
+   "identify": "Peix pla gran i esvelt amb els ulls a la dreta, part superior fosca i jaspiada, ventre blanc i cua una mica còncava.",
+   "where": "Sorra i grava al costat d’esculls, de 10 a 200 m.",
+   "when": "De maig a setembre.",
+   "tactics": "Ancora o deriva amb una esca en ham circular al fons al voltant del repunt de marea i deixa que la canya es carregui.",
+   "eating": "Carn blanca, ferma i suau.",
+   "care": "Cal llicència i les normes canvien cada any. Allibera amb suavitat les femelles grosses al costat de la barca.",
+   "baits": [
+    "Arengada",
+    "Ventresca de salmó",
+    "Pop",
+    "Calamar"
+   ],
+   "lures": [
+    "Jig metàl·lic pesat",
+    "Grub gran"
+   ],
+   "lookAlikes": {
+    "atlanticHalibut": "L’halibut de l’Atlàntic només viu a l’Atlàntic nord.",
+    "californiaHalibut": "El llenguado de Califòrnia té una boca gran amb dents i viu més al sud."
+   }
+  },
+  "lingcod": {
+   "name": "Lingcod",
+   "summary": "Un caçador d’escull dentut de la costa del Pacífic que no és ni maruca ni bacallà.",
+   "identify": "Cos llarg jaspiat de marró a verd blavós, boca molt gran amb dents esmolades i una sola aleta dorsal llarga.",
+   "where": "Esculls rocosos, vores d’algues i pinacles, de 10 a 150 m.",
+   "when": "Del final de la primavera a la tardor; en moltes zones hi ha veda a l’hivern, mentre els mascles guarden les postes.",
+   "tactics": "Fes botar una esca grossa o un jig damunt les roques i aparta ràpid el peix del refugi.",
+   "eating": "Excel·lent; la carn crua de vegades és blava i es torna blanca en cuinar-la.",
+   "care": "Hi ha límits de mida. No té bufeta natatòria i per això sobreviu bé quan s’allibera.",
+   "baits": [
+    "Greenling viu",
+    "Arengada",
+    "Calamar"
+   ],
+   "lures": [
+    "Jig pesat",
+    "Swimbait gran"
+   ],
+   "lookAlikes": {}
+  },
+  "pinkSalmon": {
+   "name": "Salmó rosat",
+   "summary": "El salmó del Pacífic més petit i abundant, amb un cicle estricte de dos anys.",
+   "identify": "Platejat amb grans taques ovalades al dors i la cua; als mascles en fresa els creix un gep alt.",
+   "where": "Costes i rius del Pacífic nord; introduït al nord de Rússia i ara vist a Noruega i Escòcia.",
+   "when": "De juliol a setembre. A molts rius les grans remuntades només arriben cada dos anys.",
+   "tactics": "Llança petits senyols rosats a les moles en moviment a prop de les desembocadures.",
+   "eating": "Carn clara i suau; millor acabat de sortir del mar.",
+   "care": "A Noruega i al Regne Unit és invasor: segueix les normes locals sobre notificar-lo i sacrificar-lo.",
+   "baits": [
+    "Ous de salmó",
+    "Tira d’arengada"
+   ],
+   "lures": [
+    "Cullera rosa petita",
+    "Cullereta giratòria",
+    "Jig rosa"
+   ],
+   "lookAlikes": {
+    "chumSalmon": "El salmó keta no té taques."
+   }
+  },
+  "sockeyeSalmon": {
+   "name": "Salmó vermell",
+   "summary": "El salmó vermell d’Alaska, la Colúmbia Britànica i Kamtxatka; els que no surten al mar s’anomenen kokanee.",
+   "identify": "Platejat brillant amb el dors blau i gairebé sense taques; en la fresa es torna vermell amb el cap verd.",
+   "where": "La costa i rius amb llacs aigües amunt; el kokanee viu en llacs freds.",
+   "when": "De juny a agost a la majoria de rius.",
+   "tactics": "Fes derivar una mosca petita a l’altura dels peixos a les vores somes. Pesca al curricà a poc a poc amb senyols petits per al kokanee.",
+   "eating": "D’un vermell intens i molt saborós, un dels millors salmons.",
+   "care": "Les normes canvien durant la temporada. Consulta les obertures abans de cada sortida.",
+   "baits": [
+    "Ous de salmó on estigui permès"
+   ],
+   "lures": [
+    "Mosca poc vestida",
+    "Cullera petita",
+    "Jig petit"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "El salmó platejat té taques negres al dors i a la part superior de la cua."
+   }
+  },
+  "chumSalmon": {
+   "name": "Salmó keta",
+   "summary": "Un salmó fort de remuntada tardana i el salmó més important del nord del Japó.",
+   "identify": "Platejat sense taques clares; en la fresa mostra barres porpres i verdes i dents grans.",
+   "where": "Costes del Pacífic nord, desembocadures i trams baixos dels rius.",
+   "when": "De setembre a desembre.",
+   "tactics": "Pesca amb un jig o una cullera sota un suro a les desembocadures amb la marea que puja.",
+   "eating": "Carn clara i magra; els ous són molt apreciats.",
+   "care": "Al Japó la pesca del salmó al riu està gairebé sempre prohibida; al mar hi ha normes locals.",
+   "baits": [
+    "Ous de salmó",
+    "Tira d’arengada",
+    "Tira de calamar"
+   ],
+   "lures": [
+    "Cullera amb suro",
+    "Jig amb estirons",
+    "Mosca"
+   ],
+   "lookAlikes": {
+    "pinkSalmon": "El salmó rosat és més petit, amb grans taques ovalades a la cua."
+   }
+  },
+  "californiaHalibut": {
+   "name": "Llenguado de Califòrnia",
+   "summary": "El peix pla de les platges i badies de Califòrnia i Mèxic.",
+   "identify": "Peix pla marró jaspiat amb una boca gran amb dents i un arc alt a la línia lateral.",
+   "where": "Badies sorrenques, onatge i vores de canal fins a 50 m.",
+   "when": "Primavera i estiu.",
+   "tactics": "Deriva amb peix viu sobre pendents de sorra, o recorre la platja amb un swimbait lent.",
+   "eating": "Carn blanca molt bona.",
+   "care": "A Califòrnia hi ha mida mínima. Fes servir salabre.",
+   "baits": [
+    "Anxova viva",
+    "Grunion viu",
+    "Calamar"
+   ],
+   "lures": [
+    "Swimbait",
+    "Jerkbaits",
+    "Cullera"
+   ],
+   "lookAlikes": {
+    "summerFlounder": "La plana d’estiu viu a la costa atlàntica."
+   }
+  },
+  "kelpBass": {
+   "name": "Serrà de les algues",
+   "summary": "El calico bass, el favorit dels boscos d’algues del sud de Califòrnia.",
+   "identify": "Cos de marró a oliva amb taques quadrades clares i una aleta dorsal espinosa.",
+   "where": "Boscos d’algues, roques batudes i esculls.",
+   "when": "De la primavera a la tardor.",
+   "tactics": "Llança als forats entre les algues i gira el peix de seguida.",
+   "eating": "Bo, però molts pescadors l’alliberen.",
+   "care": "Creix a poc a poc: hi ha límits de mida i quota. Allibera els grossos.",
+   "baits": [
+    "Sardina viva",
+    "Calamar",
+    "Anxova"
+   ],
+   "lures": [
+    "Swimbait antialgues",
+    "Jig metàl·lic de superfície",
+    "Jerkbaits"
+   ],
+   "lookAlikes": {}
+  },
+  "pacificCod": {
+   "name": "Bacallà del Pacífic",
+   "summary": "El bacallà d’Alaska, el Japó i Corea, que es pesca sobre fons sorrencs profunds.",
+   "identify": "Cos jaspiat gris marró amb tres aletes dorsals, línia lateral clara i un barbelló llarg a la barbeta.",
+   "where": "Sorra i grava, sobretot de 50 a 250 m; a menys fondària a l’hivern.",
+   "when": "L’hivern a Corea i el Japó, de la primavera a la tardor a Alaska.",
+   "tactics": "Fes botar un jig al fons i no deixis de moure’l.",
+   "eating": "Carn blanca i suau, popular en sopes d’hivern.",
+   "care": "Els peixos d’aigües fondes no sobreviuen bé. Para quan tinguis el que necessites.",
+   "baits": [
+    "Calamar",
+    "Arengada",
+    "Pop"
+   ],
+   "lures": [
+    "Jig metàl·lic pesat"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "El bacallà atlàntic viu a l’Atlàntic nord."
+   }
+  },
+  "nileTilapia": {
+   "name": "Tilàpia del Nil",
+   "summary": "La tilàpia més criada del món, ara assilvestrada en llacs càlids de tots els tròpics.",
+   "identify": "Cos alt gris amb barres fosques fines i franges regulars a l’aleta caudal.",
+   "where": "Llacs soms, basses, rius lents i embassaments.",
+   "when": "Tot l’any en aigües càlides. Matins i últimes hores de la tarda.",
+   "tactics": "Pesca amb un ham petit i suro arran de la vegetació i posa una mica d’esquer.",
+   "eating": "Carn blanca, suau i popular.",
+   "care": "No la traslladis a altres aigües, on desplaça els peixos autòctons.",
+   "baits": [
+    "Cuc",
+    "Pasta",
+    "Pa",
+    "Algues"
+   ],
+   "lures": [
+    "Jig minúscul",
+    "Petita nimfa"
+   ],
+   "lookAlikes": {
+    "mozambiqueTilapia": "La tilàpia de Moçambic no té franges a la cua, i els mascles es tornen negres."
+   }
+  },
+  "nilePerch": {
+   "name": "Perca del Nil",
+   "summary": "El gegant del llac Victòria, el llac Albert i el Nil.",
+   "identify": "Cos robust blau platejat, ull fosc amb un anell groc, perfil del cap enfonsat i cua arrodonida.",
+   "where": "Puntes rocoses i talussos en grans llacs, i gorgs amb corrent sota els salts d’aigua.",
+   "when": "Tot l’any; els mesos secs són els més estables.",
+   "tactics": "Pesca al curricà amb grans senyols de fondària al llarg de ribes rocoses, o pesca amb tilàpia viva als remolins forts sota els salts d’aigua.",
+   "eating": "Carn blanca i ferma, molt exportada.",
+   "care": "Introduïda al llac Victòria, autòctona al Nil. Sosté dins l’aigua els peixos pesants.",
+   "baits": [
+    "Tilàpia viva"
+   ],
+   "lures": [
+    "Plug gran de gran fondària",
+    "Shad gran de vinil"
+   ],
+   "lookAlikes": {
+    "barramundi": "El barramundi viu a Àsia i Austràlia i té el cos més esvelt."
+   }
+  },
+  "africanTigerfish": {
+   "name": "Peix tigre africà",
+   "summary": "El lluitador ratllat del Zambeze i l’Okavango, amb dents que es tanquen com un parany.",
+   "identify": "Cos platejat amb franges negres fines, aletes vermelles i grogues i dents grans i visibles.",
+   "where": "Rius i llacs grans i càlids com el Kariba, a prop de corrents i talussos.",
+   "when": "D’agost a novembre, quan l’aigua s’escalfa.",
+   "tactics": "Fes servir un terminal d’acer i hams esmolats, clava amb força i espera salts. Molts peixos escupen l’ham.",
+   "eating": "Ple d’espines i rarament es menja.",
+   "care": "Delicat fora de l’aigua: allibera’l ràpid. Fes servir alicates llargues.",
+   "baits": [
+    "Filet de peix",
+    "Petits peixos vius",
+    "Kapenta"
+   ],
+   "lures": [
+    "Cullereta giratòria",
+    "Cullera",
+    "Senyol tipus minnow",
+    "Mosca Clouser"
+   ],
+   "lookAlikes": {}
+  },
+  "sharptoothCatfish": {
+   "name": "Peix gat africà",
+   "summary": "Barbel a Sud-àfrica: un peix gat resistent que respira aire i viu a tot Àfrica.",
+   "identify": "Cos llarg i fosc, cap ossi i pla, quatre parells de barbellons i aletes toves llargues al dors i al ventre.",
+   "where": "Preses, rius lents, aiguamolls i planes inundables.",
+   "when": "Mesos càlids, sobretot després de la pluja i de nit.",
+   "tactics": "Llança una esca pudent a prop dels joncs i deixa-la al fons.",
+   "eating": "Molt consumit.",
+   "care": "Compte amb les espines esmolades de les pectorals. A l’Àfrica, torna’l aviat a l’aigua; on és invasor, com a l’Índia i el Brasil, segueix les normes locals, que poden prohibir alliberar-lo.",
+   "baits": [
+    "Cap de peix",
+    "Fetge de pollastre",
+    "Cuc",
+    "Cranc"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Mosca gran"
+   ],
+   "lookAlikes": {}
+  },
+  "smallmouthYellowfish": {
+   "name": "Peix groc de boca petita",
+   "summary": "El clàssic peix de riu del Vaal i l’Orange, fort per la seva mida.",
+   "identify": "Cos esvelt oliva daurat, boca petita a la part inferior i dos parells de barbellons.",
+   "where": "Ràpids i corrents sobre pedres.",
+   "when": "De setembre a abril.",
+   "tactics": "Fes derivar nimfes amb línia curta pels ràpids i aixeca a cada pausa.",
+   "eating": "Gairebé sempre s’allibera.",
+   "care": "Protegit amb límits de mida i quota. Molts clubs demanen alliberar-los tots.",
+   "baits": [
+    "Cuc",
+    "Blat de moro",
+    "Cranc",
+    "Pasta"
+   ],
+   "lures": [
+    "Nimfa lastrada",
+    "Cullereta petita"
+   ],
+   "lookAlikes": {}
+  },
+  "mozambiqueTilapia": {
+   "name": "Tilàpia de Moçambic",
+   "summary": "Blue kurper a Sud-àfrica, una tilàpia resistent de rius i llacunes càlids.",
+   "identify": "Cos alt gris olivaci; els mascles reproductors es tornen negres amb la gola blanca i la vora de les aletes vermella.",
+   "where": "Marges amb vegetació, rius lents, preses i llacunes salobres.",
+   "when": "De la primavera a la tardor.",
+   "tactics": "Pesca amb un suro lleuger a prop dels joncs, o amb una cullereta petita a prop dels nius a la primavera.",
+   "eating": "Bona carn blanca.",
+   "care": "Vulnerable a la seva àrea d’origen pel creuament amb la tilàpia del Nil, però una plaga a Austràlia, on no es pot tornar a l’aigua.",
+   "baits": [
+    "Cuc",
+    "Blat de moro",
+    "Pasta"
+   ],
+   "lures": [
+    "Cullereta petita",
+    "Minúsculs vinils",
+    "Nimfa"
+   ],
+   "lookAlikes": {
+    "nileTilapia": "La tilàpia del Nil té franges regulars a l’aleta caudal."
+   }
+  },
+  "peacockBass": {
+   "name": "Tucunaré",
+   "summary": "El caçador de superfície explosiu de l’Amazones i dels canals de Florida.",
+   "identify": "Cos verd daurat amb tres barres o taques fosques i un ocel a la cua.",
+   "where": "Llacunes, rius lents, embassaments i canals a prop de troncs.",
+   "when": "Estació seca, quan l’aigua és baixa i clara.",
+   "tactics": "Treballa un senyol de superfície sorollós vora els troncs i fes servir línia forta. Torna a llançar després d’una fallada.",
+   "eating": "Bona carn blanca; és habitual alliberar-lo.",
+   "care": "Deixa en pau les parelles que guarden alevins. Hi ha límits en molts estats del Brasil.",
+   "baits": [
+    "Peix viu",
+    "Gambes"
+   ],
+   "lures": [
+    "Senyol amb hèlix",
+    "Walker de superfície",
+    "Minnow",
+    "Mosca streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenDorado": {
+   "name": "Dorado de riu",
+   "summary": "El tigre daurat dels rius Paranà i Uruguai, famós pels seus salts.",
+   "identify": "Cos daurat brillant amb línies fosques fines, mandíbula forta i cua taronja amb una franja negra.",
+   "where": "Corrents ràpids, barres de roca i desembocadures de les conques del Paranà, el Paraguai i l’Uruguai.",
+   "when": "D’agost a novembre, i fins a l’estació càlida on estigui obert.",
+   "tactics": "Llança travessant el corrent fort a prop de les ribes i les roques amb un terminal d’acer. Clava amb força.",
+   "eating": "Bo, però gairebé arreu es demana alliberar-lo.",
+   "care": "Només captura i alliberament en moltes províncies i estats. Vedat durant la fresa.",
+   "baits": [
+    "Anguila viva",
+    "Morenita viva",
+    "Sábalo viu"
+   ],
+   "lures": [
+    "Senyol tipus minnow",
+    "Cullera",
+    "Streamer gran"
+   ],
+   "lookAlikes": {}
+  },
+  "pacu": {
+   "name": "Pacú",
+   "summary": "Un menjador de fruita rodó i potent del Paranà i el Pantanal.",
+   "identify": "Cos alt, pla i gris, amb ventre groc ataronjat i dents com queixals.",
+   "where": "Bosc inundat, ribes amb arbres fruiters i revolts fondos.",
+   "when": "Aigües altes quan cau la fruita, aproximadament de novembre a març, fora de les vedes.",
+   "tactics": "Deixa caure fruita o pasta sense soroll sota els arbres i que s’enfonsi de manera natural.",
+   "eating": "Peix de consum popular.",
+   "care": "Vedat durant la fresa (piracema). Hi ha mides mínimes.",
+   "baits": [
+    "Fruita",
+    "Cranc",
+    "Blat de moro",
+    "Pasta"
+   ],
+   "lures": [
+    "Mosca amb forma de fruita"
+   ],
+   "lookAlikes": {
+    "tambaqui": "El tambaquí viu a l’Amazones i l’Orinoco i és més fosc per sota."
+   }
+  },
+  "redBelliedPiranha": {
+   "name": "Piranya roja",
+   "summary": "La famosa piranya de l’Amazones i el Pantanal: petita, atrevida i fàcil de pescar.",
+   "identify": "Cos alt gris platejat amb gola i ventre vermells i una forta mandíbula inferior dentada.",
+   "where": "Rius lents, llacunes i planes inundables.",
+   "when": "Estació seca, quan els peixos s’apleguen en basses que minven.",
+   "tactics": "Fes servir un terminal curt d’acer i clava al primer toc.",
+   "eating": "S’usa per fer sopa.",
+   "care": "Les dents fan talls fondos. Agafa-la per darrere del cap i desclava-la amb alicates.",
+   "baits": [
+    "Carn crua",
+    "Tira de peix"
+   ],
+   "lures": [
+    "Cullera metàl·lica petita"
+   ],
+   "lookAlikes": {
+    "pacu": "El pacú té dents planes i trituradores i es fa molt més gros."
+   }
+  },
+  "spottedSorubim": {
+   "name": "Surubí tacat",
+   "summary": "Pintado o surubí, el gran silúrid tacat del Paranà i el São Francisco.",
+   "identify": "Cos llarg gris amb taques negres rodones, cap llarg i pla i sis barbellons.",
+   "where": "Canals fondos, revolts del riu i clots.",
+   "when": "Mesos càlids fora de la veda. La nit és el millor.",
+   "tactics": "Pesca amb un peix viu gros al fons d’un canal fondo i deixa que el surubí s’allunyi abans de clavar.",
+   "eating": "Carn molt bona i gairebé sense espines.",
+   "care": "Les poblacions baixen. Respecta vedes i mides, i allibera els grossos.",
+   "baits": [
+    "Anguila viva",
+    "Peix viu",
+    "Tira de peix"
+   ],
+   "lures": [
+    "Plug gran de gran fondària"
+   ],
+   "lookAlikes": {}
+  },
+  "tambaqui": {
+   "name": "Tambaquí",
+   "summary": "El menjador de fruita amb escates més gran de l’Amazones.",
+   "identify": "Cos alt, verd oliva fosc per dalt i negre per baix, amb dents fortes que trenquen nous.",
+   "where": "Bosc inundat i llacs de l’Amazones i l’Orinoco.",
+   "when": "Aigües altes, quan cauen fruits i llavors.",
+   "tactics": "Pica suaument la superfície amb la punta de la canya, com fruita que cau, i deixa caure l’esca.",
+   "eating": "Un dels peixos de taula més estimats de l’Amazones.",
+   "care": "Al Brasil hi ha veda i mida mínima.",
+   "baits": [
+    "Fruita",
+    "Llavors",
+    "Pasta",
+    "Blat de moro"
+   ],
+   "lures": [
+    "Mosca amb forma de fruita"
+   ],
+   "lookAlikes": {
+    "pacu": "El pacú té el ventre groc ataronjat i viu més al sud."
+   }
+  },
+  "trahira": {
+   "name": "Tararira",
+   "summary": "Traíra o tararira, un peix a l’aguait ferotge de basses i aigües lentes de tota l’Amèrica del Sud.",
+   "identify": "Cos arrodonit, marró i jaspiat, cap gros amb moltes dents i sense la petita aleta adiposa.",
+   "where": "Basses amb vegetació, llacunes i rierols lents.",
+   "when": "Mesos càlids; dies calorosos i sense vent.",
+   "tactics": "Passeja a poc a poc una granota antialgues sobre les plantes i fes servir un terminal d’acer.",
+   "eating": "Saborosa però plena d’espines petites.",
+   "care": "Mossega després de treure-la. Aparta els dits i fes servir alicates.",
+   "baits": [
+    "Tira de peix",
+    "Petits peixos vius",
+    "Granota"
+   ],
+   "lures": [
+    "Granota antialgues",
+    "Plug de superfície",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pejerrey": {
+   "name": "Pejerrey",
+   "summary": "El peix de plata de les llacunes argentines i la raó d’hiverns sencers de pesca amb suro.",
+   "identify": "Cos esvelt i brillant amb una banda platejada clara i una boca petita i punxeguda.",
+   "where": "Llacunes de la Pampa, embassaments i el Riu de la Plata.",
+   "when": "Mesos freds, aproximadament de maig a setembre.",
+   "tactics": "Pesca amb tres suros petits en línia, amb esques a diferents fondàries, i deriva amb el vent.",
+   "eating": "Carn blanca i delicada, molt apreciada allà.",
+   "care": "A la província de Buenos Aires hi ha quotes i vedes.",
+   "baits": [
+    "Petits peixos vius",
+    "Cuc",
+    "Tira de peix"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "arapaima": {
+   "name": "Arapaima",
+   "summary": "El pirarucú, un dels peixos d’aigua dolça més grans del món, que puja a respirar aire.",
+   "identify": "Cos molt llarg amb escates enormes, gris verdós al davant i vermell cap a la cua, i cap ossi i pla.",
+   "where": "Llacs i braços lents de l’Amazones i l’Essequibo; criat en estanys a Tailàndia.",
+   "when": "Estació seca, quan els llacs queden aïllats del riu.",
+   "tactics": "Espera que un peix tombi a la superfície, llança-li al davant i clava fort diverses vegades.",
+   "eating": "Un aliment tradicional; només de pesqueries gestionades.",
+   "care": "Protegit a la major part de la seva àrea. Pesca només amb guies autoritzats i mantén el peix dins l’aigua, on pugui respirar.",
+   "baits": [
+    "Peix viu",
+    "Peix mort"
+   ],
+   "lures": [
+    "Streamer gran",
+    "Vinil"
+   ],
+   "lookAlikes": {}
   }
  }
 }

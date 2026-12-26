@@ -14,6 +14,7 @@ import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.async
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
@@ -123,6 +124,13 @@ class ForecastService(
     init {
         dir.mkdirs()
         prefetched.value = File(dir, "last-prefetch").takeIf { it.exists() }?.readText()?.toDoubleOrNull() ?: 0.0
+        scope.launch { removeExpired() }
+    }
+
+    /** The map saves weather for every area looked at. After two weeks none of its hours are left to show. */
+    private fun removeExpired() {
+        val limit = System.currentTimeMillis() - 14 * 86_400_000L
+        dir.listFiles { file -> (file.name.startsWith("forecast-") || file.name.startsWith("water-")) && file.lastModified() < limit }?.forEach { it.delete() }
     }
 
     private fun forecastFile(gh: String) = File(dir, "forecast-$gh.json")
@@ -316,6 +324,11 @@ class ForecastService(
         if (!answer.isStale) write(file, json.encodeToString(WaterEstimate.serializer(), estimate))
         synchronized(waterMemo) { waterMemo[file.name] = estimate to System.currentTimeMillis() }
         return estimate
+    }
+
+    /** The saved tide station, however old, without touching the network. */
+    suspend fun cachedTideStation(latitude: Double, longitude: Double): TideStation? = withContext(Dispatchers.IO) {
+        runCatching { json.decodeFromString<TidePayload>(tideFile(Geohash.encode(latitude, longitude, 5)).readText()) }.getOrNull()?.station
     }
 
     /** True when the worker has answered for this place before (a station, or "no station"). */

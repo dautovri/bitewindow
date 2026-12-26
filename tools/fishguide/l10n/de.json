@@ -1792,6 +1792,1878 @@
     "Slow-Pitch-Jig"
    ],
    "lookAlikes": {}
+  },
+  "japaneseSeabass": {
+   "name": "Japanischer Wolfsbarsch",
+   "summary": "Suzuki, der beliebteste Kunstköderfisch an den Küsten Japans und Koreas. Jagt von der offenen Brandung bis weit hinauf in Stadtflüsse.",
+   "identify": "Langer silberner Körper mit graugrünem Rücken, großem Maul und gegabelter Schwanzflosse. Jungfische haben oft kleine schwarze Punkte auf Rücken und Rückenflosse.",
+   "where": "Häfen, Flussmündungen, Brandungsstrände und Tideflüsse, nachts oft im Licht von Brücken.",
+   "when": "Frühling und Herbst sind am besten. Frisst bei laufender Tide, nachts und bei wenig Licht.",
+   "tactics": "Wirf über Strömungskanten und Lichtgrenzen und lass den Köder herumschwingen. Halte die Schnur straff, denn der Fisch schüttelt an der Oberfläche den Kopf.",
+   "eating": "Festes weißes Fleisch, aus sauberem Wasser gut als Sashimi.",
+   "care": "Große Fische werden meist zurückgesetzt. Iss keine Fische aus verschmutzten Häfen.",
+   "baits": [
+    "Lebende Garnele",
+    "Sandwurm",
+    "Kleine lebende Fische"
+   ],
+   "lures": [
+    "Wobbler",
+    "Vibrationsköder",
+    "Gummifisch",
+    "Topwater-Pencil"
+   ],
+   "lookAlikes": {
+    "europeanSeaBass": "Der Europäische Wolfsbarsch lebt im Atlantik und Mittelmeer und hat als ausgewachsener Fisch keine dunklen Punkte."
+   }
+  },
+  "redSeabream": {
+   "name": "Japanische Rotbrasse",
+   "summary": "Madai, Japans Festtagsfisch und ein Hauptziel der Bootsangler in ganz Ostasien.",
+   "identify": "Rosa bis roter Körper mit kleinen leuchtend blauen Punkten, steiler Stirn und dunklem Hinterrand an der Schwanzflosse.",
+   "where": "Riffe, Kanten aus Kies und Sand, meist in 20 bis 100 m. Kommt im Frühling flacher.",
+   "when": "Der Frühling vor dem Laichen ist die Spitzenzeit. Der Herbst bringt viele kleinere Fische.",
+   "tactics": "Lass einen gleitenden Rubber-Jig zum Grund sinken und kurble ihn langsam und gleichmäßig ein. Schlag bei den ersten Zupfern nicht an, sondern kurble weiter, bis sich die Rute biegt.",
+   "eating": "Einer der geschätztesten Speisefische Asiens, roh, gegrillt oder gedämpft.",
+   "care": "Hol Fische aus tiefem Wasser langsam hoch und beachte die örtlichen Mindestmaße.",
+   "baits": [
+    "Garnelen",
+    "Krill",
+    "Tintenfischstreifen"
+   ],
+   "lures": [
+    "Tai-Rubber-Jig",
+    "Slow-Metalljig",
+    "Gummi-Grub"
+   ],
+   "lookAlikes": {
+    "australasianSnapper": "Der Australische Snapper sieht fast gleich aus, lebt aber rund um Australien und Neuseeland."
+   }
+  },
+  "blackSeabream": {
+   "name": "Japanische Schwarzbrasse",
+   "summary": "Kurodai oder Chinu, eine scheue Brasse der Häfen und Flussmündungen von Japan bis Taiwan.",
+   "identify": "Hochrückiger, dunkel silbergrauer Körper mit schwachen Streifen, kräftigen Stacheln und einem Maul voller Mahlzähne.",
+   "where": "Hafenmauern, Austernbänke, Molen und brackige Flussmündungen.",
+   "when": "Der Laichzug im Frühling und der Frühsommer sind am besten. Aktiv in trübem Wasser und in der Dämmerung.",
+   "tactics": "Lass eine Krabbe fast ohne Gewicht dicht an einer Mauer absinken und beobachte die Schnur. Auf Flachs ziehst du einen kleinen Köder langsam über den Grund.",
+   "eating": "Gutes weißes Fleisch, in den kalten Monaten am besten.",
+   "care": "Viele werden zurückgesetzt. Achte auf die spitzen Rückenstacheln.",
+   "baits": [
+    "Krabbe",
+    "Garnelen",
+    "Muschel",
+    "Sandwurm"
+   ],
+   "lures": [
+    "Kleiner Crankbait",
+    "Bodenkriecher",
+    "Topwater-Popper"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Die Gelbflossen-Brasse hat gelbe untere Flossen und lebt nur in Ostaustralien."
+   }
+  },
+  "largeheadHairtail": {
+   "name": "Haarschwanz",
+   "summary": "Ein silbernes Band von einem Fisch mit scharfen Zähnen, nachts in großen Mengen von Piers und Booten gefangen.",
+   "identify": "Sehr langer, flacher, spiegelsilberner Körper ohne Schuppen, spitz zulaufender Schwanz ohne Flosse und lange Fangzähne.",
+   "where": "Küstengewässer und tiefe Buchten. Steigt nachts zur Oberfläche.",
+   "when": "Spätsommer bis Frühwinter. Nacht und Morgengrauen sind am besten.",
+   "tactics": "Nimm ein kurzes Stahlvorfach. Heb den Köder langsam an und stopp: Haarschwänze folgen oft nach oben und stehen senkrecht unter dem Köder.",
+   "eating": "Zartes weißes Fleisch, gegrillt oder gebraten.",
+   "care": "Die Zähne schneiden übel. Halte den Fisch mit einem Tuch oder Griff hinter dem Kopf.",
+   "baits": [
+    "Fischstreifen",
+    "Sardine",
+    "Kleiner ganzer Fisch"
+   ],
+   "lures": [
+    "Metalljig",
+    "Nachleuchtender Gummiköder",
+    "Tenya-Jigkopf"
+   ],
+   "lookAlikes": {}
+  },
+  "japaneseHorseMackerel": {
+   "name": "Japanischer Stöcker",
+   "summary": "Aji, der Alltagsfisch für Japans Pierangler und Freunde des leichten Geräts.",
+   "identify": "Schlanker silbergrüner Körper mit gelblichem Schimmer und einer Reihe harter, scharfer Schuppen an der Flanke.",
+   "where": "In Schwärmen in Häfen, an Piers und in Buchten. Sammelt sich nachts unter Lampen.",
+   "when": "Frühsommer bis Herbst. In der Abend- und Morgendämmerung kommen die Schwärme herein.",
+   "tactics": "Fische eine Kette kleiner Federhaken neben Grundfutter oder lass einen Ein-Gramm-Jigkopf langsam im Lichtschein sinken.",
+   "eating": "Hervorragend roh, gebraten oder getrocknet.",
+   "care": "Das Maul reißt leicht aus, also sanft heben und einen Kescher nehmen.",
+   "baits": [
+    "Krill",
+    "Kleine Garnelen",
+    "Fischstreifen"
+   ],
+   "lures": [
+    "Winziger Jigkopf mit Wurm",
+    "Sabiki-Vorfach",
+    "Micro-Jig"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Der Stöcker ist ein Fisch Europas und Westafrikas."
+   }
+  },
+  "japaneseAmberjack": {
+   "name": "Japanische Bernsteinmakrele",
+   "summary": "Buri oder Yellowtail, ein kampfstarker Winterliebling rund um Japan und Korea.",
+   "identify": "Torpedoförmig, blaugrüner Rücken, silberner Bauch und ein gelber Streifen von der Schnauze bis zum Schwanz.",
+   "where": "Strömungsreiche Riffe, Landzungen und Bänke vor der Küste.",
+   "when": "Herbst und Winter für große, fette Fische; im Sommer Jungfische nahe am Ufer.",
+   "tactics": "Führe einen Metalljig schnell vom Grund nach oben. Dreh den Fisch früh vom Riff weg.",
+   "eating": "Gehaltvolles, fettes Fleisch, im Winter am besten.",
+   "care": "Fische für die Küche sofort töten und ausbluten lassen; andere rasch zurücksetzen.",
+   "baits": [
+    "Lebender Stöcker",
+    "Sardine",
+    "Tintenfisch"
+   ],
+   "lures": [
+    "Metalljig",
+    "Diving Pencil",
+    "Popper"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Die Gelbschwanzmakrele hat eine Brustflosse, die deutlich kürzer als die Bauchflosse ist, und der Winkel ihres Oberkiefers ist gerundet, nicht eckig.",
+    "greaterAmberjack": "Die Große Bernsteinmakrele ist hochrückiger und hat ein dunkles Band durchs Auge."
+   }
+  },
+  "japaneseSpanishMackerel": {
+   "name": "Japanische Königsmakrele",
+   "summary": "Sawara, ein schneller Küstenräuber Japans, Koreas und des Gelben Meeres.",
+   "identify": "Langer, schlanker silberner Körper mit mehreren Reihen kleiner dunkler Punkte und rasiermesserscharfen Zähnen.",
+   "where": "Buchten und offene Küste in der Nähe von Sardellenschwärmen.",
+   "when": "Frühling und Herbst. Achte morgens auf spritzende Futterfische an der Oberfläche.",
+   "tactics": "Wirf einen kompakten Jig hinter die raubenden Fische und kurble schnell knapp unter der Oberfläche ein. Ein kurzes Stahlvorfach rettet Köder.",
+   "eating": "Weiches, mildes Fleisch, am besten gegrillt oder kurz angebraten.",
+   "care": "Vorsicht vor den Zähnen beim Abhaken. Das Fleisch bekommt leicht Druckstellen, also sofort kühlen.",
+   "baits": [
+    "Lebende Sardine",
+    "Fischstreifen"
+   ],
+   "lures": [
+    "Metalljig",
+    "Blade Bait",
+    "Schneller Wobbler"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Die Indische Königsmakrele hat dünne wellige Streifen statt Punkten."
+   }
+  },
+  "oliveFlounder": {
+   "name": "Japanische Flunder",
+   "summary": "Hirame, der begehrte Plattfisch der sandigen Küsten Ostasiens.",
+   "identify": "Linksäugiger Plattfisch, olivbraun mit hellen und dunklen Flecken, großem Maul und deutlichen Zähnen.",
+   "where": "Sandstrände, Flussmündungen und Rinnen bis etwa 100 m.",
+   "when": "Herbst bis Frühling. Das erste Licht an einem Sandstrand ist am besten.",
+   "tactics": "Such die Kanten der Rinnen mit langsamen Würfen dicht über Grund ab. Beim lebenden Köderfisch nach dem ersten Biss kurz warten, bevor du anhebst.",
+   "eating": "Einer der feinsten Fische für Sashimi.",
+   "care": "Kleine Flundern zurücksetzen; vielerorts gilt ein Mindestmaß.",
+   "baits": [
+    "Lebende Sardine",
+    "Lebender Stöcker",
+    "Sandwurm"
+   ],
+   "lures": [
+    "Wobbler",
+    "Gummishad am Jigkopf",
+    "Metalljig"
+   ],
+   "lookAlikes": {}
+  },
+  "orangeSpottedGrouper": {
+   "name": "Orangeflecken-Zackenbarsch",
+   "summary": "Ein starker Lauerjäger warmer Flussmündungen und Riffe vom Persischen Golf bis Taiwan.",
+   "identify": "Kräftiger gelbbrauner Körper voller kleiner orangebrauner Punkte, mit fünf schwachen schrägen dunklen Streifen und runder Schwanzflosse.",
+   "where": "Mangrovenpriele, Felsriffe, Wracks und Hafenmauern.",
+   "when": "In warmem Wasser ganzjährig, am besten bei laufender Tide.",
+   "tactics": "Nimm kräftiges Gerät und halte den Fisch in den ersten Sekunden vom Grund weg, bevor er seine Höhle erreicht.",
+   "eating": "Festes weißes Fleisch, sehr geschätzt.",
+   "care": "Die Bestände stehen unter Druck. Laichfische zurücksetzen und Fische aus der Tiefe entlüften oder mit Gewicht ablassen.",
+   "baits": [
+    "Lebende Garnele",
+    "Lebende Meeräsche",
+    "Tintenfisch"
+   ],
+   "lures": [
+    "Gummifisch",
+    "Tief tauchender Wobbler",
+    "Slow Jig"
+   ],
+   "lookAlikes": {}
+  },
+  "mangroveJack": {
+   "name": "Mangroven-Schnapper",
+   "summary": "Bekannt für den härtesten Biss seiner Größe in tropischen Prielen.",
+   "identify": "Rotbronzener bis ziegelroter Körper, lange Fangzähne und leicht eckige Schwanzflosse. Jungfische haben blasse Streifen.",
+   "where": "Totholz, Mangrovenwurzeln und Felsbänke in Prielen; Erwachsene ziehen zu Riffen vor der Küste.",
+   "when": "Warme Monate, am besten im Morgengrauen, in der Dämmerung und bei ablaufendem Wasser.",
+   "tactics": "Wirf dicht ans Holz und dreh die Bremse zu. Die ersten zwei Meter entscheiden den Drill.",
+   "eating": "Sehr guter Speisefisch. An Riffen sicherstellen, dass es kein Red Bass (Lutjanus bohar) ist, ein ähnlicher Fisch mit hohem Ciguatera-Risiko.",
+   "care": "Wächst langsam: Fanglimits beachten und große Rifffische schnell zurücksetzen.",
+   "baits": [
+    "Lebende Garnele",
+    "Lebende Meeräsche",
+    "Fischstreifen"
+   ],
+   "lures": [
+    "Flach laufender Wobbler",
+    "Gummigarnele",
+    "Topwater-Popper"
+   ],
+   "lookAlikes": {
+    "redSnapper": "Der Rote Schnapper des westlichen Atlantiks ist rosafarbener und lebt an tiefen Riffen, nicht in Prielen."
+   }
+  },
+  "narrowBarredMackerel": {
+   "name": "Indische Königsmakrele",
+   "summary": "Der große Sprinter an den Küsten des Indischen Ozeans und Westpazifiks, auch Kanad, Tenggiri oder Spanische Makrele genannt.",
+   "identify": "Langer, stahlblau-silberner Körper mit vielen dünnen welligen Streifen und messerartigen Zähnen.",
+   "where": "Riffkanten, Landzungen und Strömungslinien, dicht unter der Oberfläche.",
+   "when": "Folgt dem Futterfisch entlang der Küste; die Saison ist von Ort zu Ort verschieden, oft in den kühleren Monaten.",
+   "tactics": "Schlepp mit Tempo entlang von Abbruchkanten oder lass einen lebenden Köderfisch am Stahlvorfach treiben. Lass die erste Flucht gegen leichte Bremse laufen.",
+   "eating": "Ausgezeichnete Steaks. In manchen Riffgebieten können große Fische Ciguatera-Gift enthalten.",
+   "care": "In vielen Ländern stark befischt. Nimm nur, was du brauchst.",
+   "baits": [
+    "Lebende Makrele",
+    "Ganzer Hornhecht",
+    "Tintenfisch"
+   ],
+   "lures": [
+    "Schnellschlepp-Wobbler",
+    "Metalljig",
+    "Blinker"
+   ],
+   "lookAlikes": {
+    "wahoo": "Der Wahoo hat eine längere Schnauze, kräftigere Streifen und eine lange, niedrige Rückenflosse.",
+    "kingMackerel": "Die Königsmakrele lebt im westlichen Atlantik und hat als ausgewachsener Fisch keine Streifen."
+   }
+  },
+  "cobia": {
+   "name": "Cobia",
+   "summary": "Ein neugieriger, kräftiger Fisch, der Rochen, Schildkröten und Bojen folgt und oft bis ans Boot schwimmt.",
+   "identify": "Langer dunkelbrauner Körper mit hellerem Streifen, flachem Kopf und einer Reihe kurzer einzelner Stacheln auf dem Rücken.",
+   "where": "Bojen, Wracks, Piers und in der Nähe großer Rochen in warmem Küstenwasser.",
+   "when": "An den meisten Küsten Frühling und Sommer.",
+   "tactics": "Such nach Fischen an der Oberfläche und wirf vor sie. Räum das Deck frei, bevor du einen landest, denn sie toben im Boot heftig.",
+   "eating": "Festes, mildes weißes Fleisch.",
+   "care": "Nimm einen großen Kescher oder hake neben dem Boot ab; eine frische Cobia ist an Deck gefährlich.",
+   "baits": [
+    "Lebender Aal",
+    "Lebende Krabbe",
+    "Tintenfisch",
+    "Kleine Fische"
+   ],
+   "lures": [
+    "Bucktail-Jig",
+    "Großer Gummiköder"
+   ],
+   "lookAlikes": {}
+  },
+  "giantTrevally": {
+   "name": "Dickkopf-Stachelmakrele",
+   "summary": "GT, der stärkste Fisch tropischer Riffkanten und der Traum der Popperangler.",
+   "identify": "Hochrückiger silberner bis dunkelgrauer Körper mit steilem Kopf, großem Auge und harten Schuppen vor dem Schwanz.",
+   "where": "Riffpassagen, Kanalmündungen, Flachs und Lagunen mit starker Strömung.",
+   "when": "Warme Monate, bei laufender Tide in der Morgen- und Abenddämmerung.",
+   "tactics": "Wirf an einer Riffkante quer zur Strömung und führe den Köder aggressiv. Fische mit geschlossener Bremse und halte Abstand zu den Korallen.",
+   "eating": "Essbar, aber große Fische können Ciguatera-Gift enthalten.",
+   "care": "Wird fast immer zurückgesetzt. Nimm Einzelhaken ohne Widerhaken und stütze den Körper.",
+   "baits": [
+    "Lebende Fische",
+    "Frischer Fischkopf"
+   ],
+   "lures": [
+    "Großer Popper",
+    "Stickbait",
+    "Metalljig",
+    "Köderfisch-Fliege"
+   ],
+   "lookAlikes": {
+    "crevalleJack": "Die Pferde-Stachelmakrele hat einen dunklen Fleck auf der Brustflosse und lebt im Atlantik."
+   }
+  },
+  "talangQueenfish": {
+   "name": "Königinfisch",
+   "summary": "Ein springfreudiger silberner Tropenfisch, der in flachen Buchten Oberflächenköder nimmt.",
+   "identify": "Flacher, langer silberner Körper mit fünf bis acht dunklen Flecken entlang der oberen Flanke und großem Maul.",
+   "where": "Buchten, Mündungsbereiche, Kais und Strände.",
+   "when": "Warme Monate, am besten in den ersten Stunden der auflaufenden Tide.",
+   "tactics": "Wirf auf jagende Fische an der Oberfläche und kurble schnell mit Pausen ein. Halte die Schnur straff, wenn der Fisch springt.",
+   "eating": "Ordentlicher Speisefisch, wenn ausgeblutet und frisch.",
+   "care": "Die Flossenstacheln können stechen. Vorsichtig anfassen.",
+   "baits": [
+    "Lebende Sardine",
+    "Fischstreifen"
+   ],
+   "lures": [
+    "Popper",
+    "Flacher Metallköder",
+    "Oberflächen-Pencil"
+   ],
+   "lookAlikes": {}
+  },
+  "sailfish": {
+   "name": "Fächerfisch",
+   "summary": "Einer der schnellsten Fische im Meer und ein Klassiker am leichten Hochseegerät.",
+   "identify": "Riesige blaue Rückenflosse wie ein Segel, langer Speer und schlanker dunkelblauer Körper mit blassen Streifen.",
+   "where": "Offenes warmes Wasser, Strömungskanten und Abbrüche, in den Tropen oft küstennah.",
+   "when": "Wenn warme Strömungen den Futterfisch an die Schelfkante drücken; die Saison hängt von der Küste ab.",
+   "tactics": "Schleppe lebende Köderfische oder nimm Drachen und benutze Circle Hooks. Lass den Fisch abdrehen, bevor du Druck machst.",
+   "eating": "Wird selten gegessen und meist zurückgesetzt.",
+   "care": "Lass den Fisch fürs Foto im Wasser und belebe ihn neben dem fahrenden Boot.",
+   "baits": [
+    "Lebender Stöcker",
+    "Montierter Ballyhoo",
+    "Lebende Sardine"
+   ],
+   "lures": [
+    "Geschleppter Oktopusrock",
+    "Teaser mit Fliege"
+   ],
+   "lookAlikes": {}
+  },
+  "wahoo": {
+   "name": "Wahoo",
+   "summary": "Ein einzelgängerischer gestreifter Sprinter des offenen Ozeans, bekannt für rasende erste Fluchten.",
+   "identify": "Sehr langer blau-silberner Körper mit kräftigen senkrechten Streifen, schnabelartiger Schnauze und dicht stehenden Zähnen.",
+   "where": "Abbrüche, Seeberge und Treibgut im blauen Wasser.",
+   "when": "Warme Strömungen; um viele Inseln gibt es die besten Fische in den kühleren Monaten.",
+   "tactics": "Schleppe schnell mit Stahlvorfach entlang der Kante. Werde nach dem ersten Biss nicht langsamer, oft folgen weitere.",
+   "eating": "Ausgezeichnetes weißes, festes Fleisch.",
+   "care": "Die Zähne schneiden bis auf den Knochen. Halte ihn von Füßen und Händen fern.",
+   "baits": [
+    "Montierter Ballyhoo",
+    "Lebender Stöcker"
+   ],
+   "lures": [
+    "Highspeed-Jetköder",
+    "Tief tauchender Wobbler",
+    "Metalljig"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Die Indische Königsmakrele hat eine kürzere Schnauze und dünnere, mattere Streifen."
+   }
+  },
+  "skipjackTuna": {
+   "name": "Echter Bonito",
+   "summary": "Ein kleiner, unermüdlicher Thun, der in großen Schwärmen unter Vögeln frisst.",
+   "identify": "Dunkelblauer Rücken, silberner Bauch mit vier bis sechs langen dunklen Streifen und am größten Teil des Körpers keine Schuppen.",
+   "where": "Offenes Meer und Bänke vor der Küste, manchmal nahe an tiefen Küsten.",
+   "when": "In gemäßigten Meeren die warmen Monate, in den Tropen ganzjährig.",
+   "tactics": "Such nach Vögeln, stopp vor dem Schwarm und wirf kleine Metallköder durch seinen Rand.",
+   "eating": "Dunkles, kräftiges Fleisch, kurz angebraten, getrocknet oder aus der Dose.",
+   "care": "Sofort ausbluten lassen und auf Eis legen: Warm gewordener Thun kann Vergiftungen verursachen.",
+   "baits": [
+    "Lebende Anchovis",
+    "Fischstreifen"
+   ],
+   "lures": [
+    "Kleiner Metalljig",
+    "Federköder",
+    "Schleppblinker"
+   ],
+   "lookAlikes": {
+    "yellowfinTuna": "Der Gelbflossen-Thun hat gelbe Flossen und keine Streifen am Bauch.",
+    "atlanticBonito": "Die Pelamide hat schräge Streifen auf dem Rücken, nicht am Bauch."
+   }
+  },
+  "greaterAmberjack": {
+   "name": "Große Bernsteinmakrele",
+   "summary": "Das Schwergewicht an Wracks und Riffen warmer Meere, gefürchtet für seine erste Flucht in die Tiefe.",
+   "identify": "Bronzener bis silberblauer Körper mit bernsteinfarbenem Streifen und dunklem Band durchs Auge bis zum Rücken.",
+   "where": "Wracks, Seeberge und steile Riffe, meist in 20 bis 100 m.",
+   "when": "Im Mittelmeer spätes Frühjahr bis Herbst, in den Tropen länger.",
+   "tactics": "Lass einen lebenden Köder oder Jig bis oben ans Wrack und stoppe die erste Flucht mit starkem Gerät.",
+   "eating": "Sehr gutes festes Fleisch. In manchen tropischen Gebieten können große Fische Ciguatera-Gift enthalten.",
+   "care": "Mindestmaße sind üblich. Fische aus der Tiefe mit einem Absenkgewicht zurücksetzen.",
+   "baits": [
+    "Lebender Tintenfisch",
+    "Lebende Makrele",
+    "Lebender Hornhecht"
+   ],
+   "lures": [
+    "Metalljig",
+    "Großer Stickbait",
+    "Geschleppter Wobbler"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Die Gelbschwanzmakrele ist schlanker, mit deutlichem gelbem Streifen und gelbem Schwanz."
+   }
+  },
+  "bonefish": {
+   "name": "Grätenfisch",
+   "summary": "Der graue Geist der tropischen Flachs, berühmt für seine erste Flucht an der Fliegenrute.",
+   "identify": "Schlanker, spiegelsilberner Körper, spitze Schnauze über kleinem Maul und tief gegabelte Schwanzflosse.",
+   "where": "Flache Sand- und Seegrasflächen neben Rinnen.",
+   "when": "In den Tropen ganzjährig. Auflaufendes Wasser auf warmen Flachs ist am besten.",
+   "tactics": "Wate leise, such nach Schwanzflossen oder Schatten, wirf davor und lass den Köder sinken, bevor du kurz strippst.",
+   "eating": "Voller Gräten und selten gegessen.",
+   "care": "Sofort mit nassen Händen zurücksetzen, fern von Haien. In vielen Gebieten gilt ausschließlich Catch & Release.",
+   "baits": [
+    "Lebende Garnele",
+    "Kleine Krabbe"
+   ],
+   "lures": [
+    "Kleine Bonefish-Fliege",
+    "Leichter Skimmer-Jig"
+   ],
+   "lookAlikes": {}
+  },
+  "permit": {
+   "name": "Permit",
+   "summary": "Die schwierigste Trophäe der Karibik-Flachs: große Augen, scharfe Sinne und enorme Kraft.",
+   "identify": "Hochrückiger, flacher silberner Körper, stumpfer Kopf, schwarze Sichelschwanzflosse und oft ein orangefarbener Fleck am Bauch.",
+   "where": "Flachs, Rinnenkanten und Wracks.",
+   "when": "Frühling bis Herbst, bei laufender Tide auf warmen Flachs.",
+   "tactics": "Wirf eine Krabbe vor einen fressenden Fisch, lass sie sinken und warte. Beweg sie nur ganz wenig.",
+   "eating": "Gutes Fleisch, aber die meisten werden zurückgesetzt.",
+   "care": "Wenig anfassen und erholt freilassen. In Florida und Belize gelten Limits.",
+   "baits": [
+    "Lebende Krabbe",
+    "Garnelen"
+   ],
+   "lures": [
+    "Krabbenfliege",
+    "Kleiner Bucktail-Jig"
+   ],
+   "lookAlikes": {}
+  },
+  "greatBarracuda": {
+   "name": "Großer Barrakuda",
+   "summary": "Ein langer, zahnbewehrter Lauerjäger, der reglos über Riffen steht und auf alles schießt, was blitzt.",
+   "identify": "Langer silberner Körper, spitzer Kopf mit vorstehendem Unterkiefer, große Fangzähne und dunkle Flecken an der unteren Flanke.",
+   "where": "Riffe, Flachs, Wracks und Häfen in warmen Meeren.",
+   "when": "In den Tropen ganzjährig.",
+   "tactics": "Kurble den Köder so schnell du kannst ein und lass ihn nie stehen. Nimm ein Stahlvorfach.",
+   "eating": "Große Fische enthalten oft Ciguatera-Gift: nicht essen.",
+   "care": "Nimm eine lange Zange. Große Fische im Wasser zurücksetzen.",
+   "baits": [
+    "Lebender Hornhecht",
+    "Fischstreifen"
+   ],
+   "lures": [
+    "Schlauchköder",
+    "Schneller Metallblinker",
+    "Oberflächen-Plug"
+   ],
+   "lookAlikes": {}
+  },
+  "roosterfish": {
+   "name": "Hahnenfisch",
+   "summary": "Der Star mit dem Kamm an den Pazifikstränden von der Baja California bis Ecuador.",
+   "identify": "Silberner Körper mit zwei dunklen gebogenen Streifen und sieben langen, kammartigen Stacheln auf dem Rücken.",
+   "where": "Brandungsstrände, Sandbuchten und Felsnasen nahe am Ufer.",
+   "when": "In Mexiko spätes Frühjahr bis Herbst, weiter südlich ganzjährig.",
+   "tactics": "Schleppe lebende Köderfische langsam knapp außerhalb der Brandung oder wirf weit vom Strand. Warte, bis sich der Fisch mit dem Köder gedreht hat.",
+   "eating": "Schmeckt kaum und wird meist zurückgesetzt.",
+   "care": "Rasch zurücksetzen; der Fisch kämpft bis zur Erschöpfung.",
+   "baits": [
+    "Lebende Meeräsche",
+    "Lebende Sardine"
+   ],
+   "lures": [
+    "Popper",
+    "Stickbait",
+    "Köderfisch-Fliege"
+   ],
+   "lookAlikes": {}
+  },
+  "coralTrout": {
+   "name": "Leopard-Forellenbarsch",
+   "summary": "Der bekannteste Rifffisch des Great Barrier Reef, am Haken wie auf dem Teller.",
+   "identify": "Roter bis brauner Körper voller winziger blauer Punkte, mit gerader Schwanzflosse und kräftigen Fangzähnen.",
+   "where": "Korallenriffe und Abbrüche, meist in 5 bis 40 m.",
+   "when": "Ganzjährig; Schonzeiten schützen in Teilen von Queensland das Laichen.",
+   "tactics": "Treib an der Riffkante entlang und hebe den Fisch sofort von den Korallen weg.",
+   "eating": "Hervorragendes weißes Fleisch, aber große Fische können Ciguatera enthalten, ein Gift, das Kochen nicht zerstört. Folge den örtlichen Hinweisen zu Größe und Gebiet.",
+   "care": "Es gelten strenge Regeln zu Maß, Fangmenge und Schonzeit. Untermaßige Fische vorsichtig zurücksetzen.",
+   "baits": [
+    "Pilchard",
+    "Tintenfisch",
+    "Lebende Fische"
+   ],
+   "lures": [
+    "Gummifisch",
+    "Slow-Metalljig",
+    "Topwater-Popper"
+   ],
+   "lookAlikes": {}
+  },
+  "mulloway": {
+   "name": "Japanischer Adlerfisch",
+   "summary": "Mulloway in Australien, Kob in Südafrika: der große Nachtfisch in Brandung und Flussmündungen.",
+   "identify": "Silbrig-bronzener Körper mit einer Reihe perlmuttartiger Punkte an der Flanke und runder Schwanzflosse.",
+   "where": "Flussmündungen, tiefe Kurven, Brandungsrinnen und Stege.",
+   "when": "Nachts um den Gezeitenwechsel. Die warmen Monate nach Regen sind gut.",
+   "tactics": "Fische einen großen Köder in einer tiefen Rinne durch den Gezeitenwechsel und gib bei der ersten Flucht Schnur.",
+   "eating": "Gutes weißes Fleisch bei mittelgroßen Fischen.",
+   "care": "Die Bestände sind in beiden Ländern niedrig. Große Laichfische zurücksetzen und örtliche Limits beachten.",
+   "baits": [
+    "Lebende Meeräsche",
+    "Tintenfisch",
+    "Fischfilet"
+   ],
+   "lures": [
+    "Großer Gummiköder",
+    "Wobbler mit Tauchschaufel",
+    "Vibrationsköder"
+   ],
+   "lookAlikes": {
+    "meagre": "Der Adlerfisch sieht sehr ähnlich aus, lebt aber im Mittelmeer und Ostatlantik."
+   }
+  },
+  "australianSalmon": {
+   "name": "Australischer Lachs",
+   "summary": "In Neuseeland Kahawai: ein kampfstarker Brandungsfisch, der in großen Schwärmen zieht.",
+   "identify": "Schlanker graugrüner Rücken mit dunklen Punkten, silberner Bauch und dunkel gesäumte gegabelte Schwanzflosse. Kein echter Lachs.",
+   "where": "Brandungsstrände, felsige Landzungen und Flussmündungen.",
+   "when": "Herbst und Winter an australischen Stränden, Sommer an neuseeländischen Flussmündungen.",
+   "tactics": "Wirf Metallköder hinter den Schwarm und kurble gleichmäßig ein. Halte den Druck, wenn er springt.",
+   "eating": "Kräftiges Fleisch, geräuchert gut. Sofort ausbluten lassen.",
+   "care": "Drück bei dichten Schwärmen die Widerhaken an, damit sich leicht abhaken lässt.",
+   "baits": [
+    "Pilchard",
+    "Pipi",
+    "Tintenfisch"
+   ],
+   "lures": [
+    "Flacher Metallköder",
+    "Popper",
+    "Gummiköder"
+   ],
+   "lookAlikes": {}
+  },
+  "silverTrevally": {
+   "name": "Silber-Stachelmakrele",
+   "summary": "Ein kräftiger kleiner Schwarmfisch in den Buchten Südaustraliens und Neuseelands.",
+   "identify": "Silberblauer Körper mit gelblichem Schimmer und gelben Flossen, kleines weiches Maul und harte Schuppen nahe am Schwanz.",
+   "where": "Buchten, Stege, Riffe und Landzungen über Sand.",
+   "when": "Ganzjährig, in Ufernähe am besten in den warmen Monaten.",
+   "tactics": "Nimm leichte Schnur und füttere stetig an. Drille sanft, denn die Lippen reißen leicht.",
+   "eating": "Gut, wenn ausgeblutet und frisch gegessen.",
+   "care": "Kleine Fische zurücksetzen. Viele Bundesstaaten haben Mindestmaße.",
+   "baits": [
+    "Garnele",
+    "Pilchardstück",
+    "Tintenfisch"
+   ],
+   "lures": [
+    "Kleiner Gummiköder",
+    "Micro-Jig"
+   ],
+   "lookAlikes": {}
+  },
+  "blackBream": {
+   "name": "Australische Schwarzbrasse",
+   "summary": "Ein schlauer Mündungsfisch Südaustraliens und Liebling der Angler mit leichten Kunstködern.",
+   "identify": "Hochrückiger goldbronzener bis dunkler Körper mit dunklen Flossen und kleinem Maul.",
+   "where": "Totholz, Brückenpfeiler, Steinpackungen und Flachs in Mündungen und Küstenseen.",
+   "when": "Frühling vor dem Laichen und die warmen Monate. Klare, stille Morgen.",
+   "tactics": "Wirf dicht an Deckung, mit dünner Schnur und langen Pausen.",
+   "eating": "Süßliches weißes Fleisch.",
+   "care": "Wächst langsam und wird bis zu 30 Jahre alt. Die großen zurücksetzen.",
+   "baits": [
+    "Garnele",
+    "Krabbe",
+    "Sandwurm"
+   ],
+   "lures": [
+    "Kleiner Hardbait-Wobbler",
+    "Weicher Grub",
+    "Blade"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Die Gelbflossen-Brasse hat gelbe untere Flossen und lebt an der Ostküste."
+   }
+  },
+  "grassCarp": {
+   "name": "Graskarpfen",
+   "summary": "Ein großer pflanzenfressender Karpfen aus Amur und Jangtse, weltweit in Seen besetzt.",
+   "identify": "Langer, rundlicher olivfarbener Körper mit großen dunkel gesäumten Schuppen, breitem Kopf und ohne Barteln.",
+   "where": "Verkrautete Teiche, Kanäle und träge Flüsse.",
+   "when": "Warme Monate, wenn die Pflanzen wachsen. Ruhige Sonnentage nahe der Oberfläche.",
+   "tactics": "Füttere lautlos mit Schwimmbrot oder Mais an und wirf daneben. Rechne am Kescher mit wildem Widerstand.",
+   "eating": "In Asien viel gegessen. Viele kleine Gräten.",
+   "care": "In vielen westlichen Gewässern muss er zurückgesetzt werden, mancherorts ist er als Krautbekämpfer geschützt.",
+   "baits": [
+    "Mais",
+    "Brot",
+    "Frisches Gras oder Schilf",
+    "Boilie"
+   ],
+   "lures": [
+    "Brotfliege"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Der Karpfen hat vier Barteln und eine lange Rückenflosse."
+   }
+  },
+  "stripedSnakehead": {
+   "name": "Gestreifter Schlangenkopffisch",
+   "summary": "Haruan oder Chevron-Schlangenkopf, der Top-Oberflächenräuber in Asiens Reisfeldern und Teichen.",
+   "identify": "Runder, langer dunkler Körper mit hellem Bauch und schrägen Bändern, Kopf wie eine Schlange.",
+   "where": "Verkrautete Teiche, Reisfelder, Kanäle und Sümpfe.",
+   "when": "Warme Regenmonate. Morgens und am späten Nachmittag.",
+   "tactics": "Lass einen Froschköder übers Kraut hüpfen und zähl bis zwei, bevor du anschlägst.",
+   "eating": "Beliebter Speisefisch, auch in Suppen zur Genesung.",
+   "care": "Fang keine Eltern, die rote Brut bewachen. Setz lebende Fische nie in andere Gewässer um.",
+   "baits": [
+    "Lebender Frosch",
+    "Wurm",
+    "Kleine Fische"
+   ],
+   "lures": [
+    "Froschköder",
+    "Spinnerbait",
+    "Springender Oberflächenfrosch"
+   ],
+   "lookAlikes": {
+    "northernSnakehead": "Der Argus-Schlangenkopffisch hat große dunkle Flecken wie eine Python."
+   }
+  },
+  "northernSnakehead": {
+   "name": "Argus-Schlangenkopffisch",
+   "summary": "Ein kältefester Räuber aus China, Russland und Korea, inzwischen auch im Osten Nordamerikas.",
+   "identify": "Langer brauner Körper mit dunklen pythonartigen Flecken, flachem Kopf und langen Flossen an Rücken und Bauch.",
+   "where": "Flaches Kraut, Altarme und träge Flüsse.",
+   "when": "Spätes Frühjahr bis Frühherbst. Heiße, windstille Tage nahe Deckung.",
+   "tactics": "Wirf auf Krautteppiche und nimm starke Schnur, um den Fisch herauszuziehen.",
+   "eating": "Festes weißes Fleisch, sehr gut.",
+   "care": "In den USA invasiv, dort verlangen die Regeln oft, ihn zu töten. Vor dem Zurücksetzen prüfen.",
+   "baits": [
+    "Lebende Fische",
+    "Frosch",
+    "Wurm"
+   ],
+   "lures": [
+    "Hohlkörperfrosch",
+    "Chatterbait",
+    "Gummifisch"
+   ],
+   "lookAlikes": {
+    "stripedSnakehead": "Der Gestreifte Schlangenkopffisch hat schräge Bänder, keine runden Flecken."
+   }
+  },
+  "giantSnakehead": {
+   "name": "Großer Schlangenkopffisch",
+   "summary": "Toman, der aggressivste Süßwasserfisch Südostasiens.",
+   "identify": "Kräftiger dunkel blauschwarzer Körper mit weißem Bauch und unterbrochenem dunklem Streifen. Jungfische sind orange mit zwei schwarzen Streifen.",
+   "where": "Stauseen, große Flüsse und überschwemmte Wälder.",
+   "when": "Ganzjährig. Früh am Morgen, wenn die Fische zum Atmen aufsteigen.",
+   "tactics": "Achte auf Fische, die an der Oberfläche Luft holen, und wirf sofort hinter den Ring.",
+   "eating": "In vielen Ländern gegessen.",
+   "care": "Lass Eltern mit Brutschwärmen in Ruhe. Achte auf die kräftigen Zähne.",
+   "baits": [
+    "Lebende Fische",
+    "Frosch"
+   ],
+   "lures": [
+    "Topwater-Plug",
+    "Tief laufender Crankbait",
+    "Großer Spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenMahseer": {
+   "name": "Goldener Mahseer",
+   "summary": "Der Tiger der Himalaya-Flüsse und der berühmteste Sportfisch Indiens und Nepals.",
+   "identify": "Goldener Körper mit sehr großen Schuppen, dicken Lippen, zwei Paar Barteln und orangefarbenen Flossen.",
+   "where": "Schnelle, klare Flüsse mit Felsen und tiefen Gumpen im Vorland des Himalaya.",
+   "when": "Vor und nach dem Monsun, etwa März bis Mai und September bis November.",
+   "tactics": "Wirf oberhalb eines Gumpens quer zur Strömung und lass den Köder herumschwingen. Die erste Flucht flussab ist lang.",
+   "eating": "Nicht entnehmen: Die Art ist stark gefährdet.",
+   "care": "Stark gefährdet. Nur Catch & Release, mit Einzelhaken ohne Widerhaken und Erlaubnis, wo verlangt.",
+   "baits": [
+    "Teigkugel",
+    "Kleine lebende Fische"
+   ],
+   "lures": [
+    "Blinker",
+    "Spinner",
+    "Tauchwobbler",
+    "Streamerfliege"
+   ],
+   "lookAlikes": {}
+  },
+  "rohu": {
+   "name": "Rohu",
+   "summary": "Einer der wichtigsten Flusskarpfen Südasiens, bei Anglern und Köchen in Indien und Bangladesch beliebt.",
+   "identify": "Silbergrauer Körper mit rötlichen Schuppenmitten, kleines Maul mit gefransten Lippen und rötliche Flossen.",
+   "where": "Flüsse, große Teiche und Stauseen; frisst in mittlerer Tiefe und am Grund.",
+   "when": "Warme Monate. Früh morgens und abends.",
+   "tactics": "Füttere an einer Stelle mit aromatisiertem Teig an und fische mit leichter Pose oder Grundmontage. Die Bisse sind zaghaft.",
+   "eating": "Einer der meistgegessenen Fische Südasiens.",
+   "care": "In vielen Bundesstaaten während der Laichzeit im Monsun geschont.",
+   "baits": [
+    "Teigkugel",
+    "Brot",
+    "Wurm"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "catla": "Der Catla hat einen viel größeren Kopf und ein nach oben gerichtetes Maul."
+   }
+  },
+  "catla": {
+   "name": "Catla",
+   "summary": "Ein schwerer Karpfen mit großem Kopf aus Südasiens Flüssen und Wasserbecken.",
+   "identify": "Sehr großer Kopf, breites oberständiges Maul ohne Barteln, hochrückiger grausilberner Körper.",
+   "where": "Stauseen, Wasserbecken und träge Flüsse; frisst nahe der Oberfläche.",
+   "when": "Warme Monate, am besten an ruhigen Morgen.",
+   "tactics": "Fische an der Pose mit weichem Köder in mittlerer Tiefe über einer Wolke feinen Futters.",
+   "eating": "Beliebter Speisefisch.",
+   "care": "Schonzeiten beachten; den schweren Körper beim Zurücksetzen stützen.",
+   "baits": [
+    "Teigkugel mit Lockstoff",
+    "Brot",
+    "Reiskleie"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "rohu": "Der Rohu hat einen kleinen Kopf und ein unterständiges Maul mit gefransten Lippen."
+   }
+  },
+  "mandarinFish": {
+   "name": "Mandarinbarsch",
+   "summary": "Ein gemusterter Lauerjäger und einer der berühmtesten Fische Chinas.",
+   "identify": "Gelbbrauner Körper mit unregelmäßigen dunklen Flecken, hohem Rücken und großem Maul.",
+   "where": "Steine, versunkenes Holz und Krautkanten in Seen und Flüssen.",
+   "when": "Frühling bis Herbst. Nachts und an trüben Tagen.",
+   "tactics": "Lass einen kleinen Gummiköder langsam zwischen den Steinen über den Grund hüpfen.",
+   "eating": "Sehr geschätzt, meist gedämpft.",
+   "care": "Die Stacheln sind leicht giftig. Am Jangtse und anderswo gelten Schonzeiten.",
+   "baits": [
+    "Lebende Fische",
+    "Garnelen"
+   ],
+   "lures": [
+    "Gummiköder am Jigkopf",
+    "Kleiner Spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "taimen": {
+   "name": "Taimen",
+   "summary": "Der größte Lachsfisch der Welt, ein Wolf der Flüsse Sibiriens und der Mongolei.",
+   "identify": "Langer, schlanker Körper mit flachem Kopf, graugrüner bis rötlicher Färbung, kleinen dunklen Punkten und rotem Schwanz.",
+   "where": "Tiefe Gumpen und schnelle Züge kalter, sauberer Flüsse.",
+   "when": "Juni sowie September bis Oktober. Dämmerung und Nacht.",
+   "tactics": "Lass im letzten Licht ein großes Mausmuster über den Auslauf eines Gumpens schwingen.",
+   "eating": "Nicht entnehmen: Die Art ist bedroht.",
+   "care": "Bedroht. Jeden Fisch zurücksetzen, mit Einzelhaken ohne Widerhaken. In der Mongolei ist eine Lizenz nötig.",
+   "baits": [],
+   "lures": [
+    "Großer Mausköder",
+    "Großer Blinker",
+    "Gliederwobbler",
+    "Streamerfliege"
+   ],
+   "lookAlikes": {
+    "lenok": "Der Lenok ist viel kleiner, mit kleinem Maul und dunklen Punkten."
+   }
+  },
+  "amurPike": {
+   "name": "Amurhecht",
+   "summary": "Der gepunktete Hecht des Amurbeckens.",
+   "identify": "Silberner bis blassgrüner Körper voller dunkler runder Punkte, mit entenschnabelartiger Schnauze.",
+   "where": "Verkrautete Buchten, Nebenarme und ruhige Strecken des Amur-Systems.",
+   "when": "Frühling nach dem Laichen und Herbst.",
+   "tactics": "Wirf mit Stahlvorfach an Krautkanten entlang und variiere das Tempo.",
+   "eating": "Gutes weißes Fleisch mit Y-Gräten.",
+   "care": "In Russland im Frühling geschont. Nimm eine lange Zange.",
+   "baits": [
+    "Lebende Fische",
+    "Toter Fisch"
+   ],
+   "lures": [
+    "Blinker",
+    "Spinner",
+    "Jerkbait",
+    "Gummifisch"
+   ],
+   "lookAlikes": {
+    "northernPike": "Der Hecht hat helle Flecken auf grünem Körper; der Amurhecht hat dunkle Punkte auf hellem."
+   }
+  },
+  "lenok": {
+   "name": "Lenok",
+   "summary": "Ein forellenähnlicher Fisch kalter Flüsse von Sibirien bis Korea.",
+   "identify": "Goldbrauner bis dunkler Körper mit vielen dunklen Punkten, rötlichen Flecken zur Laichzeit und kleinem Maul.",
+   "where": "Kalte, steinige Flüsse und Bergseen.",
+   "when": "Frühsommer und Herbst.",
+   "tactics": "Befische Ein- und Ausläufe der Gumpen mit kleinen Spinnern oder einer treibenden Fliege.",
+   "eating": "Gut, aber wo er selten ist besser zurücksetzen.",
+   "care": "In Südkorea und Teilen Chinas geschützt.",
+   "baits": [
+    "Wurm",
+    "Grashüpfer"
+   ],
+   "lures": [
+    "Kleiner Spinner",
+    "Mausköder",
+    "Trockenfliege",
+    "Nymphe"
+   ],
+   "lookAlikes": {
+    "taimen": "Der Taimen hat einen flachen, breiten Kopf und ein viel größeres Maul."
+   }
+  },
+  "ayu": {
+   "name": "Ayu",
+   "summary": "Der „Süßfisch“ japanischer Flüsse, berühmt für das Angeln mit einem lebenden Lockfisch.",
+   "identify": "Schlanker olivsilberner Körper mit gelbem Fleck hinter den Kiemen und kleiner Fettflosse.",
+   "where": "Klare, steinige Flüsse mit Algen auf den Steinen.",
+   "when": "Juni bis September in Japan.",
+   "tactics": "Ein Ayu mit Revier greift den Lockfisch an, der eindringt, und bleibt an den Schlepphaken hängen.",
+   "eating": "Eine Sommerdelikatesse, gesalzen und gegrillt.",
+   "care": "In Japan braucht man eine Flusskarte. Die Saisonzeiten sind streng.",
+   "baits": [
+    "Lebender Lock-Ayu"
+   ],
+   "lures": [
+    "Wobbler in Ayu-Form",
+    "Kleine Nassfliege"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSpottedChar": {
+   "name": "Japan-Saibling",
+   "summary": "Iwana, der Saibling der Bergoberläufe Japans und des russischen Fernen Ostens.",
+   "identify": "Dunkler Körper mit hellen runden Punkten, weiß gesäumten unteren Flossen und ohne schwarze Punkte.",
+   "where": "Kalte Quellbäche, Gumpen und Bergseen; manche wandern ins Meer.",
+   "when": "Frühling bis September.",
+   "tactics": "Nähere dich von unterhalb und lass den Köder in kleine Kehrwasser hinter Steinen fallen.",
+   "eating": "Gut mit Salz gegrillt.",
+   "care": "Die örtlichen Bestände sind klein. Die meisten zurücksetzen und Schonzeiten einhalten.",
+   "baits": [
+    "Wurm",
+    "Lachsei",
+    "Insektenlarve"
+   ],
+   "lures": [
+    "Kleiner Spinner",
+    "Sinkender Wobbler",
+    "Trockenfliege"
+   ],
+   "lookAlikes": {
+    "arcticChar": "Der Wandersaibling hat kleinere, oft rosa Punkte und lebt weiter nördlich."
+   }
+  },
+  "masuSalmon": {
+   "name": "Masu-Lachs",
+   "summary": "Yamame im Bach und Sakuramasu aus dem Meer: der Kirschlachs Japans.",
+   "identify": "Flussfische sind silbern mit dunklen ovalen Binden; Meerfische glänzen silbern mit wenigen Punkten.",
+   "where": "Kühle Flüsse und Küsten Japans, Koreas und Ostrusslands.",
+   "when": "Aufstieg aus dem Meer im Frühling zur Kirschblüte; Bachfische bis September.",
+   "tactics": "Lass für Meerfische einen Blinker langsam durch tiefe Züge schwingen. Für Yamame kleine Wobbler stromauf führen.",
+   "eating": "Sehr feines rosa Fleisch.",
+   "care": "In Japan gelten Schonzeiten und Flusskarten.",
+   "baits": [
+    "Lachsei",
+    "Wurm"
+   ],
+   "lures": [
+    "Blinker",
+    "Sinkender Wobbler",
+    "Nassfliege"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Der Silberlachs hat Punkte auf dem oberen Schwanzlappen und weißes Zahnfleisch."
+   }
+  },
+  "gibelCarp": {
+   "name": "Giebel",
+   "summary": "Der robuste silberne Verwandte des Goldfischs, verbreitet von Sibirien bis zur Donau und auf dem Balkan.",
+   "identify": "Silbergrauer, hochrückiger Körper mit großen Schuppen, ohne Barteln und mit gerader oder leicht eingebuchteter Rückenflosse.",
+   "where": "Teiche, träge Flüsse, Kanäle und brackige Lagunen.",
+   "when": "Frühling bis Herbst. Frisst früh und spät.",
+   "tactics": "Fische mit leichter Pose nahe am Kraut und füttere oft und wenig.",
+   "eating": "In Osteuropa und Asien gegessen, aber grätenreich.",
+   "care": "Nicht in andere Gewässer umsetzen: Er verdrängt andere Fische.",
+   "baits": [
+    "Wurm",
+    "Made",
+    "Mais",
+    "Teig"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "crucianCarp": "Die Karausche ist goldfarben und hat eine gerundete Rückenflosse.",
+    "commonCarp": "Der Karpfen hat Barteln."
+   }
+  },
+  "amurCatfish": {
+   "name": "Amur-Wels",
+   "summary": "Namazu, der Nachtwels der Flüsse und Reiskanäle Ostasiens.",
+   "identify": "Dunkler, schuppenloser Körper, breiter flacher Kopf, bei Erwachsenen vier Barteln und eine sehr lange Afterflosse.",
+   "where": "Träge Flüsse, Kanäle, Teiche und Wehre.",
+   "when": "Spätes Frühjahr bis Herbst. Nachts nach Regen.",
+   "tactics": "Kurble nach Einbruch der Dunkelheit einen lauten Oberflächenköder langsam am Ufer entlang und warte, bis du das Gewicht spürst.",
+   "eating": "Vielerorts gegessen, oft gebraten.",
+   "care": "Nimm einen Fischgreifer und setze große Fische zurück.",
+   "baits": [
+    "Wurm",
+    "Frosch",
+    "Fischstreifen"
+   ],
+   "lures": [
+    "Lauter Oberflächenwobbler",
+    "Jitterbug",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Der Wels hat sechs Barteln und wird weit größer."
+   }
+  },
+  "crevalleJack": {
+   "name": "Pferde-Stachelmakrele",
+   "summary": "Eine Bulldogge von einem Fisch, die auf beiden Seiten des Atlantiks Futterfische gegen Strände und Kaimauern treibt.",
+   "identify": "Hochrückiger silbergelber Körper, steiler Kopf, ein dunkler Fleck auf dem Kiemendeckel und einer auf der Brustflosse.",
+   "where": "Strände, Einfahrten, Häfen und Flussmündungen.",
+   "when": "Warme Monate, in den Tropen ganzjährig. Achte auf springende Futterfische.",
+   "tactics": "Wirf mitten in die Jagd und kurble schnell ein. Mach dich auf einen langen, zähen Drill gefasst.",
+   "eating": "Dunkles, kräftiges Fleisch; sofort ausbluten lassen.",
+   "care": "Wird meist zurückgesetzt. Am Schwanzstiel fassen und den Bauch stützen.",
+   "baits": [
+    "Lebende Meeräsche",
+    "Garnelen",
+    "Fischstücke"
+   ],
+   "lures": [
+    "Popper",
+    "Metallblinker",
+    "Gummifisch"
+   ],
+   "lookAlikes": {
+    "giantTrevally": "Die Dickkopf-Stachelmakrele lebt im Indischen und Pazifischen Ozean und hat keinen Fleck auf der Brustflosse."
+   }
+  },
+  "leerfish": {
+   "name": "Große Gabelmakrele",
+   "summary": "Garrick in Südafrika, Leerfish im Mittelmeer: ein schnittiger Oberflächenjäger an Flussmündungen und Stränden.",
+   "identify": "Langer, flacher silberner Körper mit dunkler, welliger Seitenlinie und ohne sichtbare Schuppen.",
+   "where": "Flussmündungen, Strände, Häfen und Lagunen.",
+   "when": "In KwaZulu-Natal Herbst und Winter, im Mittelmeer spätes Frühjahr bis Herbst.",
+   "tactics": "Lass eine lebende Meeräsche knapp hinter den Brechern schwimmen. Gib dem Fisch Zeit, den Köder zu drehen.",
+   "eating": "Mäßiger Speisefisch, lebend mehr wert.",
+   "care": "Große Fische zurücksetzen; in Südafrika gelten strenge Fanglimits.",
+   "baits": [
+    "Lebende Meeräsche",
+    "Lebender Blaufisch"
+   ],
+   "lures": [
+    "Oberflächen-Pencil",
+    "Popper",
+    "Große Gummifische"
+   ],
+   "lookAlikes": {}
+  },
+  "galjoen": {
+   "name": "Galjoen",
+   "summary": "Südafrikas Nationalfisch, zu Hause im weißen Wasser an von Wellen gepeitschten Felsen.",
+   "identify": "Hochrückiger, ovaler dunkler Körper, der von Silber bis Schwarz wechselt, mit dicken Lippen und kräftigen Flossen.",
+   "where": "Brandung über Felsen und Tangrinnen an der Kap- und Namibia-Küste.",
+   "when": "Nur außerhalb der Schonzeit, in den kühleren Monaten. Raues, schäumendes Wasser ist am besten.",
+   "tactics": "Fische einen kleinen, starken Haken im schäumenden Wasser dicht an den Felsen.",
+   "eating": "Gehaltvolles, dunkel geädertes Fleisch, traditionell über Glut gegrillt.",
+   "care": "Es gelten eine Schonzeit und ein kleines Fanglimit, der Verkauf ist verboten.",
+   "baits": [
+    "Roter Köder (Seescheide)",
+    "Muschel",
+    "Weiße Muschel",
+    "Sandwurm"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "whitemouthCroaker": {
+   "name": "Weißmaul-Umberfisch",
+   "summary": "Corvina oder Corvina rubia, der Alltagsfang an Stränden von der Karibik bis zum Río de la Plata.",
+   "identify": "Silberner Körper mit goldenem Schimmer, schrägen dunklen Linien auf dem Rücken und winzigen Barteln am Kinn.",
+   "where": "Brandung, Mündungen und schlammige Buchten.",
+   "when": "In Argentinien und Uruguay Frühling und Sommer, weiter nördlich ganzjährig.",
+   "tactics": "Wirf eine Grundmontage hinter die erste Sandbank und halte die Rute: Die Bisse kommen deutlich und schnell.",
+   "eating": "Gutes weißes Fleisch.",
+   "care": "Kleine Fische zurücksetzen. Beim Landen gibt er knurrende Laute von sich.",
+   "baits": [
+    "Garnelen",
+    "Tintenfisch",
+    "Fischstreifen",
+    "Wurm"
+   ],
+   "lures": [
+    "Kleiner Gummiköder"
+   ],
+   "lookAlikes": {}
+  },
+  "fineFlounder": {
+   "name": "Peruanische Flunder",
+   "summary": "Lenguado, der begehrteste Strandfisch Perus und Nordchiles.",
+   "identify": "Linksäugiger Plattfisch, braun mit hellen und dunklen Flecken und breitem, bezahntem Maul.",
+   "where": "Sandstrände, Flussmündungen und Rinnen zwischen Felsen.",
+   "when": "Spätes Frühjahr bis Herbst, bei ruhiger See und klarem Wasser.",
+   "tactics": "Lauf den Strand ab und such jede Rinne mit langsamer Führung dicht über Grund ab.",
+   "eating": "Der klassische Fisch für Ceviche.",
+   "care": "Mindestmaß beachten; kleine Flundern zurücksetzen.",
+   "baits": [
+    "Lebender Ährenfisch",
+    "Sandkrebs"
+   ],
+   "lures": [
+    "Gummifisch",
+    "Wobbler",
+    "Metallblinker"
+   ],
+   "lookAlikes": {}
+  },
+  "corvinaDrum": {
+   "name": "Corvina",
+   "summary": "Die Corvina aus Chile und Peru, ein kräftiger Strandfisch, der nachts und im schäumenden Wasser beißt.",
+   "identify": "Silberner Körper mit graublauem Rücken, leicht gewölbtem Profil und gerader Schwanzflosse.",
+   "where": "Brandungsstrände, Felsnasen und Flussmündungen.",
+   "when": "Frühling und Sommer. Dämmerung und Nacht bei mäßiger Dünung.",
+   "tactics": "Wirf weit in die Rinne hinter der ersten Welle und halte die Schnur straff.",
+   "eating": "Ausgezeichnetes weißes Fleisch, beliebt für Ceviche.",
+   "care": "Die Bestände wurden stark befischt. Mindestmaße einhalten.",
+   "baits": [
+    "Sandkrebs",
+    "Schwertmuschel",
+    "Fischstreifen"
+   ],
+   "lures": [
+    "Wobbler",
+    "Metalljig",
+    "Gummifisch"
+   ],
+   "lookAlikes": {}
+  },
+  "turbot": {
+   "name": "Steinbutt",
+   "summary": "Der König der Plattfische, von der Nordsee bis zum Schwarzen Meer, wo er Kalkan heißt.",
+   "identify": "Fast runder, linksäugiger Körper ohne Schuppen, aber mit knöchernen Höckern, sandbraun mit feinen Punkten bis auf den Schwanz.",
+   "where": "Sand-, Kies- und Muschelbänke, 5 bis 70 m.",
+   "when": "Frühling im Schwarzen Meer und in der Ostsee, Frühling bis Herbst in Nordsee und Ärmelkanal.",
+   "tactics": "Treib mit langem Vorfach und ganzen kleinen Fischen über die Hänge der Sandbänke. Warte mit dem Anschlag.",
+   "eating": "Gehört zu den feinsten Meeresfischen überhaupt.",
+   "care": "In mehreren Schwarzmeerländern im Frühling geschont. Fast überall gilt ein Mindestmaß.",
+   "baits": [
+    "Lebender Sandaal",
+    "Fischstreifen",
+    "Sprotte"
+   ],
+   "lures": [
+    "Gummi-Sandaal",
+    "Blinker mit Köder"
+   ],
+   "lookAlikes": {
+    "flounder": "Die Flunder hat raue Stellen entlang der Seitenlinie und keine großen Knochenhöcker auf dem Körper."
+   }
+  },
+  "horseMackerel": {
+   "name": "Stöcker",
+   "summary": "Auch Bastardmakrele genannt, ein Schwarmfisch für Pier und Boot von Norwegen bis Westafrika.",
+   "identify": "Schlanker silbergrüner Körper, großes Auge, dunkler Fleck am Kiemendeckel und eine Reihe harter Schuppen an der Flanke.",
+   "where": "Häfen, Piers und freies Wasser über Sand und Riff.",
+   "when": "Sommer und Herbst, am besten in der Dämmerung und nach Dunkelwerden.",
+   "tactics": "Lass ein Federvorfach bis ins Mittelwasser, finde die Tiefe des Schwarms und bleib dabei.",
+   "eating": "Schmackhaft, am besten frisch geräuchert oder gegrillt.",
+   "care": "Achte auf die spitzen Stacheln an der Afterflosse und die harten Seitenschuppen.",
+   "baits": [
+    "Fischstreifen",
+    "Sandwurm",
+    "Garnelen"
+   ],
+   "lures": [
+    "Federvorfach",
+    "Micro-Jig",
+    "Kleiner Jigkopf"
+   ],
+   "lookAlikes": {
+    "atlanticMackerel": "Die Makrele hat wellige dunkle Streifen auf dem Rücken und keine harten Seitenschuppen.",
+    "mediterraneanHorseMackerel": "Der Mittelmeer-Stöcker hat schmalere Seitenschuppen, die vorne klein bleiben."
+   }
+  },
+  "mediterraneanHorseMackerel": {
+   "name": "Mittelmeer-Stöcker",
+   "summary": "Stavrida oder Istavrit, der meistgefangene Fisch an den Piers des Schwarzen Meeres.",
+   "identify": "Kleiner schlanker Körper mit graugrünem Rücken, silberner Flanke und schmaler Reihe harter Schuppen.",
+   "where": "Piers, Häfen und Küstenwasser in dichten Schwärmen.",
+   "when": "Mai bis November im Schwarzen Meer. Abends kommen die Schwärme dicht ans Ufer.",
+   "tactics": "Hebe und senke eine Kette kleiner Federhaken durchs Wasser, bis du den Schwarm findest.",
+   "eating": "Sehr gut gebraten oder leicht gesalzen.",
+   "care": "Nimm nur, was du essen wirst. In den Schwarzmeerländern gelten Mindestmaße.",
+   "baits": [
+    "Garnelenstück",
+    "Fischstreifen",
+    "Sandwurm"
+   ],
+   "lures": [
+    "Federvorfach",
+    "Winziger Gummiköder"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Der Stöcker hat breite Seitenschuppen entlang der ganzen Linie und wird größer."
+   }
+  },
+  "redMullet": {
+   "name": "Rotbarbe",
+   "summary": "Barabulka oder Barbun, ein kleiner, schmackhafter Grundfisch des Mittelmeers und Schwarzen Meers.",
+   "identify": "Rosa bis roter Körper, steiler stumpfer Kopf und zwei lange Barteln am Kinn.",
+   "where": "Sand und Schlamm vom Strand bis in tiefes Wasser.",
+   "when": "Spätes Frühjahr bis Herbst; im Frühherbst strandnah.",
+   "tactics": "Fische kleine Haken mit leichtem Blei am Grund und beweg es ab und zu, um Sand aufzuwirbeln.",
+   "eating": "Eine Delikatesse, im Ganzen gebraten.",
+   "care": "Es gelten Mindestmaße. Die kleinsten Fische zurücksetzen.",
+   "baits": [
+    "Sandwurm",
+    "Garnelen",
+    "Muschel"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "goldenGreyMullet": {
+   "name": "Goldmeeräsche",
+   "summary": "Die häufigste Meeräsche an den Stränden des Schwarzen Meers und des Mittelmeers.",
+   "identify": "Graublauer Rücken, silberne Flanken mit goldenem Fleck auf dem Kiemendeckel und dünne Lippen.",
+   "where": "Flache Strände, Lagunen, Häfen und Flussmündungen.",
+   "when": "Frühling bis Spätherbst, die stärksten Züge im September und Oktober.",
+   "tactics": "Biete vom Strand einen auftreibenden Sandwurm knapp über Grund an, in Häfen Brot unter leichter Pose.",
+   "eating": "Gutes Fleisch aus sauberem Wasser.",
+   "care": "Das weiche Maul reißt aus: Nimm einen Kescher.",
+   "baits": [
+    "Sandwurm",
+    "Brot",
+    "Teig"
+   ],
+   "lures": [
+    "Kleiner Spinner mit Wurm"
+   ],
+   "lookAlikes": {
+    "flatheadGreyMullet": "Die Großkopfmeeräsche hat einen breiten, flachen Kopf und Fettlider."
+   }
+  },
+  "flatheadGreyMullet": {
+   "name": "Großkopfmeeräsche",
+   "summary": "Eine Meeräsche warmer Küsten weltweit, oft springend in Häfen und Lagunen zu sehen.",
+   "identify": "Kräftiger grausilberner Körper, breiter flacher Kopf, Fettlider und schwache Längsstreifen an der Flanke.",
+   "where": "Mündungen, Lagunen, Häfen und Flussunterläufe.",
+   "when": "Warme Monate, große Züge im Herbst.",
+   "tactics": "Locke die Fische mit Brot nach oben und biete einen kleinen Haken an sehr dünner Schnur an.",
+   "eating": "Frisch gut; der Rogen wird als Bottarga oder Karasumi getrocknet.",
+   "care": "Keschern statt hochheben. Iss keine Fische aus verschmutzten Häfen.",
+   "baits": [
+    "Brot",
+    "Teig",
+    "Algen",
+    "Sandwurm"
+   ],
+   "lures": [
+    "Brotfliege"
+   ],
+   "lookAlikes": {
+    "goldenGreyMullet": "Die Goldmeeräsche hat einen goldenen Fleck auf dem Kiemendeckel und einen schmaleren Kopf."
+   }
+  },
+  "roundGoby": {
+   "name": "Schwarzmundgrundel",
+   "summary": "Ein kleiner Grundfisch aus Schwarzem und Kaspischem Meer, der sich bis in Ostsee, Rhein und die Großen Seen ausgebreitet hat.",
+   "identify": "Graubraun marmorierter Körper, großer Kopf, schwarzer Fleck auf der ersten Rückenflosse und zu einem Saugnapf verwachsene Bauchflossen.",
+   "where": "Steine, Hafenmauern und Muschelbänke.",
+   "when": "Frühling bis Herbst, den ganzen Tag.",
+   "tactics": "Lass einen kleinen Haken neben Steine sinken und warte Sekunden.",
+   "eating": "Rund ums Schwarze Meer ein klassischer Snack, gebraten oder getrocknet.",
+   "care": "In Ostsee, Westeuropa und Nordamerika invasiv: vor dem Zurücksetzen die örtlichen Regeln prüfen und nie als lebenden Köder verwenden.",
+   "baits": [
+    "Wurm",
+    "Garnelen",
+    "Muschel"
+   ],
+   "lures": [
+    "Winziger Gummiköder"
+   ],
+   "lookAlikes": {}
+  },
+  "ponticShad": {
+   "name": "Schwarzmeer-Maifisch",
+   "summary": "Der wandernde Maifisch des Schwarzen Meers, bekannt als Donauhering.",
+   "identify": "Schlanker silberner Körper mit blaugrünem Rücken, tiefer Kerbe im Oberkiefer und großen Zähnen.",
+   "where": "Schwarzes und Asowsches Meer; steigt im Frühling in Donau, Dnepr und Don auf.",
+   "when": "März bis Juni in den Flüssen.",
+   "tactics": "Wirf kleine blanke Köder quer zur Strömung und lass sie tief herumschwingen.",
+   "eating": "Fett und gesalzen oder gegrillt begehrt.",
+   "care": "Während Teilen des Aufstiegs geschützt oder gesperrt. Die Bestände gehen zurück.",
+   "baits": [],
+   "lures": [
+    "Kleiner Blinker",
+    "Federvorfach",
+    "Kleiner Spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticBonito": {
+   "name": "Pelamide",
+   "summary": "In der Türkei Palamut: ein schneller kleiner Thun, dessen Herbstzug den Bosporus füllt.",
+   "identify": "Stahlblauer Rücken mit schrägen dunklen Streifen, silberner Bauch und großes bezahntes Maul.",
+   "where": "Offene Küste, Meerengen und Landzungen nahe der Oberfläche.",
+   "when": "September bis November im Schwarzen Meer und Bosporus; Frühling und Herbst im Mittelmeer.",
+   "tactics": "Schleppe oder wirf kleine Metallköder durch den Schwarm und kurble schnell ein.",
+   "eating": "Gehaltvolles Fleisch, gegrillt oder als Lakerda gesalzen.",
+   "care": "Sofort ausbluten lassen und kühlen.",
+   "baits": [
+    "Lebender Stöcker",
+    "Fischstreifen"
+   ],
+   "lures": [
+    "Federvorfach",
+    "Metalljig",
+    "Schleppblinker"
+   ],
+   "lookAlikes": {
+    "skipjackTuna": "Der Echte Bonito hat Streifen am Bauch, nicht auf dem Rücken."
+   }
+  },
+  "commonDentex": {
+   "name": "Zahnbrasse",
+   "summary": "Die stärkste Brasse der Mittelmeerriffe und eine Trophäe geduldiger Angler.",
+   "identify": "Hochrückiger stahlblauer Körper mit kleinen dunklen Punkten, rosa Schimmer und großen fangzahnartigen Zähnen.",
+   "where": "Felshänge, Abbrüche und Wracks von 10 bis 100 m.",
+   "when": "Frühling und Herbst.",
+   "tactics": "Schleppe einen lebenden Kalmar langsam dicht über Grund an einer Abbruchkante entlang.",
+   "eating": "Ausgezeichnetes weißes Fleisch.",
+   "care": "Als gefährdet eingestuft. Wenig entnehmen und örtliche Limits beachten.",
+   "baits": [
+    "Lebender Tintenfisch",
+    "Lebender Hornhecht",
+    "Lebende Gelbstriemenbrasse"
+   ],
+   "lures": [
+    "Slow-Metalljig",
+    "Inchiku",
+    "Kabura"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSeabream": {
+   "name": "Geißbrasse",
+   "summary": "Sargo oder Sargus, die Brasse im schäumenden Wasser felsiger Mittelmeer- und Atlantikküsten.",
+   "identify": "Ovaler silberner Körper mit dünnen dunklen Streifen, dunklem Ring vor dem Schwanz und kräftigen Vorderzähnen.",
+   "where": "Umspülte Felsen, Molen und Muschelbänke.",
+   "when": "Ganzjährig; raue See nach einem Sturm ist am besten.",
+   "tactics": "Fische mit Pose oder leichtem Blei im schäumenden Wasser nahe den Felsen.",
+   "eating": "Gegrillt sehr gut.",
+   "care": "Es gelten Mindestmaße. Achte auf die Stacheln.",
+   "baits": [
+    "Krabbe",
+    "Muschel",
+    "Garnelen",
+    "Brot"
+   ],
+   "lures": [
+    "Kleiner Gummiköder"
+   ],
+   "lookAlikes": {
+    "giltheadBream": "Die Goldbrasse hat ein goldenes Band zwischen den Augen und keinen dunklen Ring am Schwanz."
+   }
+  },
+  "meagre": {
+   "name": "Adlerfisch",
+   "summary": "Der größte Umberfisch des Mittelmeers und Ostatlantiks.",
+   "identify": "Langer silbrig-bronzener Körper, innen goldgelbes Maul, wellige Reihe heller Punkte und gerade bis gerundete Schwanzflosse.",
+   "where": "Flussmündungen, Brandungsstrände, Lagunen und Riffe.",
+   "when": "Frühling bis Herbst. Dämmerung und Nacht um den Gezeitenwechsel.",
+   "tactics": "Such die Rinnen der Mündungen mit einem langsam und tief geführten Gummiköder ab oder biete eine lebende Meeräsche grundnah an.",
+   "eating": "Sehr gutes festes weißes Fleisch.",
+   "care": "Kleine Fische zurücksetzen: Der Adlerfisch wird erst mit etwa 60 bis 80 cm geschlechtsreif.",
+   "baits": [
+    "Lebende Meeräsche",
+    "Sepia",
+    "Tintenfisch"
+   ],
+   "lures": [
+    "Große Gummifische",
+    "Wobbler"
+   ],
+   "lookAlikes": {
+    "mulloway": "Der Japanische Adlerfisch lebt in Australien, im südlichen Afrika und in Ostasien.",
+    "europeanSeaBass": "Der Wolfsbarsch hat zwei deutlich getrennte Rückenflossen und Stacheln am Kiemendeckel."
+   }
+  },
+  "haddock": {
+   "name": "Schellfisch",
+   "summary": "Ein Dorschverwandter kalter Nordmeere, beliebt bei Bootsanglern und in Fish-and-Chips-Läden.",
+   "identify": "Grauer Rücken, schwarze Seitenlinie, ein dunkler „Daumenabdruck“ über der Brustflosse und eine winzige Bartel.",
+   "where": "Sand-, Kies- und Muschelgrund, meist 40 bis 150 m.",
+   "when": "Vom Boot Frühling bis Herbst. In manchen Fjorden ganzjährig ufernah.",
+   "tactics": "Fische kleine beköderte Haken direkt am Grund und schlag sanft an.",
+   "eating": "Ausgezeichnet, frisch oder geräuchert.",
+   "care": "Fische aus tiefem Wasser überleben das Zurücksetzen selten: Hör auf, wenn du genug hast.",
+   "baits": [
+    "Muschel",
+    "Sandwurm",
+    "Tintenfischstreifen",
+    "Garnelen"
+   ],
+   "lures": [
+    "Kleiner Pilker mit beköderten Haken"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Der Dorsch hat eine helle Seitenlinie und keinen dunklen Schulterfleck."
+   }
+  },
+  "ling": {
+   "name": "Leng",
+   "summary": "Ein langer, starker Wrack- und Rifffisch des Nordostatlantiks.",
+   "identify": "Aalartiger braun marmorierter Körper, lange zweite Rückenflosse, eine Bartel und kräftige Zähne.",
+   "where": "Wracks und rauer Grund, meist 60 bis 400 m.",
+   "when": "Frühling bis Herbst, wenn Boote die tiefen Stellen erreichen.",
+   "tactics": "Fische einen großen Fischköder an starker Schnur knapp über dem Wrack und heb sofort an.",
+   "eating": "Festes weißes Fleisch, auch getrocknet und gesalzen.",
+   "care": "Wenige überleben das Heraufholen aus der Tiefe. Nimm nur, was du brauchst.",
+   "baits": [
+    "Ganze Makrele",
+    "Tintenfisch",
+    "Fischstreifen"
+   ],
+   "lures": [
+    "Schwerer Pilker",
+    "Große Gummifische"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticHalibut": {
+   "name": "Weißer Heilbutt",
+   "summary": "Der Riesenplattfisch Norwegens, Islands und Kanadas und der Traumfang beim Bootsangeln im Norden.",
+   "identify": "Sehr großer rechtsäugiger Plattfisch, oben dunkel, unten weiß, mit eingebuchteter Schwanzflosse.",
+   "where": "Sand und Hänge neben starker Strömung, 10 bis 200 m.",
+   "when": "Mai bis September in Norwegen. Die Stunden um den Gezeitenwechsel.",
+   "tactics": "Treib mit einem großen Gummifisch dicht über Grund an einem Hang entlang. Lass den Fisch Schnur nehmen und bleib am Boot ruhig.",
+   "eating": "Hervorragendes weißes Fleisch; mittelgroße Fische sind am besten.",
+   "care": "In Teilen seines Gebiets stark gefährdet. Norwegen hat Maßregeln und eine Schonzeit: große Laichfische zurücksetzen.",
+   "baits": [
+    "Ganzer Köhler",
+    "Makrele",
+    "Hering"
+   ],
+   "lures": [
+    "Große Gummifische",
+    "Schwerer Jig"
+   ],
+   "lookAlikes": {
+    "pacificHalibut": "Der Pazifische Heilbutt lebt nur im Nordpazifik."
+   }
+  },
+  "commonDab": {
+   "name": "Kliesche",
+   "summary": "Der häufigste Plattfisch der Nordsee und ein dankbares Ziel für Einsteiger.",
+   "identify": "Kleiner rechtsäugiger Plattfisch, sandbraun, rau anzufassen, mit starkem Bogen in der Seitenlinie.",
+   "where": "Sand und Schlamm vom Strand bis etwa 100 m.",
+   "when": "Herbst bis Frühling vom Strand, vom Boot ganzjährig.",
+   "tactics": "Fische kleine Haken mit Wurm am Grund und setze bunte Perlen darüber.",
+   "eating": "Süßliches Fleisch, gut im Ganzen gebraten.",
+   "care": "Zu kleine Fische zurücksetzen.",
+   "baits": [
+    "Sandwurm",
+    "Wattwurm",
+    "Fischstreifen"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "flounder": "Die Flunder ist bis auf raue Stellen glatt und hat eine fast gerade Seitenlinie.",
+    "plaice": "Die Scholle hat orange Punkte und glatte Haut."
+   }
+  },
+  "pacificHalibut": {
+   "name": "Pazifischer Heilbutt",
+   "summary": "Der große Plattfisch von Alaska, British Columbia und dem Beringmeer.",
+   "identify": "Großer, schlanker rechtsäugiger Plattfisch, oben dunkel marmoriert, weißer Bauch und leicht eingebuchteter Schwanz.",
+   "where": "Sand und Kies neben Riffen, 10 bis 200 m.",
+   "when": "Mai bis September.",
+   "tactics": "Ankere oder treib mit beködertem Circle Hook am Grund um das Stillwasser und lass die Rute sich biegen.",
+   "eating": "Festes, mildes weißes Fleisch.",
+   "care": "Es gelten Lizenzpflicht und jährliche Regeln. Große Weibchen schonend am Boot freilassen.",
+   "baits": [
+    "Hering",
+    "Lachsbauch",
+    "Krake",
+    "Tintenfisch"
+   ],
+   "lures": [
+    "Schwerer Metalljig",
+    "Großer Grub"
+   ],
+   "lookAlikes": {
+    "atlanticHalibut": "Der Weiße Heilbutt lebt nur im Nordatlantik.",
+    "californiaHalibut": "Der Kalifornische Heilbutt hat ein großes bezahntes Maul und lebt weiter südlich."
+   }
+  },
+  "lingcod": {
+   "name": "Lengdorsch",
+   "summary": "Ein zahnreicher Riffjäger der Pazifikküste, weder Leng noch Dorsch.",
+   "identify": "Langer marmorierter Körper von Braun bis Blaugrün, sehr großes Maul mit scharfen Zähnen und eine lange Rückenflosse.",
+   "where": "Felsriffe, Tangkanten und Unterwasserkuppen, 10 bis 150 m.",
+   "when": "Spätes Frühjahr bis Herbst; vielerorts im Winter geschont, während die Männchen Eier bewachen.",
+   "tactics": "Lass einen großen Köder oder Jig auf den Felsen hüpfen und heb den Fisch rasch von der Deckung weg.",
+   "eating": "Ausgezeichnet; das rohe Fleisch ist manchmal blau und wird beim Garen weiß.",
+   "care": "Es gelten Maßregeln. Er hat keine Schwimmblase und übersteht das Zurücksetzen daher gut.",
+   "baits": [
+    "Lebender Grünling",
+    "Hering",
+    "Tintenfisch"
+   ],
+   "lures": [
+    "Schwerer Jig",
+    "Großer Swimbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pinkSalmon": {
+   "name": "Buckellachs",
+   "summary": "Der kleinste und häufigste Pazifiklachs, mit einem strikt zweijährigen Leben.",
+   "identify": "Silbern mit großen ovalen Flecken auf Rücken und Schwanz; laichende Männchen bekommen einen hohen Buckel.",
+   "where": "Küsten und Flüsse des Nordpazifiks; in Nordrussland eingesetzt und jetzt auch in Norwegen und Schottland zu sehen.",
+   "when": "Juli bis September. Viele Flüsse haben nur jedes zweite Jahr starke Aufstiege.",
+   "tactics": "Wirf kleine pinke Köder auf ziehende Schwärme nahe Flussmündungen.",
+   "eating": "Mildes, helles Fleisch; frisch aus dem Meer am besten.",
+   "care": "In Norwegen und Großbritannien ist er invasiv: Befolge die Regeln zum Melden und Töten.",
+   "baits": [
+    "Lachsei",
+    "Heringsstreifen"
+   ],
+   "lures": [
+    "Kleiner pinker Blinker",
+    "Spinner",
+    "Pinker Jig"
+   ],
+   "lookAlikes": {
+    "chumSalmon": "Der Ketalachs hat keine Flecken."
+   }
+  },
+  "sockeyeSalmon": {
+   "name": "Rotlachs",
+   "summary": "Der rote Lachs aus Alaska, British Columbia und Kamtschatka; im Süßwasser lebende Fische heißen Kokanee.",
+   "identify": "Leuchtend silbern mit blauem Rücken und fast ohne Flecken; Laichfische werden rot mit grünem Kopf.",
+   "where": "Küste und Flüsse mit Seen im Oberlauf; Kokanees leben in kalten Seen.",
+   "when": "In den meisten Flüssen Juni bis August.",
+   "tactics": "Lass in flachen Randbereichen eine kleine Fliege auf Höhe der Fische treiben. Auf Kokanee langsam mit kleinen Ködern schleppen.",
+   "eating": "Tiefrot und gehaltvoll, einer der besten Lachse.",
+   "care": "Die Regeln ändern sich während der Saison. Prüfe vor jedem Trip, ob das Angeln freigegeben ist.",
+   "baits": [
+    "Lachsei, wo erlaubt"
+   ],
+   "lures": [
+    "Spärlich gebundene Fliege",
+    "Kleiner Blinker",
+    "Kleiner Jig"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Der Silberlachs hat schwarze Punkte auf Rücken und oberem Schwanzlappen."
+   }
+  },
+  "chumSalmon": {
+   "name": "Ketalachs",
+   "summary": "Ein kräftiger, spät aufsteigender Lachs und der wichtigste Lachs Nordjapans.",
+   "identify": "Silbern ohne deutliche Flecken; Laichfische zeigen violette und grüne Binden und große Zähne.",
+   "where": "Küsten des Nordpazifiks, Mündungen und Flussunterläufe.",
+   "when": "September bis Dezember.",
+   "tactics": "Fische Jig oder Blinker unter der Pose an Flussmündungen bei auflaufender Tide.",
+   "eating": "Mageres helles Fleisch; der Rogen ist begehrt.",
+   "care": "In Japan ist das Lachsangeln im Fluss meist verboten; im Meer gelten örtliche Regeln.",
+   "baits": [
+    "Lachsei",
+    "Heringsstreifen",
+    "Tintenfischstreifen"
+   ],
+   "lures": [
+    "Blinker unter der Pose",
+    "Zupf-Jig",
+    "Fliege"
+   ],
+   "lookAlikes": {
+    "pinkSalmon": "Der Buckellachs ist kleiner, mit großen ovalen Flecken auf dem Schwanz."
+   }
+  },
+  "californiaHalibut": {
+   "name": "Kalifornischer Heilbutt",
+   "summary": "Der Plattfisch der Strände und Buchten Kaliforniens und Mexikos.",
+   "identify": "Braun marmorierter Plattfisch mit großem bezahntem Maul und hohem Bogen in der Seitenlinie.",
+   "where": "Sandbuchten, Brandung und Rinnenkanten bis 50 m.",
+   "when": "Frühling und Sommer.",
+   "tactics": "Lass einen lebenden Köderfisch über sandige Hänge treiben oder geh den Strand mit einem langsamen Swimbait ab.",
+   "eating": "Sehr gutes weißes Fleisch.",
+   "care": "In Kalifornien gilt ein Mindestmaß. Nimm einen Kescher.",
+   "baits": [
+    "Lebende Anchovis",
+    "Lebender Grunion",
+    "Tintenfisch"
+   ],
+   "lures": [
+    "Swimbait",
+    "Jerkbait",
+    "Blinker"
+   ],
+   "lookAlikes": {
+    "summerFlounder": "Die Sommerflunder lebt an der Atlantikküste."
+   }
+  },
+  "kelpBass": {
+   "name": "Kelp-Sägebarsch",
+   "summary": "Calico Bass, der Liebling der Kelpwälder Südkaliforniens.",
+   "identify": "Brauner bis olivfarbener Körper mit hellen eckigen Flecken und stacheliger Rückenflosse.",
+   "where": "Kelpfelder, umbrandete Felsen und Riffe.",
+   "when": "Frühling bis Herbst.",
+   "tactics": "Wirf in Lücken im Kelp und dreh den Fisch sofort.",
+   "eating": "Gut, aber viele Angler setzen ihn zurück.",
+   "care": "Wächst langsam: Es gelten Maß- und Fanglimits. Die großen zurücksetzen.",
+   "baits": [
+    "Lebende Sardine",
+    "Tintenfisch",
+    "Anchovis"
+   ],
+   "lures": [
+    "Krautfreier Swimbait",
+    "Oberflächen-Eisenjig",
+    "Jerkbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pacificCod": {
+   "name": "Pazifischer Kabeljau",
+   "summary": "Der Kabeljau Alaskas, Japans und Koreas, gefangen über tiefem Sandgrund.",
+   "identify": "Braungrau marmorierter Körper mit drei Rückenflossen, heller Seitenlinie und langer Kinnbartel.",
+   "where": "Sand und Kies, meist 50 bis 250 m; im Winter flacher.",
+   "when": "In Korea und Japan im Winter, in Alaska Frühling bis Herbst.",
+   "tactics": "Lass einen Jig am Grund hüpfen und halte ihn in Bewegung.",
+   "eating": "Mildes weißes Fleisch, beliebt in Wintersuppen.",
+   "care": "Fische aus der Tiefe überleben schlecht. Hör auf, wenn du genug hast.",
+   "baits": [
+    "Tintenfisch",
+    "Hering",
+    "Krake"
+   ],
+   "lures": [
+    "Schwerer Metalljig"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Der Dorsch lebt im Nordatlantik."
+   }
+  },
+  "nileTilapia": {
+   "name": "Nil-Tilapia",
+   "summary": "Der weltweit am meisten gezüchtete Tilapia, heute wild in warmen Seen der ganzen Tropen.",
+   "identify": "Hochrückiger grauer Körper mit dünnen dunklen Streifen und regelmäßigen Streifen auf der Schwanzflosse.",
+   "where": "Flache Seen, Teiche, träge Flüsse und Stauseen.",
+   "when": "In warmem Wasser ganzjährig. Morgens und am späten Nachmittag.",
+   "tactics": "Fische mit kleinem Haken und Pose neben dem Kraut und füttere ein wenig an.",
+   "eating": "Beliebtes mildes weißes Fleisch.",
+   "care": "Nicht in andere Gewässer umsetzen, wo er heimische Fische verdrängt.",
+   "baits": [
+    "Wurm",
+    "Teig",
+    "Brot",
+    "Algen"
+   ],
+   "lures": [
+    "Winziger Jig",
+    "Kleine Nymphe"
+   ],
+   "lookAlikes": {
+    "mozambiqueTilapia": "Der Mosambik-Buntbarsch hat keine Streifen am Schwanz, und die Männchen werden schwarz."
+   }
+  },
+  "nilePerch": {
+   "name": "Nilbarsch",
+   "summary": "Der Riese von Victoriasee, Albertsee und Nil.",
+   "identify": "Wuchtiger silberblauer Körper, dunkles Auge mit gelbem Ring, eingesenktes Kopfprofil und runde Schwanzflosse.",
+   "where": "Felsnasen und Abbrüche in großen Seen und schnelle Becken unterhalb von Wasserfällen.",
+   "when": "Ganzjährig; die Trockenmonate sind am beständigsten.",
+   "tactics": "Schleppe große Tauchwobbler an felsigen Ufern entlang oder biete lebende Tilapia in starken Kehrwassern unter Wasserfällen an.",
+   "eating": "Festes weißes Fleisch, viel exportiert.",
+   "care": "Im Victoriasee eingeführt, im Nil heimisch. Schwere Fische im Wasser stützen.",
+   "baits": [
+    "Lebender Tilapia"
+   ],
+   "lures": [
+    "Großer Tieftauchwobbler",
+    "Großer Gummifisch"
+   ],
+   "lookAlikes": {
+    "barramundi": "Der Barramundi lebt in Asien und Australien und ist schlanker."
+   }
+  },
+  "africanTigerfish": {
+   "name": "Afrikanischer Tigersalmler",
+   "summary": "Der gestreifte Kämpfer des Sambesi und Okavango, mit Zähnen, die wie eine Falle zuschnappen.",
+   "identify": "Silberner Körper mit dünnen schwarzen Streifen, rot-gelben Flossen und großen, sichtbaren Zähnen.",
+   "where": "Große warme Flüsse und Seen wie der Kariba, nahe Strömung und Abbrüchen.",
+   "when": "August bis November, wenn sich das Wasser erwärmt.",
+   "tactics": "Nimm Stahlvorfach und scharfe Haken, schlag hart an und rechne mit Sprüngen. Viele Fische schütteln den Haken ab.",
+   "eating": "Grätenreich und selten gegessen.",
+   "care": "Außerhalb des Wassers empfindlich: rasch zurücksetzen. Nimm eine lange Zange.",
+   "baits": [
+    "Fischfilet",
+    "Lebende kleine Fische",
+    "Kapenta"
+   ],
+   "lures": [
+    "Spinner",
+    "Blinker",
+    "Wobbler",
+    "Clouser-Fliege"
+   ],
+   "lookAlikes": {}
+  },
+  "sharptoothCatfish": {
+   "name": "Afrikanischer Raubwels",
+   "summary": "In Südafrika „Barbel“: ein zäher, Luft atmender Wels, der in ganz Afrika vorkommt.",
+   "identify": "Langer dunkler Körper, flacher Knochenkopf, vier Paar Barteln und lange weichstrahlige Rücken- und Afterflossen.",
+   "where": "Stauseen, träge Flüsse, Sümpfe und Überschwemmungsflächen.",
+   "when": "Warme Monate, vor allem nach Regen und nachts.",
+   "tactics": "Wirf einen stark riechenden Köder nahe ans Schilf und lass ihn am Grund liegen.",
+   "eating": "Vielerorts gegessen.",
+   "care": "Vorsicht vor den spitzen Brustflossenstacheln. In Afrika zügig zurücksetzen; wo er invasiv ist, wie in Indien und Brasilien, örtliche Regeln befolgen, die das Zurücksetzen verbieten können.",
+   "baits": [
+    "Fischkopf",
+    "Hühnerleber",
+    "Wurm",
+    "Krabbe"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Große Fliege"
+   ],
+   "lookAlikes": {}
+  },
+  "smallmouthYellowfish": {
+   "name": "Kleinmaul-Gelbfisch",
+   "summary": "Der klassische Flussfisch von Vaal und Oranje, stark für seine Größe.",
+   "identify": "Schlanker olivgoldener Körper, kleines unterständiges Maul und zwei Paar Barteln.",
+   "where": "Schnelle Stromschnellen und Züge über Steinen.",
+   "when": "September bis April.",
+   "tactics": "Lass Nymphen an kurzer Schnur durch Stromschnellen treiben und heb bei jedem Stocken an.",
+   "eating": "Wird meist zurückgesetzt.",
+   "care": "Durch Maß- und Fanglimits geschützt. Viele Vereine verlangen vollständiges Zurücksetzen.",
+   "baits": [
+    "Wurm",
+    "Mais",
+    "Krabbe",
+    "Teig"
+   ],
+   "lures": [
+    "Beschwerte Nymphe",
+    "Kleiner Spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "mozambiqueTilapia": {
+   "name": "Mosambik-Buntbarsch",
+   "summary": "In Südafrika „Blue kurper“, ein robuster Tilapia warmer Flüsse und Lagunen.",
+   "identify": "Grau-olivfarbener hochrückiger Körper; Männchen werden zur Laichzeit schwarz mit weißer Kehle und roten Flossensäumen.",
+   "where": "Verkrautete Ränder, träge Flüsse, Stauseen und brackige Lagunen.",
+   "when": "Frühling bis Herbst.",
+   "tactics": "Fische mit leichter Pose nahe am Schilf oder im Frühling mit kleinem Spinner nahe der Nester.",
+   "eating": "Gutes weißes Fleisch.",
+   "care": "In der Heimat durch Kreuzung mit dem Nil-Tilapia gefährdet, in Australien aber eine Plage, wo er nicht zurückgesetzt werden darf.",
+   "baits": [
+    "Wurm",
+    "Mais",
+    "Teig"
+   ],
+   "lures": [
+    "Kleiner Spinner",
+    "Winziger Gummiköder",
+    "Nymphe"
+   ],
+   "lookAlikes": {
+    "nileTilapia": "Der Nil-Tilapia hat regelmäßige Streifen auf der Schwanzflosse."
+   }
+  },
+  "peacockBass": {
+   "name": "Pfauenbarsch",
+   "summary": "Tucunaré, der explosive Oberflächenjäger des Amazonas und der Kanäle Floridas.",
+   "identify": "Goldgrüner Körper mit drei dunklen Streifen oder Flecken und einem umrandeten Augenfleck am Schwanz.",
+   "where": "Lagunen, träge Flüsse, Stauseen und Kanäle nahe Holz.",
+   "when": "Trockenzeit, wenn das Wasser niedrig und klar ist.",
+   "tactics": "Führe einen lauten Oberflächenköder am Holz vorbei und nimm starke Schnur. Nach einem Fehlbiss erneut werfen.",
+   "eating": "Gutes weißes Fleisch; Zurücksetzen ist üblich.",
+   "care": "Lass Paare, die Brut bewachen, in Ruhe. In vielen brasilianischen Bundesstaaten gelten Limits.",
+   "baits": [
+    "Lebende Fische",
+    "Garnelen"
+   ],
+   "lures": [
+    "Propellerköder",
+    "Topwater-Walker",
+    "Wobbler",
+    "Streamerfliege"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenDorado": {
+   "name": "Dourado",
+   "summary": "Der goldene Tiger der Flüsse Paraná und Uruguay, berühmt für seine Sprünge.",
+   "identify": "Leuchtend goldener Körper mit dünnen dunklen Linien, starkem Kiefer und orangem Schwanz mit schwarzem Streifen.",
+   "where": "Schnelles Wasser, Felsbänke und Flussmündungen in den Becken von Paraná, Paraguay und Uruguay.",
+   "when": "August bis November und bis in die warme Jahreszeit, wo offen.",
+   "tactics": "Wirf mit Stahlvorfach quer durch starke Strömung nahe Ufern und Felsen. Setz den Haken hart.",
+   "eating": "Gut, aber fast überall wird Zurücksetzen verlangt.",
+   "care": "In vielen Provinzen und Bundesstaaten nur Catch & Release. In der Laichzeit gesperrt.",
+   "baits": [
+    "Lebender Aal",
+    "Lebende Morenita",
+    "Lebender Sábalo"
+   ],
+   "lures": [
+    "Wobbler",
+    "Blinker",
+    "Großer Streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "pacu": {
+   "name": "Pacu",
+   "summary": "Ein runder, kräftiger Früchtefresser des Paraná und des Pantanal.",
+   "identify": "Hochrückiger, flacher grauer Körper mit gelborangem Bauch und Zähnen wie Backenzähne.",
+   "where": "Überschwemmter Wald, Flussufer mit Obstbäumen und tiefe Kurven.",
+   "when": "Bei Hochwasser, wenn Früchte fallen, etwa November bis März, außerhalb der Schonzeit.",
+   "tactics": "Lass Frucht oder Teig leise unter Bäumen fallen und natürlich absinken.",
+   "eating": "Beliebter Speisefisch.",
+   "care": "In der Laichzeit (Piracema) geschont. Es gelten Mindestmaße.",
+   "baits": [
+    "Früchte",
+    "Krabbe",
+    "Mais",
+    "Teig"
+   ],
+   "lures": [
+    "Fliege in Fruchtform"
+   ],
+   "lookAlikes": {
+    "tambaqui": "Der Schwarze Pacu lebt im Amazonas und Orinoko und ist unten dunkler."
+   }
+  },
+  "redBelliedPiranha": {
+   "name": "Roter Piranha",
+   "summary": "Der berühmte Piranha aus Amazonas und Pantanal: klein, dreist und leicht zu fangen.",
+   "identify": "Hochrückiger silbergrauer Körper mit roter Kehle und rotem Bauch und starkem, bezahntem Unterkiefer.",
+   "where": "Träge Flüsse, Lagunen und Überschwemmungsflächen.",
+   "when": "Trockenzeit, wenn sich die Fische in schrumpfenden Tümpeln sammeln.",
+   "tactics": "Nimm ein kurzes Stahlvorfach und schlag beim ersten Zupfer an.",
+   "eating": "Wird für Suppe verwendet.",
+   "care": "Die Zähne schneiden tief. Hinter dem Kopf halten und mit der Zange abhaken.",
+   "baits": [
+    "Rohes Fleisch",
+    "Fischstreifen"
+   ],
+   "lures": [
+    "Kleiner Metallblinker"
+   ],
+   "lookAlikes": {
+    "pacu": "Der Pacu hat flache Mahlzähne und wird weit größer."
+   }
+  },
+  "spottedSorubim": {
+   "name": "Gefleckter Spatelwels",
+   "summary": "Pintado oder Surubí, der große gefleckte Wels von Paraná und São Francisco.",
+   "identify": "Langer grauer Körper mit runden schwarzen Flecken, langem flachem Kopf und sechs Barteln.",
+   "where": "Tiefe Rinnen, Flusskurven und Löcher.",
+   "when": "Warme Monate außerhalb der Schonzeit. Am besten nachts.",
+   "tactics": "Fische einen großen lebenden Köder am Grund einer tiefen Rinne und lass den Fisch abziehen, bevor du anschlägst.",
+   "eating": "Sehr gutes, fast grätenfreies Fleisch.",
+   "care": "Die Bestände sinken. Schonzeiten und Maße einhalten und große Fische zurücksetzen.",
+   "baits": [
+    "Lebender Aal",
+    "Lebende Fische",
+    "Fischstreifen"
+   ],
+   "lures": [
+    "Großer Tieftauchwobbler"
+   ],
+   "lookAlikes": {}
+  },
+  "tambaqui": {
+   "name": "Schwarzer Pacu",
+   "summary": "Der größte beschuppte Früchtefresser des Amazonas.",
+   "identify": "Hochrückiger Körper, oben dunkeloliv und unten schwarz, mit kräftigen Nussknackerzähnen.",
+   "where": "Überschwemmter Wald und Seen an Amazonas und Orinoko.",
+   "when": "Bei Hochwasser, wenn Früchte und Samen fallen.",
+   "tactics": "Schlag mit der Rutenspitze sanft auf die Oberfläche wie fallende Früchte und lass dann den Köder sinken.",
+   "eating": "Einer der beliebtesten Speisefische des Amazonas.",
+   "care": "In Brasilien gelten Schonzeit und Mindestmaß.",
+   "baits": [
+    "Früchte",
+    "Samen",
+    "Teig",
+    "Mais"
+   ],
+   "lures": [
+    "Fliege in Fruchtform"
+   ],
+   "lookAlikes": {
+    "pacu": "Der Pacu hat einen gelborangen Bauch und lebt weiter südlich."
+   }
+  },
+  "trahira": {
+   "name": "Traíra",
+   "summary": "Traíra oder Tararira, ein wilder Lauerjäger der Teiche und stillen Gewässer in ganz Südamerika.",
+   "identify": "Runder braun marmorierter Körper, großer Kopf mit vielen Zähnen und ohne kleine Fettflosse.",
+   "where": "Verkrautete Teiche, Lagunen und träge Bäche.",
+   "when": "Warme Monate; heiße, windstille Tage.",
+   "tactics": "Führe einen krautfreien Frosch langsam über die Pflanzen und nimm ein Stahlvorfach.",
+   "eating": "Schmackhaft, aber voller kleiner Gräten.",
+   "care": "Beißt auch nach dem Landen noch. Finger weg und Zange benutzen.",
+   "baits": [
+    "Fischstreifen",
+    "Lebende kleine Fische",
+    "Frosch"
+   ],
+   "lures": [
+    "Krautfreier Frosch",
+    "Topwater-Plug",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pejerrey": {
+   "name": "Pejerrey",
+   "summary": "Der Ährenfisch der argentinischen Lagunen und Grund für ganze Winter des Posenangelns.",
+   "identify": "Schlanker, heller Körper mit klarem Silberband und kleinem spitzem Maul.",
+   "where": "Lagunen der Pampa, Stauseen und der Río de la Plata.",
+   "when": "Kühle Monate, etwa Mai bis September.",
+   "tactics": "Fische drei kleine Posen in einer Reihe mit Ködern in verschiedenen Tiefen und lass sie mit dem Wind treiben.",
+   "eating": "Zartes weißes Fleisch, vor Ort sehr beliebt.",
+   "care": "In der Provinz Buenos Aires gelten Fanglimits und Schonzeiten.",
+   "baits": [
+    "Kleine lebende Fische",
+    "Wurm",
+    "Fischstreifen"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "arapaima": {
+   "name": "Arapaima",
+   "summary": "Pirarucu, einer der größten Süßwasserfische der Welt, der zum Luftholen auftaucht.",
+   "identify": "Sehr langer Körper mit riesigen Schuppen, vorne graugrün und zum Schwanz hin rot, mit flachem Knochenkopf.",
+   "where": "Seen und stille Arme von Amazonas und Essequibo; in Thailand in Teichen besetzt.",
+   "when": "Trockenzeit, wenn die Seen vom Fluss abgeschnitten sind.",
+   "tactics": "Warte, bis sich ein Fisch wälzt, wirf vor ihn und schlag mehrmals kräftig an.",
+   "eating": "Ein traditionelles Nahrungsmittel; nur aus bewirtschafteter Fischerei.",
+   "care": "Im größten Teil des Verbreitungsgebiets geschützt. Nur mit lizenzierten Guides fischen und den Fisch im Wasser lassen, wo er atmen kann.",
+   "baits": [
+    "Lebende Fische",
+    "Toter Fisch"
+   ],
+   "lures": [
+    "Großer Streamer",
+    "Gummiköder"
+   ],
+   "lookAlikes": {}
   }
  }
 }

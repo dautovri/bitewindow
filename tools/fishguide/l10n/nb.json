@@ -1792,6 +1792,1878 @@
     "Slow-pitch-jigg"
    ],
    "lookAlikes": {}
+  },
+  "japaneseSeabass": {
+   "name": "Japansk havabbor",
+   "summary": "Suzuki, den mest populære fisken for kunstagnfiske på kysten av Japan og Korea. Jakter fra åpen brenning og langt opp i byelvene.",
+   "identify": "Lang sølvblank kropp med grågrønn rygg, stor munn og kløftet hale. Ungfisk har ofte små svarte prikker på rygg og ryggfinne.",
+   "where": "Havner, elvemunninger, brenningsstrender og tidevannselver, om natten ofte rundt lyset fra broer.",
+   "when": "Vår og høst er best. Spiser i rennende tidevann, om natten og i svakt lys.",
+   "tactics": "Kast over strømkanter og lysgrenser og la agnet svinge rundt. Hold snøret stramt, for fisken rister på hodet i overflaten.",
+   "eating": "Fast hvitt kjøtt, god som sashimi fra rent vann.",
+   "care": "Stor fisk settes som regel ut igjen. Unngå å spise fisk fra forurensede havner.",
+   "baits": [
+    "Levende reke",
+    "Sandmark",
+    "Små levende fisk"
+   ],
+   "lures": [
+    "Wobbler",
+    "Vibrasjonsagn",
+    "Gummishad",
+    "Topwater-pencil"
+   ],
+   "lookAlikes": {
+    "europeanSeaBass": "Europeisk havabbor lever i Atlanterhavet og Middelhavet og har ingen mørke flekker som voksen."
+   }
+  },
+  "redSeabream": {
+   "name": "Japansk rødbrasme",
+   "summary": "Madai, Japans festfisk og et viktig mål for båtfiskere i hele Øst-Asia.",
+   "identify": "Rosa til rød kropp med små klarblå prikker, bratt panne og mørk bakkant på halen.",
+   "where": "Rev, grus- og sandkanter, mest på 20 til 100 m. Kommer grunnere om våren.",
+   "when": "Våren før gytingen er toppen. Høsten gir mange mindre fisk.",
+   "tactics": "Slipp en glidende gummijigg til bunns og sveiv den sakte og jevnt opp. Ikke gjør tilslag ved de første dunkene; sveiv videre til stangen bøyer seg.",
+   "eating": "Blant Asias mest verdsatte matfisk, rå, grillet eller dampet.",
+   "care": "Ta fisk sakte opp fra dypt vann og følg lokale minstemål.",
+   "baits": [
+    "Reker",
+    "Krill",
+    "Blekkspruststrimmel"
+   ],
+   "lures": [
+    "Tai-gummijigg",
+    "Slowjigg i metall",
+    "Gummi-grub"
+   ],
+   "lookAlikes": {
+    "australasianSnapper": "Australsk snapper ser nesten helt lik ut, men lever rundt Australia og New Zealand."
+   }
+  },
+  "blackSeabream": {
+   "name": "Japansk svartbrasme",
+   "summary": "Kurodai eller chinu, en sky brasme i havner og elvemunninger fra Japan til Taiwan.",
+   "identify": "Høy, mørk sølvgrå kropp med svake bånd, kraftige pigger og en munn full av knusetenner.",
+   "where": "Havnemurer, østersbanker, moloer og brakke elvemunninger.",
+   "when": "Gytevandringen om våren og forsommeren er best. Aktiv i grumsete vann og i skumringen.",
+   "tactics": "Senk en krabbe tett inntil en mur nesten uten vekt og følg med på snøret. På grunne flater drar du et lite agn sakte langs bunnen.",
+   "eating": "Godt hvitt kjøtt, best i de kalde månedene.",
+   "care": "Mange settes ut igjen. Pass deg for de kvasse ryggpiggene.",
+   "baits": [
+    "Krabbe",
+    "Reker",
+    "Blåskjell",
+    "Sandmark"
+   ],
+   "lures": [
+    "Liten crankbait",
+    "Bunnkryper",
+    "Topwater-popper"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Gulfinnet brasme har gule underfinner og lever bare i det østlige Australia."
+   }
+  },
+  "largeheadHairtail": {
+   "name": "Trådstjert",
+   "summary": "Et sølvbånd av en fisk med skarpe tenner, fanget i mengder om natten fra brygger og båter.",
+   "identify": "Svært lang, flat, speilblank kropp uten skjell, spiss hale uten finne og lange hoggtenner.",
+   "where": "Kystvann og dype bukter. Stiger mot overflaten om natten.",
+   "when": "Sensommer til tidlig vinter. Natt og daggry er best.",
+   "tactics": "Bruk en kort stålfortom. Løft agnet sakte og stopp: trådstjerten følger ofte etter oppover og henger loddrett under agnet.",
+   "eating": "Fint hvitt kjøtt, grillet eller stekt.",
+   "care": "Tennene skjærer stygt. Hold fisken bak hodet med en klut eller fisketang.",
+   "baits": [
+    "Fiskestrimmel",
+    "Sardin",
+    "Liten hel fisk"
+   ],
+   "lures": [
+    "Metalljigg",
+    "Selvlysende gummibeite",
+    "Tenya-jigghode"
+   ],
+   "lookAlikes": {}
+  },
+  "japaneseHorseMackerel": {
+   "name": "Japansk taggmakrell",
+   "summary": "Aji, hverdagsfisken for japanske bryggefiskere og dem som fisker lett.",
+   "identify": "Slank sølvgrønn kropp med gulskjær og en rad harde, skarpe skjell langs siden.",
+   "where": "I stim i havner, ved brygger og i bukter. Samles under lamper om natten.",
+   "when": "Forsommer til høst. Skumring og daggry henter inn stimene.",
+   "tactics": "Fisk en rekke små fjærkroker ved siden av mesk, eller la et jigghode på ett gram synke sakte under en lampe.",
+   "eating": "Utmerket rå, stekt eller tørket.",
+   "care": "Munnen revner lett, så løft forsiktig og bruk håv.",
+   "baits": [
+    "Krill",
+    "Små reker",
+    "Fiskestrimmel"
+   ],
+   "lures": [
+    "Bitte lite jigghode med mark",
+    "Sabikioppheng",
+    "Mikrojigg"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Atlantisk taggmakrell er en fisk fra Europa og Vest-Afrika."
+   }
+  },
+  "japaneseAmberjack": {
+   "name": "Japansk ravfisk",
+   "summary": "Buri eller yellowtail, en hardt kjempende vinterfavoritt rundt Japan og Korea.",
+   "identify": "Torpedoformet, blågrønn rygg, sølvblank buk og en gul stripe fra snute til hale.",
+   "where": "Strømharde rev, nes og banker til havs.",
+   "when": "Høst og vinter for stor, feit fisk; ungfisk nær land om sommeren.",
+   "tactics": "Arbeid en metalljigg raskt opp fra bunnen. Snu fisken bort fra revet tidlig.",
+   "eating": "Fyldig, feitt kjøtt, best om vinteren.",
+   "care": "Avliv og bløgg fisk du skal spise med en gang; slipp resten raskt.",
+   "baits": [
+    "Levende taggmakrell",
+    "Sardin",
+    "Blekksprut"
+   ],
+   "lures": [
+    "Metalljigg",
+    "Dykkende pencil",
+    "Popper"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Yellowtail kingfish har en brystfinne som er tydelig kortere enn bukfinnen, og munnviken på overkjeven er avrundet, ikke kantet.",
+    "greaterAmberjack": "Stor ravfisk er høyere og har et mørkt bånd gjennom øyet."
+   }
+  },
+  "japaneseSpanishMackerel": {
+   "name": "Japansk kongemakrell",
+   "summary": "Sawara, en rask kystrovfisk i Japan, Korea og Gulehavet.",
+   "identify": "Lang, slank sølvblank kropp med flere rader små mørke prikker og knivskarpe tenner.",
+   "where": "Bukter og åpen kyst nær stimer av ansjos.",
+   "when": "Vår og høst. Se etter agnfisk som spruter i overflaten om morgenen.",
+   "tactics": "Kast en kompakt jigg forbi spisende fisk og sveiv raskt rett under overflaten. En kort stålfortom sparer agn.",
+   "eating": "Mykt, mildt kjøtt, best grillet eller lynstekt.",
+   "care": "Pass deg for tennene når du kroker av. Kjøttet får lett støtskader, så kjøl det straks.",
+   "baits": [
+    "Levende sardin",
+    "Fiskestrimmel"
+   ],
+   "lures": [
+    "Metalljigg",
+    "Blade bait",
+    "Rask wobbler"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Stripet kongemakrell har tynne bølgete bånd i stedet for prikker."
+   }
+  },
+  "oliveFlounder": {
+   "name": "Japansk flyndre",
+   "summary": "Hirame, den ettertraktede flatfisken på sandkystene i Øst-Asia.",
+   "identify": "Venstrevendt flatfisk, olivenbrun med lyse og mørke flekker, stor munn og tydelige tenner.",
+   "where": "Sandstrender, elvemunninger og renner ned til rundt 100 m.",
+   "when": "Høst til vår. Første lys på en sandstrand er best.",
+   "tactics": "Søk av kantene på rennene med sakte kast tett ved bunnen. Med levende agn venter du etter første napp før du løfter.",
+   "eating": "En av de fineste fiskene til sashimi.",
+   "care": "Slipp små flyndrer; mange steder er det minstemål.",
+   "baits": [
+    "Levende sardin",
+    "Levende taggmakrell",
+    "Sandmark"
+   ],
+   "lures": [
+    "Wobbler",
+    "Gummishad på jigghode",
+    "Metalljigg"
+   ],
+   "lookAlikes": {}
+  },
+  "orangeSpottedGrouper": {
+   "name": "Oransjeflekket grouper",
+   "summary": "En sterk bakholdsjeger i varme elvemunninger og på rev fra Persiabukta til Taiwan.",
+   "identify": "Kraftig lysebrun kropp dekket av små oransjebrune flekker, med fem svake skrå mørke bånd og avrundet hale.",
+   "where": "Mangrovekanaler, steinrev, vrak og havnemurer.",
+   "when": "Hele året i varmt vann, best i rennende tidevann.",
+   "tactics": "Bruk kraftig utstyr og hold fisken unna bunnen de første sekundene, før den når hulen sin.",
+   "eating": "Fast hvitt kjøtt, høyt verdsatt.",
+   "care": "Bestandene er under press. Slipp gytefisk, og luft ut eller senk ned igjen fisk fra dypet med lodd.",
+   "baits": [
+    "Levende reke",
+    "Levende multe",
+    "Blekksprut"
+   ],
+   "lures": [
+    "Gummishad",
+    "Dyptgående wobbler",
+    "Slowjigg"
+   ],
+   "lookAlikes": {}
+  },
+  "mangroveJack": {
+   "name": "Mangrovesnapper",
+   "summary": "Kjent for det hardeste hugget for sin størrelse i tropiske mangrovekanaler.",
+   "identify": "Rødbronse til teglrød kropp, lange hjørnetenner og lett firkantet hale. Ungfisk har bleke bånd.",
+   "where": "Dødt trevirke, mangroverøtter og steinrygger i kanaler; voksne trekker ut til rev til havs.",
+   "when": "Varme måneder, best ved daggry, skumring og fallende sjø.",
+   "tactics": "Kast tett inntil trevirket og lås bremsen. De to første meterne avgjør kjøringen.",
+   "eating": "Svært god matfisk. På rev må du være sikker på at det ikke er red bass (Lutjanus bohar), en lignende fisk med høy risiko for ciguatera.",
+   "care": "Vokser sakte: følg fangstkvotene og slipp stor revfisk raskt.",
+   "baits": [
+    "Levende reke",
+    "Levende multe",
+    "Fiskestrimmel"
+   ],
+   "lures": [
+    "Gruntgående wobbler",
+    "Gummireke",
+    "Topwater-popper"
+   ],
+   "lookAlikes": {
+    "redSnapper": "Rød snapper i det vestlige Atlanterhavet er mer rosa og lever på dype rev, ikke i mangrovekanaler."
+   }
+  },
+  "narrowBarredMackerel": {
+   "name": "Stripet kongemakrell",
+   "summary": "Den store sprinteren langs kystene av Indiahavet og det vestlige Stillehavet, også kalt kanad, tenggiri eller spansk makrell.",
+   "identify": "Lang, stålblå og sølvblank kropp med mange tynne bølgete bånd og knivskarpe tenner.",
+   "where": "Revkanter, nes og strømskiller, nær overflaten.",
+   "when": "Følger agnfisken langs kysten; sesongen varierer fra sted til sted, ofte i de kjøligere månedene.",
+   "tactics": "Troll i fart langs brattkanter, eller driv levende agn på stålfortom. La det første utraset gå mot lett brems.",
+   "eating": "Utmerkede koteletter. I enkelte revområder kan stor fisk inneholde ciguateragift.",
+   "care": "Hardt fisket i mange land. Ta bare det du trenger.",
+   "baits": [
+    "Levende makrell",
+    "Hel horngjel",
+    "Blekksprut"
+   ],
+   "lures": [
+    "Rask trollingwobbler",
+    "Metalljigg",
+    "Skje"
+   ],
+   "lookAlikes": {
+    "wahoo": "Wahoo har lengre snute, klarere bånd og en lang, lav ryggfinne.",
+    "kingMackerel": "Kongemakrellen lever i det vestlige Atlanterhavet og har ingen bånd som voksen."
+   }
+  },
+  "cobia": {
+   "name": "Cobia",
+   "summary": "En nysgjerrig, sterk fisk som følger skater, skilpadder og bøyer og ofte svømmer helt bort til båten.",
+   "identify": "Lang mørkebrun kropp med en lysere stripe, flatt hode og en rad korte, frittstående pigger på ryggen.",
+   "where": "Bøyer, vrak, brygger og rundt store skater i varmt kystvann.",
+   "when": "Vår og sommer langs de fleste kyster.",
+   "tactics": "Se etter fisk i overflaten og kast foran dem. Rydd dekket før du lander en, for de slåss hardt i båten.",
+   "eating": "Fast, mildt hvitt kjøtt.",
+   "care": "Bruk stor håv eller krok av ved ripa; en sprek cobia er farlig på dekk.",
+   "baits": [
+    "Levende ål",
+    "Levende krabbe",
+    "Blekksprut",
+    "Små fisk"
+   ],
+   "lures": [
+    "Bucktail-jigg",
+    "Stort gummibeite"
+   ],
+   "lookAlikes": {}
+  },
+  "giantTrevally": {
+   "name": "Kjempetrevally",
+   "summary": "GT, den sterkeste fisken på tropiske revkanter og popperfiskernes drøm.",
+   "identify": "Høy sølvblank til mørkegrå kropp med bratt hode, stort øye og harde skjell foran halen.",
+   "where": "Revpassasjer, kanalmunninger, grunne flater og laguner med sterk strøm.",
+   "when": "Varme måneder, på rennende tidevann ved daggry og skumring.",
+   "tactics": "Kast på tvers av strømmen ved en revkant og arbeid agnet hardt. Fisk med låst brems og hold avstand til korallene.",
+   "eating": "Spiselig, men stor fisk kan inneholde ciguateragift.",
+   "care": "Settes nesten alltid ut igjen. Bruk enkeltkrok uten mothaker og støtt kroppen.",
+   "baits": [
+    "Levende fisk",
+    "Ferskt fiskehode"
+   ],
+   "lures": [
+    "Stor popper",
+    "Stickbait",
+    "Metalljigg",
+    "Byttefiskflue"
+   ],
+   "lookAlikes": {
+    "crevalleJack": "Crevalle jack har en mørk flekk på brystfinnen og lever i Atlanterhavet."
+   }
+  },
+  "talangQueenfish": {
+   "name": "Talang-queenfish",
+   "summary": "En hoppende, sølvblank tropefisk som tar overflateagn i grunne bukter.",
+   "identify": "Flat, lang sølvblank kropp med fem til åtte mørke flekker langs oversiden og stor munn.",
+   "where": "Bukter, elvemunninger, kaier og strender.",
+   "when": "Varme måneder, best de første timene på stigende sjø.",
+   "tactics": "Kast mot jagende fisk i overflaten og sveiv raskt med pauser. Hold snøret stramt når fisken hopper.",
+   "eating": "Grei matfisk når den er bløgget og fersk.",
+   "care": "Finnepiggene kan stikke. Håndter den forsiktig.",
+   "baits": [
+    "Levende sardin",
+    "Fiskestrimmel"
+   ],
+   "lures": [
+    "Popper",
+    "Flatt metallagn",
+    "Overflatepencil"
+   ],
+   "lookAlikes": {}
+  },
+  "sailfish": {
+   "name": "Seilfisk",
+   "summary": "En av de raskeste fiskene i havet og en klassiker på lett havfiskeutstyr.",
+   "identify": "Enorm blå seillignende ryggfinne, langt spyd og slank mørkeblå kropp med bleke bånd.",
+   "where": "Åpent varmt vann, strømkanter og brattkanter, i tropene ofte nær kysten.",
+   "when": "Når varme strømmer skyver agnfisk ut mot sokkelkanten; sesongen avhenger av kysten.",
+   "tactics": "Troll eller fisk med drage og levende agn, og bruk circlekrok. La fisken snu før du strammer opp.",
+   "eating": "Spises sjelden og settes som regel ut igjen.",
+   "care": "Hold fisken i vannet til bildet og få liv i den ved siden av båten i fart.",
+   "baits": [
+    "Levende taggmakrell",
+    "Rigget ballyhoo",
+    "Levende sardin"
+   ],
+   "lures": [
+    "Slept blekksprutskjørt",
+    "Teaser med flue"
+   ],
+   "lookAlikes": {}
+  },
+  "wahoo": {
+   "name": "Wahoo",
+   "summary": "En ensom stripete sprinter i åpent hav, kjent for lynraske første utras.",
+   "identify": "Svært lang blå og sølvblank kropp med klare loddrette bånd, nebbaktig snute og tettsittende tenner.",
+   "where": "Brattkanter, undersjøiske fjell og drivende gjenstander i blått vann.",
+   "when": "Varme strømmer; ved mange øyer står den beste fisken der i de kjøligere månedene.",
+   "tactics": "Troll raskt langs kanten med stålfortom. Ikke sakk farten etter første napp, for det følger ofte flere.",
+   "eating": "Utmerket hvitt, fast kjøtt.",
+   "care": "Tennene skjærer helt inn til beinet. Hold den unna føtter og hender.",
+   "baits": [
+    "Rigget ballyhoo",
+    "Levende taggmakrell"
+   ],
+   "lures": [
+    "Rask jetsluk",
+    "Dyptgående wobbler",
+    "Metalljigg"
+   ],
+   "lookAlikes": {
+    "narrowBarredMackerel": "Stripet kongemakrell har kortere snute og tynnere, mattere bånd."
+   }
+  },
+  "skipjackTuna": {
+   "name": "Bukstripet bonitt",
+   "summary": "En liten, utrettelig tunfisk som spiser i store stimer under fuglene.",
+   "identify": "Mørkeblå rygg, sølvblank buk med fire til seks lange mørke striper og ingen skjell på mesteparten av kroppen.",
+   "where": "Åpent hav og banker til havs, av og til nær dype kyster.",
+   "when": "Varme måneder i tempererte hav, hele året i tropene.",
+   "tactics": "Se etter fugl, stopp før stimen og kast små metallagn gjennom kanten av den.",
+   "eating": "Mørkt, kraftig kjøtt, spist lynstekt, tørket eller hermetisk.",
+   "care": "Bløgg og legg på is med en gang: lunken tunfisk kan gi forgiftning.",
+   "baits": [
+    "Levende ansjos",
+    "Fiskestrimmel"
+   ],
+   "lures": [
+    "Liten metalljigg",
+    "Fjæragn",
+    "Trollingskje"
+   ],
+   "lookAlikes": {
+    "yellowfinTuna": "Gulfinnet tunfisk har gule finner og ingen striper på buken.",
+    "atlanticBonito": "Stripet pelamide har skrå striper på ryggen, ikke på buken."
+   }
+  },
+  "greaterAmberjack": {
+   "name": "Stor ravfisk",
+   "summary": "Tungvekteren på vrak og rev i varme hav, respektert for sitt første dykk.",
+   "identify": "Bronse til sølvblå kropp med en ravgul stripe og et mørkt bånd gjennom øyet mot ryggen.",
+   "where": "Vrak, undersjøiske fjell og bratte rev, mest på 20 til 100 m.",
+   "when": "Sen vår til høst i Middelhavet, lenger i tropene.",
+   "tactics": "Slipp levende agn eller jigg til toppen av vraket og stopp det første utraset med kraftig utstyr.",
+   "eating": "Svært godt fast kjøtt. I enkelte tropiske områder kan stor fisk inneholde ciguateragift.",
+   "care": "Minstemål er vanlig. Slipp dypvannsfisk ned igjen med nedsenkingslodd.",
+   "baits": [
+    "Levende blekksprut",
+    "Levende makrell",
+    "Levende horngjel"
+   ],
+   "lures": [
+    "Metalljigg",
+    "Stor stickbait",
+    "Trollet wobbler"
+   ],
+   "lookAlikes": {
+    "yellowtailKingfish": "Yellowtail kingfish er slankere, med tydelig gul stripe og gul hale."
+   }
+  },
+  "bonefish": {
+   "name": "Bonefish",
+   "summary": "Det grå spøkelset på tropiske flater, berømt for sitt første utras på fluestangen.",
+   "identify": "Slank, speilblank kropp, spiss snute over en liten munn og dypt kløftet hale.",
+   "where": "Grunne sand- og sjøgressflater langs renner.",
+   "when": "Hele året i tropene. Stigende sjø på varme flater er best.",
+   "tactics": "Vad stille, speid etter haler eller skygger, kast foran og la agnet synke før en kort strip.",
+   "eating": "Full av bein og spises sjelden.",
+   "care": "Slipp straks med våte hender, unna hai. Mange steder er det bare fang og slipp.",
+   "baits": [
+    "Levende reke",
+    "Liten krabbe"
+   ],
+   "lures": [
+    "Liten bonefishflue",
+    "Lett skimmerjigg"
+   ],
+   "lookAlikes": {}
+  },
+  "permit": {
+   "name": "Permit",
+   "summary": "Det vanskeligste trofeet på flatene i Karibia: store øyne, skarpe sanser og stor styrke.",
+   "identify": "Høy, flat sølvblank kropp, butt hode, svart sigdformet hale og ofte en oransje flekk på buken.",
+   "where": "Flater, rennekanter og vrak.",
+   "when": "Vår til høst, på rennende tidevann over varme flater.",
+   "tactics": "Kast en krabbe foran en spisende fisk, la den synke og vent. Flytt den bare litt.",
+   "eating": "Godt kjøtt, men de fleste settes ut igjen.",
+   "care": "Håndter den minst mulig og slipp den sprek. Det gjelder grenser i Florida og Belize.",
+   "baits": [
+    "Levende krabbe",
+    "Reker"
+   ],
+   "lures": [
+    "Krabbeflue",
+    "Liten bucktail-jigg"
+   ],
+   "lookAlikes": {}
+  },
+  "greatBarracuda": {
+   "name": "Stor barrakuda",
+   "summary": "En lang, tannrik bakholdsjeger som står stille over revet og hugger på alt som blinker.",
+   "identify": "Lang sølvblank kropp, spisst hode med framstikkende underkjeve, store hoggtenner og mørke flekker på nedre side.",
+   "where": "Rev, flater, vrak og havner i varme hav.",
+   "when": "Hele året i tropene.",
+   "tactics": "Sveiv agnet så fort du kan og la det aldri stoppe. Bruk stålfortom.",
+   "eating": "Stor fisk inneholder ofte ciguateragift: ikke spis den.",
+   "care": "Bruk en lang tang. Slipp stor fisk i vannet.",
+   "baits": [
+    "Levende horngjel",
+    "Fiskestrimmel"
+   ],
+   "lures": [
+    "Slangesluk",
+    "Rask sluk",
+    "Overflatewobbler"
+   ],
+   "lookAlikes": {}
+  },
+  "roosterfish": {
+   "name": "Hanefisk",
+   "summary": "Stjernen med kammen på Stillehavsstrendene fra Baja til Ecuador.",
+   "identify": "Sølvblank kropp med to mørke buede striper og sju lange kamlignende pigger på ryggen.",
+   "where": "Brenningsstrender, sandbukter og klippenes nær land.",
+   "when": "Sen vår til høst i Mexico, hele året lenger sør.",
+   "tactics": "Saktetroll levende agn rett utenfor brenningen, eller kast langt fra stranden. Vent til fisken har snudd med agnet.",
+   "eating": "Dårlig matfisk og settes som regel ut igjen.",
+   "care": "Slipp raskt; fisken kjemper seg helt utmattet.",
+   "baits": [
+    "Levende multe",
+    "Levende sardin"
+   ],
+   "lures": [
+    "Popper",
+    "Stickbait",
+    "Byttefiskflue"
+   ],
+   "lookAlikes": {}
+  },
+  "coralTrout": {
+   "name": "Korallørret",
+   "summary": "Den mest kjente revfisken på Great Barrier Reef, både på kroken og på tallerkenen.",
+   "identify": "Rød til brun kropp dekket av mange bitte små blå prikker, med tverr hale og kraftige hjørnetenner.",
+   "where": "Korallrev og brattkanter, mest på 5 til 40 m.",
+   "when": "Hele året; fredningstider beskytter gytingen i deler av Queensland.",
+   "tactics": "Driv langs revkanten og løft fisken fri av korallen med en gang.",
+   "eating": "Ypperlig hvitt kjøtt, men stor fisk kan inneholde ciguatera, en gift som ikke forsvinner ved tilberedning. Følg lokale råd om størrelse og område.",
+   "care": "Strenge regler for mål, fangstkvote og sesong. Slipp undermåls fisk forsiktig.",
+   "baits": [
+    "Pilchard",
+    "Blekksprut",
+    "Levende fisk"
+   ],
+   "lures": [
+    "Gummishad",
+    "Slowjigg i metall",
+    "Topwater-popper"
+   ],
+   "lookAlikes": {}
+  },
+  "mulloway": {
+   "name": "Japansk ørnefisk",
+   "summary": "Mulloway i Australia, kob i Sør-Afrika: den store nattfisken i brenning og elvemunninger.",
+   "identify": "Sølv- og bronsefarget kropp med en rad perleskimrende flekker langs siden og avrundet hale.",
+   "where": "Elvemunninger, dype svinger, renner i brenningen og brygger.",
+   "when": "Om natten, rundt tidevannsskiftet. Varme måneder etter regn er bra.",
+   "tactics": "Fisk et stort agn i en dyp renne gjennom tidevannsskiftet og gi snøre på det første utraset.",
+   "eating": "Godt hvitt kjøtt fra mellomstor fisk.",
+   "care": "Bestandene er små i begge land. Slipp stor gytefisk og følg lokale grenser.",
+   "baits": [
+    "Levende multe",
+    "Blekksprut",
+    "Fiskefilet"
+   ],
+   "lures": [
+    "Stort gummibeite",
+    "Wobbler med skje",
+    "Vibrasjonsagn"
+   ],
+   "lookAlikes": {
+    "meagre": "Europeisk ørnefisk ser nesten lik ut, men lever i Middelhavet og det østlige Atlanterhavet."
+   }
+  },
+  "australianSalmon": {
+   "name": "Australsk laks",
+   "summary": "Kahawai på New Zealand: en hardt kjempende brenningsfisk som går i store stimer.",
+   "identify": "Slank grønngrå rygg med mørke prikker, sølvblank buk og kløftet hale med mørk kant. Ikke en ekte laks.",
+   "where": "Brenningsstrender, fjellnes og elvemunninger.",
+   "when": "Høst og vinter langs australske strender, sommer ved elvemunninger på New Zealand.",
+   "tactics": "Kast metallagn forbi stimen og sveiv i jevnt tempo. Hold presset når den hopper.",
+   "eating": "Kraftig kjøtt, godt røkt. Bløgg med en gang.",
+   "care": "Klem inn mothakene så det blir lett å slippe fisken når stimene er tette.",
+   "baits": [
+    "Pilchard",
+    "Pipi",
+    "Blekksprut"
+   ],
+   "lures": [
+    "Flatt metallagn",
+    "Popper",
+    "Gummibeite"
+   ],
+   "lookAlikes": {}
+  },
+  "silverTrevally": {
+   "name": "Sølvtrevally",
+   "summary": "En sterk liten stimfisk i bukter i sørlige Australia og New Zealand.",
+   "identify": "Sølvblå kropp med gulskjær og gule finner, liten myk munn og harde skjell nær halen.",
+   "where": "Bukter, brygger, rev og nes over sand.",
+   "when": "Hele året, nær land best i de varme månedene.",
+   "tactics": "Bruk tynt snøre og forfôr jevnt. Kjør fisken mykt, for leppene revner.",
+   "eating": "God når den er bløgget og spises fersk.",
+   "care": "Sett ut småfisk. Mange delstater har minstemål.",
+   "baits": [
+    "Reke",
+    "Bit av pilchard",
+    "Blekksprut"
+   ],
+   "lures": [
+    "Lite gummibeite",
+    "Mikrojigg"
+   ],
+   "lookAlikes": {}
+  },
+  "blackBream": {
+   "name": "Australsk svartbrasme",
+   "summary": "En lur brakkvannsfisk i sørlige Australia og en favoritt blant dem som fisker med lette kunstagn.",
+   "identify": "Høy gyllenbronse til mørk kropp med mørke finner og liten munn.",
+   "where": "Dødt trevirke, brostolper, steinfyllinger og grunner i elvemunninger og kystsjøer.",
+   "when": "Våren før gytingen og de varme månedene. Klare, stille morgener.",
+   "tactics": "Kast tett inntil skjul med tynt snøre og lange pauser.",
+   "eating": "Søtlig hvitt kjøtt.",
+   "care": "Vokser sakte og blir opptil 30 år. Slipp de store.",
+   "baits": [
+    "Reke",
+    "Krabbe",
+    "Sandmark"
+   ],
+   "lures": [
+    "Liten hard wobbler",
+    "Myk grub",
+    "Blade"
+   ],
+   "lookAlikes": {
+    "yellowfinBream": "Gulfinnet brasme har gule underfinner og lever på østkysten."
+   }
+  },
+  "grassCarp": {
+   "name": "Gresskarpe",
+   "summary": "En stor planteetende karpe fra Amur og Yangtze, satt ut i innsjøer over hele verden.",
+   "identify": "Lang, rund olivenfarget kropp med store mørkkantede skjell, bredt hode og ingen skjeggtråder.",
+   "where": "Gressrike dammer, kanaler og sakteflytende elver.",
+   "when": "Varme måneder når plantene vokser. Stille soldager nær overflaten.",
+   "tactics": "Forfôr lydløst med flytebrød eller mais og kast ved siden av. Vent deg en vill kamp ved håven.",
+   "eating": "Spises mye i Asia. Mange småbein.",
+   "care": "I mange vestlige vann må den settes ut igjen, og noen steder er den fredet som vegetasjonskontroll.",
+   "baits": [
+    "Mais",
+    "Brød",
+    "Ferskt gress eller siv",
+    "Boilie"
+   ],
+   "lures": [
+    "Brødflue"
+   ],
+   "lookAlikes": {
+    "commonCarp": "Karpen har fire skjeggtråder og lang ryggfinne."
+   }
+  },
+  "stripedSnakehead": {
+   "name": "Stripet slangehodefisk",
+   "summary": "Haruan eller chevron snakehead, den fremste overflatefisken i asiatiske rismarker og dammer.",
+   "identify": "Rund, lang mørk kropp med blek buk og skrå bånd, og hode som en slange.",
+   "where": "Gressrike dammer, rismarker, kanaler og sumper.",
+   "when": "Varme regnmåneder. Morgen og sen ettermiddag.",
+   "tactics": "La en froskeimitasjon hoppe over vegetasjonen og tell til to før du gjør tilslag.",
+   "eating": "Populær matfisk, også brukt i suppe for å komme til krefter.",
+   "care": "Ikke fang foreldre som vokter rød yngel. Flytt aldri levende fisk til andre vann.",
+   "baits": [
+    "Levende frosk",
+    "Mark",
+    "Små fisk"
+   ],
+   "lures": [
+    "Froskeimitasjon",
+    "Spinnerbait",
+    "Hoppende overflatefrosk"
+   ],
+   "lookAlikes": {
+    "northernSnakehead": "Argusslangehodefisk har store mørke flekker som en pyton."
+   }
+  },
+  "northernSnakehead": {
+   "name": "Argusslangehodefisk",
+   "summary": "En kuldetålende rovfisk fra Kina, Russland og Korea, nå også i det østlige Nord-Amerika.",
+   "identify": "Lang brun kropp med mørke pytonlignende flekker, flatt hode og lange finner på rygg og buk.",
+   "where": "Grunn vegetasjon, bakevjer og sakteflytende elver.",
+   "when": "Sen vår til tidlig høst. Hete, stille dager nær skjul.",
+   "tactics": "Kast oppå gressmattene og bruk sterkt snøre til å dra fisken ut.",
+   "eating": "Fast hvitt kjøtt, svært godt.",
+   "care": "Invaderende i USA, der reglene ofte sier at den skal avlives. Sjekk før du slipper den.",
+   "baits": [
+    "Levende fisk",
+    "Frosk",
+    "Mark"
+   ],
+   "lures": [
+    "Hul gummifrosk",
+    "Chatterbait",
+    "Gummishad"
+   ],
+   "lookAlikes": {
+    "stripedSnakehead": "Stripet slangehodefisk har skrå bånd, ikke runde flekker."
+   }
+  },
+  "giantSnakehead": {
+   "name": "Kjempeslangehodefisk",
+   "summary": "Toman, den mest aggressive ferskvannsfisken i Sørøst-Asia.",
+   "identify": "Kraftig mørk blåsvart kropp med hvit buk og en brutt mørk stripe. Ungfisk er oransje med to svarte striper.",
+   "where": "Vannmagasiner, store elver og oversvømt skog.",
+   "when": "Hele året. Tidlig morgen når fisken stiger for å puste.",
+   "tactics": "Se etter fisk som henter luft i overflaten, og kast forbi ringen med en gang.",
+   "eating": "Spises i mange land.",
+   "care": "La foreldre med yngelstimer være. Pass deg for de kraftige tennene.",
+   "baits": [
+    "Levende fisk",
+    "Frosk"
+   ],
+   "lures": [
+    "Topwater-plug",
+    "Dyptgående crankbait",
+    "Stor spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenMahseer": {
+   "name": "Gyllen mahseer",
+   "summary": "Tigeren i Himalayas elver og den mest berømte sportsfisken i India og Nepal.",
+   "identify": "Gyllen kropp med svært store skjell, tykke lepper, to par skjeggtråder og oransje finner.",
+   "where": "Raske, klare elver med steiner og dype kulper i fjellfoten av Himalaya.",
+   "when": "Før og etter monsunen, omtrent mars til mai og september til november.",
+   "tactics": "Kast på tvers av strømmen ovenfor en kulp og la agnet svinge rundt. Det første utraset nedstrøms er langt.",
+   "eating": "Ikke ta den med hjem: arten er truet.",
+   "care": "Truet. Bare fang og slipp, med enkeltkrok uten mothaker og tillatelse der det kreves.",
+   "baits": [
+    "Deigkule",
+    "Små levende fisk"
+   ],
+   "lures": [
+    "Skje",
+    "Spinner",
+    "Dykkende wobbler",
+    "Streamerflue"
+   ],
+   "lookAlikes": {}
+  },
+  "rohu": {
+   "name": "Rohu",
+   "summary": "En viktig elvekarpe i Sør-Asia, elsket av sportsfiskere og kokker i India og Bangladesh.",
+   "identify": "Sølvgrå kropp med rødlige skjellmidter, liten munn med frynsete lepper og rødlige finner.",
+   "where": "Elver, store dammer og vannmagasiner; spiser midt i vannet og ved bunnen.",
+   "when": "Varme måneder. Tidlig morgen og kveld.",
+   "tactics": "Forfôr med duftende deig på ett sted og fisk med lett dupp eller bunnmeite. Nappene er forsiktige.",
+   "eating": "En av de mest spiste fiskene i Sør-Asia.",
+   "care": "Fredet i gytetiden under monsunen i mange delstater.",
+   "baits": [
+    "Deigkule",
+    "Brød",
+    "Mark"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "catla": "Catla har et mye større hode og oppovervendt munn."
+   }
+  },
+  "catla": {
+   "name": "Catla",
+   "summary": "En tung karpe med stort hode fra elver og vannbassenger i Sør-Asia.",
+   "identify": "Svært stort hode, bred oppovervendt munn uten skjeggtråder, høy gråsølvfarget kropp.",
+   "where": "Vannmagasiner, vannbassenger og sakteflytende elver; spiser nær overflaten.",
+   "when": "Varme måneder, best på stille morgener.",
+   "tactics": "Fisk dupp med mykt agn midt i vannet over en sky av fint fôr.",
+   "eating": "Populær matfisk.",
+   "care": "Følg fredningstidene; støtt den tunge kroppen når du slipper den.",
+   "baits": [
+    "Deigkule med luktstoff",
+    "Brød",
+    "Riskli"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "rohu": "Rohu har lite hode og underliggende munn med frynsete lepper."
+   }
+  },
+  "mandarinFish": {
+   "name": "Mandarinfisk",
+   "summary": "En mønstret bakholdsjeger og en av de mest hyllede fiskene i Kina.",
+   "identify": "Gulbrun kropp med uregelmessige mørke flekker, høy rygg og stor munn.",
+   "where": "Steiner, sunkent trevirke og vegetasjonskanter i innsjøer og elver.",
+   "when": "Vår til høst. Natt og overskyede dager.",
+   "tactics": "Hopp et lite mykt agn sakte mellom steinene på bunnen.",
+   "eating": "Høyt verdsatt, vanligvis dampet.",
+   "care": "Piggene er svakt giftige. Det er fredningstider i Yangtze og andre steder.",
+   "baits": [
+    "Levende fisk",
+    "Reker"
+   ],
+   "lures": [
+    "Gummibeite på jigghode",
+    "Liten spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "taimen": {
+   "name": "Taimen",
+   "summary": "Verdens største laksefisk, en ulv i elvene i Sibir og Mongolia.",
+   "identify": "Lang, slank kropp med flatt hode, grågrønn til rødlig farge, små mørke prikker og rød hale.",
+   "where": "Dype kulper og raske stryk i kalde, rene elver.",
+   "when": "Juni og september til oktober. Skumring og natt.",
+   "tactics": "Sving en stor museimitasjon over utløpet av en kulp i det siste lyset.",
+   "eating": "Ikke ta den med hjem: arten er truet.",
+   "care": "Truet. Slipp all fisk, med enkeltkrok uten mothaker. Fiskekort kreves i Mongolia.",
+   "baits": [],
+   "lures": [
+    "Stor museimitasjon",
+    "Stor sluk",
+    "Leddet wobbler",
+    "Streamerflue"
+   ],
+   "lookAlikes": {
+    "lenok": "Lenok er mye mindre, med liten munn og mørke prikker."
+   }
+  },
+  "amurPike": {
+   "name": "Amurgjedde",
+   "summary": "Den prikkete gjedda i Amur-vassdraget.",
+   "identify": "Sølvblank til blekgrønn kropp dekket av mørke runde prikker, med andelignende snute.",
+   "where": "Gressrike bukter, sideløp og rolige strekninger i Amur-vassdraget.",
+   "when": "Vår etter gytingen og høst.",
+   "tactics": "Kast langs vegetasjonskanter med stålfortom og varier farten.",
+   "eating": "Godt hvitt kjøtt med Y-bein.",
+   "care": "Fredet om våren i Russland. Bruk lang tang.",
+   "baits": [
+    "Levende fisk",
+    "Død fisk"
+   ],
+   "lures": [
+    "Skje",
+    "Spinner",
+    "Jerkbait",
+    "Gummishad"
+   ],
+   "lookAlikes": {
+    "northernPike": "Gjedda har lyse flekker på grønn kropp; amurgjedda har mørke prikker på lys kropp."
+   }
+  },
+  "lenok": {
+   "name": "Lenok",
+   "summary": "En ørretlignende fisk i kalde elver fra Sibir til Korea.",
+   "identify": "Gyllenbrun til mørk kropp med mange mørke prikker, rødlige felter i gytetiden og liten munn.",
+   "where": "Kalde, steinete elver og fjellvann.",
+   "when": "Forsommer og høst.",
+   "tactics": "Fisk av inn- og utløp i kulper med små spinnere eller en drivende flue.",
+   "eating": "God, men slipp den helst der den er sjelden.",
+   "care": "Fredet i Sør-Korea og deler av Kina.",
+   "baits": [
+    "Mark",
+    "Gresshoppe"
+   ],
+   "lures": [
+    "Liten spinner",
+    "Museimitasjon",
+    "Tørrflue",
+    "Nymfe"
+   ],
+   "lookAlikes": {
+    "taimen": "Taimen har flatt, bredt hode og mye større munn."
+   }
+  },
+  "ayu": {
+   "name": "Ayu",
+   "summary": "Den «søte fisken» i japanske elver, berømt for fisket med en levende lokkefisk.",
+   "identify": "Slank olivensølvfarget kropp med en gul flekk bak gjellene og en liten fettfinne.",
+   "where": "Klare, steinete elver med alger på steinene.",
+   "when": "Juni til september i Japan.",
+   "tactics": "En ayu med revir angriper lokkefisken som trenger inn, og krokes på slepekrokene.",
+   "eating": "En sommerdelikatesse, saltet og grillet.",
+   "care": "I Japan kreves elvefiskekort. Sesongene er strenge.",
+   "baits": [
+    "Levende lokke-ayu"
+   ],
+   "lures": [
+    "Ayuformet wobbler",
+    "Liten våtflue"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSpottedChar": {
+   "name": "Japansk røye",
+   "summary": "Iwana, røya i fjellenes øvre vassdrag i Japan og det russiske fjerne østen.",
+   "identify": "Mørk kropp med bleke runde flekker, hvitkantede underfinner og ingen svarte prikker.",
+   "where": "Kalde kildebekker, kulper og fjellvann; noen vandrer til havet.",
+   "when": "Vår til september.",
+   "tactics": "Nærm deg nedenfra og slipp agnet ned i små lommer bak steiner.",
+   "eating": "God grillet med salt.",
+   "care": "Lokale bestander er små. Slipp de fleste og respekter fredningstidene.",
+   "baits": [
+    "Mark",
+    "Lakserogn",
+    "Insektlarve"
+   ],
+   "lures": [
+    "Liten spinner",
+    "Synkende wobbler",
+    "Tørrflue"
+   ],
+   "lookAlikes": {
+    "arcticChar": "Røya har mindre, ofte rosa flekker og lever lenger nord."
+   }
+  },
+  "masuSalmon": {
+   "name": "Masulaks",
+   "summary": "Yamame i bekken og sakuramasu fra havet: Japans kirsebærlaks.",
+   "identify": "Elvefisk er sølvfarget med mørke ovale bånd; sjøfisk er blank med få prikker.",
+   "where": "Kjølige elver og kyster i Japan, Korea og Øst-Russland.",
+   "when": "Oppgang fra havet om våren rundt kirsebærblomstringen; bekkefisk til september.",
+   "tactics": "Sving en sluk sakte gjennom dype stryk etter sjøfisk. Bruk små wobblere motstrøms etter yamame.",
+   "eating": "Svært fint rosa kjøtt.",
+   "care": "Fredningstider og elvekort gjelder i Japan.",
+   "baits": [
+    "Lakserogn",
+    "Mark"
+   ],
+   "lures": [
+    "Skje",
+    "Synkende wobbler",
+    "Våtflue"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Sølvlaksen har prikker på øvre haleflik og hvitt tannkjøtt."
+   }
+  },
+  "gibelCarp": {
+   "name": "Sølvkaruss",
+   "summary": "Gullfiskens hardføre, sølvfargede slektning, vanlig fra Sibir til Donau og Balkan.",
+   "identify": "Sølvgrå, høy kropp med store skjell, ingen skjeggtråder og rett eller svakt innbuet ryggfinne.",
+   "where": "Dammer, sakteflytende elver, kanaler og brakke laguner.",
+   "when": "Vår til høst. Spiser tidlig og sent.",
+   "tactics": "Fisk med lett dupp nær vegetasjonen og fôr litt og ofte.",
+   "eating": "Spises i Øst-Europa og Asia, men er full av bein.",
+   "care": "Ikke flytt den mellom vann: den fortrenger annen fisk.",
+   "baits": [
+    "Mark",
+    "Fluelarver",
+    "Mais",
+    "Deig"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "crucianCarp": "Karussen er gyllen og har avrundet ryggfinne.",
+    "commonCarp": "Karpen har skjeggtråder."
+   }
+  },
+  "amurCatfish": {
+   "name": "Amurmalle",
+   "summary": "Namazu, nattmallen i elver og riskanaler i Øst-Asia.",
+   "identify": "Mørk kropp uten skjell, bredt flatt hode, fire skjeggtråder hos voksne og svært lang gattfinne.",
+   "where": "Sakteflytende elver, kanaler, dammer og demninger.",
+   "when": "Sen vår til høst. Om natten etter regn.",
+   "tactics": "Sveiv et bråkete overflateagn sakte langs bredden etter mørkets frambrudd og vent til du kjenner vekten.",
+   "eating": "Spises mange steder, ofte stekt.",
+   "care": "Bruk fisketang og sett ut stor fisk.",
+   "baits": [
+    "Mark",
+    "Frosk",
+    "Fiskestrimmel"
+   ],
+   "lures": [
+    "Bråkete overflatewobbler",
+    "Jitterbug",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {
+    "welsCatfish": "Europeisk malle har seks skjeggtråder og blir langt større."
+   }
+  },
+  "crevalleJack": {
+   "name": "Crevalle jack",
+   "summary": "En bulldog av en fisk som jager agnfisk mot strender og kaier på begge sider av Atlanterhavet.",
+   "identify": "Høy sølvgul kropp, bratt hode, mørk flekk på gjellelokket og en på brystfinnen.",
+   "where": "Strender, sund, havner og elvemunninger.",
+   "when": "Varme måneder, hele året i tropene. Se etter hoppende agnfisk.",
+   "tactics": "Kast inn i jakten og sveiv raskt. Vær klar for en lang, seig kamp.",
+   "eating": "Mørkt, kraftig kjøtt; bløgg med en gang.",
+   "care": "Settes som regel ut igjen. Hold rundt haleroten og støtt buken.",
+   "baits": [
+    "Levende multe",
+    "Reker",
+    "Skåret fisk"
+   ],
+   "lures": [
+    "Popper",
+    "Metallsluk",
+    "Gummishad"
+   ],
+   "lookAlikes": {
+    "giantTrevally": "Kjempetrevally lever i Indiahavet og Stillehavet og har ingen flekk på brystfinnen."
+   }
+  },
+  "leerfish": {
+   "name": "Leerfish",
+   "summary": "Garrick i Sør-Afrika, leerfish i Middelhavet: en strømlinjet overflatejeger ved elvemunninger og strender.",
+   "identify": "Lang, flat sølvblank kropp med mørk, bølget sidelinje og ingen synlige skjell.",
+   "where": "Elvemunninger, strender, havner og laguner.",
+   "when": "Høst og vinter i KwaZulu-Natal, sen vår til høst i Middelhavet.",
+   "tactics": "Svøm en levende multe rett bak brenningen. Gi fisken tid til å snu agnet.",
+   "eating": "Grei matfisk, men mer verdt levende.",
+   "care": "Slipp stor fisk; fangstkvotene er strenge i Sør-Afrika.",
+   "baits": [
+    "Levende multe",
+    "Levende bluefish"
+   ],
+   "lures": [
+    "Overflatepencil",
+    "Popper",
+    "Store gummishads"
+   ],
+   "lookAlikes": {}
+  },
+  "galjoen": {
+   "name": "Galjoen",
+   "summary": "Sør-Afrikas nasjonalfisk, som holder til i hvitt vann på bølgeslåtte klipper.",
+   "identify": "Høy, oval mørk kropp som skifter fra sølv til svart, med tykke lepper og kraftige finner.",
+   "where": "Brenning over fjell og tarerenner på Kappkysten og i Namibia.",
+   "when": "Bare i åpen sesong, i de kjøligere månedene. Grov, skummende sjø er best.",
+   "tactics": "Fisk med liten, sterk krok i skummende vann tett inntil klippene.",
+   "eating": "Fyldig kjøtt med mørke årer, tradisjonelt grillet over glør.",
+   "care": "Fredningstid og lav fangstkvote gjelder, og salg er forbudt.",
+   "baits": [
+    "Redbait (sekkedyr)",
+    "Blåskjell",
+    "Hvit musling",
+    "Sandmark"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "whitemouthCroaker": {
+   "name": "Hvitmunnet trommefisk",
+   "summary": "Corvina eller corvina rubia, den daglige fangsten på strender fra Karibia til Río de la Plata.",
+   "identify": "Sølvblank kropp med gyllent skjær, skrå mørke linjer på ryggen og bitte små skjeggtråder under haken.",
+   "where": "Brenning, elvemunninger og gjørmete bukter.",
+   "when": "Vår og sommer i Argentina og Uruguay, hele året lenger nord.",
+   "tactics": "Kast et bunntakkel forbi første sandrevle og hold i stangen: nappene er tydelige og raske.",
+   "eating": "Godt hvitt kjøtt.",
+   "care": "Sett ut småfisk. Den knurrer når den landes.",
+   "baits": [
+    "Reker",
+    "Blekksprut",
+    "Fiskestrimmel",
+    "Mark"
+   ],
+   "lures": [
+    "Lite gummibeite"
+   ],
+   "lookAlikes": {}
+  },
+  "fineFlounder": {
+   "name": "Peruansk flyndre",
+   "summary": "Lenguado, den mest ettertraktede strandfisken i Peru og nordlige Chile.",
+   "identify": "Venstrevendt flatfisk, brun med lyse og mørke flekker og bred munn med tenner.",
+   "where": "Sandstrender, elvemunninger og renner mellom klipper.",
+   "when": "Sen vår til høst, ved rolig sjø og klart vann.",
+   "tactics": "Gå langs stranden og søk av hver renne med sakte innsveiving nær bunnen.",
+   "eating": "Den klassiske fisken til ceviche.",
+   "care": "Følg minstemålet; slipp små flyndrer.",
+   "baits": [
+    "Levende stripefisk",
+    "Sandkreps"
+   ],
+   "lures": [
+    "Gummishad",
+    "Wobbler",
+    "Metallsluk"
+   ],
+   "lookAlikes": {}
+  },
+  "corvinaDrum": {
+   "name": "Corvina",
+   "summary": "Corvinaen i Chile og Peru, en sterk strandfisk som tas om natten og i skummende vann.",
+   "identify": "Sølvblank kropp med gråblå rygg, lett buet profil og tverr hale.",
+   "where": "Brenningsstrender, klippenes og elvemunninger.",
+   "when": "Vår og sommer. Skumring og natt ved moderat dønning.",
+   "tactics": "Kast langt ut i rennen bak den første bølgen og hold snøret stramt.",
+   "eating": "Utmerket hvitt kjøtt, populært til ceviche.",
+   "care": "Bestandene har vært hardt fisket. Følg målene.",
+   "baits": [
+    "Sandkreps",
+    "Knivskjell",
+    "Fiskestrimmel"
+   ],
+   "lures": [
+    "Wobbler",
+    "Metalljigg",
+    "Gummishad"
+   ],
+   "lookAlikes": {}
+  },
+  "turbot": {
+   "name": "Piggvar",
+   "summary": "Kongen blant flatfiskene, fra Nordsjøen til Svartehavet, der den kalles kalkan.",
+   "identify": "Nesten rund, venstrevendt kropp uten skjell, men med beinknuter, sandbrun med fine prikker helt ut på halen.",
+   "where": "Sand-, grus- og skjellbanker, 5 til 70 m.",
+   "when": "Vår i Svartehavet og Østersjøen, vår til høst i Nordsjøen og Den engelske kanal.",
+   "tactics": "Driv over skråningene på sandbanker med lang fortom og hel småfisk. Vent med tilslaget.",
+   "eating": "Blant de aller fineste saltvannsfiskene.",
+   "care": "Fredet om våren i flere land ved Svartehavet. Minstemål gjelder nesten overalt.",
+   "baits": [
+    "Levende tobis",
+    "Fiskestrimmel",
+    "Brisling"
+   ],
+   "lures": [
+    "Gummitobis",
+    "Sluk med agn"
+   ],
+   "lookAlikes": {
+    "flounder": "Skrubba har ru felter langs sidelinjen og ingen store beinknuter over kroppen."
+   }
+  },
+  "horseMackerel": {
+   "name": "Taggmakrell",
+   "summary": "En stimfisk for brygge og båt fra Norge til Vest-Afrika.",
+   "identify": "Slank sølvgrønn kropp, stort øye, mørk flekk på gjellelokket og en rad harde skjell langs siden.",
+   "where": "Havner, brygger og fritt vann over sand og rev.",
+   "when": "Sommer og høst, best i skumringen og etter mørkets frambrudd.",
+   "tactics": "Slipp et fjæroppheng ned til midt i vannet, finn dybden til stimen og bli der.",
+   "eating": "Smakfull, best nyrøkt eller grillet.",
+   "care": "Pass deg for de kvasse piggene ved gattfinnen og de harde sideskjellene.",
+   "baits": [
+    "Fiskestrimmel",
+    "Sandmark",
+    "Reker"
+   ],
+   "lures": [
+    "Fjæroppheng",
+    "Mikrojigg",
+    "Lite jigghode"
+   ],
+   "lookAlikes": {
+    "atlanticMackerel": "Makrellen har bølgete mørke striper på ryggen og ingen harde sideskjell.",
+    "mediterraneanHorseMackerel": "Middelhavstaggmakrellen har smalere sideskjell, som forblir små foran."
+   }
+  },
+  "mediterraneanHorseMackerel": {
+   "name": "Middelhavstaggmakrell",
+   "summary": "Stavrida eller istavrit, den mest fangede fisken fra bryggene ved Svartehavet.",
+   "identify": "Liten slank kropp med grågrønn rygg, sølvblank side og en smal rad harde skjell.",
+   "where": "Brygger, havner og kystvann i tette stimer.",
+   "when": "Mai til november i Svartehavet. Stimene går tett inn mot land om kvelden.",
+   "tactics": "Løft og senk en rekke små fjærkroker gjennom vannet til du finner stimen.",
+   "eating": "Svært god stekt eller lettsaltet.",
+   "care": "Ta bare det du skal spise. Minstemål gjelder i landene ved Svartehavet.",
+   "baits": [
+    "Rekebit",
+    "Fiskestrimmel",
+    "Sandmark"
+   ],
+   "lures": [
+    "Fjæroppheng",
+    "Bitte lite gummibeite"
+   ],
+   "lookAlikes": {
+    "horseMackerel": "Atlantisk taggmakrell har brede sideskjell langs hele linjen og blir større."
+   }
+  },
+  "redMullet": {
+   "name": "Rødmulle",
+   "summary": "Barabulka eller barbun, en liten, smakfull bunnfisk i Middelhavet og Svartehavet.",
+   "identify": "Rosa til rød kropp, bratt butt hode og to lange skjeggtråder under haken.",
+   "where": "Sand og mudder fra stranden til dypt vann.",
+   "when": "Sen vår til høst; nær strendene tidlig på høsten.",
+   "tactics": "Fisk små kroker på bunnen med lett søkke og flytt det av og til for å virvle opp sand.",
+   "eating": "En delikatesse, stekt hel.",
+   "care": "Minstemål gjelder. Sett ut de minste.",
+   "baits": [
+    "Sandmark",
+    "Reker",
+    "Blåskjell"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "goldenGreyMullet": {
+   "name": "Gullmulte",
+   "summary": "Den vanligste multen på strendene ved Svartehavet og Middelhavet.",
+   "identify": "Gråblå rygg, sølvblanke sider med en gyllen flekk på gjellelokket og tynne lepper.",
+   "where": "Grunne strender, laguner, havner og elvemunninger.",
+   "when": "Vår til senhøst, med de sterkeste trekkene i september og oktober.",
+   "tactics": "Fisk en flytende sandmark rett over bunnen fra stranden, eller brød under lett dupp i havner.",
+   "eating": "Godt kjøtt fra rent vann.",
+   "care": "Den myke munnen revner: bruk håv.",
+   "baits": [
+    "Sandmark",
+    "Brød",
+    "Deig"
+   ],
+   "lures": [
+    "Liten spinner med markbit"
+   ],
+   "lookAlikes": {
+    "flatheadGreyMullet": "Tykkhodet multe har bredt, flatt hode og fettøyelokk."
+   }
+  },
+  "flatheadGreyMullet": {
+   "name": "Tykkhodet multe",
+   "summary": "En multe på varme kyster over hele verden, ofte sett hoppende i havner og laguner.",
+   "identify": "Kraftig gråsølvfarget kropp, bredt flatt hode, fettøyelokk og svake striper langs siden.",
+   "where": "Elvemunninger, laguner, havner og nedre deler av elver.",
+   "when": "Varme måneder, med store stimer om høsten.",
+   "tactics": "Mesk med brød for å få opp fisken, og server en liten krok på svært tynt snøre.",
+   "eating": "God fersk; rognen tørkes til bottarga eller karasumi.",
+   "care": "Bruk håv i stedet for å løfte. Unngå å spise fisk fra forurensede havner.",
+   "baits": [
+    "Brød",
+    "Deig",
+    "Alger",
+    "Sandmark"
+   ],
+   "lures": [
+    "Brødflue"
+   ],
+   "lookAlikes": {
+    "goldenGreyMullet": "Gullmulten har en gyllen flekk på gjellelokket og smalere hode."
+   }
+  },
+  "roundGoby": {
+   "name": "Svartmunnet kutling",
+   "summary": "En liten bunnfisk fra Svartehavet og Kaspihavet som har spredd seg til Østersjøen, Rhinen og De store sjøene.",
+   "identify": "Gråbrun marmorert kropp, stort hode, svart flekk på første ryggfinne og bukfinner vokst sammen til en sugeskive.",
+   "where": "Steiner, havnemurer og skjellbanker.",
+   "when": "Vår til høst, hele dagen.",
+   "tactics": "Slipp en liten krok ned ved siden av steiner og vent noen sekunder.",
+   "eating": "En klassisk stekt eller tørket snacks rundt Svartehavet.",
+   "care": "Invaderende i Østersjøen, Vest-Europa og Nord-Amerika: sjekk lokale regler før du slipper den, og bruk den aldri som levende agn.",
+   "baits": [
+    "Mark",
+    "Reker",
+    "Blåskjell"
+   ],
+   "lures": [
+    "Bitte lite gummibeite"
+   ],
+   "lookAlikes": {}
+  },
+  "ponticShad": {
+   "name": "Svartehavsstamsild",
+   "summary": "Den vandrende stamsilda i Svartehavet, kjent som Donausild.",
+   "identify": "Slank sølvblank kropp med blågrønn rygg, dypt hakk i overkjeven og store tenner.",
+   "where": "Svartehavet og Azovhavet; går opp i Donau, Dnepr og Don om våren.",
+   "when": "Mars til juni i elvene.",
+   "tactics": "Kast små blanke agn på tvers av strømmen og la dem svinge dypt.",
+   "eating": "Feit og ettertraktet saltet eller grillet.",
+   "care": "Fredet eller stengt i deler av vandringen. Bestandene går tilbake.",
+   "baits": [],
+   "lures": [
+    "Liten skje",
+    "Fjæroppheng",
+    "Liten spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticBonito": {
+   "name": "Stripet pelamide",
+   "summary": "Palamut i Tyrkia: en rask liten tunfisk der høstvandringen fyller Bosporos.",
+   "identify": "Stålblå rygg med skrå mørke striper, sølvblank buk og stor munn med tenner.",
+   "where": "Åpen kyst, sund og nes nær overflaten.",
+   "when": "September til november i Svartehavet og Bosporos; vår og høst i Middelhavet.",
+   "tactics": "Troll eller kast små metallagn gjennom stimen og sveiv raskt.",
+   "eating": "Fyldig kjøtt, grillet eller saltet som lakerda.",
+   "care": "Bløgg og kjøl med en gang.",
+   "baits": [
+    "Levende taggmakrell",
+    "Fiskestrimmel"
+   ],
+   "lures": [
+    "Fjæroppheng",
+    "Metalljigg",
+    "Trollingskje"
+   ],
+   "lookAlikes": {
+    "skipjackTuna": "Bukstripet bonitt har striper på buken, ikke på ryggen."
+   }
+  },
+  "commonDentex": {
+   "name": "Tannbrasme",
+   "summary": "Den sterkeste brasmen på revene i Middelhavet og et trofé for tålmodige fiskere.",
+   "identify": "Høy stålblå kropp med små mørke prikker, rosaskjær og store hoggtannlignende tenner.",
+   "where": "Fjellskråninger, brattkanter og vrak fra 10 til 100 m.",
+   "when": "Vår og høst.",
+   "tactics": "Troll en levende blekksprut sakte nær bunnen langs en brattkant.",
+   "eating": "Utmerket hvitt kjøtt.",
+   "care": "Oppført som sårbar. Ta med få og respekter lokale grenser.",
+   "baits": [
+    "Levende blekksprut",
+    "Levende horngjel",
+    "Levende okseøyefisk"
+   ],
+   "lures": [
+    "Slowjigg i metall",
+    "Inchiku",
+    "Kabura"
+   ],
+   "lookAlikes": {}
+  },
+  "whiteSeabream": {
+   "name": "Hvit havbrasme",
+   "summary": "Sargo eller sargus, brasmen i det skummende vannet ved steinkyster i Middelhavet og Atlanterhavet.",
+   "identify": "Oval sølvblank kropp med tynne mørke bånd, en mørk ring foran halen og kraftige fortenner.",
+   "where": "Brenningsvaskede klipper, moloer og skjellbanker.",
+   "when": "Hele året; grov sjø etter storm er best.",
+   "tactics": "Fisk med dupp eller lett søkke i skummende vann tett ved klipper.",
+   "eating": "Svært god grillet.",
+   "care": "Minstemål gjelder. Pass deg for piggene.",
+   "baits": [
+    "Krabbe",
+    "Blåskjell",
+    "Reker",
+    "Brød"
+   ],
+   "lures": [
+    "Lite gummibeite"
+   ],
+   "lookAlikes": {
+    "giltheadBream": "Gullbrasmen har et gyllent bånd mellom øynene og ingen mørk ring ved halen."
+   }
+  },
+  "meagre": {
+   "name": "Europeisk ørnefisk",
+   "summary": "Den største trommefisken i Middelhavet og det østlige Atlanterhavet.",
+   "identify": "Lang sølvbronse kropp, gyllen munn på innsiden, en bølget rad bleke flekker og tverr til avrundet hale.",
+   "where": "Elvemunninger, brenningsstrender, laguner og rev.",
+   "when": "Vår til høst. Skumring og natt rundt tidevannsskiftet.",
+   "tactics": "Søk av renner i elvemunninger med et sakte, dypt fisket mykagn, eller fisk en levende multe nær bunnen.",
+   "eating": "Svært godt fast hvitt kjøtt.",
+   "care": "Sett ut småfisk: ørnefisken blir kjønnsmoden først ved rundt 60 til 80 cm.",
+   "baits": [
+    "Levende multe",
+    "Sepiablekksprut",
+    "Blekksprut"
+   ],
+   "lures": [
+    "Store gummishads",
+    "Wobbler"
+   ],
+   "lookAlikes": {
+    "mulloway": "Japansk ørnefisk lever i Australia, sørlige Afrika og Øst-Asia.",
+    "europeanSeaBass": "Havabboren har to tydelig atskilte ryggfinner og pigger på gjellelokket."
+   }
+  },
+  "haddock": {
+   "name": "Hyse",
+   "summary": "En slektning av torsken i kaldt nordlig vann og en favoritt hos båtfiskere og fish and chips-butikker.",
+   "identify": "Grå rygg, svart sidelinje, et mørkt tommelavtrykk over brystfinnen og en bitte liten skjeggtråd.",
+   "where": "Sand-, grus- og skjellbunn, mest 40 til 150 m.",
+   "when": "Vår til høst fra båt. Nær land hele året i enkelte fjorder.",
+   "tactics": "Fisk små egnede kroker helt på bunnen og gjør forsiktig tilslag.",
+   "eating": "Utmerket, fersk eller røkt.",
+   "care": "Fisk fra dypt vann overlever sjelden utsetting: stopp når du har nok.",
+   "baits": [
+    "Blåskjell",
+    "Sandmark",
+    "Blekkspruststrimmel",
+    "Reker"
+   ],
+   "lures": [
+    "Liten pilk med egnede kroker"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Torsken har lys sidelinje og ingen mørk flekk på skulderen."
+   }
+  },
+  "ling": {
+   "name": "Lange",
+   "summary": "En lang, sterk vrak- og revfisk i det nordøstlige Atlanterhavet.",
+   "identify": "Åleaktig brunmarmorert kropp, lang bakre ryggfinne, en skjeggtråd og kraftige tenner.",
+   "where": "Vrak og ulendt bunn, vanligvis 60 til 400 m.",
+   "when": "Vår til høst, når båtene når de dype plassene.",
+   "tactics": "Fisk et stort fiskeagn på tungt snøre rett over vraket og løft med en gang.",
+   "eating": "Fast hvitt kjøtt, også tørket og saltet.",
+   "care": "Få overlever å bli dratt opp fra dypet. Ta bare det du trenger.",
+   "baits": [
+    "Hel makrell",
+    "Blekksprut",
+    "Fiskestrimmel"
+   ],
+   "lures": [
+    "Tung pilk",
+    "Store gummishads"
+   ],
+   "lookAlikes": {}
+  },
+  "atlanticHalibut": {
+   "name": "Kveite",
+   "summary": "Kjempeflatfisken i Norge, på Island og i Canada, og drømmefangsten i nordlig båtfiske.",
+   "identify": "Svært stor høyrevendt flatfisk, mørk oppå, hvit under, med innbuet hale.",
+   "where": "Sand og skråninger ved sterk strøm, 10 til 200 m.",
+   "when": "Mai til september i Norge. Timene rundt tidevannsskiftet.",
+   "tactics": "Driv langs en skråning med stor shad tett ved bunnen. La fisken ta snøre og vær rolig ved båten.",
+   "eating": "Ypperlig hvitt kjøtt; mellomstor fisk er best.",
+   "care": "Truet i deler av utbredelsesområdet. Norge har målregler og fredningstid: slipp stor gytefisk.",
+   "baits": [
+    "Hel sei",
+    "Makrell",
+    "Sild"
+   ],
+   "lures": [
+    "Store gummishads",
+    "Tung jigg"
+   ],
+   "lookAlikes": {
+    "pacificHalibut": "Stillehavskveita lever bare i det nordlige Stillehavet."
+   }
+  },
+  "commonDab": {
+   "name": "Sandflyndre",
+   "summary": "Den mest tallrike flatfisken i Nordsjøen og et takknemlig mål for nybegynnere.",
+   "identify": "Liten høyrevendt flatfisk, sandbrun, ru å ta på, med en skarp bue på sidelinjen.",
+   "where": "Sand og mudder fra stranden til rundt 100 m.",
+   "when": "Høst til vår fra stranden, hele året fra båt.",
+   "tactics": "Bruk små kroker med mark på bunnen og sett fargerike perler over.",
+   "eating": "Søtlig kjøtt, godt stekt helt.",
+   "care": "Sett ut fisk som er for liten til å spise.",
+   "baits": [
+    "Sandmark",
+    "Sandmark",
+    "Fiskestrimmel"
+   ],
+   "lures": [],
+   "lookAlikes": {
+    "flounder": "Skrubba er glatt bortsett fra ru felter og har nesten rett sidelinje.",
+    "plaice": "Rødspetta har oransje flekker og glatt skinn."
+   }
+  },
+  "pacificHalibut": {
+   "name": "Stillehavskveite",
+   "summary": "Den store flatfisken i Alaska, British Columbia og Beringhavet.",
+   "identify": "Stor, slank høyrevendt flatfisk, mørk marmorert overside, hvit buk og svakt innbuet hale.",
+   "where": "Sand og grus ved rev, 10 til 200 m.",
+   "when": "Mai til september.",
+   "tactics": "Fisk for anker eller på drift med egnet circlekrok på bunnen rundt stillestående tidevann og la stangen bøye seg.",
+   "eating": "Fast, mildt hvitt kjøtt.",
+   "care": "Fiskekort og årlige regler gjelder. Slipp store hunner skånsomt ved ripa.",
+   "baits": [
+    "Sild",
+    "Laksebuk",
+    "Åttearmet blekksprut",
+    "Blekksprut"
+   ],
+   "lures": [
+    "Tung metalljigg",
+    "Stor grub"
+   ],
+   "lookAlikes": {
+    "atlanticHalibut": "Kveita i Atlanterhavet lever bare i Nord-Atlanteren.",
+    "californiaHalibut": "Californisk flyndre har stor munn med tenner og lever lenger sør."
+   }
+  },
+  "lingcod": {
+   "name": "Lingcod",
+   "summary": "En tannrik revjeger på Stillehavskysten, verken lange eller torsk.",
+   "identify": "Lang flekkete kropp fra brun til blågrønn, svært stor munn med skarpe tenner og én lang ryggfinne.",
+   "where": "Steinrev, tarekanter og undervannstopper, 10 til 150 m.",
+   "when": "Sen vår til høst; mange steder stengt om vinteren mens hannene vokter egg.",
+   "tactics": "Hopp et stort agn eller en jigg på toppen av fjellet og løft fisken raskt bort fra skjulet.",
+   "eating": "Utmerket; det rå kjøttet er av og til blått og blir hvitt ved tilberedning.",
+   "care": "Størrelsesgrenser gjelder. Den har ingen svømmeblære og tåler derfor utsetting godt.",
+   "baits": [
+    "Levende grønnfisk",
+    "Sild",
+    "Blekksprut"
+   ],
+   "lures": [
+    "Tung jigg",
+    "Stor swimbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pinkSalmon": {
+   "name": "Pukkellaks",
+   "summary": "Den minste og mest tallrike stillehavslaksen, med et strengt toårig liv.",
+   "identify": "Sølvblank med store ovale flekker på rygg og hale; gytende hanner får en høy pukkel.",
+   "where": "Kyster og elver i det nordlige Stillehavet; satt ut i Nord-Russland og nå sett i Norge og Skottland.",
+   "when": "Juli til september. Mange elver får sterke oppganger bare annethvert år.",
+   "tactics": "Kast små rosa agn mot trekkende stimer nær elvemunninger.",
+   "eating": "Mildt lyst kjøtt; best fersk fra havet.",
+   "care": "I Norge og Storbritannia er den en fremmed, invaderende art: følg lokale regler om rapportering og avliving.",
+   "baits": [
+    "Lakserogn",
+    "Sildestrimmel"
+   ],
+   "lures": [
+    "Liten rosa sluk",
+    "Spinner",
+    "Rosa jigg"
+   ],
+   "lookAlikes": {
+    "chumSalmon": "Ketalaksen har ingen flekker."
+   }
+  },
+  "sockeyeSalmon": {
+   "name": "Rødlaks",
+   "summary": "Den røde laksen fra Alaska, British Columbia og Kamtsjatka; innlandsfisk kalles kokanee.",
+   "identify": "Blank sølv med blå rygg og nesten ingen prikker; gytefisk blir rød med grønt hode.",
+   "where": "Kyst og elver med innsjøer oppstrøms; kokanee lever i kalde innsjøer.",
+   "when": "Juni til august i de fleste elver.",
+   "tactics": "Driv en liten flue i fiskens dybde langs grunne kanter. Troll sakte med små agn etter kokanee.",
+   "eating": "Dyprød og fyldig, en av de beste laksene.",
+   "care": "Reglene endres i løpet av sesongen. Sjekk om det er åpent før hver tur.",
+   "baits": [
+    "Lakserogn der det er tillatt"
+   ],
+   "lures": [
+    "Glissent bundet flue",
+    "Liten skje",
+    "Liten jigg"
+   ],
+   "lookAlikes": {
+    "cohoSalmon": "Sølvlaksen har svarte prikker på rygg og øvre haleflik."
+   }
+  },
+  "chumSalmon": {
+   "name": "Ketalaks",
+   "summary": "En sterk laks med sen oppgang og den viktigste laksen i Nord-Japan.",
+   "identify": "Sølvblank uten tydelige prikker; gytefisk får lilla og grønne bånd og store tenner.",
+   "where": "Kyster i det nordlige Stillehavet, elvemunninger og nedre deler av elver.",
+   "when": "September til desember.",
+   "tactics": "Fisk jigg eller sluk under dupp ved elvemunninger på stigende sjø.",
+   "eating": "Magert lyst kjøtt; rognen er ettertraktet.",
+   "care": "I Japan er laksefiske i elv for det meste forbudt; sjøfisket har lokale regler.",
+   "baits": [
+    "Lakserogn",
+    "Sildestrimmel",
+    "Blekkspruststrimmel"
+   ],
+   "lures": [
+    "Sluk under dupp",
+    "Twitchende jigg",
+    "Flue"
+   ],
+   "lookAlikes": {
+    "pinkSalmon": "Pukkellaksen er mindre, med store ovale flekker på halen."
+   }
+  },
+  "californiaHalibut": {
+   "name": "Californisk flyndre",
+   "summary": "Flatfisken på strender og bukter i California og Mexico.",
+   "identify": "Brunmarmorert flatfisk med stor munn med tenner og høy bue på sidelinjen.",
+   "where": "Sandbukter, brenning og rennekanter ned til 50 m.",
+   "when": "Vår og sommer.",
+   "tactics": "Driv levende agn over sandskråninger, eller gå langs stranden med en sakte swimbait.",
+   "eating": "Svært godt hvitt kjøtt.",
+   "care": "Minstemål gjelder i California. Bruk håv.",
+   "baits": [
+    "Levende ansjos",
+    "Levende grunion",
+    "Blekksprut"
+   ],
+   "lures": [
+    "Swimbait",
+    "Jerkbait",
+    "Skje"
+   ],
+   "lookAlikes": {
+    "summerFlounder": "Sommerflyndra lever på Atlanterhavskysten."
+   }
+  },
+  "kelpBass": {
+   "name": "Kelpabbor",
+   "summary": "Calico bass, favoritten i kelpskogene i Sør-California.",
+   "identify": "Brun til olivenfarget kropp med bleke firkantede flekker og piggete ryggfinne.",
+   "where": "Kelpfelt, overskylte steiner og rev.",
+   "when": "Vår til høst.",
+   "tactics": "Kast inn i åpninger i kelpen og snu fisken med en gang.",
+   "eating": "God, men mange slipper den.",
+   "care": "Vokser sakte: størrelses- og fangstgrenser gjelder. Slipp de store.",
+   "baits": [
+    "Levende sardin",
+    "Blekksprut",
+    "Ansjos"
+   ],
+   "lures": [
+    "Gressfri swimbait",
+    "Overflatejigg i metall",
+    "Jerkbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pacificCod": {
+   "name": "Stillehavstorsk",
+   "summary": "Torsken i Alaska, Japan og Korea, fanget over dyp sandbunn.",
+   "identify": "Brungrå marmorert kropp med tre ryggfinner, lys sidelinje og lang haketråd.",
+   "where": "Sand og grus, mest 50 til 250 m; grunnere om vinteren.",
+   "when": "Vinter i Korea og Japan, vår til høst i Alaska.",
+   "tactics": "Hopp en jigg på bunnen og hold den i bevegelse.",
+   "eating": "Mildt hvitt kjøtt, populært i vintersupper.",
+   "care": "Fisk fra dypt vann overlever dårlig. Stopp når du har nok.",
+   "baits": [
+    "Blekksprut",
+    "Sild",
+    "Åttearmet blekksprut"
+   ],
+   "lures": [
+    "Tung metalljigg"
+   ],
+   "lookAlikes": {
+    "atlanticCod": "Atlantisk torsk lever i Nord-Atlanteren."
+   }
+  },
+  "nileTilapia": {
+   "name": "Niltilapia",
+   "summary": "Den mest oppdrettede tilapiaen, nå vill i varme innsjøer over hele tropene.",
+   "identify": "Høy grå kropp med tynne mørke bånd og jevne striper over halefinnen.",
+   "where": "Grunne innsjøer, dammer, sakteflytende elver og vannmagasiner.",
+   "when": "Hele året i varmt vann. Morgener og sene ettermiddager.",
+   "tactics": "Fisk med liten krok og dupp ved vegetasjonen og mesk litt.",
+   "eating": "Populært mildt hvitt kjøtt.",
+   "care": "Ikke flytt den til andre vann, der den fortrenger stedegen fisk.",
+   "baits": [
+    "Mark",
+    "Deig",
+    "Brød",
+    "Alger"
+   ],
+   "lures": [
+    "Bitte liten jigg",
+    "Liten nymfe"
+   ],
+   "lookAlikes": {
+    "mozambiqueTilapia": "Mosambik-tilapiaen har ingen striper på halen, og hannene blir svarte."
+   }
+  },
+  "nilePerch": {
+   "name": "Nilabbor",
+   "summary": "Kjempen i Victoriasjøen, Albertsjøen og Nilen.",
+   "identify": "Tung sølvblå kropp, mørkt øye med gul ring, innbuet hodeprofil og avrundet hale.",
+   "where": "Klippenes og brattkanter i store innsjøer og strie kulper under fossefall.",
+   "when": "Hele året; de tørre månedene er mest stabile.",
+   "tactics": "Troll store dykkende wobblere langs steinete strender, eller fisk levende tilapia i sterke bakevjer under fossefall.",
+   "eating": "Fast hvitt kjøtt, eksportert i stor skala.",
+   "care": "Satt ut i Victoriasjøen, stedegen i Nilen. Støtt tung fisk i vannet.",
+   "baits": [
+    "Levende tilapia"
+   ],
+   "lures": [
+    "Stor dyptgående wobbler",
+    "Stor gummishad"
+   ],
+   "lookAlikes": {
+    "barramundi": "Barramundi lever i Asia og Australia og har slankere kropp."
+   }
+  },
+  "africanTigerfish": {
+   "name": "Afrikansk tigerfisk",
+   "summary": "Den stripete fighteren i Zambezi og Okavango, med tenner som slår igjen som en felle.",
+   "identify": "Sølvblank kropp med tynne svarte striper, røde og gule finner og store, synlige tenner.",
+   "where": "Store, varme elver og innsjøer som Kariba, nær strøm og brattkanter.",
+   "when": "August til november, når vannet varmes opp.",
+   "tactics": "Bruk stålfortom og kvasse kroker, gjør hardt tilslag og vent deg hopp. Mange fisker rister av kroken.",
+   "eating": "Full av bein og spises sjelden.",
+   "care": "Skjør oppe av vannet: slipp raskt. Bruk lang tang.",
+   "baits": [
+    "Fiskefilet",
+    "Levende småfisk",
+    "Kapenta"
+   ],
+   "lures": [
+    "Spinner",
+    "Skje",
+    "Wobbler",
+    "Clouserflue"
+   ],
+   "lookAlikes": {}
+  },
+  "sharptoothCatfish": {
+   "name": "Afrikansk vandremalle",
+   "summary": "Barbel i Sør-Afrika: en seig, luftpustende malle som finnes i hele Afrika.",
+   "identify": "Lang mørk kropp, flatt beinhode, fire par skjeggtråder og lange myke rygg- og gattfinner.",
+   "where": "Demninger, sakteflytende elver, sumper og flomsletter.",
+   "when": "Varme måneder, særlig etter regn og om natten.",
+   "tactics": "Kast et sterkt luktende agn nær sivet og la det ligge på bunnen.",
+   "eating": "Spises mange steder.",
+   "care": "Pass deg for de skarpe brystfinnepiggene. I Afrika settes den raskt ut igjen; der den er invaderende, som i India og Brasil, må du følge lokale regler, som kan forby utsetting.",
+   "baits": [
+    "Fiskehode",
+    "Kyllinglever",
+    "Mark",
+    "Krabbe"
+   ],
+   "lures": [
+    "Spinnerbait",
+    "Stor flue"
+   ],
+   "lookAlikes": {}
+  },
+  "smallmouthYellowfish": {
+   "name": "Småmunnet gulfisk",
+   "summary": "Den klassiske elvefisken i Vaal og Oranje, sterk for sin størrelse.",
+   "identify": "Slank olivengyllen kropp, liten underliggende munn og to par skjeggtråder.",
+   "where": "Strie stryk og strømrenner over stein.",
+   "when": "September til april.",
+   "tactics": "Driv nymfer på kort snøre gjennom strykene og løft ved hvert lille stopp.",
+   "eating": "Settes som regel ut igjen.",
+   "care": "Beskyttet av størrelses- og fangstgrenser. Mange klubber ber om at all fisk slippes.",
+   "baits": [
+    "Mark",
+    "Mais",
+    "Krabbe",
+    "Deig"
+   ],
+   "lures": [
+    "Vektet nymfe",
+    "Liten spinner"
+   ],
+   "lookAlikes": {}
+  },
+  "mozambiqueTilapia": {
+   "name": "Mosambik-tilapia",
+   "summary": "Blue kurper i Sør-Afrika, en hardfør tilapia i varme elver og laguner.",
+   "identify": "Gråoliven, høy kropp; gytende hanner blir svarte med hvit strupe og røde finnekanter.",
+   "where": "Gressrike bredder, sakteflytende elver, demninger og brakke laguner.",
+   "when": "Vår til høst.",
+   "tactics": "Fisk med lett dupp nær sivet, eller en liten spinner nær reirene om våren.",
+   "eating": "Godt hvitt kjøtt.",
+   "care": "Sårbar i hjemlandet på grunn av krysning med niltilapia, men et skadedyr i Australia, der den ikke skal settes ut igjen.",
+   "baits": [
+    "Mark",
+    "Mais",
+    "Deig"
+   ],
+   "lures": [
+    "Liten spinner",
+    "Bitte lite gummibeite",
+    "Nymfe"
+   ],
+   "lookAlikes": {
+    "nileTilapia": "Niltilapiaen har jevne striper over halefinnen."
+   }
+  },
+  "peacockBass": {
+   "name": "Påfuglabbor",
+   "summary": "Tucunaré, den eksplosive overflatejegeren i Amazonas og i kanaler i Florida.",
+   "identify": "Gyllengrønn kropp med tre mørke bånd eller flekker og en ringet øyeflekk på halen.",
+   "where": "Laguner, sakteflytende elver, vannmagasiner og kanaler nær trevirke.",
+   "when": "Tørketiden, når vannet er lavt og klart.",
+   "tactics": "Arbeid et bråkete overflateagn forbi trevirket og bruk sterkt snøre. Kast igjen etter en bom.",
+   "eating": "Godt hvitt kjøtt; utsetting er vanlig.",
+   "care": "La par som vokter yngel, være. Det gjelder grenser i mange brasilianske delstater.",
+   "baits": [
+    "Levende fisk",
+    "Reker"
+   ],
+   "lures": [
+    "Propellagn",
+    "Topwater-walker",
+    "Wobbler",
+    "Streamerflue"
+   ],
+   "lookAlikes": {}
+  },
+  "goldenDorado": {
+   "name": "Dorado",
+   "summary": "Den gylne tigeren i elvene Paraná og Uruguay, berømt for hoppene sine.",
+   "identify": "Lysende gyllen kropp med tynne mørke linjer, sterk kjeve og oransje hale med svart stripe.",
+   "where": "Strie partier, steinrygger og elvemunninger i vassdragene til Paraná, Paraguay og Uruguay.",
+   "when": "August til november og inn i den varme sesongen der det er åpent.",
+   "tactics": "Kast på tvers av sterk strøm nær bredder og steiner med stålfortom. Sett kroken hardt.",
+   "eating": "God, men nesten overalt bes det om at den slippes.",
+   "care": "Bare fang og slipp i mange provinser og delstater. Fredet i gytetiden.",
+   "baits": [
+    "Levende ål",
+    "Levende morenita",
+    "Levende sábalo"
+   ],
+   "lures": [
+    "Wobbler",
+    "Skje",
+    "Stor streamer"
+   ],
+   "lookAlikes": {}
+  },
+  "pacu": {
+   "name": "Pacu",
+   "summary": "En rund, kraftig fruktspiser fra Paraná og Pantanal.",
+   "identify": "Høy, flat grå kropp med guloransje buk og tenner som jeksler.",
+   "where": "Oversvømt skog, elvebredder med frukttrær og dype svinger.",
+   "when": "Høyvann når frukten faller, omtrent november til mars, utenom fredningstiden.",
+   "tactics": "Slipp frukt eller deig stille ned under trær og la det synke naturlig.",
+   "eating": "Populær matfisk.",
+   "care": "Fredet i gytetiden (piracema). Minstemål gjelder.",
+   "baits": [
+    "Frukt",
+    "Krabbe",
+    "Mais",
+    "Deig"
+   ],
+   "lures": [
+    "Fruktformet flue"
+   ],
+   "lookAlikes": {
+    "tambaqui": "Tambaqui lever i Amazonas og Orinoco og er mørkere under."
+   }
+  },
+  "redBelliedPiranha": {
+   "name": "Rødbukpiraya",
+   "summary": "Den berømte pirayaen i Amazonas og Pantanal: liten, frekk og lett å fange.",
+   "identify": "Høy sølvgrå kropp med rød strupe og buk og kraftig underkjeve med tenner.",
+   "where": "Sakteflytende elver, laguner og flomsletter.",
+   "when": "Tørketiden, når fisken samles i dammer som krymper.",
+   "tactics": "Bruk kort stålfortom og gjør tilslag ved første dunk.",
+   "eating": "Brukes til suppe.",
+   "care": "Tennene skjærer dypt. Hold den bak hodet og kroke av med tang.",
+   "baits": [
+    "Rått kjøtt",
+    "Fiskestrimmel"
+   ],
+   "lures": [
+    "Liten metallsluk"
+   ],
+   "lookAlikes": {
+    "pacu": "Pacu har flate knusetenner og blir langt større."
+   }
+  },
+  "spottedSorubim": {
+   "name": "Flekket sorubim",
+   "summary": "Pintado eller surubí, den store flekkete mallen i Paraná og São Francisco.",
+   "identify": "Lang grå kropp med runde svarte flekker, langt flatt hode og seks skjeggtråder.",
+   "where": "Dype renner, elvesvinger og høler.",
+   "when": "Varme måneder utenom fredningstiden. Natten er best.",
+   "tactics": "Fisk stort levende agn på bunnen av en dyp renne og la fisken dra av gårde før du gjør tilslag.",
+   "eating": "Svært godt, nesten beinfritt kjøtt.",
+   "care": "Bestandene minker. Respekter fredningstider og mål, og slipp stor fisk.",
+   "baits": [
+    "Levende ål",
+    "Levende fisk",
+    "Fiskestrimmel"
+   ],
+   "lures": [
+    "Stor dyptgående wobbler"
+   ],
+   "lookAlikes": {}
+  },
+  "tambaqui": {
+   "name": "Tambaqui",
+   "summary": "Den største skjellkledde fruktspiseren i Amazonas.",
+   "identify": "Høy kropp, mørk oliven oppe og svart nede, med kraftige nøtteknekkertenner.",
+   "where": "Oversvømt skog og innsjøer i Amazonas og Orinoco.",
+   "when": "Høyvann når frukt og frø faller.",
+   "tactics": "Slå mykt i overflaten med stangtuppen som fallende frukt, og la så agnet synke.",
+   "eating": "En av de mest elskede matfiskene i Amazonas.",
+   "care": "Fredningstid og minstemål gjelder i Brasil.",
+   "baits": [
+    "Frukt",
+    "Frø",
+    "Deig",
+    "Mais"
+   ],
+   "lures": [
+    "Fruktformet flue"
+   ],
+   "lookAlikes": {
+    "pacu": "Pacu har guloransje buk og lever lenger sør."
+   }
+  },
+  "trahira": {
+   "name": "Traíra",
+   "summary": "Traíra eller tararira, en glupsk bakholdsjeger i dammer og stille vann over hele Sør-Amerika.",
+   "identify": "Rund brunflekket kropp, stort hode med mange tenner og ingen liten fettfinne.",
+   "where": "Gressrike dammer, laguner og sakte bekker.",
+   "when": "Varme måneder; hete, stille dager.",
+   "tactics": "Arbeid en gressfri frosk sakte over plantene og bruk stålfortom.",
+   "eating": "Smakfull, men full av småbein.",
+   "care": "Den biter også etter landing. Hold fingrene unna og bruk tang.",
+   "baits": [
+    "Fiskestrimmel",
+    "Levende småfisk",
+    "Frosk"
+   ],
+   "lures": [
+    "Gressfri gummifrosk",
+    "Topwater-plug",
+    "Spinnerbait"
+   ],
+   "lookAlikes": {}
+  },
+  "pejerrey": {
+   "name": "Pejerrey",
+   "summary": "Stripefisken i argentinske laguner og grunnen til hele vintre med duppfiske.",
+   "identify": "Slank, lys kropp med tydelig sølvbånd og liten spiss munn.",
+   "where": "Lagunene på pampasen, vannmagasiner og Río de la Plata.",
+   "when": "Kjølige måneder, omtrent mai til september.",
+   "tactics": "Fisk tre små dupper på rad med agn i ulike dyp og driv med vinden.",
+   "eating": "Fint hvitt kjøtt, en lokal favoritt.",
+   "care": "Fangstkvoter og fredningstider gjelder i provinsen Buenos Aires.",
+   "baits": [
+    "Små levende fisk",
+    "Mark",
+    "Fiskestrimmel"
+   ],
+   "lures": [],
+   "lookAlikes": {}
+  },
+  "arapaima": {
+   "name": "Arapaima",
+   "summary": "Pirarucu, en av verdens største ferskvannsfisker, som går opp for å puste luft.",
+   "identify": "Svært lang kropp med enorme skjell, grågrønn foran og rød mot halen, og flatt beinhode.",
+   "where": "Innsjøer og stille armer av Amazonas og Essequibo; satt ut i dammer i Thailand.",
+   "when": "Tørketiden, når innsjøene er avskåret fra elven.",
+   "tactics": "Vent til en fisk ruller i overflaten, kast foran den og gjør flere harde tilslag.",
+   "eating": "En tradisjonell mat; bare fra forvaltet fiske.",
+   "care": "Fredet i det meste av utbredelsesområdet. Fisk bare med lisensierte guider, og hold fisken i vannet, der den kan puste.",
+   "baits": [
+    "Levende fisk",
+    "Død fisk"
+   ],
+   "lures": [
+    "Stor streamer",
+    "Gummibeite"
+   ],
+   "lookAlikes": {}
   }
  }
 }

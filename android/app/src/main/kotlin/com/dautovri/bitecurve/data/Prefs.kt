@@ -85,6 +85,21 @@ class Prefs(context: Context) : SharingSettings {
         get() = store.getBoolean("logProCardDismissed", false)
         set(value) = store.edit().putBoolean("logProCardDismissed", value).apply()
 
+    /** Where the map was left: latitude, longitude, zoom; null before it was ever moved. */
+    var mapCamera: List<Double>?
+        get() = store.getString("mapCamera", null)?.split(',')?.mapNotNull { it.toDoubleOrNull() }?.takeIf { it.size == 3 }
+        set(value) = store.edit().putString("mapCamera", value?.joinToString(",")).apply()
+
+    private val graphFolded = MutableStateFlow(store.getBoolean("mapGraphFolded", false))
+
+    /** Only the days stay under the map, for more room. */
+    val mapGraphFolded: StateFlow<Boolean> = graphFolded
+
+    fun setMapGraphFolded(value: Boolean) {
+        store.edit().putBoolean("mapGraphFolded", value).apply()
+        graphFolded.value = value
+    }
+
     /** Times the app was opened (this phone only); the Houby card waits for the 20th. */
     val launchCount: Int get() = store.getInt("launchCount", 0)
 
