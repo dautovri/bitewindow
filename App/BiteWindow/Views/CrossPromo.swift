@@ -47,17 +47,28 @@ enum CrossPromo {
     }
 }
 
-/// The Houby card: a symbol, the name and one line. Tapping it calls `onOpen`; with
-/// `onDismiss` set, a close button hides it for good.
+/// The Houby card: its forest picture, then its icon, name and one line. Tapping it calls
+/// `onOpen`; with `onDismiss` set, a close button on the picture hides it for good.
+/// It fills its container edge to edge.
 struct HoubyPromoCard: View {
     let onOpen: () -> Void
     var onDismiss: (() -> Void)? = nil
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
-        HStack(alignment: .center, spacing: 12) {
-            Button(action: onOpen) {
-                HStack(spacing: 12) {
-                    HoubySymbol()
+        Button(action: onOpen) {
+            VStack(spacing: 0) {
+                // The mushroom stands low in the picture: a wide card cuts the treetops, not it.
+                Color.clear
+                    .frame(height: 140)
+                    .overlay(alignment: .bottom) {
+                        Image("Houby/art").resizable().scaledToFill()
+                    }
+                    .clipped()
+                let row = typeSize.isAccessibilitySize
+                    ? AnyLayout(VStackLayout(alignment: .leading, spacing: 12)) : AnyLayout(HStackLayout(spacing: 12))
+                row {
+                    HoubyIcon()
                     VStack(alignment: .leading, spacing: 2) {
                         Text(verbatim: "Houby")
                             .font(.headline)
@@ -67,30 +78,36 @@ struct HoubyPromoCard: View {
                             .foregroundStyle(.secondary)
                             .fixedSize(horizontal: false, vertical: true)
                     }
-                    Spacer(minLength: 4)
-                    if onDismiss == nil {
-                        Image(systemName: "chevron.forward")
-                            .font(.footnote.weight(.semibold))
-                            .foregroundStyle(.tertiary)
-                            .accessibilityHidden(true)
-                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    Text(verbatim: "App Store")
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(.white)
+                        .fixedSize()
+                        .padding(.horizontal, 14)
+                        .padding(.vertical, 8)
+                        .background(Color(red: 0.07, green: 0.42, blue: 0.24), in: .capsule)
                 }
-                .contentShape(.rect)
+                .multilineTextAlignment(.leading)
+                .padding(12)
             }
-            .buttonStyle(.plain)
-            .accessibilityElement(children: .ignore)
-            .accessibilityLabel(Text(verbatim: "Houby"))
-            .accessibilityValue(Text("Mushroom forecast for forests near you"))
-            .accessibilityHint(Text("Shows Houby in the App Store"))
-            .accessibilityAddTraits(.isButton)
-
+            .contentShape(.rect)
+        }
+        .buttonStyle(.plain)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(Text(verbatim: "Houby"))
+        .accessibilityValue(Text("Mushroom forecast for forests near you"))
+        .accessibilityHint(Text("Shows Houby in the App Store"))
+        .accessibilityAddTraits(.isButton)
+        .overlay(alignment: .topTrailing) {
             if let onDismiss {
                 Button(action: onDismiss) {
                     Image(systemName: "xmark")
                         .font(.footnote.weight(.bold))
-                        .foregroundStyle(.secondary)
-                        .padding(8)
-                        .background(Theme.well, in: .circle)
+                        .foregroundStyle(.white)
+                        .frame(width: 30, height: 30)
+                        .background(.black.opacity(0.55), in: .circle)
+                        .frame(width: 44, height: 44)
+                        .contentShape(.rect)
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel(Text("Hide"))
@@ -99,16 +116,15 @@ struct HoubyPromoCard: View {
     }
 }
 
-/// A forest-green tile with a leaf, standing in for the app's icon (no copied artwork).
-private struct HoubySymbol: View {
-    @ScaledMetric(relativeTo: .headline) private var side: CGFloat = 44
+/// Houby's own icon, as the App Store shows it.
+private struct HoubyIcon: View {
+    @ScaledMetric(relativeTo: .headline) private var side: CGFloat = 52
 
     var body: some View {
-        Image(systemName: "leaf.fill")
-            .font(.title3.weight(.semibold))
-            .foregroundStyle(.white)
+        Image("Houby/icon")
+            .resizable()
             .frame(width: side, height: side)
-            .background(Color(red: 0.24, green: 0.45, blue: 0.27), in: .rect(cornerRadius: side * 0.24, style: .continuous))
+            .clipShape(.rect(cornerRadius: side * 0.225, style: .continuous))
             .accessibilityHidden(true)
     }
 }
@@ -122,7 +138,8 @@ struct HoubySpotPromo: View {
         VStack(alignment: .leading, spacing: 8) {
             CardHeader(title: "More from the developer")
             HoubyPromoCard(onOpen: onOpen, onDismiss: onDismiss)
-                .card(padding: 12)
+                .card(padding: 0)
+                .clipShape(.rect(cornerRadius: Theme.cardRadius, style: .continuous))
         }
         .transition(.opacity)
     }

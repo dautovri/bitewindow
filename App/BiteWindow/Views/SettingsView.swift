@@ -178,6 +178,7 @@ struct SettingsView: View {
                         houbyPromoDone = true
                         showHouby = true
                     }
+                    .listRowInsets(EdgeInsets())
                 } header: {
                     Text("More from the developer")
                 }

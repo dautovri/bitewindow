@@ -72,6 +72,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
@@ -276,7 +277,7 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
                 }
 
                 if (SisterApp.isEnabled) {
-                    Section(header = stringResource(R.string.more_from_the_developer)) {
+                    Section(header = stringResource(R.string.more_from_the_developer), padding = 0.dp) {
                         HoubyPromoCard(onOpen = {
                             // Seen here, so the one-time card on a spot stays away.
                             app.prefs.setHoubyPromoDone()
@@ -310,10 +311,10 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
 }
 
 @Composable
-private fun Section(header: String? = null, footer: String? = null, content: @Composable () -> Unit) {
+private fun Section(header: String? = null, footer: String? = null, padding: Dp = Theme.cardPadding, content: @Composable () -> Unit) {
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         if (header != null) CardHeader(header)
-        BiteCard { Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { content() } }
+        BiteCard(padding = padding) { Column(verticalArrangement = Arrangement.spacedBy(8.dp)) { content() } }
         if (footer != null) Text(footer, Modifier.padding(horizontal = 4.dp), style = MaterialTheme.typography.bodySmall, color = Theme.colors.secondaryText)
     }
 }

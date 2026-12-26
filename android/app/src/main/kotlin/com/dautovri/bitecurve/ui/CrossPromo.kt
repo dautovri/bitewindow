@@ -4,6 +4,7 @@ import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -11,13 +12,13 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.ChevronRight
 import androidx.compose.material.icons.filled.Close
-import androidx.compose.material.icons.filled.Eco
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -27,6 +28,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
@@ -87,30 +90,34 @@ object SisterApp {
     }
 }
 
-/** Icon, name and one line about Houby. With [onDismiss], a close button hides it for good. */
+/** Houby's forest picture, its icon, name and one line, edge to edge. With [onDismiss], a close button hides it for good. */
 @Composable
 fun HoubyPromoCard(onOpen: () -> Unit, onDismiss: (() -> Unit)? = null) {
     val colors = Theme.colors
     val hint = stringResource(R.string.sister_app_open_hint)
-    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        Row(
-            Modifier.weight(1f).clip(RoundedCornerShape(10.dp)).clickable(onClickLabel = hint, role = Role.Button, onClick = onOpen),
-            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp),
-        ) {
-            // A forest-green tile with a leaf stands in for Houby's icon (no copied artwork).
-            Box(Modifier.size(44.dp).background(Color(0xFF3D7345), RoundedCornerShape(11.dp)), contentAlignment = Alignment.Center) {
-                Icon(Icons.Filled.Eco, null, tint = Color.White)
+    Box {
+        Column(Modifier.fillMaxWidth().clickable(onClickLabel = hint, role = Role.Button, onClick = onOpen)) {
+            // The mushroom stands low in the picture: a wide card cuts the treetops, not it.
+            Image(
+                painterResource(R.drawable.houby_art), null, Modifier.fillMaxWidth().height(140.dp),
+                alignment = Alignment.BottomCenter, contentScale = ContentScale.Crop,
+            )
+            Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                Image(painterResource(R.drawable.houby_icon), null, Modifier.size(52.dp).clip(RoundedCornerShape(12.dp)))
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Text("Houby", style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.SemiBold, color = colors.primaryText)
+                    Text(stringResource(R.string.mushroom_forecast_for_forests_near_you), style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)
+                }
+                Text(
+                    "Google Play", Modifier.background(Color(0xFF126B3D), CircleShape).padding(horizontal = 14.dp, vertical = 8.dp),
+                    style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, color = Color.White, maxLines = 1,
+                )
             }
-            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                Text("Houby", style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.SemiBold, color = colors.primaryText)
-                Text(stringResource(R.string.mushroom_forecast_for_forests_near_you), style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)
-            }
-            if (onDismiss == null) Icon(Icons.Filled.ChevronRight, null, tint = colors.secondaryText)
         }
         if (onDismiss != null) {
-            IconButton(onDismiss) {
-                Box(Modifier.size(30.dp).background(colors.well, CircleShape), contentAlignment = Alignment.Center) {
-                    Icon(Icons.Filled.Close, stringResource(R.string.hide), Modifier.size(16.dp), tint = colors.secondaryText)
+            IconButton(onDismiss, Modifier.align(Alignment.TopEnd)) {
+                Box(Modifier.size(30.dp).background(Color.Black.copy(alpha = 0.55f), CircleShape), contentAlignment = Alignment.Center) {
+                    Icon(Icons.Filled.Close, stringResource(R.string.hide), Modifier.size(16.dp), tint = Color.White)
                 }
             }
         }
@@ -122,6 +129,6 @@ fun HoubyPromoCard(onOpen: () -> Unit, onDismiss: (() -> Unit)? = null) {
 fun HoubySpotPromo(onOpen: () -> Unit, onDismiss: () -> Unit) {
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         CardHeader(stringResource(R.string.more_from_the_developer))
-        BiteCard(padding = 12.dp) { HoubyPromoCard(onOpen, onDismiss) }
+        BiteCard(padding = 0.dp) { HoubyPromoCard(onOpen, onDismiss) }
     }
 }
