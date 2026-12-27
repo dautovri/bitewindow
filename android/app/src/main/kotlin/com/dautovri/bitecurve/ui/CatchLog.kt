@@ -238,7 +238,7 @@ object CatchUnits {
     fun parseWeight(text: String) = parse(text, if (isUS) 0.45359237 else 1.0, 0.001..500.0)
 
     fun field(value: Double?, factor: Double): String =
-        value?.let { v -> (v / factor).let { if (it == it.roundToInt().toDouble()) "${it.roundToInt()}" else "%.2f".format(Locale.ROOT, it).trimEnd('0').trimEnd('.') } } ?: ""
+        value?.let { v -> (v / factor).let { if (it == it.roundToInt().toDouble()) "${it.roundToInt()}" else "%.2f".format(Locale.ROOT, it).trimEnd('0').trimEnd('.') }.let(::localDigits).replace('.', java.time.format.DecimalStyle.of(Locale.getDefault()).decimalSeparator) } ?: ""
 
     fun lengthField(cm: Double?) = field(cm, if (isUS) 2.54 else 1.0)
     fun weightField(kg: Double?) = field(kg, if (isUS) 0.45359237 else 1.0)

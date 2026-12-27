@@ -89,7 +89,7 @@ private fun WelcomePoint(icon: ImageVector, title: Int, detail: Int) {
         Icon(icon, null, Modifier.size(26.dp), tint = Theme.colors.accent)
         Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
             Text(stringResource(title), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold, color = Theme.colors.primaryText)
-            Text(stringResource(detail), style = MaterialTheme.typography.bodyMedium, color = Theme.colors.secondaryText)
+            Text(localDigits(stringResource(detail)), style = MaterialTheme.typography.bodyMedium, color = Theme.colors.secondaryText)
         }
     }
 }

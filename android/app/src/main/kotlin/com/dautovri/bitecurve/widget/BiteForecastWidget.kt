@@ -1,5 +1,6 @@
 package com.dautovri.bitecurve.widget
 
+import com.dautovri.bitecurve.ui.localDigits
 import android.content.Context
 import android.content.Intent
 import android.graphics.Bitmap
@@ -230,7 +231,7 @@ private fun Ring(index: Double, size: Dp) {
         Image(ImageProvider(masks[2]), null, GlanceModifier.size(size), colorFilter = ColorFilter.tint(primary))
         // The dial does not grow with the font size, so neither does the number in it.
         val scale = context.resources.configuration.fontScale
-        Text("${index.roundToInt()}", maxLines = 1, style = TextStyle(color = primary, fontSize = (size.value * 0.34f / scale).sp, fontWeight = FontWeight.Bold))
+        Text(localDigits("${index.roundToInt()}"), maxLines = 1, style = TextStyle(color = primary, fontSize = (size.value * 0.34f / scale).sp, fontWeight = FontWeight.Bold))
     }
 }
 

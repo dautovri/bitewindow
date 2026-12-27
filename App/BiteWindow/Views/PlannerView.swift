@@ -106,7 +106,7 @@ struct PlannerView: View {
                         } label: {
                             Group {
                                 if lockedWeekend.isEmpty {
-                                    Label("Unlock all 10 days with BiteCurve Pro", systemImage: "lock.open.fill")
+                                    Label(String(localized: "Unlock all 10 days with BiteCurve Pro").localDigits, systemImage: "lock.open.fill")
                                 } else {
                                     Label("See the weekend with BiteCurve Pro", systemImage: "lock.open.fill")
                                 }
@@ -241,7 +241,7 @@ struct PlannerView: View {
             }
             .buttonStyle(.plain)
             .accessibilityLabel(Text(verbatim: "\(spot.name), \(day.date.formatted(.dateTime.weekday(.wide).month().day(), in: spot.timeZone))"))
-            .accessibilityValue(Text(verbatim: "\(Int(index.rounded())), \(BiteScale.label(index))"))
+            .accessibilityValue(Text(verbatim: "\(Int(index.rounded()).localDigits), \(BiteScale.label(index))"))
         } else {
             Text(verbatim: loaded ? "–" : "")
                 .foregroundStyle(.secondary)

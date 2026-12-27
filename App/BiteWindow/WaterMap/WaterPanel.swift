@@ -26,7 +26,7 @@ private struct LandNotice: View {
         ContentUnavailableView {
             Label("No water here", systemImage: "leaf")
         } description: {
-            Text(isFar ? "There is no water within 60 km." : "BiteCurve rates water only.")
+            Text(verbatim: isFar ? String(localized: "There is no water within 60 km.").localDigits : String(localized: "BiteCurve rates water only."))
         } actions: {
             if !isFar {
                 Button("Go to the nearest water") { isFar = !model.pickNearestWater(latitude: latitude, longitude: longitude) }
@@ -301,7 +301,7 @@ private struct WeekColumns: View {
                         if isLocked {
                             Image(systemName: "lock.fill").font(.caption).foregroundStyle(.secondary).accessibilityLabel(Text(verbatim: "Pro"))
                         } else {
-                            Text(verbatim: index.map { "\(Int($0.rounded()))" } ?? "–").font(.caption.weight(.semibold)).monospacedDigit()
+                            Text(verbatim: index.map { Int($0.rounded()).localDigits } ?? "–").font(.caption.weight(.semibold)).monospacedDigit()
                         }
                         RoundedRectangle(cornerRadius: 5)
                             .fill(index.map { WaterRamp.color($0) } ?? .gray.opacity(0.3))
@@ -434,7 +434,7 @@ struct LivingFishView: View {
                 HStack {
                     Text(verbatim: title)
                     Spacer()
-                    Text(verbatim: "\(fish.count)")
+                    Text(verbatim: fish.count.localDigits)
                 }
             }
         }

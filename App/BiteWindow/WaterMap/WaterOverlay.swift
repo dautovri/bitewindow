@@ -401,7 +401,7 @@ struct WaterMapCanvas: UIViewRepresentable {
                 view.animatesWhenAdded = false
                 switch mark.kind {
                 case .spot:
-                    if let index = mark.index { view.glyphText = "\(index)" } else { view.glyphImage = UIImage(systemName: "mappin") }
+                    if let index = mark.index { view.glyphText = index.localDigits } else { view.glyphImage = UIImage(systemName: "mappin") }
                     view.markerTintColor = UIColor(mark.index.map { WaterRamp.color(Double($0)) } ?? Theme.accent)
                     view.displayPriority = .required
                     view.subtitleVisibility = .visible

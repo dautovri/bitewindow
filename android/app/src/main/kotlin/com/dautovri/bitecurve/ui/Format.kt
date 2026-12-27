@@ -16,6 +16,7 @@ import com.dautovri.bitecurve.core.WaterType
 import java.time.Instant
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
+import java.time.format.DecimalStyle
 import java.util.Locale
 import kotlin.math.roundToInt
 
@@ -25,7 +26,17 @@ import kotlin.math.roundToInt
 private fun locale(): Locale = Locale.getDefault()
 
 private fun pattern(skeleton: String): DateTimeFormatter =
-    DateTimeFormatter.ofPattern(DateFormat.getBestDateTimePattern(locale(), skeleton), locale())
+    // Java writes 0-9 in every language unless told otherwise.
+    DateTimeFormatter.ofPattern(DateFormat.getBestDateTimePattern(locale(), skeleton), locale()).withDecimalStyle(DecimalStyle.of(locale()))
+
+/**
+ * The digits of a text in the phone's own script (Arabic, Bengali, Marathi), for whole numbers and
+ * for translated texts that have a number written into them. Everything `number` formats has them already.
+ */
+fun localDigits(text: String): String {
+    val zero = DecimalStyle.of(locale()).zeroDigit
+    return if (zero == '0') text else text.map { if (it in '0'..'9') zero + (it - '0') else it }.joinToString("")
+}
 
 private fun at(time: Double, zone: ZoneId) = Instant.ofEpochMilli((time * 1000).toLong()).atZone(zone)
 
@@ -62,7 +73,10 @@ fun dateAndTime(context: Context, time: Double, zone: ZoneId): String =
     pattern(if (DateFormat.is24HourFormat(context)) "yMMMdHm" else "yMMMdhm").format(at(time, zone))
 
 /** "WET", "CST" or "GMT+1": the zone as it stands on that day. */
-fun zoneAbbreviation(time: Double, zone: ZoneId): String = DateTimeFormatter.ofPattern("z", locale()).format(at(time, zone))
+fun zoneAbbreviation(time: Double, zone: ZoneId): String =
+    // "GMT+03:00" has no form with other digits in Java; Android's own formatter writes it in the language.
+    if (localDigits("0") != "0") android.icu.text.SimpleDateFormat("z", locale()).apply { timeZone = android.icu.util.TimeZone.getTimeZone(zone.id) }.format(java.util.Date((time * 1000).toLong()))
+    else DateTimeFormatter.ofPattern("z", locale()).format(at(time, zone))
 
 /** "2 hours ago", worded for the middle of a sentence: "… gespeichert vor 20 Minuten", not "Vor". */
 fun relative(time: Double): String {

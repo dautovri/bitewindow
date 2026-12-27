@@ -316,7 +316,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                                         ) {
                                             Icon(Icons.Filled.Lock, null, Modifier.size(16.dp), tint = colors.primaryText)
                                             Text(
-                                                stringResource(R.string.unlock_hourly_curve_tide_curve_expected_catch_an),
+                                                localDigits(stringResource(R.string.unlock_hourly_curve_tide_curve_expected_catch_an)),
                                                 style = MaterialTheme.typography.bodySmall, fontWeight = FontWeight.SemiBold, color = colors.primaryText,
                                             )
                                         }
@@ -472,13 +472,13 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
                         BiteCard {
                             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                                    RecordTile(Icons.Filled.Flag, "$tripCount", stringResource(R.string.trips_logged_here), Modifier.weight(1f))
+                                    RecordTile(Icons.Filled.Flag, localDigits("$tripCount"), stringResource(R.string.trips_logged_here), Modifier.weight(1f))
                                     if (tripCount > 0) {
                                         RecordTile(FishGlyph, "×${number(multiplier.mean, 2)}", stringResource(R.string.your_catch_rate_here), Modifier.weight(1f))
                                     }
                                 }
                                 Text(
-                                    stringResource(if (tripCount == 0) R.string.log_trips_here_blank_ones_included_and_the_expec else R.string.relative_to_the_starting_estimate_it_moves_slowl),
+                                    localDigits(stringResource(if (tripCount == 0) R.string.log_trips_here_blank_ones_included_and_the_expec else R.string.relative_to_the_starting_estimate_it_moves_slowl)),
                                     style = MaterialTheme.typography.bodySmall, color = colors.secondaryText,
                                 )
                             }
@@ -651,7 +651,7 @@ private fun SpotSettingsCard(spot: Spot, waterReading: WaterReading?) {
                 WaterReading.Source.MEASURED -> R.string.your_reading_clear_the_field_to_go_back_to_the_e
                 null -> null
             }
-            if (note != null) Text(stringResource(note), style = MaterialTheme.typography.bodySmall, color = colors.secondaryText)
+            if (note != null) Text(localDigits(stringResource(note)), style = MaterialTheme.typography.bodySmall, color = colors.secondaryText)
         }
     }
 }

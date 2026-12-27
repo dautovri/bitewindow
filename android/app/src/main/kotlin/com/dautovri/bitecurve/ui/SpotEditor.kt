@@ -223,7 +223,7 @@ private fun SpotEditor(spot: Spot) {
                 com.dautovri.bitecurve.data.WaterReading.Source.MEASURED -> R.string.your_reading_clear_the_field_to_go_back_to_the_e
                 null -> null
             }
-            if (note != null) Text(stringResource(note), style = MaterialTheme.typography.bodySmall, color = colors.secondaryText)
+            if (note != null) Text(localDigits(stringResource(note)), style = MaterialTheme.typography.bodySmall, color = colors.secondaryText)
         }
     }
 }

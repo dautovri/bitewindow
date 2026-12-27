@@ -1,5 +1,6 @@
 package com.dautovri.bitecurve.map
 
+import com.dautovri.bitecurve.ui.localDigits
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.Canvas
@@ -257,7 +258,7 @@ fun HourStrip(
                 }
                 val now = x(time)
                 drawRect(colors.primaryText, Offset(now - 1.dp.toPx(), 0f), Size(2.dp.toPx(), height))
-                val text = measurer.measure(clock(context, time, zone) + (index?.let { " · ${it.roundToInt()}" } ?: ""), small.copy(color = colors.primaryText, fontWeight = FontWeight.SemiBold))
+                val text = measurer.measure(clock(context, time, zone) + (index?.let { " · ${localDigits("${it.roundToInt()}")}" } ?: ""), small.copy(color = colors.primaryText, fontWeight = FontWeight.SemiBold))
                 val tag = Size(text.size.width + 16.dp.toPx(), text.size.height + 4.dp.toPx())
                 val left = (now - tag.width / 2).coerceIn(0f, max(0f, width - tag.width))
                 drawRoundRect(colors.background, Offset(left, 0f), tag, CornerRadius(tag.height / 2))

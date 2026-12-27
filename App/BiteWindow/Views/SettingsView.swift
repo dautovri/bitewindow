@@ -45,8 +45,8 @@ struct SettingsView: View {
                     Toggle("Bite alerts", isOn: $alertsOn)
                     if alertsOn {
                         Picker("Alert me for", selection: $alertThreshold) {
-                            Text("Above average (50+)").tag(50.0)
-                            Text("Strong bite (65+)").tag(65.0)
+                            Text(verbatim: String(localized: "Above average (50+)").localDigits).tag(50.0)
+                            Text(verbatim: String(localized: "Strong bite (65+)").localDigits).tag(65.0)
                         }
                     }
                 } footer: {
@@ -93,7 +93,7 @@ struct SettingsView: View {
                 Section {
                     Toggle("Share my catches", isOn: $sharingOn)
                     if sharingOn || sharingID != nil {
-                        LabeledContent("Trips shared", value: "\(TripSharing.sharedCount(in: allTrips))")
+                        LabeledContent("Trips shared", value: TripSharing.sharedCount(in: allTrips).localDigits)
                         Button(role: .destructive) {
                             deletingShared = true
                             Task {
@@ -113,7 +113,7 @@ struct SettingsView: View {
                         .disabled(deletingShared)
                     }
                 } footer: {
-                    Text("Off unless you switch it on. Helps tune the forecast to real catches. For each finished trip it sends, without your name or an account: the area as a 5 km square, the month, the water and fish, and for each hour the number of fish and the forecast factors. Never the spot, its name, the date or your notes. Deleting removes it from the server and switches sharing off.")
+                    Text(verbatim: String(localized: "Off unless you switch it on. Helps tune the forecast to real catches. For each finished trip it sends, without your name or an account: the area as a 5 km square, the month, the water and fish, and for each hour the number of fish and the forecast factors. Never the spot, its name, the date or your notes. Deleting removes it from the server and switches sharing off.").localDigits)
                     + Text(verbatim: " ") + Text("Trips already in your log are sent too.")
                 }
                 .listRowBackground(Theme.card)
@@ -162,7 +162,7 @@ struct SettingsView: View {
                 } header: {
                     Text("Offline")
                 } footer: {
-                    Text("Forecasts for your spots are saved on this device and stay usable for about 10 days. Open the app or tap the button while you still have signal. With no saved forecast, the score uses sun, moon and tide only.")
+                    Text(verbatim: String(localized: "Forecasts for your spots are saved on this device and stay usable for about 10 days. Open the app or tap the button while you still have signal. With no saved forecast, the score uses sun, moon and tide only.").localDigits)
                 }
                 .listRowBackground(Theme.card)
 
@@ -244,7 +244,7 @@ private struct ProBannerCard: View {
                     .foregroundStyle(.white)
             }
 
-            Text("Hourly bite curve, tide curve, expected catch tuned to your log, 10-day outlook and unlimited spots.")
+            Text(verbatim: String(localized: "Hourly bite curve, tide curve, expected catch tuned to your log, 10-day outlook and unlimited spots.").localDigits)
                 .font(.subheadline)
                 .foregroundStyle(.white.opacity(0.85))
                 .fixedSize(horizontal: false, vertical: true)
@@ -364,7 +364,7 @@ struct PaywallView: View {
                         // Scannable rows instead of a paragraph.
                         VStack(alignment: .leading, spacing: 10) {
                             ProBenefit(symbol: "chart.xyaxis.line", text: String(localized: "Hourly bite and tide curves"))
-                            ProBenefit(symbol: "calendar", text: String(localized: "10-day outlook for every spot"))
+                            ProBenefit(symbol: "calendar", text: String(localized: "10-day outlook for every spot").localDigits)
                             ProBenefit(symbol: "fish.fill", text: String(localized: "Expected catch tuned to your log"))
                             ProBenefit(symbol: "mappin.and.ellipse", text: String(localized: "Unlimited spots"))
                         }
@@ -454,7 +454,7 @@ struct HowItWorksView: View {
     var body: some View {
         List {
             Section {
-                Text("The bite index combines light, water temperature, wind, pressure trend, moon position and tide into a 0–100 score. 50 is neutral. It is an estimate, not a guarantee.")
+                Text(verbatim: String(localized: "The bite index combines light, water temperature, wind, pressure trend, moon position and tide into a 0–100 score. 50 is neutral. It is an estimate, not a guarantee.").localDigits)
             }
             .listRowBackground(Theme.card)
 

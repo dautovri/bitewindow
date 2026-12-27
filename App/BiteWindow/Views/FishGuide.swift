@@ -554,7 +554,7 @@ private struct TemperatureCard: View {
                 AxisMarks(values: .automatic(desiredCount: 6)) { value in
                     AxisGridLine()
                     AxisValueLabel {
-                        if let v = value.as(Double.self) { Text(verbatim: "\(Int(v.rounded()))°") }
+                        if let v = value.as(Double.self) { Text(verbatim: "\(Int(v.rounded()).localDigits)°") }
                     }
                 }
             }

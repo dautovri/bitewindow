@@ -239,15 +239,15 @@ fun PaywallDialog(context: PaywallContext, onDismiss: () -> Unit) {
             ) {
                 FishIcon(Modifier.size(40.dp))
                 Text(
-                    stringResource(headline), Modifier.widthIn(max = Theme.readableWidth), style = MaterialTheme.typography.headlineSmall,
+                    localDigits(stringResource(headline)), Modifier.widthIn(max = Theme.readableWidth), style = MaterialTheme.typography.headlineSmall,
                     fontWeight = FontWeight.Bold, color = colors.primaryText, textAlign = TextAlign.Center,
                 )
                 if (sub != null) {
-                    Text(stringResource(sub), Modifier.widthIn(max = Theme.readableWidth), style = MaterialTheme.typography.bodyLarge, color = colors.secondaryText, textAlign = TextAlign.Center)
+                    Text(localDigits(stringResource(sub)), Modifier.widthIn(max = Theme.readableWidth), style = MaterialTheme.typography.bodyLarge, color = colors.secondaryText, textAlign = TextAlign.Center)
                 }
                 // Scannable rows instead of a paragraph.
                 Column(Modifier.widthIn(max = Theme.readableWidth), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    ProBenefit(Icons.Filled.CalendarMonth, stringResource(R.string.s_10_day_outlook_for_every_spot))
+                    ProBenefit(Icons.Filled.CalendarMonth, localDigits(stringResource(R.string.s_10_day_outlook_for_every_spot)))
                     ProBenefit(Icons.AutoMirrored.Filled.ShowChart, stringResource(R.string.hourly_bite_and_tide_curves))
                     ProBenefit(FishGlyph, stringResource(R.string.expected_catch_tuned_to_your_log))
                     ProBenefit(Icons.Filled.Notifications, stringResource(R.string.bite_alerts_a_week_ahead))

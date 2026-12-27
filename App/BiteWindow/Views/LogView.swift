@@ -141,7 +141,7 @@ private struct EndedTripCard: View {
         VStack(alignment: .leading, spacing: 14) {
             HStack(alignment: .top, spacing: 14) {
                 Label {
-                    Text(verbatim: "\(share.catches)").monospacedDigit()
+                    Text(verbatim: share.catches.localDigits).monospacedDigit()
                 } icon: {
                     Image(systemName: "fish.fill")
                 }
@@ -395,11 +395,11 @@ private struct ForecastCheckCard: View {
         case .notEnough:
             return String(localized: "Tap plus each time you land a fish. After three hours in good forecasts and three in slow ones, this shows whether the forecast holds for you.")
         case .tracks:
-            return String(localized: "The forecast holds for you: \(good) fish per hour when it was above 50, \(slow) when it was below.")
+            return String(localized: "The forecast holds for you: \(good) fish per hour when it was above 50, \(slow) when it was below.").localDigits
         case .flat:
-            return String(localized: "No clear difference so far: \(good) fish per hour when the forecast was above 50, \(slow) when it was below.")
+            return String(localized: "No clear difference so far: \(good) fish per hour when the forecast was above 50, \(slow) when it was below.").localDigits
         case .inverse:
-            return String(localized: "So far you catch more in slow forecasts: \(slow) fish per hour below 50, \(good) above.")
+            return String(localized: "So far you catch more in slow forecasts: \(slow) fish per hour below 50, \(good) above.").localDigits
         }
     }
 
@@ -467,7 +467,7 @@ private struct ForecastCheckCard: View {
                                 .accessibilityHidden(true)
                             }
                             Text(verbatim: hours(summary.hours[band]))
-                            Text(verbatim: "\(summary.catches[band])")
+                            Text(verbatim: summary.catches[band].localDigits)
                             Text(verbatim: rate(summary.rate(band: band)))
                                 .fontWeight(.semibold)
                         }
@@ -476,7 +476,7 @@ private struct ForecastCheckCard: View {
                         // Read as one row with its column names, which VoiceOver would otherwise skip.
                         .accessibilityElement(children: .ignore)
                         .accessibilityLabel(Text(verbatim: BiteScale.label(sample)))
-                        .accessibilityValue(Text(verbatim: "\(String(localized: "Hours")) \(hours(summary.hours[band])), \(String(localized: "Fish")) \(summary.catches[band]), \(String(localized: "Per hour")) \(rate(summary.rate(band: band)))"))
+                        .accessibilityValue(Text(verbatim: "\(String(localized: "Hours")) \(hours(summary.hours[band])), \(String(localized: "Fish")) \(summary.catches[band].localDigits), \(String(localized: "Per hour")) \(rate(summary.rate(band: band)))"))
                     }
                 }
 
@@ -497,12 +497,12 @@ private struct TotalsGrid: View {
     var body: some View {
         let fish = finished.reduce(0) { $0 + $1.catchCount }
         let blanks = finished.filter { $0.catchCount == 0 }.count
-        let blankPercent = Int((Double(blanks) / Double(finished.count) * 100).rounded())
+        let blankShare = Double(blanks) / Double(finished.count)
 
         LazyVGrid(columns: columns, spacing: 10) {
-            TotalStatCard(symbol: "figure.fishing", value: "\(finished.count)", label: String(localized: "Trips"))
-            TotalStatCard(symbol: "fish.fill", value: "\(fish)", label: String(localized: "Fish"))
-            TotalStatCard(symbol: "circle.dashed", value: "\(blankPercent)%", label: String(localized: "Blank trips"))
+            TotalStatCard(symbol: "figure.fishing", value: finished.count.localDigits, label: String(localized: "Trips"))
+            TotalStatCard(symbol: "fish.fill", value: fish.localDigits, label: String(localized: "Fish"))
+            TotalStatCard(symbol: "circle.dashed", value: blankShare.formatted(.percent.precision(.fractionLength(0))), label: String(localized: "Blank trips"))
         }
     }
 }
@@ -639,7 +639,7 @@ private struct TripHistoryCard: View {
             .overlay(Capsule().strokeBorder(Color.secondary.opacity(0.45), style: StrokeStyle(lineWidth: 1.2, dash: [4, 3])))
         } else {
             Label {
-                Text(verbatim: "\(trip.catchCount)")
+                Text(verbatim: trip.catchCount.localDigits)
             } icon: {
                 Image(systemName: "fish.fill")
             }

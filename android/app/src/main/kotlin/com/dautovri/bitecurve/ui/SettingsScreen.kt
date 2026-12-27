@@ -169,7 +169,7 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
                         Hairline()
                         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                             Text(stringResource(R.string.alert_me_for), Modifier.weight(1f), color = colors.primaryText)
-                            val options = listOf(50.0 to stringResource(R.string.above_average_50), 65.0 to stringResource(R.string.strong_bite_65))
+                            val options = listOf(50.0 to localDigits(stringResource(R.string.above_average_50)), 65.0 to localDigits(stringResource(R.string.strong_bite_65)))
                             MenuPicker(stringResource(R.string.alert_me_for), options.first { it.first == if (threshold < 60) 50.0 else 65.0 }.second, options) { picked ->
                                 app.prefs.setAlertThreshold(picked)
                                 app.scope.launch { BiteAlerts.reschedule(app) }
@@ -182,7 +182,7 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
                                 Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).clickable { onPaywall(PaywallContext.ALERTS) }.padding(vertical = 6.dp),
                                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp),
                             ) {
-                                Text(stringResource(R.string.alerts_up_to_7_days_ahead), Modifier.weight(1f), color = colors.primaryText)
+                                Text(localDigits(stringResource(R.string.alerts_up_to_7_days_ahead)), Modifier.weight(1f), color = colors.primaryText)
                                 Text(stringResource(R.string.bitecurve_pro), style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.SemiBold, color = colors.accent)
                                 Icon(Icons.Filled.Lock, null, Modifier.size(16.dp), tint = colors.accent)
                             }
@@ -209,7 +209,7 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
 
                 val shared = TripSharing.sharedCount(data.trips)
                 Section(
-                    footer = stringResource(R.string.off_unless_you_switch_it_on_helps_tune_the_forec) + " " + stringResource(R.string.trips_already_in_your_log_are_sent_too),
+                    footer = localDigits(stringResource(R.string.off_unless_you_switch_it_on_helps_tune_the_forec)) + " " + stringResource(R.string.trips_already_in_your_log_are_sent_too),
                 ) {
                     SwitchRow(stringResource(R.string.share_my_catches), sharingOn, enabled = !deletingShared) { on ->
                         app.prefs.setSharingEnabled(on)
@@ -221,7 +221,7 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
                         Hairline()
                         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                             Text(stringResource(R.string.trips_shared), Modifier.weight(1f), color = colors.primaryText)
-                            Text("$shared", color = colors.secondaryText)
+                            Text(localDigits("$shared"), color = colors.secondaryText)
                         }
                         Hairline()
                         Row(
@@ -246,7 +246,7 @@ fun SettingsScreen(onBack: () -> Unit, onPaywall: (PaywallContext) -> Unit, onHo
 
                 Section(
                     header = stringResource(R.string.offline),
-                    footer = stringResource(R.string.forecasts_for_your_spots_are_saved_on_this_devic),
+                    footer = localDigits(stringResource(R.string.forecasts_for_your_spots_are_saved_on_this_devic)),
                 ) {
                     Row(
                         Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).clickable(enabled = !downloading) {
@@ -351,7 +351,7 @@ private fun ProBannerCard(onSeePlans: () -> Unit) {
             FishIcon(Modifier.size(24.dp), Color(0xFF2DD4BF))
             Text(stringResource(R.string.bitecurve_pro), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = Color.White)
         }
-        Text(stringResource(R.string.hourly_bite_curve_tide_curve_expected_catch_tune), style = MaterialTheme.typography.bodyMedium, color = Color.White.copy(alpha = 0.85f))
+        Text(localDigits(stringResource(R.string.hourly_bite_curve_tide_curve_expected_catch_tune)), style = MaterialTheme.typography.bodyMedium, color = Color.White.copy(alpha = 0.85f))
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             for (icon in listOf(Icons.AutoMirrored.Filled.ShowChart, Icons.Filled.Waves, FishGlyph, Icons.Filled.CalendarMonth)) {
                 Box(Modifier.size(36.dp).background(Color.White.copy(alpha = 0.1f), RoundedCornerShape(Theme.wellRadius)), contentAlignment = Alignment.Center) {
@@ -379,7 +379,7 @@ fun HowItWorksScreen(onBack: () -> Unit) {
     ) { padding ->
         Column(Modifier.fillMaxSize().padding(padding).verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally) {
             Column(Modifier.widthIn(max = Theme.readableWidth).padding(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(Theme.gap)) {
-                Section { Text(stringResource(R.string.the_bite_index_combines_light_water_temperature), color = colors.primaryText) }
+                Section { Text(localDigits(stringResource(R.string.the_bite_index_combines_light_water_temperature)), color = colors.primaryText) }
                 Section(header = stringResource(R.string.what_the_evidence_supports)) {
                     Text(stringResource(R.string.low_light_at_dawn_and_dusk_suitable_water_temper), color = colors.primaryText)
                     Hairline()

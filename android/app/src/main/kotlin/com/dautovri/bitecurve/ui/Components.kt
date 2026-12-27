@@ -120,7 +120,7 @@ fun IndexGauge(index: Double?, size: Dp = 44.dp, entranceKey: String? = null) {
     val fill = rememberEntrance(entranceKey, Motion.SWEEP, ready = index != null)
     val color = colors.bite(index)
     val label = stringResource(R.string.bite_index)
-    val value = index?.let { stringResource(R.string.x_of_100, it.roundToInt()) } ?: stringResource(R.string.not_available)
+    val value = index?.let { localDigits(stringResource(R.string.x_of_100, it.roundToInt())) } ?: stringResource(R.string.not_available)
     Box(
         Modifier.size(size).clearAndSetSemantics { contentDescription = label; stateDescription = value },
         contentAlignment = Alignment.Center,
@@ -136,7 +136,7 @@ fun IndexGauge(index: Double?, size: Dp = 44.dp, entranceKey: String? = null) {
             if (sweep > 0) drawArc(color, ringStart, sweep, false, corner, arc, style = stroke)
         }
         Text(
-            index?.let { "${it.roundToInt()}" } ?: "–", Modifier.offset(y = size * 0.03f),
+            index?.let { localDigits("${it.roundToInt()}") } ?: "–", Modifier.offset(y = size * 0.03f),
             // The dial does not grow with the text size, so neither does the number in it.
             fontSize = with(LocalDensity.current) { (size * 0.34f).toSp() }, fontWeight = FontWeight.Bold, color = colors.primaryText, maxLines = 1,
         )
@@ -209,7 +209,7 @@ fun ScoreTile(index: Double, width: Dp = 46.dp, height: Dp = 40.dp, showsShape: 
             if (showsShape) BiteShape(index, 7.dp, content)
             // Shrinks rather than being cut off at large text sizes.
             Text(
-                "${index.roundToInt()}", Modifier.weight(1f, fill = false), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Bold, color = content,
+                localDigits("${index.roundToInt()}"), Modifier.weight(1f, fill = false), style = MaterialTheme.typography.bodyLarge, fontWeight = FontWeight.Bold, color = content,
                 maxLines = 1, softWrap = false, autoSize = TextAutoSize.StepBased(minFontSize = 9.sp, maxFontSize = 16.sp),
             )
         }
@@ -323,7 +323,7 @@ fun BiteCurveChart(
         }
 
         for (v in listOf(0, 50, 100)) {
-            val text = measurer.measure("$v", axisStyle)
+            val text = measurer.measure(localDigits("$v"), axisStyle)
             drawText(text, topLeft = Offset(plot.left - text.size.width - 5.dp.toPx(), y(v.toDouble()) - text.size.height / 2f))
         }
         // A label every six hours of the spot's clock.
@@ -581,7 +581,7 @@ fun DayStrip(days: List<StripDay>, selected: Double?, zone: ZoneId, onTap: (Stri
             val isSelected = day.date == selected
             val shape = RoundedCornerShape(16.dp)
             val description = fullDay(day.date, zone)
-            val state = if (day.isLocked) pro else day.index?.let { "${it.roundToInt()}" } ?: "–"
+            val state = if (day.isLocked) pro else day.index?.let { localDigits("${it.roundToInt()}") } ?: "–"
             Column(
                 Modifier
                     .onPlaced { places[index] = Rect(it.positionInParent(), it.size.toSize()) }

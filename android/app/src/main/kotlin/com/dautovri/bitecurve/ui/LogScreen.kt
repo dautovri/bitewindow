@@ -169,7 +169,7 @@ fun LogScreen(onPaywall: (PaywallContext) -> Unit, onSettings: () -> Unit, onGui
                 item {
                     BiteCard(Modifier.widthIn(max = Theme.readableWidth)) {
                         Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                            Text(stringResource(R.string.log_pro_card, finished.size), style = MaterialTheme.typography.bodyMedium, color = colors.primaryText)
+                            Text(localDigits(stringResource(R.string.log_pro_card, finished.size)), style = MaterialTheme.typography.bodyMedium, color = colors.primaryText)
                             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                                 Button({ onPaywall(PaywallContext.FACTORS) }) { Text(stringResource(R.string.see_pro_plans), fontWeight = FontWeight.SemiBold) }
                                 TextButton({
@@ -391,9 +391,9 @@ private fun ForecastCheckCard(summary: Scorecard.Summary) {
     val slow = rate(summary.slowRate)
     val verdict = when (summary.verdict) {
         Scorecard.Verdict.NOT_ENOUGH -> stringResource(R.string.tap_plus_each_time_you_land_a_fish_after_three_h)
-        Scorecard.Verdict.TRACKS -> stringResource(R.string.the_forecast_holds_for_you_x_fish_per_hour_when, good, slow)
-        Scorecard.Verdict.FLAT -> stringResource(R.string.no_clear_difference_so_far_x_fish_per_hour_when, good, slow)
-        Scorecard.Verdict.INVERSE -> stringResource(R.string.so_far_you_catch_more_in_slow_forecasts_x_fish_p, slow, good)
+        Scorecard.Verdict.TRACKS -> localDigits(stringResource(R.string.the_forecast_holds_for_you_x_fish_per_hour_when, good, slow))
+        Scorecard.Verdict.FLAT -> localDigits(stringResource(R.string.no_clear_difference_so_far_x_fish_per_hour_when, good, slow))
+        Scorecard.Verdict.INVERSE -> localDigits(stringResource(R.string.so_far_you_catch_more_in_slow_forecasts_x_fish_p, slow, good))
     }
     val (icon, tint) = when (summary.verdict) {
         Scorecard.Verdict.NOT_ENOUGH -> Icons.Filled.HourglassEmpty to colors.secondaryText
@@ -435,7 +435,7 @@ private fun ForecastCheckCard(summary: Scorecard.Summary) {
                     val sample = Scorecard.bandFloors[band] + 1
                     val color = colors.bite(sample)
                     val label = biteLabel(context, sample)
-                    val state = "$hoursLabel ${hours(summary.hours[band])}, $fishLabel ${summary.catches[band]}, $perHourLabel ${rate(summary.rate(band))}"
+                    val state = "$hoursLabel ${hours(summary.hours[band])}, $fishLabel ${localDigits("${summary.catches[band]}")}, $perHourLabel ${rate(summary.rate(band))}"
                     // Read as one row with its column names.
                     Row(Modifier.clearAndSetSemantics { contentDescription = label; stateDescription = state }, verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -450,7 +450,7 @@ private fun ForecastCheckCard(summary: Scorecard.Summary) {
                             }
                         }
                         Text(hours(summary.hours[band]), number, style = MaterialTheme.typography.bodyMedium, color = colors.primaryText, textAlign = androidx.compose.ui.text.style.TextAlign.End)
-                        Text("${summary.catches[band]}", number, style = MaterialTheme.typography.bodyMedium, color = colors.primaryText, textAlign = androidx.compose.ui.text.style.TextAlign.End)
+                        Text(localDigits("${summary.catches[band]}"), number, style = MaterialTheme.typography.bodyMedium, color = colors.primaryText, textAlign = androidx.compose.ui.text.style.TextAlign.End)
                         Text(rate(summary.rate(band)), number, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, color = colors.primaryText, textAlign = androidx.compose.ui.text.style.TextAlign.End)
                     }
                 }
@@ -464,11 +464,10 @@ private fun ForecastCheckCard(summary: Scorecard.Summary) {
 private fun TotalsRow(finished: List<Trip>) {
     val fish = finished.sumOf { it.catchCount }
     val blanks = finished.count { it.catchCount == 0 }
-    val blankPercent = (blanks.toDouble() / finished.size * 100).roundToInt()
     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        TotalStatCard(Icons.Filled.Flag, "${finished.size}", stringResource(R.string.trips), Modifier.weight(1f))
-        TotalStatCard(FishGlyph, "$fish", stringResource(R.string.fish), Modifier.weight(1f))
-        TotalStatCard(Icons.Filled.RadioButtonUnchecked, "$blankPercent%", stringResource(R.string.blank_trips), Modifier.weight(1f))
+        TotalStatCard(Icons.Filled.Flag, localDigits("${finished.size}"), stringResource(R.string.trips), Modifier.weight(1f))
+        TotalStatCard(FishGlyph, localDigits("$fish"), stringResource(R.string.fish), Modifier.weight(1f))
+        TotalStatCard(Icons.Filled.RadioButtonUnchecked, percent(blanks.toDouble() / finished.size), stringResource(R.string.blank_trips), Modifier.weight(1f))
     }
 }
 
@@ -552,7 +551,7 @@ private fun TripHistoryCard(trip: Trip, spot: Spot?, onDelete: () -> Unit) {
                         verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp),
                     ) {
                         FishIcon(Modifier.size(18.dp))
-                        Text("${trip.catchCount}", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold, color = colors.accent)
+                        Text(localDigits("${trip.catchCount}"), style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold, color = colors.accent)
                     }
                 }
             }

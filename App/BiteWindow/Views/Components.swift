@@ -97,7 +97,7 @@ struct IndexGauge: View {
         .frame(width: size, height: size)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("Bite index")
-        .accessibilityValue(index.map { String(localized: "\(Int($0.rounded())) of 100") } ?? String(localized: "not available"))
+        .accessibilityValue(index.map { String(localized: "\(Int($0.rounded())) of 100").localDigits } ?? String(localized: "not available"))
     }
 }
 
@@ -118,7 +118,7 @@ struct ScoreTile: View {
                     .font(.system(size: 7, weight: .bold))
                     .accessibilityHidden(true)
             }
-            Text(verbatim: "\(Int(index.rounded()))")
+            Text(verbatim: Int(index.rounded()).localDigits)
                 .font(.system(.callout, design: .rounded, weight: .bold))
                 .monospacedDigit()
                 .lineLimit(1)

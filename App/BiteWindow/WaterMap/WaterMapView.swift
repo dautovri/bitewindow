@@ -583,7 +583,7 @@ struct HourStrip: View {
                     .fill(.primary)
                     .frame(width: 2, height: height)
                     .overlay(alignment: .top) {
-                        Text(verbatim: "\(time.formatted(clock))\(index.map { " · \(Int($0.rounded()))" } ?? "")")
+                        Text(verbatim: "\(time.formatted(clock))\(index.map { " · \(Int($0.rounded()).localDigits)" } ?? "")")
                             .font(.caption.weight(.semibold))
                             .monospacedDigit()
                             .fixedSize()

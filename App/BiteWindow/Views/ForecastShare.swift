@@ -81,7 +81,7 @@ struct ForecastShareCard: View {
                 }
             }
             HStack(alignment: .firstTextBaseline) {
-                Text("Bite index 0–100. An estimate, not a guarantee.")
+                Text(verbatim: String(localized: "Bite index 0–100. An estimate, not a guarantee.").localDigits)
                     .font(.caption)
                     .foregroundStyle(.secondary)
                 Spacer(minLength: 8)
@@ -166,7 +166,7 @@ struct TripShareCard: View {
                         if share.catches == 0 {
                             Text("Blank")
                         } else {
-                            Text(verbatim: "\(share.catches)").monospacedDigit()
+                            Text(verbatim: share.catches.localDigits).monospacedDigit()
                         }
                     }
                     .font(.largeTitle.bold())
@@ -177,7 +177,7 @@ struct TripShareCard: View {
                 }
             }
             HStack(alignment: .firstTextBaseline) {
-                Text("Bite index 0–100. An estimate, not a guarantee.")
+                Text(verbatim: String(localized: "Bite index 0–100. An estimate, not a guarantee.").localDigits)
                     .font(.caption)
                     .foregroundStyle(.secondary)
                 Spacer(minLength: 8)

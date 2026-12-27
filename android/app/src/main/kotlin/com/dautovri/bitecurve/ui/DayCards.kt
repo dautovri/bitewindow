@@ -188,7 +188,7 @@ private fun HourColumn(
     val temp = shortTemperature(hour.airTempC)
     val gustText = gust?.let { stringResource(R.string.day_gusts_x, it, unit) }
     val precipText = precip?.let { stringResource(R.string.day_chance_precip_x, it) }
-    val description = listOfNotNull(score?.let { "${it.roundToInt()}" }, temp, "$wind $unit", gustText, precipText).joinToString(", ")
+    val description = listOfNotNull(score?.let { localDigits("${it.roundToInt()}") }, temp, "$wind $unit", gustText, precipText).joinToString(", ")
     val time = clock(context, hour.time, zone)
     Column(
         Modifier.widthIn(min = 46.dp).padding(vertical = 6.dp).alpha(if (past) 0.45f else 1f)
@@ -203,7 +203,7 @@ private fun HourColumn(
                 contentAlignment = Alignment.Center,
             ) {
                 Text(
-                    score?.let { "${it.roundToInt()}" } ?: "–", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold,
+                    score?.let { localDigits("${it.roundToInt()}") } ?: "–", style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold,
                     color = if (strong) colors.onSolid else colors.primaryText,
                 )
             }

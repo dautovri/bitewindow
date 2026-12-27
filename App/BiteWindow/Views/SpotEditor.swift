@@ -55,11 +55,11 @@ struct SpotEditor: View {
     }
 
     /// Says where the temperature in the score comes from.
-    private var waterSourceNote: LocalizedStringKey? {
+    private var waterSourceNote: String? {
         switch waterReading {
-        case .satellite: return "Estimated from NOAA satellite sea-surface data. Type your own reading to replace it."
-        case .modelled: return "Estimated from the last 30 days of air temperature. Type your own reading to replace it."
-        case .measured: return "Your reading. Clear the field to go back to the estimate."
+        case .satellite: return String(localized: "Estimated from NOAA satellite sea-surface data. Type your own reading to replace it.")
+        case .modelled: return String(localized: "Estimated from the last 30 days of air temperature. Type your own reading to replace it.").localDigits
+        case .measured: return String(localized: "Your reading. Clear the field to go back to the estimate.")
         case nil: return nil
         }
     }
@@ -127,7 +127,7 @@ struct SpotEditor: View {
             }
             .padding(.vertical, 6)
             if let waterSourceNote {
-                Text(waterSourceNote)
+                Text(verbatim: waterSourceNote)
                     .font(.footnote)
                     .foregroundStyle(.secondary)
                     .frame(maxWidth: .infinity, alignment: .leading)

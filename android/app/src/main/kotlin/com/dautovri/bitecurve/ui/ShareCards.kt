@@ -176,7 +176,7 @@ object ShareRenderer {
                 val verdict = context.getString(R.string.forecast_x_x, card.index.roundToInt(), biteLabel(context, card.index))
                 lines.add(pen.layout(verdict, pen.paint(17f, bite, Typeface.DEFAULT_BOLD), textWidth, 3) to 0f)
                 blankFish = card.catches == 0
-                val caught = if (blankFish) context.getString(R.string.blank) else "${card.catches}"
+                val caught = if (blankFish) context.getString(R.string.blank) else localDigits("${card.catches}")
                 // Room for the fish beside it.
                 lines.add(pen.fitted(caught, pen.paint(34f, WHITE, Typeface.DEFAULT_BOLD), textWidth - 40f) to 6f)
                 lines.add(pen.layout(durationHours(card.hours), pen.paint(15f, secondary), textWidth, 1) to 6f)
@@ -204,7 +204,7 @@ object ShareRenderer {
         val markPaint = pen.paint(12f, secondary, medium)
         val markHeight = 13f
         val markWidth = if (mark != null) mark.width * markHeight / mark.height else kotlin.math.ceil(markPaint.measureText("Apple Weather")) + 1
-        val disclaimer = pen.layout(context.getString(R.string.bite_index_0_100_an_estimate_not_a_guarantee), pen.paint(12f, secondary), CONTENT - markWidth - 10f, 4)
+        val disclaimer = pen.layout(localDigits(context.getString(R.string.bite_index_0_100_an_estimate_not_a_guarantee)), pen.paint(12f, secondary), CONTENT - markWidth - 10f, 4)
         val footer = max(disclaimer.height.toFloat(), markHeight)
         if (canvas != null) {
             canvas.put(disclaimer, pen.x(0f, disclaimer.width.toFloat()), y)
@@ -252,7 +252,7 @@ object ShareRenderer {
         val number = Paint(Paint.ANTI_ALIAS_FLAG or Paint.LINEAR_TEXT_FLAG).apply {
             color = colors.primaryText.toArgb(); textSize = size * 0.34f; typeface = Typeface.DEFAULT_BOLD; textAlign = Paint.Align.CENTER
         }
-        canvas.drawText("${index.roundToInt()}", x + size / 2, y + size * 0.53f - (number.ascent() + number.descent()) / 2, number)
+        canvas.drawText(localDigits("${index.roundToInt()}"), x + size / 2, y + size * 0.53f - (number.ascent() + number.descent()) / 2, number)
     }
 }
 

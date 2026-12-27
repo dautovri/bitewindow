@@ -125,7 +125,7 @@ struct HourlyCard: View {
                 .lineLimit(1)
                 .fixedSize()
             if points != nil {
-                Text(verbatim: score.map { "\(Int($0.rounded()))" } ?? "–")
+                Text(verbatim: score.map { Int($0.rounded()).localDigits } ?? "–")
                     .font(.footnote.weight(.bold))
                     .monospacedDigit()
                     .foregroundStyle((score ?? 0).rounded() >= 50 ? BiteScale.onSolid : Color.primary)
@@ -175,7 +175,7 @@ struct HourlyCard: View {
         .opacity(past ? 0.45 : 1)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text(verbatim: hour.time.clock(in: timeZone)))
-        .accessibilityValue(Text(verbatim: [score.map { "\(Int($0.rounded()))" }, temperature(hour),
+        .accessibilityValue(Text(verbatim: [score.map { Int($0.rounded()).localDigits }, temperature(hour),
                                             wind(hour) + " " + Self.windUnit.symbol,
                                             gust(hour).map { String(localized: "Gusts \($0) \(Self.windUnit.symbol)") },
                                             precip(hour).map { String(localized: "Chance of rain or snow \($0)") }]

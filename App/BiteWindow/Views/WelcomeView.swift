@@ -118,7 +118,7 @@ struct WelcomeView: View {
         VStack(alignment: alignment, spacing: 8) {
             Text("When do the fish bite today?")
                 .font(.largeTitle.bold())
-            Text("A 0–100 bite index for your own lake, river or coast.")
+            Text(verbatim: String(localized: "A 0–100 bite index for your own lake, river or coast.").localDigits)
                 .font(.title3)
                 .foregroundStyle(.secondary)
         }

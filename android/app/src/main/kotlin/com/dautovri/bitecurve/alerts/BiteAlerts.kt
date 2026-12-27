@@ -27,6 +27,7 @@ import com.dautovri.bitecurve.data.SpotSummaryInput
 import com.dautovri.bitecurve.data.TripRecorder
 import com.dautovri.bitecurve.data.nowSeconds
 import com.dautovri.bitecurve.ui.clock
+import com.dautovri.bitecurve.ui.localDigits
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -82,7 +83,7 @@ object BiteAlerts {
         actionNoFish -> 0
         actionOneFish -> 1
         // The first number typed, 2 to 500; 2 when there is none.
-        actionMoreFish -> (reply?.toString().orEmpty().dropWhile { it !in '0'..'9' }.takeWhile { it in '0'..'9' }.toIntOrNull() ?: 2).coerceIn(2, 500)
+        actionMoreFish -> (reply?.toString().orEmpty().dropWhile { !it.isDigit() }.takeWhile { it.isDigit() }.map { Character.digit(it, 10) }.joinToString("").toIntOrNull() ?: 2).coerceIn(2, 500)
         else -> null
     }
 
@@ -281,7 +282,7 @@ object BiteAlerts {
             .putExtra("spotId", window.spotId).putExtra("start", window.start).putExtra("end", window.end).putExtra("notification", notification)
         // A typed reply is written into the intent by Android, which needs it mutable.
         val mutability = if (reply && Build.VERSION.SDK_INT >= 31) PendingIntent.FLAG_MUTABLE else if (reply) 0 else PendingIntent.FLAG_IMMUTABLE
-        val builder = NotificationCompat.Action.Builder(0, context.getString(label), PendingIntent.getBroadcast(context, 0, intent, PendingIntent.FLAG_UPDATE_CURRENT or mutability))
+        val builder = NotificationCompat.Action.Builder(0, localDigits(context.getString(label)), PendingIntent.getBroadcast(context, 0, intent, PendingIntent.FLAG_UPDATE_CURRENT or mutability))
         if (reply) builder.addRemoteInput(RemoteInput.Builder(replyKey).setLabel(context.getString(R.string.fish)).build()).setAllowGeneratedReplies(false)
         return builder.build()
     }

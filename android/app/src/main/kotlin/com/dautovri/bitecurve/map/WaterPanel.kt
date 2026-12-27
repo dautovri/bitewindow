@@ -1,5 +1,6 @@
 package com.dautovri.bitecurve.map
 
+import com.dautovri.bitecurve.ui.localDigits
 import android.content.Context
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -124,7 +125,7 @@ private fun LandNotice(model: WaterMapModel, land: WaterMapModel.Selection.Land,
     Column(modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(20.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(6.dp)) {
         Text(stringResource(R.string.map_no_water_here), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold, color = colors.primaryText)
         Text(
-            stringResource(if (land.isFar) R.string.map_no_water_far else R.string.map_water_only),
+            localDigits(stringResource(if (land.isFar) R.string.map_no_water_far else R.string.map_water_only)),
             style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText, textAlign = TextAlign.Center,
         )
         if (!land.isFar) Button({ model.pickNearestWater(land) }) { Text(stringResource(R.string.map_go_to_water)) }
@@ -320,7 +321,7 @@ private fun WeekColumns(model: WaterMapModel, days: List<WaterMapModel.ScoredDay
                 horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(5.dp),
             ) {
                 if (isLocked) Icon(Icons.Filled.Lock, stringResource(R.string.bitecurve_pro), Modifier.size(14.dp), tint = colors.secondaryText)
-                else Text(index?.let { "${it.roundToInt()}" } ?: "–", style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.SemiBold, color = colors.primaryText)
+                else Text(index?.let { localDigits("${it.roundToInt()}") } ?: "–", style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.SemiBold, color = colors.primaryText)
                 Box(
                     Modifier.fillMaxWidth().height(max(6.0, ((index ?: 15.0) - 15) * 0.9).dp)
                         .background(index?.let { WaterRamp.color(it) } ?: colors.secondaryText.copy(alpha = 0.3f), RoundedCornerShape(5.dp)),
@@ -414,7 +415,7 @@ fun LivingFishSheet(model: WaterMapModel, onDismiss: () -> Unit) {
                 item {
                     Row(Modifier.fillMaxWidth().padding(top = 12.dp, bottom = 4.dp)) {
                         Text(title.first?.let { seaName(context, it) } ?: stringResource(title.second), Modifier.weight(1f).semantics { heading() }, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold, color = colors.secondaryText)
-                        Text("${fish.size}", style = MaterialTheme.typography.titleSmall, color = colors.secondaryText)
+                        Text(localDigits("${fish.size}"), style = MaterialTheme.typography.titleSmall, color = colors.secondaryText)
                     }
                 }
                 items(fish.sortedByDescending { model.ranked[it] ?: 0.0 }) { species -> FishRow(species, model.ranked[species], species == model.species) { pick(species) } }

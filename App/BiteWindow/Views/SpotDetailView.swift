@@ -527,7 +527,7 @@ struct SpotDetailView: View {
                                domain: day.id...dayEnd, timeZone: spot.timeZone)
                     .frame(height: 170)
                     .overlay {
-                        Label("Unlock hourly curve, tide curve, expected catch and 10-day outlook", systemImage: "lock.fill")
+                        Label(String(localized: "Unlock hourly curve, tide curve, expected catch and 10-day outlook").localDigits, systemImage: "lock.fill")
                             .font(.footnote.weight(.semibold))
                             .multilineTextAlignment(.leading)
                             .padding(.vertical, 10)
@@ -575,7 +575,7 @@ struct SpotDetailView: View {
             CardHeader(title: "Your record")
             VStack(alignment: .leading, spacing: 12) {
                 HStack(spacing: 10) {
-                    RecordTile(symbol: "flag.checkered", value: "\(tripCount)", label: "Trips logged here")
+                    RecordTile(symbol: "flag.checkered", value: tripCount.localDigits, label: "Trips logged here")
                     if tripCount > 0 {
                         RecordTile(symbol: "fish.fill",
                                    value: "×\(spot.catchMultiplier.mean.formatted(.number.precision(.fractionLength(2))))",
@@ -586,9 +586,9 @@ struct SpotDetailView: View {
                 if !catches.isEmpty {
                     CatchStrip(entries: catches, showsDate: true)
                 }
-                Text(tripCount == 0
-                     ? "Log trips here, blank ones included, and the expected catch adapts to you."
-                     : "Relative to the starting estimate. It moves slowly until about 20 trips are logged.")
+                Text(verbatim: tripCount == 0
+                     ? String(localized: "Log trips here, blank ones included, and the expected catch adapts to you.")
+                     : String(localized: "Relative to the starting estimate. It moves slowly until about 20 trips are logged.").localDigits)
                     .font(.footnote)
                     .foregroundStyle(.secondary)
             }
@@ -709,7 +709,7 @@ struct DayStrip: View {
                     .accessibilityLabel(Text(verbatim: day.date.formatted(.dateTime.weekday(.wide).month().day(), in: timeZone)))
                     .accessibilityValue(day.isLocked
                                         ? Text("BiteCurve Pro")
-                                        : Text(verbatim: day.index.map { "\(Int($0.rounded()))" } ?? "–"))
+                                        : Text(verbatim: day.index.map { Int($0.rounded()).localDigits } ?? "–"))
                     .accessibilityAddTraits(day.date == selected ? .isSelected : [])
                 }
             }

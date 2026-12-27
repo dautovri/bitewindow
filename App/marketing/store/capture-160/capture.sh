@@ -5,9 +5,7 @@
 S=$(cd "$(dirname "$0")" && pwd); U=$1; O=$2; ONLY=$3; shift 3; B=com.dautovri.bitecurve
 : "${APP:?path to BiteWindow.app}"
 for K in "$@"; do
-  eval "$(python3 -c "
-import sys;sys.path.insert(0,'$S');from locales import L
-u,l,m,f,s=L['$K'];q={'ru':s[0],'ur-PK':s[-1]}.get('$K') or next((x for x in s if x[3]=='s'),s[0]);print(f'LANGU={u} LOCA={l} MAP={m} FISH={f} PLACE={q[1]},{q[2]},1.1 PICK={q[1]},{q[2]}');import shlex;print('SPOT='+shlex.quote(s[0][0]))" )"
+  eval "$(python3 "$S/locales.py" "$K")"
   mkdir -p $O/$K; xcrun simctl terminate $U $B 2>/dev/null; xcrun simctl uninstall $U $B; xcrun simctl install $U $APP
   go() { n=$1; m=$2; w=$3; shift 3; case ",$ONLY," in *,$n,*) ;; *) return;; esac
     xcrun simctl terminate $U $B 2>/dev/null; xcrun simctl ui $U appearance $m

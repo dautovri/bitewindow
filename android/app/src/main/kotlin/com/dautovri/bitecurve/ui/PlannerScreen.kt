@@ -224,7 +224,7 @@ fun PlannerScreen(onBack: () -> Unit, onOpen: (Spot, Double) -> Unit, onPaywall:
                                                 d != null && index != null -> {
                                                     val isBest = best?.let { it.first.id == spot.id && it.second.date == d.date } ?: false
                                                     val description = "${spot.name}, ${fullDay(d.date, spot.zone)}"
-                                                    val state = "${index.roundToInt()}, ${biteLabel(context, index)}"
+                                                    val state = "${localDigits("${index.roundToInt()}")}, ${biteLabel(context, index)}"
                                                     Box(
                                                         Modifier.size(cell)
                                                             .then(if (isBest) Modifier.border(2.dp, colors.primaryText, shape) else Modifier)
@@ -282,7 +282,7 @@ fun PlannerScreen(onBack: () -> Unit, onOpen: (Spot, Double) -> Unit, onPaywall:
                             Icon(Icons.Filled.LockOpen, null, Modifier.size(18.dp))
                             Spacer(Modifier.width(8.dp))
                             Text(
-                                stringResource(if (lockedWeekend.isEmpty()) R.string.unlock_all_10_days_with_bitecurve_pro else R.string.see_the_weekend_with_bitecurve_pro),
+                                localDigits(stringResource(if (lockedWeekend.isEmpty()) R.string.unlock_all_10_days_with_bitecurve_pro else R.string.see_the_weekend_with_bitecurve_pro)),
                                 fontWeight = FontWeight.SemiBold,
                             )
                         }

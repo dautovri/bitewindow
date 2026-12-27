@@ -52,7 +52,13 @@ L={
 "ta-IN":("ta","ta_IN","10.4,79.2,3.4","9.2,79.2,0.6",[("மேட்டூர் அணை",11.85,77.8,"f","rohu"),("ராமேஸ்வரம்",9.27,79.32,"s","general"),("சென்னை",13.08,80.32,"s","general"),("பூண்டி ஏரி",13.2,79.87,"f","rohu")]),
 "ur-PK":("ur","ur_PK","25.2,67.6,3.2","24.75,66.95,0.6",[("کراچی",24.78,66.97,"s","general"),("کینجھر جھیل",24.95,68.05,"f","rohu"),("تربیلا ڈیم",34.15,72.75,"c","general"),("گوادر",25.1,62.35,"s","general")]),
 }
-if __name__=="__main__":
+if __name__=="__main__" and len(__import__("sys").argv)>1:
+    # One language as shell variables, for capture.sh.
+    import shlex,sys
+    K=sys.argv[1]; u,l,m,f,s=L[K]
+    q={"ru":s[0],"ur-PK":s[-1]}.get(K) or next((x for x in s if x[3]=="s"),s[0])
+    for n,v in dict(LANGU=u,LOCA=l,MAP=m,FISH=f,PLACE=f"{q[1]},{q[2]},1.1",PICK=f"{q[1]},{q[2]}",SPOT=s[0][0]).items(): print(f"{n}={shlex.quote(v)}")
+elif __name__=="__main__":
     import json,os
     S=os.path.dirname(os.path.abspath(__file__)); os.makedirs(f"{S}/seed",exist_ok=True); print(len(L))
     for k,(ui,loc,m,f,sp) in L.items():

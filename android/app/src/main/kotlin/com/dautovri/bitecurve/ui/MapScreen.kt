@@ -387,7 +387,7 @@ private fun IndexPin(index: Double?) {
     ) {
         // Dark on the ramp's amber and green, where white would be hard to read.
         // The pin does not grow with the text size, so neither does the number in it.
-        if (index != null) Text("${index.roundToInt()}", color = Color(0xFF0B1522), fontSize = with(LocalDensity.current) { 14.dp.toSp() }, fontWeight = FontWeight.Bold)
+        if (index != null) Text(localDigits("${index.roundToInt()}"), color = Color(0xFF0B1522), fontSize = with(LocalDensity.current) { 14.dp.toSp() }, fontWeight = FontWeight.Bold)
         else FishIcon(Modifier.size(16.dp), Color.White)
     }
 }
@@ -408,7 +408,7 @@ private fun CatchPin() {
 private fun SpotPin(name: String, index: Double?, catches: Int, onClick: () -> Unit) {
     val colors = Theme.colors
     val state = listOfNotNull(
-        index?.let { "${stringResource(R.string.bite_index)} ${it.roundToInt()}" },
+        index?.let { "${stringResource(R.string.bite_index)} ${localDigits("${it.roundToInt()}")}" },
         catches.takeIf { it > 0 }?.let { stringResource(R.string.fish_caught_x, it) },
     ).joinToString(", ")
     Column(
@@ -424,7 +424,7 @@ private fun SpotPin(name: String, index: Double?, catches: Int, onClick: () -> U
             Text(name, style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.SemiBold, color = colors.primaryText, maxLines = 1)
             if (catches > 0) {
                 FishIcon(Modifier.size(10.dp), colors.accent)
-                Text("$catches", style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.Bold, color = colors.accent)
+                Text(localDigits("$catches"), style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.Bold, color = colors.accent)
             }
         }
     }

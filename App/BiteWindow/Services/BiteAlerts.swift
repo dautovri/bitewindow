@@ -212,8 +212,8 @@ final class NotificationHandler: NSObject, UNUserNotificationCenterDelegate {
         let center = UNUserNotificationCenter.current()
         center.delegate = shared
         let none = UNNotificationAction(identifier: BiteAlerts.actionNoFish, title: String(localized: "No fish"), options: [])
-        let one = UNNotificationAction(identifier: BiteAlerts.actionOneFish, title: String(localized: "1 fish"), options: [])
-        let more = UNTextInputNotificationAction(identifier: BiteAlerts.actionMoreFish, title: String(localized: "2+ fish"), options: [],
+        let one = UNNotificationAction(identifier: BiteAlerts.actionOneFish, title: String(localized: "1 fish").localDigits, options: [])
+        let more = UNTextInputNotificationAction(identifier: BiteAlerts.actionMoreFish, title: String(localized: "2+ fish").localDigits, options: [],
                                                  textInputButtonTitle: String(localized: "Save"),
                                                  textInputPlaceholder: String(localized: "Fish"))
         center.setNotificationCategories([UNNotificationCategory(identifier: BiteAlerts.afterCategory,

@@ -284,7 +284,7 @@ private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onEdit: () 
                             ) {
                                 Text(stringResource(R.string.tomorrow), style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)
                                 Box(Modifier.size(8.dp).background(colors.bite(tomorrow.meanIndex), CircleShape))
-                                Text("${tomorrow.meanIndex.roundToInt()}", style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, color = colors.primaryText)
+                                Text(localDigits("${tomorrow.meanIndex.roundToInt()}"), style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, color = colors.primaryText)
                             }
                         }
                     }

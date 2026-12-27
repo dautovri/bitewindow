@@ -58,7 +58,7 @@ struct BiteWidgetView: View {
             case .accessoryCircular: CircularView(pick: first)
             case .accessoryRectangular: RectangularView(pick: first, now: entry.date)
             case .accessoryInline:
-                Text(verbatim: "\(first.spot.name) \(Int(first.index.rounded())) · \(clock(first.start, first.spot.timeZone))")
+                Text(verbatim: "\(first.spot.name) \(Int(first.index.rounded()).localDigits) · \(clock(first.start, first.spot.timeZone))")
             default: SmallView(pick: first, now: entry.date)
             }
         } else {
@@ -125,7 +125,7 @@ private struct Ring: View {
                 .padding(.horizontal, max(1.5, size * 0.03))
                 .background(Color(uiColor: .systemBackground), in: .capsule)
                 .offset(y: -size / 2 + width / 2)
-            Text(verbatim: "\(Int(index.rounded()))")
+            Text(verbatim: Int(index.rounded()).localDigits)
                 .font(.system(size: size * 0.36, weight: .bold, design: .rounded))
                 .monospacedDigit()
                 .offset(y: size * 0.03)
@@ -271,7 +271,7 @@ private struct DayChip: View {
                 .foregroundStyle(.secondary)
                 .lineLimit(1)
                 .minimumScaleFactor(0.6)
-            Text(verbatim: "\(Int(index.rounded()))")
+            Text(verbatim: Int(index.rounded()).localDigits)
                 .font(.system(.caption, design: .rounded, weight: .bold))
                 .monospacedDigit()
                 .foregroundStyle(index.rounded() >= 50 ? WidgetPalette.onSolid : Color.primary)
@@ -281,7 +281,7 @@ private struct DayChip: View {
         }
         .frame(width: 40)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(Text(verbatim: "\(day.date.formatted(full)), \(Int(index.rounded())), \(levelLabel(index))"))
+        .accessibilityLabel(Text(verbatim: "\(day.date.formatted(full)), \(Int(index.rounded()).localDigits), \(levelLabel(index))"))
     }
 }
 
@@ -292,7 +292,7 @@ private struct CircularView: View {
         Gauge(value: pick.index, in: 0...100) {
             Image(systemName: "fish.fill")
         } currentValueLabel: {
-            Text(verbatim: "\(Int(pick.index.rounded()))")
+            Text(verbatim: Int(pick.index.rounded()).localDigits)
         }
         .gaugeStyle(.accessoryCircular)
         .accessibilityLabel(Text(verbatim: pick.spot.name))
