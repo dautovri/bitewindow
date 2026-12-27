@@ -29,7 +29,7 @@
     <string name="day_low_water_at">தாழ் அலை %1$s · %2$s</string>
     <string name="day_spring_tides">பெரும் ஓதம்: வலுவான ஓட்டம்</string>
     <string name="day_neap_tides">சிறு ஓதம்: பலவீனமான ஓட்டம்</string>
-    <string name="day_unlock_tide_curve">அலை வளைவைத் திற</string>
+    <string name="day_unlock_tide_curve">ஓத வளைவைத் திற</string>
     <string name="day_high">உயர்</string>
     <string name="day_low">தாழ்</string>
     <string name="day_tide_curve_a11y">நாள் முழுவதும் ஓத உயரம்</string>

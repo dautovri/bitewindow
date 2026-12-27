@@ -39,7 +39,7 @@ private fun Feature.text(key: String): String? =
     if (hasNonNullValueForProperty(key)) getStringProperty(key)?.takeIf { it.isNotBlank() } else null
 
 /** The name in the phone's language where the map has it, else the local one. */
-private fun Feature.waterName(): String? = text("name:${Locale.getDefault().language}") ?: text("name")
+private fun Feature.waterName(): String? = text("name:${Locale.getDefault().toLanguageTag().substringBefore('-')}") ?: text("name")
 
 /**
  * Reads the water under a point from the map as drawn. Main thread only. Nothing known (an

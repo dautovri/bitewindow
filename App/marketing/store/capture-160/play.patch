@@ -1,0 +1,178 @@
+diff --git a/android/app/src/main/kotlin/com/dautovri/bitecurve/DebugFlags.kt b/android/app/src/main/kotlin/com/dautovri/bitecurve/DebugFlags.kt
+index 1250530..de6fc9a 100644
+--- a/android/app/src/main/kotlin/com/dautovri/bitecurve/DebugFlags.kt
++++ b/android/app/src/main/kotlin/com/dautovri/bitecurve/DebugFlags.kt
+@@ -42,8 +42,22 @@ object DebugFlags {
+     var reduceMotion = false
+         private set
+ 
++    // Store screenshots: which screen opens, and on what (see App/marketing/store/capture-160/play.sh).
++    var shot = ""
++    var shotSpot = 0
++    var shotMap: List<Double>? = null
++    var shotPick: List<Double>? = null
++    var shotPart = 0.25
++
+     fun apply(app: BiteCurveApp, intent: Intent?) {
+         val extras = intent?.extras ?: return
++        extras.getString("BCShot")?.let { shot = it }
++        shotSpot = extras.getInt("BCShotSpot", 0)
++        fun numbers(key: String) = extras.getString(key)?.split(",")?.map { it.toDouble() }
++        shotMap = numbers("BCMap")
++        shotPick = numbers("BCPick")
++        shotMap?.let { app.prefs.mapCamera = it }
++        extras.getString("BCSeedJSON")?.let { if (app.store.data.value.spots.isEmpty()) seedShots(app, String(android.util.Base64.decode(it, 0))) }
+         if (extras.containsKey("BCPro")) app.entitlements.debugPro = extras.getBoolean("BCPro")
+         if (extras.containsKey("BCAPIBase")) app.apiBaseOverride = extras.getString("BCAPIBase")?.takeIf { it.isNotBlank() }
+         if (extras.containsKey("BCSkipWelcome")) skipWelcome = extras.getBoolean("BCSkipWelcome")
+@@ -74,6 +88,37 @@ object DebugFlags {
+         if (extras.getBoolean("BCSeedSpots") && app.store.data.value.spots.none { it.name == "Lake Minnetonka" }) seed(app)
+     }
+ 
++    private fun seedShots(app: BiteCurveApp, json: String) {
++        val list = org.json.JSONArray(json)
++        val spots = (0 until list.length()).map { i ->
++            val item = list.getJSONObject(i)
++            val water = WaterType.fromRaw(item.getString("water"))!!
++            val fish = Species.fromRaw(item.getString("fish"))!!
++            val lat = item.getDouble("lat"); val lon = item.getDouble("lon")
++            val lives = fish == Species.GENERAL || fish.livesAt(water, lat, lon)
++            if (!lives) android.util.Log.w("SHOTFISH", item.getString("name") + " " + fish)
++            Spot(name = item.getString("name"), latitude = lat, longitude = lon, waterRaw = water.raw,
++                speciesRaw = (if (lives) fish else Species.GENERAL).raw, createdAt = nowSeconds() + i - 100)
++        }
++        spots.forEach(app.store::addSpot)
++        app.prefs.alertsPromptAnswered = true
++        val day = 86_400.0
++        for ((n, daysAgo, hours, fish) in listOf(listOf(0.0, 2.0, 3.0, 4.0), listOf(0.0, 9.0, 2.5, 0.0), listOf(1.0, 16.0, 3.0, 0.0), listOf(1.0, 5.0, 4.0, 6.0), listOf(2.0, 12.0, 3.5, 2.0))) {
++            val spot = spots[n.toInt()]; val count = fish.toInt(); val strong = count > 0
++            val start = Math.floor(nowSeconds() / day) * day - daysAgo * day + (6.5 - Math.round(spot.longitude / 15)) * 3600
++            val times = (0 until count).map { start + (it + 0.5) / maxOf(1, count) * hours * 3600 }
++            val here = Species.entries.filter { it != Species.GENERAL && it.livesAt(spot.water, spot.latitude, spot.longitude) }
++            val kinds = if (spot.species == Species.GENERAL) (here + Species.GENERAL + Species.GENERAL).take(2) else listOf(spot.species, spot.species)
++            app.store.addTrip(Trip(
++                spotId = spot.id, startedAt = start, endedAt = start + hours * 3600, catchCount = count, catchTimes = times,
++                bandHours = if (strong) listOf(0.0, 0.5, hours * 0.4, hours * 0.6 - 0.5) else listOf(hours * 0.6, hours * 0.4, 0.0, 0.0),
++                bandCatches = if (strong) listOf(0, 0, count / 3, count - count / 3) else listOf(0, 0, 0, 0),
++                forecastIndex = if (strong) 64.0 else 31.0, expectedCatch = 0.5 * hours,
++                catchDetails = if (strong) kinds.mapIndexed { i, kind -> com.dautovri.bitecurve.data.CatchDetail(time = times[i], species = kind.raw, lengthCm = listOf(48.0, 41.0)[i]) } else null,
++            ))
++        }
++    }
++
+     private fun seed(app: BiteCurveApp) {
+         val minnetonka = Spot(name = "Lake Minnetonka", latitude = 44.933, longitude = -93.563, waterRaw = WaterType.WARM_FRESHWATER.raw, speciesRaw = Species.WALLEYE.raw)
+         val fork = Spot(name = "Lake Fork", latitude = 32.84, longitude = -95.58, waterRaw = WaterType.WARM_FRESHWATER.raw, speciesRaw = Species.LARGEMOUTH_BASS.raw, createdAt = nowSeconds() + 1)
+diff --git a/android/app/src/main/kotlin/com/dautovri/bitecurve/MainActivity.kt b/android/app/src/main/kotlin/com/dautovri/bitecurve/MainActivity.kt
+index 4560087..777b9fe 100644
+--- a/android/app/src/main/kotlin/com/dautovri/bitecurve/MainActivity.kt
++++ b/android/app/src/main/kotlin/com/dautovri/bitecurve/MainActivity.kt
+@@ -143,9 +143,17 @@ private val stackSaver = listSaver<SnapshotStateList<Pushed>, String>(
+ private fun Root() {
+     val app = com.dautovri.bitecurve.ui.app()
+     val colors = Theme.colors
+-    var tab by rememberSaveable { mutableIntStateOf(mapTab) }
++    var tab by rememberSaveable { mutableIntStateOf(when (DebugFlags.shot) { "map", "fish", "pick", "" -> mapTab; "journal" -> logTab; else -> spotsTab }) }
+     // All of this survives a rotation, a switch to dark mode and the app being closed by Android.
+-    val stack = rememberSaveable(saver = stackSaver) { mutableStateListOf() }
++    val stack = rememberSaveable(saver = stackSaver) {
++        mutableStateListOf<Pushed>().apply {
++            when (DebugFlags.shot) {
++                "detail", "factors", "tide" -> add(Pushed.Detail(app.store.data.value.spots[DebugFlags.shotSpot].id, null))
++                "planner" -> add(Pushed.Planner)
++                "guide" -> add(Pushed.Guide(null))
++            }
++        }
++    }
+     /** Keeps each tab as it was left (the map where it was) while another tab or a screen is in front. */
+     val tabStates = rememberSaveableStateHolder()
+     var paywall by rememberSaveable { mutableStateOf<PaywallContext?>(null) }
+diff --git a/android/app/src/main/kotlin/com/dautovri/bitecurve/ui/MapScreen.kt b/android/app/src/main/kotlin/com/dautovri/bitecurve/ui/MapScreen.kt
+index e3621b1..78b3714 100644
+--- a/android/app/src/main/kotlin/com/dautovri/bitecurve/ui/MapScreen.kt
++++ b/android/app/src/main/kotlin/com/dautovri/bitecurve/ui/MapScreen.kt
+@@ -197,6 +197,20 @@ fun MapScreen(request: MapRequest?, onRequestHandled: () -> Unit, onOpenSpot: (S
+         model.onMove = map::move
+         onDispose { model.mapName = null; model.onMove = null }
+     }
++    LaunchedEffect(Unit) {
++        val shot = com.dautovri.bitecurve.DebugFlags.shot
++        if (shot.isEmpty()) return@LaunchedEffect
++        com.dautovri.bitecurve.DebugFlags.shotPick?.let {
++            while (model.shownDays.isEmpty()) delay(300)
++            model.tapped(it[0], it[1], 1.0)
++            while ((model.selection as? WaterMapModel.Selection.Water)?.water?.isLoading != false) delay(300)
++        }
++        while (model.shownDays.none { it.window != null }) delay(300)
++        delay(2500)
++        val w = model.shownDays.mapNotNull { it.window }.maxBy { it.meanIndex }
++        model.showTime(w.start + (w.end - w.start) * com.dautovri.bitecurve.DebugFlags.shotPart)
++        if (shot == "fish") { delay(1200); showFish = true }
++    }
+     LifecycleStartEffect(model) {
+         model.activityChanged(true)
+         onStopOrDispose { model.activityChanged(false) }
+diff --git a/android/app/src/main/kotlin/com/dautovri/bitecurve/ui/SpotDetailScreen.kt b/android/app/src/main/kotlin/com/dautovri/bitecurve/ui/SpotDetailScreen.kt
+index c6e323a..2641dc8 100644
+--- a/android/app/src/main/kotlin/com/dautovri/bitecurve/ui/SpotDetailScreen.kt
++++ b/android/app/src/main/kotlin/com/dautovri/bitecurve/ui/SpotDetailScreen.kt
+@@ -20,6 +20,9 @@ import androidx.compose.foundation.layout.size
+ import androidx.compose.foundation.layout.width
+ import androidx.compose.foundation.layout.widthIn
+ import androidx.compose.foundation.rememberScrollState
++import androidx.compose.foundation.gestures.scrollBy
++import androidx.compose.ui.layout.onGloballyPositioned
++import androidx.compose.ui.layout.positionInRoot
+ import androidx.compose.foundation.shape.CircleShape
+ import androidx.compose.foundation.shape.RoundedCornerShape
+ import androidx.compose.foundation.text.BasicTextField
+@@ -194,7 +197,8 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
+             out
+         }
+     }
+-    val day = days.firstOrNull { !it.isLocked && it.date == selectedDay } ?: days.firstOrNull()
++    val day = (if (com.dautovri.bitecurve.DebugFlags.shot.isNotEmpty()) days.filter { !it.isLocked }.maxByOrNull { it.window?.meanIndex ?: 0.0 } else days.firstOrNull { !it.isLocked && it.date == selectedDay }) ?: days.firstOrNull()
++    val shotScroll = rememberScrollState()
+     val multiplier = data.catchMultiplier(spot)
+     val tripCount = data.fittedTrips(spot).size
+ 
+@@ -218,7 +222,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
+         },
+     ) { padding ->
+         // Above the keyboard, or it would cover the water temperature being typed.
+-        Column(Modifier.fillMaxSize().padding(padding).consumeWindowInsets(padding).imePadding().verticalScroll(rememberScrollState()), horizontalAlignment = Alignment.CenterHorizontally) {
++        Column(Modifier.fillMaxSize().padding(padding).consumeWindowInsets(padding).imePadding().verticalScroll(shotScroll), horizontalAlignment = Alignment.CenterHorizontally) {
+             Column(Modifier.widthIn(max = Theme.readableWidth).padding(top = 8.dp, bottom = 24.dp), verticalArrangement = Arrangement.spacedBy(Theme.gap)) {
+                 Column(Modifier.padding(horizontal = 20.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                     val shown = days.filter { !it.isLocked }
+@@ -403,7 +407,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
+                         if ((isPro || isToday) && window != null) {
+                             if (factors != null) {
+                                 if (isPro) {
+-                                    BiteCard { FactorBreakdown(factors) }
++                                    Box(shotTo("factors", shotScroll)) { BiteCard { FactorBreakdown(factors) } }
+                                 } else {
+                                     BiteCard {
+                                         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+@@ -431,7 +435,7 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
+                         // Everyone: tide times at saltwater spots, and where they come from.
+                         val station = tide
+                         if (hasTide && station != null) {
+-                            TideCard(station, day.date, dayEndTime, zone, nowOnDay, showsCurve = isPro) { onPaywall(PaywallContext.CURVE) }
++                            Box(shotTo("tide", shotScroll)) { TideCard(station, day.date, dayEndTime, zone, nowOnDay, showsCurve = isPro) { onPaywall(PaywallContext.CURVE) } }
+                         } else if (hasTide) {
+                             BiteCard {
+                                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+@@ -655,3 +659,12 @@ private fun SpotSettingsCard(spot: Spot, waterReading: WaterReading?) {
+         }
+     }
+ }
++
++/** Screenshots only: scrolls this card under the title bar. */
++@Composable
++private fun shotTo(name: String, scroll: androidx.compose.foundation.ScrollState): Modifier {
++    if (com.dautovri.bitecurve.DebugFlags.shot != name) return Modifier
++    var y by remember { mutableStateOf(0f) }
++    LaunchedEffect(Unit) { repeat(12) { kotlinx.coroutines.delay(500); scroll.scrollBy(y - 330f) } }
++    return Modifier.onGloballyPositioned { y = it.positionInRoot().y }
++}
