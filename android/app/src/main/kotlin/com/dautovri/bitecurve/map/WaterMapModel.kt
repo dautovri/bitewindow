@@ -288,6 +288,8 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
         found?.let { runCatching { ZoneId.of(it) }.getOrNull() }?.let {
             if (it != zone) {
                 zone = it
+                // The chosen hour can lie outside the seven days that start with today over there.
+                showTime(time)
                 // Its days were cut at the old zone's midnight.
                 rescoreSelection()
             }

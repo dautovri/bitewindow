@@ -1,0 +1,1890 @@
+{
+ "en-US": {
+  "detail": [
+   "Weather, sun, moon and water",
+   "Best fishing times\nfor your water"
+  ],
+  "map": [
+   "Lakes, rivers and coast in color",
+   "A fishing map,\nhour by hour"
+  ],
+  "fish": [
+   "Matched to the place you pick",
+   "See the fish that\nlive near you"
+  ],
+  "pick": [
+   "Tap any water on the map",
+   "See the fish that\nlive in that water"
+  ],
+  "planner": [
+   "All your spots, side by side",
+   "Find the best day\nof the week"
+  ],
+  "factors": [
+   "Light, wind, pressure, moon",
+   "See what helps\nand what hurts"
+  ],
+  "offline": [
+   "Saved forecasts for your spots",
+   "No signal at the\nwater? No problem"
+  ],
+  "journal": [
+   "Your catches against the score",
+   "Was the forecast\nright?"
+  ],
+  "guide": [
+   "Baits, seasons and look-alikes",
+   "A guide to\n157 fish"
+  ],
+  "tide": [
+   "From NOAA station data",
+   "High and low tide\non US coasts"
+  ]
+ },
+ "en-CA": {
+  "detail": [
+   "Weather, sun, moon and water",
+   "Best fishing times\nfor your water"
+  ],
+  "map": [
+   "Lakes, rivers and coast in colour",
+   "A fishing map,\nhour by hour"
+  ],
+  "fish": [
+   "Matched to the place you pick",
+   "See the fish that\nlive near you"
+  ],
+  "pick": [
+   "Tap any water on the map",
+   "See the fish that\nlive in that water"
+  ],
+  "planner": [
+   "All your spots, side by side",
+   "Find the best day\nof the week"
+  ],
+  "factors": [
+   "Light, wind, pressure, moon",
+   "See what helps\nand what hurts"
+  ],
+  "offline": [
+   "Saved forecasts for your spots",
+   "No signal at the\nwater? No problem"
+  ],
+  "journal": [
+   "Your catches against the score",
+   "Was the forecast\nright?"
+  ],
+  "guide": [
+   "Baits, seasons and look-alikes",
+   "A guide to\n157 fish"
+  ]
+ },
+ "fr-CA": {
+  "detail": [
+   "Météo, soleil, lune et eau",
+   "Meilleures heures\nde pêche chez vous"
+  ],
+  "map": [
+   "Lacs, rivières et côte en couleurs",
+   "Une carte de pêche,\nheure par heure"
+  ],
+  "fish": [
+   "Selon le lieu que vous choisissez",
+   "Les poissons qui\nvivent près de vous"
+  ],
+  "pick": [
+   "Touchez l'eau sur la carte",
+   "Voyez les poissons\nqui vivent là"
+  ],
+  "planner": [
+   "Tous vos coins côte à côte",
+   "Le meilleur jour\nde la semaine"
+  ],
+  "factors": [
+   "Lumière, vent, pression, lune",
+   "Voyez ce qui aide\net ce qui nuit"
+  ],
+  "offline": [
+   "Les prévisions restent en mémoire",
+   "Pas de réseau sur\nl'eau? Pas de souci"
+  ],
+  "journal": [
+   "Vos prises face au pointage",
+   "La prévision\nétait-elle juste?"
+  ],
+  "guide": [
+   "Appâts, saisons et sosies",
+   "Un guide de\n157 poissons"
+  ]
+ },
+ "en-GB": {
+  "detail": [
+   "Weather, sun, moon and water",
+   "Best fishing times\nfor your water"
+  ],
+  "map": [
+   "Lakes, rivers and coast in colour",
+   "A fishing map,\nhour by hour"
+  ],
+  "fish": [
+   "Matched to the place you pick",
+   "See the fish that\nlive near you"
+  ],
+  "pick": [
+   "Tap any water on the map",
+   "See the fish that\nlive in that water"
+  ],
+  "planner": [
+   "All your spots, side by side",
+   "Find the best day\nof the week"
+  ],
+  "factors": [
+   "Light, wind, pressure, moon",
+   "See what helps\nand what hurts"
+  ],
+  "offline": [
+   "Saved forecasts for your spots",
+   "No signal at the\nwater? No problem"
+  ],
+  "journal": [
+   "Your catches against the score",
+   "Was the forecast\nright?"
+  ],
+  "guide": [
+   "Baits, seasons and look-alikes",
+   "A guide to\n157 fish"
+  ]
+ },
+ "en-AU": {
+  "detail": [
+   "Weather, light and water",
+   "Best fishing times\nfor your water"
+  ],
+  "map": [
+   "Lakes, rivers and coast in colour",
+   "A fishing map,\nhour by hour"
+  ],
+  "planner": [
+   "All your spots, side by side",
+   "Find the best day\nof the week"
+  ],
+  "offline": [
+   "Saved forecasts for your spots",
+   "No signal at the\nwater? No problem"
+  ],
+  "journal": [
+   "Your catches against the score",
+   "Was the forecast\nright?"
+  ]
+ },
+ "es-MX": {
+  "detail": [
+   "Clima, sol, luna y agua",
+   "Las mejores horas\nde pesca"
+  ],
+  "map": [
+   "Lagos, ríos y costa a color",
+   "Mapa de pesca,\nhora por hora"
+  ],
+  "fish": [
+   "Según el lugar que elijas",
+   "Mira qué peces\nviven cerca de ti"
+  ],
+  "pick": [
+   "Toca cualquier agua del mapa",
+   "Mira qué peces\nviven en esa agua"
+  ],
+  "planner": [
+   "Todos tus lugares, lado a lado",
+   "Encuentra el mejor\ndía de la semana"
+  ],
+  "factors": [
+   "Luz, viento, presión, luna",
+   "Mira qué favorece\ny qué perjudica"
+  ],
+  "offline": [
+   "Pronósticos guardados",
+   "¿Sin señal en el\nagua? No importa"
+  ],
+  "journal": [
+   "Tus capturas contra el índice",
+   "¿Acertó\nel pronóstico?"
+  ],
+  "guide": [
+   "Carnadas, temporadas y peces parecidos",
+   "Una guía de\n157 peces"
+  ]
+ },
+ "es-ES": {
+  "detail": [
+   "Tiempo, sol, luna y agua",
+   "Las mejores horas\npara pescar"
+  ],
+  "map": [
+   "Lagos, ríos y costa a todo color",
+   "Mapa de pesca,\nhora a hora"
+  ],
+  "fish": [
+   "Según el lugar que elijas",
+   "Mira qué peces\nviven cerca de ti"
+  ],
+  "pick": [
+   "Toca cualquier agua del mapa",
+   "Mira qué peces\nviven en esas aguas"
+  ],
+  "planner": [
+   "Todos tus lugares, lado a lado",
+   "Encuentra el mejor\ndía de la semana"
+  ],
+  "factors": [
+   "Luz, viento, presión, luna",
+   "Mira qué favorece\ny qué perjudica"
+  ],
+  "offline": [
+   "Previsiones guardadas",
+   "¿Sin cobertura?\nNo hay problema"
+  ],
+  "journal": [
+   "Tus capturas frente al índice",
+   "¿Acertó\nel pronóstico?"
+  ],
+  "guide": [
+   "Cebos, épocas y especies parecidas",
+   "Una guía de\n157 peces"
+  ]
+ },
+ "ca": {
+  "detail": [
+   "Temps, sol, lluna i aigua",
+   "Les millors hores\nper pescar"
+  ],
+  "map": [
+   "Llacs, rius i costa en color",
+   "Mapa de pesca,\nhora a hora"
+  ],
+  "fish": [
+   "Segons el lloc que triïs",
+   "Mira quins peixos\nviuen a prop teu"
+  ],
+  "pick": [
+   "Toca qualsevol aigua del mapa",
+   "Mira quins peixos\nviuen allà dins"
+  ],
+  "planner": [
+   "Tots els teus llocs, costat per costat",
+   "Troba el millor dia\nde la setmana"
+  ],
+  "factors": [
+   "Llum, vent, pressió, lluna",
+   "Mira què afavoreix\ni què perjudica"
+  ],
+  "offline": [
+   "Previsions desades dels teus llocs",
+   "Sense cobertura?\nCap problema"
+  ],
+  "journal": [
+   "Les teves captures i la puntuació",
+   "L'ha encertat\nla previsió?"
+  ],
+  "guide": [
+   "Esquers, èpoques i peixos semblants",
+   "Una guia de\n157 peixos"
+  ]
+ },
+ "pt-PT": {
+  "detail": [
+   "Meteorologia, sol, lua e água",
+   "Melhores horas\npara pescar"
+  ],
+  "map": [
+   "Lagos, rios e costa a cores",
+   "Mapa de pesca,\nhora a hora"
+  ],
+  "fish": [
+   "À medida do local escolhido",
+   "Veja que peixes\nvivem perto de si"
+  ],
+  "pick": [
+   "Toque em qualquer água no mapa",
+   "Veja que peixes\nvivem nessa água"
+  ],
+  "planner": [
+   "Todos os pesqueiros, lado a lado",
+   "Descubra o melhor\ndia da semana"
+  ],
+  "factors": [
+   "Luz, vento, pressão, lua",
+   "Veja o que ajuda\ne o que prejudica"
+  ],
+  "offline": [
+   "Previsões guardadas",
+   "Sem rede à beira\nda água? Tudo bem"
+  ],
+  "journal": [
+   "As suas capturas face ao índice",
+   "A previsão\nacertou?"
+  ],
+  "guide": [
+   "Iscos, épocas e peixes parecidos",
+   "Um guia de\n157 peixes"
+  ]
+ },
+ "pt-BR": {
+  "detail": [
+   "Tempo, sol, lua e água",
+   "Melhor horário\npara pescar"
+  ],
+  "map": [
+   "Lagos, rios e litoral em cores",
+   "Mapa de pesca,\nhora a hora"
+  ],
+  "fish": [
+   "De acordo com o lugar escolhido",
+   "Veja os peixes que\nvivem perto de você"
+  ],
+  "pick": [
+   "Toque em qualquer água no mapa",
+   "Veja os peixes que\nvivem naquela água"
+  ],
+  "planner": [
+   "Todos os seus pontos, lado a lado",
+   "Ache o melhor dia\nda semana"
+  ],
+  "factors": [
+   "Luz, vento, pressão, lua",
+   "Veja o que ajuda\ne o que atrapalha"
+  ],
+  "offline": [
+   "Previsões salvas dos seus pontos",
+   "Sem sinal na beira\nd'água? Sem problema"
+  ],
+  "journal": [
+   "Suas capturas contra o índice",
+   "A previsão\nacertou?"
+  ],
+  "guide": [
+   "Iscas, épocas e peixes parecidos",
+   "Um guia com\n157 peixes"
+  ]
+ },
+ "fr-FR": {
+  "detail": [
+   "Météo, soleil, lune et eau",
+   "Meilleures heures\nde pêche chez vous"
+  ],
+  "map": [
+   "Lacs, rivières et côte en couleurs",
+   "Où pêcher : la carte\nheure par heure"
+  ],
+  "fish": [
+   "Selon le lieu que vous choisissez",
+   "Les poissons qui\nvivent près de vous"
+  ],
+  "pick": [
+   "Touchez l’eau sur la carte",
+   "Voyez les poissons\nqui vivent là"
+  ],
+  "planner": [
+   "Tous vos spots côte à côte",
+   "Le meilleur jour\nde la semaine"
+  ],
+  "factors": [
+   "Lumière, vent, pression, lune",
+   "Voyez ce qui aide\net ce qui nuit"
+  ],
+  "offline": [
+   "Les prévisions restent en mémoire",
+   "Sans réseau au bord\nde l’eau ? Pas grave"
+  ],
+  "journal": [
+   "Vos prises face au score",
+   "Les prévisions\nétaient-elles bonnes ?"
+  ],
+  "guide": [
+   "Appâts, saisons et sosies",
+   "Un guide de\n157 poissons"
+  ]
+ },
+ "it": {
+  "detail": [
+   "Meteo, sole, luna e acqua",
+   "I migliori orari\nper pescare"
+  ],
+  "map": [
+   "Laghi, fiumi e coste a colori",
+   "Mappa di pesca,\nora per ora"
+  ],
+  "fish": [
+   "In base al posto che scegli",
+   "Scopri i pesci che\nvivono vicino a te"
+  ],
+  "pick": [
+   "Tocca l’acqua sulla mappa",
+   "Scopri i pesci\ndi quell’acqua"
+  ],
+  "planner": [
+   "Tutti i tuoi spot, fianco a fianco",
+   "Il giorno migliore\ndella settimana"
+  ],
+  "factors": [
+   "Luce, vento, pressione, luna",
+   "Vedi cosa aiuta\ne cosa penalizza"
+  ],
+  "offline": [
+   "Previsioni salvate per i tuoi spot",
+   "Niente segnale?\nNessun problema"
+  ],
+  "journal": [
+   "Le tue catture e il punteggio",
+   "Le previsioni\nci hanno preso?"
+  ],
+  "guide": [
+   "Esche, stagioni e specie simili",
+   "Una guida a\n157 pesci"
+  ]
+ },
+ "de-DE": {
+  "detail": [
+   "Wetter, Sonne, Mond und Wasser",
+   "Beste Angelzeiten\nfür dein Gewässer"
+  ],
+  "map": [
+   "Seen, Flüsse und Küste in Farbe",
+   "Die Angelkarte,\nStunde für Stunde"
+  ],
+  "fish": [
+   "Passend zum gewählten Ort",
+   "Sieh die Fische\nin deiner Nähe"
+  ],
+  "pick": [
+   "Tippe auf ein Gewässer der Karte",
+   "Sieh, welche Fische\ndarin leben"
+  ],
+  "planner": [
+   "Alle Spots nebeneinander",
+   "Finde den besten\nTag der Woche"
+  ],
+  "factors": [
+   "Licht, Wind, Luftdruck, Mond",
+   "Sieh, was hilft\nund was schadet"
+  ],
+  "offline": [
+   "Gespeicherte Vorhersagen",
+   "Kein Empfang am\nWasser? Kein Problem"
+  ],
+  "journal": [
+   "Deine Fänge gegen den Beißindex",
+   "Lag die Vorhersage\nrichtig?"
+  ],
+  "guide": [
+   "Köder, Saison und Verwechslungen",
+   "Fischführer mit\n157 Fischarten"
+  ]
+ },
+ "nl-NL": {
+  "detail": [
+   "Weer, zon, maan en water",
+   "Beste vistijden\nvoor jouw water"
+  ],
+  "map": [
+   "Plassen, rivieren en kust in kleur",
+   "De viskaart,\nuur voor uur"
+  ],
+  "fish": [
+   "Afgestemd op de plek die je kiest",
+   "Zie welke vissen\nin je buurt leven"
+  ],
+  "pick": [
+   "Tik op een water op de kaart",
+   "Zie welke vissen\nin dat water leven"
+  ],
+  "planner": [
+   "Al je stekken naast elkaar",
+   "Vind de beste dag\nvan de week"
+  ],
+  "factors": [
+   "Licht, wind, luchtdruk, maan",
+   "Zie wat helpt\nen wat tegenwerkt"
+  ],
+  "offline": [
+   "Opgeslagen voorspelling per stek",
+   "Geen bereik aan het\nwater? Geen probleem"
+  ],
+  "journal": [
+   "Je vangsten naast de score",
+   "Klopte de\nvoorspelling?"
+  ],
+  "guide": [
+   "Aas, seizoenen en dubbelgangers",
+   "Een gids voor\n157 vissen"
+  ]
+ },
+ "da": {
+  "detail": [
+   "Vejr, sol, måne og vand",
+   "Bedste fisketider\nved dit vand"
+  ],
+  "map": [
+   "Søer, åer og kyst i farver",
+   "Kort over fiskevand,\ntime for time"
+  ],
+  "fish": [
+   "Tilpasset det sted, du vælger",
+   "Se de fisk, der\nlever nær dig"
+  ],
+  "pick": [
+   "Tryk på et vand på kortet",
+   "Se de fisk, der\nlever i det vand"
+  ],
+  "planner": [
+   "Alle dine pladser side om side",
+   "Find ugens\nbedste dag"
+  ],
+  "factors": [
+   "Lys, vind, lufttryk, måne",
+   "Se, hvad der hjælper\nog trækker ned"
+  ],
+  "offline": [
+   "Gemte prognoser for dine pladser",
+   "Ingen dækning ved\nvandet? Intet problem"
+  ],
+  "journal": [
+   "Dine fangster mod scoren",
+   "Holdt\nprognosen?"
+  ],
+  "guide": [
+   "Agn, sæsoner og forvekslinger",
+   "En guide til\n157 fisk"
+  ]
+ },
+ "no": {
+  "detail": [
+   "Vær, sol, måne og vann",
+   "Beste fisketider\nfor ditt vann"
+  ],
+  "map": [
+   "Innsjøer, elver og kyst i farger",
+   "Fiskekart,\ntime for time"
+  ],
+  "fish": [
+   "Tilpasset stedet du velger",
+   "Se hvilke fisk\nsom lever nær deg"
+  ],
+  "pick": [
+   "Trykk på et vann på kartet",
+   "Se fiskene som\nlever i det vannet"
+  ],
+  "planner": [
+   "Alle plassene dine side om side",
+   "Finn ukas\nbeste dag"
+  ],
+  "factors": [
+   "Lys, vind, lufttrykk, måne",
+   "Se hva som hjelper\nog trekker ned"
+  ],
+  "offline": [
+   "Lagrede prognoser for plassene",
+   "Ingen dekning ved\nvannet? Null stress"
+  ],
+  "journal": [
+   "Fangstene dine mot poengsummen",
+   "Stemte\nprognosen?"
+  ],
+  "guide": [
+   "Agn, sesonger og forvekslinger",
+   "En guide til\n157 fiskearter"
+  ]
+ },
+ "sv": {
+  "detail": [
+   "Väder, sol, måne och vatten",
+   "Bästa fisketiderna\nför ditt vatten"
+  ],
+  "map": [
+   "Sjöar, åar och kust i färg",
+   "Fiskekarta,\ntimme för timme"
+  ],
+  "fish": [
+   "Anpassat efter platsen du väljer",
+   "Se vilka fiskar\nsom lever nära dig"
+  ],
+  "pick": [
+   "Tryck på ett vatten på kartan",
+   "Se fiskarna som\nlever i vattnet"
+  ],
+  "planner": [
+   "Alla dina platser sida vid sida",
+   "Hitta veckans\nbästa dag"
+  ],
+  "factors": [
+   "Ljus, vind, lufttryck, måne",
+   "Se vad som hjälper\noch stjälper"
+  ],
+  "offline": [
+   "Sparade prognoser för platserna",
+   "Ingen täckning vid\nvattnet? Lugnt"
+  ],
+  "journal": [
+   "Dina fångster mot poängen",
+   "Stämde\nprognosen?"
+  ],
+  "guide": [
+   "Beten, säsonger och förväxlingar",
+   "En guide till\n157 fiskar"
+  ]
+ },
+ "fi": {
+  "detail": [
+   "Sää, aurinko, kuu ja vesi",
+   "Parhaat kalastusajat\nomille vesillesi"
+  ],
+  "map": [
+   "Järvet, joet ja rannikko väreissä",
+   "Kalastuskartta\ntunti tunnilta"
+  ],
+  "fish": [
+   "Valitsemasi paikan mukaan",
+   "Katso lähelläsi\nelävät kalat"
+  ],
+  "pick": [
+   "Napauta vettä kartalla",
+   "Katso siinä vedessä\nelävät kalat"
+  ],
+  "planner": [
+   "Kaikki paikkasi rinnakkain",
+   "Löydä viikon\nparas päivä"
+  ],
+  "factors": [
+   "Valo, tuuli, ilmanpaine, kuu",
+   "Näe, mikä auttaa\nja mikä haittaa"
+  ],
+  "offline": [
+   "Paikkojen tallennetut ennusteet",
+   "Ei kenttää vesillä?\nEi haittaa"
+  ],
+  "journal": [
+   "Saaliisi vastaan pisteet",
+   "Osuiko ennuste\noikeaan?"
+  ],
+  "guide": [
+   "Syötit, kaudet ja näköislajit",
+   "Kalaopas:\n157 kalalajia"
+  ]
+ },
+ "pl": {
+  "detail": [
+   "Pogoda, słońce, księżyc i woda",
+   "Prognoza brań\ndla twojej wody"
+  ],
+  "map": [
+   "Jeziora, rzeki i wybrzeże w kolorze",
+   "Mapa wędkarska\ngodzina po godzinie"
+  ],
+  "fish": [
+   "Dobrane do wybranego miejsca",
+   "Zobacz ryby, które\nżyją w okolicy"
+  ],
+  "pick": [
+   "Stuknij dowolną wodę na mapie",
+   "Zobacz, jakie ryby\nżyją w tej wodzie"
+  ],
+  "planner": [
+   "Wszystkie łowiska obok siebie",
+   "Znajdź najlepszy\ndzień tygodnia"
+  ],
+  "factors": [
+   "Światło, wiatr, ciśnienie, księżyc",
+   "Zobacz, co pomaga,\na co szkodzi"
+  ],
+  "offline": [
+   "Zapisane prognozy dla łowisk",
+   "Brak zasięgu nad\nwodą? To nic"
+  ],
+  "journal": [
+   "Twoje połowy a ocena",
+   "Czy prognoza\nsię sprawdziła?"
+  ],
+  "guide": [
+   "Przynęty, sezony i podobne gatunki",
+   "Atlas\n157 ryb"
+  ]
+ },
+ "cs": {
+  "detail": [
+   "Počasí, slunce, měsíc a voda",
+   "Rybářská předpověď\npro vaši vodu"
+  ],
+  "map": [
+   "Jezera, řeky a pobřeží v barvách",
+   "Rybářská mapa\nhodinu po hodině"
+  ],
+  "fish": [
+   "Podle místa, které si vyberete",
+   "Jaké ryby žijí\nve vašem okolí"
+  ],
+  "pick": [
+   "Klepněte na vodu na mapě",
+   "Zjistěte, jaké ryby\nv té vodě žijí"
+  ],
+  "planner": [
+   "Všechna vaše místa vedle sebe",
+   "Najděte nejlepší\nden v týdnu"
+  ],
+  "factors": [
+   "Světlo, vítr, tlak, měsíc",
+   "Co pomáhá\na co škodí"
+  ],
+  "offline": [
+   "Uložené předpovědi pro vaše místa",
+   "U vody bez signálu?\nŽádný problém"
+  ],
+  "journal": [
+   "Vaše úlovky vedle skóre",
+   "Vyšla vám\npředpověď?"
+  ],
+  "guide": [
+   "Nástrahy, sezóny a podobné druhy",
+   "Atlas\n157 ryb"
+  ]
+ },
+ "sk": {
+  "detail": [
+   "Počasie, slnko, mesiac a voda",
+   "Predpoveď rybolovu\npre vašu vodu"
+  ],
+  "map": [
+   "Jazerá, rieky a pobrežie vo farbách",
+   "Rybárska mapa\nhodinu po hodine"
+  ],
+  "fish": [
+   "Podľa miesta, ktoré si vyberiete",
+   "Aké ryby žijú\nvo vašom okolí"
+  ],
+  "pick": [
+   "Ťuknite na vodu na mape",
+   "Zistite, aké ryby\nv tej vode žijú"
+  ],
+  "planner": [
+   "Všetky vaše miesta vedľa seba",
+   "Nájdite najlepší\ndeň v týždni"
+  ],
+  "factors": [
+   "Svetlo, vietor, tlak, mesiac",
+   "Čo pomáha\na čo škodí"
+  ],
+  "offline": [
+   "Uložené predpovede pre vaše miesta",
+   "Bez signálu pri\nvode? Nevadí"
+  ],
+  "journal": [
+   "Vaše úlovky vedľa skóre",
+   "Vyšla vám\npredpoveď?"
+  ],
+  "guide": [
+   "Nástrahy, sezóny a podobné druhy",
+   "Atlas\n157 rýb"
+  ]
+ },
+ "hu": {
+  "detail": [
+   "Időjárás, Nap, Hold és víz",
+   "Legjobb horgászidő\na te vizeden"
+  ],
+  "map": [
+   "Tavak, folyók, tengerpart színesben",
+   "Horgásztérkép\nóráról órára"
+  ],
+  "fish": [
+   "A kiválasztott helyhez igazítva",
+   "Milyen halak élnek\na közeledben?"
+  ],
+  "pick": [
+   "Koppints egy vízre a térképen",
+   "Nézd meg, milyen\nhalak élnek benne"
+  ],
+  "planner": [
+   "Minden helyed egymás mellett",
+   "Találd meg a hét\nlegjobb napját"
+  ],
+  "factors": [
+   "Fény, szél, légnyomás, Hold",
+   "Lásd, mi segít\nés mi ront"
+  ],
+  "offline": [
+   "Mentett előrejelzések",
+   "Nincs térerő a\nvízparton? Nem gond"
+  ],
+  "journal": [
+   "Fogásaid és a kapásindex",
+   "Bejött az\nelőrejelzés?"
+  ],
+  "guide": [
+   "Csalik, szezonok, hasonló fajok",
+   "Halkalauz\n157 halfajjal"
+  ]
+ },
+ "ro": {
+  "detail": [
+   "Vreme, soare, lună și apă",
+   "Cele mai bune ore\nde pescuit"
+  ],
+  "map": [
+   "Lacuri, râuri și coastă în culori",
+   "Harta de pescuit,\noră de oră"
+  ],
+  "fish": [
+   "După locul pe care îl alegi",
+   "Vezi ce pești\ntrăiesc lângă tine"
+  ],
+  "pick": [
+   "Atinge orice apă de pe hartă",
+   "Vezi ce pești\ntrăiesc în apa aceea"
+  ],
+  "planner": [
+   "Toate locurile tale, alături",
+   "Cea mai bună zi\ndin săptămână"
+  ],
+  "factors": [
+   "Lumină, vânt, presiune, lună",
+   "Vezi ce ajută\nși ce dăunează"
+  ],
+  "offline": [
+   "Prognoze salvate pentru locurile tale",
+   "Fără semnal pe mal?\nNicio problemă"
+  ],
+  "journal": [
+   "Capturile tale față de scor",
+   "A avut dreptate\nprognoza?"
+  ],
+  "guide": [
+   "Momeli, sezoane și specii similare",
+   "Un ghid cu\n157 de pești"
+  ]
+ },
+ "hr": {
+  "detail": [
+   "Vrijeme, sunce, Mjesec i voda",
+   "Ribolovna prognoza\nza vašu vodu"
+  ],
+  "map": [
+   "Jezera, rijeke i obala u boji",
+   "Ribolovna karta,\nsat po sat"
+  ],
+  "fish": [
+   "Prema mjestu koje odaberete",
+   "Pogledajte koje\nribe žive u blizini"
+  ],
+  "pick": [
+   "Dodirnite bilo koju vodu na karti",
+   "Pogledajte koje\nribe žive u toj vodi"
+  ],
+  "planner": [
+   "Sva vaša mjesta jedno uz drugo",
+   "Pronađite najbolji\ndan u tjednu"
+  ],
+  "factors": [
+   "Svjetlo, vjetar, tlak, Mjesec",
+   "Što pomaže,\na što šteti"
+  ],
+  "offline": [
+   "Spremljene prognoze za vaša mjesta",
+   "Nema signala na\nvodi? Nema brige"
+  ],
+  "journal": [
+   "Vaš ulov uz ocjenu",
+   "Je li prognoza\nbila točna?"
+  ],
+  "guide": [
+   "Mamci, sezone i slične vrste",
+   "Vodič kroz\n157 riba"
+  ]
+ },
+ "sl-SI": {
+  "detail": [
+   "Vreme, sonce, luna in voda",
+   "Ribolovna napoved\nza vašo vodo"
+  ],
+  "map": [
+   "Jezera, reke in obala v barvah",
+   "Ribiški zemljevid,\nuro za uro"
+  ],
+  "fish": [
+   "Glede na kraj, ki ga izberete",
+   "Poglejte ribe,\nki živijo blizu"
+  ],
+  "pick": [
+   "Tapnite katero koli vodo",
+   "Poglejte, katere\nribe živijo v njej"
+  ],
+  "planner": [
+   "Vse vaše točke druga ob drugi",
+   "Poiščite najboljši\ndan v tednu"
+  ],
+  "factors": [
+   "Svetloba, veter, tlak, luna",
+   "Kaj pomaga\nin kaj škodi"
+  ],
+  "offline": [
+   "Shranjene napovedi za vaše točke",
+   "Ni signala ob vodi?\nNič hudega"
+  ],
+  "journal": [
+   "Vaši ulovi ob oceni",
+   "Je napoved\ndržala?"
+  ],
+  "guide": [
+   "Vabe, sezone in podobne vrste",
+   "Vodnik po\n157 ribah"
+  ]
+ },
+ "el": {
+  "detail": [
+   "Καιρός, ήλιος, σελήνη και νερό",
+   "Οι καλύτερες ώρες\nγια ψάρεμα"
+  ],
+  "map": [
+   "Λίμνες, ποτάμια, ακτές με χρώμα",
+   "Χάρτης ψαρέματος,\nώρα με την ώρα"
+  ],
+  "fish": [
+   "Ανάλογα με το μέρος που διαλέγετε",
+   "Δείτε ποια ψάρια\nζουν κοντά σας"
+  ],
+  "pick": [
+   "Πατήστε σε νερό στον χάρτη",
+   "Δείτε ποια ψάρια\nζουν σε αυτά τα νερά"
+  ],
+  "planner": [
+   "Όλοι οι τόποι σας, δίπλα δίπλα",
+   "Η καλύτερη μέρα\nτης εβδομάδας"
+  ],
+  "factors": [
+   "Φως, άνεμος, πίεση, σελήνη",
+   "Δείτε τι βοηθά\nκαι τι εμποδίζει"
+  ],
+  "offline": [
+   "Αποθηκευμένες προγνώσεις",
+   "Χωρίς σήμα;\nΚανένα πρόβλημα"
+  ],
+  "journal": [
+   "Οι ψαριές σας απέναντι στον δείκτη",
+   "Έπεσε μέσα\nη πρόγνωση;"
+  ],
+  "guide": [
+   "Δολώματα, εποχές και παρόμοια είδη",
+   "Οδηγός για\n157 ψάρια"
+  ]
+ },
+ "tr": {
+  "detail": [
+   "Hava, güneş, ay ve su",
+   "En iyi balık avı\nsaatleri"
+  ],
+  "map": [
+   "Göller, nehirler ve kıyılar renkli",
+   "Saat saat\nbalık avı haritası"
+  ],
+  "fish": [
+   "Seçtiğiniz yere göre",
+   "Yakınınızda yaşayan\nbalıkları görün"
+  ],
+  "pick": [
+   "Haritada bir suya dokunun",
+   "O suda yaşayan\nbalıkları görün"
+  ],
+  "planner": [
+   "Tüm meralarınız yan yana",
+   "Haftanın en iyi\ngününü bulun"
+  ],
+  "factors": [
+   "Işık, rüzgâr, basınç, ay",
+   "Ne kolaylaştırır,\nne zorlaştırır?"
+  ],
+  "offline": [
+   "Meralarınız için kayıtlı tahminler",
+   "Su başında çekim\nyok mu? Sorun değil"
+  ],
+  "journal": [
+   "Avlarınız ve puan karşı karşıya",
+   "Tahmin\ntuttu mu?"
+  ],
+  "guide": [
+   "Yemler, mevsimler, benzer türler",
+   "157 balık için\nbir rehber"
+  ]
+ },
+ "ru": {
+  "detail": [
+   "Погода, солнце, луна и вода",
+   "Прогноз клёва\nдля вашего водоёма"
+  ],
+  "map": [
+   "Озёра, реки и побережье в цвете",
+   "Карта рыбалки\nчас за часом"
+  ],
+  "fish": [
+   "Подобрана под выбранное место",
+   "Узнайте, какая\nрыба водится рядом"
+  ],
+  "pick": [
+   "Нажмите на любой водоём на карте",
+   "Какая рыба\nводится в водоёме"
+  ],
+  "planner": [
+   "Все ваши места рядом",
+   "Найдите лучший\nдень недели"
+  ],
+  "factors": [
+   "Свет, ветер, давление, луна",
+   "Что помогает\nи что мешает"
+  ],
+  "offline": [
+   "Сохранённые прогнозы для мест",
+   "Нет связи у воды?\nНе беда"
+  ],
+  "journal": [
+   "Ваш улов и оценка",
+   "Сбылся ли\nпрогноз?"
+  ],
+  "guide": [
+   "Наживки, сезоны и похожие виды",
+   "Справочник\n157 рыб"
+  ]
+ },
+ "uk": {
+  "detail": [
+   "Погода, сонце, місяць і вода",
+   "Прогноз кльову\nдля вашої водойми"
+  ],
+  "map": [
+   "Озера, річки й узбережжя в кольорі",
+   "Карта риболовлі\nгодина за годиною"
+  ],
+  "fish": [
+   "Дібрана під вибране місце",
+   "Дізнайтеся, яка\nриба водиться поруч"
+  ],
+  "pick": [
+   "Торкніться будь-якої водойми на карті",
+   "Яка риба водиться\nв цій водоймі"
+  ],
+  "planner": [
+   "Усі ваші місця поруч",
+   "Знайдіть найкращий\nдень тижня"
+  ],
+  "factors": [
+   "Світло, вітер, тиск, місяць",
+   "Що допомагає\nі що заважає"
+  ],
+  "offline": [
+   "Збережені прогнози для місць",
+   "Немає сигналу біля\nводи? Не біда"
+  ],
+  "journal": [
+   "Ваш улов і оцінка",
+   "Чи справдився\nпрогноз?"
+  ],
+  "guide": [
+   "Наживки, сезони та схожі види",
+   "Довідник\n157 риб"
+  ]
+ },
+ "he": {
+  "detail": [
+   "מזג אוויר, שמש, ירח ומים",
+   "תחזית דיג\nלמים שלכם"
+  ],
+  "map": [
+   "אגמים, נהרות וחופים בצבע",
+   "מפת דיג,\nשעה אחר שעה"
+  ],
+  "fish": [
+   "מותאם למקום שתבחרו",
+   "גלו אילו דגים\nחיים לידכם"
+  ],
+  "pick": [
+   "הקישו על כל מקור מים במפה",
+   "גלו אילו דגים\nחיים במים האלה"
+  ],
+  "planner": [
+   "כל הנקודות שלכם זו לצד זו",
+   "מצאו את היום\nהטוב בשבוע"
+  ],
+  "factors": [
+   "אור, רוח, לחץ, ירח",
+   "ראו מה עוזר\nומה מפריע"
+  ],
+  "offline": [
+   "תחזיות שמורות לנקודות שלכם",
+   "אין קליטה ליד\nהמים? אין בעיה"
+  ],
+  "journal": [
+   "התפיסות שלכם מול הציון",
+   "האם התחזית\nצדקה?"
+  ],
+  "guide": [
+   "פתיונות, עונות ומינים דומים",
+   "מדריך של\n157 דגים"
+  ]
+ },
+ "ar-SA": {
+  "detail": [
+   "الطقس والشمس والقمر والماء",
+   "توقعات الصيد\nلمياهك"
+  ],
+  "map": [
+   "البحيرات والأنهار والسواحل بالألوان",
+   "خريطة الصيد\nساعة بساعة"
+  ],
+  "fish": [
+   "مطابقة للمكان الذي تختاره",
+   "اعرف الأسماك\nالقريبة منك"
+  ],
+  "pick": [
+   "اضغط على أي ماء في الخريطة",
+   "اعرف الأسماك\nفي هذه المياه"
+  ],
+  "planner": [
+   "كل مواقعك جنباً إلى جنب",
+   "اعثر على أفضل\nيوم في الأسبوع"
+  ],
+  "factors": [
+   "الضوء والرياح والضغط والقمر",
+   "اعرف ما يساعد\nوما يضر"
+  ],
+  "offline": [
+   "توقعات محفوظة لمواقعك",
+   "بلا تغطية عند\nالماء؟ لا مشكلة"
+  ],
+  "journal": [
+   "صيدك مقابل الدرجة",
+   "هل صدقت\nالتوقعات؟"
+  ],
+  "guide": [
+   "الطعوم والمواسم والأنواع المتشابهة",
+   "دليل يضم\n157 سمكة"
+  ]
+ },
+ "ja": {
+  "detail": [
+   "天気・太陽・月・水温まで",
+   "釣り予報で\n時合いを知る"
+  ],
+  "map": [
+   "湖・川・海岸を色分け",
+   "時間ごとの\n釣りマップ"
+  ],
+  "fish": [
+   "選んだ場所に合わせて表示",
+   "近くにいる\n魚がわかる"
+  ],
+  "pick": [
+   "マップの水域をタップ",
+   "その水域に\nすむ魚がわかる"
+  ],
+  "planner": [
+   "全ポイントを並べて比較",
+   "一週間で\n一番の日を探す"
+  ],
+  "factors": [
+   "光・風・気圧・月",
+   "プラス要因と\nマイナス要因"
+  ],
+  "offline": [
+   "ポイントの予報を端末に保存",
+   "圏外の\n水辺でも安心"
+  ],
+  "journal": [
+   "あなたの釣果とスコア",
+   "予報は\n当たりましたか？"
+  ],
+  "guide": [
+   "エサ・時期・似た魚",
+   "157種の\n魚図鑑"
+  ]
+ },
+ "ko": {
+  "detail": [
+   "날씨, 해, 달, 수온까지",
+   "낚시 예보로\n최적 시간 확인"
+  ],
+  "map": [
+   "호수, 강, 연안을 색으로",
+   "시간별로 보는\n낚시 지도"
+  ],
+  "fish": [
+   "선택한 장소에 맞춘 목록",
+   "내 주변에 사는\n물고기 확인"
+  ],
+  "pick": [
+   "지도에서 물을 탭하세요",
+   "그 물에 사는\n물고기 보기"
+  ],
+  "planner": [
+   "모든 포인트를 나란히",
+   "이번 주 가장\n좋은 날 찾기"
+  ],
+  "factors": [
+   "빛, 바람, 기압, 달",
+   "도움과 방해\n요인을 한눈에"
+  ],
+  "offline": [
+   "저장된 포인트 예보",
+   "신호 없는\n물가에서도 OK"
+  ],
+  "journal": [
+   "내 조과와 점수 비교",
+   "예보가\n맞았나요?"
+  ],
+  "guide": [
+   "미끼, 시즌, 닮은 어종",
+   "157종의\n물고기 도감"
+  ]
+ },
+ "zh-Hans": {
+  "detail": [
+   "天气、日月与水情",
+   "钓鱼预报\n最佳出钓时段"
+  ],
+  "map": [
+   "湖泊、河流、海岸一目了然",
+   "逐时变化的\n钓鱼地图"
+  ],
+  "fish": [
+   "按你选的地点匹配",
+   "看看身边\n有哪些鱼"
+  ],
+  "pick": [
+   "点按地图上的任意水域",
+   "这片水里\n有哪些鱼"
+  ],
+  "planner": [
+   "所有钓点并排对比",
+   "找出一周\n最好的一天"
+  ],
+  "factors": [
+   "光照、风、气压、月相",
+   "看清有利\n和不利因素"
+  ],
+  "offline": [
+   "钓点预报已保存",
+   "水边没信号\n也不怕"
+  ],
+  "journal": [
+   "渔获对照评分",
+   "预报\n准不准？"
+  ],
+  "guide": [
+   "饵料、季节与相似鱼种",
+   "157种\n鱼类图鉴"
+  ]
+ },
+ "zh-Hant": {
+  "detail": [
+   "天氣、日月與水情",
+   "釣魚咬況預報\n掌握黃金時段"
+  ],
+  "map": [
+   "湖泊、河流、海岸一目了然",
+   "逐時變化的\n釣魚地圖"
+  ],
+  "fish": [
+   "依您選的地點配對",
+   "看看附近\n有哪些魚"
+  ],
+  "pick": [
+   "點一下地圖上的水域",
+   "這片水裡\n有哪些魚"
+  ],
+  "planner": [
+   "所有釣點並排比較",
+   "找出本週\n最好的一天"
+  ],
+  "factors": [
+   "光線、風、氣壓、月相",
+   "看清有利\n與不利因素"
+  ],
+  "offline": [
+   "釣點預報已儲存",
+   "水邊沒訊號\n也沒問題"
+  ],
+  "journal": [
+   "漁獲對照分數",
+   "預報\n準確嗎？"
+  ],
+  "guide": [
+   "釣餌、季節與相似魚種",
+   "157種\n魚類圖鑑"
+  ]
+ },
+ "vi": {
+  "detail": [
+   "Thời tiết, nắng, trăng, con nước",
+   "Dự báo giờ\ncâu cá đẹp nhất"
+  ],
+  "map": [
+   "Hồ, sông, bờ biển theo màu",
+   "Bản đồ câu cá\ntừng giờ"
+  ],
+  "fish": [
+   "Khớp với nơi bạn chọn",
+   "Xem loài cá\nsống gần bạn"
+  ],
+  "pick": [
+   "Chạm vùng nước trên bản đồ",
+   "Xem cá sống\nở vùng nước đó"
+  ],
+  "planner": [
+   "Mọi điểm câu cạnh nhau",
+   "Tìm ngày đẹp\nnhất trong tuần"
+  ],
+  "factors": [
+   "Ánh sáng, gió, khí áp, trăng",
+   "Điều gì có lợi,\nđiều gì bất lợi"
+  ],
+  "offline": [
+   "Dự báo đã lưu cho điểm câu",
+   "Mất sóng?\nVẫn xem được"
+  ],
+  "journal": [
+   "Cá câu được so với điểm số",
+   "Dự báo\ncó đúng không?"
+  ],
+  "guide": [
+   "Mồi, mùa và loài dễ nhầm",
+   "Cẩm nang\n157 loài cá"
+  ]
+ },
+ "th": {
+  "detail": [
+   "อากาศ ดวงอาทิตย์ ดวงจันทร์ น้ำ",
+   "พยากรณ์ตกปลา\nเวลาปลากินดีสุด"
+  ],
+  "map": [
+   "ทะเลสาบ แม่น้ำ ชายฝั่ง แยกตามสี",
+   "แผนที่ตกปลา\nรายชั่วโมง"
+  ],
+  "fish": [
+   "ตรงกับพื้นที่ที่คุณเลือก",
+   "ดูปลาที่อยู่\nใกล้คุณ"
+  ],
+  "pick": [
+   "แตะแหล่งน้ำบนแผนที่",
+   "ดูปลาที่อาศัย\nในน้ำตรงนั้น"
+  ],
+  "planner": [
+   "ทุกหมายเทียบกันชัดๆ",
+   "หาวันที่ดีที่สุด\nของสัปดาห์"
+  ],
+  "factors": [
+   "แสง ลม ความกดอากาศ ดวงจันทร์",
+   "อะไรส่งผลดี\nอะไรส่งผลเสีย"
+  ],
+  "offline": [
+   "บันทึกพยากรณ์ของหมายไว้แล้ว",
+   "ริมน้ำไม่มี\nสัญญาณก็ดูได้"
+  ],
+  "journal": [
+   "ปลาที่ได้เทียบกับคะแนน",
+   "พยากรณ์\nแม่นไหม?"
+  ],
+  "guide": [
+   "เหยื่อ ฤดูกาล ปลาหน้าคล้าย",
+   "คู่มือปลา\n157 ชนิด"
+  ]
+ },
+ "id": {
+  "detail": [
+   "Cuaca, matahari, bulan, air",
+   "Prakiraan jam\nmancing terbaik"
+  ],
+  "map": [
+   "Danau, sungai, pesisir berwarna",
+   "Peta mancing\njam demi jam"
+  ],
+  "fish": [
+   "Sesuai tempat yang Anda pilih",
+   "Lihat ikan yang\nhidup di dekat Anda"
+  ],
+  "pick": [
+   "Ketuk perairan di peta",
+   "Lihat ikan di\nperairan itu"
+  ],
+  "planner": [
+   "Semua spot berdampingan",
+   "Temukan hari\nterbaik minggu ini"
+  ],
+  "factors": [
+   "Cahaya, angin, tekanan, bulan",
+   "Apa yang membantu,\napa yang menghambat"
+  ],
+  "offline": [
+   "Prakiraan spot tersimpan",
+   "Tanpa sinyal di\nspot? Tak masalah"
+  ],
+  "journal": [
+   "Tangkapan Anda vs skor",
+   "Apakah prakiraan\nitu tepat?"
+  ],
+  "guide": [
+   "Umpan, musim, ikan mirip",
+   "Panduan untuk\n157 jenis ikan"
+  ]
+ },
+ "ms": {
+  "detail": [
+   "Cuaca, matahari, bulan, air",
+   "Ramalan waktu\nmemancing terbaik"
+  ],
+  "map": [
+   "Tasik, sungai, pantai berwarna",
+   "Peta memancing\njam demi jam"
+  ],
+  "fish": [
+   "Sepadan dengan tempat pilihan",
+   "Lihat ikan yang\nhidup dekat anda"
+  ],
+  "pick": [
+   "Ketik perairan pada peta",
+   "Lihat ikan di\nperairan itu"
+  ],
+  "planner": [
+   "Semua lubuk sebelah-menyebelah",
+   "Cari hari terbaik\nminggu ini"
+  ],
+  "factors": [
+   "Cahaya, angin, tekanan, bulan",
+   "Apa membantu,\napa menjejaskan"
+  ],
+  "offline": [
+   "Ramalan lubuk yang disimpan",
+   "Tiada isyarat di\nlubuk? Tak apa"
+  ],
+  "journal": [
+   "Tangkapan anda lawan skor",
+   "Adakah ramalan\nitu tepat?"
+  ],
+  "guide": [
+   "Umpan, musim, ikan seiras",
+   "Panduan untuk\n157 spesies ikan"
+  ]
+ },
+ "hi": {
+  "detail": [
+   "मौसम, सूरज, चाँद और पानी",
+   "मछली पकड़ने का\nसबसे अच्छा समय"
+  ],
+  "map": [
+   "झीलें, नदियाँ और तट रंगों में",
+   "फिशिंग मैप,\nघंटे-दर-घंटे"
+  ],
+  "fish": [
+   "आपकी चुनी जगह के हिसाब से",
+   "आस-पास रहने वाली\nमछलियाँ देखें"
+  ],
+  "pick": [
+   "मैप पर किसी भी पानी पर टैप करें",
+   "उस पानी की\nमछलियाँ देखें"
+  ],
+  "planner": [
+   "आपकी सभी जगहें, साथ-साथ",
+   "हफ़्ते का सबसे\nअच्छा दिन चुनें"
+  ],
+  "factors": [
+   "रोशनी, हवा, दबाव, चाँद",
+   "क्या साथ दे रहा है\nऔर क्या नहीं"
+  ],
+  "offline": [
+   "आपकी जगहों के सहेजे गए पूर्वानुमान",
+   "पानी पर सिग्नल\nनहीं? चिंता नहीं"
+  ],
+  "journal": [
+   "आपकी पकड़ बनाम स्कोर",
+   "क्या पूर्वानुमान\nसही निकला?"
+  ],
+  "guide": [
+   "चारा, मौसम और मिलती-जुलती मछलियाँ",
+   "157 मछलियों\nकी गाइड"
+  ]
+ },
+ "mr-IN": {
+  "detail": [
+   "हवामान, सूर्य, चंद्र आणि पाणी",
+   "मासेमारीसाठी\nसर्वोत्तम वेळ"
+  ],
+  "map": [
+   "तलाव, नद्या आणि किनारे रंगांत",
+   "मासेमारी नकाशा,\nतासागणिक"
+  ],
+  "fish": [
+   "निवडलेल्या ठिकाणानुसार",
+   "जवळ राहणारे\nमासे पहा"
+  ],
+  "pick": [
+   "नकाशावरील पाण्यावर टॅप करा",
+   "त्या पाण्यातले\nमासे पहा"
+  ],
+  "planner": [
+   "तुमचे सर्व स्पॉट्स, शेजारी शेजारी",
+   "आठवड्यातला\nउत्तम दिवस शोधा"
+  ],
+  "factors": [
+   "प्रकाश, वारा, दाब, चंद्र",
+   "काय अनुकूल आणि\nकाय प्रतिकूल"
+  ],
+  "offline": [
+   "तुमच्या स्पॉट्सचे जतन केलेले अंदाज",
+   "पाण्यावर सिग्नल\nनाही? काळजी नको"
+  ],
+  "journal": [
+   "तुम्ही पकडलेले मासे आणि स्कोअर",
+   "अंदाज खरा\nठरला का?"
+  ],
+  "guide": [
+   "आमिष, हंगाम, सारखे दिसणारे मासे",
+   "१५७ माशांचा\nमार्गदर्शक"
+  ]
+ },
+ "gu-IN": {
+  "detail": [
+   "હવામાન, સૂર્ય, ચંદ્ર અને પાણી",
+   "માછીમારી માટે\nશ્રેષ્ઠ સમય"
+  ],
+  "map": [
+   "તળાવ, નદી અને કિનારા રંગોમાં",
+   "માછીમારીનો નકશો,\nકલાકે કલાકે"
+  ],
+  "fish": [
+   "તમે પસંદ કરેલી જગ્યા મુજબ",
+   "તમારી આસપાસની\nમાછલીઓ જુઓ"
+  ],
+  "pick": [
+   "નકશા પર કોઈપણ પાણી પર ટેપ કરો",
+   "તે પાણીમાં રહેતી\nમાછલીઓ જુઓ"
+  ],
+  "planner": [
+   "તમારા બધા સ્થળો, સાથે સાથે",
+   "અઠવાડિયાનો સૌથી\nસારો દિવસ શોધો"
+  ],
+  "factors": [
+   "પ્રકાશ, પવન, દબાણ, ચંદ્ર",
+   "શું મદદ કરે છે\nઅને શું નડે છે"
+  ],
+  "offline": [
+   "તમારા સ્થળોની સાચવેલી આગાહી",
+   "પાણી પર સિગ્નલ\nનથી? વાંધો નહીં"
+  ],
+  "journal": [
+   "પકડેલી માછલીઓ સામે સ્કોર",
+   "શું આગાહી\nસાચી પડી?"
+  ],
+  "guide": [
+   "ચારો, ઋતુ અને મળતી આવતી માછલીઓ",
+   "157 માછલીઓની\nમાર્ગદર્શિકા"
+  ]
+ },
+ "bn-BD": {
+  "detail": [
+   "আবহাওয়া, সূর্য, চাঁদ ও পানি",
+   "মাছ ধরার\nসেরা সময়"
+  ],
+  "map": [
+   "হ্রদ, নদী ও উপকূল রঙে রঙে",
+   "মাছ ধরার ম্যাপ,\nঘণ্টায় ঘণ্টায়"
+  ],
+  "fish": [
+   "আপনার বেছে নেওয়া জায়গা অনুযায়ী",
+   "কাছাকাছি থাকা\nমাছগুলো দেখুন"
+  ],
+  "pick": [
+   "ম্যাপে যেকোনো পানিতে ট্যাপ করুন",
+   "ওই পানিতে থাকা\nমাছ দেখুন"
+  ],
+  "planner": [
+   "আপনার সব স্পট, পাশাপাশি",
+   "সপ্তাহের সেরা\nদিনটি খুঁজুন"
+  ],
+  "factors": [
+   "আলো, বাতাস, চাপ, চাঁদ",
+   "কী অনুকূল আর\nকী প্রতিকূল"
+  ],
+  "offline": [
+   "আপনার স্পটের সংরক্ষিত পূর্বাভাস",
+   "পানিতে সিগন্যাল\nনেই? চিন্তা নেই"
+  ],
+  "journal": [
+   "আপনার ধরা মাছ বনাম স্কোর",
+   "পূর্বাভাস কি\nমিলেছিল?"
+  ],
+  "guide": [
+   "টোপ, মৌসুম ও একই রকম দেখতে মাছ",
+   "১৫৭টি মাছের\nগাইড"
+  ]
+ },
+ "pa-IN": {
+  "detail": [
+   "ਮੌਸਮ, ਸੂਰਜ, ਚੰਨ ਅਤੇ ਪਾਣੀ",
+   "ਮੱਛੀ ਫੜਨ ਦਾ\nਸਭ ਤੋਂ ਵਧੀਆ ਸਮਾਂ"
+  ],
+  "map": [
+   "ਝੀਲਾਂ, ਦਰਿਆ ਅਤੇ ਕੰਢੇ ਰੰਗਾਂ ਵਿੱਚ",
+   "ਮੱਛੀ ਫੜਨ ਦਾ ਨਕਸ਼ਾ,\nਘੰਟੇ-ਦਰ-ਘੰਟੇ"
+  ],
+  "fish": [
+   "ਤੁਹਾਡੀ ਚੁਣੀ ਥਾਂ ਮੁਤਾਬਕ",
+   "ਨੇੜੇ ਰਹਿੰਦੀਆਂ\nਮੱਛੀਆਂ ਦੇਖੋ"
+  ],
+  "pick": [
+   "ਨਕਸ਼ੇ 'ਤੇ ਕਿਸੇ ਵੀ ਪਾਣੀ 'ਤੇ ਟੈਪ ਕਰੋ",
+   "ਉਸ ਪਾਣੀ ਦੀਆਂ\nਮੱਛੀਆਂ ਦੇਖੋ"
+  ],
+  "planner": [
+   "ਤੁਹਾਡੀਆਂ ਸਾਰੀਆਂ ਥਾਵਾਂ, ਨਾਲੋ-ਨਾਲ",
+   "ਹਫ਼ਤੇ ਦਾ ਸਭ ਤੋਂ\nਵਧੀਆ ਦਿਨ ਲੱਭੋ"
+  ],
+  "factors": [
+   "ਰੋਸ਼ਨੀ, ਹਵਾ, ਦਬਾਅ, ਚੰਨ",
+   "ਕੀ ਮਦਦ ਕਰਦਾ ਹੈ\nਤੇ ਕੀ ਨਹੀਂ"
+  ],
+  "offline": [
+   "ਤੁਹਾਡੀਆਂ ਥਾਵਾਂ ਦੇ ਸੰਭਾਲੇ ਅਨੁਮਾਨ",
+   "ਪਾਣੀ 'ਤੇ ਸਿਗਨਲ\nਨਹੀਂ? ਫ਼ਿਕਰ ਨਹੀਂ"
+  ],
+  "journal": [
+   "ਤੁਹਾਡਾ ਸ਼ਿਕਾਰ ਬਨਾਮ ਸਕੋਰ",
+   "ਕੀ ਅਨੁਮਾਨ\nਸਹੀ ਨਿਕਲਿਆ?"
+  ],
+  "guide": [
+   "ਚਾਰਾ, ਰੁੱਤ ਅਤੇ ਮਿਲਦੀਆਂ-ਜੁਲਦੀਆਂ ਮੱਛੀਆਂ",
+   "157 ਮੱਛੀਆਂ\nਦੀ ਗਾਈਡ"
+  ]
+ },
+ "or-IN": {
+  "detail": [
+   "ପାଣିପାଗ, ସୂର୍ଯ୍ୟ, ଚନ୍ଦ୍ର ଓ ଜଳ",
+   "ମାଛ ଧରିବାର\nସବୁଠୁ ଭଲ ସମୟ"
+  ],
+  "map": [
+   "ହ୍ରଦ, ନଦୀ ଓ ଉପକୂଳ ରଙ୍ଗରେ",
+   "ମାଛଧରା ମାନଚିତ୍ର,\nଘଣ୍ଟାକୁ ଘଣ୍ଟା"
+  ],
+  "fish": [
+   "ଆପଣ ବାଛିଥିବା ସ୍ଥାନ ଅନୁସାରେ",
+   "ପାଖରେ ରହୁଥିବା\nମାଛ ଦେଖନ୍ତୁ"
+  ],
+  "pick": [
+   "ମାନଚିତ୍ରରେ ଯେକୌଣସି ଜଳ ଟ୍ୟାପ୍ କରନ୍ତୁ",
+   "ସେହି ଜଳରେ ଥିବା\nମାଛ ଦେଖନ୍ତୁ"
+  ],
+  "planner": [
+   "ଆପଣଙ୍କ ସବୁ ସ୍ଥାନ, ପାଖାପାଖି",
+   "ସପ୍ତାହର ସବୁଠୁ\nଭଲ ଦିନ ଖୋଜନ୍ତୁ"
+  ],
+  "factors": [
+   "ଆଲୋକ, ପବନ, ଚାପ, ଚନ୍ଦ୍ର",
+   "କ'ଣ ସାହାଯ୍ୟ କରେ\nଓ କ'ଣ କ୍ଷତି କରେ"
+  ],
+  "offline": [
+   "ଆପଣଙ୍କ ସ୍ଥାନର ସେଭ୍ ହୋଇଥିବା ପୂର୍ବାନୁମାନ",
+   "ଜଳ ପାଖେ ସିଗ୍ନାଲ\nନାହିଁ? ଚିନ୍ତା ନାହିଁ"
+  ],
+  "journal": [
+   "ଆପଣ ଧରିଥିବା ମାଛ ବନାମ ସ୍କୋର",
+   "ପୂର୍ବାନୁମାନ\nଠିକ୍ ଥିଲା କି?"
+  ],
+  "guide": [
+   "ଟୋପ, ଋତୁ ଓ ସଦୃଶ ମାଛ",
+   "157ଟି ମାଛର\nଗାଇଡ୍"
+  ]
+ },
+ "te-IN": {
+  "detail": [
+   "వాతావరణం, సూర్యుడు, చంద్రుడు, నీరు",
+   "చేపల వేటకు\nఉత్తమ సమయం"
+  ],
+  "map": [
+   "సరస్సులు, నదులు, తీరాలు రంగుల్లో",
+   "చేపల వేట మ్యాప్,\nగంట గంటకూ"
+  ],
+  "fish": [
+   "మీరు ఎంచుకున్న చోటుకు తగ్గట్టు",
+   "మీ దగ్గర ఉండే\nచేపలను చూడండి"
+  ],
+  "pick": [
+   "మ్యాప్‌లో ఏ నీటినైనా ట్యాప్ చేయండి",
+   "ఆ నీటిలో ఉండే\nచేపలను చూడండి"
+  ],
+  "planner": [
+   "మీ ప్రదేశాలన్నీ, పక్కపక్కనే",
+   "వారంలో ఉత్తమ\nరోజును కనుగొనండి"
+  ],
+  "factors": [
+   "వెలుతురు, గాలి, పీడనం, చంద్రుడు",
+   "ఏది అనుకూలం,\nఏది ప్రతికూలం"
+  ],
+  "offline": [
+   "మీ ప్రదేశాల సేవ్ చేసిన అంచనాలు",
+   "నీటి వద్ద సిగ్నల్\nలేదా? ఫర్వాలేదు"
+  ],
+  "journal": [
+   "మీ క్యాచ్‌లు, స్కోర్ పక్కపక్కన",
+   "అంచనా\nనిజమైందా?"
+  ],
+  "guide": [
+   "ఎరలు, సీజన్లు, పోలిన చేపలు",
+   "157 చేపల\nగైడ్"
+  ]
+ },
+ "kn-IN": {
+  "detail": [
+   "ಹವಾಮಾನ, ಸೂರ್ಯ, ಚಂದ್ರ ಮತ್ತು ನೀರು",
+   "ಮೀನು ಹಿಡಿಯಲು\nಅತ್ಯುತ್ತಮ ಸಮಯ"
+  ],
+  "map": [
+   "ಕೆರೆ, ನದಿ, ಕರಾವಳಿ ಬಣ್ಣಗಳಲ್ಲಿ",
+   "ಮೀನುಗಾರಿಕೆ ನಕ್ಷೆ,\nಗಂಟೆಗಂಟೆಗೂ"
+  ],
+  "fish": [
+   "ನೀವು ಆರಿಸಿದ ಸ್ಥಳಕ್ಕೆ ತಕ್ಕಂತೆ",
+   "ಹತ್ತಿರದಲ್ಲಿರುವ\nಮೀನುಗಳನ್ನು ನೋಡಿ"
+  ],
+  "pick": [
+   "ನಕ್ಷೆಯಲ್ಲಿ ಯಾವುದೇ ನೀರನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ",
+   "ಆ ನೀರಿನಲ್ಲಿರುವ\nಮೀನುಗಳನ್ನು ನೋಡಿ"
+  ],
+  "planner": [
+   "ನಿಮ್ಮ ಎಲ್ಲ ಸ್ಥಳಗಳು, ಅಕ್ಕಪಕ್ಕ",
+   "ವಾರದ ಅತ್ಯುತ್ತಮ\nದಿನವನ್ನು ಹುಡುಕಿ"
+  ],
+  "factors": [
+   "ಬೆಳಕು, ಗಾಳಿ, ಒತ್ತಡ, ಚಂದ್ರ",
+   "ಏನು ಸಹಾಯಕ,\nಏನು ಅಡ್ಡಿ ನೋಡಿ"
+  ],
+  "offline": [
+   "ನಿಮ್ಮ ಸ್ಥಳಗಳ ಉಳಿಸಿದ ಮುನ್ಸೂಚನೆ",
+   "ನೀರಿನ ಬಳಿ ಸಿಗ್ನಲ್\nಇಲ್ಲವೇ? ಚಿಂತೆ ಬೇಡ"
+  ],
+  "journal": [
+   "ನಿಮ್ಮ ಕ್ಯಾಚ್ ಮತ್ತು ಸ್ಕೋರ್ ಹೋಲಿಕೆ",
+   "ಮುನ್ಸೂಚನೆ\nನಿಜವಾಯಿತೇ?"
+  ],
+  "guide": [
+   "ಎರೆ, ಋತು ಮತ್ತು ಹೋಲುವ ಮೀನುಗಳು",
+   "157 ಮೀನುಗಳ\nಮಾರ್ಗದರ್ಶಿ"
+  ]
+ },
+ "ml-IN": {
+  "detail": [
+   "കാലാവസ്ഥ, സൂര്യൻ, ചന്ദ്രൻ, വെള്ളം",
+   "മീൻ പിടിക്കാൻ\nഏറ്റവും നല്ല സമയം"
+  ],
+  "map": [
+   "തടാകങ്ങളും പുഴകളും തീരവും നിറങ്ങളിൽ",
+   "മീൻപിടുത്ത മാപ്പ്,\nഓരോ മണിക്കൂറും"
+  ],
+  "fish": [
+   "തിരഞ്ഞെടുത്ത സ്ഥലത്തിനനുസരിച്ച്",
+   "അടുത്തുള്ള\nമീനുകളെ കാണൂ"
+  ],
+  "pick": [
+   "മാപ്പിൽ ഏത് വെള്ളത്തിലും ടാപ്പ് ചെയ്യൂ",
+   "ആ വെള്ളത്തിലെ\nമീനുകളെ കാണൂ"
+  ],
+  "planner": [
+   "എല്ലാ സ്പോട്ടുകളും അടുത്തടുത്ത്",
+   "ആഴ്ചയിലെ മികച്ച\nദിവസം കണ്ടെത്തൂ"
+  ],
+  "factors": [
+   "വെളിച്ചം, കാറ്റ്, മർദ്ദം, ചന്ദ്രൻ",
+   "എന്ത് അനുകൂലം,\nഎന്ത് പ്രതികൂലം"
+  ],
+  "offline": [
+   "സ്പോട്ടുകളുടെ സേവ് ചെയ്ത പ്രവചനം",
+   "തീരത്ത് സിഗ്നൽ\nഇല്ലേ? സാരമില്ല"
+  ],
+  "journal": [
+   "നിങ്ങളുടെ ക്യാച്ചും സ്കോറും",
+   "പ്രവചനം\nശരിയായോ?"
+  ],
+  "guide": [
+   "ഇരകൾ, സീസൺ, സമാന മീനുകൾ",
+   "157 മീനുകളുടെ\nഗൈഡ്"
+  ]
+ },
+ "ta-IN": {
+  "detail": [
+   "வானிலை, சூரியன், நிலவு, நீர்",
+   "மீன்பிடிக்கச்\nசிறந்த நேரம்"
+  ],
+  "map": [
+   "ஏரி, ஆறு, கடற்கரை நிறங்களில்",
+   "மீன்பிடி வரைபடம்,\nமணிக்கு மணி"
+  ],
+  "fish": [
+   "நீங்கள் தேர்ந்த இடத்துக்கேற்ப",
+   "அருகில் வாழும்\nமீன்களைக் காண்க"
+  ],
+  "pick": [
+   "வரைபடத்தில் எந்த நீரையும் தட்டுங்கள்",
+   "அந்த நீரில் வாழும்\nமீன்களைக் காண்க"
+  ],
+  "planner": [
+   "எல்லா இடங்களும், அருகருகே",
+   "வாரத்தின் சிறந்த\nநாளைக் கண்டறிக"
+  ],
+  "factors": [
+   "ஒளி, காற்று, அழுத்தம், நிலவு",
+   "எது உதவுகிறது,\nஎது பாதிக்கிறது"
+  ],
+  "offline": [
+   "உங்கள் இடங்களின் சேமித்த கணிப்புகள்",
+   "நீரருகே சிக்னல்\nஇல்லையா? பரவாயில்லை"
+  ],
+  "journal": [
+   "உங்கள் பிடிப்பும் மதிப்பெண்ணும்",
+   "கணிப்பு சரியாக\nஇருந்ததா?"
+  ],
+  "guide": [
+   "இரை, பருவம், ஒத்த மீன்கள்",
+   "157 மீன்களின்\nவழிகாட்டி"
+  ]
+ },
+ "ur-PK": {
+  "detail": [
+   "موسم، سورج، چاند اور پانی",
+   "ماہی گیری کے\nبہترین اوقات"
+  ],
+  "map": [
+   "جھیلیں، دریا اور ساحل رنگوں میں",
+   "ماہی گیری کا نقشہ\nگھنٹہ بہ گھنٹہ"
+  ],
+  "fish": [
+   "آپ کی چنی ہوئی جگہ کے مطابق",
+   "اپنے قریب کی\nمچھلیاں دیکھیں"
+  ],
+  "pick": [
+   "نقشے پر کسی پانی پر ٹیپ کریں",
+   "اس پانی کی\nمچھلیاں دیکھیں"
+  ],
+  "planner": [
+   "آپ کے تمام مقامات ساتھ ساتھ",
+   "ہفتے کا بہترین\nدن تلاش کریں"
+  ],
+  "factors": [
+   "روشنی، ہوا، دباؤ، چاند",
+   "کیا مددگار ہے،\nکیا نقصان دہ"
+  ],
+  "offline": [
+   "مقامات کی محفوظ پیشگوئیاں",
+   "پانی پر سگنل\nنہیں؟ فکر نہیں"
+  ],
+  "journal": [
+   "آپ کا شکار بمقابلہ اسکور",
+   "کیا پیشگوئی\nدرست تھی؟"
+  ],
+  "guide": [
+   "چارہ، موسم اور ملتی جلتی مچھلیاں",
+   "157 مچھلیوں\nکی رہنما"
+  ]
+ }
+}

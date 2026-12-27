@@ -1,0 +1,94 @@
+--- a/App/BiteWindow/BiteWindowApp.swift
++++ b/App/BiteWindow/BiteWindowApp.swift
+@@ -422,6 +422,43 @@
+ 
+ #if DEBUG
+ extension RootView {
++    func seedShots(_ list: [[String: Any]]) {
++        var spots: [Spot] = []
++        for (i, item) in list.enumerated() {
++            let spot = Spot(name: item["name"] as! String, latitude: item["lat"] as! Double, longitude: item["lon"] as! Double)
++            spot.water = WaterType(rawValue: item["water"] as! String)!
++            let fish = Species(rawValue: item["fish"] as! String)!
++            let lives = fish == .general || fish.lives(in: spot.water, latitude: spot.latitude, longitude: spot.longitude)
++            if !lives { print("SHOTFISH \(spot.name) \(fish)"); NSLog("SHOTFISH %@ %@", spot.name, fish.rawValue) }
++            spot.species = lives ? fish : .general
++            spot.createdAt = Date().addingTimeInterval(Double(i) - 100)
++            modelContext.insert(spot); spots.append(spot)
++        }
++        let day: TimeInterval = 86_400
++        for (n, daysAgo, hours, fish) in [(0, 2.0, 3.0, 4), (0, 9.0, 2.5, 0), (1, 16.0, 3.0, 0), (1, 5.0, 4.0, 6), (2, 12.0, 3.5, 2)] {
++            let spot = spots[n], trip = Trip(spot: spot)
++            trip.startedAt = Date(timeIntervalSince1970: (Date().timeIntervalSince1970 / day).rounded(.down) * day - daysAgo * day + (6.5 - (spot.longitude / 15).rounded()) * 3600)
++            trip.endedAt = trip.startedAt.addingTimeInterval(hours * 3600)
++            trip.catchCount = fish
++            trip.catchTimes = (0..<fish).map { trip.startedAt.addingTimeInterval((Double($0) + 0.5) / Double(max(1, fish)) * hours * 3600) }
++            let strong = fish > 0
++            trip.bandHours = strong ? [0, 0.5, hours * 0.4, hours * 0.6 - 0.5] : [hours * 0.6, hours * 0.4, 0, 0]
++            trip.bandCatches = strong ? [0, 0, fish / 3, fish - fish / 3] : [0, 0, 0, 0]
++            trip.forecastIndex = strong ? 64 : 31
++            if fish > 0 {
++                let here = spot.speciesChoices.filter { $0 != .general }
++                let kinds = spot.species == .general ? Array((here + [.general, .general]).prefix(2)) : [spot.species, spot.species]
++                trip.catchDetails = kinds.enumerated().map { i, kind in
++                    var detail = CatchDetail(time: trip.catchTimes?[i] ?? trip.startedAt)
++                    detail.species = kind.rawValue; detail.lengthCm = [48, 41][i]
++                    return detail
++                }
++            }
++            modelContext.insert(trip)
++        }
++        try? modelContext.save()
++    }
++
+     /// `-BCSeedSpots YES` fills an empty install with three sample spots and a
+     /// short trip log, for screenshots and UI checks. Debug builds only.
+     func seedSampleSpotsIfAsked() {
+@@ -433,6 +470,8 @@
+         }
+         guard UserDefaults.standard.bool(forKey: "BCSeedSpots"),
+               ((try? modelContext.fetchCount(FetchDescriptor<Spot>())) ?? 0) == 0 else { return }
++        if let path = UserDefaults.standard.string(forKey: "BCSeedJSON"), let raw = try? Data(contentsOf: URL(fileURLWithPath: path)),
++           let list = try? JSONSerialization.jsonObject(with: raw) as? [[String: Any]] { seedShots(list); return }
+         let minnetonka = Spot(name: "Lake Minnetonka", latitude: 44.933, longitude: -93.563)
+         minnetonka.species = .walleye
+         minnetonka.water = .warmFreshwater
+--- a/App/BiteWindow/WaterMap/WaterMapView.swift
++++ b/App/BiteWindow/WaterMap/WaterMapView.swift
+@@ -124,6 +124,14 @@
+             if let raw = UserDefaults.standard.string(forKey: "BCWaterPick") {
+                 let p = raw.split(separator: ",").compactMap { Double($0) }
+                 if p.count == 2 { model.tapped(.init(latitude: p[0], longitude: p[1]), tolerance: 1) }
++            }
++            if UserDefaults.standard.bool(forKey: "BCWaterBest") {
++                for _ in 0..<60 {
++                    try? await Task.sleep(for: .milliseconds(300))
++                    guard !model.isLoading, let best = model.shownDays.max(by: { ($0.window?.meanIndex ?? 0) < ($1.window?.meanIndex ?? 0) }), let w = best.window else { continue }
++                    model.setTime(w.start.addingTimeInterval(w.end.timeIntervalSince(w.start) * UserDefaults.standard.double(forKey: "BCWaterPart"))); break
++                }
++                try? await Task.sleep(for: .milliseconds(600))
+             }
+             if UserDefaults.standard.bool(forKey: "BCWaterFish") { showFish = true }
+             if let hour = UserDefaults.standard.object(forKey: "BCWaterHour") {
+--- a/App/BiteWindow/Views/SpotsView.swift
++++ b/App/BiteWindow/Views/SpotsView.swift
+@@ -25,7 +25,7 @@
+     @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+     @State private var opened: Spot?
+     @Environment(EntitlementManager.self) private var entitlements
+-    @State private var showPlanner = false
++    @State private var showPlanner = UserDefaults.standard.bool(forKey: "BCPlanner")
+     /// The spot whose settings sheet is open.
+     @State private var editing: Spot?
+     /// The spot whose deletion waits for a confirmation.
+--- a/App/BiteWindow/Views/SpotDetailView.swift
++++ b/App/BiteWindow/Views/SpotDetailView.swift
+@@ -182,7 +182,7 @@
+         let pressure = livePressure
+         let days = computeDays(pressure: pressure)
+         let today = days.first
+-        let day = days.first { !$0.isLocked && $0.id == state.selectedDay } ?? today
++        let day = (UserDefaults.standard.bool(forKey: "BCBestDay") ? days.filter { !$0.isLocked }.max { ($0.window?.meanIndex ?? 0) < ($1.window?.meanIndex ?? 0) } : nil) ?? days.first { !$0.isLocked && $0.id == state.selectedDay } ?? today
+         ScrollView {
+             VStack(alignment: .leading, spacing: Theme.gap) {
+                 statusBanner(livePressure: pressure != nil)

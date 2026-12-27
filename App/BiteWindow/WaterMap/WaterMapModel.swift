@@ -440,6 +440,8 @@ final class WaterMapModel {
         }
         guard zone != timeZone else { return }
         timeZone = zone
+        // The chosen hour can lie outside the seven days that start with today over there.
+        setTime(time)
         // Its days were cut at the old zone's midnight.
         refreshSelection()
     }

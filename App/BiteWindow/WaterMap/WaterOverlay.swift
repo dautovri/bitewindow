@@ -67,18 +67,51 @@ final class WaterRenderer: MKOverlayRenderer {
         get { lock.withLock { current } }
         set {
             let changed = lock.withLock { () -> Bool in
-                defer { current = newValue }
-                return current != newValue
+                guard current != newValue else { return false }
+                current = newValue
+                painted = []
+                needsAll = true
+                return true
             }
             guard changed else { return }
             setNeedsDisplay()
-            // MapKit drops the request for tiles it is drawing at that moment, which then keep
-            // the old colours: ask again once they are done, unless the look changed meanwhile.
-            for delay in [0.5, 2] {
-                DispatchQueue.main.asyncAfter(deadline: .now() + delay) { [weak self] in
-                    guard let self, self.look == newValue else { return }
-                    self.setNeedsDisplay()
-                }
+            settle()
+        }
+    }
+
+    // MapKit loses tiles in two ways when the look changes: it drops the request for a tile it is
+    // drawing at that moment, and it can stop refreshing before the last drawn tile is on the
+    // screen. So once drawing has been quiet for a moment, everything is asked for once more, and
+    // then the last tile again, which brings its finished picture to the screen.
+    private var drawing = 0
+    private var lastDrawn = ContinuousClock.now
+    private var lastRect = MKMapRect.null
+    /// Tiles drawn with the current look since the map last moved.
+    private var painted: Set<[Double]> = []
+    private var needsAll = false
+    private var needsLast = false
+    private var isWaiting = false
+
+    /// Tiles thrown away on the way are drawn anew when the map comes back to them.
+    func mapWillMove() { lock.withLock { painted = [] } }
+
+    private func settle() {
+        guard lock.withLock({ defer { isWaiting = true }; return !isWaiting }) else { return }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { [weak self] in
+            guard let self else { return }
+            enum Step { case wait, all, last(MKMapRect), done }
+            let step = lock.withLock { () -> Step in
+                self.isWaiting = false
+                guard self.drawing == 0, self.lastDrawn.duration(to: .now) > .milliseconds(400) else { return .wait }
+                if self.needsAll { self.needsAll = false; self.painted = []; return .all }
+                if self.needsLast { self.needsLast = false; return .last(self.lastRect) }
+                return .done
+            }
+            switch step {
+            case .wait: settle()
+            case .all: setNeedsDisplay(); settle()
+            case .last(let rect): setNeedsDisplay(rect.insetBy(dx: rect.width / 4, dy: rect.height / 4))
+            case .done: break
             }
         }
     }
@@ -90,7 +123,21 @@ final class WaterRenderer: MKOverlayRenderer {
     }
 
     override func draw(_ mapRect: MKMapRect, zoomScale: MKZoomScale, in context: CGContext) {
-        guard let image = image(mapRect, width: min(512, max(64, Int((mapRect.width * zoomScale * contentScaleFactor).rounded())))) else { return }
+        let look = lock.withLock {
+            drawing += 1
+            if painted.insert([mapRect.minX, mapRect.minY, mapRect.width]).inserted { needsLast = true }
+            return current
+        }
+        defer {
+            let isNew = lock.withLock {
+                drawing -= 1
+                lastDrawn = .now
+                lastRect = mapRect
+                return needsLast
+            }
+            if isNew { settle() }
+        }
+        guard let image = image(mapRect, look: look, width: min(512, max(64, Int((mapRect.width * zoomScale * contentScaleFactor).rounded())))) else { return }
         let rect = rect(for: mapRect)
         context.saveGState()
         context.interpolationQuality = .medium
@@ -100,8 +147,7 @@ final class WaterRenderer: MKOverlayRenderer {
         context.restoreGState()
     }
 
-    private func image(_ mapRect: MKMapRect, width: Int) -> CGImage? {
-        let look = look
+    private func image(_ mapRect: MKMapRect, look: Look, width: Int) -> CGImage? {
         let height = max(1, Int(Double(width) * mapRect.height / mapRect.width))
         let west = mapRect.minX / MKMapSize.world.width * 360 - 180
         let degrees = mapRect.width / MKMapSize.world.width * 360 / Double(width)
@@ -376,6 +422,8 @@ struct WaterMapCanvas: UIViewRepresentable {
             view.displayPriority = .required
             return view
         }
+
+        func mapView(_ mapView: MKMapView, regionWillChangeAnimated animated: Bool) { renderer?.mapWillMove() }
 
         func mapView(_ mapView: MKMapView, regionDidChangeAnimated animated: Bool) { onRegion(mapView.region) }
     }

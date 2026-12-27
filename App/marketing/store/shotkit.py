@@ -28,6 +28,7 @@ SCREEN_W = 1068
 BEZEL = 34
 PHONE_W = SCREEN_W + 2 * BEZEL          # 1136, 86% of the canvas
 TOP_Y = 668                              # phone top on normal slides
+RADIUS = 116                             # screen corners; an iPad's are smaller
 FLIP_BOTTOM = 2088                       # phone bottom on flipped slides
 
 
@@ -107,15 +108,15 @@ class Slide:
         ph = screen_h + 2 * BEZEL
         layer = Image.new("RGBA", (PHONE_W, ph), (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
-        d.rounded_rectangle((0, 0, PHONE_W - 1, ph - 1), radius=150, fill=(120, 122, 128, 255))   # titanium rim
-        d.rounded_rectangle((6, 6, PHONE_W - 7, ph - 7), radius=144, fill=(18, 19, 22, 255))      # black bezel
+        d.rounded_rectangle((0, 0, PHONE_W - 1, ph - 1), radius=RADIUS + BEZEL, fill=(120, 122, 128, 255))   # titanium rim
+        d.rounded_rectangle((6, 6, PHONE_W - 7, ph - 7), radius=RADIUS + BEZEL - 6, fill=(18, 19, 22, 255))      # black bezel
         mask = Image.new("L", (SCREEN_W, screen_h), 0)
-        ImageDraw.Draw(mask).rounded_rectangle((0, 0, SCREEN_W - 1, screen_h - 1), radius=116, fill=255)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, SCREEN_W - 1, screen_h - 1), radius=RADIUS, fill=255)
         layer.paste(sh, (BEZEL, BEZEL), mask)
         y = top if not flipped else FLIP_BOTTOM - ph
         x = (W - PHONE_W) // 2
         shadow = Image.new("RGBA", (PHONE_W + 240, ph + 240), (0, 0, 0, 0))
-        ImageDraw.Draw(shadow).rounded_rectangle((120, 144, PHONE_W + 120, ph + 144), radius=150, fill=(10, 14, 26, 70))
+        ImageDraw.Draw(shadow).rounded_rectangle((120, 144, PHONE_W + 120, ph + 144), radius=RADIUS + BEZEL, fill=(10, 14, 26, 70))
         shadow = shadow.filter(ImageFilter.GaussianBlur(55))
         self.img.paste(shadow, (x - 120, y - 120), shadow)
         self.img.paste(layer, (x, y), layer)
