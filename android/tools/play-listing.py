@@ -11,7 +11,7 @@ Texts: store/listing/<Play language>.json (title, short, full, notes). Screensho
 App/marketing/store/compose_160.py into out-play-160 (phone) and out-playtab-160 (7 and 10 inch tablet).
 A new edit drops any open one of the account: one run at a time. Key: see play-publish.
 """
-import argparse, glob, json, os, sys
+import argparse, glob, json, os, sys, time
 
 PACKAGE = "com.dautovri.bitecurve"
 ANDROID = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -62,7 +62,7 @@ def main():
         print("dry run: nothing was sent")
         return 0
 
-    import google.auth.transport.requests
+    import google.auth.exceptions, google.auth.transport.requests, requests
     from google.oauth2 import service_account
     key = os.environ.get("PLAY_SERVICE_ACCOUNT_JSON", os.path.expanduser("~/.config/google-play/play-publisher.json"))
     credentials = service_account.Credentials.from_service_account_file(key, scopes=["https://www.googleapis.com/auth/androidpublisher"])
@@ -72,31 +72,44 @@ def main():
 
     def call(method, url, **kw):
         r = s.request(method, url, timeout=300, **kw)
+        if r.status_code == 429 or r.status_code >= 500: raise requests.ConnectionError(f"{method} {url} -> {r.status_code}: {r.text[:300]}")
         if not r.ok: raise SystemExit(f"{method} {url} -> {r.status_code}: {r.text[:600]}")
         return r.json() if r.text else {}
+
+    def again(step):
+        """All languages take most of an hour, so one bad answer must not lose them."""
+        for wait in (5, 20, 60, None):
+            try: return step()
+            except (requests.RequestException, google.auth.exceptions.TransportError) as e:
+                if wait is None: raise SystemExit(f"gave up: {e}")
+                print("again in", wait, "s:", str(e)[:200], flush=True); time.sleep(wait)
+
+    def send(place, files):
+        # From the start on every try: an upload whose answer got lost would be there twice.
+        call("DELETE", api + place)
+        for f in files:
+            with open(f, "rb") as data:
+                call("POST", f"{upload}{place}?uploadType=media", data=data.read(), headers={"Content-Type": "image/png"})
 
     edit = call("POST", api)["id"]
     try:
         for lang, (text, images) in listing.items():
             here = f"/{edit}/listings/{lang}"
-            call("PUT", api + here, json={"language": lang, "title": text["title"], "shortDescription": text["short"], "fullDescription": text["full"]})
+            again(lambda: call("PUT", api + here, json={"language": lang, "title": text["title"], "shortDescription": text["short"], "fullDescription": text["full"]}))
             if not a.texts:
                 for kind, files in {**images, "featureGraphic": [f"{ANDROID}/store/feature-graphic-1024x500.png"]}.items():
-                    call("DELETE", f"{api}{here}/{kind}")
-                    for f in files:
-                        with open(f, "rb") as data:
-                            call("POST", f"{upload}{here}/{kind}?uploadType=media", data=data.read(), headers={"Content-Type": "image/png"})
+                    again(lambda: send(f"{here}/{kind}", files))
             print("sent", lang, flush=True)
         for track in filter(None, a.tracks.split(",")):
             # Keeps the release as it is and only sets its notes.
-            now = call("GET", f"{api}/{edit}/tracks/{track}")
+            now = again(lambda: call("GET", f"{api}/{edit}/tracks/{track}"))
             release = next((r for r in now.get("releases", []) if a.version_code in r.get("versionCodes", [])), None)
             if not release: raise SystemExit(f"{track} has no build {a.version_code}: upload it first with play-upload.py")
             notes = {n["language"]: n["text"] for n in release.get("releaseNotes", [])} | {k: t["notes"] for k, (t, _) in listing.items()}
             release["releaseNotes"] = [{"language": k, "text": t} for k, t in notes.items()]
-            call("PUT", f"{api}/{edit}/tracks/{track}", json=now)
+            again(lambda: call("PUT", f"{api}/{edit}/tracks/{track}", json=now))
         if a.check:
-            call("POST", f"{api}/{edit}:validate")
+            again(lambda: call("POST", f"{api}/{edit}:validate"))
             print("valid; discarded, nothing went live")
         else:
             call("POST", f"{api}/{edit}:commit", params={"changesInReviewBehavior": "ERROR_IF_IN_REVIEW"})
