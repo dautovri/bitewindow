@@ -84,9 +84,10 @@ object Terms {
             val dm = (t - e) / 60
             return exp(-(dm / 60).pow(2))
         }
-        // Polar day or polar night: no sunrise and no sunset. Neutral, not the
-        // bright-noon penalty for all 24 hours.
-        val twilight = if (sunrise == null && sunset == null) 0.0 else 2 * max(bump(sunrise), bump(sunset)) - 1
+        // Polar day or polar night: no sunrise or sunset within 18 hours (the nearest one of a
+        // longer forecast may be days away). Neutral, not the bright-noon penalty for all 24 hours.
+        fun isNear(e: Double?) = e != null && abs(t - e) <= 18 * 3600
+        val twilight = if (isNear(sunrise) || isNear(sunset)) 2 * max(bump(sunrise), bump(sunset)) - 1 else 0.0
         val cloud = cloudCover?.let { 2 * (1 - (1 - max(0.0, min(1.0, it))).pow(2)) - 1 } ?: 0.0
         return 0.7 * twilight + 0.3 * cloud
     }

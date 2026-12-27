@@ -69,8 +69,10 @@ export function light(t: number, sunrise: number | null, sunset: number | null, 
     const dm = (t - e) / 60;
     return Math.exp(-Math.pow(dm / 60, 2));
   };
-  // Polar day or night: neutral, not the bright-noon penalty for all 24 hours.
-  const twilight = sunrise === null && sunset === null ? 0 : 2 * Math.max(bump(sunrise), bump(sunset)) - 1;
+  // Polar day or night: no sunrise or sunset within 18 hours. Neutral, not the bright-noon
+  // penalty for all 24 hours.
+  const isNear = (e: number | null) => e !== null && Math.abs(t - e) <= 18 * 3600;
+  const twilight = isNear(sunrise) || isNear(sunset) ? 2 * Math.max(bump(sunrise), bump(sunset)) - 1 : 0;
   const cloud = cloudCover === null ? 0 : 2 * (1 - Math.pow(1 - Math.max(0, Math.min(1, cloudCover)), 2)) - 1;
   return 0.7 * twilight + 0.3 * cloud;
 }

@@ -102,6 +102,10 @@ export function startOfLocalDay(tz: string, t: number): number {
   const midnightUtc = Date.UTC(y, m - 1, d) / 1000;
   let guess = midnightUtc - zoneOffset(tz, midnightUtc);
   guess = midnightUtc - zoneOffset(tz, guess);
+  // Where the clocks skip midnight (Chile, Egypt) that lands on the evening before: the day
+  // starts at the first instant that carries its date.
+  const date = localDate(tz, t);
+  while (localDate(tz, guess) < date) guess += 3600;
   return guess;
 }
 

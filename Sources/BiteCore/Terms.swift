@@ -74,9 +74,10 @@ public enum Terms {
             let dm = t.timeIntervalSince(e) / 60
             return exp(-pow(dm / 60, 2))
         }
-        // Polar day or polar night: no sunrise and no sunset. Neutral, not the
-        // bright-noon penalty for all 24 hours.
-        let twilight = (sunrise == nil && sunset == nil) ? 0 : 2 * max(bump(sunrise), bump(sunset)) - 1
+        // Polar day or polar night: no sunrise or sunset within 18 hours (the nearest one of a
+        // longer forecast may be days away). Neutral, not the bright-noon penalty for all 24 hours.
+        func isNear(_ e: Date?) -> Bool { e.map { abs(t.timeIntervalSince($0)) <= 18 * 3600 } ?? false }
+        let twilight = isNear(sunrise) || isNear(sunset) ? 2 * max(bump(sunrise), bump(sunset)) - 1 : 0
         let cloud = cloudCover.map { 2 * (1 - pow(1 - max(0, min(1, $0)), 2)) - 1 } ?? 0
         return 0.7 * twilight + 0.3 * cloud
     }

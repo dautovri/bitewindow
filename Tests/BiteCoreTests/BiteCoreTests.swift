@@ -495,6 +495,20 @@ final class BiteCoreTests: XCTestCase {
         XCTAssertEqual(Terms.light(at: noon, sunrise: nil, sunset: nil, cloudCover: nil), 0, accuracy: 1e-9)
         // One event still counts.
         XCTAssertGreaterThan(Terms.light(at: noon, sunrise: noon, sunset: nil, cloudCover: nil), 0.5)
+        // A longer forecast's nearest sunrise, days away, is no sunrise today.
+        let far = noon.addingTimeInterval(4 * 86400)
+        XCTAssertEqual(Terms.light(at: noon, sunrise: far, sunset: far, cloudCover: nil), 0, accuracy: 1e-9)
+    }
+
+    func testPolarNightInALongForecastIsNotScoredAsBrightNoon() {
+        // Tromsø, ten days from early January 2027: the sun returns around the middle of the month.
+        let from = ISO8601DateFormatter().date(from: "2027-01-05T00:00:00Z")!
+        let spot = SpotContext(latitude: 69.65, longitude: 18.96, water: .coldFreshwater, species: .general)
+        let points = Forecaster.curve(context: spot, hours: [], from: from, to: from.addingTimeInterval(10 * 86400),
+                                      fillMissingWeather: true)
+        let firstDay = points.filter { $0.time < from.addingTimeInterval(86400) }
+        XCTAssertFalse(firstDay.isEmpty)
+        XCTAssertTrue(firstDay.allSatisfy { $0.contributions.light == 0 })
     }
 
     // MARK: Species now

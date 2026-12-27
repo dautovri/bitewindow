@@ -427,8 +427,9 @@ final class WaterMapModel {
         if let zoneFor, zoneFor.distance(from: center) < 150_000 { return }
         let found = await SpotSuggestion.lookup(latitude: center.coordinate.latitude, longitude: center.coordinate.longitude)
         guard !Task.isCancelled else { return }
-        // Out at sea or offline the zone by longitude is right to an hour or two.
-        let byLongitude = TimeZone(secondsFromGMT: Int((center.coordinate.longitude / 15).rounded()) * 3600) ?? timeZone
+        // Out at sea or offline: the zone from the table in the app, or by longitude.
+        let byLongitude = TzLookup.zone(latitude: center.coordinate.latitude, longitude: center.coordinate.longitude)
+            ?? TimeZone(secondsFromGMT: Int((center.coordinate.longitude / 15).rounded()) * 3600) ?? timeZone
         let zone: TimeZone
         if found.answered {
             zone = found.timeZoneID.flatMap(TimeZone.init(identifier:)) ?? byLongitude

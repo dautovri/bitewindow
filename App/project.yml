@@ -16,6 +16,9 @@ targets:
         excludes: ["receipts/**", "**/receipts.jsonl"]
       # Types the app and the widget extension both compile.
       - path: Shared
+      # The time-zone table Android ships: one copy for both.
+      - path: ../android/app/src/main/res/raw/tzlookup.txt
+        buildPhase: resources
     dependencies:
       - package: BiteCore
       - target: BiteWidgets
@@ -111,6 +114,8 @@ targets:
       - path: BiteWindowTests
       # The local store the purchase tests buy from.
       - path: BiteWindow.storekit
+        buildPhase: resources
+      - path: ../android/app/src/test/resources/tzlookup-vectors.txt
         buildPhase: resources
     dependencies:
       - target: BiteWindow

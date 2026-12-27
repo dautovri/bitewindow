@@ -476,6 +476,9 @@ class BiteCoreTest {
         assertEquals(0.0, Terms.light(noon, null, null, null), 1e-9)
         // One event still counts.
         assertTrue(Terms.light(noon, noon, null, null) > 0.5)
+        // A longer forecast's nearest sunrise, days away, is no sunrise today.
+        val far = noon + 4 * 86_400
+        assertEquals(0.0, Terms.light(noon, far, far, null), 1e-9)
     }
 
     // Species now

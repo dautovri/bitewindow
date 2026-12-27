@@ -335,3 +335,8 @@ test("quota: about two refreshes a day for every page stays under the web's 1,50
   const perDay = lakes * (perRefreshDay * 1 + 3) + coasts * perRefreshDay;
   assert.ok(perDay <= 1500, `${Math.round(perDay)} calls a day`);
 });
+
+test("a day whose midnight the clocks skip starts at its first instant", () => {
+  const noon = Date.UTC(2026, 8, 6, 15) / 1000;
+  assert.equal(new Date(startOfLocalDay("America/Santiago", noon) * 1000).toISOString(), "2026-09-06T04:00:00.000Z");
+});

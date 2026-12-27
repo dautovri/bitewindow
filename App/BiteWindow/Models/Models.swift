@@ -121,12 +121,13 @@ final class Spot {
     }
 
     /// Times at a spot are shown in the spot's zone, not the phone's: a window at a lake two
-    /// zones away is planned on that lake's clock. The phone's zone until the lookup answers.
+    /// zones away is planned on that lake's clock. The table in the app until the geocoder answers.
     var timeZone: TimeZone {
         if let zone = timeZoneID.flatMap(TimeZone.init(identifier:)) { return zone }
-        // Not looked up yet (offline, geocoder refused): a spot near the phone's own offset
-        // keeps the phone's zone and its daylight saving; one far away gets the offset its
-        // longitude implies, so a lake in Minnesota never shows Berlin clock times.
+        // No geocoder answer yet (offline, or out at sea): the zone from the table in the app.
+        if let zone = TzLookup.zone(latitude: latitude, longitude: longitude) { return zone }
+        // Only if the table cannot be read: a spot near the phone's own offset keeps the phone's
+        // zone and daylight saving, one far away gets the offset its longitude implies.
         let guess = Int((longitude / 15).rounded()) * 3600
         if abs(guess - TimeZone.current.secondsFromGMT()) <= 3600 { return .current }
         return TimeZone(secondsFromGMT: guess) ?? .current
