@@ -96,7 +96,7 @@ private struct WaterDetails: View {
         .countsForecastViewed(!water.isLoading && !water.hours.isEmpty)
         .sheet(isPresented: $showPaywall) { PaywallView() }
         .task(id: RankKey(water: water, time: model.time)) {
-            guard !water.isLoading else { return }
+            guard !water.days.isEmpty else { return }
             // Dragging the hour changes it many times a second; rank when it rests.
             try? await Task.sleep(for: .milliseconds(200))
             guard !Task.isCancelled else { return }
@@ -145,11 +145,14 @@ private struct WaterDetails: View {
             parts.append("≈\u{00A0}" + Measurement(value: temp, unit: UnitTemperature.celsius)
                 .formatted(.measurement(width: .abbreviated, usage: .weather, numberFormatStyle: .number.precision(.fractionLength(0)))))
         }
+        // A saved spot is scored for its own fish, the colour around it for any: say which.
+        if water.scoredFor != .general { parts.append(water.scoredFor.localizedName) }
         return parts.joined(separator: " · ")
     }
 
     private var sourceNote: LocalizedStringKey? {
         switch water.source {
+        case _ where water.isLoading: nil
         case .live, .sample: nil
         case .cached where water.hours.isEmpty: "No forecast yet: this score counts light, moon and tide only."
         case .cached: "No fresh forecast. This one is from \(water.fetchedAt?.formatted(date: .abbreviated, time: .shortened) ?? "–")."
@@ -213,7 +216,7 @@ private struct SpotActions: View {
                 } label: {
                     Label("Save as spot", systemImage: "plus").frame(maxWidth: .infinity)
                 }
-                .disabled(water.isLoading)
+                .disabled(water.isLoading && !water.isPlaced)
             }
         }
         .buttonStyle(.borderedProminent)

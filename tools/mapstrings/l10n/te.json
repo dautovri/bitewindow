@@ -52,5 +52,7 @@
   "map_sea_marmara": "మర్మరా సముద్రం",
   "map_sea_western_baltic": "పశ్చిమ బాల్టిక్",
   "ios_show_map": "మ్యాప్ చూపించు",
-  "ios_show_satellite": "ఉపగ్రహ దృశ్యం చూపించు"
+  "ios_show_satellite": "ఉపగ్రహ దృశ్యం చూపించు",
+  "map_some_missing": "కొన్ని ప్రాంతాలకు అంచనా లేదు",
+  "ios_search_offline": "వెతకడానికి ఇంటర్నెట్ కనెక్షన్ కావాలి"
 }

@@ -54,4 +54,5 @@
     <string name="map_sea_red">Rødehavet</string>
     <string name="map_sea_marmara">Marmarahavet</string>
     <string name="map_sea_western_baltic">Vestlige Østersjøen</string>
+    <string name="map_some_missing">Noen områder har ikke varsel</string>
 </resources>

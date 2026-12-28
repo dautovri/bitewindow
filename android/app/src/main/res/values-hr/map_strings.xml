@@ -54,4 +54,5 @@
     <string name="map_sea_red">Crveno more</string>
     <string name="map_sea_marmara">Mramorno more</string>
     <string name="map_sea_western_baltic">Zapadni Baltik</string>
+    <string name="map_some_missing">Neka područja nemaju prognozu</string>
 </resources>

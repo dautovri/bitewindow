@@ -54,4 +54,5 @@
     <string name="map_sea_red">Mar Rosso</string>
     <string name="map_sea_marmara">Mar di Marmara</string>
     <string name="map_sea_western_baltic">Baltico occidentale</string>
+    <string name="map_some_missing">Alcune zone non hanno previsioni</string>
 </resources>

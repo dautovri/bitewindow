@@ -54,4 +54,5 @@
     <string name="map_sea_red">Morze Czerwone</string>
     <string name="map_sea_marmara">Morze Marmara</string>
     <string name="map_sea_western_baltic">Zachodni Bałtyk</string>
+    <string name="map_some_missing">Niektóre obszary nie mają prognozy</string>
 </resources>

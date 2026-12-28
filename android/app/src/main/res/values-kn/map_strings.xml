@@ -54,4 +54,5 @@
     <string name="map_sea_red">ಕೆಂಪು ಸಮುದ್ರ</string>
     <string name="map_sea_marmara">ಮರ್ಮರ ಸಮುದ್ರ</string>
     <string name="map_sea_western_baltic">ಪಶ್ಚಿಮ ಬಾಲ್ಟಿಕ್</string>
+    <string name="map_some_missing">ಕೆಲವು ಪ್ರದೇಶಗಳಿಗೆ ಮುನ್ಸೂಚನೆ ಇಲ್ಲ</string>
 </resources>

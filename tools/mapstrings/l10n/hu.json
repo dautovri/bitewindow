@@ -52,5 +52,7 @@
   "map_sea_marmara": "Márvány-tenger",
   "map_sea_western_baltic": "Nyugati-Balti-tenger",
   "ios_show_map": "Térkép mutatása",
-  "ios_show_satellite": "Műhold mutatása"
+  "ios_show_satellite": "Műhold mutatása",
+  "map_some_missing": "Néhány területhez nincs előrejelzés",
+  "ios_search_offline": "A kereséshez kapcsolat kell"
 }

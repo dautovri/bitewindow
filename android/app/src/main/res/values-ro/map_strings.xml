@@ -54,4 +54,5 @@
     <string name="map_sea_red">Marea Roșie</string>
     <string name="map_sea_marmara">Marea Marmara</string>
     <string name="map_sea_western_baltic">Baltica de Vest</string>
+    <string name="map_some_missing">Unele zone nu au prognoză</string>
 </resources>

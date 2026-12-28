@@ -52,5 +52,7 @@
   "map_sea_marmara": "मार्मारा समुद्र",
   "map_sea_western_baltic": "पश्चिम बाल्टिक",
   "ios_show_map": "नकाशा दाखवा",
-  "ios_show_satellite": "उपग्रह दृश्य दाखवा"
+  "ios_show_satellite": "उपग्रह दृश्य दाखवा",
+  "map_some_missing": "काही भागांचा अंदाज उपलब्ध नाही",
+  "ios_search_offline": "शोधण्यासाठी इंटरनेट कनेक्शन हवे"
 }

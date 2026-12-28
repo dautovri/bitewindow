@@ -96,6 +96,14 @@ class BiteAlertsTest {
         assertTrue(java.io.File("src/main/res/raw/tzlookup.txt").readLines()[1].split(',').all { runCatching { ZoneId.of(it) }.isSuccess })
     }
 
+    /** Off the coast the clock is the coast's, daylight saving included; the open ocean has its own. */
+    @Test fun waterHasTheClockOfItsCoast() {
+        val lookup = com.dautovri.bitecurve.data.TzLookup.parse(java.io.File("src/main/res/raw/tzlookup.txt").readText())
+        assertEquals("Europe/Warsaw", lookup.waterZoneAt(55.1, 17.5))
+        assertEquals("America/New_York", lookup.waterZoneAt(28.5, -80.2))
+        assertEquals("Etc/GMT+1", lookup.waterZoneAt(-40.0, -20.0))
+    }
+
     @Test fun anAfterAlertOutlivesItsWindowUnlessTheSpotIsBusyOrGone() {
         val start = utc(2026, 6, 20, 5)
         val after = BiteAlerts.Alert("after.a.1", start + 2 * 3600 + 900, "a", "how", BiteAlerts.Window("a", start, start + 2 * 3600))

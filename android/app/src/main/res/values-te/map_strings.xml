@@ -54,4 +54,5 @@
     <string name="map_sea_red">ఎర్ర సముద్రం</string>
     <string name="map_sea_marmara">మర్మరా సముద్రం</string>
     <string name="map_sea_western_baltic">పశ్చిమ బాల్టిక్</string>
+    <string name="map_some_missing">కొన్ని ప్రాంతాలకు అంచనా లేదు</string>
 </resources>

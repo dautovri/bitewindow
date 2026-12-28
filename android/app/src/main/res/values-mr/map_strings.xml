@@ -54,4 +54,5 @@
     <string name="map_sea_red">तांबडा समुद्र</string>
     <string name="map_sea_marmara">मार्मारा समुद्र</string>
     <string name="map_sea_western_baltic">पश्चिम बाल्टिक</string>
+    <string name="map_some_missing">काही भागांचा अंदाज उपलब्ध नाही</string>
 </resources>

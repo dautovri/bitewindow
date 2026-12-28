@@ -30,6 +30,9 @@ export function dailyBudget(raw: string | undefined): number {
   return Number.isInteger(n) && n >= 0 ? n : DEFAULT_DAILY_BUDGET;
 }
 
+/** What the map may use of the day's budget; the rest is kept for saved spots and tapped waters. */
+export const mapShare = (budget: number): number => Math.floor(budget * 0.6);
+
 /** One counter per UTC day. */
 export function budgetKey(now: Date): string {
   return `wkbudget:${now.toISOString().slice(0, 10)}`;

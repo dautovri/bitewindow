@@ -12,7 +12,7 @@ import {
   type TideStationJSON,
 } from "./tide.ts";
 import { digest, isAngler, MAX_BODY, parseTrip, totals } from "./trip.ts";
-import { dailyBudget, secondsToReset, spend } from "./budget.ts";
+import { dailyBudget, mapShare, secondsToReset, spend } from "./budget.ts";
 
 interface KV {
   get(key: string): Promise<string | null>;
@@ -52,14 +52,26 @@ export interface Policy {
   acceptStale: boolean;
   /** Write the hourly forecast key and the saved copies (`wxlast:`, `waterlast:`). */
   keepCopies: boolean;
+  /**
+   * The colours of the water map (`for=map`, app 1.6.0): a new area costs up to twelve
+   * forecasts, so they stop at a share of the day's budget and the rest is left for saved spots
+   * and tapped waters. A forecast up to three hours old is good enough, and at sea only the
+   * satellite counts, never the air model.
+   */
+  isMap?: boolean;
 }
 
-const appPolicy = (req: Request, env: Env): Policy => ({
-  allow: () => allowUpstream(req, env),
-  spend: (cost, now) => spendWeatherKit(env, cost, now),
-  acceptStale: acceptsStale(req),
-  keepCopies: true,
-});
+export const appPolicy = (req: Request, env: Env): Policy => {
+  const isMap = new URL(req.url).searchParams.get("for") === "map";
+  const budget = dailyBudget(env.DAILY_WEATHERKIT_BUDGET);
+  return {
+    allow: () => allowUpstream(req, env),
+    spend: (cost, now) => spend(env.WX_CACHE, isMap ? mapShare(budget) : budget, cost, now),
+    acceptStale: acceptsStale(req),
+    keepCopies: true,
+    isMap,
+  };
+};
 
 export const webPolicy: Policy = {
   allow: async () => true,
@@ -91,6 +103,9 @@ const tooMany = () => json({ error: "rate limited" }, 429, { "retry-after": "60"
 
 const DAY = 86_400;
 
+/** How old a forecast may be to colour the map. */
+const MAP_REUSE_MS = 3 * 3600 * 1000;
+
 /** The apps give up after 10 seconds: a slow upstream must fail in time to answer them. */
 const UPSTREAM_MS = 4500;
 const upstreamFetch = (url: string, headers: Record<string, string>) =>
@@ -113,13 +128,6 @@ async function savedCopy(env: Env, key: string, policy: Policy): Promise<string 
   return policy.acceptStale ? await env.WX_CACHE.get(key) : null;
 }
 const staleAnswer = (body: string) => json(body, 200, { "x-cache": "stale", "cache-control": "no-store" });
-
-/**
- * Reserves WeatherKit calls from the account-wide daily budget (budget.ts). Each forecast is
- * one call, a modelled water temperature three.
- */
-const spendWeatherKit = (env: Env, cost: number, now: Date) =>
-  spend(env.WX_CACHE, dailyBudget(env.DAILY_WEATHERKIT_BUDGET), cost, now);
 
 /** Today's WeatherKit budget is spent and nothing is saved for this cell. Never cached. */
 const budgetSpent = (now: Date) => {
@@ -156,6 +164,12 @@ export async function weather(gh: string, env: Env, policy: Policy): Promise<Res
   const key = cacheKey(gh, now);
   const cached = await env.WX_CACHE.get(key);
   if (cached) return json(cached, 200, { "x-cache": "hit", "cache-control": "public, max-age=900" });
+  if (policy.isMap) {
+    const last = await env.WX_CACHE.get(lastWxKey(gh));
+    if (last && now.getTime() - Date.parse((JSON.parse(last) as SlimForecast).fetchedAt) < MAP_REUSE_MS) {
+      return json(last, 200, { "x-cache": "hit", "cache-control": "public, max-age=900" });
+    }
+  }
   if (!(await policy.allow())) return tooMany();
   if (!(await policy.spend(1, now))) {
     // The saved copy carries its own `fetchedAt`, so the app can say how old it is.
@@ -336,7 +350,10 @@ async function satellite(gh: string): Promise<Sst | null | "failed"> {
 export async function water(gh: string, kind: WaterKind, env: Env, policy: Policy): Promise<Response> {
   const key = `water:${kind}:${gh}`;
   const headers = { "cache-control": "public, max-age=3600" };
-  const cached = await env.WX_CACHE.get(key);
+  // "The satellite sees nothing here" is known to the map only: a spot still gets the air model.
+  const noSatelliteKey = `waternosst:${gh}`;
+  const seaMap = policy.isMap === true && kind === "salt";
+  const cached = (await env.WX_CACHE.get(key)) ?? (seaMap ? await env.WX_CACHE.get(noSatelliteKey) : null);
   if (cached) return json(cached, 200, { ...headers, "x-cache": "hit" });
   if (!(await policy.allow())) return tooMany();
 
@@ -350,6 +367,7 @@ export async function water(gh: string, kind: WaterKind, env: Env, policy: Polic
     if (sst === "failed") {
       const last = await savedCopy(env, lastKey, policy);
       if (last && (JSON.parse(last) as WaterAnswer).source === "sst") return staleAnswer(last);
+      if (seaMap) return json({ error: "upstream" }, 502);
       // Kept apart from the real answers, so it never hides a saved satellite reading.
       const kept = await env.WX_CACHE.get(standInKey);
       if (kept) return json(kept, 200, { ...headers, "x-cache": "hit" });
@@ -357,6 +375,11 @@ export async function water(gh: string, kind: WaterKind, env: Env, policy: Polic
     } else if (sst) {
       Object.assign(answer, { tempC: sst.tempC, source: "sst", asOf: sst.asOf });
     }
+  }
+  if (answer.tempC === null && seaMap) {
+    const body = JSON.stringify(answer);
+    await keep(env, noSatelliteKey, body, DAY);
+    return json(body, 200, { ...headers, "x-cache": "miss" });
   }
   if (answer.tempC === null) {
     // The air model costs three WeatherKit calls.

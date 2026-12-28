@@ -52,5 +52,7 @@
   "map_sea_marmara": "Biển Marmara",
   "map_sea_western_baltic": "Tây Baltic",
   "ios_show_map": "Hiện bản đồ",
-  "ios_show_satellite": "Hiện ảnh vệ tinh"
+  "ios_show_satellite": "Hiện ảnh vệ tinh",
+  "map_some_missing": "Một số khu vực không có dự báo",
+  "ios_search_offline": "Tìm kiếm cần có kết nối"
 }

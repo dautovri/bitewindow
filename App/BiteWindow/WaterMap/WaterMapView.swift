@@ -57,7 +57,13 @@ struct WaterMapView: View {
                         }
                         .padding(.bottom, 10)
                         if let failedSearch {
-                            ContentUnavailableView.search(text: failedSearch)
+                            Group {
+                                if search.isOffline {
+                                    ContentUnavailableView("Search needs a connection", systemImage: "wifi.slash")
+                                } else {
+                                    ContentUnavailableView.search(text: failedSearch)
+                                }
+                            }
                                 .fixedSize(horizontal: false, vertical: true)
                                 .background(.regularMaterial, in: .rect(cornerRadius: Theme.cardRadius))
                                 .frame(maxWidth: 460)
@@ -101,7 +107,7 @@ struct WaterMapView: View {
         .task(id: "\(lastPrefetch)\(spots.map { "\($0.isGone ? "" : $0.scoreKey)" })") {
             await model.readSpots(spots.filter { !$0.isGone }.map(\.context))
         }
-        .onChange(of: SpotKey(look: model.look, time: model.time, reads: model.spotReads, catches: trips.map(\.catchCount), spots: spots.filter { !$0.isGone }.map { "\($0.scoreKey)\($0.name)\($0.latitude)\($0.longitude)" }), initial: true) { spotMarks = scoredSpots() }
+        .onChange(of: SpotKey(look: model.look, time: model.shownTime, reads: model.spotReads, catches: trips.map(\.catchCount), spots: spots.filter { !$0.isGone }.map { "\($0.scoreKey)\($0.name)\($0.latitude)\($0.longitude)" }), initial: true) { spotMarks = scoredSpots() }
         .onChange(of: scenePhase) { model.activityChanged(isActive: scenePhase == .active) }
         .onChange(of: location.centerRequests) {
             if let here = location.position { model.move(to: here, span: 0.8) }
@@ -165,7 +171,7 @@ struct WaterMapView: View {
     }
 
     private func open(_ spot: Spot) {
-        model.pick(latitude: spot.latitude, longitude: spot.longitude, isSalt: spot.isSalt, name: spot.name, spot: spot.context)
+        model.pick(latitude: spot.latitude, longitude: spot.longitude, isSalt: spot.isSalt, name: spot.name, spot: spot.context, zone: spot.timeZone)
     }
 
     /// On iPhone the details are a sheet, and a second sheet cannot open over it.
@@ -285,11 +291,13 @@ private struct WaterPills: View {
     /// Beside each other on a short screen.
     let isRow: Bool
     let showFish: () -> Void
+    @Environment(\.dynamicTypeSize) private var typeSize
     /// Worked out when the shown hour or the area changes, not on every redraw.
     @State private var best: (latitude: Double, longitude: Double, isSalt: Bool, index: Double)?
 
     var body: some View {
-        if isRow {
+        // The largest texts would push the bar with the hours off the screen.
+        if isRow || typeSize.isAccessibilitySize {
             ScrollView(.horizontal) { HStack(spacing: 8) { pills } }.scrollIndicators(.hidden).scrollClipDisabled()
         } else {
             VStack(alignment: .leading, spacing: 8) { pills }
@@ -375,6 +383,7 @@ private struct WaterPills: View {
         if model.isTooWide { return "Zoom in to see the forecast" }
         if model.isLoading { return "Loading weather…" }
         if model.isWithoutWeather { return "No forecast: light, moon and tide only" }
+        if model.isPartial { return "Some areas have no forecast" }
         if let since = model.offlineSince { return "Saved forecast from \(since.formatted(date: .abbreviated, time: .shortened))" }
         return nil
     }
@@ -501,6 +510,8 @@ private struct HourBar: View {
         .padding(.horizontal, 14)
         .padding(.vertical, isFolded ? 6 : 12)
         .waterGlass(.rect(cornerRadius: 24))
+        // It floats over the map and must leave room for it.
+        .dynamicTypeSize(...DynamicTypeSize.accessibility1)
     }
 
     private func name(_ day: Date) -> String {
@@ -513,6 +524,7 @@ private struct HourBar: View {
 
 private struct MapNotes: View {
     var body: some View {
+        ScrollView {
         VStack(alignment: .leading, spacing: 10) {
             Text("The colour is the bite index at the chosen hour: light, water temperature, wind, pressure trend, moon and tide. Drag the curve to change the hour.")
             Text("Grey water: the chosen fish does not live there.")
@@ -523,6 +535,8 @@ private struct MapNotes: View {
         }
         .font(.subheadline)
         .padding(18)
+        }
+        .scrollBounceBehavior(.basedOnSize)
         .frame(width: 330)
         .presentationCompactAdaptation(.popover)
     }

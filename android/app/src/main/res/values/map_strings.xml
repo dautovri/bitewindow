@@ -54,4 +54,5 @@
     <string name="map_sea_red">Red Sea</string>
     <string name="map_sea_marmara">Sea of Marmara</string>
     <string name="map_sea_western_baltic">Western Baltic</string>
+    <string name="map_some_missing">Some areas have no forecast</string>
 </resources>

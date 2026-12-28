@@ -54,4 +54,5 @@
     <string name="map_sea_red">Красное море</string>
     <string name="map_sea_marmara">Мраморное море</string>
     <string name="map_sea_western_baltic">Западная Балтика</string>
+    <string name="map_some_missing">Для некоторых районов нет прогноза</string>
 </resources>

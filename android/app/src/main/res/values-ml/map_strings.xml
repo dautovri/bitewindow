@@ -54,4 +54,5 @@
     <string name="map_sea_red">ചെങ്കടൽ</string>
     <string name="map_sea_marmara">മർമര കടൽ</string>
     <string name="map_sea_western_baltic">പടിഞ്ഞാറൻ ബാൾട്ടിക്</string>
+    <string name="map_some_missing">ചില പ്രദേശങ്ങൾക്ക് പ്രവചനമില്ല</string>
 </resources>

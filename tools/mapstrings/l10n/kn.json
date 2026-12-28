@@ -52,5 +52,7 @@
   "map_sea_marmara": "ಮರ್ಮರ ಸಮುದ್ರ",
   "map_sea_western_baltic": "ಪಶ್ಚಿಮ ಬಾಲ್ಟಿಕ್",
   "ios_show_map": "ನಕ್ಷೆ ತೋರಿಸಿ",
-  "ios_show_satellite": "ಸ್ಯಾಟಲೈಟ್ ತೋರಿಸಿ"
+  "ios_show_satellite": "ಸ್ಯಾಟಲೈಟ್ ತೋರಿಸಿ",
+  "map_some_missing": "ಕೆಲವು ಪ್ರದೇಶಗಳಿಗೆ ಮುನ್ಸೂಚನೆ ಇಲ್ಲ",
+  "ios_search_offline": "ಹುಡುಕಲು ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕ ಬೇಕು"
 }

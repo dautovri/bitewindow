@@ -54,4 +54,5 @@
     <string name="map_sea_red">Biển Đỏ</string>
     <string name="map_sea_marmara">Biển Marmara</string>
     <string name="map_sea_western_baltic">Tây Baltic</string>
+    <string name="map_some_missing">Một số khu vực không có dự báo</string>
 </resources>

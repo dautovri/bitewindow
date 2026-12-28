@@ -54,4 +54,5 @@
     <string name="map_sea_red">Rdeče morje</string>
     <string name="map_sea_marmara">Marmarsko morje</string>
     <string name="map_sea_western_baltic">Zahodni Baltik</string>
+    <string name="map_some_missing">Nekatera območja nimajo napovedi</string>
 </resources>

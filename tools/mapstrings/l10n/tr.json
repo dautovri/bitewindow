@@ -52,5 +52,7 @@
   "map_sea_marmara": "Marmara Denizi",
   "map_sea_western_baltic": "Batı Baltık",
   "ios_show_map": "Haritayı göster",
-  "ios_show_satellite": "Uydu görüntüsünü göster"
+  "ios_show_satellite": "Uydu görüntüsünü göster",
+  "map_some_missing": "Bazı bölgelerin tahmini yok",
+  "ios_search_offline": "Arama için bağlantı gerekiyor"
 }

@@ -52,5 +52,7 @@
   "map_sea_marmara": "Marmarasjön",
   "map_sea_western_baltic": "Västra Östersjön",
   "ios_show_map": "Visa kartan",
-  "ios_show_satellite": "Visa satellit"
+  "ios_show_satellite": "Visa satellit",
+  "map_some_missing": "Vissa områden saknar prognos",
+  "ios_search_offline": "Sökningen kräver anslutning"
 }

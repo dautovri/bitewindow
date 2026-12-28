@@ -52,5 +52,7 @@
   "map_sea_marmara": "മർമര കടൽ",
   "map_sea_western_baltic": "പടിഞ്ഞാറൻ ബാൾട്ടിക്",
   "ios_show_map": "മാപ്പ് കാണിക്കൂ",
-  "ios_show_satellite": "സാറ്റലൈറ്റ് കാണിക്കൂ"
+  "ios_show_satellite": "സാറ്റലൈറ്റ് കാണിക്കൂ",
+  "map_some_missing": "ചില പ്രദേശങ്ങൾക്ക് പ്രവചനമില്ല",
+  "ios_search_offline": "തിരയാൻ ഇന്റർനെറ്റ് കണക്ഷൻ വേണം"
 }

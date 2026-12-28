@@ -52,5 +52,7 @@
   "map_sea_marmara": "મારમરાનો સમુદ્ર",
   "map_sea_western_baltic": "પશ્ચિમ બાલ્ટિક",
   "ios_show_map": "નકશો બતાવો",
-  "ios_show_satellite": "સેટેલાઇટ બતાવો"
+  "ios_show_satellite": "સેટેલાઇટ બતાવો",
+  "map_some_missing": "કેટલાક વિસ્તારોની આગાહી નથી",
+  "ios_search_offline": "શોધવા માટે ઇન્ટરનેટ કનેક્શન જોઈએ"
 }

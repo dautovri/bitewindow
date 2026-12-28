@@ -47,4 +47,20 @@ struct TzLookup: Sendable {
     static func zone(latitude: Double, longitude: Double) -> TimeZone? {
         bundled?.identifier(latitude: latitude, longitude: longitude).flatMap(TimeZone.init(identifier:))
     }
+
+    /// The zone people fish by at a point on the water. The table knows only GMT offsets at sea,
+    /// without daylight saving, so within about 100 km of a coast it is the coast's zone.
+    static func waterZone(latitude: Double, longitude: Double) -> TimeZone? {
+        guard let table = bundled, let own = table.identifier(latitude: latitude, longitude: longitude) else { return nil }
+        guard own.hasPrefix("Etc/") else { return TimeZone(identifier: own) }
+        let wide = max(0.2, cos(latitude * .pi / 180))
+        for distance in [0.15, 0.35, 0.6, 1] {
+            for direction in 0..<8 {
+                let angle = Double(direction) * .pi / 4
+                if let near = table.identifier(latitude: latitude + distance * sin(angle), longitude: (longitude + distance * cos(angle) / wide).wrappedLongitude),
+                   !near.hasPrefix("Etc/") { return TimeZone(identifier: near) }
+            }
+        }
+        return TimeZone(identifier: own)
+    }
 }

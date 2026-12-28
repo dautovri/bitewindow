@@ -105,6 +105,8 @@ final class PlaceSearchCompleter: NSObject, @MainActor MKLocalSearchCompleterDel
     }
 
     private(set) var results: [MKLocalSearchCompletion] = []
+    /// The last search failed for want of a connection, not of such a place.
+    private(set) var isOffline = false
     private let completer = MKLocalSearchCompleter()
 
     override init() {
@@ -127,7 +129,7 @@ final class PlaceSearchCompleter: NSObject, @MainActor MKLocalSearchCompleterDel
     func resolve(_ completion: MKLocalSearchCompletion) async -> MKCoordinateRegion? {
         let request = MKLocalSearch.Request(completion: completion)
         let search = MKLocalSearch(request: request)
-        guard let response = try? await search.start() else { return nil }
+        guard let response = await answer(search) else { return nil }
         // The chosen name goes in the field without asking for suggestions again.
         completer.cancel()
         isShowingChoice = true
@@ -151,7 +153,7 @@ final class PlaceSearchCompleter: NSObject, @MainActor MKLocalSearchCompleterDel
         guard !text.isEmpty else { return nil }
         let request = MKLocalSearch.Request()
         request.naturalLanguageQuery = text
-        guard let response = try? await MKLocalSearch(request: request).start() else { return nil }
+        guard let response = await answer(MKLocalSearch(request: request)) else { return nil }
         completer.cancel()
         results = []
         if let item = response.mapItems.first {
@@ -161,6 +163,22 @@ final class PlaceSearchCompleter: NSObject, @MainActor MKLocalSearchCompleterDel
             return MKCoordinateRegion(center: item.placemark.coordinate, span: span)
         }
         return nil
+    }
+
+    private func answer(_ search: MKLocalSearch) async -> MKLocalSearch.Response? {
+        isOffline = false
+        do {
+            return try await search.start()
+        } catch {
+            isOffline = Self.isConnectionError(error)
+            return nil
+        }
+    }
+
+    /// "No such place" and "too many requests" are answers; the rest is no connection.
+    nonisolated static func isConnectionError(_ error: any Error) -> Bool {
+        guard let code = (error as? MKError)?.code else { return true }
+        return code != .placemarkNotFound && code != .loadingThrottled
     }
 
     func completerDidUpdateResults(_ completer: MKLocalSearchCompleter) {

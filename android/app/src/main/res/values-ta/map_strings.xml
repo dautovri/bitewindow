@@ -54,4 +54,5 @@
     <string name="map_sea_red">செங்கடல்</string>
     <string name="map_sea_marmara">மர்மரா கடல்</string>
     <string name="map_sea_western_baltic">மேற்கு பால்டிக்</string>
+    <string name="map_some_missing">சில பகுதிகளுக்கு முன்னறிவிப்பு இல்லை</string>
 </resources>

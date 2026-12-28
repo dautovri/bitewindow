@@ -295,3 +295,38 @@ test("worker /water: NOAA down, the last satellite value goes before the air mod
     assert.equal(store.get("waterlast:salt:u33dc"), sst);
   });
 });
+
+test("worker for=map: stops at its share, reuses a forecast for three hours, no air model at sea", async () => {
+  const { kv, store } = memoryKV();
+  const env = await envWith(kv, "5"); // the map may use 3
+  const { calls, fn } = fakeFetch();
+  const realFetch = globalThis.fetch;
+  const ask = (q: string) => worker.fetch(new Request(`https://x/${q}`), env);
+  globalThis.fetch = fn;
+  try {
+    for (const gh of ["u33dc", "u33dd", "u33de"]) assert.equal((await ask(`wx?gh=${gh}&for=map`)).status, 200);
+    assert.equal((await ask("wx?gh=u33df&for=map")).status, 503);
+    assert.equal((await ask("wx?gh=u33df")).status, 200, "a spot still gets its forecast");
+    assert.equal(calls.weatherkit, 4);
+
+    // The hour is over: the map takes the saved copy, a spot asks again.
+    for (const k of [...store.keys()]) if (k.startsWith("wx:")) store.delete(k);
+    const again = await ask("wx?gh=u33dc&for=map");
+    assert.equal(again.headers.get("x-cache"), "hit");
+    assert.equal(calls.weatherkit, 4);
+    const old = JSON.parse(store.get("wxlast:u33dc")!);
+    store.set("wxlast:u33dc", JSON.stringify({ ...old, fetchedAt: new Date(Date.now() - 4 * 3_600_000).toISOString() }));
+    assert.equal((await ask("wx?gh=u33dc&for=map")).status, 503, "four hours is too old");
+    assert.equal((await ask("wx?gh=u33dc")).status, 200);
+    assert.equal(calls.weatherkit, 5);
+
+    // The satellite is down here: the map gets no answer rather than three weather calls.
+    store.clear();
+    assert.equal((await ask("water?gh=u33dc&kind=salt&for=map")).status, 502);
+    assert.equal(calls.weatherkit, 5);
+    assert.equal((await (await ask("water?gh=u33dc&kind=salt")).json()).source, "air");
+    assert.equal(calls.weatherkit, 8);
+  } finally {
+    globalThis.fetch = realFetch;
+  }
+});

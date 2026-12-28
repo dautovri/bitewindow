@@ -54,4 +54,5 @@
     <string name="map_sea_red">紅海</string>
     <string name="map_sea_marmara">馬摩拉海</string>
     <string name="map_sea_western_baltic">波羅的海西部</string>
+    <string name="map_some_missing">部分區域沒有預報</string>
 </resources>

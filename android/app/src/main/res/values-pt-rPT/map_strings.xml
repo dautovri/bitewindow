@@ -54,4 +54,5 @@
     <string name="map_sea_red">Mar Vermelho</string>
     <string name="map_sea_marmara">Mar de Mármara</string>
     <string name="map_sea_western_baltic">Báltico Ocidental</string>
+    <string name="map_some_missing">Algumas zonas não têm previsão</string>
 </resources>

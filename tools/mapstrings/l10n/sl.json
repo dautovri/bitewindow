@@ -52,5 +52,7 @@
   "map_sea_marmara": "Marmarsko morje",
   "map_sea_western_baltic": "Zahodni Baltik",
   "ios_show_map": "Pokaži zemljevid",
-  "ios_show_satellite": "Pokaži satelitski posnetek"
+  "ios_show_satellite": "Pokaži satelitski posnetek",
+  "map_some_missing": "Nekatera območja nimajo napovedi",
+  "ios_search_offline": "Iskanje potrebuje povezavo"
 }

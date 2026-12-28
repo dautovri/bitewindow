@@ -54,4 +54,5 @@
     <string name="map_sea_red">লোহিত সাগর</string>
     <string name="map_sea_marmara">মারমারা সাগর</string>
     <string name="map_sea_western_baltic">পশ্চিম বাল্টিক</string>
+    <string name="map_some_missing">কিছু এলাকার পূর্বাভাস নেই</string>
 </resources>

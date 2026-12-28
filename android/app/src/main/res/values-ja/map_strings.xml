@@ -54,4 +54,5 @@
     <string name="map_sea_red">紅海</string>
     <string name="map_sea_marmara">マルマラ海</string>
     <string name="map_sea_western_baltic">西バルト海</string>
+    <string name="map_some_missing">予報のない地域があります</string>
 </resources>

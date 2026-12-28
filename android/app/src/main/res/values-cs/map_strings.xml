@@ -54,4 +54,5 @@
     <string name="map_sea_red">Rudé moře</string>
     <string name="map_sea_marmara">Marmarské moře</string>
     <string name="map_sea_western_baltic">Západní Balt</string>
+    <string name="map_some_missing">Pro některé oblasti není předpověď</string>
 </resources>

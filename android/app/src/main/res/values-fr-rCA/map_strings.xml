@@ -54,4 +54,5 @@
     <string name="map_sea_red">Mer Rouge</string>
     <string name="map_sea_marmara">Mer de Marmara</string>
     <string name="map_sea_western_baltic">Baltique occidentale</string>
+    <string name="map_some_missing">Certaines zones n\'ont pas de prévision</string>
 </resources>

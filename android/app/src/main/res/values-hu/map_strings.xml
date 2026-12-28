@@ -54,4 +54,5 @@
     <string name="map_sea_red">Vörös-tenger</string>
     <string name="map_sea_marmara">Márvány-tenger</string>
     <string name="map_sea_western_baltic">Nyugati-Balti-tenger</string>
+    <string name="map_some_missing">Néhány területhez nincs előrejelzés</string>
 </resources>

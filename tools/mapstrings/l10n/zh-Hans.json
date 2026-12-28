@@ -52,5 +52,7 @@
   "map_sea_marmara": "马尔马拉海",
   "map_sea_western_baltic": "波罗的海西部",
   "ios_show_map": "显示地图",
-  "ios_show_satellite": "显示卫星图"
+  "ios_show_satellite": "显示卫星图",
+  "map_some_missing": "部分区域没有预报",
+  "ios_search_offline": "搜索需要网络连接"
 }

@@ -65,18 +65,19 @@ data class MapRegion(val latitude: Double, val longitude: Double, val rect: MapR
  */
 class WaterMapModel(application: Application) : AndroidViewModel(application) {
     /** Weather at one grid point. */
-    private class Cell(val latitude: Double, val longitude: Double, val forecast: Forecast) {
-        private val loadedAt = nowSeconds()
-
-        /** A forecast is asked for again after an hour, a missing or saved one after a minute. */
-        val isFresh: Boolean get() = nowSeconds() - loadedAt < if (forecast.source == Forecast.Source.LIVE) 3600 else 60
+    private class Cell(val latitude: Double, val longitude: Double, val forecast: Forecast, private val loadedAt: Double = nowSeconds()) {
+        /** The colours of the map need no newer forecast than three hours; a missing or saved one is asked for again after a minute. */
+        val isFresh: Boolean
+            get() {
+                val age = nowSeconds() - loadedAt
+                return if (forecast.source == Forecast.Source.LIVE) age < 900 || nowSeconds() - (forecast.fetchedAt ?: loadedAt) < 3 * 3600 else age < 60
+            }
     }
 
     private class Sample(val latitude: Double, val longitude: Double, val isSalt: Boolean)
 
     /** The water temperature at one place; null when nothing is known there. */
-    private class Temperature(val latitude: Double, val longitude: Double, val isSalt: Boolean, val celsius: Double?) {
-        private val loadedAt = nowSeconds()
+    private class Temperature(val latitude: Double, val longitude: Double, val isSalt: Boolean, val celsius: Double?, private val loadedAt: Double = nowSeconds()) {
         val isFresh: Boolean get() = nowSeconds() - loadedAt < if (celsius == null) 300 else 12 * 3600
     }
 
@@ -101,9 +102,13 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
     /** The water the angler picked, and what is known about it. */
     data class Picked(
         val latitude: Double, val longitude: Double, val isSalt: Boolean, val name: String? = null,
+        /** The clock of the days and hours shown while this water is open. */
+        val zone: ZoneId = ZoneId.systemDefault(),
         /** From the geocoder: the country, for the usual fish, and a town to suggest as the name. */
         val regionCode: String? = null, val town: String? = null,
         val isLoading: Boolean = true,
+        /** The geocoder answered or gave up: all there is to know for saving a spot. */
+        val isPlaced: Boolean = false,
         /** Picked on a map close enough to mean this very water, not somewhere in the country. */
         val isPrecise: Boolean = true,
         /** The saved spot this is: scored as on the Spots tab. */
@@ -134,7 +139,7 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
 
     class Best(val latitude: Double, val longitude: Double, val isSalt: Boolean, val index: Double)
 
-    enum class Status { TOO_WIDE, LOADING, NO_WEATHER }
+    enum class Status { TOO_WIDE, LOADING, NO_WEATHER, SOME_MISSING }
 
     private val app = application as BiteCurveApp
     private val service = app.forecasts
@@ -147,8 +152,9 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
     /** The moment the map shows. */
     var time by mutableStateOf(nowSeconds())
         private set
-    var zone: ZoneId by mutableStateOf(ZoneId.systemDefault())
-        private set
+    private var areaZone: ZoneId by mutableStateOf(ZoneId.systemDefault())
+    /** The clock on screen: the open water's, else that of the middle of the map. */
+    val zone: ZoneId get() = (selection as? Selection.Water)?.water?.zone ?: areaZone
     var field by mutableStateOf(ScoreField())
         private set
     var survey by mutableStateOf(Survey())
@@ -284,15 +290,11 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
         val region = region ?: return
         val atlas = atlas ?: withContext(Dispatchers.IO) { WaterAtlas.get(app) }.also { atlas = it }
         surveyWater(atlas, region)
-        val found = withContext(Dispatchers.IO) { SpotTimeZone.zoneAt(app, region.latitude, region.longitude.wrappedLongitude) }
-        found?.let { runCatching { ZoneId.of(it) }.getOrNull() }?.let {
-            if (it != zone) {
-                zone = it
-                // The chosen hour can lie outside the seven days that start with today over there.
-                showTime(time)
-                // Its days were cut at the old zone's midnight.
-                rescoreSelection()
-            }
+        zoneAt(region.latitude, region.longitude.wrappedLongitude)?.let {
+            val before = zone
+            areaZone = it
+            // The chosen hour can lie outside the seven days that start with today over there.
+            if (!isSameClock(before, zone)) showTime(time)
         }
         val new = grid(region)
         if (new.rows * new.columns > MAX_CELLS) {
@@ -309,9 +311,10 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
         val water = temperaturePlaces(region, new.step)
         if (missing.isNotEmpty() || water.isNotEmpty()) {
             if (missing.isNotEmpty()) status = Status.LOADING
+            showSaved(missing, water, region)
             coroutineScope {
                 val warmth = water.map { async { temperature(it) } }
-                for (cell in missing.map { (la, lo) -> async { Cell(la, lo, service.forecast(la, lo)) } }.awaitAll()) {
+                for (cell in missing.map { (la, lo) -> async { Cell(la, lo, service.forecast(la, lo, forMap = true)) } }.awaitAll()) {
                     val key = cell.latitude to cell.longitude
                     // An answer without weather never replaces a forecast.
                     if (cell.forecast.hours.isEmpty() && cells[key]?.forecast?.hours?.isNotEmpty() == true) continue
@@ -322,8 +325,12 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
         }
         val used = wanted.mapNotNull { cells[it] }
         loadTide(region)
-        status = if (used.isNotEmpty() && used.all { it.forecast.hours.isEmpty() }) Status.NO_WEATHER else null
-        offlineSince = used.filter { it.forecast.source == Forecast.Source.CACHED }.mapNotNull { it.forecast.fetchedAt }.minOrNull()
+        status = when {
+            used.none { it.forecast.hours.isEmpty() } -> null
+            used.all { it.forecast.hours.isEmpty() } -> Status.NO_WEATHER
+            else -> Status.SOME_MISSING
+        }
+        offlineSince = used.filter { it.forecast.source == Forecast.Source.CACHED && it.forecast.hours.isNotEmpty() }.mapNotNull { it.forecast.fetchedAt }.minOrNull()
         rescore()
         // Offline or a busy server: ask again by itself, less and less often.
         if (used.any { it.forecast.source != Forecast.Source.LIVE }) {
@@ -335,6 +342,37 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
             // Signal again: the open water gets its fresh forecast too.
             val water = (selection as? Selection.Water)?.water
             if (used.isNotEmpty() && water != null && !water.isLoading && water.forecast?.source != Forecast.Source.LIVE) pick(again = water)
+        }
+    }
+
+    /** What is saved on the phone colours the map at once: a slow server can take twenty seconds. */
+    private suspend fun showSaved(places: List<Pair<Double, Double>>, waters: List<Sample>, region: MapRegion) {
+        for (place in places) if (cells[place] == null) {
+            service.saved(place.first, place.second)?.let { cells[place] = Cell(place.first, place.second, it, loadedAt = 0.0) }
+        }
+        for (w in waters) {
+            val key = Triple(w.latitude, w.longitude, w.isSalt)
+            if (temperatures[key] != null) continue
+            val found = withContext(Dispatchers.IO) { service.cachedWaterEstimate(w.latitude, w.longitude, w.isSalt) } ?: continue
+            if (!w.isSalt || found.source == "sst") temperatures[key] = Temperature(w.latitude, w.longitude, w.isSalt, found.tempC, loadedAt = 0.0)
+        }
+        // Asked for again afterwards: no key is no answer.
+        centerSea?.takeIf { region.latitudeSpan < 6 && tide == null }?.let { sea ->
+            service.cachedTideStation(sea.first, sea.second)?.let { tide = null to it }
+        }
+        if (grid.points.any { cells[it]?.forecast?.hours?.isNotEmpty() == true }) rescore()
+    }
+
+    private suspend fun zoneAt(latitude: Double, longitude: Double): ZoneId? =
+        withContext(Dispatchers.IO) { SpotTimeZone.waterZoneAt(app, latitude, longitude) }?.let { runCatching { ZoneId.of(it) }.getOrNull() }
+
+    /** Shows another selection, or none, on its own clock. */
+    private fun show(new: Selection?) {
+        val before = zone
+        selection = new
+        if (!isSameClock(before, zone)) {
+            showTime(time)
+            rescore()
         }
     }
 
@@ -373,16 +411,29 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
             // The water in the middle first, then whatever is furthest from all known ones.
             repeat(limit) {
                 val next = (if (known.isEmpty()) left.firstOrNull() else left.maxByOrNull(::gap))?.takeIf { gap(it) > max(1.0, step) } ?: return@repeat
-                out.add(next)
-                known.add(next.latitude to next.longitude)
+                val place = snapped(next)
+                out.add(place)
+                known.add(place.latitude to place.longitude)
                 left.remove(next)
             }
         }
         return out
     }
 
+    /**
+     * The same few places for everybody who looks at an area, so one answer of the server serves
+     * them all. Lakes are modelled from the air, which is the same half a degree further.
+     */
+    private fun snapped(sample: Sample): Sample {
+        val step = if (sample.isSalt) 0.25 else 0.5
+        val latitude = floor(sample.latitude / step + 0.5) * step
+        val longitude = (floor(sample.longitude / step + 0.5) * step).wrappedLongitude
+        if (sample.isSalt && atlas?.let { it.reader(it.coarse).kind(latitude, longitude) } != WaterTiles.Kind.SALT) return sample
+        return Sample(latitude, longitude, sample.isSalt)
+    }
+
     private suspend fun temperature(place: Sample): Temperature {
-        val found = service.waterEstimate(place.latitude, place.longitude, place.isSalt)
+        val found = service.waterEstimate(place.latitude, place.longitude, place.isSalt, forMap = true)
         // At sea only the satellite counts: the lake model is wrong there.
         return Temperature(place.latitude, place.longitude, place.isSalt, found?.takeIf { !place.isSalt || it.source == "sst" }?.tempC)
     }
@@ -455,16 +506,18 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
         val start = today
         val end = startOfDay(now, zone, DAYS.toLong())
         val all = grid.points.map { cells[it] }
+        // With weather for some of the area, the rest has no colour rather than a score without it.
+        val needsWeather = all.any { it?.forecast?.hours?.isNotEmpty() == true }
         val known = temperatures.values.toList()
         val isSalt = survey.isMostlySalt
         val station = tide?.second
         val longitude = region.longitude.wrappedLongitude
         scoreJob = viewModelScope.launch {
-            val nearest = all.filterNotNull().minByOrNull { apart(it.latitude, it.longitude, region.latitude, longitude) } ?: return@launch
+            val nearest = closestCell(region.latitude, longitude) ?: return@launch
             val (new, days, dark) = withContext(Dispatchers.Default) {
                 suspend fun series(cell: Cell?, salt: Boolean): FloatArray {
                     coroutineContext.ensureActive()
-                    if (cell == null) return FloatArray(0)
+                    if (cell == null || (needsWeather && cell.forecast.hours.isEmpty())) return FloatArray(0)
                     val context = SpotContext(
                         cell.latitude, cell.longitude, water(cell.latitude, salt), fish,
                         waterTempC = temperature(known, salt, cell.latitude, cell.longitude), tide = station.takeIf { salt },
@@ -490,11 +543,15 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
+    /** The nearest forecast of the shown area; one without weather only when no other has any. */
+    private fun closestCell(latitude: Double, longitude: Double, all: List<Cell> = grid.points.mapNotNull { cells[it] }): Cell? =
+        all.filter { it.forecast.hours.isNotEmpty() }.ifEmpty { all }.minByOrNull { apart(it.latitude, it.longitude, latitude, longitude) }
+
     /** How well the shown hour suits each fish in view. */
     private fun rankFish() {
         val region = region ?: return
         val longitude = region.longitude.wrappedLongitude
-        val near = cells.values.minByOrNull { apart(it.latitude, it.longitude, region.latitude, longitude) } ?: return
+        val near = closestCell(region.latitude, longitude) ?: cells.values.minByOrNull { apart(it.latitude, it.longitude, region.latitude, longitude) } ?: return
         val survey = survey
         val time = time
         val station = tide?.second
@@ -560,7 +617,7 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
                 var tide = own.tide
                 // The nearest forecast of the shown area, for a spot inside it.
                 val area = if (field.value(spot.latitude, spot.longitude, spot.isSalt) == null) null
-                else near.minByOrNull { apart(it.latitude, it.longitude, spot.latitude, spot.longitude) }?.forecast
+                else closestCell(spot.latitude, spot.longitude, near)?.forecast
                 val isAreaBetter = area != null && isAreaBetter(
                     hours.covers(time), own.fetchedAt, area.hours.covers(time), area.fetchedAt.takeIf { area.source == Forecast.Source.LIVE },
                 )
@@ -601,7 +658,7 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
     fun close() {
         // A water still loading must not come back after it was closed.
         pickJob?.cancel()
-        selection = null
+        show(null)
     }
 
     fun tapped(latitude: Double, longitude: Double, toleranceKilometers: Double) {
@@ -611,7 +668,7 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
             val water = withContext(Dispatchers.Default) { WaterAtlas.get(app).nearestWater(latitude, longitude, toleranceKilometers.coerceIn(0.2, 12.0)) }
             // Over a wide view a finger covers whole lakes: fine to look at, too coarse to save.
             val isPrecise = isClose
-            if (water == null) selection = Selection.Land(latitude, longitude.wrappedLongitude, isPrecise)
+            if (water == null) show(Selection.Land(latitude, longitude.wrappedLongitude, isPrecise))
             else pick(water.latitude, water.longitude, water.isSalt, isPrecise = isPrecise)
         }
     }
@@ -620,7 +677,7 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
         pickJob?.cancel()
         pickJob = viewModelScope.launch {
             val water = withContext(Dispatchers.Default) { WaterAtlas.get(app).nearestWater(from.latitude, from.longitude, 60.0) }
-            if (water == null) selection = from.copy(isFar = true)
+            if (water == null) show(from.copy(isFar = true))
             else {
                 onMove?.invoke(water.latitude, water.longitude, NEAR_ZOOM)
                 pick(water.latitude, water.longitude, water.isSalt)
@@ -628,12 +685,16 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
-    fun open(spot: Spot) = pick(spot.latitude, spot.longitude, spot.isSalt, spot.name, spot = spot.context(service))
+    fun open(spot: Spot) = pick(spot.latitude, spot.longitude, spot.isSalt, spot.name, spot = spot.context(service), zone = zone(spot))
 
-    fun pick(latitude: Double, longitude: Double, isSalt: Boolean, name: String? = null, isPrecise: Boolean = true, spot: SpotContext? = null) {
+    private fun zone(spot: Spot): ZoneId? = spot.timeZoneId?.let { runCatching { ZoneId.of(it) }.getOrNull() }
+
+    fun pick(latitude: Double, longitude: Double, isSalt: Boolean, name: String? = null, isPrecise: Boolean = true, spot: SpotContext? = null, zone: ZoneId? = null) {
         pickJob?.cancel()
-        val start = Picked(latitude, longitude, isSalt, name, isPrecise = isPrecise, spot = spot)
-        selection = Selection.Water(start)
+        // Read off the main thread long before the first tap: the map asked for its own zone.
+        val clock = zone ?: SpotTimeZone.waterZoneAt(app, latitude, longitude.wrappedLongitude)?.let { runCatching { ZoneId.of(it) }.getOrNull() } ?: areaZone
+        val start = Picked(latitude, longitude, isSalt, name, zone = clock, isPrecise = isPrecise, spot = spot)
+        show(Selection.Water(start))
         // The lake model costs three weather calls: a temperature known close by is as good.
         val known = if (isSalt || spot != null) null else temperatures.values
             .filter { !it.isSalt && it.isFresh && it.celsius != null && apart(it.latitude, it.longitude, latitude, longitude) < 1 }
@@ -643,17 +704,26 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
             val warmth = async { known ?: service.waterEstimate(latitude, longitude, isSalt)?.tempC }
             val address: kotlinx.coroutines.Deferred<Address?> = async { address(app, latitude, longitude) }
             val station = async { if (isSalt) service.tideStation(latitude, longitude) else null }
+            // What is saved shows at once: a slow server can take twenty seconds.
+            var picked = start
+            service.saved(latitude, longitude)?.let { old ->
+                picked = scored(start.copy(
+                    forecast = old, tide = if (isSalt) service.cachedTideStation(latitude, longitude) else null,
+                    waterTemp = known ?: withContext(Dispatchers.IO) { service.cachedWaterEstimate(latitude, longitude, isSalt) }?.tempC,
+                ))
+                show(Selection.Water(picked))
+            }
             val place = address.await()
-            val loaded = start.copy(
-                forecast = forecast.await(), waterTemp = warmth.await(), tide = station.await(),
+            picked = picked.copy(
                 regionCode = place?.countryCode, town = place?.let { it.locality ?: it.subAdminArea ?: it.adminArea },
-                name = name ?: mapName?.invoke(latitude, longitude),
+                name = name ?: mapName?.invoke(latitude, longitude), isPlaced = true,
             )
-            finish(loaded)
+            show(Selection.Water(picked))
+            finish(picked.copy(forecast = forecast.await(), waterTemp = warmth.await(), tide = station.await()))
         }
     }
 
-    private fun pick(again: Picked) = pick(again.latitude, again.longitude, again.isSalt, again.name, again.isPrecise, again.spot)
+    private fun pick(again: Picked) = pick(again.latitude, again.longitude, again.isSalt, again.name, again.isPrecise, again.spot, again.zone.takeIf { again.spot != null })
 
     private fun rescoreSelection() {
         val picked = (selection as? Selection.Water)?.water?.takeIf { !it.isLoading } ?: return
@@ -663,18 +733,23 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
 
     private suspend fun finish(picked: Picked) {
         val fish = species
-        // A saved spot keeps its own fish until one is chosen on the map.
-        val context = if (species != Species.GENERAL || picked.spot == null) picked.context.copy(species = species) else picked.context
-        val zone = zone
-        val days = withContext(Dispatchers.Default) { days(context, picked.hours, zone) }
-        // Another fish or time zone in the meantime.
-        if (fish != species || zone != this.zone) return finish(picked)
-        selection = Selection.Water(picked.copy(days = days, isLoading = false, scoredFor = context.species))
+        val done = scored(picked)
+        // Another fish in the meantime.
+        if (fish != species) return finish(picked)
+        show(Selection.Water(done.copy(isLoading = false)))
         // Opening a spot can bring a newer forecast: its pin shows the same one.
         if (picked.spot != null && picked.hours.isNotEmpty()) {
             spotForecasts[picked.latitude to picked.longitude] = SpotForecast(picked.hours, picked.forecast?.fetchedAt, picked.tide)
             answers += 1
         }
+    }
+
+    /** The days of a water on its own clock, for the chosen fish. */
+    private suspend fun scored(picked: Picked): Picked {
+        // A saved spot keeps its own fish until one is chosen on the map.
+        val context = if (species != Species.GENERAL || picked.spot == null) picked.context.copy(species = species) else picked.context
+        val days = withContext(Dispatchers.Default) { days(context, picked.hours, picked.zone) }
+        return picked.copy(days = days, scoredFor = context.species)
     }
 
     /** Saves a water as a spot, with the country's usual fish and the right time zone. Port of SpotSaver.swift. */
@@ -692,8 +767,8 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
         val picked = (selection as? Selection.Water)?.water ?: return
         if (picked.latitude != water.latitude || picked.longitude != water.longitude) return
         // Still loading (again): that answer would come back without the spot.
-        if (picked.isLoading) return pick(picked.latitude, picked.longitude, picked.isSalt, spot.name, picked.isPrecise, spot.context(service))
-        selection = Selection.Water(picked.copy(name = spot.name, spot = spot.context(service)))
+        if (picked.isLoading) return pick(picked.latitude, picked.longitude, picked.isSalt, spot.name, picked.isPrecise, spot.context(service), zone(spot))
+        show(Selection.Water(picked.copy(name = spot.name, spot = spot.context(service), zone = zone(spot) ?: picked.zone)))
         rescoreSelection()
     }
 
@@ -706,6 +781,11 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
 
         fun water(latitude: Double, isSalt: Boolean): WaterType =
             if (isSalt) WaterType.INSHORE_SALT else if (abs(latitude) >= 55) WaterType.COLD_FRESHWATER else WaterType.WARM_FRESHWATER
+
+        private fun isSameClock(a: ZoneId, b: ZoneId): Boolean = listOf(0L, 8L).all {
+            val at = Instant.now().plusSeconds(it * 86_400)
+            a.rules.getOffset(at) == b.rules.getOffset(at)
+        }
 
         private fun apart(latitude: Double, longitude: Double, latitude2: Double, longitude2: Double): Double =
             hypot(latitude - latitude2, (longitude - longitude2).wrappedLongitude * max(0.1, cos(Math.toRadians(latitude))))

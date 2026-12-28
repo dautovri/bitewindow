@@ -54,4 +54,5 @@
     <string name="map_sea_red">Röda havet</string>
     <string name="map_sea_marmara">Marmarasjön</string>
     <string name="map_sea_western_baltic">Västra Östersjön</string>
+    <string name="map_some_missing">Vissa områden saknar prognos</string>
 </resources>

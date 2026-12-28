@@ -52,5 +52,7 @@
   "map_sea_marmara": "மர்மரா கடல்",
   "map_sea_western_baltic": "மேற்கு பால்டிக்",
   "ios_show_map": "வரைபடத்தைக் காட்டு",
-  "ios_show_satellite": "செயற்கைக்கோள் காட்சியைக் காட்டு"
+  "ios_show_satellite": "செயற்கைக்கோள் காட்சியைக் காட்டு",
+  "map_some_missing": "சில பகுதிகளுக்கு முன்னறிவிப்பு இல்லை",
+  "ios_search_offline": "தேட இணைய இணைப்பு தேவை"
 }

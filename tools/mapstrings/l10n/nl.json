@@ -52,5 +52,7 @@
   "map_sea_marmara": "Zee van Marmara",
   "map_sea_western_baltic": "Westelijke Oostzee",
   "ios_show_map": "Toon de kaart",
-  "ios_show_satellite": "Toon satelliet"
+  "ios_show_satellite": "Toon satelliet",
+  "map_some_missing": "Voor sommige gebieden is er geen verwachting",
+  "ios_search_offline": "Zoeken vereist een verbinding"
 }

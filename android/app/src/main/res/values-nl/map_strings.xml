@@ -54,4 +54,5 @@
     <string name="map_sea_red">Rode Zee</string>
     <string name="map_sea_marmara">Zee van Marmara</string>
     <string name="map_sea_western_baltic">Westelijke Oostzee</string>
+    <string name="map_some_missing">Voor sommige gebieden is er geen verwachting</string>
 </resources>

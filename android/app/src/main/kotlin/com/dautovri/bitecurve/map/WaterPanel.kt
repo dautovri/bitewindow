@@ -144,7 +144,7 @@ private fun WaterDetails(model: WaterMapModel, water: WaterMapModel.Picked, onOp
     val living = remember(water.latitude, water.longitude, water.isSalt) { FishRanges.water(water.latitude, water.longitude, water.isSalt) }
     val hasTide = WaterMapModel.water(water.latitude, water.isSalt).hasTide(water.latitude, water.longitude)
     val ranked by produceState(emptyList<WaterMapModel.Ranked>(), water, model.time) {
-        if (water.isLoading) return@produceState
+        if (water.days.isEmpty()) return@produceState
         // Dragging the hour changes it many times a second; rank when it rests.
         delay(200)
         val time = model.time
@@ -165,6 +165,8 @@ private fun WaterDetails(model: WaterMapModel, water: WaterMapModel.Picked, onOp
                         // Not twice, when the water has no name.
                         if (water.isSalt) stringResource(R.string.saltwater) else stringResource(R.string.freshwater).takeIf { water.name != null },
                         water.waterTemp?.let { "≈\u00A0" + temperature(it) },
+                        // A saved spot is scored for its own fish, the colour around it for any: say which.
+                        water.scoredFor.takeIf { it != Species.GENERAL }?.label(context),
                     ).joinToString(" · "),
                     style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText,
                 )
@@ -190,7 +192,7 @@ private fun WaterDetails(model: WaterMapModel, water: WaterMapModel.Picked, onOp
         TitledCard(stringResource(R.string.map_this_week)) { WeekColumns(model, water.days, isPro, onPaywall) }
         FishHere(model, water, living, ranked)
         if (isPro) BiteCard { FactorBreakdown(factors(water, point, hasTide)) }
-        val note = water.forecast?.let { forecast ->
+        val note = water.forecast?.takeIf { !water.isLoading }?.let { forecast ->
             when {
                 forecast.source == Forecast.Source.LIVE -> null
                 forecast.hours.isEmpty() -> stringResource(R.string.map_no_forecast_yet)
@@ -238,7 +240,7 @@ private fun SpotActions(model: WaterMapModel, water: WaterMapModel.Picked, onOpe
                 else -> name = (water.name ?: water.town ?: FishRanges.water(water.latitude, water.longitude, water.isSalt).sea?.let { seaName(context, it) } ?: "").take(60)
             }
         },
-        Modifier.fillMaxWidth().heightIn(min = 50.dp), enabled = saved != null || !water.isLoading,
+        Modifier.fillMaxWidth().heightIn(min = 50.dp), enabled = saved != null || !water.isLoading || water.isPlaced,
     ) {
         Icon(if (saved != null) Icons.AutoMirrored.Filled.ArrowForward else Icons.Filled.Add, null)
         Spacer(Modifier.width(8.dp))

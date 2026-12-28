@@ -54,4 +54,5 @@
     <string name="map_sea_red">Kızıldeniz</string>
     <string name="map_sea_marmara">Marmara Denizi</string>
     <string name="map_sea_western_baltic">Batı Baltık</string>
+    <string name="map_some_missing">Bazı bölgelerin tahmini yok</string>
 </resources>

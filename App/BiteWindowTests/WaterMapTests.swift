@@ -1,4 +1,5 @@
 import BiteCore
+import MapKit
 import XCTest
 @testable import BiteWindow
 
@@ -109,5 +110,41 @@ final class WaterMapTests: XCTestCase {
         XCTAssertFalse(area(old, live: nil), "the area's forecast is a saved one too")
         XCTAssertTrue(area(own: false, now, live: nil), "only the area knows this hour")
         XCTAssertFalse(area(own: false, old, area: false, live: now))
+    }
+
+    /// Off the coast the clock is the coast's, daylight saving included; the open ocean has its own.
+    func testWaterHasTheClockOfItsCoast() {
+        XCTAssertEqual(TzLookup.waterZone(latitude: 55.1, longitude: 17.5)?.identifier, "Europe/Warsaw")
+        XCTAssertEqual(TzLookup.waterZone(latitude: 28.5, longitude: -80.2)?.identifier, "America/New_York")
+        XCTAssertEqual(TzLookup.waterZone(latitude: -40, longitude: -20)?.secondsFromGMT(), -3600)
+    }
+
+    func testNoSuchPlaceIsNotNoConnection() {
+        XCTAssertFalse(PlaceSearchCompleter.isConnectionError(MKError(.placemarkNotFound)))
+        XCTAssertTrue(PlaceSearchCompleter.isConnectionError(MKError(.serverFailure)))
+        XCTAssertTrue(PlaceSearchCompleter.isConnectionError(URLError(.notConnectedToInternet)))
+    }
+
+    /// While a water in another time zone is open, the days and hours are the water's.
+    @MainActor
+    func testAnOpenWaterShowsItsOwnClock() {
+        let model = WaterMapModel()
+        let area = model.timeZone
+        model.pick(latitude: -13.75, longitude: -171.9, isSalt: true)
+        XCTAssertEqual(model.timeZone.identifier, "Pacific/Apia")
+        XCTAssertGreaterThanOrEqual(model.time, model.today)
+        model.selection = nil
+        XCTAssertEqual(model.timeZone, area)
+        XCTAssertGreaterThanOrEqual(model.time, model.today)
+    }
+
+    func testAMapForecastStaysGoodForThreeHours() {
+        func isFresh(_ source: Forecast.Source, fetched: Double, loaded: Double) -> Bool {
+            WaterMapModel.Cell(latitude: 0, longitude: 0, hours: [], source: source, fetchedAt: Date().addingTimeInterval(-fetched), loadedAt: Date().addingTimeInterval(-loaded)).isFresh
+        }
+        XCTAssertTrue(isFresh(.live, fetched: 2 * 3600, loaded: 2 * 3600))
+        XCTAssertFalse(isFresh(.live, fetched: 4 * 3600, loaded: 3600))
+        XCTAssertTrue(isFresh(.live, fetched: 4 * 3600, loaded: 60), "just asked for")
+        XCTAssertFalse(isFresh(.cached, fetched: 0, loaded: 90))
     }
 }

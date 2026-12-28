@@ -195,20 +195,24 @@ class ForecastService(
 
     private fun seconds(iso: String): Double? = runCatching { Instant.parse(iso).toEpochMilli() / 1000.0 }.getOrNull()
 
-    suspend fun forecast(latitude: Double, longitude: Double): Forecast {
+    /**
+     * `forMap`: only to colour the map. The worker answers these from a smaller share of its daily
+     * budget and with a forecast up to three hours old.
+     */
+    suspend fun forecast(latitude: Double, longitude: Double, forMap: Boolean = false): Forecast {
         val gh = Geohash.encode(latitude, longitude, 5)
         val recent = lastLive[gh]?.let { clock() - it < LIVE_REUSE_MS } ?: false
         if (recent) {
             saved(latitude, longitude)?.let { return Forecast(it.hours, Forecast.Source.LIVE, it.fetchedAt) }
         }
-        return forecastFlights.run(gh) {
-            downloadForecast(gh, latitude, longitude).also { if (it.source == Forecast.Source.LIVE) lastLive[gh] = clock() }
+        return forecastFlights.run(if (forMap) "map-$gh" else gh) {
+            downloadForecast(gh, latitude, longitude, forMap).also { if (!forMap && it.source == Forecast.Source.LIVE) lastLive[gh] = clock() }
         }
     }
 
     /** Runs in the flights' scope (on the IO dispatcher). */
-    private suspend fun downloadForecast(gh: String, latitude: Double, longitude: Double): Forecast {
-        val answer = get("wx", mapOf("gh" to gh))
+    private suspend fun downloadForecast(gh: String, latitude: Double, longitude: Double, forMap: Boolean): Forecast {
+        val answer = get("wx", mapOf("gh" to gh) + mapQuery(forMap))
         if (answer != null && answer.code == 200) {
             val decoded = decode(answer.body)
             if (decoded != null && decoded.first.isNotEmpty()) {
@@ -223,6 +227,9 @@ class ForecastService(
                     write(forecastFile(gh), answer.body)
                     return Forecast(hours, Forecast.Source.CACHED, fetchedAt, Forecast.Failure.UNAVAILABLE)
                 }
+                // For the map the worker's answer can be older than the copy a spot saved here.
+                val copy = if (forMap) cached(latitude, longitude) else null
+                if (copy != null && (copy.fetchedAt ?: 0.0) > (fetchedAt ?: Double.MAX_VALUE)) return Forecast(copy.hours, Forecast.Source.LIVE, copy.fetchedAt)
                 write(forecastFile(gh), answer.body)
                 return Forecast(hours, Forecast.Source.LIVE, fetchedAt ?: (clock() / 1000.0))
             }
@@ -233,6 +240,8 @@ class ForecastService(
         return cached(latitude, longitude)?.let { Forecast(it.hours, it.source, it.fetchedAt, failure) }
             ?: Forecast(emptyList(), Forecast.Source.NONE, failure = failure)
     }
+
+    private fun mapQuery(forMap: Boolean) = if (forMap) mapOf("for" to "map") else emptyMap()
 
     /** `cached`, read off the calling thread (screens call this from the main thread). */
     suspend fun saved(latitude: Double, longitude: Double): Forecast? = withContext(Dispatchers.IO) { cached(latitude, longitude) }
@@ -302,16 +311,16 @@ class ForecastService(
      * Downloads the estimate when the saved one is older than 12 hours. Returns the best
      * available answer; null with no network and nothing saved, or no estimate.
      */
-    suspend fun waterEstimate(latitude: Double, longitude: Double, isSalt: Boolean): WaterEstimate? {
+    suspend fun waterEstimate(latitude: Double, longitude: Double, isSalt: Boolean, forMap: Boolean = false): WaterEstimate? {
         val gh = Geohash.encode(latitude, longitude, 5)
         val file = waterFile(gh, isSalt)
         val cached = cachedWaterEstimate(latitude, longitude, isSalt)
         if (cached != null && System.currentTimeMillis() - file.lastModified() < 12 * 3_600_000L) return cached
-        return waterFlights.run(file.name) { downloadWaterEstimate(gh, isSalt, file, cached) }
+        return waterFlights.run(file.name + if (forMap) "map" else "") { downloadWaterEstimate(gh, isSalt, file, cached, forMap) }
     }
 
-    private suspend fun downloadWaterEstimate(gh: String, isSalt: Boolean, file: File, cached: WaterEstimate?): WaterEstimate? {
-        val answer = get("water", mapOf("gh" to gh, "kind" to if (isSalt) "salt" else "fresh")) ?: return cached
+    private suspend fun downloadWaterEstimate(gh: String, isSalt: Boolean, file: File, cached: WaterEstimate?, forMap: Boolean): WaterEstimate? {
+        val answer = get("water", mapOf("gh" to gh, "kind" to if (isSalt) "salt" else "fresh") + mapQuery(forMap)) ?: return cached
         if (answer.code != 200) return cached
         val payload = runCatching { json.decodeFromString<WaterPayload>(answer.body) }.getOrNull() ?: return cached
         val temp = payload.tempC ?: return cached

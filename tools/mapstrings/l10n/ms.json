@@ -52,5 +52,7 @@
   "map_sea_marmara": "Laut Marmara",
   "map_sea_western_baltic": "Baltik Barat",
   "ios_show_map": "Tunjukkan peta",
-  "ios_show_satellite": "Tunjukkan satelit"
+  "ios_show_satellite": "Tunjukkan satelit",
+  "map_some_missing": "Sesetengah kawasan tiada ramalan",
+  "ios_search_offline": "Carian memerlukan sambungan"
 }

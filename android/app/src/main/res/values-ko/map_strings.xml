@@ -54,4 +54,5 @@
     <string name="map_sea_red">홍해</string>
     <string name="map_sea_marmara">마르마라해</string>
     <string name="map_sea_western_baltic">서부 발트해</string>
+    <string name="map_some_missing">일부 지역은 예보가 없습니다</string>
 </resources>

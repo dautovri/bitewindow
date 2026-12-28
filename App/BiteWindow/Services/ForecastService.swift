@@ -109,23 +109,26 @@ final class ForecastService {
     private var lastLive: [String: Date] = [:]
     private static let liveReuse: TimeInterval = 120
 
-    func forecast(latitude: Double, longitude: Double) async -> Forecast {
+    /// `forMap`: only to colour the map. The server answers these from a smaller share of its daily
+    /// budget and with a forecast up to three hours old, and the phone does not ask Apple Weather
+    /// itself when the server says no: that would spend the same allowance.
+    func forecast(latitude: Double, longitude: Double, forMap: Bool = false) async -> Forecast {
         let gh = Geohash.encode(latitude: latitude, longitude: longitude, precision: 5)
         guard baseURL != nil else { return Forecast(hours: Self.sampleHours(), source: .sample) }
         let recent = liveLock.withLock { lastLive[gh].map { Date().timeIntervalSince($0) < Self.liveReuse } ?? false }
         if recent, let saved = cached(latitude: latitude, longitude: longitude) {
             return Forecast(hours: saved.hours, source: .live, fetchedAt: saved.fetchedAt)
         }
-        let result = await forecastFlights.run(gh) { await self.downloadForecast(gh: gh, latitude: latitude, longitude: longitude) }
-        if result.source == .live { liveLock.withLock { lastLive[gh] = Date() } }
+        let result = await forecastFlights.run(forMap ? "map-\(gh)" : gh) { await self.downloadForecast(gh: gh, latitude: latitude, longitude: longitude, forMap: forMap) }
+        if result.source == .live, !forMap { liveLock.withLock { lastLive[gh] = Date() } }
         return result
     }
 
-    private func downloadForecast(gh: String, latitude: Double, longitude: Double) async -> Forecast {
+    private func downloadForecast(gh: String, latitude: Double, longitude: Double, forMap: Bool) async -> Forecast {
         guard let baseURL else { return Forecast(hours: Self.sampleHours(), source: .sample) }
 
         var components = URLComponents(url: baseURL.appendingPathComponent("wx"), resolvingAgainstBaseURL: false)
-        components?.queryItems = [URLQueryItem(name: "gh", value: gh)]
+        components?.queryItems = [URLQueryItem(name: "gh", value: gh)] + (forMap ? [Self.mapQuery] : [])
         var unavailable = Forecast.Unavailable.offline
         if let url = components?.url, let (data, response) = await download(url) {
             // Any answer from the server means the network is there; 429 (rate limit) and
@@ -146,8 +149,12 @@ final class ForecastService {
                         best = Forecast(hours: hours, source: .cached, fetchedAt: fetchedAt, unavailable: .serviceBusy)
                     }
                     // An hour old or more: Apple Weather from the phone may have a fresh one.
-                    if Self.isHourOld(best.fetchedAt), let live = await deviceForecast(gh: gh) { return live }
+                    if !forMap, Self.isHourOld(best.fetchedAt), let live = await deviceForecast(gh: gh) { return live }
                     return best
+                }
+                // For the map the server's answer can be older than the copy a spot saved here.
+                if forMap, let saved = cached(latitude: latitude, longitude: longitude), let savedAt = saved.fetchedAt, savedAt > fetchedAt ?? Date() {
+                    return Forecast(hours: saved.hours, source: .live, fetchedAt: savedAt)
                 }
                 try? data.write(to: Self.cacheFile(gh), options: .atomic)
                 return Forecast(hours: hours, source: .live, fetchedAt: fetchedAt ?? Date())
@@ -156,12 +163,14 @@ final class ForecastService {
         let saved = cached(latitude: latitude, longitude: longitude)
         // No fresh forecast from the server: ask Apple Weather from the phone, unless the saved
         // copy is under an hour old (the server would not have had a newer one either).
-        if Self.isHourOld(saved?.fetchedAt), let live = await deviceForecast(gh: gh) { return live }
+        if !forMap || unavailable == .offline, Self.isHourOld(saved?.fetchedAt), let live = await deviceForecast(gh: gh) { return live }
         guard let saved else {
             return Forecast(hours: [], source: .cached, unavailable: unavailable)
         }
         return Forecast(hours: saved.hours, source: .cached, fetchedAt: saved.fetchedAt, unavailable: unavailable)
     }
+
+    private static let mapQuery = URLQueryItem(name: "for", value: "map")
 
     /// No saved time, or an hour or more ago.
     private static func isHourOld(_ fetchedAt: Date?) -> Bool {
@@ -295,17 +304,17 @@ final class ForecastService {
     /// Downloads the estimate when the saved one is older than 12 hours. Returns the best
     /// available answer; nil with no backend, no network and nothing saved, or no estimate.
     @discardableResult
-    func waterEstimate(latitude: Double, longitude: Double, isSalt: Bool) async -> WaterEstimate? {
+    func waterEstimate(latitude: Double, longitude: Double, isSalt: Bool, forMap: Bool = false) async -> WaterEstimate? {
         let file = Self.waterFile(latitude: latitude, longitude: longitude, isSalt: isSalt)
         let cached = cachedWaterEstimate(latitude: latitude, longitude: longitude, isSalt: isSalt)
         if cached != nil, let saved = (try? FileManager.default.attributesOfItem(atPath: file.path))?[.modificationDate] as? Date,
            Date().timeIntervalSince(saved) < 12 * 3600 { return cached }
-        return await waterFlights.run(file.path) {
-            await self.downloadWaterEstimate(latitude: latitude, longitude: longitude, isSalt: isSalt, cached: cached)
+        return await waterFlights.run(file.path + (forMap ? "map" : "")) {
+            await self.downloadWaterEstimate(latitude: latitude, longitude: longitude, isSalt: isSalt, forMap: forMap, cached: cached)
         }
     }
 
-    private func downloadWaterEstimate(latitude: Double, longitude: Double, isSalt: Bool,
+    private func downloadWaterEstimate(latitude: Double, longitude: Double, isSalt: Bool, forMap: Bool,
                                        cached: WaterEstimate?) async -> WaterEstimate? {
         let file = Self.waterFile(latitude: latitude, longitude: longitude, isSalt: isSalt)
         guard let baseURL else { return cached }
@@ -313,7 +322,7 @@ final class ForecastService {
         components?.queryItems = [
             URLQueryItem(name: "gh", value: Geohash.encode(latitude: latitude, longitude: longitude, precision: 5)),
             URLQueryItem(name: "kind", value: isSalt ? "salt" : "fresh"),
-        ]
+        ] + (forMap ? [Self.mapQuery] : [])
         guard let url = components?.url,
               let result = await download(url),
               (result.1 as? HTTPURLResponse)?.statusCode == 200,

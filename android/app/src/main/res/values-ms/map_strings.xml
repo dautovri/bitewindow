@@ -54,4 +54,5 @@
     <string name="map_sea_red">Laut Merah</string>
     <string name="map_sea_marmara">Laut Marmara</string>
     <string name="map_sea_western_baltic">Baltik Barat</string>
+    <string name="map_some_missing">Sesetengah kawasan tiada ramalan</string>
 </resources>

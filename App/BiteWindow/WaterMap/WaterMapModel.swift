@@ -15,10 +15,18 @@ final class WaterMapModel {
         let hours: [HourConditions]
         let source: Forecast.Source
         let fetchedAt: Date?
-        let loadedAt = Date()
+        var loadedAt = Date()
 
-        /// A forecast is asked for again after an hour, a missing or saved one after a minute.
-        var isFresh: Bool { -loadedAt.timeIntervalSinceNow < (source == .live || source == .sample ? 3600 : 60) }
+        /// The colours of the map need no newer forecast than three hours; a missing or saved one
+        /// is asked for again after a minute.
+        var isFresh: Bool {
+            let age = -loadedAt.timeIntervalSinceNow
+            switch source {
+            case .live: return age < 900 || -(fetchedAt ?? loadedAt).timeIntervalSinceNow < 3 * 3600
+            case .sample: return age < 3600
+            case .cached: return age < 60
+            }
+        }
     }
 
     /// The water temperature at one place; nil when nothing is known there.
@@ -27,7 +35,7 @@ final class WaterMapModel {
         let longitude: Double
         let isSalt: Bool
         let celsius: Double?
-        let loadedAt = Date()
+        var loadedAt = Date()
         var isFresh: Bool { -loadedAt.timeIntervalSinceNow < (celsius == nil ? 300 : 12 * 3600) }
     }
 
@@ -65,9 +73,13 @@ final class WaterMapModel {
         var longitude: Double
         var isSalt: Bool
         var name: String?
+        /// The clock of the days and hours shown while this water is open.
+        var zone = TimeZone.current
         /// What the geocoder said about the point: country and time zone for a saved spot.
         var place = SpotSuggestion()
         var isLoading = true
+        /// The geocoder answered or gave up: all there is to know for saving a spot.
+        var isPlaced = false
         /// Picked on a map close enough to mean this very water, not somewhere in the country.
         var isPrecise = true
         /// The saved spot this is: scored as on the Spots tab.
@@ -82,7 +94,7 @@ final class WaterMapModel {
         var scoredFor = Species.general
 
         static func == (a: Picked, b: Picked) -> Bool {
-            a.latitude == b.latitude && a.longitude == b.longitude && a.isLoading == b.isLoading && a.name == b.name && a.days.first?.date == b.days.first?.date && a.days.count == b.days.count && a.scoredFor == b.scoredFor && (a.spot == nil) == (b.spot == nil)
+            a.latitude == b.latitude && a.longitude == b.longitude && a.isLoading == b.isLoading && a.isPlaced == b.isPlaced && a.zone == b.zone && a.fetchedAt == b.fetchedAt && a.waterTemp == b.waterTemp && a.name == b.name && a.days.first?.date == b.days.first?.date && a.days.count == b.days.count && a.scoredFor == b.scoredFor && (a.spot == nil) == (b.spot == nil)
         }
 
         var context: SpotContext {
@@ -108,7 +120,11 @@ final class WaterMapModel {
     var species = Species.general { didSet { if species != oldValue { rescore(); refreshSelection() } } }
     /// The moment the map shows.
     private(set) var time: Date
-    private(set) var timeZone = TimeZone.current
+    /// The hour the map was last painted for: follows `time` a few times a second while it is dragged.
+    private(set) var shownTime: Date
+    private var areaZone = TimeZone.current
+    /// The clock on screen: the open water's, else that of the middle of the map.
+    var timeZone: TimeZone { Self.zone(of: selection) ?? areaZone }
     private(set) var scores = Scores()
     private(set) var field = ScoreField()
     private(set) var isLoading = false
@@ -125,6 +141,8 @@ final class WaterMapModel {
     private(set) var offlineSince: Date?
     /// No forecast at all, not even a saved one: light, moon and tide still count.
     private(set) var isWithoutWeather = false
+    /// Part of the area has no forecast and stays without colour.
+    private(set) var isPartial = false
     /// The view is so wide that no forecast is loaded for it.
     private(set) var isTooWide = false
     /// Counts up whenever the area on screen was looked at anew.
@@ -134,9 +152,23 @@ final class WaterMapModel {
     var selection: Selection? {
         didSet {
             // A water still loading must not come back after it was closed or replaced.
-            if case .water = selection { return }
-            pickTask?.cancel()
+            if case .water = selection {} else { pickTask?.cancel() }
+            // The chosen hour can lie outside the seven days that start with today over there.
+            if !Self.isSameClock(Self.zone(of: oldValue) ?? areaZone, timeZone) {
+                setTime(time)
+                rescore()
+            }
         }
+    }
+
+    private static func zone(of selection: Selection?) -> TimeZone? {
+        guard case .water(let water) = selection else { return nil }
+        return water.zone
+    }
+
+    private static func isSameClock(_ a: TimeZone, _ b: TimeZone) -> Bool {
+        let now = Date(), later = now.addingTimeInterval(8 * 86_400)
+        return a.secondsFromGMT(for: now) == b.secondsFromGMT(for: now) && a.secondsFromGMT(for: later) == b.secondsFromGMT(for: later)
     }
 
     @ObservationIgnored private var cells: [String: Cell] = [:]
@@ -152,7 +184,6 @@ final class WaterMapModel {
     @ObservationIgnored private var scoreTask: Task<Void, Never>?
     @ObservationIgnored private var fieldTask: Task<Void, Never>?
     @ObservationIgnored private var pickTask: Task<Void, Never>?
-    @ObservationIgnored private var zoneFor: CLLocation?
     /// The tide at the sea closest to the middle of the map, for the whole view.
     @ObservationIgnored private var tide: (key: String, station: TideStation?)?
     @ObservationIgnored private var centerSea: (latitude: Double, longitude: Double)?
@@ -174,7 +205,9 @@ final class WaterMapModel {
         #endif
         region = start
         target = start
-        time = Date()
+        let now = Date()
+        time = now
+        shownTime = now
     }
 
     nonisolated static func water(latitude: Double, isSalt: Bool) -> WaterType {
@@ -255,6 +288,7 @@ final class WaterMapModel {
             try? await Task.sleep(for: .milliseconds(140))
             fieldTask = nil
             field = scores.field(at: time)
+            shownTime = time
             rankFish()
         }
     }
@@ -283,8 +317,7 @@ final class WaterMapModel {
 
     private func load() async {
         surveyWater()
-        await findTimeZone()
-        guard !Task.isCancelled else { return }
+        findTimeZone()
         let new = Self.grid(for: region)
         isTooWide = new.rows * new.columns > 12
         guard !isTooWide else {
@@ -303,6 +336,8 @@ final class WaterMapModel {
         let water = temperaturePlaces(step: new.step)
         if !missing.isEmpty || !water.isEmpty {
             isLoading = !missing.isEmpty
+            await showSaved(missing, water)
+            guard !Task.isCancelled else { return }
             async let warmth = Self.temperatures(at: water)
             await withTaskGroup(of: Cell.self) { group in
                 for point in missing { group.addTask { await Self.fetch(latitude: point.latitude, longitude: point.longitude) } }
@@ -321,7 +356,8 @@ final class WaterMapModel {
         await loadTide()
         guard !Task.isCancelled else { return }
         isWithoutWeather = !used.isEmpty && used.allSatisfy { $0.hours.isEmpty }
-        offlineSince = used.contains { $0.source == .cached } ? used.compactMap(\.fetchedAt).min() : nil
+        isPartial = !isWithoutWeather && used.contains { $0.hours.isEmpty }
+        offlineSince = used.filter { $0.source == .cached && !$0.hours.isEmpty }.compactMap(\.fetchedAt).min()
         rescore()
         // Offline or a busy server: ask again by itself, less and less often.
         if used.contains(where: { $0.source == .cached }) {
@@ -334,12 +370,39 @@ final class WaterMapModel {
         }
     }
 
+    /// What is saved on the phone colours the map at once: a slow server can take twenty seconds.
+    private func showSaved(_ places: [(latitude: Double, longitude: Double)], _ waters: [Sample]) async {
+        let places = places.filter { cells[Self.key($0.latitude, $0.longitude)] == nil }
+        let sea = centerSea.flatMap { region.span.latitudeDelta < 6 && tide == nil ? $0 : nil }
+        let (saved, warmth, station) = await Task.detached(priority: .userInitiated) { () -> ([Cell], [Temperature], TideStation?) in
+            let service = ForecastService.shared
+            return (places.compactMap { place in
+                service.cached(latitude: place.latitude, longitude: place.longitude).map {
+                    Cell(latitude: place.latitude, longitude: place.longitude, hours: $0.hours, source: .cached, fetchedAt: $0.fetchedAt, loadedAt: .distantPast)
+                }
+            }, waters.compactMap { place in
+                guard let found = service.cachedWaterEstimate(latitude: place.latitude, longitude: place.longitude, isSalt: place.isSalt),
+                      !place.isSalt || found.source == .sst else { return nil }
+                return Temperature(latitude: place.latitude, longitude: place.longitude, isSalt: place.isSalt, celsius: found.tempC, loadedAt: .distantPast)
+            }, sea.flatMap { service.cachedTideStation(latitude: $0.latitude, longitude: $0.longitude) })
+        }.value
+        guard !Task.isCancelled else { return }
+        for cell in saved { cells[Self.key(cell.latitude, cell.longitude)] = cell }
+        for found in warmth where temperatures[Self.key(found)] == nil { temperatures[Self.key(found)] = found }
+        // Asked for again below: the empty key is no answer.
+        if let station { tide = ("", station) }
+        if Self.points(of: grid).contains(where: { cells[Self.key($0.latitude, $0.longitude)]?.hours.isEmpty == false }) { rescore() }
+    }
+
     private func clearForecast() {
         scoreTask?.cancel()
         grid = Grid(south: 0, west: 0, step: 1, rows: 0, columns: 0)
         scores = Scores()
         field = ScoreField()
+        shownTime = time
         centerDays = []
+        isLoading = false
+        isPartial = false
         isWithoutWeather = false
         offlineSince = nil
     }
@@ -386,19 +449,32 @@ final class WaterMapModel {
                 }) else { break }
                 let gap = known.map { Self.apart($0, (next.latitude, next.longitude)) }.min() ?? .infinity
                 guard gap > max(1, step) else { break }
-                out.append(next)
-                known.append((next.latitude, next.longitude))
+                let place = Self.snapped(next)
+                out.append(place)
+                known.append((place.latitude, place.longitude))
                 left.removeAll { $0.latitude == next.latitude && $0.longitude == next.longitude }
             }
         }
         return out
     }
 
+    /// The same few places for everybody who looks at an area, so one answer of the server serves
+    /// them all. Lakes are modelled from the air, which is the same half a degree further.
+    private static func snapped(_ sample: Sample) -> Sample {
+        let step = sample.isSalt ? 0.25 : 0.5
+        let latitude = (sample.latitude / step).rounded() * step, longitude = ((sample.longitude / step).rounded() * step).wrappedLongitude
+        if sample.isSalt {
+            var reader = WaterTiles.Reader(.coarse)
+            guard reader.kind(latitude: latitude, longitude: longitude) == .salt else { return sample }
+        }
+        return Sample(latitude: latitude, longitude: longitude, isSalt: sample.isSalt)
+    }
+
     private nonisolated static func temperatures(at places: [Sample]) async -> [Temperature] {
         await withTaskGroup(of: Temperature.self) { group in
             for place in places {
                 group.addTask {
-                    let found = await ForecastService.shared.waterEstimate(latitude: place.latitude, longitude: place.longitude, isSalt: place.isSalt)
+                    let found = await ForecastService.shared.waterEstimate(latitude: place.latitude, longitude: place.longitude, isSalt: place.isSalt, forMap: true)
                     // At sea only the satellite counts: the lake model is wrong there.
                     let isUsable = !place.isSalt || found?.source == .sst
                     return Temperature(latitude: place.latitude, longitude: place.longitude, isSalt: place.isSalt, celsius: isUsable ? found?.tempC : nil)
@@ -417,34 +493,19 @@ final class WaterMapModel {
     }
 
     private static func fetch(latitude: Double, longitude: Double) async -> Cell {
-        async let forecast = ForecastService.shared.forecast(latitude: latitude, longitude: longitude)
-        let weather = await forecast
+        let weather = await ForecastService.shared.forecast(latitude: latitude, longitude: longitude, forMap: true)
         return Cell(latitude: latitude, longitude: longitude, hours: weather.hours, source: weather.source, fetchedAt: weather.fetchedAt)
     }
 
-    private func findTimeZone() async {
-        let center = CLLocation(latitude: region.center.latitude, longitude: region.center.longitude)
-        if let zoneFor, zoneFor.distance(from: center) < 150_000 { return }
-        let found = await SpotSuggestion.lookup(latitude: center.coordinate.latitude, longitude: center.coordinate.longitude)
-        guard !Task.isCancelled else { return }
-        // Out at sea or offline: the zone from the table in the app, or by longitude.
-        let byLongitude = TzLookup.zone(latitude: center.coordinate.latitude, longitude: center.coordinate.longitude)
-            ?? TimeZone(secondsFromGMT: Int((center.coordinate.longitude / 15).rounded()) * 3600) ?? timeZone
-        let zone: TimeZone
-        if found.answered {
-            zone = found.timeZoneID.flatMap(TimeZone.init(identifier:)) ?? byLongitude
-            zoneFor = center
-        } else {
-            // No answer: keep the zone unless it is clearly another part of the world, and ask again.
-            guard abs(byLongitude.secondsFromGMT() - timeZone.secondsFromGMT()) > 3 * 3600 else { return }
-            zone = byLongitude
-        }
-        guard zone != timeZone else { return }
-        timeZone = zone
-        // The chosen hour can lie outside the seven days that start with today over there.
-        setTime(time)
-        // Its days were cut at the old zone's midnight.
-        refreshSelection()
+    /// From the table in the app: no network, and nobody is told where the map looks.
+    private func findTimeZone() {
+        let latitude = region.center.latitude, longitude = region.center.longitude.wrappedLongitude
+        let zone = TzLookup.waterZone(latitude: latitude, longitude: longitude)
+            ?? TimeZone(secondsFromGMT: Int((longitude / 15).rounded()) * 3600) ?? areaZone
+        guard zone != areaZone else { return }
+        let before = timeZone
+        areaZone = zone
+        if !Self.isSameClock(before, timeZone) { setTime(time) }
     }
 
     /// Which waters and which fish are in view, from the bundled maps: works with no signal.
@@ -499,13 +560,16 @@ final class WaterMapModel {
         let grid = grid, species = species, start = today, days = Self.dayCount, calendar = calendar
         guard grid.rows > 0 else { return }
         let all = Self.points(of: grid).map { cells[Self.key($0.latitude, $0.longitude)] }
+        // With weather for some of the area, the rest has no colour rather than a score without it.
+        let needsWeather = all.contains { $0?.hours.isEmpty == false }
+        let near = closestCell(latitude: region.center.latitude, longitude: region.center.longitude)
         let known = Array(temperatures.values)
         let center = region.center, isSalt = centerIsSalt, tide = tide?.station
         scoreTask = Task {
             let work = Task.detached(priority: .userInitiated) { () -> (Scores, [DayOutlooks.ScoredDay], [ClosedRange<Date>])? in
                 let end = calendar.midnight(daysAfter: start, days) ?? start.addingTimeInterval(Double(days) * 86_400)
                 func series(_ cell: Cell?, salt: Bool) -> [Float] {
-                    guard let cell, !Task.isCancelled else { return [] }
+                    guard let cell, !cell.hours.isEmpty || !needsWeather, !Task.isCancelled else { return [] }
                     let context = SpotContext(latitude: cell.latitude, longitude: cell.longitude, water: WaterMapModel.water(latitude: cell.latitude, isSalt: salt),
                                               species: species, waterTempC: WaterMapModel.temperature(known, isSalt: salt, latitude: cell.latitude, longitude: cell.longitude), tide: salt ? tide : nil)
                     return WaterMapModel.curve(context, hours: cell.hours, from: start, to: end).map { Float($0.index) }
@@ -513,9 +577,7 @@ final class WaterMapModel {
                 var scores = Scores(grid: grid, start: start)
                 scores.salt = all.map { series($0, salt: true) }
                 scores.fresh = all.map { series($0, salt: false) }
-                guard !Task.isCancelled,
-                      let near = all.compactMap({ $0 }).min(by: { WaterMapModel.apart(($0.latitude, $0.longitude), (center.latitude, center.longitude)) < WaterMapModel.apart(($1.latitude, $1.longitude), (center.latitude, center.longitude)) })
-                else { return nil }
+                guard !Task.isCancelled, let near else { return nil }
                 let context = SpotContext(latitude: center.latitude, longitude: center.longitude, water: WaterMapModel.water(latitude: center.latitude, isSalt: isSalt),
                                           species: species, waterTempC: WaterMapModel.temperature(known, isSalt: isSalt, latitude: center.latitude, longitude: center.longitude), tide: isSalt ? tide : nil)
                 let scored = WaterMapModel.days(context, hours: near.hours, calendar: calendar)
@@ -527,6 +589,7 @@ final class WaterMapModel {
             centerNights = result.2
             if time < start { time = Date() }
             field = scores.field(at: time)
+            shownTime = time
             rankFish()
         }
     }
@@ -535,7 +598,7 @@ final class WaterMapModel {
 
     /// How well the shown hour suits each fish in view.
     private func rankFish() {
-        guard let near = cells.values.min(by: { distance($0) < distance($1) }) else { return }
+        guard let near = closestCell(latitude: region.center.latitude, longitude: region.center.longitude) ?? cells.values.min(by: { distance($0) < distance($1) }) else { return }
         let sea = seaFish, fresh = freshFish, time = time, center = region.center, tide = tide?.station
         let known = Array(temperatures.values)
         let saltTemp = Self.temperature(known, isSalt: true, latitude: center.latitude, longitude: center.longitude)
@@ -547,8 +610,17 @@ final class WaterMapModel {
                 let sweet = Self.rank(fresh, latitude: center.latitude, longitude: center.longitude, isSalt: false, hours: near.hours, waterTemp: freshTemp, tide: nil, at: time)
                 return Dictionary((salt + sweet).map { ($0.species, $0.index) }, uniquingKeysWith: max)
             }
-            let result = await work.value
+            let result = await withTaskCancellationHandler { await work.value } onCancel: { work.cancel() }
             if !Task.isCancelled { ranked = result }
+        }
+    }
+
+    /// The nearest forecast of the shown area; one without weather only when no other has any.
+    private func closestCell(latitude: Double, longitude: Double) -> Cell? {
+        let all = Self.points(of: grid).compactMap { cells[Self.key($0.latitude, $0.longitude)] }
+        let known = all.filter { !$0.hours.isEmpty }
+        return (known.isEmpty ? all : known).min {
+            Self.apart(($0.latitude, $0.longitude), (latitude, longitude)) < Self.apart(($1.latitude, $1.longitude), (latitude, longitude))
         }
     }
 
@@ -593,6 +665,7 @@ final class WaterMapModel {
     /// Spots tab: from the forecast saved for it, or from the area's where that knows more.
     /// Nil with neither.
     func index(of spot: SpotContext) -> Double? {
+        let time = shownTime
         let own = spotForecasts[Self.key(spot.latitude, spot.longitude)], area = areaCell(at: spot)
         if let own {
             let hours = Self.shown(own.hours, at: time)
@@ -621,11 +694,8 @@ final class WaterMapModel {
 
     /// The nearest forecast of the shown area, for a spot inside it.
     private func areaCell(at spot: SpotContext) -> Cell? {
-        guard grid.rows > 0, field.value(latitude: spot.latitude, longitude: spot.longitude, isSalt: spot.water.isSalt) != nil,
-              let near = Self.points(of: grid).compactMap({ cells[Self.key($0.latitude, $0.longitude)] })
-                .min(by: { Self.apart(($0.latitude, $0.longitude), (spot.latitude, spot.longitude)) < Self.apart(($1.latitude, $1.longitude), (spot.latitude, spot.longitude)) })
-        else { return nil }
-        return near
+        guard grid.rows > 0, field.value(latitude: spot.latitude, longitude: spot.longitude, isSalt: spot.water.isSalt) != nil else { return nil }
+        return closestCell(latitude: spot.latitude, longitude: spot.longitude)
     }
 
     private func index(of spot: SpotContext, hours: [HourConditions], tide: TideStation?) -> Double? {
@@ -635,7 +705,7 @@ final class WaterMapModel {
             context.waterTempC = Self.temperature(Array(temperatures.values), isSalt: spot.water.isSalt, latitude: spot.latitude, longitude: spot.longitude)
         }
         if spot.water.isSalt { context.tide = tide }
-        return Self.curve(context, hours: hours, from: time, to: time).first?.index
+        return Self.curve(context, hours: hours, from: shownTime, to: shownTime).first?.index
     }
 
     // MARK: Tideless seas
@@ -707,12 +777,14 @@ final class WaterMapModel {
     }
 
     private func pick(again water: Picked) {
-        pick(latitude: water.latitude, longitude: water.longitude, isSalt: water.isSalt, name: water.name, isPrecise: water.isPrecise, spot: water.spot)
+        pick(latitude: water.latitude, longitude: water.longitude, isSalt: water.isSalt, name: water.name, isPrecise: water.isPrecise, spot: water.spot, zone: water.spot == nil ? nil : water.zone)
     }
 
-    func pick(latitude: Double, longitude: Double, isSalt: Bool, name: String? = nil, isPrecise: Bool = true, spot: SpotContext? = nil) {
+    /// `zone`: the saved spot's own time zone.
+    func pick(latitude: Double, longitude: Double, isSalt: Bool, name: String? = nil, isPrecise: Bool = true, spot: SpotContext? = nil, zone: TimeZone? = nil) {
         pickTask?.cancel()
-        let start = Picked(latitude: latitude, longitude: longitude, isSalt: isSalt, name: name, isPrecise: isPrecise, spot: spot)
+        let start = Picked(latitude: latitude, longitude: longitude, isSalt: isSalt, name: name, zone: zone ?? TzLookup.waterZone(latitude: latitude, longitude: longitude) ?? areaZone,
+                           isPrecise: isPrecise, spot: spot)
         selection = .water(start)
         // The lake model costs three weather calls: a temperature known close by is as good.
         let known = isSalt || spot != nil ? nil : temperatures.values
@@ -724,6 +796,31 @@ final class WaterMapModel {
             async let place = SpotSuggestion.lookup(latitude: latitude, longitude: longitude)
             async let station = isSalt ? ForecastService.shared.tideStation(latitude: latitude, longitude: longitude) : nil
             var picked = start
+            // What is saved shows at once: a slow server can take twenty seconds.
+            let saved = await Task.detached(priority: .userInitiated) {
+                let service = ForecastService.shared
+                return (forecast: service.cached(latitude: latitude, longitude: longitude), water: service.cachedWaterEstimate(latitude: latitude, longitude: longitude, isSalt: isSalt),
+                        tide: isSalt ? service.cachedTideStation(latitude: latitude, longitude: longitude) : nil)
+            }.value
+            if let old = saved.forecast {
+                picked.hours = old.hours
+                picked.source = .cached
+                picked.fetchedAt = old.fetchedAt
+                picked.waterTemp = known ?? saved.water?.tempC
+                picked.tide = saved.tide
+                await score(&picked)
+                guard !Task.isCancelled else { return }
+                selection = .water(picked)
+            }
+            picked.place = await place
+            picked.name = name ?? picked.place.waterName
+            picked.isPlaced = true
+            if zone == nil, let known = picked.place.timeZoneID.flatMap(TimeZone.init(identifier:)), known != picked.zone {
+                picked.zone = known
+                if !picked.days.isEmpty { await score(&picked) }
+            }
+            guard !Task.isCancelled else { return }
+            selection = .water(picked)
             let weather = await forecast
             picked.hours = weather.hours
             picked.source = weather.source
@@ -731,8 +828,6 @@ final class WaterMapModel {
             let estimate = await water
             picked.waterTemp = known ?? estimate?.tempC
             picked.tide = await station
-            picked.place = await place
-            picked.name = name ?? picked.place.waterName
             guard !Task.isCancelled else { return }
             await finish(picked)
         }
@@ -743,7 +838,7 @@ final class WaterMapModel {
         guard case .water(var picked) = selection, picked.latitude == water.latitude, picked.longitude == water.longitude else { return }
         // Still loading (again): that answer would come back without the spot.
         if picked.isLoading {
-            return pick(latitude: picked.latitude, longitude: picked.longitude, isSalt: picked.isSalt, name: spot.name, isPrecise: picked.isPrecise, spot: spot.context)
+            return pick(latitude: picked.latitude, longitude: picked.longitude, isSalt: picked.isSalt, name: spot.name, isPrecise: picked.isPrecise, spot: spot.context, zone: spot.timeZoneID == nil ? picked.zone : spot.timeZone)
         }
         picked.name = spot.name
         picked.spot = spot.context
@@ -758,24 +853,31 @@ final class WaterMapModel {
     }
 
     private func finish(_ picked: Picked) async {
-        var done = picked, context = picked.context
-        let fish = species, zone = timeZone
-        // A saved spot keeps its own fish until one is chosen on the map.
-        if species != .general || picked.spot == nil { context.species = species }
-        let calendar = calendar, hours = picked.hours, scored = context
-        done.days = await Task.detached(priority: .userInitiated) {
-            WaterMapModel.days(scored, hours: hours, calendar: calendar)
-        }.value
+        var done = picked
+        let fish = species
+        await score(&done)
         guard !Task.isCancelled else { return }
-        // Another fish or time zone in the meantime.
-        guard fish == species, zone == timeZone else { return await finish(picked) }
+        // Another fish in the meantime.
+        guard fish == species else { return await finish(picked) }
         done.isLoading = false
-        done.scoredFor = context.species
         selection = .water(done)
         // Opening a spot can bring a newer forecast: its pin shows the same one.
         if done.spot != nil, !done.hours.isEmpty {
             spotForecasts[Self.key(done.latitude, done.longitude)] = SpotForecast(hours: done.hours, fetchedAt: done.fetchedAt, tide: done.tide)
             spotReads += 1
         }
+    }
+
+    /// The days of a water on its own clock, for the chosen fish.
+    private func score(_ picked: inout Picked) async {
+        var context = picked.context, calendar = Calendar.current
+        calendar.timeZone = picked.zone
+        // A saved spot keeps its own fish until one is chosen on the map.
+        if species != .general || picked.spot == nil { context.species = species }
+        let hours = picked.hours, scored = context, clock = calendar
+        picked.scoredFor = context.species
+        picked.days = await Task.detached(priority: .userInitiated) {
+            WaterMapModel.days(scored, hours: hours, calendar: clock)
+        }.value
     }
 }

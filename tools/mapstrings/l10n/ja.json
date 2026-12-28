@@ -52,5 +52,7 @@
   "map_sea_marmara": "マルマラ海",
   "map_sea_western_baltic": "西バルト海",
   "ios_show_map": "地図を表示",
-  "ios_show_satellite": "衛星写真を表示"
+  "ios_show_satellite": "衛星写真を表示",
+  "map_some_missing": "予報のない地域があります",
+  "ios_search_offline": "検索にはネット接続が必要です"
 }

@@ -475,6 +475,7 @@ private fun Pills(model: WaterMapModel, isRow: Boolean, onFish: () -> Unit) {
             WaterMapModel.Status.TOO_WIDE -> stringResource(R.string.map_zoom_in_forecast)
             WaterMapModel.Status.LOADING -> stringResource(R.string.map_loading_weather)
             WaterMapModel.Status.NO_WEATHER -> stringResource(R.string.map_no_forecast)
+            WaterMapModel.Status.SOME_MISSING -> stringResource(R.string.map_some_missing)
             null -> since?.let { stringResource(R.string.map_saved_forecast, dateAndTime(context, it, model.zone)) }
         }
         if (status != null) Pill(status, null, Color.Unspecified, null)
