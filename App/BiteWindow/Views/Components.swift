@@ -126,6 +126,8 @@ struct ScoreTile: View {
                 .minimumScaleFactor(0.6)
         }
         .padding(.horizontal, 2)
+        // The tile has a fixed size: past this the step's symbol would push the number out.
+        .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
         .foregroundStyle(strong ? BiteScale.onSolid : (index.rounded() < 35 ? Theme.ink2 : color))
         .frame(width: size.width, height: size.height)
         .background(fill(color), in: .rect(cornerRadius: Theme.cellRadius, style: .continuous))
