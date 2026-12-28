@@ -438,19 +438,38 @@ extension BiteWindow {
 struct OutlookBars: View {
     /// One entry per day from today; nil = no forecast or locked.
     let days: [Double?]
+    /// The spot's zone: its days are counted there.
+    let timeZone: TimeZone
     var count = 10
 
     var body: some View {
         HStack(alignment: .bottom, spacing: 3) {
             ForEach(0..<count, id: \.self) { i in
                 let index = i < days.count ? days[i] : nil
-                RoundedRectangle(cornerRadius: 2.5, style: .continuous)
-                    .fill(index.map { $0.rounded() >= 50 ? BiteScale.color($0) : Theme.ink2.opacity(0.45) } ?? Theme.well)
-                    .frame(height: index.map { 5 + 23 * min(1, max(0, ($0 - 20) / 50)) } ?? 5)
-                    .frame(maxWidth: .infinity)
+                VStack(spacing: 3) {
+                    RoundedRectangle(cornerRadius: 2.5, style: .continuous)
+                        .fill(index.map { $0.rounded() >= 50 ? BiteScale.color($0) : Theme.ink2.opacity(0.45) } ?? Theme.well)
+                        .frame(height: index.map { 5 + 23 * min(1, max(0, ($0 - 20) / 50)) } ?? 5)
+                        .frame(height: 28, alignment: .bottom)
+                    Text(verbatim: weekday(i))
+                        .font(.caption2)
+                        .foregroundStyle(.secondary)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.5)
+                }
+                .frame(maxWidth: .infinity)
             }
         }
-        .frame(height: 28, alignment: .bottom)
+        .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
         .accessibilityHidden(true)
+    }
+
+    private func weekday(_ offset: Int) -> String {
+        var calendar = Calendar.current
+        calendar.timeZone = timeZone
+        guard let day = calendar.date(byAdding: .day, value: offset, to: Date()) else { return "" }
+        var style = Date.FormatStyle.dateTime.weekday(.narrow)
+        style.timeZone = timeZone
+        return day.formatted(style)
     }
 }

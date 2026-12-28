@@ -461,7 +461,8 @@ private fun Pills(model: WaterMapModel, isRow: Boolean, onFish: () -> Unit) {
             }
             Icon(Icons.Filled.ExpandMore, null, Modifier.size(18.dp), tint = colors.secondaryText)
         }
-        model.shownDay?.window?.let { window ->
+        // An open water shows its own best hours: here it would not say whose they are.
+        if (model.selection !is WaterMapModel.Selection.Water) model.shownDay?.window?.let { window ->
             val range = unbrokenTimeRange(clock(context, window.start, model.zone), clock(context, window.end, model.zone))
             Pill(stringResource(R.string.map_best_hours, range, window.meanIndex.roundToInt()), Icons.Filled.Schedule, WaterRamp.color(window.meanIndex)) {
                 model.showTime(window.start + (window.end - window.start) / 2)

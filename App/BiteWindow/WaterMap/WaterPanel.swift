@@ -126,6 +126,23 @@ private struct WaterDetails: View {
                 if let point {
                     Text(verbatim: BiteScale.label(point.index)).font(.subheadline.weight(.semibold))
                 }
+                // When to go, before anything else about this water.
+                if let window = model.shownDay?.window, !water.days.isEmpty {
+                    Button { model.setTime(window.start.addingTimeInterval(window.end.timeIntervalSince(window.start) / 2)) } label: {
+                        Label {
+                            Text("Best \("\(window.start.clock(in: model.timeZone))–\(window.end.clock(in: model.timeZone))") · \(window.meanIndex.formatted(.number.precision(.fractionLength(0))))")
+                                .monospacedDigit()
+                                .multilineTextAlignment(.leading)
+                        } icon: {
+                            Image(systemName: "clock.fill")
+                        }
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundStyle(Theme.accent)
+                        .frame(minHeight: 32)
+                        .contentShape(.rect)
+                    }
+                    .buttonStyle(.plain)
+                }
             }
             Spacer(minLength: 0)
             Button("Close", systemImage: "xmark") { model.selection = nil }

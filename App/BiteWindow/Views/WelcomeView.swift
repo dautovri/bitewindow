@@ -215,7 +215,7 @@ private struct SampleHero: View {
                         picked = min(max(base.addingTimeInterval(step), day.span.lowerBound), day.span.upperBound)
                     }
             }
-            Text("Drag along the curve. This preview uses sun and moon only; weather is added once you save a water.")
+            Text("Drag along the curve. This preview uses sun and moon only.")
                 .font(.footnote)
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)

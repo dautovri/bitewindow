@@ -227,6 +227,7 @@ final class WaterMapModel {
     var dayOffset: Int { calendar.dateComponents([.day], from: today, to: dayStart).day ?? 0 }
     var fishCount: Int { Set(seaFish).union(freshFish).count }
     /// The days the bottom bar shows: the tapped water's, else those of the area.
+    var isWaterOpen: Bool { if case .water = selection { true } else { false } }
     var shownDays: [DayOutlooks.ScoredDay] {
         if case .water(let water) = selection, !water.days.isEmpty { return water.days }
         return centerDays

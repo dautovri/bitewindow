@@ -433,7 +433,7 @@ private struct SpotCard: View {
             }
             windowPill
             // The days ahead at a glance; the free tier's days only, the rest as stubs.
-            OutlookBars(days: snapshot.days.enumerated().map { entitlements.isPro || $0.offset < EntitlementManager.freeDays ? $0.element : nil })
+            OutlookBars(days: snapshot.days.enumerated().map { entitlements.isPro || $0.offset < EntitlementManager.freeDays ? $0.element : nil }, timeZone: spot.timeZone)
             if let unavailable = snapshot.unavailable {
                 Group {
                     if let saved = snapshot.savedAt {

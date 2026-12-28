@@ -1,6 +1,5 @@
 package com.dautovri.bitecurve.map
 
-import com.dautovri.bitecurve.ui.localDigits
 import android.content.Context
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -32,6 +31,7 @@ import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Lock
+import androidx.compose.material.icons.filled.Schedule
 import androidx.compose.material.icons.filled.Speed
 import androidx.compose.material.icons.filled.Thermostat
 import androidx.compose.material.icons.filled.Waves
@@ -93,18 +93,21 @@ import com.dautovri.bitecurve.ui.Theme
 import com.dautovri.bitecurve.ui.Well
 import com.dautovri.bitecurve.ui.app
 import com.dautovri.bitecurve.ui.biteLabel
+import com.dautovri.bitecurve.ui.clock
 import com.dautovri.bitecurve.ui.dateAndTime
 import com.dautovri.bitecurve.ui.label
+import com.dautovri.bitecurve.ui.localDigits
 import com.dautovri.bitecurve.ui.temperature
+import com.dautovri.bitecurve.ui.unbrokenTimeRange
 import com.dautovri.bitecurve.ui.weekdayShort
 import com.dautovri.bitecurve.ui.windSpeed
+import kotlin.math.abs
+import kotlin.math.max
+import kotlin.math.roundToInt
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.withContext
-import kotlin.math.abs
-import kotlin.math.max
-import kotlin.math.roundToInt
 
 /** Whether a saved spot is this very water. */
 fun Spot.isAt(water: WaterMapModel.Picked): Boolean = abs(latitude - water.latitude) < 0.0001 && abs(longitude - water.longitude) < 0.0001
@@ -171,6 +174,17 @@ private fun WaterDetails(model: WaterMapModel, water: WaterMapModel.Picked, onOp
                     style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText,
                 )
                 if (point != null) Text(biteLabel(context, point.index), style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, color = colors.bite(point.index))
+                // When to go, before anything else about this water.
+                if (water.days.isNotEmpty()) model.shownDay?.window?.let { window ->
+                    val range = unbrokenTimeRange(clock(context, window.start, model.zone), clock(context, window.end, model.zone))
+                    Row(
+                        Modifier.clickable(role = Role.Button) { model.showTime(window.start + (window.end - window.start) / 2) }.heightIn(min = 32.dp),
+                        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp),
+                    ) {
+                        Icon(Icons.Filled.Schedule, null, Modifier.size(18.dp), tint = colors.accent)
+                        Text(stringResource(R.string.map_best_hours, range, window.meanIndex.roundToInt()), style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, color = colors.accent)
+                    }
+                }
             }
             FilledTonalIconButton(model::close) { Icon(Icons.Filled.Close, stringResource(R.string.close)) }
         }

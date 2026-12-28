@@ -77851,288 +77851,288 @@
         }
       }
     },
-    "Drag along the curve. This preview uses sun and moon only; weather is added once you save a water.": {
+    "Drag along the curve. This preview uses sun and moon only.": {
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "اسحب على طول المنحنى. تستخدم هذه المعاينة الشمس والقمر فقط؛ ويُضاف الطقس بعد حفظ مسطح مائي."
+            "value": "اسحب على طول المنحنى. تستخدم هذه المعاينة الشمس والقمر فقط."
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "বক্ররেখা বরাবর টানুন। এই প্রিভিউ শুধু সূর্য ও চাঁদ ব্যবহার করে; জলাশয় সংরক্ষণ করলে আবহাওয়া যোগ হয়।"
+            "value": "বক্ররেখা বরাবর টানুন। এই প্রিভিউ শুধু সূর্য ও চাঁদ ব্যবহার করে।"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arrossega al llarg de la corba. Aquesta previsualització només fa servir el sol i la lluna; el temps s’afegeix quan desis una aigua."
+            "value": "Arrossega al llarg de la corba. Aquesta previsualització només fa servir el sol i la lluna."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Táhněte po křivce. Tento náhled používá jen Slunce a Měsíc; počasí se přidá, jakmile uložíte vodu."
+            "value": "Táhněte po křivce. Tento náhled používá jen Slunce a Měsíc."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Træk langs kurven. Denne forhåndsvisning bruger kun sol og måne; vejret kommer med, når du gemmer et vand."
+            "value": "Træk langs kurven. Denne forhåndsvisning bruger kun sol og måne."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zieh entlang der Kurve. Diese Vorschau nutzt nur Sonne und Mond; das Wetter kommt dazu, sobald du ein Gewässer speicherst."
+            "value": "Zieh entlang der Kurve. Diese Vorschau nutzt nur Sonne und Mond."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Σύρε κατά μήκος της καμπύλης. Αυτή η προεπισκόπηση χρησιμοποιεί μόνο ήλιο και σελήνη· ο καιρός προστίθεται μόλις αποθηκεύσεις ένα νερό."
+            "value": "Σύρε κατά μήκος της καμπύλης. Αυτή η προεπισκόπηση χρησιμοποιεί μόνο ήλιο και σελήνη."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desliza por la curva. Esta vista previa solo usa el sol y la luna; el tiempo se añade al guardar un agua."
+            "value": "Desliza por la curva. Esta vista previa solo usa el sol y la luna."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Desliza a lo largo de la curva. Esta vista previa solo usa el sol y la luna; el clima se agrega al guardar un agua."
+            "value": "Desliza a lo largo de la curva. Esta vista previa solo usa el sol y la luna."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vedä käyrää pitkin. Esikatselu käyttää vain aurinkoa ja kuuta; sää lisätään, kun tallennat vesistön."
+            "value": "Vedä käyrää pitkin. Esikatselu käyttää vain aurinkoa ja kuuta."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Faites glisser le long de la courbe. Cet aperçu n’utilise que le soleil et la lune ; la météo s’ajoute dès que vous enregistrez un plan d’eau."
+            "value": "Faites glisser le long de la courbe. Cet aperçu n’utilise que le soleil et la lune."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Faites glisser le long de la courbe. Cet aperçu n’utilise que le soleil et la lune; la météo s’ajoute dès que vous enregistrez un plan d’eau."
+            "value": "Faites glisser le long de la courbe. Cet aperçu n’utilise que le soleil et la lune."
           }
         },
         "gu": {
           "stringUnit": {
             "state": "translated",
-            "value": "વળાંક પર ખેંચો. આ પૂર્વાવલોકન ફક્ત સૂર્ય અને ચંદ્રનો ઉપયોગ કરે છે; પાણી સાચવો પછી હવામાન ઉમેરાય છે."
+            "value": "વળાંક પર ખેંચો. આ પૂર્વાવલોકન ફક્ત સૂર્ય અને ચંદ્રનો ઉપયોગ કરે છે."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "גרור לאורך העקומה. התצוגה המקדימה משתמשת רק בשמש ובירח; מזג האוויר מתווסף כשתשמור מקום מים."
+            "value": "גרור לאורך העקומה. התצוגה המקדימה משתמשת רק בשמש ובירח."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "कर्व पर खींचें। यह प्रीव्यू केवल सूरज और चाँद का उपयोग करता है; पानी सहेजने पर मौसम जुड़ जाता है।"
+            "value": "कर्व पर खींचें। यह प्रीव्यू केवल सूरज और चाँद का उपयोग करता है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Povuci duž krivulje. Ovaj pregled koristi samo sunce i mjesec; vrijeme se dodaje kad spremiš vodu."
+            "value": "Povuci duž krivulje. Ovaj pregled koristi samo sunce i mjesec."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Húzd végig a görbén. Ez az előnézet csak a napot és a holdat használja; az időjárás a víz mentése után kerül bele."
+            "value": "Húzd végig a görbén. Ez az előnézet csak a napot és a holdat használja."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Geser di sepanjang kurva. Pratinjau ini hanya memakai matahari dan bulan; cuaca ditambahkan setelah Anda menyimpan perairan."
+            "value": "Geser di sepanjang kurva. Pratinjau ini hanya memakai matahari dan bulan."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trascina lungo la curva. Questa anteprima usa solo sole e luna; il meteo si aggiunge quando salvi un'acqua."
+            "value": "Trascina lungo la curva. Questa anteprima usa solo sole e luna."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "カーブに沿ってドラッグ。このプレビューは太陽と月のみを使用します。釣り場を保存すると天気が加わります。"
+            "value": "カーブに沿ってドラッグ。このプレビューは太陽と月のみを使用します。"
           }
         },
         "kn": {
           "stringUnit": {
             "state": "translated",
-            "value": "ವಕ್ರರೇಖೆಯ ಉದ್ದಕ್ಕೂ ಎಳೆಯಿರಿ. ಈ ಮುನ್ನೋಟ ಸೂರ್ಯ ಮತ್ತು ಚಂದ್ರನನ್ನು ಮಾತ್ರ ಬಳಸುತ್ತದೆ; ನೀರನ್ನು ಉಳಿಸಿದಾಗ ಹವಾಮಾನ ಸೇರುತ್ತದೆ."
+            "value": "ವಕ್ರರೇಖೆಯ ಉದ್ದಕ್ಕೂ ಎಳೆಯಿರಿ. ಈ ಮುನ್ನೋಟ ಸೂರ್ಯ ಮತ್ತು ಚಂದ್ರನನ್ನು ಮಾತ್ರ ಬಳಸುತ್ತದೆ."
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "곡선을 따라 드래그하세요. 이 미리보기는 해와 달만 사용합니다. 낚시터를 저장하면 날씨가 추가됩니다."
+            "value": "곡선을 따라 드래그하세요. 이 미리보기는 해와 달만 사용합니다."
           }
         },
         "ml": {
           "stringUnit": {
             "state": "translated",
-            "value": "വക്രത്തിലൂടെ വലിക്കുക. ഈ പ്രിവ്യൂ സൂര്യനും ചന്ദ്രനും മാത്രം ഉപയോഗിക്കുന്നു; ജലാശയം സേവ് ചെയ്താൽ കാലാവസ്ഥ ചേർക്കും."
+            "value": "വക്രത്തിലൂടെ വലിക്കുക. ഈ പ്രിവ്യൂ സൂര്യനും ചന്ദ്രനും മാത്രം ഉപയോഗിക്കുന്നു."
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "वक्ररेषेवर ड्रॅग करा. हे पूर्वावलोकन फक्त सूर्य आणि चंद्र वापरते; पाणी जतन केल्यावर हवामान जोडले जाते."
+            "value": "वक्ररेषेवर ड्रॅग करा. हे पूर्वावलोकन फक्त सूर्य आणि चंद्र वापरते."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seret sepanjang lengkung. Pratonton ini hanya menggunakan matahari dan bulan; cuaca ditambah setelah anda menyimpan perairan."
+            "value": "Seret sepanjang lengkung. Pratonton ini hanya menggunakan matahari dan bulan."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dra langs kurven. Denne forhåndsvisningen bruker bare sol og måne; været legges til når du lagrer et vann."
+            "value": "Dra langs kurven. Denne forhåndsvisningen bruker bare sol og måne."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sleep langs de curve. Deze preview gebruikt alleen zon en maan; het weer komt erbij zodra je een water bewaart."
+            "value": "Sleep langs de curve. Deze preview gebruikt alleen zon en maan."
           }
         },
         "or": {
           "stringUnit": {
             "state": "translated",
-            "value": "ବକ୍ରରେଖା ଉପରେ ଡ୍ରାଗ୍ କରନ୍ତୁ। ଏହି ପ୍ରିଭ୍ୟୁ କେବଳ ସୂର୍ଯ୍ୟ ଓ ଚନ୍ଦ୍ର ବ୍ୟବହାର କରେ; ଜଳାଶୟ ସେଭ୍ କଲା ପରେ ପାଣିପାଗ ଯୋଡ଼ାଯାଏ।"
+            "value": "ବକ୍ରରେଖା ଉପରେ ଡ୍ରାଗ୍ କରନ୍ତୁ। ଏହି ପ୍ରିଭ୍ୟୁ କେବଳ ସୂର୍ଯ୍ୟ ଓ ଚନ୍ଦ୍ର ବ୍ୟବହାର କରେ।"
           }
         },
         "pa": {
           "stringUnit": {
             "state": "translated",
-            "value": "ਕਰਵ ਦੇ ਨਾਲ ਖਿੱਚੋ। ਇਹ ਝਲਕ ਸਿਰਫ਼ ਸੂਰਜ ਅਤੇ ਚੰਨ ਵਰਤਦੀ ਹੈ; ਪਾਣੀ ਸੰਭਾਲਣ ਤੋਂ ਬਾਅਦ ਮੌਸਮ ਜੁੜ ਜਾਂਦਾ ਹੈ।"
+            "value": "ਕਰਵ ਦੇ ਨਾਲ ਖਿੱਚੋ। ਇਹ ਝਲਕ ਸਿਰਫ਼ ਸੂਰਜ ਅਤੇ ਚੰਨ ਵਰਤਦੀ ਹੈ।"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przesuń wzdłuż krzywej. Podgląd uwzględnia tylko słońce i księżyc; pogoda dojdzie po zapisaniu wody."
+            "value": "Przesuń wzdłuż krzywej. Podgląd uwzględnia tylko słońce i księżyc."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arraste pela curva. Esta prévia usa só sol e lua; o clima entra quando você salva uma água."
+            "value": "Arraste pela curva. Esta prévia usa só sol e lua."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Arraste ao longo da curva. Esta pré-visualização usa só o sol e a lua; a meteorologia é adicionada quando guardar uma água."
+            "value": "Arraste ao longo da curva. Esta pré-visualização usa só o sol e a lua."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trage de-a lungul curbei. Previzualizarea folosește doar soarele și luna; vremea se adaugă după ce salvezi o apă."
+            "value": "Trage de-a lungul curbei. Previzualizarea folosește doar soarele și luna."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ведите по кривой. Этот предпросмотр учитывает только солнце и луну; погода добавится, когда вы сохраните водоём."
+            "value": "Ведите по кривой. Этот предпросмотр учитывает только солнце и луну."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ťahajte po krivke. Náhľad používa len slnko a mesiac; počasie sa pridá po uložení vody."
+            "value": "Ťahajte po krivke. Náhľad používa len slnko a mesiac."
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Povlecite po krivulji. Ta predogled upošteva le sonce in luno; vreme se doda, ko shranite vodo."
+            "value": "Povlecite po krivulji. Ta predogled upošteva le sonce in luno."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dra längs kurvan. Förhandsvisningen använder bara sol och måne; väder läggs till när du sparar ett vatten."
+            "value": "Dra längs kurvan. Förhandsvisningen använder bara sol och måne."
           }
         },
         "ta": {
           "stringUnit": {
             "state": "translated",
-            "value": "வளைவின் மீது இழுக்கவும். இந்த முன்னோட்டம் சூரியன், சந்திரனை மட்டுமே பயன்படுத்துகிறது; நீர்நிலையைச் சேமித்ததும் வானிலை சேர்க்கப்படும்."
+            "value": "வளைவின் மீது இழுக்கவும். இந்த முன்னோட்டம் சூரியன், சந்திரனை மட்டுமே பயன்படுத்துகிறது."
           }
         },
         "te": {
           "stringUnit": {
             "state": "translated",
-            "value": "వక్రరేఖ వెంట లాగండి. ఈ ప్రివ్యూ సూర్యుడు, చంద్రుడిని మాత్రమే వాడుతుంది; నీటిని సేవ్ చేసిన తర్వాత వాతావరణం జోడించబడుతుంది."
+            "value": "వక్రరేఖ వెంట లాగండి. ఈ ప్రివ్యూ సూర్యుడు, చంద్రుడిని మాత్రమే వాడుతుంది."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ลากไปตามเส้นกราฟ ตัวอย่างนี้ใช้เฉพาะดวงอาทิตย์และดวงจันทร์ สภาพอากาศจะเพิ่มเมื่อคุณบันทึกแหล่งน้ำ"
+            "value": "ลากไปตามเส้นกราฟ ตัวอย่างนี้ใช้เฉพาะดวงอาทิตย์และดวงจันทร์"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eğri boyunca sürükleyin. Bu önizleme yalnızca güneş ve ayı kullanır; bir su kaydettiğinizde hava durumu eklenir."
+            "value": "Eğri boyunca sürükleyin. Bu önizleme yalnızca güneş ve ayı kullanır."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ведіть уздовж кривої. Цей попередній перегляд враховує лише сонце й місяць; погода додається, щойно ви збережете водойму."
+            "value": "Ведіть уздовж кривої. Цей попередній перегляд враховує лише сонце й місяць."
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "منحنی کے ساتھ گھسیٹیں۔ یہ پیش منظر صرف سورج اور چاند استعمال کرتا ہے؛ پانی محفوظ کرنے پر موسم شامل ہو جاتا ہے۔"
+            "value": "منحنی کے ساتھ گھسیٹیں۔ یہ پیش منظر صرف سورج اور چاند استعمال کرتا ہے۔"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kéo dọc theo đường cong. Bản xem trước này chỉ dùng mặt trời và mặt trăng; thời tiết được thêm khi bạn lưu một vùng nước."
+            "value": "Kéo dọc theo đường cong. Bản xem trước này chỉ dùng mặt trời và mặt trăng."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "沿曲线拖动。此预览仅使用太阳和月亮；保存水域后会加入天气。"
+            "value": "沿曲线拖动。此预览仅使用太阳和月亮。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "沿曲線拖移。此預覽僅使用太陽和月亮；儲存水域後會加入天氣。"
+            "value": "沿曲線拖移。此預覽僅使用太陽和月亮。"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Drag along the curve. This preview uses sun and moon only; weather is added once you save a spot."
+            "value": "Drag along the curve. This preview uses sun and moon only."
           }
         }
       }

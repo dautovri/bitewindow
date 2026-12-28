@@ -333,7 +333,8 @@ private struct WaterPills: View {
             .buttonStyle(.plain)
             .waterGlass(.capsule, interactive: true)
 
-            if let day = model.shownDay, let window = day.window {
+            // An open water shows its own best hours: here it would not say whose they are.
+            if !model.isWaterOpen, let day = model.shownDay, let window = day.window {
                 Button { model.setTime(window.start.addingTimeInterval(window.end.timeIntervalSince(window.start) / 2)) } label: {
                     Label {
                         Text("Best \("\(window.start.formatted(clock))–\(window.end.formatted(clock))") · \(window.meanIndex.formatted(.number.precision(.fractionLength(0))))")
