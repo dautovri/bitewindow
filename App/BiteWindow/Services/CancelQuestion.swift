@@ -28,14 +28,21 @@ nonisolated enum CancelReason: String, CaseIterable, Sendable {
 }
 
 nonisolated enum CancelQuestion {
+    /// The period the person has answered or closed the question for.
     static let askedKey = "cancelQuestion.asked"
+    /// The period "the question was shown" was last counted for.
+    static let shownKey = "cancelQuestion.shown"
 
     /// The running period of a subscription bought here whose renewal is off, nil if there is none
-    /// or a plan that does renew is also running.
+    /// a plan that does renew is also running, or a lifetime purchase makes the plan moot
+    /// (its product id contains "lifetime").
     static func cancelledPeriod() async -> String? {
         var cancelled: String?
         for await result in Transaction.currentEntitlements {
-            guard case .verified(let transaction) = result, transaction.productType == .autoRenewable,
+            guard case .verified(let transaction) = result else { continue }
+            if transaction.productType == .nonConsumable, transaction.revocationDate == nil,
+               transaction.productID.localizedCaseInsensitiveContains("lifetime") { return nil }
+            guard transaction.productType == .autoRenewable,
                   transaction.revocationDate == nil, transaction.ownershipType == .purchased,
                   let expiry = transaction.expirationDate, expiry > Date(),
                   let status = await transaction.subscriptionStatus,
@@ -76,7 +83,10 @@ nonisolated enum CancelQuestion {
         request.httpBody = try? JSONSerialization.data(withJSONObject: [
             "app": app, "event": event, "platform": platform,
             "appVersion": Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "0",
-            "language": bundle.preferredLocalizations.first ?? "en",
+            // A bundle for one language folder (an in-app language switch) knows only its name.
+            "language": bundle.bundleURL.pathExtension == "lproj"
+                ? bundle.bundleURL.deletingPathExtension().lastPathComponent
+                : bundle.preferredLocalizations.first ?? "en",
         ])
         Task.detached(priority: .background) {
             _ = try? await URLSession(configuration: .ephemeral).data(for: request)
@@ -96,6 +106,8 @@ private struct CancelQuestionSheet: ViewModifier {
     @Environment(\.scenePhase) private var scenePhase
     @State private var period: String?
     @State private var isShown = false
+    /// The app closed the sheet itself (something else needs the screen): ask again later.
+    @State private var closedByApp = false
 
     private var canShow: Bool { isReady && scenePhase == .active }
 
@@ -111,7 +123,10 @@ private struct CancelQuestionSheet: ViewModifier {
         content
             .task(id: canShow) {
                 guard canShow else {
-                    if !isReady { isShown = false }
+                    if !isReady, isShown {
+                        closedByApp = true
+                        isShown = false
+                    }
                     return
                 }
                 // Presenting while another screen is still animating away is dropped.
@@ -122,16 +137,21 @@ private struct CancelQuestionSheet: ViewModifier {
                       let found = CancelQuestion.toAsk(cancelled: cancelled, asked: asked),
                       !forced || period == nil else { return }
                 period = found
+                closedByApp = false
                 isShown = true
             }
-            .sheet(isPresented: $isShown) {
+            .sheet(isPresented: $isShown, onDismiss: {
+                // A tap or a swipe: done with this period.
+                if !closedByApp { UserDefaults.standard.set(period, forKey: CancelQuestion.askedKey) }
+            }) {
                 CancelQuestionView(bundle: bundle) { reason in
                     if let reason { CancelQuestion.send(reason.rawValue, app: app, bundle: bundle) }
                     isShown = false
                 }
                 .onAppear {
-                    UserDefaults.standard.set(period, forKey: CancelQuestion.askedKey)
-                    if countsShown { CancelQuestion.send("cancel_asked", app: app, bundle: bundle) }
+                    guard countsShown, UserDefaults.standard.string(forKey: CancelQuestion.shownKey) != period else { return }
+                    UserDefaults.standard.set(period, forKey: CancelQuestion.shownKey)
+                    CancelQuestion.send("cancel_asked", app: app, bundle: bundle)
                 }
             }
     }
@@ -141,6 +161,7 @@ private struct CancelQuestionSheet: ViewModifier {
 struct CancelQuestionView: View {
     let bundle: Bundle
     let onAnswer: (CancelReason?) -> Void
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     private func text(_ key: String) -> String {
         bundle.localizedString(forKey: key, value: key, table: "CancelQuestion")
@@ -173,7 +194,8 @@ struct CancelQuestionView: View {
         #if os(macOS)
         .frame(minWidth: 420, minHeight: 440)
         #elseif os(iOS)
-        .presentationDetents([.medium, .large])
+        // At the largest text sizes half a screen holds the title and no answer.
+        .presentationDetents(typeSize.isAccessibilitySize ? [.large] : [.medium, .large])
         .modifier(FormSizing())
         #endif
     }
