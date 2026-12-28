@@ -149,6 +149,8 @@ final class WaterMapModel {
     private(set) var surveys = 0
     /// Counts up when the saved spots' own forecasts were read again.
     private(set) var spotReads = 0
+    /// Whether the open water shows beside the map and not in a sheet.
+    @ObservationIgnored var isWide = false
     var selection: Selection? {
         didSet {
             // A water still loading must not come back after it was closed or replaced.

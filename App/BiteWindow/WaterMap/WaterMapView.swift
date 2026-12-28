@@ -97,7 +97,10 @@ struct WaterMapView: View {
                 }
             }
             .animation(.snappy, value: model.selection != nil)
-            .sheet(isPresented: Binding { !isWide && model.selection != nil } set: { if !$0, !isWide { model.selection = nil } }) {
+            .onChange(of: isWide, initial: true) { model.isWide = isWide }
+            // Unfolding takes the sheet away and must keep the water: that call still comes from
+            // the narrow layout, so the width is read from the model.
+            .sheet(isPresented: Binding { !isWide && model.selection != nil } set: { if !$0, !model.isWide { model.selection = nil } }) {
                 WaterPanel(model: model)
                     .presentationDetents([.height(240), .medium, .large])
                     .presentationBackgroundInteraction(.enabled(upThrough: .medium))
