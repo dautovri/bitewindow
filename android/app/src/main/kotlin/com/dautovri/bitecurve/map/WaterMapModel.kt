@@ -292,6 +292,8 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
         surveyWater(atlas, region)
         zoneAt(region.latitude, region.longitude.wrappedLongitude)?.let {
             val before = zone
+            // Those days were cut at the old zone's midnight.
+            if (!isSameClock(areaZone, it)) centerDays = emptyList()
             areaZone = it
             // The chosen hour can lie outside the seven days that start with today over there.
             if (!isSameClock(before, zone)) showTime(time)
@@ -309,6 +311,7 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
         val wanted = new.points
         val missing = wanted.filter { cells[it]?.isFresh != true }
         val water = temperaturePlaces(region, new.step)
+        var isNew = false
         if (missing.isNotEmpty() || water.isNotEmpty()) {
             if (missing.isNotEmpty()) status = Status.LOADING
             showSaved(missing, water, region)
@@ -319,6 +322,7 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
                     // An answer without weather never replaces a forecast.
                     if (cell.forecast.hours.isEmpty() && cells[key]?.forecast?.hours?.isNotEmpty() == true) continue
                     cells[key] = cell
+                    if (cell.forecast.source == Forecast.Source.LIVE) isNew = true
                 }
                 for (t in warmth.awaitAll()) temperatures[Triple(t.latitude, t.longitude, t.isSalt)] = t
             }
@@ -341,7 +345,7 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
             retries = 0
             // Signal again: the open water gets its fresh forecast too.
             val water = (selection as? Selection.Water)?.water
-            if (used.isNotEmpty() && water != null && !water.isLoading && water.forecast?.source != Forecast.Source.LIVE) pick(again = water)
+            if (isNew && water != null && !water.isLoading && water.forecast?.source != Forecast.Source.LIVE) pick(again = water)
         }
     }
 
@@ -718,6 +722,7 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
                 regionCode = place?.countryCode, town = place?.let { it.locality ?: it.subAdminArea ?: it.adminArea },
                 name = name ?: mapName?.invoke(latitude, longitude), isPlaced = true,
             )
+            if (picked.days.isNotEmpty()) picked = scored(picked)
             show(Selection.Water(picked))
             finish(picked.copy(forecast = forecast.await(), waterTemp = warmth.await(), tide = station.await()))
         }
@@ -726,17 +731,21 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
     private fun pick(again: Picked) = pick(again.latitude, again.longitude, again.isSalt, again.name, again.isPrecise, again.spot, again.zone.takeIf { again.spot != null })
 
     private fun rescoreSelection() {
-        val picked = (selection as? Selection.Water)?.water?.takeIf { !it.isLoading } ?: return
+        val picked = (selection as? Selection.Water)?.water ?: return
+        if (picked.isLoading) {
+            // What is saved shows already: its score follows, and the download goes on.
+            if (picked.days.isNotEmpty()) viewModelScope.launch {
+                val done = scored(picked)
+                if ((selection as? Selection.Water)?.water === picked) show(Selection.Water(done))
+            }
+            return
+        }
         pickJob?.cancel()
         pickJob = viewModelScope.launch { finish(picked) }
     }
 
     private suspend fun finish(picked: Picked) {
-        val fish = species
-        val done = scored(picked)
-        // Another fish in the meantime.
-        if (fish != species) return finish(picked)
-        show(Selection.Water(done.copy(isLoading = false)))
+        show(Selection.Water(scored(picked).copy(isLoading = false)))
         // Opening a spot can bring a newer forecast: its pin shows the same one.
         if (picked.spot != null && picked.hours.isNotEmpty()) {
             spotForecasts[picked.latitude to picked.longitude] = SpotForecast(picked.hours, picked.forecast?.fetchedAt, picked.tide)
@@ -747,9 +756,11 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
     /** The days of a water on its own clock, for the chosen fish. */
     private suspend fun scored(picked: Picked): Picked {
         // A saved spot keeps its own fish until one is chosen on the map.
-        val context = if (species != Species.GENERAL || picked.spot == null) picked.context.copy(species = species) else picked.context
+        val fish = species
+        val context = if (fish != Species.GENERAL || picked.spot == null) picked.context.copy(species = fish) else picked.context
         val days = withContext(Dispatchers.Default) { days(context, picked.hours, picked.zone) }
-        return picked.copy(days = days, scoredFor = context.species)
+        // Another fish in the meantime: once more.
+        return if (fish != species) scored(picked) else picked.copy(days = days, scoredFor = context.species)
     }
 
     /** Saves a water as a spot, with the country's usual fish and the right time zone. Port of SpotSaver.swift. */
@@ -760,7 +771,7 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
             name = name.trim().take(60).ifEmpty { app.getString(R.string.spot_x, app.store.data.value.spots.size + 1) },
             latitude = water.latitude, longitude = water.longitude, waterRaw = kind.raw,
             speciesRaw = Species.defaultSpecies(country, kind, water.latitude, water.longitude).raw,
-            timeZoneId = SpotTimeZone.zoneAt(app, water.latitude, water.longitude),
+            timeZoneId = SpotTimeZone.waterZoneAt(app, water.latitude, water.longitude),
         )
         app.store.addSpot(spot)
         // From here on it is scored with the spot's own fish, like its pin and the Spots tab.

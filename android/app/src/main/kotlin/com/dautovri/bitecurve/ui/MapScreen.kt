@@ -471,14 +471,16 @@ private fun Pills(model: WaterMapModel, isRow: Boolean, onFish: () -> Unit) {
             Pill(stringResource(R.string.map_best_nearby, best.index.roundToInt()), Icons.Filled.Place, WaterRamp.color(best.index)) { model.pick(best.latitude, best.longitude, best.isSalt, isPrecise = model.isClose) }
         }
         val since = model.offlineSince
+        val saved = since?.let { stringResource(R.string.map_saved_forecast, dateAndTime(context, it, model.zone)) }
         val status = when (model.status) {
             WaterMapModel.Status.TOO_WIDE -> stringResource(R.string.map_zoom_in_forecast)
             WaterMapModel.Status.LOADING -> stringResource(R.string.map_loading_weather)
             WaterMapModel.Status.NO_WEATHER -> stringResource(R.string.map_no_forecast)
             WaterMapModel.Status.SOME_MISSING -> stringResource(R.string.map_some_missing)
-            null -> since?.let { stringResource(R.string.map_saved_forecast, dateAndTime(context, it, model.zone)) }
+            null -> saved
         }
         if (status != null) Pill(status, null, Color.Unspecified, null)
+        if (saved != null && model.status == WaterMapModel.Status.SOME_MISSING) Pill(saved, null, Color.Unspecified, null)
     }
     // Beside each other on a short screen.
     if (isRow) Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) { pills() }

@@ -125,7 +125,7 @@ final class Spot {
     var timeZone: TimeZone {
         if let zone = timeZoneID.flatMap(TimeZone.init(identifier:)) { return zone }
         // No geocoder answer yet (offline, or out at sea): the zone from the table in the app.
-        if let zone = TzLookup.zone(latitude: latitude, longitude: longitude) { return zone }
+        if let zone = TzLookup.waterZone(latitude: latitude, longitude: longitude) { return zone }
         // Only if the table cannot be read: a spot near the phone's own offset keeps the phone's
         // zone and daylight saving, one far away gets the offset its longitude implies.
         let guess = Int((longitude / 15).rounded()) * 3600

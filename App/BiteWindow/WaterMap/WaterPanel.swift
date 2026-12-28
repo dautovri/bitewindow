@@ -124,7 +124,7 @@ private struct WaterDetails: View {
                     .fixedSize(horizontal: false, vertical: true)
                 Text(verbatim: details).font(.subheadline).foregroundStyle(.secondary)
                 if let point {
-                    Text(verbatim: BiteScale.label(point.index)).font(.subheadline.weight(.semibold)).foregroundStyle(BiteScale.color(point.index))
+                    Text(verbatim: BiteScale.label(point.index)).font(.subheadline.weight(.semibold))
                 }
             }
             Spacer(minLength: 0)
@@ -152,8 +152,8 @@ private struct WaterDetails: View {
 
     private var sourceNote: LocalizedStringKey? {
         switch water.source {
-        case _ where water.isLoading: nil
         case .live, .sample: nil
+        case .cached where water.isLoading && water.hours.isEmpty: nil
         case .cached where water.hours.isEmpty: "No forecast yet: this score counts light, moon and tide only."
         case .cached: "No fresh forecast. This one is from \(water.fetchedAt?.formatted(date: .abbreviated, time: .shortened) ?? "–")."
         }

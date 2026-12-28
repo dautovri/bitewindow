@@ -334,8 +334,9 @@ final class WaterMapModel {
         let wanted = Self.points(of: new)
         let missing = wanted.filter { cells[Self.key($0.latitude, $0.longitude)]?.isFresh != true }
         let water = temperaturePlaces(step: new.step)
+        isLoading = !missing.isEmpty
+        var isNew = false
         if !missing.isEmpty || !water.isEmpty {
-            isLoading = !missing.isEmpty
             await showSaved(missing, water)
             guard !Task.isCancelled else { return }
             async let warmth = Self.temperatures(at: water)
@@ -346,15 +347,16 @@ final class WaterMapModel {
                     // An answer without weather never replaces a forecast.
                     if cell.hours.isEmpty, let old = cells[key], !old.hours.isEmpty { continue }
                     cells[key] = cell
+                    if cell.source == .live { isNew = true }
                 }
             }
             for found in await warmth { temperatures[Self.key(found)] = found }
-            isLoading = false
         }
         guard !Task.isCancelled else { return }
         let used = wanted.compactMap { cells[Self.key($0.latitude, $0.longitude)] }
         await loadTide()
         guard !Task.isCancelled else { return }
+        isLoading = false
         isWithoutWeather = !used.isEmpty && used.allSatisfy { $0.hours.isEmpty }
         isPartial = !isWithoutWeather && used.contains { $0.hours.isEmpty }
         offlineSince = used.filter { $0.source == .cached && !$0.hours.isEmpty }.compactMap(\.fetchedAt).min()
@@ -366,7 +368,7 @@ final class WaterMapModel {
         } else {
             retries = 0
             // Signal again: the open water gets its fresh forecast too.
-            if case .water(let water) = selection, !water.isLoading, water.source == .cached, !used.isEmpty { pick(again: water) }
+            if case .water(let water) = selection, !water.isLoading, water.source == .cached, isNew { pick(again: water) }
         }
     }
 
@@ -504,6 +506,8 @@ final class WaterMapModel {
             ?? TimeZone(secondsFromGMT: Int((longitude / 15).rounded()) * 3600) ?? areaZone
         guard zone != areaZone else { return }
         let before = timeZone
+        // Those days were cut at the old zone's midnight.
+        if !Self.isSameClock(areaZone, zone) { centerDays = [] }
         areaZone = zone
         if !Self.isSameClock(before, timeZone) { setTime(time) }
     }
@@ -817,8 +821,8 @@ final class WaterMapModel {
             picked.isPlaced = true
             if zone == nil, let known = picked.place.timeZoneID.flatMap(TimeZone.init(identifier:)), known != picked.zone {
                 picked.zone = known
-                if !picked.days.isEmpty { await score(&picked) }
             }
+            if !picked.days.isEmpty { await score(&picked) }
             guard !Task.isCancelled else { return }
             selection = .water(picked)
             let weather = await forecast
@@ -847,18 +851,25 @@ final class WaterMapModel {
     }
 
     private func refreshSelection() {
-        guard case .water(let picked) = selection, !picked.isLoading else { return }
+        guard case .water(let picked) = selection else { return }
+        guard !picked.isLoading else {
+            // What is saved shows already: its score follows, and the download goes on.
+            if picked.days.isEmpty { return }
+            Task {
+                var done = picked
+                await score(&done)
+                if case .water(let now) = selection, now == picked { selection = .water(done) }
+            }
+            return
+        }
         pickTask?.cancel()
         pickTask = Task { await finish(picked) }
     }
 
     private func finish(_ picked: Picked) async {
         var done = picked
-        let fish = species
         await score(&done)
         guard !Task.isCancelled else { return }
-        // Another fish in the meantime.
-        guard fish == species else { return await finish(picked) }
         done.isLoading = false
         selection = .water(done)
         // Opening a spot can bring a newer forecast: its pin shows the same one.
@@ -870,14 +881,21 @@ final class WaterMapModel {
 
     /// The days of a water on its own clock, for the chosen fish.
     private func score(_ picked: inout Picked) async {
-        var context = picked.context, calendar = Calendar.current
+        var calendar = Calendar.current
         calendar.timeZone = picked.zone
-        // A saved spot keeps its own fish until one is chosen on the map.
-        if species != .general || picked.spot == nil { context.species = species }
-        let hours = picked.hours, scored = context, clock = calendar
-        picked.scoredFor = context.species
-        picked.days = await Task.detached(priority: .userInitiated) {
-            WaterMapModel.days(scored, hours: hours, calendar: clock)
-        }.value
+        let hours = picked.hours, clock = calendar
+        var fish: Species
+        repeat {
+            fish = species
+            var context = picked.context
+            // A saved spot keeps its own fish until one is chosen on the map.
+            if fish != .general || picked.spot == nil { context.species = fish }
+            let scored = context
+            picked.scoredFor = scored.species
+            picked.days = await Task.detached(priority: .userInitiated) {
+                WaterMapModel.days(scored, hours: hours, calendar: clock)
+            }.value
+            // Another fish in the meantime: once more.
+        } while fish != species && !Task.isCancelled
     }
 }

@@ -192,7 +192,7 @@ private fun WaterDetails(model: WaterMapModel, water: WaterMapModel.Picked, onOp
         TitledCard(stringResource(R.string.map_this_week)) { WeekColumns(model, water.days, isPro, onPaywall) }
         FishHere(model, water, living, ranked)
         if (isPro) BiteCard { FactorBreakdown(factors(water, point, hasTide)) }
-        val note = water.forecast?.takeIf { !water.isLoading }?.let { forecast ->
+        val note = water.forecast?.takeIf { !water.isLoading || it.hours.isNotEmpty() }?.let { forecast ->
             when {
                 forecast.source == Forecast.Source.LIVE -> null
                 forecast.hours.isEmpty() -> stringResource(R.string.map_no_forecast_yet)

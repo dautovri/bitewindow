@@ -78,7 +78,7 @@ object SpotTimeZone {
     /** Gives a spot saved without a zone (or with an unknown one) its zone. */
     fun resolveIfNeeded(context: Context, store: Store, spot: Spot) {
         if (spot.timeZoneId != null) return
-        val zone = zoneAt(context, spot.latitude, spot.longitude) ?: return
+        val zone = waterZoneAt(context, spot.latitude, spot.longitude) ?: return
         store.updateSpot(spot.id) { it.copy(timeZoneId = zone) }
     }
 }

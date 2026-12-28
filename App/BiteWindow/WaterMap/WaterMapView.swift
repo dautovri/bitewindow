@@ -86,6 +86,8 @@ struct WaterMapView: View {
                         }
                     }
                     .padding(12)
+                    // Controls over the map: larger still and there is no map left to see.
+                    .dynamicTypeSize(...DynamicTypeSize.accessibility2)
                 }
                 if isWide, model.selection != nil {
                     WaterPanel(model: model)
@@ -355,9 +357,7 @@ private struct WaterPills: View {
                 .waterGlass(.capsule, interactive: true)
             }
 
-            if let status {
-                Text(status).pill().waterGlass(.capsule)
-            }
+            ForEach(Array(status.enumerated()), id: \.offset) { Text($1).pill().waterGlass(.capsule) }
         }
         .onChange(of: BestKey(look: model.look, surveys: model.surveys), initial: true) { best = model.bestNearby() }
     }
@@ -379,13 +379,13 @@ private struct WaterPills: View {
         return "Fish in this area: \(model.fishCount)"
     }
 
-    private var status: LocalizedStringKey? {
-        if model.isTooWide { return "Zoom in to see the forecast" }
-        if model.isLoading { return "Loading weather…" }
-        if model.isWithoutWeather { return "No forecast: light, moon and tide only" }
-        if model.isPartial { return "Some areas have no forecast" }
-        if let since = model.offlineSince { return "Saved forecast from \(since.formatted(date: .abbreviated, time: .shortened))" }
-        return nil
+    private var status: [LocalizedStringKey] {
+        if model.isTooWide { return ["Zoom in to see the forecast"] }
+        if model.isLoading { return ["Loading weather…"] }
+        if model.isWithoutWeather { return ["No forecast: light, moon and tide only"] }
+        var out: [LocalizedStringKey] = model.isPartial ? ["Some areas have no forecast"] : []
+        if let since = model.offlineSince { out.append("Saved forecast from \(since.formatted(date: .abbreviated, time: .shortened))") }
+        return out
     }
 }
 
@@ -492,11 +492,11 @@ private struct HourBar: View {
                     .frame(height: 78)
 
                 HStack(spacing: 10) {
-                    Text("Slow").font(.caption2).foregroundStyle(.secondary)
+                    Text("Slow").font(.caption2).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.6)
                     WaterRamp.gradient.frame(width: 90, height: 6).clipShape(.capsule)
-                    Text("Strong bite").font(.caption2).foregroundStyle(.secondary)
-                    Spacer()
-                    Text(verbatim: "\u{F8FF} Weather").font(.caption2).foregroundStyle(.secondary)
+                    Text("Strong bite").font(.caption2).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.6)
+                    Spacer(minLength: 0)
+                    Text(verbatim: "\u{F8FF} Weather").font(.caption2).foregroundStyle(.secondary).fixedSize()
                     Button("About this map", systemImage: "info.circle") { showLegend = true }
                         .labelStyle(.iconOnly)
                         .buttonStyle(.plain)
@@ -510,8 +510,8 @@ private struct HourBar: View {
         .padding(.horizontal, 14)
         .padding(.vertical, isFolded ? 6 : 12)
         .waterGlass(.rect(cornerRadius: 24))
-        // It floats over the map and must leave room for it.
-        .dynamicTypeSize(...DynamicTypeSize.accessibility1)
+        // Larger, the hours under the curve run into each other.
+        .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
     }
 
     private func name(_ day: Date) -> String {
