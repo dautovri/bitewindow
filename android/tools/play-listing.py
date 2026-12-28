@@ -5,6 +5,7 @@
     python3 tools/play-listing.py --check [--texts]    # Google validates the change, then it is discarded
     python3 tools/play-listing.py --go [--texts]       # puts the listing live
     ... --tracks alpha,internal --version-code 9       # also gives that uploaded build its release notes
+    ... --cover                                        # only the feature graphic, texts and screenshots stay
     ... de-DE fr-FR                                    # only these languages
 
 Texts: store/listing/<Play language>.json (title, short, full, notes). Screenshots: rendered by
@@ -45,6 +46,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("languages", nargs="*")
     p.add_argument("--texts", action="store_true", help="leave the images as they are")
+    p.add_argument("--cover", action="store_true", help="send only the feature graphic")
     p.add_argument("--tracks", default="")
     p.add_argument("--version-code")
     mode = p.add_mutually_exclusive_group()
@@ -52,8 +54,9 @@ def main():
     mode.add_argument("--go", action="store_true")
     a = p.parse_args()
     if bool(a.tracks) != bool(a.version_code): p.error("--tracks and --version-code go together")
+    if a.cover and (a.texts or a.tracks): p.error("--cover goes alone")
     listing, problems = load(a.languages)
-    if a.texts: problems = [x for x in problems if "characters" in x or "no texts" in x]
+    if a.texts or a.cover: problems = [x for x in problems if "characters" in x or "no texts" in x]
     for lang, (text, images) in listing.items():
         print(f"{lang:7} {text['title']:32} " + " ".join(f"{k} {len(text[k])}" for k in LIMITS) + "  " + ("" if a.texts else " + ".join(str(len(f)) for f in images.values()) + " images"))
     print(f"{len(listing)} languages, {len(problems)} problems", *problems, sep="\n")
@@ -95,9 +98,9 @@ def main():
     try:
         for lang, (text, images) in listing.items():
             here = f"/{edit}/listings/{lang}"
-            again(lambda: call("PUT", api + here, json={"language": lang, "title": text["title"], "shortDescription": text["short"], "fullDescription": text["full"]}))
+            if not a.cover: again(lambda: call("PUT", api + here, json={"language": lang, "title": text["title"], "shortDescription": text["short"], "fullDescription": text["full"]}))
             if not a.texts:
-                for kind, files in {**images, "featureGraphic": [f"{ANDROID}/store/feature-graphic-1024x500.png"]}.items():
+                for kind, files in {**({} if a.cover else images), "featureGraphic": [f"{ANDROID}/store/feature-graphic-1024x500.png"]}.items():
                     again(lambda: send(f"{here}/{kind}", files))
             print("sent", lang, flush=True)
         for track in filter(None, a.tracks.split(",")):
