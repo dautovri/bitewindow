@@ -115,7 +115,8 @@ struct ScoreTile: View {
         HStack(spacing: 3) {
             if showsShape {
                 Image(systemName: BiteScale.symbol(index))
-                    .font(.system(size: 7, weight: .bold))
+                    .font(.caption2.weight(.bold))
+                    .imageScale(.small)
                     .accessibilityHidden(true)
             }
             Text(verbatim: Int(index.rounded()).localDigits)

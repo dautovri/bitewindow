@@ -422,7 +422,7 @@ struct FishDetailView: View {
                 Label {
                     Text(verbatim: item)
                 } icon: {
-                    Image(systemName: "circle.fill").font(.system(size: 6)).foregroundStyle(Theme.accent)
+                    Image(systemName: "circle.fill").font(.caption2).imageScale(.small).foregroundStyle(Theme.accent)
                 }
             }
         }

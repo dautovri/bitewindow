@@ -267,7 +267,7 @@ private struct DayChip: View {
         full.timeZone = timeZone
         return VStack(spacing: 2) {
             Text(verbatim: day.date.formatted(style).uppercased())
-                .font(.system(size: 9, weight: .semibold))
+                .font(.caption2.weight(.semibold))
                 .foregroundStyle(.secondary)
                 .lineLimit(1)
                 .minimumScaleFactor(0.6)

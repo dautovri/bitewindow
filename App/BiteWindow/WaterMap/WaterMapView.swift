@@ -435,7 +435,9 @@ private struct WaterButtons: View {
             Button("Settings", systemImage: "gearshape", action: settings).frame(width: 46, height: 46)
         }
         .labelStyle(.iconOnly)
-        .font(.system(size: 19, weight: .medium))
+        .font(.title3.weight(.medium))
+        // The buttons are 46 points square: larger symbols would not fit.
+        .dynamicTypeSize(...DynamicTypeSize.xxLarge)
         .tint(.primary)
         .waterGlass(.capsule, interactive: true)
     }

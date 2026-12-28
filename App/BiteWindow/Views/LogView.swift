@@ -445,7 +445,8 @@ private struct ForecastCheckCard: View {
                             VStack(alignment: .leading, spacing: 4) {
                                 HStack(spacing: 6) {
                                     Image(systemName: BiteScale.symbol(sample))
-                                        .font(.system(size: 8, weight: .bold))
+                                        .font(.caption2.weight(.bold))
+                                        .imageScale(.small)
                                         .foregroundStyle(BiteScale.color(sample))
                                     // Two lines rather than a cut-off label ("Au-dessus de la moyenne").
                                     Text(verbatim: BiteScale.label(sample))
@@ -599,7 +600,8 @@ private struct TripHistoryCard: View {
             if let index = trip.forecastIndex {
                 HStack(spacing: 6) {
                     Image(systemName: BiteScale.symbol(index))
-                        .font(.system(size: 8, weight: .bold))
+                        .font(.caption2.weight(.bold))
+                        .imageScale(.small)
                         .foregroundStyle(BiteScale.color(index))
                         .accessibilityHidden(true)
                     Text("Forecast \(Int(index.rounded())) · \(BiteScale.label(index))")

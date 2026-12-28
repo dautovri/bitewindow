@@ -275,7 +275,8 @@ struct PlannerView: View {
             ForEach([70.0, 57, 42, 20], id: \.self) { sample in
                 HStack(spacing: 5) {
                     Image(systemName: BiteScale.symbol(sample))
-                        .font(.system(size: 8, weight: .bold))
+                        .font(.caption2.weight(.bold))
+                        .imageScale(.small)
                         .foregroundStyle(BiteScale.color(sample))
                     Text(verbatim: BiteScale.label(sample))
                 }
