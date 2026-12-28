@@ -1,3 +1,4 @@
+import CoreLocation
 import XCTest
 
 /// The catch log by tapping, as an angler would: add a fish with details on a running trip,
@@ -41,8 +42,10 @@ final class CatchLogUITests: XCTestCase {
     }
 
     /// "Add where I am" asks for location once, saves the place with the fish, and the map
-    /// shows the catch as its own pin. The simulator location is set near Lake Minnetonka.
+    /// shows the catch as its own pin. The test sets the simulator near Lake Minnetonka.
     func testCatchPlaceIsSavedAndPinned() {
+        // A new simulator has no position at all.
+        XCUIDevice.shared.location = XCUILocation(location: CLLocation(latitude: 44.93, longitude: -93.57))
         let start = app.buttons["Start trip"]
         XCTAssertTrue(start.waitForExistence(timeout: 30))
         start.tap()
