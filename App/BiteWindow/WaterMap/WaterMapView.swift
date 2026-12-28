@@ -30,6 +30,17 @@ struct WaterMapView: View {
     @Environment(\.modelContext) private var modelContext
     @Environment(EntitlementManager.self) private var entitlements
     @Environment(AppRouter.self) private var router
+    @AppStorage("didOnboard") private var didOnboard = false
+    /// Nil until it is known whether this install counts.
+    @AppStorage(UsageCounts.key) private var sharesUsageCounts: Bool?
+
+    /// The map is in front with nothing over it, and no trip is running.
+    private var isReadyForCancelQuestion: Bool {
+        didOnboard && !router.isWelcomeUp && router.selectedTab == AppRouter.Tab.map
+            && !router.showSettings && router.guide == nil && router.mapRequest == nil
+            && model.selection == nil && !showFish && !showPaywall && !showLocationHelp && !searchFocused
+            && !trips.contains { !$0.isGone && $0.isActive }
+    }
 
     var body: some View {
         GeometryReader { window in
@@ -108,6 +119,9 @@ struct WaterMapView: View {
         }
         .sheet(isPresented: $showFish) { LivingFishView(model: model) }
         .sheet(isPresented: $showPaywall) { PaywallView() }
+        // Off also means a version that promised no analytics: neither is asked.
+        .cancelQuestion(app: "bitecurve", isReady: isReadyForCancelQuestion, asks: sharesUsageCounts != false,
+                        countsShown: sharesUsageCounts == true)
         .onChange(of: trips.compactMap(\.catchDetailsData), initial: true) { catches = catchMarks() }
         .task(id: "\(lastPrefetch)\(spots.map { "\($0.isGone ? "" : $0.scoreKey)" })") {
             await model.readSpots(spots.filter { !$0.isGone }.map(\.context))

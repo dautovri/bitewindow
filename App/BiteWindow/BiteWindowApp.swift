@@ -229,6 +229,8 @@ final class AppRouter {
     var openSpotID: UUID?
     /// Set to show the welcome screen again (Settings).
     var showWelcome = false
+    /// The welcome screen is up.
+    var isWelcomeUp = false
     /// Set by the gear button on each tab.
     var showSettings = false
     /// Something the Map tab should do as soon as it is in front; it clears it when done.
@@ -316,6 +318,7 @@ struct RootView: View {
                 }
             }
         }
+        .onChange(of: showWelcome) { router.isWelcomeUp = showWelcome }
         .onChange(of: router.showWelcome) {
             guard router.showWelcome else { return }
             router.showWelcome = false
