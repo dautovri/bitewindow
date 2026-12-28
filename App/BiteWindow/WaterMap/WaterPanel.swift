@@ -69,7 +69,7 @@ private struct WaterDetails: View {
                     }
                     let day = water.days.first { $0.date == model.dayStart }
                     Section(title: "This day") {
-                        HourStrip(points: day?.points ?? [], nights: model.centerNights, window: day?.window, dayStart: model.dayStart,
+                        HourStrip(points: day?.points ?? [], nights: model.shownNights, window: day?.window, dayStart: model.dayStart,
                                   dayEnd: model.calendar.midnight(daysAfter: model.dayStart, 1) ?? model.dayStart.addingTimeInterval(86_400),
                                   time: model.time, timeZone: model.timeZone, unlock: entitlements.isPro ? nil : { showPaywall = true }) { model.setTime($0) }
                             .frame(height: 96)

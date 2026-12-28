@@ -88,6 +88,8 @@ final class WaterMapModel {
         var hours: [HourConditions] = []
         var tide: TideStation?
         var days: [DayOutlooks.ScoredDay] = []
+        /// The dark hours at the water, for the same days.
+        var nights: [ClosedRange<Date>] = []
         var source: Forecast.Source = .live
         var fetchedAt: Date?
         /// The fish `days` was scored for.
@@ -231,6 +233,11 @@ final class WaterMapModel {
     var shownDays: [DayOutlooks.ScoredDay] {
         if case .water(let water) = selection, !water.days.isEmpty { return water.days }
         return centerDays
+    }
+    /// The dark hours that belong to `shownDays`: the open water's, not those where the map is.
+    var shownNights: [ClosedRange<Date>] {
+        if case .water(let water) = selection, !water.days.isEmpty { return water.nights }
+        return centerNights
     }
     var shownDay: DayOutlooks.ScoredDay? { shownDays.first { $0.date == dayStart } }
     var look: WaterRenderer.Look { .init(field: field, species: species) }
@@ -895,8 +902,11 @@ final class WaterMapModel {
             if fish != .general || picked.spot == nil { context.species = fish }
             let scored = context
             picked.scoredFor = scored.species
-            picked.days = await Task.detached(priority: .userInitiated) {
-                WaterMapModel.days(scored, hours: hours, calendar: clock)
+            (picked.days, picked.nights) = await Task.detached(priority: .userInitiated) {
+                let start = clock.startOfDay(for: Date())
+                let end = clock.midnight(daysAfter: start, WaterMapModel.dayCount) ?? start.addingTimeInterval(Double(WaterMapModel.dayCount) * 86_400)
+                return (WaterMapModel.days(scored, hours: hours, calendar: clock),
+                        Daylight.nights(from: start, to: end, latitude: scored.latitude, longitude: scored.longitude))
             }.value
             // Another fish in the meantime: once more.
         } while fish != species && !Task.isCancelled

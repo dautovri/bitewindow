@@ -115,6 +115,8 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
         val spot: SpotContext? = null,
         val waterTemp: Double? = null, val tide: TideStation? = null,
         val forecast: Forecast? = null, val days: List<ScoredDay> = emptyList(),
+        /** The dark hours at the water, for the same days. */
+        val nights: List<ClosedFloatingPointRange<Double>> = emptyList(),
         /** The fish `days` was scored for. */
         val scoredFor: Species = Species.GENERAL,
     ) {
@@ -161,8 +163,7 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
         private set
     /** The days of the area, for the kind of water that fills most of the view. */
     private var centerDays by mutableStateOf<List<ScoredDay>>(emptyList())
-    var nights by mutableStateOf<List<ClosedFloatingPointRange<Double>>>(emptyList())
-        private set
+    private var centerNights by mutableStateOf<List<ClosedFloatingPointRange<Double>>>(emptyList())
     var ranked by mutableStateOf<Map<Species, Double>>(emptyMap())
         private set
     var best by mutableStateOf<Best?>(null)
@@ -210,6 +211,8 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
     val dayEnd: Double get() = startOfDay(time, zone, 1)
     /** The days the bottom bar shows: the tapped water's, else those of the area. */
     val shownDays: List<ScoredDay> get() = (selection as? Selection.Water)?.water?.days?.takeIf { it.isNotEmpty() } ?: centerDays
+    /** The dark hours that belong to [shownDays]: the open water's, not those where the map is. */
+    val nights: List<ClosedFloatingPointRange<Double>> get() = (selection as? Selection.Water)?.water?.takeIf { it.days.isNotEmpty() }?.nights ?: centerNights
     val shownDay: ScoredDay? get() = dayStart.let { start -> shownDays.firstOrNull { it.date == start } }
     val look: WaterLook get() = WaterLook(this.field, species)
 
@@ -538,7 +541,7 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
             }
             scores = new
             centerDays = days
-            nights = dark
+            centerNights = dark
             if (time < start) time = nowSeconds()
             field = new.field(time)
             answers += 1
@@ -758,9 +761,13 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
         // A saved spot keeps its own fish until one is chosen on the map.
         val fish = species
         val context = if (fish != Species.GENERAL || picked.spot == null) picked.context.copy(species = fish) else picked.context
-        val days = withContext(Dispatchers.Default) { days(context, picked.hours, picked.zone) }
+        val (days, dark) = withContext(Dispatchers.Default) {
+            val now = nowSeconds()
+            days(context, picked.hours, picked.zone) to
+                nightsIn(startOfDay(now, picked.zone)..startOfDay(now, picked.zone, DAYS.toLong()), picked.latitude, picked.longitude)
+        }
         // Another fish in the meantime: once more.
-        return if (fish != species) scored(picked) else picked.copy(days = days, scoredFor = context.species)
+        return if (fish != species) scored(picked) else picked.copy(days = days, nights = dark, scoredFor = context.species)
     }
 
     /** Saves a water as a spot, with the country's usual fish and the right time zone. Port of SpotSaver.swift. */

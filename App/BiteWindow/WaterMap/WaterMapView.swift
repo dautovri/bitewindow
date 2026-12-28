@@ -490,7 +490,7 @@ private struct HourBar: View {
                 // Apple's credit stays wherever its weather is shown.
                 Text(verbatim: "\u{F8FF} Weather").font(.caption2).foregroundStyle(.secondary).padding(.top, -10)
             } else {
-                HourStrip(points: model.shownDay?.points ?? [], nights: model.centerNights, window: model.shownDay?.window,
+                HourStrip(points: model.shownDay?.points ?? [], nights: model.shownNights, window: model.shownDay?.window,
                           dayStart: model.dayStart, dayEnd: model.calendar.midnight(daysAfter: model.dayStart, 1) ?? model.dayStart.addingTimeInterval(86_400),
                           time: model.time, timeZone: model.timeZone, unlock: entitlements.isPro ? nil : showPaywall) { model.setTime($0) }
                     .frame(height: 78)
