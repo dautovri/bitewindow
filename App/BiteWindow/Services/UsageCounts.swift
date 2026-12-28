@@ -13,7 +13,11 @@ import SwiftUI
 enum UsageCounts {
     enum Event: String, CaseIterable {
         case appOpened = "app_opened"
-        /// The first run's welcome screen, not a second look from Settings.
+        /// The first run's welcome screen came up, not a second look from Settings.
+        case onboardingShown = "onboarding_shown"
+        /// Left through Skip.
+        case onboardingSkipped = "onboarding_skipped"
+        /// The first run's welcome screen, left through one of its three ways onto the map.
         case onboardingCompleted = "onboarding_completed"
         /// The sample water on the welcome screen.
         case sampleOpened = "sample_opened"

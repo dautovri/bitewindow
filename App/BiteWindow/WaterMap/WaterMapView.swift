@@ -254,6 +254,7 @@ struct WaterMapView: View {
             let new = water.makeSpot()
             modelContext.insert(new)
             try? modelContext.save()
+            UserDefaults.standard.set(new.id.uuidString, forKey: WelcomeView.sampleSpotKey)
             spot = new
         }
         model.move(to: .init(latitude: water.latitude, longitude: water.longitude), span: 0.4)

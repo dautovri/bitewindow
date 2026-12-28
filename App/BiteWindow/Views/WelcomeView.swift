@@ -61,6 +61,15 @@ struct WelcomeView: View {
 
     /// UserDefaults flag: offer the Pro trial once, after the first spot has a forecast.
     static let offerTrialKey = "offerTrialAfterFirstSpot"
+    /// The spot the welcome screen's sample saved, so it is not mistaken for a water the person chose.
+    static let sampleSpotKey = "welcomeSampleSpotID"
+
+    /// The Pro trial is offered once, when the person has saved one water of their own. The welcome
+    /// screen's sample does not count: with only that, they have not seen a forecast for their water yet.
+    nonisolated static func trialOfferIsDue(spotIDs: [UUID], sampleSpotID: String?, isPro: Bool, isArmed: Bool) -> Bool {
+        guard isArmed, !isPro else { return false }
+        return spotIDs.filter { $0.uuidString != sampleSpotID }.count == 1
+    }
 
     let onChoice: (Choice) -> Void
 

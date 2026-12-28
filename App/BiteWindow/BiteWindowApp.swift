@@ -313,6 +313,7 @@ struct RootView: View {
             if !didOnboard {
                 if ((try? modelContext.fetchCount(FetchDescriptor<Spot>())) ?? 0) == 0, !Self.skipsWelcome {
                     showWelcome = true
+                    UsageCounts.record(.onboardingShown)
                 } else {
                     didOnboard = true
                 }
@@ -337,7 +338,7 @@ struct RootView: View {
                 if !didOnboard {
                     UserDefaults.standard.set(true, forKey: WelcomeView.offerTrialKey)
                     // Skip leaves the welcome screen without completing it.
-                    if case .skip = choice {} else { UsageCounts.record(.onboardingCompleted) }
+                    if case .skip = choice { UsageCounts.record(.onboardingSkipped) } else { UsageCounts.record(.onboardingCompleted) }
                 }
                 didOnboard = true
                 showWelcome = false

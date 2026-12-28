@@ -202,11 +202,10 @@ struct SpotsView: View {
             }
             .navigationDestination(isPresented: $showPlanner) { PlannerView(paywall: $showPaywall) }
             .toolbar { toolbarItems }
-            // Once, for someone who came through the welcome screen: after their first spot
-            // has had time to show its forecast, offer the Pro trial.
+            // Once, for someone who came through the welcome screen: after the first spot of
+            // their own has had time to show its forecast, offer the Pro trial.
             .task(id: spots.count) {
-                guard spots.count == 1, !entitlements.isPro,
-                      UserDefaults.standard.bool(forKey: WelcomeView.offerTrialKey) else { return }
+                guard trialOfferIsDue else { return }
                 try? await Task.sleep(for: .seconds(8))
                 // Not over a spot or the planner: wait until the list is in front again.
                 while !Task.isCancelled, opened != nil || showPlanner {
@@ -217,6 +216,14 @@ struct SpotsView: View {
                 showPaywall = true
             }
         }
+    }
+
+    /// See `WelcomeView.trialOfferIsDue`: one water of the person's own, the sample apart.
+    private var trialOfferIsDue: Bool {
+        WelcomeView.trialOfferIsDue(spotIDs: spots.map(\.id),
+                                    sampleSpotID: UserDefaults.standard.string(forKey: WelcomeView.sampleSpotKey),
+                                    isPro: entitlements.isPro,
+                                    isArmed: UserDefaults.standard.bool(forKey: WelcomeView.offerTrialKey))
     }
 
     /// Two columns: the cards beside the forecast of the spot they open, or the planner.
@@ -243,8 +250,7 @@ struct SpotsView: View {
         // As in one column, but the list is always in view beside the forecast: wait only while
         // the plans are already open or the planner is.
         .task(id: spots.count) {
-            guard spots.count == 1, !entitlements.isPro,
-                  UserDefaults.standard.bool(forKey: WelcomeView.offerTrialKey) else { return }
+            guard trialOfferIsDue else { return }
             try? await Task.sleep(for: .seconds(8))
             while !Task.isCancelled, showPaywall || showPlanner {
                 try? await Task.sleep(for: .seconds(2))
