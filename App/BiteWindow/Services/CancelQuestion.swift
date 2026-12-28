@@ -89,8 +89,6 @@ private struct CancelQuestionSheet: ViewModifier {
     let app: String
     /// Nothing else is on screen: no onboarding, sheet, alert or running activity.
     let isReady: Bool
-    /// False when the person turned off counting that is on by default.
-    let asks: Bool
     /// Whether "the question was shown" may be counted. The answer is sent by the tap itself.
     let countsShown: Bool
     let bundle: Bundle
@@ -99,7 +97,7 @@ private struct CancelQuestionSheet: ViewModifier {
     @State private var period: String?
     @State private var isShown = false
 
-    private var canShow: Bool { isReady && asks && scenePhase == .active }
+    private var canShow: Bool { isReady && scenePhase == .active }
 
     private var forced: Bool {
         #if DEBUG
@@ -113,7 +111,7 @@ private struct CancelQuestionSheet: ViewModifier {
         content
             .task(id: canShow) {
                 guard canShow else {
-                    if !isReady || !asks { isShown = false }
+                    if !isReady { isShown = false }
                     return
                 }
                 // Presenting while another screen is still animating away is dropped.
@@ -176,23 +174,31 @@ struct CancelQuestionView: View {
         .frame(minWidth: 420, minHeight: 440)
         #elseif os(iOS)
         .presentationDetents([.medium, .large])
-        .presentationSizing(.form)
+        .modifier(FormSizing())
         #endif
     }
 }
+
+#if os(iOS)
+private struct FormSizing: ViewModifier {
+    func body(content: Content) -> some View {
+        if #available(iOS 18, *) { content.presentationSizing(.form) } else { content }
+    }
+}
+#endif
 
 extension View {
     /// Attach to the app's main screen.
     /// - Parameters:
     ///   - app: the app's id in app-events `src/config.ts`.
     ///   - isReady: true only when nothing else is on screen.
-    ///   - asks: false when counting is on by default and the person turned it off.
-    ///     Apps where counting is opt-in leave it true: the tap itself sends.
-    ///   - countsShown: whether usage counting is on.
+    ///   - countsShown: whether usage counting is on. Everyone is asked: nothing
+    ///     about the answer is sent unless the person taps one, and the tap is the consent.
+    ///     (Many installs store counting as off without ever having chosen.)
     ///   - bundle: only an app with its own language switch needs another one.
-    func cancelQuestion(app: String, isReady: Bool, asks: Bool = true, countsShown: Bool,
+    func cancelQuestion(app: String, isReady: Bool, countsShown: Bool,
                         bundle: Bundle = .main) -> some View {
-        modifier(CancelQuestionSheet(app: app, isReady: isReady, asks: asks,
+        modifier(CancelQuestionSheet(app: app, isReady: isReady,
                                      countsShown: countsShown, bundle: bundle))
     }
 }

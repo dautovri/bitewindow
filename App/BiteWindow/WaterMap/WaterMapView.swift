@@ -119,8 +119,7 @@ struct WaterMapView: View {
         }
         .sheet(isPresented: $showFish) { LivingFishView(model: model) }
         .sheet(isPresented: $showPaywall) { PaywallView() }
-        // Off also means a version that promised no analytics: neither is asked.
-        .cancelQuestion(app: "bitecurve", isReady: isReadyForCancelQuestion, asks: sharesUsageCounts != false,
+        .cancelQuestion(app: "bitecurve", isReady: isReadyForCancelQuestion,
                         countsShown: sharesUsageCounts == true)
         .onChange(of: trips.compactMap(\.catchDetailsData), initial: true) { catches = catchMarks() }
         .task(id: "\(lastPrefetch)\(spots.map { "\($0.isGone ? "" : $0.scoreKey)" })") {
