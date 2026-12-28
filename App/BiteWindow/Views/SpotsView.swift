@@ -378,6 +378,8 @@ struct SpotSnapshot {
     var points: [ScorePoint] = []
     /// Each day's index from today, as far as the forecast reaches.
     var days: [Double?] = []
+    /// The day `days` starts with; the letters under the bars count from it, also after midnight.
+    var firstDay = Date()
     var conditions: Conditions?
     /// Why the card shows a saved forecast; nil while it is live (or still loading).
     var unavailable: Forecast.Unavailable?
@@ -391,6 +393,7 @@ struct SpotSnapshot {
         let days = DayOutlooks.days(context: context, hours: forecast.hours, calendar: calendar, days: 10, now: now)
         guard days.count >= 2 else { return }
         self.days = days.map { $0.window?.meanIndex }
+        firstDay = now
         hasWeather = !forecast.hours.isEmpty
         points = days[0].points
         self.today = days[0].window
@@ -433,7 +436,7 @@ private struct SpotCard: View {
             }
             windowPill
             // The days ahead at a glance; the free tier's days only, the rest as stubs.
-            OutlookBars(days: snapshot.days.enumerated().map { entitlements.isPro || $0.offset < EntitlementManager.freeDays ? $0.element : nil }, timeZone: spot.timeZone)
+            OutlookBars(days: snapshot.days.enumerated().map { entitlements.isPro || $0.offset < EntitlementManager.freeDays ? $0.element : nil }, firstDay: snapshot.firstDay, timeZone: spot.timeZone)
             if let unavailable = snapshot.unavailable {
                 Group {
                     if let saved = snapshot.savedAt {

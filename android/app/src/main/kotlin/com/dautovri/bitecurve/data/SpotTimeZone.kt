@@ -75,10 +75,11 @@ object SpotTimeZone {
             table ?: TzLookup.parse(context.resources.openRawResource(R.raw.tzlookup).bufferedReader().use { it.readText() }).also { table = it }
         }
 
-    /** Gives a spot saved without a zone (or with an unknown one) its zone. */
+    /** Gives a spot saved without a zone, or at sea with a bare GMT offset, its zone. */
     fun resolveIfNeeded(context: Context, store: Store, spot: Spot) {
-        if (spot.timeZoneId != null) return
+        if (spot.timeZoneId?.startsWith("Etc/") == false) return
         val zone = waterZoneAt(context, spot.latitude, spot.longitude) ?: return
+        if (zone == spot.timeZoneId) return
         store.updateSpot(spot.id) { it.copy(timeZoneId = zone) }
     }
 }

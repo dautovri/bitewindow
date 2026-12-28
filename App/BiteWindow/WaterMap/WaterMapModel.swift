@@ -182,6 +182,9 @@ final class WaterMapModel {
     /// One point on each kind of water near each grid point in view.
     @ObservationIgnored private var samples: [Sample] = []
     @ObservationIgnored private var retries = 0
+    /// Live weather came in and the open water has not used it yet, also when a pan stops the load that brought it.
+    @ObservationIgnored private var hasNews = false
+    @ObservationIgnored private var askedAgain = Date.distantPast
     @ObservationIgnored private var leftAt: Date?
     @ObservationIgnored private var grid = Grid(south: 0, west: 0, step: 1, rows: 0, columns: 0)
     @ObservationIgnored private var loadTask: Task<Void, Never>?
@@ -345,7 +348,6 @@ final class WaterMapModel {
         let missing = wanted.filter { cells[Self.key($0.latitude, $0.longitude)]?.isFresh != true }
         let water = temperaturePlaces(step: new.step)
         isLoading = !missing.isEmpty
-        var isNew = false
         if !missing.isEmpty || !water.isEmpty {
             await showSaved(missing, water)
             guard !Task.isCancelled else { return }
@@ -357,7 +359,7 @@ final class WaterMapModel {
                     // An answer without weather never replaces a forecast.
                     if cell.hours.isEmpty, let old = cells[key], !old.hours.isEmpty { continue }
                     cells[key] = cell
-                    if cell.source == .live { isNew = true }
+                    if cell.source == .live { hasNews = true }
                 }
             }
             for found in await warmth { temperatures[Self.key(found)] = found }
@@ -377,8 +379,13 @@ final class WaterMapModel {
             load(after: .seconds(45 * (1 << retries)))
         } else {
             retries = 0
-            // Signal again: the open water gets its fresh forecast too.
-            if case .water(let water) = selection, !water.isLoading, water.source == .cached, isNew { pick(again: water) }
+            // Signal again: the open water gets its fresh forecast too. When only its own request
+            // failed, it is asked for again at most once a minute.
+            if case .water(let water) = selection, !water.isLoading, water.source == .cached, hasNews || askedAgain.timeIntervalSinceNow < -60 {
+                askedAgain = .now
+                pick(again: water)
+            }
+            hasNews = false
         }
     }
 

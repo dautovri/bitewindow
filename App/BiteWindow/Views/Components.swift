@@ -436,8 +436,9 @@ extension BiteWindow {
 /// The next ten days as bars: height and colour from each day's index. Days the free tier
 /// does not include are short grey stubs.
 struct OutlookBars: View {
-    /// One entry per day from today; nil = no forecast or locked.
+    /// One entry per day from `firstDay`; nil = no forecast or locked.
     let days: [Double?]
+    let firstDay: Date
     /// The spot's zone: its days are counted there.
     let timeZone: TimeZone
     var count = 10
@@ -467,7 +468,7 @@ struct OutlookBars: View {
     private func weekday(_ offset: Int) -> String {
         var calendar = Calendar.current
         calendar.timeZone = timeZone
-        guard let day = calendar.date(byAdding: .day, value: offset, to: Date()) else { return "" }
+        guard let day = calendar.date(byAdding: .day, value: offset, to: firstDay) else { return "" }
         var style = Date.FormatStyle.dateTime.weekday(.narrow)
         style.timeZone = timeZone
         return day.formatted(style)

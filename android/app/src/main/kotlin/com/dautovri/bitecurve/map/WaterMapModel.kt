@@ -192,6 +192,9 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
     private var grid = Grid()
     private var scores = Scores()
     private var retries = 0
+    /** Live weather came in and the open water has not used it yet, also when a pan stops the load that brought it. */
+    private var hasNews = false
+    private var askedAgain = 0L
     private var leftAt: Double? = null
     /** The tide at the sea closest to the middle of the map, for the whole view. */
     private var tide: Pair<Pair<Double, Double>?, TideStation?>? = null
@@ -314,7 +317,6 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
         val wanted = new.points
         val missing = wanted.filter { cells[it]?.isFresh != true }
         val water = temperaturePlaces(region, new.step)
-        var isNew = false
         if (missing.isNotEmpty() || water.isNotEmpty()) {
             if (missing.isNotEmpty()) status = Status.LOADING
             showSaved(missing, water, region)
@@ -325,7 +327,7 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
                     // An answer without weather never replaces a forecast.
                     if (cell.forecast.hours.isEmpty() && cells[key]?.forecast?.hours?.isNotEmpty() == true) continue
                     cells[key] = cell
-                    if (cell.forecast.source == Forecast.Source.LIVE) isNew = true
+                    if (cell.forecast.source == Forecast.Source.LIVE) hasNews = true
                 }
                 for (t in warmth.awaitAll()) temperatures[Triple(t.latitude, t.longitude, t.isSalt)] = t
             }
@@ -346,9 +348,15 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
             viewModelScope.launch { load(45_000L shl retries) }
         } else {
             retries = 0
-            // Signal again: the open water gets its fresh forecast too.
+            // Signal again: the open water gets its fresh forecast too. When only its own request
+            // failed, it is asked for again at most once a minute.
             val water = (selection as? Selection.Water)?.water
-            if (isNew && water != null && !water.isLoading && water.forecast?.source != Forecast.Source.LIVE) pick(again = water)
+            val isDue = hasNews || System.currentTimeMillis() - askedAgain > 60_000
+            if (isDue && water != null && !water.isLoading && water.forecast?.source != Forecast.Source.LIVE) {
+                askedAgain = System.currentTimeMillis()
+                pick(again = water)
+            }
+            hasNews = false
         }
     }
 
