@@ -164,7 +164,7 @@ struct SpeciesThumb: View {
         .frame(width: width, height: height)
         // A light tile, so dark fish (perch, pike) still read in dark mode.
         .background(Color(light: 0xEEF3F6, dark: 0xDCE6EC))
-        .clipShape(.rect(cornerRadius: 10, style: .continuous))
+        .clipShape(.rect(cornerRadius: Theme.wellRadius, style: .continuous))
         .accessibilityHidden(true)
     }
 }

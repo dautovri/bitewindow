@@ -532,8 +532,8 @@ struct SpotDetailView: View {
                             .multilineTextAlignment(.leading)
                             .padding(.vertical, 10)
                             .padding(.horizontal, 12)
-                            .background(.ultraThinMaterial, in: .rect(cornerRadius: 14))
-                            .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Theme.stroke, lineWidth: 1))
+                            .background(.ultraThinMaterial, in: .rect(cornerRadius: Theme.wellRadius))
+                            .overlay(RoundedRectangle(cornerRadius: Theme.wellRadius).strokeBorder(Theme.stroke, lineWidth: 1))
                             .padding(.horizontal, 24)
                     }
             }
@@ -676,7 +676,7 @@ struct DayStrip: View {
                                     .foregroundStyle(.secondary)
                                     .frame(width: 42, height: 34)
                                     .overlay(RoundedRectangle(cornerRadius: Theme.cellRadius, style: .continuous)
-                                        .strokeBorder(Color.secondary.opacity(0.3), style: StrokeStyle(lineWidth: 1.5, dash: [3, 3])))
+                                        .strokeBorder(Color.secondary.opacity(0.3), style: StrokeStyle(lineWidth: DS.Line.selected, dash: [3, 3])))
                             } else if let index = day.index {
                                 ScoreTile(index: index, size: CGSize(width: 42, height: 34), showsShape: false)
                             } else {
@@ -696,13 +696,13 @@ struct DayStrip: View {
                         .padding(.horizontal, 4)
                         // Only the chosen day is marked; the rest sit on the background unboxed.
                         .background(day.date == selected ? Theme.accent.opacity(0.14) : .clear,
-                                    in: .rect(cornerRadius: 16, style: .continuous))
+                                    in: .rect(cornerRadius: Theme.wellRadius, style: .continuous))
                         .overlay {
                             if day.date == selected {
-                                RoundedRectangle(cornerRadius: 16, style: .continuous).strokeBorder(Theme.accent, lineWidth: 1.5)
+                                RoundedRectangle(cornerRadius: Theme.wellRadius, style: .continuous).strokeBorder(Theme.accent, lineWidth: DS.Line.selected)
                             }
                         }
-                        .contentShape(.rect(cornerRadius: 16))
+                        .contentShape(.rect(cornerRadius: Theme.wellRadius))
                     }
                     .buttonStyle(.plain)
                     .accessibilityElement(children: .ignore)

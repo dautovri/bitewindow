@@ -526,7 +526,7 @@ private struct HourBar: View {
         }
         .padding(.horizontal, 14)
         .padding(.vertical, isFolded ? 6 : 12)
-        .waterGlass(.rect(cornerRadius: 24))
+        .waterGlass(.rect(cornerRadius: Theme.cardRadius))
         // Larger, the hours under the curve run into each other.
         .dynamicTypeSize(...DynamicTypeSize.xxxLarge)
     }

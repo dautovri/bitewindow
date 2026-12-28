@@ -330,7 +330,7 @@ private struct WeekColumns: View {
                     }
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 6)
-                    .background(day.date == selected ? AnyShapeStyle(Theme.well) : AnyShapeStyle(.clear), in: .rect(cornerRadius: 10))
+                    .background(day.date == selected ? AnyShapeStyle(Theme.well) : AnyShapeStyle(.clear), in: .rect(cornerRadius: Theme.wellRadius))
                     .contentShape(.rect)
                 }
                 .buttonStyle(.plain)

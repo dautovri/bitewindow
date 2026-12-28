@@ -123,7 +123,7 @@ struct SpotEditor: View {
                 // Looks like a field to type in, next to the pickers above it.
                 .padding(.horizontal, 10)
                 .padding(.vertical, 6)
-                .background(Theme.well, in: .rect(cornerRadius: 10, style: .continuous))
+                .background(Theme.well, in: .rect(cornerRadius: Theme.wellRadius, style: .continuous))
             }
             .padding(.vertical, 6)
             if let waterSourceNote {

@@ -674,7 +674,7 @@ struct CatchEditor: View {
             }
             .padding(.horizontal, 10)
             .padding(.vertical, 6)
-            .background(Theme.well, in: .rect(cornerRadius: 10, style: .continuous))
+            .background(Theme.well, in: .rect(cornerRadius: Theme.wellRadius, style: .continuous))
         }
         .padding(.vertical, 4)
     }

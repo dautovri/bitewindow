@@ -24,13 +24,13 @@ enum Theme {
     /// Readings and their symbols: quiet slate, so the bite colours carry the signal.
     static let ink2 = Color(light: 0x475868, dark: 0x94A7B8)
 
-    static let cardRadius: CGFloat = 18
-    static let cellRadius: CGFloat = 10
-    static let wellRadius: CGFloat = 12
-    static let gap: CGFloat = 12
-    static let cardPadding: CGFloat = 16
+    static let cardRadius = DS.Radius.large
+    static let cellRadius = DS.Radius.small
+    static let wellRadius = DS.Radius.medium
+    static let gap = DS.Space.m
+    static let cardPadding = DS.Space.l
     /// Cards never grow wider than this on iPad; grids take over there.
-    static let readableWidth: CGFloat = 640
+    static let readableWidth = DS.readableWidth
 }
 
 extension View {
@@ -44,8 +44,8 @@ extension View {
 
     /// A recessed strip inside a card.
     func well() -> some View {
-        self.padding(.vertical, 10)
-            .padding(.horizontal, 12)
+        self.padding(.vertical, DS.Space.s)
+            .padding(.horizontal, DS.Space.m)
             .frame(maxWidth: .infinity, alignment: .leading)
             .background(Theme.well, in: .rect(cornerRadius: Theme.wellRadius, style: .continuous))
     }

@@ -40,8 +40,8 @@ struct SearchBar: View {
         }
         .padding(.horizontal, 12)
         .padding(.vertical, 9)
-        .background(.regularMaterial, in: .rect(cornerRadius: 14, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).strokeBorder(Theme.stroke, lineWidth: 1))
+        .background(.regularMaterial, in: .rect(cornerRadius: Theme.wellRadius, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: Theme.wellRadius, style: .continuous).strokeBorder(Theme.stroke, lineWidth: 1))
     }
 }
 
@@ -79,8 +79,8 @@ struct SearchSuggestionsList: View {
                 .buttonStyle(.plain)
             }
         }
-        .background(.regularMaterial, in: .rect(cornerRadius: 14, style: .continuous))
-        .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous).strokeBorder(Theme.stroke, lineWidth: 1))
+        .background(.regularMaterial, in: .rect(cornerRadius: Theme.wellRadius, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: Theme.wellRadius, style: .continuous).strokeBorder(Theme.stroke, lineWidth: 1))
     }
 }
 

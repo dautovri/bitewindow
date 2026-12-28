@@ -221,7 +221,7 @@ private struct SampleHero: View {
                 .fixedSize(horizontal: false, vertical: true)
         }
         .padding(16)
-        .background(Theme.card, in: .rect(cornerRadius: 20, style: .continuous))
+        .background(Theme.card, in: .rect(cornerRadius: Theme.cardRadius, style: .continuous))
         .task {
             day = sample.today()
             if reduceMotion { shown = true } else { withAnimation(.easeOut(duration: 0.8).delay(0.2)) { shown = true } }
