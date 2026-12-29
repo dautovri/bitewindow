@@ -90,7 +90,7 @@ struct SpotsView: View {
     /// The spot in the forecast column: the one tapped, else the first. One column shows a spot
     /// only when it was tapped.
     private var shownSpot: Spot? {
-        let tapped = opened.flatMap { opened in opened.isDeleted ? nil : spots.first { $0.id == opened.id } }
+        let tapped = opened.flatMap { opened in opened.isGone ? nil : spots.first { $0.id == opened.id } }
         return isWide ? tapped ?? sortedSpots.first { !$0.isDeleted } : tapped
     }
 
@@ -109,7 +109,7 @@ struct SpotsView: View {
             if wide {
                 // Unfolded again before the push ran: back as it was.
                 if let pending = pendingPush {
-                    opened = pending.spot.flatMap { spot in spot.isDeleted ? nil : spots.first { $0.id == spot.id } }
+                    opened = pending.spot.flatMap { spot in spot.isGone ? nil : spots.first { $0.id == spot.id } }
                     showPlanner = pending.planner
                 }
                 pendingPush = nil
@@ -128,6 +128,17 @@ struct SpotsView: View {
             router.openSpotID = nil
             if let spot = spots.first(where: { $0.id == id }) { open(spot) }
         }
+        // A spot deleted on another tab (the welcome sample, when the first own water replaces
+        // it on the map) must not stay open here.
+        .onChange(of: spots.map(\.id)) {
+            if let spot = opened, spot.isGone { opened = nil }
+            if let spot = pendingPush?.spot, spot.isGone { pendingPush = nil }
+        }
+    }
+
+    /// The pushed spot; nil as soon as it is gone, before anything reads it again.
+    private var openedIfAlive: Binding<Spot?> {
+        Binding(get: { opened.flatMap { spot in spot.isGone ? nil : spot } }, set: { opened = $0 })
     }
 
     /// A new navigation stack does not push a spot or the planner that was already open before
@@ -147,7 +158,7 @@ struct SpotsView: View {
             // Not if the user tapped something meanwhile, or the spot was deleted.
             guard !Task.isCancelled, opened == nil, !showPlanner else { return }
             pendingPush = nil
-            let alive = spot.flatMap { spot in spot.isDeleted ? nil : spots.first { $0.id == spot.id } }
+            let alive = spot.flatMap { spot in spot.isGone ? nil : spots.first { $0.id == spot.id } }
             withTransaction(instant) {
                 opened = alive
                 showPlanner = planner
@@ -197,14 +208,15 @@ struct SpotsView: View {
                 }
             }
             .navigationTitle("Spots")
-            .navigationDestination(item: $opened) { spot in
+            .navigationDestination(item: openedIfAlive) { spot in
                 SpotDetailView(spot: spot, keeper: detail, paywall: $showPaywall)
             }
             .navigationDestination(isPresented: $showPlanner) { PlannerView(paywall: $showPaywall) }
             .toolbar { toolbarItems }
             // Once, for someone who came through the welcome screen: after the first spot of
             // their own has had time to show its forecast, offer the Pro trial.
-            .task(id: spots.count) {
+            // By id, not by count: the first own water can replace the sample, one spot for one.
+            .task(id: spots.map(\.id)) {
                 guard trialOfferIsDue else { return }
                 try? await Task.sleep(for: .seconds(8))
                 // Not over a spot or the planner: wait until the list is in front again.
@@ -249,7 +261,7 @@ struct SpotsView: View {
         .navigationSplitViewStyle(.balanced)
         // As in one column, but the list is always in view beside the forecast: wait only while
         // the plans are already open or the planner is.
-        .task(id: spots.count) {
+        .task(id: spots.map(\.id)) {
             guard trialOfferIsDue else { return }
             try? await Task.sleep(for: .seconds(8))
             while !Task.isCancelled, showPaywall || showPlanner {
@@ -432,6 +444,7 @@ private struct SpotCard: View {
                         .font(.title3.weight(.bold))
                         .multilineTextAlignment(.leading)
                         .fixedSize(horizontal: false, vertical: true)
+                    if spot.isGuestSample { SampleSpotLabel() }
                     Text(verbatim: "\(spot.species.localizedName) · \(spot.water.localizedName)")
                         .font(.subheadline)
                         .foregroundStyle(Theme.ink2)

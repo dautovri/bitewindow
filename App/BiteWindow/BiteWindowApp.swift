@@ -308,6 +308,7 @@ struct RootView: View {
                 router.openSpotID = spot.id
             }
             #endif
+            flagUnmarkedSample()
             // A first launch with nothing saved gets the welcome screen; anyone who already
             // has spots (an update, a restored phone) never sees it.
             if !didOnboard {
@@ -401,6 +402,15 @@ struct RootView: View {
         #else
         return false
         #endif
+    }
+
+    /// The sample saved by a version before `Spot.isSample` gets its flag (once).
+    private func flagUnmarkedSample() {
+        #if DEBUG
+        // The seeded spots of UI checks include the sample's lake: they are not a sample.
+        if UserDefaults.standard.bool(forKey: "BCSeedSpots") { return }
+        #endif
+        SampleWater.flagUnmarked(in: modelContext)
     }
 
     private func pruneSamples() {

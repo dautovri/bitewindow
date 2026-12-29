@@ -202,7 +202,13 @@ fun SpotDetailScreen(spotId: String, initialDay: Double?, onBack: () -> Unit, on
         containerColor = colors.background,
         topBar = {
             TopAppBar(
-                title = { Text(spot.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                title = {
+                    Column {
+                        Text(spot.name, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        // The welcome sample says so under its name.
+                        if (data.isGuestSample(spot)) Text(stringResource(R.string.sample_spot), style = MaterialTheme.typography.labelMedium, color = colors.secondaryText)
+                    }
+                },
                 navigationIcon = { IconButton(onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, stringResource(R.string.close)) } },
                 actions = {
                     val window = day?.window

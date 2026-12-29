@@ -76,7 +76,13 @@ class Store(
         if (!temp.renameTo(file)) throw IOException("rename failed")
     }
 
-    fun addSpot(spot: Spot) = update { it.copy(spots = it.spots + spot) }
+    /** `replacing`: the sample a free user's first own water takes the place of (`SampleSpotRule`), in the same write. */
+    fun addSpot(spot: Spot, replacing: List<String> = emptyList()) = update { d ->
+        d.copy(
+            spots = d.spots.filter { it.id !in replacing } + spot,
+            trips = if (replacing.isEmpty()) d.trips else d.trips.map { if (it.spotId in replacing) it.copy(spotId = null) else it },
+        )
+    }
 
     fun updateSpot(id: String, change: (Spot) -> Spot) =
         update { d -> d.copy(spots = d.spots.map { if (it.id == id) change(it) else it }) }

@@ -779,16 +779,16 @@ class WaterMapModel(application: Application) : AndroidViewModel(application) {
     }
 
     /** Saves a water as a spot, with the country's usual fish and the right time zone. Port of SpotSaver.swift. */
-    fun save(water: Picked, name: String) {
+    fun save(water: Picked, name: String, replacing: List<String> = emptyList()) {
         val kind = water(water.latitude, water.isSalt)
         val country = water.regionCode ?: java.util.Locale.getDefault().country
         val spot = Spot(
-            name = name.trim().take(60).ifEmpty { app.getString(R.string.spot_x, app.store.data.value.spots.size + 1) },
+            name = name.trim().take(60).ifEmpty { app.getString(R.string.spot_x, app.store.data.value.spots.count { it.id !in replacing } + 1) },
             latitude = water.latitude, longitude = water.longitude, waterRaw = kind.raw,
             speciesRaw = Species.defaultSpecies(country, kind, water.latitude, water.longitude).raw,
             timeZoneId = SpotTimeZone.waterZoneAt(app, water.latitude, water.longitude),
         )
-        app.store.addSpot(spot)
+        app.store.addSpot(spot, replacing)
         // From here on it is scored with the spot's own fish, like its pin and the Spots tab.
         val picked = (selection as? Selection.Water)?.water ?: return
         if (picked.latitude != water.latitude || picked.longitude != water.longitude) return

@@ -1,5 +1,6 @@
 import BiteCore
 import Charts
+import SwiftData
 import SwiftUI
 
 /// A real water used as the welcome screen's live sample, picked by the phone's region.
@@ -32,12 +33,34 @@ struct SampleWater: Equatable, Sendable {
         }
     }
 
+    /// Every water `forRegion` can give. Names and coordinates have not changed since the sample
+    /// was first saved as a spot; if one ever does, keep the old one in `SampleSpotRule.KnownSample` form.
+    static let all: [SampleWater] = ["US", "AU", "GB", nil].map { forRegion($0) }
+
     func makeSpot() -> Spot {
         let spot = Spot(name: name, latitude: latitude, longitude: longitude)
         spot.water = water
         spot.species = species
         spot.timeZoneID = timeZoneID
+        spot.isSample = true
         return spot
+    }
+
+    /// UserDefaults flag: stores from before `Spot.isSample` were looked through.
+    static let flaggedUnmarkedKey = "sampleSpotFlagChecked"
+
+    /// Once after an update: flags the sample a version without `Spot.isSample` saved, so it stops
+    /// using up a free spot (see `SampleSpotRule.unflaggedSamples` for how it is recognised).
+    @MainActor
+    static func flagUnmarked(in context: ModelContext, defaults: UserDefaults = .standard) {
+        guard !defaults.bool(forKey: flaggedUnmarkedKey), let spots = try? context.fetch(FetchDescriptor<Spot>()) else { return }
+        let ids = SampleSpotRule.unflaggedSamples(
+            among: spots.filter { !$0.isSample }.map { .init(id: $0.id, name: $0.name, latitude: $0.latitude, longitude: $0.longitude) },
+            rememberedID: defaults.string(forKey: WelcomeView.sampleSpotKey),
+            known: all.map { .init(name: $0.name, latitude: $0.latitude, longitude: $0.longitude) })
+        for spot in spots where ids.contains(spot.id) { spot.isSample = true }
+        if !ids.isEmpty { try? context.save() }
+        defaults.set(true, forKey: flaggedUnmarkedKey)
     }
 
     /// Today's curve from sun, moon and (at sea) the moon-phase tide only: worked out on the

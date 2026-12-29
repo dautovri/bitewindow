@@ -659,3 +659,12 @@ fun WaterIcon(isSalt: Boolean, modifier: Modifier = Modifier) {
 fun Hairline() {
     Spacer(Modifier.fillMaxWidth().height(1.dp).background(Theme.colors.stroke))
 }
+
+/** Marks the welcome sample wherever a spot's name shows: it uses no free spot and the first own water replaces it (`SampleSpotRule`). */
+@Composable
+fun SampleSpotLabel(modifier: Modifier = Modifier) {
+    Text(
+        stringResource(R.string.sample_spot), style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.SemiBold, color = Theme.colors.accent,
+        modifier = modifier.background(Theme.colors.accent.copy(alpha = 0.14f), CircleShape).padding(horizontal = 8.dp, vertical = 3.dp),
+    )
+}

@@ -177,7 +177,7 @@ fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onPlanner: () 
                         alpha = entrance.value
                         translationY = (1 - entrance.value) * Motion.RISE_DP.dp.toPx()
                     }
-                    SpotCard(spot, isPro, onOpen = { onOpen(spot) }, onEdit = { editingSpotId = spot.id }, onDelete = { app.store.deleteSpot(spot.id) }, modifier = rising)
+                    SpotCard(spot, data.isGuestSample(spot), isPro, onOpen = { onOpen(spot) }, onEdit = { editingSpotId = spot.id }, onDelete = { app.store.deleteSpot(spot.id) }, modifier = rising)
                 }
                 // The cards show Apple Weather data: its mark and legal link.
                 item(key = "attribution") {
@@ -194,7 +194,7 @@ fun ForecastScreen(onAddSpot: () -> Unit, onOpen: (Spot) -> Unit, onPlanner: () 
 /** One spot on the Forecast tab. */
 @OptIn(ExperimentalFoundationApi::class, ExperimentalLayoutApi::class)
 @Composable
-private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onEdit: () -> Unit, onDelete: () -> Unit, modifier: Modifier = Modifier) {
+private fun SpotCard(spot: Spot, isSample: Boolean, isPro: Boolean, onOpen: () -> Unit, onEdit: () -> Unit, onDelete: () -> Unit, modifier: Modifier = Modifier) {
     val app = app()
     val context = LocalContext.current
     val colors = Theme.colors
@@ -249,6 +249,7 @@ private fun SpotCard(spot: Spot, isPro: Boolean, onOpen: () -> Unit, onEdit: () 
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
                         Text(spot.name, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold, color = colors.primaryText)
+                        if (isSample) SampleSpotLabel()
                         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
                             WaterIcon(spot.isSalt, Modifier.size(15.dp))
                             Text("${spot.species.label(context)} · ${spot.water.label(context)}", style = MaterialTheme.typography.bodyMedium, color = colors.secondaryText)

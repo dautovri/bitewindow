@@ -122,6 +122,7 @@ private struct WaterDetails: View {
                     .font(.title3.bold())
                     .minimumScaleFactor(0.8)
                     .fixedSize(horizontal: false, vertical: true)
+                SampleNote(water: water)
                 Text(verbatim: details).font(.subheadline).foregroundStyle(.secondary)
                 if let point {
                     Text(verbatim: BiteScale.label(point.index)).font(.subheadline.weight(.semibold))
@@ -195,6 +196,18 @@ private struct WaterDetails: View {
     }
 }
 
+/// "Sample spot" under the name, while the open water is the welcome screen's untouched sample.
+private struct SampleNote: View {
+    let water: WaterMapModel.Picked
+    @Query private var spots: [Spot]
+
+    var body: some View {
+        if spots.contains(where: { !$0.isGone && $0.isGuestSample && abs($0.latitude - water.latitude) < 0.0001 && abs($0.longitude - water.longitude) < 0.0001 }) {
+            SampleSpotLabel()
+        }
+    }
+}
+
 /// Saves the water as a spot, or opens the spot already saved there.
 private struct SpotActions: View {
     let model: WaterMapModel
@@ -211,7 +224,12 @@ private struct SpotActions: View {
     private var saved: Spot? {
         spots.first { !$0.isGone && abs($0.latitude - water.latitude) < 0.0001 && abs($0.longitude - water.longitude) < 0.0001 }
     }
-    private var isFull: Bool { !entitlements.isPro && spots.count >= EntitlementManager.freeSpotLimit }
+    /// The welcome screen's sample uses no free spot, and the first own water takes its place.
+    private var adding: SampleSpotRule.Outcome {
+        SampleSpotRule.addingOwnSpot(to: spots.filter { !$0.isGone }.map(\.sampleState), isUnlimited: entitlements.isPro,
+                                     freeLimit: EntitlementManager.freeSpotLimit)
+    }
+    private var isFull: Bool { adding == .limitReached }
 
     var body: some View {
         Group {
@@ -247,7 +265,12 @@ private struct SpotActions: View {
             TextField("Name", text: $name)
             Button("Save") {
                 // Counted again: the number of spots can change while the prompt is open.
-                if isFull { showPaywall = true } else { model.saved(water, as: SpotSaver.save(water, name: name, count: spots.count, in: modelContext)) }
+                switch adding {
+                case .limitReached: showPaywall = true
+                case .add(let replacing):
+                    let leaving = spots.filter { !$0.isGone && replacing.contains($0.id) }
+                    model.saved(water, as: SpotSaver.save(water, name: name, count: spots.count - leaving.count, replacing: leaving, in: modelContext))
+                }
             }
             Button("Cancel", role: .cancel) {}
         }

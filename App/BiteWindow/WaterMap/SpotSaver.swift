@@ -6,7 +6,9 @@ import SwiftData
 @MainActor
 enum SpotSaver {
     @discardableResult
-    static func save(_ water: WaterMapModel.Picked, name: String, count: Int, in context: ModelContext) -> Spot {
+    /// `replacing`: the welcome screen's sample, which a free user's first own water takes the
+    /// place of (`SampleSpotRule`); deleted in the same save. `count`: the spots that stay.
+    static func save(_ water: WaterMapModel.Picked, name: String, count: Int, replacing: [Spot] = [], in context: ModelContext) -> Spot {
         let name = name.trimmingCharacters(in: .whitespaces)
         let spot = Spot(name: name.isEmpty ? String(localized: "Spot \(count + 1)") : name, latitude: water.latitude, longitude: water.longitude)
         // The map knows sea from fresh water; the geocoder may know more about the kind.
@@ -16,6 +18,7 @@ enum SpotSaver {
                                               latitude: spot.latitude, longitude: spot.longitude)
         spot.timeZoneID = water.place.timeZoneID
         context.insert(spot)
+        replacing.forEach { context.delete($0) }
         // Saved at once: a spot must not be lost if the app is closed right after it was added.
         try? context.save()
         Task { await SpotTimeZone.resolveIfNeeded(spot) }

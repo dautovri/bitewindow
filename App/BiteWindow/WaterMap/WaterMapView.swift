@@ -250,7 +250,8 @@ struct WaterMapView: View {
         UsageCounts.record(.sampleOpened)
         var spot = spots.first { abs($0.latitude - water.latitude) < 0.01 && abs($0.longitude - water.longitude) < 0.01 }
         // Never a paywall from the welcome screen: with the free spots used, nothing is saved.
-        if spot == nil, entitlements.isPro || spots.count < EntitlementManager.freeSpotLimit {
+        if spot == nil, SampleSpotRule.savesSample(with: spots.filter { !$0.isGone }.map(\.sampleState), isUnlimited: entitlements.isPro,
+                                                   freeLimit: EntitlementManager.freeSpotLimit) {
             let new = water.makeSpot()
             modelContext.insert(new)
             try? modelContext.save()

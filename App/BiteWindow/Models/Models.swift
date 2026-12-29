@@ -38,6 +38,9 @@ final class Spot {
     /// The spot's own time zone (looked up once from its coordinates); nil until known.
     var timeZoneID: String?
     var createdAt: Date = Date()
+    /// Saved by the welcome screen's sample, not chosen by the person (see `SampleSpotRule`).
+    /// False in every store written before the flag existed; `SampleWater.flagUnmarked` sets it there.
+    var isSample: Bool = false
 
     @Relationship(deleteRule: .nullify, inverse: \Trip.spot)
     var trips: [Trip]? = []
@@ -141,6 +144,14 @@ final class Spot {
     }
 
     var activeTrip: Trip? { trips?.first { $0.isActive } }
+
+    /// What `SampleSpotRule` needs to know about this spot.
+    var sampleState: SampleSpotRule.Saved {
+        .init(id: id, isSample: isSample, hasTrips: !(trips ?? []).isEmpty)
+    }
+
+    /// Still the welcome screen's untouched sample: shown as "Sample spot".
+    var isGuestSample: Bool { sampleState.isGuest }
 
     /// Finished trips that count toward the personal fit.
     var fittedTrips: [Trip] {

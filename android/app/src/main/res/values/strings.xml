@@ -88,6 +88,8 @@
     <string name="solunar_tables_failed_to_predict_trout_catch_rat">Solunar tables failed to predict trout catch rates in a six-year study and showed modest effects for muskellunge. The moon gets a small weight.</string>
     <string name="spot">Spot</string>
     <string name="spot_x">Spot %1$d</string>
+    <!-- Small tag next to the name of the example spot a welcome screen saved. English only for now. -->
+    <string name="sample_spot">Sample spot</string>
     <string name="start_trip">Start trip</string>
     <string name="started_x">Started %1$s</string>
     <string name="station_pressure">Station pressure</string>

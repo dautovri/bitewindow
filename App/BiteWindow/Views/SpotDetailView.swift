@@ -300,6 +300,16 @@ struct SpotDetailView: View {
             if state.selectedDay == nil { state.selectedDay = initialDay }
         }
         .toolbar {
+            // The welcome screen's sample says so under its name.
+            if spot.isGuestSample {
+                ToolbarItem(placement: .principal) {
+                    VStack(spacing: 1) {
+                        Text(verbatim: spot.name).font(.headline).lineLimit(1)
+                        Text("Sample spot").font(.caption).foregroundStyle(.secondary)
+                    }
+                    .accessibilityElement(children: .combine)
+                }
+            }
             if let day, let window = day.window {
                 ToolbarItem(placement: .primaryAction) {
                     let share = ForecastShare(spotName: spot.name, day: day.id, window: window, timeZone: spot.timeZone)

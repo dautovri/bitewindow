@@ -32,6 +32,8 @@ data class Spot(
     /** The spot's own time zone (see `SpotTimeZone`); null until known, and the phone's zone is used. */
     val timeZoneId: String? = null,
     val createdAt: Double = nowSeconds(),
+    /** Saved by a welcome screen's sample, not chosen by the person (see `SampleSpotRule`). Absent in older stores: false. */
+    val isSample: Boolean = false,
 ) {
     val water: WaterType get() = WaterType.fromRaw(waterRaw) ?: WaterType.WARM_FRESHWATER
     val species: Species get() = Species.fromRaw(speciesRaw) ?: Species.defaultSpecies(Locale.getDefault().country)
@@ -228,6 +230,15 @@ data class TripFitRecord(
 @Serializable
 data class StoreData(val spots: List<Spot> = emptyList(), val trips: List<Trip> = emptyList()) {
     fun tripsAt(spot: Spot): List<Trip> = trips.filter { it.spotId == spot.id }
+
+    /** The spots as `SampleSpotRule` looks at them. */
+    fun sampleStates(): List<SampleSpotRule.Saved> {
+        val fished = trips.mapNotNullTo(HashSet()) { it.spotId }
+        return spots.map { SampleSpotRule.Saved(it.id, it.isSample, it.id in fished) }
+    }
+
+    /** Still the welcome screen's untouched sample: shown as "Sample spot". */
+    fun isGuestSample(spot: Spot): Boolean = spot.isSample && trips.none { it.spotId == spot.id }
 
     fun activeTripAt(spot: Spot): Trip? = tripsAt(spot).firstOrNull { it.isActive }
 

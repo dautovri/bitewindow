@@ -21841,6 +21841,17 @@
         }
       }
     },
+    "Sample spot": {
+      "comment": "Small tag next to the name of the example fishing spot the welcome screen saved. English only for now: translate with the next language pass.",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sample spot"
+          }
+        }
+      }
+    },
     "Sample weather — backend not configured": {
       "localizations": {
         "ar": {
