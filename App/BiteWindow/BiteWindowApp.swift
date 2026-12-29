@@ -30,6 +30,7 @@ struct BiteWindowApp: App {
                     Color.clear
                 } else if storeIsOpen {
                     RootView()
+                        .ageCheck()
                 } else {
                     StoreUnavailableView { storeIsOpen = OfflineStore.isOpen }
                 }
