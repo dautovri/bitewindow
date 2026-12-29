@@ -67,7 +67,7 @@ nonisolated public enum AnonymousEvents {
         #endif
         // Everything else, including the UserDefaults read/write, happens off the caller's thread.
         Task.detached(priority: .background) {
-            guard !config.isOptedOut(), markIfFirstToday(event) else { return }
+            guard await AgeCheck.countingAllowed(), !config.isOptedOut(), markIfFirstToday(event) else { return }
             let answer = try? await session.data(for: makeRequest(event: event, config: config))
             if let status = (answer?.1 as? HTTPURLResponse)?.statusCode, isCounted(status: status) {
                 // Back online: what could not be sent earlier in this run goes out now.
@@ -163,3 +163,133 @@ nonisolated public enum AnonymousEvents {
         return URLSession(configuration: c)
     }()
 }
+
+// MARK: - Age check (from app-events/clients/age; never edit it in an app)
+// AgeCheck.swift — Apple's Declared Age Range check, where the law requires it (California from 2027-01-01).
+// Only the age group is kept, on the device. It is never sent anywhere.
+// Source of truth: app-events/clients/age. Never edit the copy in an app; run install.py again.
+
+import SwiftUI
+#if canImport(DeclaredAgeRange) && !os(tvOS) && !os(visionOS) && !os(watchOS)
+import DeclaredAgeRange
+#endif
+
+nonisolated public enum AgeCheck {
+    public enum Group: String, Sendable { case under13, from13to15, from16to17, adult, declined }
+
+    static let key = "AgeCheck.group"
+    static let requiredKey = "AgeCheck.required"
+
+    public static var group: Group? {
+        UserDefaults.standard.string(forKey: key).flatMap(Group.init(rawValue:))
+    }
+
+    /// True for a person the system reported as under 13 in a region that requires the check.
+    public static var isUnder13: Bool { group == .under13 }
+
+    /// Usage counts: allowed where no check is required, and for adults where it is. Waits a while
+    /// for the answer to the system's sheet, so an adult's first counts are not lost.
+    public static func countingAllowed() async -> Bool {
+        let required = await isRequired()
+        if required {
+            for _ in 0..<120 where group == nil { try? await Task.sleep(for: .seconds(1)) }
+        }
+        return allows(required: required, group: group)
+    }
+
+    /// A stored age group wins: a person once reported as a minor is never counted because a later
+    /// check failed.
+    static func allows(required: Bool, group: Group?) -> Bool { group.map { $0 == .adult } ?? !required }
+
+    /// The group for the lower bound of the range Apple returns, with age gates 13, 16 and 18.
+    static func group(lowerBound: Int?) -> Group {
+        switch lowerBound ?? 0 {
+        case 18...: .adult
+        case 16...: .from16to17
+        case 13...: .from13to15
+        default: .under13
+        }
+    }
+
+    /// Whether this person is in a region where the app has to ask. Once true it is remembered, for
+    /// launches where the system cannot say. An error with nothing remembered means no requirement is known.
+    static func isRequired() async -> Bool {
+        let now = await systemRequires()
+        if now == true { UserDefaults.standard.set(true, forKey: requiredKey) }
+        return now ?? UserDefaults.standard.bool(forKey: requiredKey)
+    }
+
+    /// Nil when the system could not answer.
+    private static func systemRequires() async -> Bool? {
+        #if canImport(DeclaredAgeRange) && (os(iOS) || os(macOS))
+        // Apple documents isEligibleForAgeFeatures as always false on macOS, which is also
+        // where Catalyst apps and iPad apps run on a Mac. Not requiredRegulatoryFeatures elsewhere:
+        // the iOS 27.3 simulator lists every feature while not eligible.
+        #if os(iOS) && !targetEnvironment(macCatalyst)
+        if !ProcessInfo.processInfo.isiOSAppOnMac {
+            if #available(iOS 26.2, *) { return try? await AgeRangeService.shared.isEligibleForAgeFeatures }
+            return false
+        }
+        #endif
+        if #available(iOS 26.4, macOS 26.4, *) {
+            return try? await AgeRangeService.shared.requiredRegulatoryFeatures.contains(.declaredAgeRangeRequired)
+        }
+        #endif
+        return false
+    }
+}
+
+public extension View {
+    /// Put once on the app's root view. Asks for the age group where it is required, at each launch.
+    @ViewBuilder func ageCheck() -> some View {
+        #if canImport(DeclaredAgeRange) && !os(tvOS) && !os(visionOS) && !os(watchOS)
+        if #available(iOS 26.0, macOS 26.0, *) {
+            modifier(AgeCheckModifier())
+        } else {
+            self
+        }
+        #else
+        self
+        #endif
+    }
+}
+
+#if canImport(DeclaredAgeRange) && !os(tvOS) && !os(visionOS) && !os(watchOS)
+@available(iOS 26.0, macOS 26.0, *)
+private struct AgeCheckModifier: ViewModifier {
+    @Environment(\.requestAgeRange) private var requestAgeRange
+    @Environment(\.scenePhase) private var scenePhase
+
+    /// One request at a time across windows, and none after an answer until the next launch.
+    @MainActor private static var isAsking = false
+    @MainActor private static var hasAnswer = false
+
+    func body(content: Content) -> some View {
+        // Again each time the app comes to the front until it works. Not `.task(id:)`: the system's
+        // own sheet can change the scene phase, which would cancel the request it belongs to.
+        content.onChange(of: scenePhase, initial: true) { _, phase in
+            if phase == .active { Task { await ask() } }
+        }
+    }
+
+    @MainActor private func ask() async {
+        guard !Self.isAsking, !Self.hasAnswer else { return }
+        Self.isAsking = true
+        defer { Self.isAsking = false }
+        guard await AgeCheck.isRequired() else { return }
+        // A few tries: the first fails when another sheet is up or the window is not ready.
+        for delay in [0, 3, 15] {
+            try? await Task.sleep(for: .seconds(delay))
+            // The system remembers the answer and shows its own sheet only when it has to.
+            guard let response = try? await requestAgeRange(ageGates: 13, 16, 18) else { continue }
+            let group: AgeCheck.Group = switch response {
+            case .sharing(let range): AgeCheck.group(lowerBound: range.lowerBound)
+            default: .declined
+            }
+            Self.hasAnswer = true
+            UserDefaults.standard.set(group.rawValue, forKey: AgeCheck.key)
+            return
+        }
+    }
+}
+#endif

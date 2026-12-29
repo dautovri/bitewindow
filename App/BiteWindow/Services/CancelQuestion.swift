@@ -89,6 +89,7 @@ nonisolated enum CancelQuestion {
                 : bundle.preferredLocalizations.first ?? "en",
         ])
         Task.detached(priority: .background) {
+            guard await AgeCheck.countingAllowed() else { return }
             _ = try? await URLSession(configuration: .ephemeral).data(for: request)
         }
         #endif
