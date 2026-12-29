@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">%1$s کے قریب سب سے اچھی چگتی ہے۔ تقریباً %2$s سے نیچے سست پڑتی ہے اور %3$s کے قریب رک جاتی ہے۔</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">کاٹنے کی پیش گوئی اس مچھلی کو اسی منحنی سے جانچتی ہے۔</string>
     <string name="opens_the_fish_guide">مچھلیوں کی رہنما کھولتا ہے</string>
+    <string name="sample_spot">نمونہ مقام</string>
 </resources>

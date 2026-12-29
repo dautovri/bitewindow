@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">En iyi %1$s civarında beslenir. Yaklaşık %2$s altında yavaşlar ve %3$s civarında durur.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">Isırma tahmini bu balığı bu eğriyle puanlar.</string>
     <string name="opens_the_fish_guide">Balık rehberini açar</string>
+    <string name="sample_spot">Örnek mera</string>
 </resources>

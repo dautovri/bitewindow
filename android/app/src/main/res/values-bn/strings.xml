@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">%1$s-এর কাছাকাছি সবচেয়ে ভালো খায়। প্রায় %2$s-এর নিচে ধীর হয় এবং %3$s-এর কাছে খাওয়া বন্ধ করে।</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">কামড়ের পূর্বাভাস এই মাছের স্কোর এই বক্ররেখা দিয়ে হিসাব করে।</string>
     <string name="opens_the_fish_guide">মাছের গাইড খোলে</string>
+    <string name="sample_spot">নমুনা স্পট</string>
 </resources>

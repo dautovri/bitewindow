@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">Τρέφεται καλύτερα κοντά στους %1$s. Επιβραδύνεται κάτω από περίπου %2$s και σταματά κοντά στους %3$s.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">Η πρόγνωση τσιμπήματος βαθμολογεί αυτό το ψάρι με αυτή την καμπύλη.</string>
     <string name="opens_the_fish_guide">Ανοίγει τον οδηγό ψαριών</string>
+    <string name="sample_spot">Δειγματικό σημείο</string>
 </resources>

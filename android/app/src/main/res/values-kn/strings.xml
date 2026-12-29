@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">%1$s ಸುತ್ತ ಅತ್ಯುತ್ತಮವಾಗಿ ತಿನ್ನುತ್ತದೆ. ಸುಮಾರು %2$s ಕ್ಕಿಂತ ಕಡಿಮೆಯಾದರೆ ನಿಧಾನವಾಗುತ್ತದೆ, %3$s ಸುತ್ತ ನಿಲ್ಲುತ್ತದೆ.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">ಕಡಿತ ಮುನ್ಸೂಚನೆ ಈ ಮೀನಿಗೆ ಈ ವಕ್ರರೇಖೆಯಿಂದ ಅಂಕ ನೀಡುತ್ತದೆ.</string>
     <string name="opens_the_fish_guide">ಮೀನು ಮಾರ್ಗದರ್ಶಿಯನ್ನು ತೆರೆಯುತ್ತದೆ</string>
+    <string name="sample_spot">ಮಾದರಿ ಸ್ಥಳ</string>
 </resources>

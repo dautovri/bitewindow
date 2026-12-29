@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">Frisst am besten bei etwa %1$s. Wird unter etwa %2$s träge und stellt das Fressen bei etwa %3$s ein.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">Die Bissvorhersage bewertet diesen Fisch mit dieser Kurve.</string>
     <string name="opens_the_fish_guide">Öffnet den Fischführer</string>
+    <string name="sample_spot">Beispielspot</string>
 </resources>

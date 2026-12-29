@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">Найкраще клює біля %1$s. Слабшає нижче приблизно %2$s і припиняє біля %3$s.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">Прогноз клювання оцінює цю рибу за цією кривою.</string>
     <string name="opens_the_fish_guide">Відкриває довідник риб</string>
+    <string name="sample_spot">Приклад місця</string>
 </resources>

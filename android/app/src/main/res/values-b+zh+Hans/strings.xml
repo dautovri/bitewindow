@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">在 %1$s 左右摄食最旺。低于约 %2$s 时变慢，接近 %3$s 时停止摄食。</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">咬口预报用这条曲线为这种鱼打分。</string>
     <string name="opens_the_fish_guide">打开鱼类图鉴</string>
+    <string name="sample_spot">示例钓点</string>
 </resources>

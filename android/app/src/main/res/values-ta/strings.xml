@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">%1$s அருகில் சிறப்பாக இரை தேடும். சுமார் %2$s-க்குக் கீழே மந்தமாகி, %3$s அருகில் நிறுத்தும்.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">கொத்து முன்னறிவிப்பு இந்த மீனுக்கு இந்த வளைவைக் கொண்டு மதிப்பெண் தருகிறது.</string>
     <string name="opens_the_fish_guide">மீன் வழிகாட்டியைத் திறக்கிறது</string>
+    <string name="sample_spot">மாதிரி இடம்</string>
 </resources>

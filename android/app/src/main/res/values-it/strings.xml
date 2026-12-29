@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">Si nutre meglio intorno a %1$s. Rallenta sotto circa %2$s e smette intorno a %3$s.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">La previsione delle abboccate valuta questo pesce con questa curva.</string>
     <string name="opens_the_fish_guide">Apre la guida ai pesci</string>
+    <string name="sample_spot">Spot di esempio</string>
 </resources>

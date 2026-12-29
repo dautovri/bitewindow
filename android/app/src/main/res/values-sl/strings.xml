@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">Najbolje se hrani blizu %1$s. Pod okoli %2$s se upočasni, blizu %3$s preneha.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">Napoved ugrizov oceni to ribo s to krivuljo.</string>
     <string name="opens_the_fish_guide">Odpre vodnik po ribah</string>
+    <string name="sample_spot">Vzorčna točka</string>
 </resources>

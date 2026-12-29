@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">%1$s ਦੇ ਨੇੜੇ ਸਭ ਤੋਂ ਵਧੀਆ ਚੁਗਦੀ ਹੈ। ਲਗਭਗ %2$s ਤੋਂ ਹੇਠਾਂ ਸੁਸਤ ਹੁੰਦੀ ਹੈ ਅਤੇ %3$s ਦੇ ਨੇੜੇ ਰੁਕ ਜਾਂਦੀ ਹੈ।</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">ਚੁੰਝ ਦਾ ਅਨੁਮਾਨ ਇਸ ਮੱਛੀ ਨੂੰ ਇਸ ਵਕਰ ਨਾਲ ਅੰਕ ਦਿੰਦਾ ਹੈ।</string>
     <string name="opens_the_fish_guide">ਮੱਛੀ ਗਾਈਡ ਖੋਲ੍ਹਦਾ ਹੈ</string>
+    <string name="sample_spot">ਨਮੂਨਾ ਥਾਂ</string>
 </resources>

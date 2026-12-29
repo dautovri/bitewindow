@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">%1$s körül táplálkozik a legjobban. %2$s alatt lelassul, és %3$s körül abbahagyja.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">A harapásjelzés ezzel a görbével pontozza ezt a halat.</string>
     <string name="opens_the_fish_guide">Megnyitja a halkalauzt</string>
+    <string name="sample_spot">Mintahely</string>
 </resources>

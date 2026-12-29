@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">Spiser best ved ca. %1$s. Blir tregere under ca. %2$s og slutter å spise ved ca. %3$s.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">Biteprognosen vurderer denne fisken med denne kurven.</string>
     <string name="opens_the_fish_guide">Åpner fiskeguiden</string>
+    <string name="sample_spot">Eksempelplass</string>
 </resources>

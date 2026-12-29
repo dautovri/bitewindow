@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">Se nourrit le mieux vers %1$s. Ralentit sous environ %2$s et s\'arrête vers %3$s.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">La prévision de touches note ce poisson avec cette courbe.</string>
     <string name="opens_the_fish_guide">Ouvre le guide des poissons</string>
+    <string name="sample_spot">Spot d’exemple</string>
 </resources>

@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">%1$s അടുത്ത് ഏറ്റവും നന്നായി ഇര തേടും. ഏകദേശം %2$s-ന് താഴെ മന്ദഗതിയിലാകും, %3$s അടുത്ത് നിർത്തും.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">കൊത്ത് പ്രവചനം ഈ മീനിന് ഈ വക്രരേഖ ഉപയോഗിച്ച് സ്കോർ നൽകുന്നു.</string>
     <string name="opens_the_fish_guide">മീൻ ഗൈഡ് തുറക്കുന്നു</string>
+    <string name="sample_spot">സാമ്പിൾ സ്പോട്ട്</string>
 </resources>

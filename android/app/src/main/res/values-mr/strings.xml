@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">%1$s च्या आसपास सर्वोत्तम खातो. सुमारे %2$s च्या खाली मंदावतो आणि %3$s च्या आसपास खाणे थांबवतो.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">चाव्याचा अंदाज या माशाला या वक्राने गुण देतो.</string>
     <string name="opens_the_fish_guide">माशांचा मार्गदर्शक उघडतो</string>
+    <string name="sample_spot">नमुना स्पॉट</string>
 </resources>

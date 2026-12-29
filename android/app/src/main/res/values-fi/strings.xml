@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">Syö parhaiten lämpötilassa %1$s. Hidastuu alle noin %2$s ja lopettaa syömisen lämpötilassa %3$s.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">Purentaennuste pisteyttää tämän kalan tällä käyrällä.</string>
     <string name="opens_the_fish_guide">Avaa kalaoppaan</string>
+    <string name="sample_spot">Esimerkkipaikka</string>
 </resources>

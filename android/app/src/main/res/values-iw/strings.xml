@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">ניזון הכי טוב סביב %1$s. מאט מתחת לכ-%2$s ומפסיק סביב %3$s.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">תחזית הנשיכה מדרגת את הדג הזה לפי העקומה הזו.</string>
     <string name="opens_the_fish_guide">פותח את מדריך הדגים</string>
+    <string name="sample_spot">נקודה לדוגמה</string>
 </resources>

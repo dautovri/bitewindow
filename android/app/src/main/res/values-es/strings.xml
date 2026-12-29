@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">Se alimenta mejor hacia %1$s. Se ralentiza por debajo de unos %2$s y deja de comer hacia %3$s.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">El pronóstico de picadas puntúa este pez con esta curva.</string>
     <string name="opens_the_fish_guide">Abre la guía de peces</string>
+    <string name="sample_spot">Lugar de ejemplo</string>
 </resources>

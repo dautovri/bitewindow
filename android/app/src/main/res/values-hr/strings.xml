@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">Najbolje grize blizu %1$s. Usporava ispod oko %2$s i prestaje blizu %3$s.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">Prognoza zagriza ocjenjuje ovu ribu prema ovoj krivulji.</string>
     <string name="opens_the_fish_guide">Otvara vodič kroz ribe</string>
+    <string name="sample_spot">Primjer mjesta</string>
 </resources>

@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">Najlepšie žerie okolo %1$s. Pod asi %2$s spomaľuje a okolo %3$s prestáva žrať.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">Predpoveď záberov hodnotí túto rybu podľa tejto krivky.</string>
     <string name="opens_the_fish_guide">Otvorí atlas rýb</string>
+    <string name="sample_spot">Ukážkové miesto</string>
 </resources>

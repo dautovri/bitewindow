@@ -318,4 +318,5 @@
     <string name="feeds_best_near_x_slows_below_about_x_and_stops">Æder bedst omkring %1$s. Bliver træg under ca. %2$s og holder op med at æde omkring %3$s.</string>
     <string name="the_bite_forecast_scores_this_fish_with_this_cur">Bidprognosen vurderer denne fisk med denne kurve.</string>
     <string name="opens_the_fish_guide">Åbner fiskeguiden</string>
+    <string name="sample_spot">Eksempelplads</string>
 </resources>
