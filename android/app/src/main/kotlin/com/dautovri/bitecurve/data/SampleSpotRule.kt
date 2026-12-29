@@ -4,40 +4,29 @@ import kotlin.math.abs
 
 /**
  * The welcome screen's sample water is saved as a spot so a first forecast shows at once. It is
- * a guest: it never uses up one of the free spots, and the first water a free user saves takes
- * its place. With Pro or the spots pack the own water is saved next to it.
+ * a guest: it never uses up one of the free spots. It stays until the person deletes it, like
+ * any spot.
  *
  * A sample the person has fished at (a trip in the Journal) is theirs: it counts like any other
- * spot, is never removed, and no longer says "Sample spot". Port of SampleSpotRule.swift.
+ * spot and no longer says "Sample spot". Port of SampleSpotRule.swift.
  */
 object SampleSpotRule {
     /** A saved spot, as far as this rule looks at it. */
     data class Saved(val id: String, val isSample: Boolean, val hasTrips: Boolean = false) {
-        /** Still the untouched sample: labelled, not counted, replaced by the first own water. */
+        /** Still the untouched sample: labelled and not counted. */
         val isGuest: Boolean get() = isSample && !hasTrips
-    }
-
-    sealed interface Outcome {
-        /** Save the new spot and delete these (the sample, for a free user; nothing when unlimited). */
-        data class Add(val replacing: List<String> = emptyList()) : Outcome
-
-        /** The free spots are used: the plans are shown, as before. */
-        data object LimitReached : Outcome
     }
 
     /** The spots that count toward the free limit: every one but the untouched sample. */
     fun ownCount(spots: List<Saved>): Int = spots.count { !it.isGuest }
 
-    /** What saving a water of the person's own does. */
-    fun addingOwnSpot(spots: List<Saved>, isUnlimited: Boolean, freeLimit: Int): Outcome = when {
-        isUnlimited -> Outcome.Add()
-        ownCount(spots) >= freeLimit -> Outcome.LimitReached
-        else -> Outcome.Add(spots.filter { it.isGuest }.map { it.id })
-    }
+    /** Whether a water of the person's own can be saved; if not, the plans are shown, as before. */
+    fun canAddOwnSpot(spots: List<Saved>, isUnlimited: Boolean, freeLimit: Int): Boolean =
+        isUnlimited || ownCount(spots) < freeLimit
 
     /** Whether a welcome screen may save its sample: a full free list is not made longer by it. */
     fun savesSample(spots: List<Saved>, isUnlimited: Boolean, freeLimit: Int): Boolean =
-        isUnlimited || ownCount(spots) < freeLimit
+        canAddOwnSpot(spots, isUnlimited, freeLimit)
 
     /** A water a welcome screen has offered, in any version. */
     data class KnownSample(val name: String, val latitude: Double, val longitude: Double)

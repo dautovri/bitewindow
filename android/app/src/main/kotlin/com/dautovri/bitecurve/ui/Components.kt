@@ -660,7 +660,7 @@ fun Hairline() {
     Spacer(Modifier.fillMaxWidth().height(1.dp).background(Theme.colors.stroke))
 }
 
-/** Marks the welcome sample wherever a spot's name shows: it uses no free spot and the first own water replaces it (`SampleSpotRule`). */
+/** Marks the welcome sample wherever a spot's name shows: it uses no free spot (`SampleSpotRule`). */
 @Composable
 fun SampleSpotLabel(modifier: Modifier = Modifier) {
     Text(

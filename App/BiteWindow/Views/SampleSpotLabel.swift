@@ -1,7 +1,7 @@
 import SwiftUI
 
 /// Marks the welcome screen's sample wherever a spot's name shows, so nobody takes it for a
-/// water they saved: it uses no free spot and the first own water replaces it (`SampleSpotRule`).
+/// water they saved: it uses no free spot (`SampleSpotRule`).
 struct SampleSpotLabel: View {
     var body: some View {
         Text("Sample spot", comment: "Small tag next to the name of the example fishing spot the welcome screen saved")

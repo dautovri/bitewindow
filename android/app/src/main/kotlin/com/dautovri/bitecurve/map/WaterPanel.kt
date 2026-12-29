@@ -245,9 +245,8 @@ private fun SpotActions(model: WaterMapModel, water: WaterMapModel.Picked, onOpe
     var name by rememberSaveable { mutableStateOf<String?>(null) }
     var showZoomIn by rememberSaveable { mutableStateOf(false) }
     val saved = data.spots.firstOrNull { it.isAt(water) }
-    // The welcome sample uses no free spot, and the first own water takes its place.
-    val adding = SampleSpotRule.addingOwnSpot(data.sampleStates(), unlimited, Entitlements.freeSpotLimit)
-    val isFull = adding is SampleSpotRule.Outcome.LimitReached
+    // The welcome sample, untouched, uses no free spot (`SampleSpotRule`).
+    val isFull = !SampleSpotRule.canAddOwnSpot(data.sampleStates(), unlimited, Entitlements.freeSpotLimit)
     Button(
         {
             when {
@@ -279,10 +278,7 @@ private fun SpotActions(model: WaterMapModel, water: WaterMapModel.Picked, onOpe
                 TextButton({
                     name = null
                     // Counted again: the number of spots can change while the prompt is open.
-                    when (adding) {
-                        is SampleSpotRule.Outcome.LimitReached -> onPaywall(PaywallContext.SPOTS)
-                        is SampleSpotRule.Outcome.Add -> model.save(water, typed, adding.replacing)
-                    }
+                    if (isFull) onPaywall(PaywallContext.SPOTS) else model.save(water, typed)
                 }) { Text(stringResource(R.string.save)) }
             },
             dismissButton = { TextButton({ name = null }) { Text(stringResource(R.string.cancel)) } },

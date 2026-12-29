@@ -2,7 +2,6 @@ package com.dautovri.bitecurve
 
 import com.dautovri.bitecurve.billing.Entitlements
 import com.dautovri.bitecurve.data.SampleSpotRule
-import com.dautovri.bitecurve.data.SampleSpotRule.Outcome
 import com.dautovri.bitecurve.data.SampleSpotRule.Saved
 import com.dautovri.bitecurve.data.Spot
 import com.dautovri.bitecurve.data.Store
@@ -25,40 +24,40 @@ class SampleSpotRuleTest {
 
     private fun own(count: Int) = List(count) { Saved("own$it", isSample = false) }
 
-    private fun adding(spots: List<Saved>, unlimited: Boolean = false, freeLimit: Int = limit) =
-        SampleSpotRule.addingOwnSpot(spots, unlimited, freeLimit)
+    private fun canAdd(spots: List<Saved>, unlimited: Boolean = false, freeLimit: Int = limit) =
+        SampleSpotRule.canAddOwnSpot(spots, unlimited, freeLimit)
 
-    @Test fun theFirstOwnSpotReplacesTheSampleWithoutPlans() {
-        assertEquals(Outcome.Add(listOf("sample")), adding(listOf(sample)))
-        // Also with a free limit of one: the sample alone never brings the plans.
-        assertEquals(Outcome.Add(listOf("sample")), adding(listOf(sample), freeLimit = 1))
+    @Test fun theSampleAloneNeverBringsThePlans() {
+        assertTrue(canAdd(listOf(sample)))
+        // Also with a free limit of one.
+        assertTrue(canAdd(listOf(sample), freeLimit = 1))
     }
 
     @Test fun theSampleUsesNoFreeSpot() {
         assertEquals(2, SampleSpotRule.ownCount(listOf(sample) + own(2)))
-        assertEquals(Outcome.Add(listOf("sample")), adding(listOf(sample) + own(limit - 1)))
+        assertTrue(canAdd(listOf(sample) + own(limit - 1)))
     }
 
     @Test fun ownSpotsMeetTheLimitAsBefore() {
-        assertEquals(Outcome.Add(), adding(own(1)))
-        assertEquals(Outcome.Add(), adding(own(limit - 1)))
-        assertEquals(Outcome.LimitReached, adding(own(limit)))
-        assertEquals(Outcome.LimitReached, adding(listOf(sample) + own(limit)))
+        assertTrue(canAdd(own(1)))
+        assertTrue(canAdd(own(limit - 1)))
+        assertFalse(canAdd(own(limit)))
+        assertFalse(canAdd(listOf(sample) + own(limit)))
         // One own spot with a free limit of one: the plans, sample or not.
-        assertEquals(Outcome.LimitReached, adding(own(1), freeLimit = 1))
-        assertEquals(Outcome.LimitReached, adding(listOf(sample) + own(1), freeLimit = 1))
+        assertFalse(canAdd(own(1), freeLimit = 1))
+        assertFalse(canAdd(listOf(sample) + own(1), freeLimit = 1))
     }
 
-    @Test fun whenUnlimitedTheOwnSpotIsAddedNextToTheSample() {
-        assertEquals(Outcome.Add(), adding(listOf(sample), unlimited = true))
-        assertEquals(Outcome.Add(), adding(listOf(sample) + own(limit + 2), unlimited = true))
+    @Test fun unlimitedAddsWithoutLimit() {
+        assertTrue(canAdd(listOf(sample), unlimited = true))
+        assertTrue(canAdd(listOf(sample) + own(limit + 2), unlimited = true))
     }
 
     @Test fun aSampleFishedAtIsThePersonsOwn() {
         val fished = Saved("sample", isSample = true, hasTrips = true)
         assertFalse(fished.isGuest)
-        assertEquals(Outcome.Add(), adding(listOf(fished)))
-        assertEquals(Outcome.LimitReached, adding(listOf(fished) + own(limit - 1)))
+        assertTrue(canAdd(listOf(fished)))
+        assertFalse(canAdd(listOf(fished) + own(limit - 1)))
     }
 
     @Test fun theSampleIsSavedOnlyWhileAFreeSpotIsLeft() {
@@ -94,12 +93,13 @@ class SampleSpotRuleTest {
         assertEquals(listOf("a"), SampleSpotRule.unflaggedSamples(listOf(spot("a", "My lake", 47.62, 9.38)), "a", known))
     }
 
-    /** The upgrader's trap: only the old, unflagged sample saved. Once flagged, the own spot replaces it. */
-    @Test fun anUpgraderWithOnlyTheSampleGetsTheirSpot() {
+    /** The upgrader's trap: the old, unflagged sample used up a free spot. Once flagged it does not. */
+    @Test fun anUpgradersSampleStopsCounting() {
+        assertFalse(canAdd(listOf(Saved("old", isSample = false)) + own(limit - 1)))
         val ids = SampleSpotRule.unflaggedSamples(listOf(spot("old", "Loch Lomond", 56.08, -4.58)), null, known)
         val saved = listOf(Saved("old", isSample = "old" in ids))
-        assertEquals(Outcome.Add(listOf("old")), adding(saved, freeLimit = 1))
-        assertEquals(Outcome.Add(listOf("old")), adding(saved + own(limit - 1)))
+        assertTrue(canAdd(saved, freeLimit = 1))
+        assertTrue(canAdd(saved + own(limit - 1)))
     }
 
     // The store.
@@ -122,17 +122,15 @@ class SampleSpotRuleTest {
         assertTrue(again.isGuestSample(again.spots.single()))
     }
 
-    @Test fun theOwnSpotTakesTheSamplesPlaceInOneWrite() {
+    @Test fun theSampleStaysNextToOwnSpotsAndCountsOnceFishedAt() {
         val store = Store(folder.newFolder().resolve("store.json"))
         store.addSpot(Spot(id = "sample", name = "Lake Constance", latitude = 47.62, longitude = 9.38, isSample = true))
-        val adding = adding(store.data.value.sampleStates()) as Outcome.Add
-        store.addSpot(Spot(id = "own", name = "Müggelsee", latitude = 52.43, longitude = 13.65), adding.replacing)
-        assertEquals(listOf("own"), store.data.value.spots.map { it.id })
-        // With a trip there the sample is the person's own: it stays and counts.
-        store.addSpot(Spot(id = "sample2", name = "Loch Lomond", latitude = 56.08, longitude = -4.58, isSample = true))
-        store.addTrip(Trip(spotId = "sample2"))
-        assertFalse(store.data.value.isGuestSample(store.data.value.spots.last()))
-        assertEquals(Outcome.Add(), adding(store.data.value.sampleStates()))
+        store.addSpot(Spot(id = "own", name = "Müggelsee", latitude = 52.43, longitude = 13.65))
+        assertEquals(listOf("sample", "own"), store.data.value.spots.map { it.id })
+        assertEquals(1, SampleSpotRule.ownCount(store.data.value.sampleStates()))
+        // With a trip there the sample is the person's own: it counts.
+        store.addTrip(Trip(spotId = "sample"))
+        assertFalse(store.data.value.isGuestSample(store.data.value.spots.first()))
         assertEquals(2, SampleSpotRule.ownCount(store.data.value.sampleStates()))
     }
 }

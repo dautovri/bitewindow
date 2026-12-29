@@ -224,12 +224,11 @@ private struct SpotActions: View {
     private var saved: Spot? {
         spots.first { !$0.isGone && abs($0.latitude - water.latitude) < 0.0001 && abs($0.longitude - water.longitude) < 0.0001 }
     }
-    /// The welcome screen's sample uses no free spot, and the first own water takes its place.
-    private var adding: SampleSpotRule.Outcome {
-        SampleSpotRule.addingOwnSpot(to: spots.filter { !$0.isGone }.map(\.sampleState), isUnlimited: entitlements.isPro,
-                                     freeLimit: EntitlementManager.freeSpotLimit)
+    /// The welcome screen's untouched sample uses no free spot (`SampleSpotRule`).
+    private var isFull: Bool {
+        !SampleSpotRule.canAddOwnSpot(to: spots.filter { !$0.isGone }.map(\.sampleState), isUnlimited: entitlements.isPro,
+                                      freeLimit: EntitlementManager.freeSpotLimit)
     }
-    private var isFull: Bool { adding == .limitReached }
 
     var body: some View {
         Group {
@@ -265,12 +264,7 @@ private struct SpotActions: View {
             TextField("Name", text: $name)
             Button("Save") {
                 // Counted again: the number of spots can change while the prompt is open.
-                switch adding {
-                case .limitReached: showPaywall = true
-                case .add(let replacing):
-                    let leaving = spots.filter { !$0.isGone && replacing.contains($0.id) }
-                    model.saved(water, as: SpotSaver.save(water, name: name, count: spots.count - leaving.count, replacing: leaving, in: modelContext))
-                }
+                if isFull { showPaywall = true } else { model.saved(water, as: SpotSaver.save(water, name: name, count: spots.count, in: modelContext)) }
             }
             Button("Cancel", role: .cancel) {}
         }

@@ -12,42 +12,42 @@ struct SampleSpotRuleTests {
         (0..<count).map { _ in .init(id: UUID(), isSample: false) }
     }
 
-    private func adding(to spots: [SampleSpotRule.Saved], pro: Bool = false) -> SampleSpotRule.Outcome {
-        SampleSpotRule.addingOwnSpot(to: spots, isUnlimited: pro, freeLimit: limit)
+    private func canAdd(to spots: [SampleSpotRule.Saved], pro: Bool = false, limit: Int? = nil) -> Bool {
+        SampleSpotRule.canAddOwnSpot(to: spots, isUnlimited: pro, freeLimit: limit ?? self.limit)
     }
 
-    @Test func theFirstOwnSpotReplacesTheSampleWithoutPlans() {
-        #expect(adding(to: [sample]) == .add(replacing: [sample.id]))
-        // Also with a free limit of one: the sample alone never brings the plans.
-        #expect(SampleSpotRule.addingOwnSpot(to: [sample], isUnlimited: false, freeLimit: 1) == .add(replacing: [sample.id]))
+    @Test func theSampleAloneNeverBringsThePlans() {
+        #expect(canAdd(to: [sample]))
+        // Also with a free limit of one.
+        #expect(canAdd(to: [sample], limit: 1))
     }
 
     @Test func theSampleUsesNoFreeSpot() {
         #expect(SampleSpotRule.ownCount([sample] + own(2)) == 2)
-        // Sample and one spot short of the limit: the last free spot is still there, and the sample goes.
-        #expect(adding(to: [sample] + own(limit - 1)) == .add(replacing: [sample.id]))
+        // Sample and one spot short of the limit: the last free spot is still there.
+        #expect(canAdd(to: [sample] + own(limit - 1)))
     }
 
     @Test func ownSpotsMeetTheLimitAsBefore() {
-        #expect(adding(to: own(1)) == .add(replacing: []))
-        #expect(adding(to: own(limit - 1)) == .add(replacing: []))
-        #expect(adding(to: own(limit)) == .limitReached)
-        #expect(adding(to: [sample] + own(limit)) == .limitReached)
+        #expect(canAdd(to: own(1)))
+        #expect(canAdd(to: own(limit - 1)))
+        #expect(!canAdd(to: own(limit)))
+        #expect(!canAdd(to: [sample] + own(limit)))
         // One own spot with a free limit of one: the plans, sample or not.
-        #expect(SampleSpotRule.addingOwnSpot(to: own(1), isUnlimited: false, freeLimit: 1) == .limitReached)
-        #expect(SampleSpotRule.addingOwnSpot(to: [sample] + own(1), isUnlimited: false, freeLimit: 1) == .limitReached)
+        #expect(!canAdd(to: own(1), limit: 1))
+        #expect(!canAdd(to: [sample] + own(1), limit: 1))
     }
 
-    @Test func withProTheOwnSpotIsAddedNextToTheSample() {
-        #expect(adding(to: [sample], pro: true) == .add(replacing: []))
-        #expect(adding(to: [sample] + own(limit + 2), pro: true) == .add(replacing: []))
+    @Test func proAddsWithoutLimit() {
+        #expect(canAdd(to: [sample], pro: true))
+        #expect(canAdd(to: [sample] + own(limit + 2), pro: true))
     }
 
     @Test func aSampleFishedAtIsThePersonsOwn() {
         let fished = SampleSpotRule.Saved(id: UUID(), isSample: true, hasTrips: true)
         #expect(!fished.isGuest)
-        #expect(adding(to: [fished]) == .add(replacing: []))
-        #expect(adding(to: [fished] + own(limit - 1)) == .limitReached)
+        #expect(canAdd(to: [fished]))
+        #expect(!canAdd(to: [fished] + own(limit - 1)))
     }
 
     @Test func theSampleIsSavedOnlyWhileAFreeSpotIsLeft() {
@@ -85,12 +85,13 @@ struct SampleSpotRuleTests {
         #expect(SampleSpotRule.unflaggedSamples(among: [renamed], rememberedID: renamed.id.uuidString, known: known) == [renamed.id])
     }
 
-    /// The upgrader's trap: only the old, unflagged sample saved. Once flagged, the own spot replaces it.
-    @Test func anUpgraderWithOnlyTheSampleGetsTheirSpot() {
+    /// The upgrader's trap: the old, unflagged sample used up a free spot. Once flagged it does not.
+    @Test func anUpgradersSampleStopsCounting() {
         let old = spot("Loch Lomond", 56.08, -4.58)
+        #expect(!canAdd(to: [.init(id: old.id, isSample: false)] + own(limit - 1)))
         let ids = SampleSpotRule.unflaggedSamples(among: [old], rememberedID: nil, known: known)
         let saved = [SampleSpotRule.Saved(id: old.id, isSample: ids.contains(old.id))]
-        #expect(SampleSpotRule.addingOwnSpot(to: saved, isUnlimited: false, freeLimit: 1) == .add(replacing: [old.id]))
-        #expect(adding(to: saved + own(limit - 1)) == .add(replacing: [old.id]))
+        #expect(canAdd(to: saved, limit: 1))
+        #expect(canAdd(to: saved + own(limit - 1)))
     }
 }
