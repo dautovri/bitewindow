@@ -1,0 +1,11 @@
+This app does not require a login or account. It is a fishing forecast app showing bite times, tides, weather and a personal catch log.
+
+First Mac version of BiteCurve (Mac Catalyst, same app record and subscriptions as the iPhone and iPad app). It has the same features and data use as version 1.6.0 for iPhone and iPad.
+
+How to try it: the Map tab colors lakes, rivers and coast by the bite index, using Apple Weather and our weather cache. Type a lake into the search field at the top left (for example "Lake Tahoe"), or move the map, and click any water to see its score, the best time today, what helps or hurts, and the fish that live there; "Save as spot" adds it. No location permission is needed. Clicking a water sends that point to Apple's geocoder only to show its name. Settings is the gear at the top right, or BiteCurve > Settings in the menu bar.
+
+Subscription: BiteCurve Pro (monthly or yearly auto-renewable subscription). Without it the map shows today and tomorrow at the current time and up to 3 spots can be saved; Pro opens the other days, the hourly graph and unlimited spots. To reach the subscription screen, open Settings and click "BiteCurve Pro"; it holds the plans, Restore Purchases, the Terms of Use and the privacy policy.
+
+The switch "Share anonymous usage counts" in Settings counts a few steps (such as opening the app or viewing a forecast) at most once a day, with no account, no device identifier and no location, and can be turned off at any time.
+
+If a subscriber turns auto-renewal off, the app asks once why; answering is optional and one tap sends only the chosen reason, with no identifier.
