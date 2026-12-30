@@ -244,6 +244,8 @@ final class AppRouter {
     var mapRequest: MapRequest?
     /// The fish guide, open at the list or at one fish.
     var guide: GuideRequest?
+    /// A water's details are up as a sheet (a narrow or low map), and the way to close it.
+    @ObservationIgnored var closeMapSheet: (() -> Void)?
 }
 
 struct RootView: View {

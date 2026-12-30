@@ -123,9 +123,13 @@ final class EntitlementManager {
             }
         }
         // Outdoor bundle: Pro here opens Houby Pro and the other way round (OutdoorBundlePro).
-        OutdoorBundlePro.publish(.bitecurve, hasPro: own,
-                                 until: lifetime ? nil : OutdoorBundlePro.grantEnd(periodEnd: periodEnd, renews: renews))
-        var pro = own || OutdoorBundlePro.siblingHasPro(for: .bitecurve)
+        // Not in the unit tests: on a Mac they would read and change the developer's own iCloud Keychain.
+        var pro = own
+        if !BiteWindowApp.isHostingTests {
+            OutdoorBundlePro.publish(.bitecurve, hasPro: own,
+                                     until: lifetime ? nil : OutdoorBundlePro.grantEnd(periodEnd: periodEnd, renews: renews))
+            pro = own || OutdoorBundlePro.siblingHasPro(for: .bitecurve)
+        }
         #if DEBUG
         // `-BCPro YES` unlocks Pro in Debug builds (screenshots, UI checks).
         // Passed once at launch, it is kept, so a test device stays unlocked when the app is

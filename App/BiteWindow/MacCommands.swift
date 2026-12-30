@@ -33,17 +33,33 @@ struct MacCommands: Commands {
     }
 
     /// Over any other open sheet Settings could not appear and would come up by itself later, and
-    /// another tab would take an unsaved catch away with its editor.
-    private func whenNothingIsOpen(_ action: () -> Void) {
-        let isAnythingPresented = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
-            .filter { $0.activationState == .foregroundActive }
-            .flatMap(\.windows)
-            .contains { $0.rootViewController.map(Self.hasPresentation) ?? false }
-        if !isAnythingPresented { action() }
+    /// another tab would take an unsaved catch away with its editor. Only a water's details, which
+    /// hold nothing unsaved, are closed first, as the gear button on the map does.
+    private func whenNothingIsOpen(_ action: @escaping () -> Void) {
+        switch Self.openLayers {
+        case 0: action()
+        case 1:
+            guard let close = router?.closeMapSheet else { return }
+            close()
+            Task {
+                try? await Task.sleep(for: .milliseconds(600))
+                if Self.openLayers == 0 { action() }
+            }
+        default: break
+        }
     }
 
-    private static func hasPresentation(_ controller: UIViewController) -> Bool {
-        controller.presentedViewController != nil || controller.children.contains(where: hasPresentation)
+    /// How many sheets, popovers and alerts lie over each other in the window in front.
+    private static var openLayers: Int {
+        UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+            .filter { $0.activationState == .foregroundActive }
+            .flatMap(\.windows)
+            .compactMap { $0.rootViewController.map(layers) }.max() ?? 0
+    }
+
+    private static func layers(over controller: UIViewController) -> Int {
+        let own = controller.presentedViewController.map { 1 + layers(over: $0) } ?? 0
+        return max(own, controller.children.map(layers).max() ?? 0)
     }
 
     private func tab(_ title: LocalizedStringKey, _ symbol: String, _ tag: Int, _ key: KeyEquivalent) -> some View {
