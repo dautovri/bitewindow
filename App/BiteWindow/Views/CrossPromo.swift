@@ -1,5 +1,6 @@
 import StoreKit
 import SwiftUI
+import UIKit
 
 /// Houby, the developer's mushroom forecast app, shown in Settings and once on a good day.
 /// Nothing is collected or sent: the App Store sheet carries only the campaign and provider
@@ -24,6 +25,9 @@ enum CrossPromo {
         return configuration
     }
 
+    /// Houby's store page with the same tokens, for the Mac.
+    static let storeURL = URL(string: "https://apps.apple.com/app/id\(houbyAppID)?pt=\(providerToken)&ct=\(campaignToken)&mt=8")!
+
     /// Whether the one-time card belongs on a spot's forecast: a good window (the bite alerts'
     /// default "Strong bite" bar) is on screen, the app was started at least 20 times, the
     /// welcome screen is behind the angler, and the card was never dismissed or tapped.
@@ -44,6 +48,22 @@ enum CrossPromo {
     /// Counts one start of the app.
     static func recordLaunch(in defaults: UserDefaults = .standard) {
         defaults.set(defaults.integer(forKey: launchCountKey) + 1, forKey: launchCountKey)
+    }
+}
+
+extension View {
+    /// Houby in the App Store: the sheet inside the app, or on a Mac, where that sheet does
+    /// nothing, its page in the App Store app.
+    func houbyStorePage(isPresented: Binding<Bool>) -> some View {
+        #if targetEnvironment(macCatalyst)
+        onChange(of: isPresented.wrappedValue) { _, shown in
+            guard shown else { return }
+            isPresented.wrappedValue = false
+            UIApplication.shared.open(CrossPromo.storeURL)
+        }
+        #else
+        appStoreOverlay(isPresented: isPresented) { CrossPromo.overlayConfiguration }
+        #endif
     }
 }
 

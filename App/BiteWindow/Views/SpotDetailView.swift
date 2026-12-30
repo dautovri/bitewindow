@@ -335,7 +335,7 @@ struct SpotDetailView: View {
         .countsForecastViewed(forecast?.hours.isEmpty == false)
         // Only when the Forecast tab passes no sheet of its own.
         .sheet(isPresented: $ownPaywall) { PaywallView() }
-        .appStoreOverlay(isPresented: $showHouby) { CrossPromo.overlayConfiguration }
+        .houbyStorePage(isPresented: $showHouby)
     }
 
     // MARK: Cards

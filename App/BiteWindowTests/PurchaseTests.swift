@@ -36,7 +36,17 @@ final class PurchaseTests: XCTestCase {
     }
 
     private func buy(_ id: String) async throws -> StoreKit.Transaction {
+        #if targetEnvironment(macCatalyst)
+        // StoreKitTest on Mac Catalyst has only the older call, which buys nothing there;
+        // the app's own way of buying does.
+        let products = try await Product.products(for: [id])
+        guard case .success(.verified(let transaction)) = try await XCTUnwrap(products.first).purchase() else {
+            throw StoreKitError.unknown
+        }
+        return transaction
+        #else
         try await session.buyProduct(identifier: id)
+        #endif
     }
 
     func testBothPlansAreOnSaleAndOnlyTheYearlyHasAFreeWeek() async throws {
@@ -93,6 +103,8 @@ final class PurchaseTests: XCTestCase {
         try await waitForPro(true, entitlements)
         XCTAssertTrue(entitlements.isPro)
 
+        // A refund sent while the app is still finishing the new transaction can be lost locally.
+        try await Task.sleep(for: .seconds(1))
         try session.refundTransaction(identifier: UInt(transaction.id))
         try await waitForPro(false, entitlements)
         XCTAssertFalse(entitlements.isPro)

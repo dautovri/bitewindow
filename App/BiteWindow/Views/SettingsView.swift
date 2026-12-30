@@ -224,7 +224,7 @@ struct SettingsView: View {
             .offerCodeRedemption(isPresented: $showOfferCode) { _ in
                 Task { await entitlements.refresh() }
             }
-            .appStoreOverlay(isPresented: $showHouby) { CrossPromo.overlayConfiguration }
+            .houbyStorePage(isPresented: $showHouby)
         }
     }
 }

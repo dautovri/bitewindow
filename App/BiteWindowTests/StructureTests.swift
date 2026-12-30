@@ -369,9 +369,13 @@ final class StructureTests: XCTestCase {
     }
 
     func testHoubyOverlayCarriesTheTokens() throws {
+        #if targetEnvironment(macCatalyst)
+        XCTAssertEqual(CrossPromo.storeURL.absoluteString, "https://apps.apple.com/app/id6829188074?pt=127464313&ct=app-bitecurve&mt=8")
+        #else
         let configuration = try XCTUnwrap(CrossPromo.overlayConfiguration as? SKOverlay.AppConfiguration)
         XCTAssertEqual(configuration.appIdentifier, "6829188074")
         XCTAssertEqual(configuration.campaignToken, "app-bitecurve")
         XCTAssertEqual(configuration.providerToken, "127464313")
+        #endif
     }
 }
