@@ -312,7 +312,7 @@ private struct ProActiveCard: View {
 }
 
 /// `.presentationSizing(.page)` where the system has it (iOS 18); the default sheet before.
-private struct PageSizedSheet: ViewModifier {
+struct PageSizedSheet: ViewModifier {
     func body(content: Content) -> some View {
         if #available(iOS 18.0, *) {
             content.presentationSizing(.page)

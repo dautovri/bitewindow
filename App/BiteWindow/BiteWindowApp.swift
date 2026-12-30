@@ -286,7 +286,14 @@ struct RootView: View {
         .focusedSceneValue(\.router, router)
         #endif
         .sheet(isPresented: $router.showSettings) { SettingsView() }
-        .sheet(item: $router.guide) { FishGuideView(request: $0) }
+        .sheet(item: $router.guide) { guide in
+            #if targetEnvironment(macCatalyst)
+            // The default sheet on a Mac is phone-sized.
+            FishGuideView(request: guide).modifier(PageSizedSheet())
+            #else
+            FishGuideView(request: guide)
+            #endif
+        }
         .tint(Theme.accent)
         .modifier(SpotUpdates())
         .environment(router)

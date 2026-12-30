@@ -23,6 +23,11 @@ enum MacHiddenRun {
         guard isActive, let app else { return }
         app.setValue(1, forKey: "activationPolicy") // .accessory
         app.perform(NSSelectorFromString("hide:"), with: nil)
+        if ProcessInfo.processInfo.arguments.contains("-MacDark"),
+           let dark = (NSClassFromString("NSAppearance") as? NSObject.Type)?
+               .perform(NSSelectorFromString("appearanceNamed:"), with: "NSAppearanceNameDarkAqua")?.takeUnretainedValue() {
+            app.setValue(dark, forKey: "appearance")
+        }
         Task {
             while true {
                 var lines: [String] = []
