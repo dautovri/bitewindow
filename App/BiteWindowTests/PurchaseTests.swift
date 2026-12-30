@@ -26,9 +26,9 @@ final class PurchaseTests: XCTestCase {
         session.clearTransactions()
     }
 
-    /// The local store records purchases and refunds a moment after the call returns.
+    /// The local store records purchases a moment after the call returns, and refunds on a Mac after 10 s and more.
     private func waitForPro(_ expected: Bool, _ entitlements: EntitlementManager) async throws {
-        for _ in 0..<40 {
+        for _ in 0..<100 {
             await entitlements.refresh()
             if entitlements.isPro == expected { return }
             try await Task.sleep(for: .milliseconds(250))
