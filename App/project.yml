@@ -53,6 +53,8 @@ targets:
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         ITSAppUsesNonExemptEncryption: false
+        # The Mac App Store refuses an upload without a category.
+        LSApplicationCategoryType: public.app-category.sports
         UILaunchScreen: {}
         # Portrait on phone-sized screens; iPad and the open iPhone Duo's inner screen turn every way.
         # The app delegate narrows this per screen (ScreenRotation in BiteWindowApp.swift).
@@ -74,6 +76,10 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.dautovri.bitecurve
+        # The Mac app (Mac Catalyst): this same target and bundle ID, so one purchase.
+        SUPPORTS_MACCATALYST: YES
+        DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER: NO
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": BiteWindow/BiteWindowMac.entitlements
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         SWIFT_VERSION: "5.0"
         MARKETING_VERSION: "1.6.0"
@@ -102,6 +108,10 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.dautovri.bitecurve.widgets
+        # The Mac app (Mac Catalyst): this same target and bundle ID, so one purchase.
+        SUPPORTS_MACCATALYST: YES
+        DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER: NO
+        "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": BiteWidgets/BiteWidgetsMac.entitlements
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         SWIFT_VERSION: "5.0"
         MARKETING_VERSION: "1.6.0"
@@ -123,6 +133,8 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.dautovri.bitecurve.tests
+        SUPPORTS_MACCATALYST: YES
+        DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER: NO
         GENERATE_INFOPLIST_FILE: YES
         SWIFT_VERSION: "5.0"
         TEST_HOST: "$(BUILT_PRODUCTS_DIR)/BiteWindow.app/BiteWindow"

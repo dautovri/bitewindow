@@ -522,6 +522,7 @@ struct CatchEditor: View {
             .clipShape(.rect(cornerRadius: Theme.wellRadius, style: .continuous))
 
             HStack(spacing: 8) {
+                #if !targetEnvironment(macCatalyst) // A catch is not held up to a webcam.
                 if UIImagePickerController.isSourceTypeAvailable(.camera) {
                     Button {
                         showCamera = true
@@ -529,6 +530,7 @@ struct CatchEditor: View {
                         Label("Take photo", systemImage: "camera.fill").frame(maxWidth: .infinity)
                     }
                 }
+                #endif
                 PhotosPicker(selection: $pickerItem, matching: .images) {
                     Label("Choose photo", systemImage: "photo.on.rectangle").frame(maxWidth: .infinity)
                 }

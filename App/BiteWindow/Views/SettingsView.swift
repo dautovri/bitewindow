@@ -75,6 +75,7 @@ struct SettingsView: View {
                 }
                 .onChange(of: alertThreshold) { Task { await BiteAlerts.reschedule() } }
 
+                #if !targetEnvironment(macCatalyst) // No Mac has a barometer.
                 Section {
                     Toggle("Live pressure from my phone", isOn: $livePressure)
                         .disabled(!sampler.isAvailable)
@@ -89,6 +90,7 @@ struct SettingsView: View {
                     }
                 }
                 .listRowBackground(Theme.card)
+                #endif
 
                 Section {
                     Toggle("Share my catches", isOn: $sharingOn)

@@ -38,6 +38,9 @@ struct BiteWindowApp: App {
                 .environment(entitlements)
                 .environment(sampler)
         }
+        #if targetEnvironment(macCatalyst)
+        .commands { MacCommands() }
+        #endif
         .modelContainer(OfflineStore.container)
         .backgroundTask(.appRefresh(OfflineStore.refreshTaskID)) {
             OfflineStore.scheduleBackgroundRefresh()
@@ -51,6 +54,9 @@ final class AppDelegate: NSObject, UIApplicationDelegate {
     func application(_ application: UIApplication,
                      didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil) -> Bool {
         MainActor.assumeIsolated { NotificationHandler.install() }
+        #if DEBUG && targetEnvironment(macCatalyst)
+        MainActor.assumeIsolated { MacHiddenRun.startIfAsked() }
+        #endif
         return true
     }
 
@@ -276,6 +282,9 @@ struct RootView: View {
         // instead of the iPad's tab bar at the top.
         .environment(\.horizontalSizeClass, .compact)
         // Settings are not a tab: the gear on each tab opens them here.
+        #if targetEnvironment(macCatalyst)
+        .focusedSceneValue(\.router, router)
+        #endif
         .sheet(isPresented: $router.showSettings) { SettingsView() }
         .sheet(item: $router.guide) { FishGuideView(request: $0) }
         .tint(Theme.accent)
