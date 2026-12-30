@@ -47,6 +47,7 @@ targets:
       path: BiteWindow/Info.plist
       properties:
         CFBundleDisplayName: BiteCurve
+        CFBundleName: BiteCurve
         # The team prefix of the shared keychain group (see Shared/WidgetSnapshot.swift).
         AppIdentifierPrefix: $(AppIdentifierPrefix)
         # From the build settings below, so one place sets the version.
@@ -81,6 +82,8 @@ targets:
         "IPHONEOS_DEPLOYMENT_TARGET[sdk=macosx*]": "18.0"
         DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER: NO
         "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]": BiteWindow/BiteWindowMac.entitlements
+        # The name in the Applications folder.
+        "WRAPPER_NAME[sdk=macosx*]": BiteCurve.app
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         SWIFT_VERSION: "5.0"
         MARKETING_VERSION: "1.6.0"
@@ -141,6 +144,7 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
         SWIFT_VERSION: "5.0"
         TEST_HOST: "$(BUILT_PRODUCTS_DIR)/BiteWindow.app/BiteWindow"
+        "TEST_HOST[sdk=macosx*]": "$(BUILT_PRODUCTS_DIR)/BiteCurve.app/Contents/MacOS/BiteWindow"
         BUNDLE_LOADER: "$(TEST_HOST)"
   # The Forecast layout in the window the app gets (iPhone, and the iPhone Duo closed and open).
   BiteWindowUITests:

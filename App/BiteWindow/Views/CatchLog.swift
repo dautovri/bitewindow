@@ -644,7 +644,7 @@ struct CatchEditor: View {
         }
         .alert("Location is off for BiteCurve", isPresented: $showLocationHelp) {
             Button("Open Settings") {
-                if let url = URL(string: UIApplication.openSettingsURLString) { UIApplication.shared.open(url) }
+                LocationSettings.open()
             }
             Button("Cancel", role: .cancel) {}
         } message: {
