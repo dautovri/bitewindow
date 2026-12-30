@@ -294,283 +294,283 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يوسّط الخريطة على موقعك ويثبّت الصيدة في مكان صيدها عندما تطلب ذلك. يبقى موقعك الدقيق على جهاز iPhone."
+            "value": "يوسّط الخريطة على موقعك ويثبّت الصيدة في مكان صيدها عندما تطلب ذلك. يبقى موقعك الدقيق على هذا الجهاز."
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "আপনি চাইলে ম্যাপকে আপনার অবস্থানে আনে এবং মাছ ধরার জায়গায় চিহ্ন দেয়। আপনার সঠিক লোকেশন আপনার iPhone-এই থাকে।"
+            "value": "আপনি চাইলে ম্যাপকে আপনার অবস্থানে আনে এবং মাছ ধরার জায়গায় চিহ্ন দেয়। আপনার সঠিক লোকেশন এই ডিভাইসেই থাকে।"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centra el mapa on ets i marca una captura on l'has feta, quan ho demanes. La teva ubicació exacta es queda a l'iPhone."
+            "value": "Centra el mapa on ets i marca una captura on l'has feta, quan ho demanes. La teva ubicació exacta es queda en aquest dispositiu."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na požádání vycentruje mapu na vaši polohu a označí úlovek tam, kde jste ho chytili. Vaše přesná poloha zůstává v iPhonu."
+            "value": "Na požádání vycentruje mapu na vaši polohu a označí úlovek tam, kde jste ho chytili. Vaše přesná poloha zůstává v tomto zařízení."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centrerer kortet om, hvor du er, og markerer en fangst, hvor du fangede den, når du beder om det. Din præcise lokalitet bliver på din iPhone."
+            "value": "Centrerer kortet om, hvor du er, og markerer en fangst, hvor du fangede den, når du beder om det. Din præcise lokalitet bliver på denne enhed."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zentriert die Karte auf deine Position und markiert einen Fang dort, wo du ihn gefangen hast, wenn du es möchtest. Dein genauer Standort bleibt auf deinem iPhone."
+            "value": "Zentriert die Karte auf deine Position und markiert einen Fang dort, wo du ihn gefangen hast, wenn du es möchtest. Dein genauer Standort bleibt auf diesem Gerät."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Κεντράρει τον χάρτη στη θέση σας και σημειώνει την ψαριά εκεί που την πιάσατε, όταν το ζητήσετε. Η ακριβής τοποθεσία σας μένει στο iPhone σας."
+            "value": "Κεντράρει τον χάρτη στη θέση σας και σημειώνει την ψαριά εκεί που την πιάσατε, όταν το ζητήσετε. Η ακριβής τοποθεσία σας μένει σε αυτή τη συσκευή."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centres the map on where you are and pins a catch where you caught it, when you ask for it. Your exact location stays on your iPhone."
+            "value": "Centres the map on where you are and pins a catch where you caught it, when you ask for it. Your exact location stays on this device."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centra el mapa donde estás y marca una captura donde la sacaste, cuando lo pides. Tu ubicación exacta se queda en tu iPhone."
+            "value": "Centra el mapa donde estás y marca una captura donde la sacaste, cuando lo pides. Tu ubicación exacta se queda en este dispositivo."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centra el mapa donde estás y marca una captura donde la sacaste, cuando lo pides. Tu ubicación exacta se queda en tu iPhone."
+            "value": "Centra el mapa donde estás y marca una captura donde la sacaste, cuando lo pides. Tu ubicación exacta se queda en este dispositivo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keskittää kartan sijaintiisi ja merkitsee saaliin sinne, missä sait sen, kun pyydät. Tarkka sijaintisi pysyy iPhonessasi."
+            "value": "Keskittää kartan sijaintiisi ja merkitsee saaliin sinne, missä sait sen, kun pyydät. Tarkka sijaintisi pysyy tällä laitteella."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centre la carte sur votre position et place une prise là où vous l'avez faite, quand vous le demandez. Votre position exacte reste sur votre iPhone."
+            "value": "Centre la carte sur votre position et place une prise là où vous l'avez faite, quand vous le demandez. Votre position exacte reste sur cet appareil."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centre la carte sur votre position et place une prise là où vous l'avez faite, quand vous le demandez. Votre position exacte reste sur votre iPhone."
+            "value": "Centre la carte sur votre position et place une prise là où vous l'avez faite, quand vous le demandez. Votre position exacte reste sur cet appareil."
           }
         },
         "gu": {
           "stringUnit": {
             "state": "translated",
-            "value": "તમે માગો ત્યારે નકશો તમારા સ્થાને લાવે છે અને માછલી પકડી ત્યાં નિશાન મૂકે છે. તમારું ચોક્કસ લોકેશન તમારા iPhone પર જ રહે છે."
+            "value": "તમે માગો ત્યારે નકશો તમારા સ્થાને લાવે છે અને માછલી પકડી ત્યાં નિશાન મૂકે છે. તમારું ચોક્કસ લોકેશન આ ડિવાઇસ પર જ રહે છે."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "ממרכז את המפה במיקום שלך ומסמן שלל במקום שבו נתפס, כשמבקשים. המיקום המדויק שלך נשאר ב‑iPhone."
+            "value": "ממרכז את המפה במיקום שלך ומסמן שלל במקום שבו נתפס, כשמבקשים. המיקום המדויק שלך נשאר במכשיר הזה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "आपके कहने पर मैप को आपकी जगह पर लाता है और मछली पकड़ने की जगह पर निशान लगाता है। आपकी सटीक लोकेशन आपके iPhone पर ही रहती है।"
+            "value": "आपके कहने पर मैप को आपकी जगह पर लाता है और मछली पकड़ने की जगह पर निशान लगाता है। आपकी सटीक लोकेशन इस डिवाइस पर ही रहती है।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centrira kartu na vaš položaj i označava ulov gdje ste ga uhvatili, kad to zatražite. Vaša točna lokacija ostaje na iPhoneu."
+            "value": "Centrira kartu na vaš položaj i označava ulov gdje ste ga uhvatili, kad to zatražite. Vaša točna lokacija ostaje na ovom uređaju."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kérésre a térképet a helyzetedre állítja, és a fogást ott jelöli, ahol kifogtad. A pontos helyzeted az iPhone-odon marad."
+            "value": "Kérésre a térképet a helyzetedre állítja, és a fogást ott jelöli, ahol kifogtad. A pontos helyzeted ezen az eszközön marad."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memusatkan peta ke posisi Anda dan menandai tangkapan di tempat Anda menangkapnya, saat Anda memintanya. Lokasi persis Anda tetap di iPhone."
+            "value": "Memusatkan peta ke posisi Anda dan menandai tangkapan di tempat Anda menangkapnya, saat Anda memintanya. Lokasi persis Anda tetap di perangkat ini."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centra la mappa dove ti trovi e segna una cattura dove l'hai presa, quando lo chiedi. La tua posizione esatta resta sul tuo iPhone."
+            "value": "Centra la mappa dove ti trovi e segna una cattura dove l'hai presa, quando lo chiedi. La tua posizione esatta resta su questo dispositivo."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "求めたときに地図を現在地に合わせ、釣った場所に記録します。正確な位置情報はiPhoneの中だけに残ります。"
+            "value": "求めたときに地図を現在地に合わせ、釣った場所に記録します。正確な位置情報はこのデバイスの中だけに残ります。"
           }
         },
         "kn": {
           "stringUnit": {
             "state": "translated",
-            "value": "ನೀವು ಕೇಳಿದಾಗ ನಕ್ಷೆಯನ್ನು ನಿಮ್ಮ ಸ್ಥಳಕ್ಕೆ ತರುತ್ತದೆ ಮತ್ತು ಮೀನು ಹಿಡಿದ ಸ್ಥಳದಲ್ಲಿ ಗುರುತಿಸುತ್ತದೆ. ನಿಮ್ಮ ನಿಖರ ಲೊಕೇಶನ್ ನಿಮ್ಮ iPhone ನಲ್ಲೇ ಇರುತ್ತದೆ."
+            "value": "ನೀವು ಕೇಳಿದಾಗ ನಕ್ಷೆಯನ್ನು ನಿಮ್ಮ ಸ್ಥಳಕ್ಕೆ ತರುತ್ತದೆ ಮತ್ತು ಮೀನು ಹಿಡಿದ ಸ್ಥಳದಲ್ಲಿ ಗುರುತಿಸುತ್ತದೆ. ನಿಮ್ಮ ನಿಖರ ಲೊಕೇಶನ್ ಈ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತದೆ."
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "요청할 때 지도를 현재 위치로 옮기고 잡은 곳에 조과를 표시합니다. 정확한 위치 정보는 iPhone에만 남습니다."
+            "value": "요청할 때 지도를 현재 위치로 옮기고 잡은 곳에 조과를 표시합니다. 정확한 위치 정보는 이 기기에만 남습니다."
           }
         },
         "ml": {
           "stringUnit": {
             "state": "translated",
-            "value": "നിങ്ങൾ ആവശ്യപ്പെടുമ്പോൾ മാപ്പ് നിങ്ങളുടെ സ്ഥലത്തേക്ക് നീക്കുകയും മീൻ പിടിച്ച സ്ഥലത്ത് അടയാളപ്പെടുത്തുകയും ചെയ്യുന്നു. നിങ്ങളുടെ കൃത്യമായ ലൊക്കേഷൻ iPhone-ൽ തന്നെ തുടരും."
+            "value": "നിങ്ങൾ ആവശ്യപ്പെടുമ്പോൾ മാപ്പ് നിങ്ങളുടെ സ്ഥലത്തേക്ക് നീക്കുകയും മീൻ പിടിച്ച സ്ഥലത്ത് അടയാളപ്പെടുത്തുകയും ചെയ്യുന്നു. നിങ്ങളുടെ കൃത്യമായ ലൊക്കേഷൻ ഈ ഉപകരണത്തിൽ തന്നെ തുടരും."
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "तुम्ही सांगाल तेव्हा नकाशा तुमच्या ठिकाणी आणतो आणि मासा पकडलेल्या जागी खूण करतो. तुमचे अचूक लोकेशन तुमच्या iPhone वरच राहते."
+            "value": "तुम्ही सांगाल तेव्हा नकाशा तुमच्या ठिकाणी आणतो आणि मासा पकडलेल्या जागी खूण करतो. तुमचे अचूक लोकेशन या डिव्हाइसवरच राहते."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Memusatkan peta pada kedudukan anda dan menanda tangkapan di tempat anda menangkapnya, apabila diminta. Lokasi tepat anda kekal pada iPhone anda."
+            "value": "Memusatkan peta pada kedudukan anda dan menanda tangkapan di tempat anda menangkapnya, apabila diminta. Lokasi tepat anda kekal pada peranti ini."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sentrerer kartet der du er og markerer en fangst der du fikk den, når du ber om det. Den nøyaktige posisjonen din blir på iPhonen."
+            "value": "Sentrerer kartet der du er og markerer en fangst der du fikk den, når du ber om det. Den nøyaktige posisjonen din blir på denne enheten."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centreert de kaart op waar je bent en markeert een vangst waar je hem ving, als je erom vraagt. Je exacte locatie blijft op je iPhone."
+            "value": "Centreert de kaart op waar je bent en markeert een vangst waar je hem ving, als je erom vraagt. Je exacte locatie blijft op dit apparaat."
           }
         },
         "or": {
           "stringUnit": {
             "state": "translated",
-            "value": "ଆପଣ ଚାହିଁଲେ ମାନଚିତ୍ରକୁ ଆପଣଙ୍କ ସ୍ଥାନକୁ ଆଣେ ଏବଂ ମାଛ ଧରିଥିବା ସ୍ଥାନରେ ଚିହ୍ନ ଦିଏ। ଆପଣଙ୍କ ସଠିକ୍ ଲୋକେସନ ଆପଣଙ୍କ iPhone ରେ ହିଁ ରହେ।"
+            "value": "ଆପଣ ଚାହିଁଲେ ମାନଚିତ୍ରକୁ ଆପଣଙ୍କ ସ୍ଥାନକୁ ଆଣେ ଏବଂ ମାଛ ଧରିଥିବା ସ୍ଥାନରେ ଚିହ୍ନ ଦିଏ। ଆପଣଙ୍କ ସଠିକ୍ ଲୋକେସନ ଏହି ଡିଭାଇସରେ ହିଁ ରହେ।"
           }
         },
         "pa": {
           "stringUnit": {
             "state": "translated",
-            "value": "ਤੁਹਾਡੇ ਕਹਿਣ 'ਤੇ ਨਕਸ਼ੇ ਨੂੰ ਤੁਹਾਡੀ ਥਾਂ 'ਤੇ ਲਿਆਉਂਦੀ ਹੈ ਅਤੇ ਮੱਛੀ ਫੜਨ ਵਾਲੀ ਥਾਂ 'ਤੇ ਨਿਸ਼ਾਨ ਲਾਉਂਦੀ ਹੈ। ਤੁਹਾਡੀ ਸਹੀ ਲੋਕੇਸ਼ਨ ਤੁਹਾਡੇ iPhone 'ਤੇ ਹੀ ਰਹਿੰਦੀ ਹੈ।"
+            "value": "ਤੁਹਾਡੇ ਕਹਿਣ 'ਤੇ ਨਕਸ਼ੇ ਨੂੰ ਤੁਹਾਡੀ ਥਾਂ 'ਤੇ ਲਿਆਉਂਦੀ ਹੈ ਅਤੇ ਮੱਛੀ ਫੜਨ ਵਾਲੀ ਥਾਂ 'ਤੇ ਨਿਸ਼ਾਨ ਲਾਉਂਦੀ ਹੈ। ਤੁਹਾਡੀ ਸਹੀ ਲੋਕੇਸ਼ਨ ਇਸ ਡਿਵਾਈਸ 'ਤੇ ਹੀ ਰਹਿੰਦੀ ਹੈ।"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na Twoją prośbę centruje mapę na Twojej pozycji i oznacza rybę tam, gdzie ją złowiłeś. Twoja dokładna lokalizacja zostaje na iPhonie."
+            "value": "Na Twoją prośbę centruje mapę na Twojej pozycji i oznacza rybę tam, gdzie ją złowiłeś. Twoja dokładna lokalizacja zostaje na tym urządzeniu."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centraliza o mapa onde você está e marca uma captura onde você a pegou, quando você pede. Sua localização exata fica no seu iPhone."
+            "value": "Centraliza o mapa onde você está e marca uma captura onde você a pegou, quando você pede. Sua localização exata fica neste dispositivo."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centra o mapa onde está e marca uma captura onde a apanhou, quando pede. A sua localização exata fica no iPhone."
+            "value": "Centra o mapa onde está e marca uma captura onde a apanhou, quando pede. A sua localização exata fica neste dispositivo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centrează harta pe poziția ta și marchează o captură acolo unde ai prins-o, când ceri. Locația ta exactă rămâne pe iPhone."
+            "value": "Centrează harta pe poziția ta și marchează o captură acolo unde ai prins-o, când ceri. Locația ta exactă rămâne pe acest dispozitiv."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "По вашему запросу центрирует карту на вашем местоположении и отмечает улов там, где вы его поймали. Точная геопозиция остаётся на вашем iPhone."
+            "value": "По вашему запросу центрирует карту на вашем местоположении и отмечает улов там, где вы его поймали. Точная геопозиция остаётся на этом устройстве."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na požiadanie vycentruje mapu na vašu polohu a označí úlovok tam, kde ste ho chytili. Vaša presná poloha zostáva v iPhone."
+            "value": "Na požiadanie vycentruje mapu na vašu polohu a označí úlovok tam, kde ste ho chytili. Vaša presná poloha zostáva v tomto zariadení."
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Na zahtevo usredini zemljevid na vaš položaj in označi ulov tam, kjer ste ga ujeli. Vaša natančna lokacija ostane na iPhonu."
+            "value": "Na zahtevo usredini zemljevid na vaš položaj in označi ulov tam, kjer ste ga ujeli. Vaša natančna lokacija ostane v tej napravi."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Centrerar kartan där du är och markerar en fångst där du fick den, när du ber om det. Din exakta plats stannar på din iPhone."
+            "value": "Centrerar kartan där du är och markerar en fångst där du fick den, när du ber om det. Din exakta plats stannar på den här enheten."
           }
         },
         "ta": {
           "stringUnit": {
             "state": "translated",
-            "value": "நீங்கள் கேட்கும்போது வரைபடத்தை உங்கள் இடத்துக்குக் கொண்டுவந்து மீன் பிடித்த இடத்தில் குறிக்கிறது. உங்கள் துல்லியமான இருப்பிடம் உங்கள் iPhone-இலேயே இருக்கும்."
+            "value": "நீங்கள் கேட்கும்போது வரைபடத்தை உங்கள் இடத்துக்குக் கொண்டுவந்து மீன் பிடித்த இடத்தில் குறிக்கிறது. உங்கள் துல்லியமான இருப்பிடம் இந்தச் சாதனத்திலேயே இருக்கும்."
           }
         },
         "te": {
           "stringUnit": {
             "state": "translated",
-            "value": "మీరు అడిగినప్పుడు మ్యాప్‌ను మీ స్థానానికి తెస్తుంది, చేప పట్టిన చోట గుర్తు పెడుతుంది. మీ ఖచ్చితమైన లొకేషన్ మీ iPhone లోనే ఉంటుంది."
+            "value": "మీరు అడిగినప్పుడు మ్యాప్‌ను మీ స్థానానికి తెస్తుంది, చేప పట్టిన చోట గుర్తు పెడుతుంది. మీ ఖచ్చితమైన లొకేషన్ ఈ పరికరంలోనే ఉంటుంది."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "เลื่อนแผนที่มาที่ตำแหน่งของคุณและปักหมุดปลาตรงจุดที่จับได้เมื่อคุณขอ ตำแหน่งที่แน่นอนของคุณอยู่ใน iPhone เท่านั้น"
+            "value": "เลื่อนแผนที่มาที่ตำแหน่งของคุณและปักหมุดปลาตรงจุดที่จับได้เมื่อคุณขอ ตำแหน่งที่แน่นอนของคุณอยู่ในอุปกรณ์นี้เท่านั้น"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "İstediğinde haritayı bulunduğun yere ortalar ve avı tuttuğun yerde işaretler. Tam konumun iPhone'unda kalır."
+            "value": "İstediğinde haritayı bulunduğun yere ortalar ve avı tuttuğun yerde işaretler. Tam konumun bu cihazda kalır."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "На ваш запит центрує мапу на вашому місці та позначає улов там, де ви його впіймали. Точна геопозиція лишається на вашому iPhone."
+            "value": "На ваш запит центрує мапу на вашому місці та позначає улов там, де ви його впіймали. Точна геопозиція лишається на цьому пристрої."
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "آپ کے کہنے پر نقشے کو آپ کے مقام پر لاتی ہے اور مچھلی پکڑنے کی جگہ پر نشان لگاتی ہے۔ آپ کا درست مقام آپ کے iPhone پر ہی رہتا ہے۔"
+            "value": "آپ کے کہنے پر نقشے کو آپ کے مقام پر لاتی ہے اور مچھلی پکڑنے کی جگہ پر نشان لگاتی ہے۔ آپ کا درست مقام اس ڈیوائس پر ہی رہتا ہے۔"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Đưa bản đồ về vị trí của bạn và ghim cá ngay nơi câu được khi bạn yêu cầu. Vị trí chính xác của bạn chỉ nằm trên iPhone."
+            "value": "Đưa bản đồ về vị trí của bạn và ghim cá ngay nơi câu được khi bạn yêu cầu. Vị trí chính xác của bạn chỉ nằm trên thiết bị này."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "在你需要时将地图定位到你所在的位置，并把渔获标在钓到的地方。你的精确位置只保留在 iPhone 上。"
+            "value": "在你需要时将地图定位到你所在的位置，并把渔获标在钓到的地方。你的精确位置只保留在 此设备上。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "在你需要時將地圖移到你所在的位置，並把漁獲標在釣到的地方。你的精確位置只保留在 iPhone 上。"
+            "value": "在你需要時將地圖移到你所在的位置，並把漁獲標在釣到的地方。你的精確位置只保留在 此裝置上。"
           }
         }
       }
@@ -580,283 +580,283 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Takes a photo of your catch for your journal. Photos stay on your iPhone."
+            "value": "Takes a photo of your catch for your journal. Photos stay on this device."
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يلتقط صورة لصيدك من أجل سجلك. تبقى الصور على جهاز iPhone."
+            "value": "يلتقط صورة لصيدك من أجل سجلك. تبقى الصور على هذا الجهاز."
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "আপনার জার্নালের জন্য শিকারের ছবি তোলে। ছবি আপনার iPhone-এই থাকে।"
+            "value": "আপনার জার্নালের জন্য শিকারের ছবি তোলে। ছবি এই ডিভাইসেই থাকে।"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fa una foto de la teva captura per al teu diari. Les fotos es queden al teu iPhone."
+            "value": "Fa una foto de la teva captura per al teu diari. Les fotos es queden en aquest dispositiu."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pořídí fotku vašeho úlovku do deníku. Fotky zůstávají ve vašem iPhonu."
+            "value": "Pořídí fotku vašeho úlovku do deníku. Fotky zůstávají v tomto zařízení."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tager et foto af din fangst til din journal. Fotos bliver på din iPhone."
+            "value": "Tager et foto af din fangst til din journal. Fotos bliver på denne enhed."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nimmt ein Foto deines Fangs für dein Journal auf. Fotos bleiben auf deinem iPhone."
+            "value": "Nimmt ein Foto deines Fangs für dein Journal auf. Fotos bleiben auf diesem Gerät."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Τραβά μια φωτογραφία της ψαριάς σου για το ημερολόγιό σου. Οι φωτογραφίες μένουν στο iPhone σου."
+            "value": "Τραβά μια φωτογραφία της ψαριάς σου για το ημερολόγιό σου. Οι φωτογραφίες μένουν σε αυτή τη συσκευή."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hace una foto de tu captura para tu diario. Las fotos se quedan en tu iPhone."
+            "value": "Hace una foto de tu captura para tu diario. Las fotos se quedan en este dispositivo."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Toma una foto de tu captura para tu diario. Las fotos permanecen en tu iPhone."
+            "value": "Toma una foto de tu captura para tu diario. Las fotos permanecen en este dispositivo."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ottaa kuvan saaliistasi päiväkirjaan. Kuvat pysyvät iPhonessasi."
+            "value": "Ottaa kuvan saaliistasi päiväkirjaan. Kuvat pysyvät tällä laitteella."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prend une photo de votre prise pour votre journal. Les photos restent sur votre iPhone."
+            "value": "Prend une photo de votre prise pour votre journal. Les photos restent sur cet appareil."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prend une photo de votre prise pour votre journal. Les photos restent sur votre iPhone."
+            "value": "Prend une photo de votre prise pour votre journal. Les photos restent sur cet appareil."
           }
         },
         "gu": {
           "stringUnit": {
             "state": "translated",
-            "value": "તમારી જર્નલ માટે તમારા શિકારનો ફોટો લે છે. ફોટા તમારા iPhone પર રહે છે."
+            "value": "તમારી જર્નલ માટે તમારા શિકારનો ફોટો લે છે. ફોટા આ ડિવાઇસ પર રહે છે."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "מצלם את השלל שלך עבור היומן. התמונות נשארות ב־iPhone שלך."
+            "value": "מצלם את השלל שלך עבור היומן. התמונות נשארות במכשיר הזה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "आपकी जर्नल के लिए आपकी पकड़ की फ़ोटो लेता है। फ़ोटो आपके iPhone पर रहती हैं।"
+            "value": "आपकी जर्नल के लिए आपकी पकड़ की फ़ोटो लेता है। फ़ोटो इस डिवाइस पर रहती हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Snima fotografiju tvog ulova za dnevnik. Fotografije ostaju na tvom iPhoneu."
+            "value": "Snima fotografiju tvog ulova za dnevnik. Fotografije ostaju na ovom uređaju."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fotót készít a fogásodról a naplódhoz. A fotók az iPhone-odon maradnak."
+            "value": "Fotót készít a fogásodról a naplódhoz. A fotók ezen az eszközön maradnak."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengambil foto tangkapan Anda untuk jurnal. Foto tetap di iPhone Anda."
+            "value": "Mengambil foto tangkapan Anda untuk jurnal. Foto tetap di perangkat ini."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scatta una foto della tua cattura per il diario. Le foto restano sul tuo iPhone."
+            "value": "Scatta una foto della tua cattura per il diario. Le foto restano su questo dispositivo."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "釣行記用に釣果の写真を撮ります。写真はiPhoneに保存されます。"
+            "value": "釣行記用に釣果の写真を撮ります。写真はこのデバイスに保存されます。"
           }
         },
         "kn": {
           "stringUnit": {
             "state": "translated",
-            "value": "ನಿಮ್ಮ ಜರ್ನಲ್‌ಗಾಗಿ ನಿಮ್ಮ ಹಿಡಿತದ ಫೋಟೋ ತೆಗೆಯುತ್ತದೆ. ಫೋಟೋಗಳು ನಿಮ್ಮ iPhone ನಲ್ಲೇ ಇರುತ್ತವೆ."
+            "value": "ನಿಮ್ಮ ಜರ್ನಲ್‌ಗಾಗಿ ನಿಮ್ಮ ಹಿಡಿತದ ಫೋಟೋ ತೆಗೆಯುತ್ತದೆ. ಫೋಟೋಗಳು ಈ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತವೆ."
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "조행기에 남길 조과 사진을 찍습니다. 사진은 iPhone에만 저장됩니다."
+            "value": "조행기에 남길 조과 사진을 찍습니다. 사진은 이 기기에만 저장됩니다."
           }
         },
         "ml": {
           "stringUnit": {
             "state": "translated",
-            "value": "നിങ്ങളുടെ ജേണലിനായി പിടുത്തത്തിന്റെ ഫോട്ടോ എടുക്കുന്നു. ഫോട്ടോകൾ നിങ്ങളുടെ iPhone-ൽ തന്നെ നിൽക്കും."
+            "value": "നിങ്ങളുടെ ജേണലിനായി പിടുത്തത്തിന്റെ ഫോട്ടോ എടുക്കുന്നു. ഫോട്ടോകൾ ഈ ഉപകരണത്തിൽ തന്നെ നിൽക്കും."
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "तुमच्या जर्नलसाठी तुमच्या पकडीचा फोटो घेते. फोटो तुमच्या iPhone वर राहतात."
+            "value": "तुमच्या जर्नलसाठी तुमच्या पकडीचा फोटो घेते. फोटो या डिव्हाइसवर राहतात."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mengambil foto tangkapan anda untuk jurnal anda. Foto kekal pada iPhone anda."
+            "value": "Mengambil foto tangkapan anda untuk jurnal anda. Foto kekal pada peranti ini."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tar et bilde av fangsten til dagboken din. Bildene blir på iPhonen din."
+            "value": "Tar et bilde av fangsten til dagboken din. Bildene blir på denne enheten."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maakt een foto van je vangst voor je logboek. Foto's blijven op je iPhone."
+            "value": "Maakt een foto van je vangst voor je logboek. Foto's blijven op dit apparaat."
           }
         },
         "or": {
           "stringUnit": {
             "state": "translated",
-            "value": "ଆପଣଙ୍କ ଜର୍ଣ୍ଣାଲ ପାଇଁ ଆପଣଙ୍କ ଶିକାରର ଫଟୋ ନିଏ। ଫଟୋଗୁଡ଼ିକ ଆପଣଙ୍କ iPhoneରେ ରହେ।"
+            "value": "ଆପଣଙ୍କ ଜର୍ଣ୍ଣାଲ ପାଇଁ ଆପଣଙ୍କ ଶିକାରର ଫଟୋ ନିଏ। ଫଟୋଗୁଡ଼ିକ ଏହି ଡିଭାଇସରେ ରହେ।"
           }
         },
         "pa": {
           "stringUnit": {
             "state": "translated",
-            "value": "ਤੁਹਾਡੇ ਜਰਨਲ ਲਈ ਤੁਹਾਡੇ ਸ਼ਿਕਾਰ ਦੀ ਫ਼ੋਟੋ ਖਿੱਚਦਾ ਹੈ। ਫ਼ੋਟੋਆਂ ਤੁਹਾਡੇ iPhone 'ਤੇ ਰਹਿੰਦੀਆਂ ਹਨ।"
+            "value": "ਤੁਹਾਡੇ ਜਰਨਲ ਲਈ ਤੁਹਾਡੇ ਸ਼ਿਕਾਰ ਦੀ ਫ਼ੋਟੋ ਖਿੱਚਦਾ ਹੈ। ਫ਼ੋਟੋਆਂ ਇਸ ਡਿਵਾਈਸ 'ਤੇ ਰਹਿੰਦੀਆਂ ਹਨ।"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Robi zdjęcie twojego połowu do dziennika. Zdjęcia zostają na twoim iPhonie."
+            "value": "Robi zdjęcie twojego połowu do dziennika. Zdjęcia zostają na tym urządzeniu."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tira uma foto da sua captura para o seu diário. As fotos ficam no seu iPhone."
+            "value": "Tira uma foto da sua captura para o seu diário. As fotos ficam neste dispositivo."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tira uma fotografia da sua captura para o seu diário. As fotografias ficam no seu iPhone."
+            "value": "Tira uma fotografia da sua captura para o seu diário. As fotografias ficam neste dispositivo."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Face o poză capturii tale pentru jurnal. Pozele rămân pe iPhone-ul tău."
+            "value": "Face o poză capturii tale pentru jurnal. Pozele rămân pe acest dispozitiv."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Снимает фото улова для вашего журнала. Фото остаются на вашем iPhone."
+            "value": "Снимает фото улова для вашего журнала. Фото остаются на этом устройстве."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odfotí váš úlovok do denníka. Fotky zostávajú vo vašom iPhone."
+            "value": "Odfotí váš úlovok do denníka. Fotky zostávajú v tomto zariadení."
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Posname fotografijo vašega ulova za dnevnik. Fotografije ostanejo v vašem iPhonu."
+            "value": "Posname fotografijo vašega ulova za dnevnik. Fotografije ostanejo v tej napravi."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tar en bild av din fångst till loggboken. Bilderna stannar på din iPhone."
+            "value": "Tar en bild av din fångst till loggboken. Bilderna stannar på den här enheten."
           }
         },
         "ta": {
           "stringUnit": {
             "state": "translated",
-            "value": "உங்கள் பதிவேட்டிற்காக உங்கள் பிடிப்பைப் புகைப்படம் எடுக்கிறது. புகைப்படங்கள் உங்கள் iPhone இல் மட்டுமே இருக்கும்."
+            "value": "உங்கள் பதிவேட்டிற்காக உங்கள் பிடிப்பைப் புகைப்படம் எடுக்கிறது. புகைப்படங்கள் இந்தச் சாதனத்தில் மட்டுமே இருக்கும்."
           }
         },
         "te": {
           "stringUnit": {
             "state": "translated",
-            "value": "మీ జర్నల్ కోసం మీ పట్టు ఫోటో తీస్తుంది. ఫోటోలు మీ iPhone లోనే ఉంటాయి."
+            "value": "మీ జర్నల్ కోసం మీ పట్టు ఫోటో తీస్తుంది. ఫోటోలు ఈ పరికరంలోనే ఉంటాయి."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ถ่ายรูปปลาที่คุณจับได้เพื่อเก็บในบันทึก รูปภาพอยู่บน iPhone ของคุณเท่านั้น"
+            "value": "ถ่ายรูปปลาที่คุณจับได้เพื่อเก็บในบันทึก รูปภาพอยู่ในอุปกรณ์นี้เท่านั้น"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Günlüğünüz için avınızın fotoğrafını çeker. Fotoğraflar iPhone'unuzda kalır."
+            "value": "Günlüğünüz için avınızın fotoğrafını çeker. Fotoğraflar bu cihazda kalır."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Фотографує ваш улов для журналу. Фото залишаються на вашому iPhone."
+            "value": "Фотографує ваш улов для журналу. Фото залишаються на цьому пристрої."
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "آپ کے جرنل کے لیے آپ کے شکار کی تصویر لیتا ہے۔ تصاویر آپ کے iPhone پر رہتی ہیں۔"
+            "value": "آپ کے جرنل کے لیے آپ کے شکار کی تصویر لیتا ہے۔ تصاویر اس ڈیوائس پر رہتی ہیں۔"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chụp ảnh cá bạn câu được cho nhật ký. Ảnh chỉ lưu trên iPhone của bạn."
+            "value": "Chụp ảnh cá bạn câu được cho nhật ký. Ảnh chỉ lưu trên thiết bị này."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "为你的日志拍摄渔获照片。照片仅保存在你的 iPhone 上。"
+            "value": "为你的日志拍摄渔获照片。照片仅保存在此设备上。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "為你的日誌拍攝漁獲照片。照片僅儲存在你的 iPhone 上。"
+            "value": "為你的日誌拍攝漁獲照片。照片僅儲存在此裝置上。"
           }
         }
       }
