@@ -30,6 +30,10 @@ enum MacHiddenRun {
                     guard let frame = (window.value(forKey: "frame") as? NSValue)?.cgRectValue,
                           let number = window.value(forKey: "windowNumber") as? Int else { continue }
                     if frame.minX > -10_000 { window.setValue(NSValue(cgPoint: parked), forKey: "frameOrigin") }
+                    if ProcessInfo.processInfo.arguments.contains("-MacPicture") {
+                        // Store pictures: drawn like the window in front.
+                        for name in ["becomeKeyWindow", "becomeMainWindow"] { window.perform(NSSelectorFromString(name)) }
+                    }
                     lines.append("\(number) \(Int(frame.width))x\(Int(frame.height)) visible=\(window.value(forKey: "visible") ?? "?")")
                 }
                 if !lines.isEmpty { app.perform(NSSelectorFromString("unhideWithoutActivation")) }
