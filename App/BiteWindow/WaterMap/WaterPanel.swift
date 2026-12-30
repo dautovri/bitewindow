@@ -94,7 +94,7 @@ private struct WaterDetails: View {
             .padding(16)
         }
         .countsForecastViewed(!water.isLoading && !water.hours.isEmpty)
-        .sheet(isPresented: $showPaywall) { PaywallView() }
+        .sheet(isPresented: $showPaywall) { PaywallView().environment(entitlements) }
         .task(id: RankKey(water: water, time: model.time)) {
             guard !water.days.isEmpty else { return }
             // Dragging the hour changes it many times a second; rank when it rests.
@@ -268,7 +268,7 @@ private struct SpotActions: View {
             }
             Button("Cancel", role: .cancel) {}
         }
-        .sheet(isPresented: $showPaywall) { PaywallView() }
+        .sheet(isPresented: $showPaywall) { PaywallView().environment(entitlements) }
     }
 }
 

@@ -214,13 +214,26 @@ struct SettingsView: View {
             .screenBackground()
             .tint(Theme.accent)
             .navigationTitle("Settings")
+            #if targetEnvironment(macCatalyst)
+            // The purchase screen over it gets no larger than this one, and has to show every plan.
+            .modifier(PageSizedSheet())
+            #endif
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Done") { router.showSettings = false }
                 }
             }
-            .sheet(isPresented: $showPaywall) { PaywallView() }
+            // A Mac does not hand the shared objects on to a sheet over a sheet.
+            .sheet(isPresented: $showPaywall) { PaywallView().environment(entitlements) }
+            #if DEBUG
+            .task {
+                // After the Settings window is up: a second sheet during its opening crashes on a Mac.
+                guard UserDefaults.standard.bool(forKey: "BCPaywall") else { return }
+                try? await Task.sleep(for: .seconds(2))
+                showPaywall = true
+            }
+            #endif
             .offerCodeRedemption(isPresented: $showOfferCode) { _ in
                 Task { await entitlements.refresh() }
             }
